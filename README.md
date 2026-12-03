@@ -1,1 +1,10 @@
-# unhidden-news
+# Unhidden News
+
+The public Unhidden News site, served at https://news.followyourwill.com
+by GitHub Pages from this repository's main branch.
+
+The site is rendered in one pass from the Unhidden News desk's story
+record by the build pipeline kept with the Front-End desk
+(build/build.py and its runbook). Story text is the record's text,
+never edited on this side. The slug registry ships with the site:
+a story's first slug is the slug the story keeps.

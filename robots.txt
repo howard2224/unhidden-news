@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://news.followyourwill.com/sitemap.xml
+Sitemap: https://news.followyourwill.com/news-sitemap.xml

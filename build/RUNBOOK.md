@@ -241,50 +241,65 @@ cadence and keeps the full record current for the pick to draw
 from, while the site renders only what the pick has marked and
 the ledger has admitted.
 
-The publishing number is TEN a day, period, across everything:
-ten picked stories admitted to the site per day (America/Chicago),
-counted by story on the publish ledger. Each admitted story
-carries its hyperlink on the front page and its article as the
-same publish; the article does not count separately against the
-ten, it rides with its story, subject to the held-for-record rule
-(an article whose record is incomplete holds, named by id in the
-cycle report, and the pair completes on the day the article
-lands). A figure of twelve pairs a day stands in the history of
-this ruling as the discussion's recommended figure only; it
-governs nothing on this road.
+The publishing number is TWELVE a day, across everything:
+twelve picked stories admitted to the site per day
+(America/Chicago), counted by story on the publish ledger. Each
+admitted story carries its hyperlink on the front page and its
+article as the same publish; the article does not count
+separately against the twelve, it rides with its story, subject
+to the held-for-record rule (an article whose record is
+incomplete holds, named by id in the cycle report, and the pair
+completes on the day the article lands). The cap is a ceiling,
+not a quota: a day whose pick stands short of twelve admits what
+the pick holds and no more. Correction note: the number stood at
+ten a day under the ruling's earlier form of 2026-12-03 (itself
+the close of a discussion whose recommended figure was twelve
+pairs a day); Will's word of the same day, on Kali's read that
+twelve a day is fine for Google, with ten at day and two at
+night, moved the cap to twelve, and the ten stands in this note
+and the ruling's history only.
 
-The ten land on a weighted rhythm, the frequency rising during
-the day and thinning overnight: the day splits into two stretches
-on the standing cycle anchors (about 00:42, 06:42, 12:42, and
-18:42 Central). The overnight stretch carries the 00:42 cycle
-with an allowance of two; the daytime stretch carries the 06:42,
-12:42, and 18:42 cycles with an allowance of eight, spaced evenly
-across them as three, three, two. Each cycle admits its even
-share of its stretch's remaining allowance over the stretch's
-remaining cycles, rounded up, and five admissions stand as the
-outer ceiling on any one cycle, so no cycle floods the day. (An
-earlier flat share, three-three-two-two across the four cycles,
-stands superseded by this weighted rhythm and governs nothing.)
-Admissions fill in pick-rank order: importance first, Proven
-before Unconfirmed at equal standing, a blind spot ahead, one
-Good News slot held, aim_attention ahead at equal standing; the
-Iowa pair stands first in the expansion queue when their pick
-lands. Excess holds to a later cycle, named by id in the cycle
-report, which also states the stretch, the cycle's share, and the
-day's running count of story admissions and article landings, so
-the day's total publish count reads plainly against the ten.
-Catalogue article completions (articles for stories already
-standing) ride the same cycles under the per-cycle governor of
-five, in queue order, and are counted in the report beside the
-day's story admissions. On the road's first day, which began
-mid-day 2026-12-03 after the overnight stretch had passed, the
-day's ten spread evenly over the day's remaining cycles instead,
-a partial day under the new rhythm; from the next full day the
-weighted rhythm runs whole. The front page carries the day's
-ten: the picks whose pick day (the record's `picked_date`) is the
-render day, in pick-rank order; where the day's pick stands short
-of ten, the front page carries what the day holds and its count
-line says so, never backfilling from earlier days.
+The twelve land on a weighted rhythm, the frequency rising
+during the day and thinning overnight: the day splits into two
+stretches on the standing cycle anchors (about 00:42, 06:42,
+12:42, and 18:42 Central). The overnight stretch carries the
+00:42 cycle with an allowance of two; the daytime stretch
+carries the 06:42, 12:42, and 18:42 cycles with an allowance of
+ten, spaced evenly across them as four, three, three. Each cycle
+admits its even share of its stretch's remaining allowance over
+the stretch's remaining cycles, rounded up, and five admissions
+stand as the outer ceiling on any one cycle, so no cycle floods
+the day. (An earlier flat share, three-three-two-two across the
+four cycles, stands superseded by this weighted rhythm and
+governs nothing.) Admissions fill in pick-rank order: importance
+first, Proven before Unconfirmed at equal standing, a blind spot
+ahead, one Good News slot held, aim_attention ahead at equal
+standing; the Iowa pair stands first in the expansion queue when
+their pick lands. Excess holds to a later cycle, named by id in
+the cycle report, which also states the stretch, the cycle's
+share, and the day's running count of story admissions and
+article landings, so the day's total publish count reads plainly
+against the twelve. Catalogue article completions (articles for
+stories already standing) ride the same cycles under the
+per-cycle governor of five, in queue order, and are counted in
+the report beside the day's story admissions. On the road's
+first day, which began mid-day 2026-12-03 after the overnight
+stretch had passed, the day's twelve spread evenly over the
+day's remaining cycles instead, a partial day under the new
+rhythm; from the next full day the weighted rhythm runs whole.
+The front page carries the day's twelve: the picks whose pick
+day (the record's `picked_date`) is the render day, in pick-rank
+order; where the day's pick stands short of twelve, the front
+page carries what the day holds and its count line says so,
+never backfilling from earlier days.
+
+A render-only run (`python3 build/build.py --render-only`)
+renders the standing admitted set exactly as the ledger records
+it, admitting nothing and writing the ledger never; the census
+and fixture run whole in that mode. Design and audit fix passes
+land through this mode, so a pass over the standing set never
+moves the cadence. The cycle report of a render-only run carries
+`render_only: true` and zero admissions.
 
 An out-of-cycle run lands when the News desk calls one for a
 lead story; a failed run or a failed census stops the cycle

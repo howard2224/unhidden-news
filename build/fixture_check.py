@@ -24,6 +24,16 @@ Cases:
      outside the standing set, so neither its hub address nor its
      nav entry renders on the index or on a story page, while a
      standing beat's hub address does render.
+  K. the masthead count cure (audit item 4): a beat page carrying
+     one story reads "1 story" in its masthead and its count line,
+     never "1 stories"; a two-story beat reads "2 stories".
+  L. the Blindspots page (audit items 2, 3, 5, 8, 11): the page
+     renders in the hub form with its one h1, its own counts, and
+     the blind story standing on it; every page's nav links to it;
+     the outlet explainer stands on the index and on no story page;
+     the masthead's anchor line stands in the combined form with
+     the second naming nowhere in the block; the icon link stands
+     in the head.
 """
 import json
 import re
@@ -234,6 +244,60 @@ def main():
           9021 in j_info["articles_held_for_record"], failures)
     check("J held-for-record story page stands regardless",
           9021 in {a["id"] for a in j_standing}, failures)
+
+    # K: the singular-count case. One blind story in the beat: the
+    # hub's masthead and count line read the singular whole.
+    k1 = record(id=9030, slug="9030-fixture-one", site_pick=True,
+                is_blindspot=True)
+    khub = B.render_hub("Science & Tech", [k1], [k1], SETTINGS, NOW)
+    check("K hub masthead reads 1 story, 1 blindspot",
+          '<p class="stats">1 story \u00b7 1 blindspot</p>' in khub, failures)
+    check("K hub count line reads 1 story",
+          '<p class="countline">1 story</p>' in khub, failures)
+    check("K hub carries exactly one h1 naming the beat",
+          khub.count("<h1") == 1 and "<h1>Science &amp; Tech</h1>" in khub,
+          failures)
+    k2 = record(id=9031, slug="9031-fixture-two", site_pick=True)
+    khub2 = B.render_hub("Science & Tech", [k1, k2], [k1, k2],
+                         SETTINGS, NOW)
+    check("K two-story hub reads 2 stories, 1 blindspot",
+          '<p class="stats">2 stories \u00b7 1 blindspot</p>' in khub2
+          and '<p class="countline">2 stories</p>' in khub2, failures)
+
+    # L: the Blindspots page and the masthead items riding with it.
+    l_blind = record(id=9032, slug="9032-fixture-blind", site_pick=True,
+                     is_blindspot=True)
+    l_plain = record(id=9033, slug="9033-fixture-plain", site_pick=True,
+                     beat="Courts & Filings")
+    lset = [l_blind, l_plain]
+    lpage = B.render_blindspots([l_blind], lset, SETTINGS, NOW)
+    check("L blindspots page carries the blind story",
+          "/stories/9032-fixture-blind/" in lpage, failures)
+    check("L blindspots page carries exactly one h1 naming the page",
+          lpage.count("<h1") == 1 and "<h1>Blindspots</h1>" in lpage,
+          failures)
+    check("L blindspots page masthead reads its own counts",
+          '<p class="stats">1 story \u00b7 1 blindspot</p>' in lpage, failures)
+    l_story = B.render_story(l_blind, lset, SETTINGS, NOW)
+    check("L story page nav links to the Blindspots page",
+          'href="/blindspots/"' in l_story, failures)
+    check("L blindspots page links its own nav",
+          'href="/blindspots/"' in lpage, failures)
+    check("L no outlet explainer on the story page",
+          'class="explainer"' not in l_story, failures)
+    l_idx = B.render_index(lset, SETTINGS, NOW)
+    check("L outlet explainer stands on the index",
+          'class="explainer"' in l_idx, failures)
+    l_block = l_story[l_story.find('<header class="masthead">'):
+                      l_story.find("</header>")]
+    check("L masthead anchor line stands combined",
+          "Bolt, our news anchor and a Gate Zero agent." in l_block,
+          failures)
+    check("L second naming nowhere in the masthead block",
+          "Gate Zero Agent" not in l_block, failures)
+    check("L icon link stands in the story page head",
+          '<link rel="icon" type="image/png" href="/favicon.ico">'
+          in l_story, failures)
 
     print(json.dumps({"fixture_failures": failures}))
     return 1 if failures else 0

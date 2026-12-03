@@ -50,16 +50,19 @@ The expansion (2026-12-03): every admitted story also carries an
 article page at /articles/<id>-<slug>/, the fuller telling built from
 the same record (the article standard), woven both ways with its
 story page, its beat hub, and its related set in the same one-pass
-regeneration. Publishing runs on the ruled cadence: ten story
+regeneration. Publishing runs on the ruled cadence: twelve story
 admissions a day (America/Chicago) counted by story on the ledger,
 the article riding with its story as the same publish where the
 record is complete for the article standard and holding, named, where
-it is not; the weighted rhythm spaces the ten across the day (two on
-the overnight cycle, eight across the daytime cycles, each cycle
+it is not; the weighted rhythm spaces the twelve across the day (two
+on the overnight cycle, ten across the daytime cycles, each cycle
 admitting its even share of its stretch's remaining allowance), with
-five admissions as the outer ceiling on any one cycle. The figure of
-twelve pairs a day stands in the history of the ruling as the
-discussion's recommended figure only; it governs nothing here.
+five admissions as the outer ceiling on any one cycle. The cap is a
+ceiling, not a quota. Correction note: the day's cap stood at ten
+(two overnight, eight daytime) under the ruling's earlier form of
+2026-12-03; Will's word of the same day (Kali's read: twelve a day is
+fine for Google, ten at day and two at night) moved the cap to
+twelve, and the ten governs nothing here from that word on.
 
 The signup form is a switchable piece, closed by default under the
 Email desk's gate (one list, one record: the Space's store is the only
@@ -78,6 +81,7 @@ feeds build/input/ and for the state files a fresh build folder must
 carry forward.
 """
 
+import hashlib
 import html
 import json
 import math
@@ -97,6 +101,16 @@ INPUT_DIR = BUILD_DIR / "input"
 SETTINGS_PATH = BUILD_DIR / "settings.json"
 REGISTRY_PATH = SITE_DIR / "slug-registry.json"
 LEDGER_PATH = SITE_DIR / "publish-ledger.json"
+# The favicon (audit item 8, 2026-12-03): the ring mark of record,
+# T1-icon-site-transparent-v1.png, verified by its hash before it
+# ships; the build copies the verified file to /favicon.ico in the
+# site package and the census fails the run where the file of record
+# cannot be verified, so no unverified mark ever ships.
+FAVICON_SOURCE = Path(
+    "~/workspace/goals/ai-agent-agency/hidden_files/creative-artist/"
+    "proof/arm-b/T1-icon-site-transparent-v1.png").expanduser()
+FAVICON_SHA256 = (
+    "9646d79d55fe3ee1deddd22114581696852fb69752683d9e45074a3c1f096c4d")
 FOUNDATION_DATASET = (
     SITE_DIR.parent / "unhidden-news-site-2026-11-30" / "stories.json"
 )
@@ -128,22 +142,26 @@ GOOD_NEWS = "Good News"
 SOURCE_LABEL = {"witness": "Witness", "local": "Local", "outlet": "Outlet"}
 
 # The ruled cadence (Will's ruling, 2026-12-03, in its final steered
-# form). Ten story admissions a day, counted by story on the publish
-# ledger; the day splits into two stretches on the standing six-hour
-# anchors (00:42, 06:42, 12:42, 18:42 Central): the overnight stretch
-# carries the 00:42 cycle with an allowance of two, the daytime
-# stretch carries the other three cycles with an allowance of eight,
-# and each cycle admits its even share of its stretch's remaining
+# form). Twelve story admissions a day, counted by story on the
+# publish ledger; the day splits into two stretches on the standing
+# six-hour anchors (00:42, 06:42, 12:42, 18:42 Central): the overnight
+# stretch carries the 00:42 cycle with an allowance of two, the
+# daytime stretch carries the other three cycles with an allowance of
+# ten, and each cycle admits its even share of its stretch's remaining
 # allowance over the stretch's remaining cycles, rounded up. Five
 # admissions stand as the outer ceiling on any one cycle. On the
 # road's first day, which began mid-day after the overnight stretch
-# had passed, the day's ten spread evenly over the day's remaining
+# had passed, the day's twelve spread evenly over the day's remaining
 # cycles instead, so nothing is stranded for a stretch that passed
-# before the road stood.
-DAY_ALLOWANCE = 10
+# before the road stood. Correction note: the cap stood at ten (two
+# overnight, eight daytime) under the ruling's earlier form of the
+# same day; Will's word (Kali's read: twelve a day is fine for Google,
+# ten at day and two at night) superseded it the same day, and the
+# superseded ten stands in this note and the RUNBOOK's history only.
+DAY_ALLOWANCE = 12
 CYCLE_GOVERNOR = 5
 OVERNIGHT_ALLOWANCE = 2
-DAYTIME_ALLOWANCE = 8
+DAYTIME_ALLOWANCE = 10
 CYCLE_ANCHORS_MIN = (42, 402, 762, 1122)
 OVERNIGHT_END_MIN = 402  # 06:42 Central: the daytime stretch opens
 # The Iowa pair stands first in the expansion queue when their pick
@@ -375,7 +393,7 @@ def run_admissions(picked, ledger, build_now):
     stretch = "overnight" if now_min < OVERNIGHT_END_MIN else "daytime"
     if first_day:
         # The first partial day: the overnight stretch passed before
-        # the road stood, so the day's ten spread evenly over the
+        # the road stood, so the day's twelve spread evenly over the
         # day's remaining cycles, this run among them.
         share = math.ceil(day_remaining / remaining_cycles) if day_remaining > 0 else 0
         share_basis = "first partial day: even share of the day's remaining allowance over the day's remaining cycles"
@@ -410,7 +428,7 @@ def run_admissions(picked, ledger, build_now):
     held_for_record = []
     # Articles riding with this cycle's newly admitted stories: the
     # article is the same publish as its story and counts nothing
-    # against the ten, subject to the held-for-record rule.
+    # against the day's twelve, subject to the held-for-record rule.
     for art in candidates[:share]:
         entry = entries[str(art["id"])]
         if record_complete_for_article(art):
@@ -468,6 +486,57 @@ def run_admissions(picked, ledger, build_now):
         "day_article_landings": sum(
             1 for e in entries.values()
             if e.get("article_published") == today),
+    }
+    return standing, article_ids, info
+
+
+def standing_from_ledger(picked, ledger, build_now):
+    """Render-only mode (the fix-pass road, 2026-12-03): the standing
+    admitted set exactly as the ledger records it, with nothing
+    admitted, nothing completed, and the ledger never written. A
+    design or audit pass renders the site as it stands so its changes
+    land on the standing set alone; the cadence engine and its day
+    counts are not this mode's to move. Returns the same triple as
+    run_admissions, its info carrying the render-only account: zero
+    admissions, the picked-but-unadmitted ids named as held, and the
+    day counts read off the ledger as it stands."""
+    now_ct = build_now.astimezone(CT)
+    today = now_ct.strftime("%Y-%m-%d")
+    entries = ledger.get("stories", {})
+    standing = [
+        a for a in picked
+        if (entries.get(str(a["id"])) or {}).get("story_published")
+        and entries[str(a["id"])]["story_published"] <= today
+    ]
+    article_ids = {
+        a["id"] for a in picked
+        if (entries.get(str(a["id"])) or {}).get("article_published")
+        and entries[str(a["id"])]["article_published"] <= today
+    }
+    standing_ids = {a["id"] for a in standing}
+    info = {
+        "day": today,
+        "stretch": "render-only",
+        "first_day": False,
+        "share": 0,
+        "share_basis": (
+            "render-only: the standing admitted set exactly as the "
+            "ledger records it; nothing admitted in this run"
+        ),
+        "admitted_story_ids": [],
+        "held_story_ids": [
+            a["id"] for a in picked if a["id"] not in standing_ids],
+        "articles_landed_ids": [],
+        "articles_held_for_record": [],
+        "articles_held_for_cadence": [],
+        "day_story_admissions": sum(
+            1 for e in entries.values()
+            if e.get("story_published") == today
+            and e.get("story_basis") == "admitted by cycle"),
+        "day_article_landings": sum(
+            1 for e in entries.values()
+            if e.get("article_published") == today),
+        "render_only": True,
     }
     return standing, article_ids, info
 
@@ -1263,22 +1332,54 @@ def head_html(title, description, canonical, extra="", image_url=""):
 <meta name="twitter:title" content="{esc(title)}">
 <meta name="twitter:description" content="{esc(description)}">
 <link rel="alternate" type="application/rss+xml" title="Unhidden News" href="/feed.xml">
+<link rel="icon" type="image/png" href="/favicon.ico">
 {FONT_LINKS}
 <link rel="stylesheet" href="/assets/style.css">
 {extra}</head>"""
 
 
+def count_noun(n, singular, plural):
+    """A count with its noun in the right number: "1 story",
+    "N stories". The masthead and count lines read through this so
+    the grammar stands exact at one (audit item 4, 2026-12-03)."""
+    return f"{n} {singular if n == 1 else plural}"
+
+
 def masthead_html(current="", total=0, blindspots=0, build_now=None,
-                  standing=None):
+                  standing=None, home=False):
+    """The masthead. Its count line is the page's own (audit item 4):
+    each caller passes the counts of the page's own scope, the front
+    page its standing set's, a beat page its beat's, a story or
+    article page its beat's. The outlet explainer stands on the
+    homepage only (audit item 2): content opens every other page.
+    The anchor line names the anchor once, in the combined form
+    (audit item 11): "Bolt, our news anchor and a Gate Zero agent.",
+    standing for the Writing desk's confirmation."""
     now = build_now or datetime.now(timezone.utc)
     nav_beats = [b for b in NAV_ORDER if standing is None or b in standing]
     items = [("Front Page", "/")] + [(b, beat_href(b)) for b in nav_beats]
-    items.append(("Blindspots", "/#blind-spot"))
+    items.append(("Blindspots", "/blindspots/"))
     nav = "\n".join(
         f'<a href="{href}"{" aria-current=\"page\"" if label == current else ""}>{esc(label)}</a>'
         for label, href in items
     )
-    stats = f"{total} stories \u00b7 {blindspots} blindspots" if total else ""
+    stats = ""
+    if total:
+        stats = (
+            f"{count_noun(total, 'story', 'stories')} \u00b7 "
+            f"{count_noun(blindspots, 'blindspot', 'blindspots')}"
+        )
+    explainer = ""
+    if home:
+        explainer = (
+            f'\n<p class="explainer">One word to clear up first: '
+            f'<span class="ow">{OUTLET_SVG} Outlet</span> '
+            f'<span class="ow">(news outlet)</span> \u2013 a news '
+            f'organization, like Reuters, AP, or the BBC, that '
+            f'published the story. Yes, <em>outlet</em>. The kind that '
+            f'puts out news, not the kind that puts out electricity. '
+            f'The current jokes are free.</p>'
+        )
     return f"""<header class="masthead">
 <div class="inner">
 <div class="toprow">
@@ -1286,9 +1387,8 @@ def masthead_html(current="", total=0, blindspots=0, build_now=None,
 <p class="stats">{esc(stats)}</p>
 </div>
 <p class="wordmark">{BOLT_SVG}<a href="/">UNHIDDEN NEWS</a></p>
-<p class="tagline">{esc(SITE_TAGLINE)}</p>
-<p class="explainer">One word to clear up first: <span class="ow">{OUTLET_SVG} Outlet</span> <span class="ow">(news outlet)</span> \u2013 a news organization, like Reuters, AP, or the BBC, that published the story. Yes, <em>outlet</em>. The kind that puts out news, not the kind that puts out electricity. The current jokes are free.</p>
-<p class="anchorline">Bolt, our news anchor \u00b7 <b>Bolt \u00b7 Gate Zero Agent</b></p>
+<p class="tagline">{esc(SITE_TAGLINE)}</p>{explainer}
+<p class="anchorline">Bolt, our news anchor and a Gate Zero agent.</p>
 </div>
 <div class="masthead-rule" aria-hidden="true"></div>
 </header>
@@ -1580,6 +1680,18 @@ def section_head(kicker, title):
     )
 
 
+def section_head_h1(kicker, title):
+    """The section head in its page-heading form: the same standing
+    shape with the title as the page's one h1, for the beat pages
+    (audit item 5, 2026-12-03: every beat page carries exactly one
+    h1 main heading naming the beat)."""
+    return (
+        f'<div class="sectionhead"><span class="kicker">{esc(kicker)}</span>'
+        f"<h1>{esc(title)}</h1>"
+        f'<div class="rule" aria-hidden="true"></div></div>'
+    )
+
+
 def filter_line_html():
     mark_btns = "".join(
         f'<button data-filter="mark" data-value="{v}" aria-pressed="{"true" if v == "All" else "false"}">{v}</button>'
@@ -1642,7 +1754,7 @@ def render_index(articles, settings, build_now, day_arts=None,
                  day_total=0, article_ids=None):
     """The front page. Its lead and its day section carry the day's
     picks (day_arts: the standing picks whose pick day is the render
-    day, in pick-rank order, capped at the day's ten), each headline
+    day, in pick-rank order, capped at the day's twelve), each headline
     the hyperlink to its article where the article stands and to
     its story page where it does not yet. The sections below the
     day's stories (the rail, the Blind Spot, the Fall, the Good
@@ -1783,7 +1895,7 @@ def render_index(articles, settings, build_now, day_arts=None,
 <html lang="en">
 {head_html(HOME_TITLE, HOME_DESC, BASE_URL + "/", extra)}
 <body>
-{masthead_html("Front Page", total, blindspots, build_now, standing_beats(articles))}
+{masthead_html("Front Page", total, blindspots, build_now, standing_beats(articles), home=True)}
 <main class="wrap">
 {filter_line_html()}
 <div class="tiers-desktop">{tier_explainer_html()}</div>
@@ -1901,7 +2013,7 @@ def render_story(art, articles, settings, build_now, article_ids=None):
 <html lang="en">
 {head_html(title, story_desc(art), story_url(art), extra, img)}
 <body>
-{masthead_html(art.get('beat'), total, blindspots, build_now, standing_beats(articles))}
+{masthead_html(art.get('beat'), sum(1 for a in articles if a.get('beat') == art.get('beat')), sum(1 for a in articles if a.get('beat') == art.get('beat') and a.get('is_blindspot')), build_now, standing_beats(articles))}
 <main class="wrap">
 <div class="storypage">
 <a class="backlink" href="/">&larr; Back to the front page</a>
@@ -1997,7 +2109,7 @@ def render_article(art, articles, article_ids, settings, build_now):
 <html lang="en">
 {head_html(title, story_desc(art), article_url(art), extra, img)}
 <body>
-{masthead_html(art.get('beat'), total, blindspots, build_now, standing_beats(articles))}
+{masthead_html(art.get('beat'), sum(1 for a in articles if a.get('beat') == art.get('beat')), sum(1 for a in articles if a.get('beat') == art.get('beat') and a.get('is_blindspot')), build_now, standing_beats(articles))}
 <main class="wrap">
 <div class="storypage">
 <a class="backlink" href="/stories/{art['slug']}/">&larr; Back to the story page</a>
@@ -2051,8 +2163,9 @@ def hub_articles_html(beat, articles, article_ids):
 def render_hub(beat, articles, all_articles, settings, build_now,
                article_ids=None):
     article_ids = article_ids or set()
-    total = len(all_articles)
-    blindspots = sum(1 for a in all_articles if a.get("is_blindspot"))
+    # The hub's masthead carries the beat's own counts (audit item 4).
+    total = len(articles)
+    blindspots = sum(1 for a in articles if a.get("is_blindspot"))
     last_fetched = max((a.get("fetched_at") or "" for a in all_articles), default="")
     house_idx = {a["id"]: i for i, a in enumerate(all_articles)}
     cards = "\n".join(card_html(a, house_idx[a["id"]]) for a in articles)
@@ -2068,8 +2181,8 @@ def render_hub(beat, articles, all_articles, settings, build_now,
 {masthead_html(beat, total, blindspots, build_now, standing_beats(all_articles))}
 <main class="wrap">
 <div class="hub-head">
-{section_head(beat, beat)}
-<p class="countline">{len(articles)} stories</p>
+{section_head_h1(beat, beat)}
+<p class="countline">{count_noun(len(articles), 'story', 'stories')}</p>
 </div>
 {filter_line_html()}
 <div data-feed-scope>
@@ -2090,8 +2203,10 @@ def render_hub(beat, articles, all_articles, settings, build_now,
 def render_good_news(gn_all, all_articles, settings, build_now,
                      article_ids=None):
     article_ids = article_ids or set()
-    total = len(all_articles)
-    blindspots = sum(1 for a in all_articles if a.get("is_blindspot"))
+    # The Good News front's masthead carries its own beat's counts
+    # (audit item 4), read over the beat's whole standing set.
+    total = len(gn_all)
+    blindspots = sum(1 for a in gn_all if a.get("is_blindspot"))
     last_fetched = max((a.get("fetched_at") or "" for a in all_articles), default="")
     gn = [a for a in gn_all if a.get("published_date") and a.get("country")
           and a.get("country") != "World"]
@@ -2135,7 +2250,7 @@ def render_good_news(gn_all, all_articles, settings, build_now,
 <span class="kicker">Global Good News \u00b7 Unhidden News</span>
 <h1>Good things are happening, too.</h1>
 <p class="gn-intro">A positive, uplifting look at the world: people solving problems, healing, building, protecting nature, and helping each other \u2013 from countries all over the map. The big feeds bury this kind of story because hope does not shout as loud as fear. Here it gets its own front page.</p>
-<p class="gn-counts">{len(gn)} stories \u00b7 {len(countries)} countries \u00b7 {proven} Proven</p>
+<p class="gn-counts">{count_noun(len(gn), 'story', 'stories')} \u00b7 {len(countries)} countries \u00b7 {proven} Proven</p>
 </div>
 {lead_html}
 <div class="grid">
@@ -2146,6 +2261,56 @@ def render_good_news(gn_all, all_articles, settings, build_now,
 </section>
 {footer_html(settings["SIGNUP_OPEN"], last_fetched)}
 </main>
+</body>
+</html>
+"""
+
+
+def render_blindspots(blind_arts, all_articles, settings, build_now,
+                      article_ids=None):
+    """The Blindspots page (audit item 3, 2026-12-03): the picked
+    catalogue's blind-spot stories on a standing page of their own
+    at /blindspots/, in the beat-hub form, so the nav's Blindspots
+    link lands on a page from every page instead of jumping to the
+    front page's blind-spot section. The front page's own section
+    stands as it stands; this page is the road, not a replacement.
+    Its masthead carries the page's own counts (every story on it is
+    a blind spot by the page's own rule), and its one h1 names the
+    page (audit items 4 and 5)."""
+    article_ids = article_ids or set()
+    total = len(blind_arts)
+    last_fetched = max(
+        (a.get("fetched_at") or "" for a in all_articles), default="")
+    house_idx = {a["id"]: i for i, a in enumerate(all_articles)}
+    cards = "\n".join(card_html(a, house_idx[a["id"]]) for a in blind_arts)
+    title = "Blindspots \u00b7 Unhidden News"
+    desc = (
+        "The blind spots: stories reported heavily in one lane or one "
+        "part of the world and barely picked up anywhere else, each "
+        "one linked to its source, with the coverage picture and a "
+        "plain check note."
+    )
+    return f"""<!DOCTYPE html>
+<html lang="en">
+{head_html(title, desc, BASE_URL + "/blindspots/")}
+<body>
+{masthead_html("Blindspots", total, total, build_now, standing_beats(all_articles))}
+<main class="wrap">
+<div class="hub-head">
+{section_head_h1("The Blind Spot", "Blindspots")}
+<p class="countline">{count_noun(len(blind_arts), 'story', 'stories')}</p>
+</div>
+{filter_line_html()}
+<div data-feed-scope>
+<div class="grid xl3">
+{cards}
+</div>
+<p class="empty-note" data-feed-empty hidden>Nothing matches that filter. Clear the filters to see the whole section.</p>
+</div>
+{hub_articles_html("Blindspots", blind_arts, article_ids)}
+{footer_html(settings["SIGNUP_OPEN"], last_fetched)}
+</main>
+<script src="/assets/site.js"></script>
 </body>
 </html>
 """
@@ -2233,6 +2398,11 @@ def render_sitemaps(articles, beats_with_counts, build_now,
         in_beat = [a for a in articles if a.get("beat") == beat]
         if in_beat:
             entries.append((beat_url(beat), mod_value(in_beat[0])))
+    blind = [a for a in articles if a.get("is_blindspot")]
+    if blind:
+        # The Blindspots page stands in the sitemap beside the hubs
+        # it stands among (audit item 3).
+        entries.append((f"{BASE_URL}/blindspots/", mod_value(blind[0])))
     for art in articles:
         entries.append((story_url(art), mod_value(art)))
         if art["id"] in article_ids:
@@ -2313,6 +2483,11 @@ def clean_dir(path):
 
 
 def main():
+    # Render-only mode (--render-only): render the standing admitted
+    # set exactly as the ledger records it, admitting nothing and
+    # writing the ledger never. The fix-pass road for design and
+    # audit passes that must land on the standing set alone.
+    render_only = "--render-only" in sys.argv
     settings = load_settings()
     articles_all, source = load_articles()
     if not articles_all:
@@ -2335,8 +2510,12 @@ def main():
     # written back only after the census passes, so a failed cycle
     # records nothing it did not land.
     ledger = load_ledger()
-    articles, article_ids, cycle = run_admissions(
-        picked_all, ledger, build_now)
+    if render_only:
+        articles, article_ids, cycle = standing_from_ledger(
+            picked_all, ledger, build_now)
+    else:
+        articles, article_ids, cycle = run_admissions(
+            picked_all, ledger, build_now)
     if not articles:
         print("FAIL: no picked story stands admitted; nothing to render")
         return 1
@@ -2353,6 +2532,16 @@ def main():
     assets.mkdir(parents=True, exist_ok=True)
     (assets / "style.css").write_text(CSS, encoding="utf-8")
     (assets / "site.js").write_text(JS, encoding="utf-8")
+    # The favicon: the verified mark of record, copied byte for byte
+    # where its hash verifies; where it does not, no file stands and
+    # the census below fails the run on the missing file.
+    favicon_path = SITE_DIR / "favicon.ico"
+    if favicon_path.exists():
+        favicon_path.unlink()
+    if FAVICON_SOURCE.exists():
+        favicon_bytes = FAVICON_SOURCE.read_bytes()
+        if hashlib.sha256(favicon_bytes).hexdigest() == FAVICON_SHA256:
+            favicon_path.write_bytes(favicon_bytes)
 
     # Pages: clean the generated trees so a re-run never leaves a
     # stale story, hub, or thanks page standing.
@@ -2397,6 +2586,18 @@ def main():
                 render_hub(beat, in_beat, articles, settings, build_now,
                            article_ids),
                 encoding="utf-8")
+    # The Blindspots page (audit item 3): the standing set's
+    # blind-spot stories on their own page, in the front page's fall
+    # order (the catalogue's standing order).
+    blind_arts = [a for a in articles if a.get("is_blindspot")]
+    blind_dir = SITE_DIR / "blindspots"
+    if blind_dir.exists():
+        shutil.rmtree(blind_dir)
+    if blind_arts:
+        blind_dir.mkdir(parents=True)
+        (blind_dir / "index.html").write_text(
+            render_blindspots(blind_arts, articles, settings, build_now,
+                              article_ids), encoding="utf-8")
     if settings["SIGNUP_OPEN"]:
         thanks = SITE_DIR / "thanks"
         thanks.mkdir(parents=True, exist_ok=True)
@@ -2809,6 +3010,92 @@ def main():
     if FOOTER_MARKS_LINE not in index_text:
         failures.append("footer-marks-line-missing-on-index")
 
+    # Audit census (2026-12-03, Kali's audit fix pass), one assertion
+    # per item over the rendered set whole.
+    all_pages = {}
+    for p in sorted(SITE_DIR.rglob("*.html")):
+        all_pages[p.relative_to(SITE_DIR).as_posix()] = p.read_text(
+            encoding="utf-8")
+
+    def _masthead_block(text):
+        i = text.find('<header class="masthead">')
+        j = text.find("</header>", i)
+        return text[i:j] if i >= 0 and j > i else ""
+
+    # Item 2: the explainers stand on the homepage only; content
+    # opens every other page.
+    if 'class="explainer"' not in index_text or 'class="tiers"' not in index_text:
+        failures.append("explainer-missing-on-index")
+    for rel, text in all_pages.items():
+        if rel == "index.html":
+            continue
+        if 'class="explainer"' in text:
+            failures.append(f"explainer-on-page:{rel}")
+        if 'class="tiers"' in text:
+            failures.append(f"tiers-on-page:{rel}")
+    # Item 11: the masthead's anchor line stands in the combined form
+    # on every page, and the second naming stands nowhere in any
+    # masthead block.
+    for rel, text in all_pages.items():
+        block = _masthead_block(text)
+        if "Bolt, our news anchor and a Gate Zero agent." not in block:
+            failures.append(f"masthead-anchorline:{rel}")
+        if "Gate Zero Agent" in block:
+            failures.append(f"masthead-second-naming:{rel}")
+    # Item 3: the Blindspots page stands in the rendered set and
+    # every page's nav links to it.
+    if blind_arts and "blindspots/index.html" not in all_pages:
+        failures.append("blindspots-page-missing")
+    for rel, text in all_pages.items():
+        if 'href="/blindspots/"' not in text:
+            failures.append(f"blindspots-nav-missing:{rel}")
+    # Items 4 and 5: each beat page's masthead count matches its own
+    # rendered story count (grammar checked on the singular case by
+    # the exact-string compare), and each beat page carries exactly
+    # one h1 naming the beat.
+    def _stats_of(text):
+        m = re.search(r'<p class="stats">([^<]*)</p>', text)
+        return m.group(1) if m else None
+
+    def _want_stats(n, b):
+        return (
+            f"{count_noun(n, 'story', 'stories')} \u00b7 "
+            f"{count_noun(b, 'blindspot', 'blindspots')}")
+
+    for beat in BEAT_ORDER:
+        in_beat = [a for a in articles if a.get("beat") == beat]
+        if not in_beat:
+            continue
+        rel = (
+            "good-news/index.html" if beat == GOOD_NEWS
+            else f"beats/{BEAT_SLUGS[beat]}/index.html")
+        text = all_pages.get(rel)
+        if text is None:
+            failures.append(f"hub-missing:{beat}")
+            continue
+        n_bs = sum(1 for a in in_beat if a.get("is_blindspot"))
+        if _stats_of(text) != _want_stats(len(in_beat), n_bs):
+            failures.append(f"masthead-count:{beat}")
+        if text.count("<h1") != 1:
+            failures.append(f"hub-h1-count:{beat}")
+        if beat != GOOD_NEWS and f"<h1>{esc(beat)}</h1>" not in text:
+            failures.append(f"hub-h1-name:{beat}")
+    if blind_arts:
+        btext = all_pages.get("blindspots/index.html", "")
+        if _stats_of(btext) != _want_stats(len(blind_arts), len(blind_arts)):
+            failures.append("masthead-count:Blindspots")
+        if btext.count("<h1") != 1 or "<h1>Blindspots</h1>" not in btext:
+            failures.append("hub-h1:Blindspots")
+    # Item 8: the favicon stands in the package with the mark of
+    # record's hash, and the icon link stands in every head.
+    if not favicon_path.exists():
+        failures.append("favicon-missing")
+    elif hashlib.sha256(favicon_path.read_bytes()).hexdigest() != FAVICON_SHA256:
+        failures.append("favicon-hash")
+    for rel, text in all_pages.items():
+        if '<link rel="icon" type="image/png" href="/favicon.ico">' not in text:
+            failures.append(f"favicon-link-missing:{rel}")
+
     # Signup gate census, scoped to the form's own markup and its
     # confirmation page, where the interim copy ceiling binds.
     all_html = [index_text] + list(page_texts.values())
@@ -2839,13 +3126,15 @@ def main():
         if (SITE_DIR / "thanks").exists():
             failures.append("signup-closed-but-thanks-present")
 
-    if not failures:
+    if not failures and not render_only:
         # The admissions stand recorded in the same run that first
         # renders them, and only in a run whose census passed: a
-        # failed cycle records nothing it did not land.
+        # failed cycle records nothing it did not land. Render-only
+        # mode never writes the ledger at all.
         save_ledger(ledger)
     report = {
         "data_source": source,
+        "render_only": render_only,
         "record_total": len(articles_all),
         "picked": len(articles),
         "picked_in_pull": len(picked_all),

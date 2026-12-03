@@ -362,9 +362,9 @@
         "fetched_at": "2026-12-03T06:16:45.684Z",
         "headline": "American Ventures Austin: SEC Complaint, $45.2M, 254 Investors",
         "id": 173,
-        "image_alt": "A black and gold promotional graphic for Crowdfunded Wealth bearing the tagline \"The house you own, one tenth at a time\" and the website crowdfundedwealth.com.",
+        "image_alt": null,
         "image_credit": null,
-        "image_url": "https://www.crowdfundedwealth.com/og-image.png",
+        "image_url": null,
         "importance": 8,
         "is_blindspot": true,
         "mark": "Proven",
@@ -929,9 +929,9 @@
         "fetched_at": "2026-11-28T18:17:07.516Z",
         "headline": "Veterans Guardian Lawsuit: Veterans Owed Triple Fees",
         "id": 119,
-        "image_alt": "A title graphic reading 'Veteran Services' with the subtitle 'Free, verified help for veterans and their families'.",
+        "image_alt": null,
         "image_credit": null,
-        "image_url": "https://www.veteranservices.com/wp-content/uploads/2026/11/veteran-services-og.png",
+        "image_url": null,
         "importance": 9,
         "is_blindspot": true,
         "mark": "Proven",
@@ -2054,7 +2054,7 @@
         "verification_note": "Could not be checked to the current standard: this story carries a Proven mark from the earlier feed, where its report named a primary source, but the receipt itself has not been re-checked here. Treat that mark as startups.ftmq.com's claim, not our check — open the source link and check the receipt yourself."
       }
     ],
-    "last_fetched_at": "2026-12-03T14:16:49.345Z",
+    "last_fetched_at": "2026-12-03T15:17:52.253Z",
     "total": 76
   },
   "ok": true

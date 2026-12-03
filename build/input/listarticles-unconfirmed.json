@@ -767,9 +767,9 @@
         "fetched_at": "2026-12-01T04:17:27.501Z",
         "headline": "Page10News #2: Monday's Buried Headlines",
         "id": 148,
-        "image_alt": "A Page10News subscription screen showing its logo, the tagline \"What's important, not just what's loud,\" and an orange Subscribe button.",
+        "image_alt": null,
         "image_credit": null,
-        "image_url": "https://substackcdn.com/image/fetch/$s_!KvQe!,f_auto,q_auto:best,fl_progressive:steep/https%3A%2F%2Fpage10news.substack.com%2Ftwitter%2Fsubscribe-card.jpg%3Fv%3D1697784448%26version%3D9",
+        "image_url": null,
         "importance": 9,
         "is_blindspot": true,
         "mark": "Unconfirmed",
@@ -848,9 +848,9 @@
         "fetched_at": "2026-11-30T02:18:09.929Z",
         "headline": "Page10News #1: The Week's Buried Headlines",
         "id": 141,
-        "image_alt": "A Page10News graphic showing the publication's logo and name, the tagline 'What's important, not just what's loud,' and an orange Subscribe button.",
+        "image_alt": null,
         "image_credit": null,
-        "image_url": "https://substackcdn.com/image/fetch/$s_!KvQe!,f_auto,q_auto:best,fl_progressive:steep/https%3A%2F%2Fpage10news.substack.com%2Ftwitter%2Fsubscribe-card.jpg%3Fv%3D1697784448%26version%3D9",
+        "image_url": null,
         "importance": 8,
         "is_blindspot": true,
         "mark": "Unconfirmed",
@@ -2054,7 +2054,7 @@
         "verification_note": "Could not be checked to a receipt: so far this rests on one source's word (medium.com), with no primary document or second independent source reached. Treat it as unproven until a receipt confirms it."
       }
     ],
-    "last_fetched_at": "2026-12-03T14:16:49.345Z",
+    "last_fetched_at": "2026-12-03T15:17:52.253Z",
     "total": 76
   },
   "ok": true

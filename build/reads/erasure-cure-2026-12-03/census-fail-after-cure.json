@@ -1,0 +1,34 @@
+{
+  "front": {
+    "url": "http://127.0.0.1:8937/",
+    "figures": 23,
+    "figures_hidden": 0,
+    "figures_zero_height": 0,
+    "figcaptions": 23,
+    "caption_sample": [
+      "Image: Unhidden News",
+      "Image: ppc.land",
+      "Image: Unhidden News"
+    ],
+    "imgs": 23,
+    "imgs_with_alt": 23,
+    "onerror_attrs": 0,
+    "page_height": 17756
+  },
+  "story47": {
+    "url": "http://127.0.0.1:8937/stories/47-trump-homelessness-ruling-starts-41-day-clock-on-4-billion/",
+    "figures": 5,
+    "figures_hidden": 0,
+    "figures_zero_height": 0,
+    "figcaptions": 5,
+    "caption_sample": [
+      "Image: trenbuzz.com",
+      "Image: immigration-analytics.com",
+      "Image: ppc.land"
+    ],
+    "imgs": 5,
+    "imgs_with_alt": 5,
+    "onerror_attrs": 0,
+    "page_height": 4329
+  }
+}

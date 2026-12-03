@@ -26,6 +26,12 @@ Cases:
      values); the card generators draw real PNG files at the
      standing size; the front page carries its standing card as
      its link thumbnail.
+  N. the Road A credit cure (2026-12-03): where a story's record
+     already carries its image but its credit is truncated, an
+     overlay entry carrying the same image address and the whole
+     credit cures the credit line while the road, the image, and
+     the alt stand unchanged; an entry naming a different image
+     never moves the record's credit.
   E. the picked-set filter: a record with site_pick standing true is
      kept; records with the mark false or absent are dropped by
      picked_only, and the dropped records render nowhere on the
@@ -44,6 +50,13 @@ Cases:
      the masthead's anchor line stands in the combined form with
      the second naming nowhere in the block; the icon link stands
      in the head.
+  O. the erasure cure (2026-12-03): no rendered surface carries
+     the figure-hiding onerror handler. A story page, an article
+     page, and the index all render their figures with no handler
+     standing, and the figure markup itself (both variants) is
+     handler-free, so a load that fails in a reader's browser
+     leaves the figure, its alt text, and its credit line
+     standing instead of erasing them.
 """
 import json
 import re
@@ -364,6 +377,53 @@ def main():
               failures)
     finally:
         B._OVERLAY = saved_overlay
+
+    # N: the Road A credit cure for a record-carried image.
+    n_rec = record(id=9041, slug="9041-fixture-credit-cure",
+                   site_pick=True, image_url=img,
+                   image_credit="Department for Science, "
+                   "Innovation and Technology /",
+                   image_alt="A plain description of the fixture picture")
+    saved_overlay = B._OVERLAY
+    B._OVERLAY = {"9041": {
+        "image_url": img,
+        "image_credit": "Department for Science, Innovation and "
+        "Technology / Wikimedia Commons, CC BY 2.0",
+        "image_alt": "A plain description of the fixture picture",
+    }}
+    try:
+        check("N record road stands under a credit cure",
+              B.image_kind(n_rec) == "record", failures)
+        check("N credit cure carries the whole credit",
+              B.effective_credit(n_rec) == "Department for Science, "
+              "Innovation and Technology / Wikimedia Commons, CC BY 2.0",
+              failures)
+        check("N cured image address stands unchanged",
+              B.effective_image_url(n_rec) == img, failures)
+        check("N cured alt stands unchanged",
+              B.effective_alt(n_rec)
+              == "A plain description of the fixture picture", failures)
+        npage = B.render_story(n_rec, [n_rec], SETTINGS, NOW)
+        check("N cured credit line stands on the story page",
+              "<figcaption>Image: Department for Science, Innovation "
+              "and Technology / Wikimedia Commons, CC BY 2.0</figcaption>"
+              in npage, failures)
+        check("N dangling slash stands nowhere on the page",
+              "Innovation and Technology /</figcaption>" not in npage,
+              failures)
+    finally:
+        B._OVERLAY = saved_overlay
+    B._OVERLAY = {"9041": {
+        "image_url": "https://example.invalid/other-photo.jpg",
+        "image_credit": "Some Other Wire",
+        "image_alt": "A plain description of the fixture picture",
+    }}
+    try:
+        check("N entry naming another image never moves the credit",
+              B.effective_credit(n_rec) == "Department for Science, "
+              "Innovation and Technology /", failures)
+    finally:
+        B._OVERLAY = saved_overlay
     import tempfile
     from PIL import Image as PILImage
     with tempfile.TemporaryDirectory() as td:
@@ -387,6 +447,28 @@ def main():
           in m_idx
           and f'<meta name="twitter:image" content="{B.FRONT_CARD_URL}">'
           in m_idx, failures)
+
+    # Case O: the erasure cure. No rendered surface carries the
+    # figure-hiding onerror handler, in either figure variant or
+    # on any page form the builder emits.
+    o_story = B.render_story(a, [a], SETTINGS, NOW)
+    check("O story page carries no onerror handler",
+          "onerror" not in o_story
+          and '<figure class="story-img lead">' in o_story, failures)
+    o_article = B.render_article(g, [g], {9010}, SETTINGS, NOW)
+    check("O article page carries no onerror handler",
+          "onerror" not in o_article
+          and '<figure class="story-img lead">' in o_article, failures)
+    check("O index carries no onerror handler",
+          "onerror" not in m_idx and "<figure" in m_idx, failures)
+    check("O lead figure markup is handler-free",
+          "onerror" not in B.story_image_html(a, "lead")
+          and 'loading="lazy">' in B.story_image_html(a, "lead"),
+          failures)
+    check("O feed figure markup is handler-free",
+          "onerror" not in B.story_image_html(a, "feed")
+          and "<figcaption>Image: " in B.story_image_html(a, "feed"),
+          failures)
 
     print(json.dumps({"fixture_failures": failures}))
     return 1 if failures else 0

@@ -842,7 +842,11 @@ def load_overlay():
     """Road A recoveries (build/source-images.json): real images
     recovered from a story's own source where the record itself
     carries none, each entry carrying its image_url and the credit
-    that names the image's origin. Pipeline state, read fresh on
+    that names the image's origin. An entry can also carry a credit
+    cure for a story whose record already carries its image: where
+    the entry's image_url matches the record's image_url exactly,
+    the entry's credit stands as the credit of record for that
+    image (see effective_credit). Pipeline state, read fresh on
     first use in a run and never written by the build."""
     global _OVERLAY
     if _OVERLAY is None:
@@ -910,9 +914,22 @@ def effective_credit(art):
     """The credit name standing under the story's image: the
     record's derivation on the record road, the entry's credit on
     the Road A road, and the site's own name on the card road, so
-    the branded card never reads as a sourced photograph."""
+    the branded card never reads as a sourced photograph. One
+    exception on the record road: where an overlay entry stands
+    whose image_url matches the record's image_url exactly, the
+    entry's credit cures the record's credit for that same image,
+    so a truncated record credit is repaired without editing the
+    record. An entry naming a different image never moves a
+    record credit."""
     kind = image_kind(art)
     if kind == "record":
+        entry = overlay_entry(art)
+        if entry is not None:
+            entry_url = str(entry.get("image_url") or "").strip()
+            entry_credit = str(entry.get("image_credit") or "").strip()
+            if entry_url and entry_url == str(art.get("image_url") or "") \
+                    and entry_credit:
+                return entry_credit
         return image_credit(art)
     if kind == "overlay":
         entry = overlay_entry(art)
@@ -1748,7 +1765,11 @@ def story_image_html(art, variant="feed"):
     width in a 16:9 slot above the headline (the Space's
     StoryImage); the feed variant shares one 3:2 slot on every
     card. The credit line stands directly under the image:
-    "Image: " plus the credit the road carries."""
+    "Image: " plus the credit the road carries. No figure-hiding
+    handler stands on the img (the erasure cure, 2026-12-03): a
+    load that fails in a reader's browser leaves the figure, its
+    alt text, and its credit line standing, so the failure reads
+    as a failure instead of silently erasing the image."""
     if not renders_image(art):
         return ""
     cls = "story-img lead" if variant == "lead" else "story-img"
@@ -1756,7 +1777,7 @@ def story_image_html(art, variant="feed"):
         f'<figure class="{cls}"><div class="slot">'
         f'<img src="{esc(effective_image_url(art))}" '
         f'alt="{esc(effective_alt(art))}" '
-        f'loading="lazy" onerror="this.closest(\'figure\').style.display=\'none\'">'
+        f'loading="lazy">'
         f"</div>"
         f"<figcaption>Image: {esc(effective_credit(art))}</figcaption></figure>"
     )
@@ -3102,8 +3123,13 @@ def main():
     link_integrity_checked = 0
     for page_path in sorted(SITE_DIR.rglob("*.html")):
         page_rel = page_path.relative_to(SITE_DIR).as_posix()
-        for raw in re.findall(
-                r'href="([^"]+)"', page_path.read_text(encoding="utf-8")):
+        page_text = page_path.read_text(encoding="utf-8")
+        # The erasure cure (2026-12-03): no rendered page carries
+        # the figure-hiding onerror handler on any img; a failed
+        # load must leave the figure standing, never erase it.
+        if "onerror" in page_text:
+            failures.append(f"image-handler-present:{page_rel}")
+        for raw in re.findall(r'href="([^"]+)"', page_text):
             target = _linked_file(raw)
             if target is None:
                 continue

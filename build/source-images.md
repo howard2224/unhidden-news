@@ -44,6 +44,18 @@ carries a credit that names its origin.
   in El Salvador, flags of both countries at the podiums. Credit:
   www.aihustlehq.com.
 
+## Credit cure, 2026-12-03 (relay's cure order, Log 1 entry 9)
+
+- 163 (www.yeandel.co.uk): the record carries the story's own
+  image and its credit ends in a dangling slash ("Department for
+  Science, Innovation and Technology /"), which stood twice in
+  the live front page HTML. The source page's own caption carries
+  the whole form: "Photo: Department for Science, Innovation
+  and Technology / Wikimedia Commons, CC BY 2.0." The overlay
+  carries the record's own image address with that whole credit
+  (the license included, as with 83's credit); the image itself
+  is unchanged, and the record was never written.
+
 ## Not recovered (9), carried by the branded card, with reasons
 
 - 44: the source page's only image is a watermarked Alamy stock

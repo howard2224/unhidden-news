@@ -141,6 +141,16 @@ thumbnail is the standing branded card at assets/cards/front.png.
 The census asserts the whole shape on every run, and the cycle
 report's images_by_road counts the split.
 
+The erasure cure (2026-12-03): no figure-hiding handler stands
+on any image the build emits. An earlier form hid the whole
+figure (picture, alt text, and credit line) the moment an image
+load failed in a reader's browser, so a failed load silently
+rewrote a page into an imageless one. That handler stands
+removed in the builder, and the census asserts its absence on
+every rendered page: a load that fails now leaves the figure,
+its alt text, and its credit line standing, and the failure
+reads as a failure.
+
 Dates, one rule from the one record: a story's publish value is its
 `published_date` where the record carries one, else its
 `created_at`; its modified value is its `fetched_at` only where the

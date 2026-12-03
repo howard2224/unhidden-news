@@ -1,14 +1,16 @@
-/* Unhidden News feed behaviour: read the feed by mark, by beat, and by
-   lane, in house order or newest first. State rides in the URL hash so a
-   filtered view can be linked and read back: #mark=Proven&beat=good-news
-   &lane=Western&sort=newest. With no script, every card stands visible. */
+/* Unhidden News feed behaviour: the Space's filter line (Mark, Source,
+   Sort) over the front page's fall sections and the beat hubs. State
+   rides in the URL hash so a filtered view can be linked and read
+   back: #mark=Proven&source=outlet&sort=newest. With no script, every
+   card stands visible in the build's standing order. */
 (function () {
-  var grid = document.querySelector('[data-feed-grid]');
-  if (!grid) return;
-  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
-  var count = document.querySelector('[data-feed-count]');
+  var scope = document.querySelector('[data-feed-scope]');
+  if (!scope) return;
+  var cards = Array.prototype.slice.call(scope.querySelectorAll('.card'));
   var empty = document.querySelector('[data-feed-empty]');
-  var state = { mark: 'all', beat: 'all', lane: 'all', sort: 'house' };
+  var clearBtn = document.querySelector('[data-clear-filters]');
+  var select = document.querySelector('[data-sort-select]');
+  var state = { mark: 'All', source: 'All', sort: 'importance' };
 
   function readHash() {
     var h = window.location.hash.replace(/^#/, '');
@@ -21,11 +23,9 @@
   }
   function writeHash() {
     var parts = [];
-    Object.keys(state).forEach(function (k) {
-      if (state[k] !== 'all' && !(k === 'sort' && state[k] === 'house')) {
-        parts.push(k + '=' + encodeURIComponent(state[k]));
-      }
-    });
+    if (state.mark !== 'All') parts.push('mark=' + encodeURIComponent(state.mark));
+    if (state.source !== 'All') parts.push('source=' + encodeURIComponent(state.source));
+    if (state.sort !== 'importance') parts.push('sort=' + encodeURIComponent(state.sort));
     var url = parts.length ? '#' + parts.join('&') : window.location.pathname;
     window.history.replaceState(null, '', url);
   }
@@ -34,31 +34,42 @@
       b.setAttribute('aria-pressed', b.getAttribute('data-value') === value ? 'true' : 'false');
     });
   }
+  function sortKey(c) {
+    return {
+      imp: Number(c.getAttribute('data-importance') || 0),
+      house: Number(c.getAttribute('data-house') || 0),
+      created: c.getAttribute('data-created') || '',
+      blind: c.getAttribute('data-blindspot') === '1' ? 1 : 0
+    };
+  }
   function apply() {
-    var shown = 0;
-    var ordered = cards.slice();
-    if (state.sort === 'newest') {
-      ordered.sort(function (a, b) {
-        return (b.getAttribute('data-created') || '').localeCompare(a.getAttribute('data-created') || '');
-      });
-    } else {
-      ordered.sort(function (a, b) {
-        return Number(a.getAttribute('data-house')) - Number(b.getAttribute('data-house'));
-      });
-    }
-    ordered.forEach(function (c) { grid.appendChild(c); });
+    var gridList = [];
     cards.forEach(function (c) {
-      var ok = (state.mark === 'all' || c.getAttribute('data-mark') === state.mark) &&
-               (state.beat === 'all' || c.getAttribute('data-beat') === state.beat) &&
-               (state.lane === 'all' || c.getAttribute('data-region') === state.lane);
+      if (gridList.indexOf(c.parentNode) === -1) gridList.push(c.parentNode);
+    });
+    gridList.forEach(function (grid) {
+      var mine = cards.filter(function (c) { return c.parentNode === grid; });
+      mine.sort(function (a, b) {
+        var ka = sortKey(a), kb = sortKey(b);
+        if (state.sort === 'newest') return kb.created.localeCompare(ka.created) || kb.house - ka.house;
+        if (state.sort === 'house') return ka.house - kb.house;
+        if (state.sort === 'blindspot') return (kb.blind - ka.blind) || (kb.imp - ka.imp) || (ka.house - kb.house);
+        return (kb.imp - ka.imp) || (ka.house - kb.house);
+      });
+      mine.forEach(function (c) { grid.appendChild(c); });
+    });
+    var shown = 0;
+    cards.forEach(function (c) {
+      var ok = (state.mark === 'All' || c.getAttribute('data-mark') === state.mark) &&
+               (state.source === 'All' || c.getAttribute('data-source') === state.source);
       c.hidden = !ok;
       if (ok) shown += 1;
     });
-    if (count) {
-      count.textContent = 'Showing ' + shown + ' of ' + cards.length + ' stories in the feed.';
-    }
     if (empty) empty.hidden = shown !== 0;
-    ['mark', 'beat', 'lane', 'sort'].forEach(function (g) { press(g, state[g]); });
+    if (clearBtn) clearBtn.hidden = !(state.mark !== 'All' || state.source !== 'All' || state.sort !== 'importance');
+    press('mark', state.mark);
+    press('source', state.source);
+    if (select) select.value = state.sort;
     writeHash();
   }
   document.querySelectorAll('[data-filter]').forEach(function (b) {
@@ -67,6 +78,18 @@
       apply();
     });
   });
+  if (select) {
+    select.addEventListener('change', function () {
+      state.sort = select.value;
+      apply();
+    });
+  }
+  if (clearBtn) {
+    clearBtn.addEventListener('click', function () {
+      state = { mark: 'All', source: 'All', sort: 'importance' };
+      apply();
+    });
+  }
   readHash();
   apply();
 })();

@@ -291,9 +291,19 @@ figure.story-img figcaption{margin-top:6px;font-size:12px;color:var(--dim)}
 .story-article h1{font-size:30px;line-height:34px;font-weight:900;
   color:var(--text);margin:10px 0 0;max-width:896px}
 @media (min-width:640px){.story-article h1{font-size:40px;line-height:44px}}
-.story-article .sum{margin:12px 0 0;max-width:768px;font-size:17px;
+.story-article .sum{margin:12px 0 0;font-size:17px;
   line-height:27px;color:var(--body)}
-.measure66{max-width:66ch}
+/* Comfort item C2, the measure cure (2026-12-03): the directed
+   66-character measure, stood on the story text blocks by class:
+   the story page's summary, coverage text, and receipt check, and
+   the lead summary. A block carrying this class takes its width
+   from here, so no wider max-width stands on those blocks in
+   their own rules. The value is calibrated, not nominal: the ch
+   unit measures the figure 0, which in Inter runs wider than an
+   average character, so 66 average characters stand at 52ch in
+   this sheet, verified on the rendered read (the story summary's
+   full lines count inside the directed 60 to 70 range). */
+.measure66{max-width:52ch}
 .addr{margin:16px 0 0;font-size:13px;color:var(--dim)}
 .addr a{font-weight:500;color:var(--body);word-break:break-all;
   text-decoration:underline;text-decoration-color:var(--accent);

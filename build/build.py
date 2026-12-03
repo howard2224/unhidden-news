@@ -1354,7 +1354,11 @@ def masthead_html(current="", total=0, blindspots=0, build_now=None,
     homepage only (audit item 2): content opens every other page.
     The anchor line names the anchor once, in the combined form
     (audit item 11): "Bolt, our news anchor and a Gate Zero agent.",
-    standing for the Writing desk's confirmation."""
+    standing for the Writing desk's confirmation. On the homepage
+    the wordmark line itself is the page's h1, in its standing form
+    and styling (Supervisor re-audit, 2026-12-03); every other page
+    keeps the wordmark as a plain paragraph, so no other page's
+    heading structure moves."""
     now = build_now or datetime.now(timezone.utc)
     nav_beats = [b for b in NAV_ORDER if standing is None or b in standing]
     items = [("Front Page", "/")] + [(b, beat_href(b)) for b in nav_beats]
@@ -1380,13 +1384,14 @@ def masthead_html(current="", total=0, blindspots=0, build_now=None,
             f'puts out news, not the kind that puts out electricity. '
             f'The current jokes are free.</p>'
         )
+    wordmark_tag = "h1" if home else "p"
     return f"""<header class="masthead">
 <div class="inner">
 <div class="toprow">
 <p class="date"><span class="short">{esc(ct_label_short(now))}</span><span class="long">{esc(ct_label(now))}</span></p>
 <p class="stats">{esc(stats)}</p>
 </div>
-<p class="wordmark">{BOLT_SVG}<a href="/">UNHIDDEN NEWS</a></p>
+<{wordmark_tag} class="wordmark">{BOLT_SVG}<a href="/">UNHIDDEN NEWS</a></{wordmark_tag}>
 <p class="tagline">{esc(SITE_TAGLINE)}</p>{explainer}
 <p class="anchorline">Bolt, our news anchor and a Gate Zero agent.</p>
 </div>
@@ -3085,6 +3090,14 @@ def main():
             failures.append("masthead-count:Blindspots")
         if btext.count("<h1") != 1 or "<h1>Blindspots</h1>" not in btext:
             failures.append("hub-h1:Blindspots")
+    # Homepage h1 (Supervisor re-audit, 2026-12-03): the homepage
+    # carries exactly one h1, the masthead's wordmark in its
+    # standing form.
+    if index_text.count("<h1") != 1:
+        failures.append("home-h1-count")
+    _wm = re.search(r'<h1 class="wordmark">(.*?)</h1>', index_text, re.S)
+    if not _wm or "UNHIDDEN NEWS" not in _wm.group(1):
+        failures.append("home-h1-wordmark")
     # Item 8: the favicon stands in the package with the mark of
     # record's hash, and the icon link stands in every head.
     if not favicon_path.exists():

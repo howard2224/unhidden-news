@@ -2,6 +2,33 @@
  "data": {
   "articles": [
    {
+    "aim_attention": false,
+    "beat": "Science & Tech",
+    "commentary": "Someone actually opening the source files is the least the new math story deserved, and the most it apparently was going to get. The receipts are sitting on a lone Substack while the viral version does the travelling, which tells you the black box is not just the model.",
+    "country": "World",
+    "covered_by": "mariasmith732266.substack.com",
+    "created_at": "2026-12-03T18:17:04.967Z",
+    "fetched_at": "2026-12-03T18:17:04.967Z",
+    "headline": "Billion-Dollar Theft: OpenAI's \"New Math\", My July 2026 Receipts, and the Black Box They Won't Open",
+    "id": 181,
+    "image_alt": "Image accompanying the story: Billion-Dollar Theft: OpenAI's \"New Math\", My July 2026 Receipts, and the Black Box They Won't Open",
+    "image_credit": null,
+    "image_url": "https://substackcdn.com/image/fetch/$s_!6d_x!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F62af2fdf-1847-407d-b84f-0861e0b5bf7a_1376x768.jpeg",
+    "importance": 6,
+    "is_blindspot": true,
+    "mark": "Proven",
+    "missed_groups": "Western outlets, Asian outlets, Local newsrooms",
+    "picked_date": null,
+    "published_date": null,
+    "region_group": "Independent / Alt",
+    "site_pick": false,
+    "source_name": "mariasmith732266.substack.com",
+    "source_type": "witness",
+    "source_url": "https://mariasmith732266.substack.com/p/billion-dollar-theft-openais-new",
+    "summary": "The author describes watching a viral AI Revolution video claiming OpenAI had invented a new kind of mathematics, then testing that claim herself. She says she compared OpenAI source files from GitHub, a University of Otago slide deck by David Bryant, and nine related manuscripts dated November 24.",
+    "verification_note": "Checked against the OpenAI GitHub source files and David Bryant slide deck named in the snippet."
+   },
+   {
     "beat": "Science & Tech",
     "commentary": "Start with what the story itself shows — Taylor & Francis retracted a biomechanics paper on November 19 after hidden prompts meant to steer AI systems toward favorable peer reviews were found in its text. It reached this page through a firsthand, witness source in the Western group, while Asian outlets, Russian state outlets, Middle Eastern & Turkish outlets, African outlets, Latin American outlets, Global South outlets, Local newsrooms, Outlet write-ups had not picked it up in our feed. Funny how that works on the Science & Tech beat: a story can be real, documented, and still invisible to most readers because it lives in one lane. It carries a Proven mark from the earlier feed — the receipt is at the source link, which is more than most headlines offer. (This take was written from the story's coverage picture; stories added on refresh carry a take written from the full check.)",
     "country": "",
@@ -601,8 +628,8 @@
     "site_pick": false
    }
   ],
-  "last_fetched_at": "2026-12-03T14:16:49.345Z",
-  "total": 23
+  "last_fetched_at": "2026-12-03T18:17:04.967Z",
+  "total": 24
  },
  "ok": true
 }

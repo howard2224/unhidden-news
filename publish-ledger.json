@@ -13,8 +13,8 @@
     "121": {
       "article_basis": null,
       "article_published": null,
-      "pick_day": "2026-12-03",
-      "pick_day_basis": "record picked_date",
+      "pick_day": "2026-12-04",
+      "pick_day_basis": "record picked_date, moved off the 2026-12-03 front page by the owner's swap for story 182",
       "story_basis": null,
       "story_published": null,
       "story_stretch": null
@@ -146,6 +146,15 @@
       "story_stretch": "daytime"
     },
     "179": {
+      "article_basis": "admitted by cycle, riding with its story",
+      "article_published": "2026-12-03",
+      "pick_day": "2026-12-03",
+      "pick_day_basis": "record picked_date",
+      "story_basis": "admitted by cycle",
+      "story_published": "2026-12-03",
+      "story_stretch": "daytime"
+    },
+    "182": {
       "article_basis": "admitted by cycle, riding with its story",
       "article_published": "2026-12-03",
       "pick_day": "2026-12-03",

@@ -848,7 +848,7 @@ h1,h2,h3,h4,.serif{font-family:"Playfair Display",Georgia,"Times New Roman",seri
 .masthead .explainer{display:none}
 @media (min-width:640px){
   .masthead .explainer{display:block;max-width:576px;margin:10px auto 0;
-    text-align:center;font-size:13px;line-height:1.6;color:rgba(255,255,255,.7)}
+    text-align:center;font-size:14px;line-height:1.6;color:rgba(255,255,255,.7)}
 }
 .masthead .explainer .ow{font-weight:600;color:#fff;white-space:nowrap}
 .masthead .anchorline{margin:4px 0 0;text-align:center;font-size:11px;
@@ -958,7 +958,7 @@ figure.story-img figcaption{margin-top:6px;font-size:12px;color:var(--dim)}
 /* Tier explainer */
 .tiers{border-bottom:1px solid var(--border);padding:20px 0}
 @media (min-width:640px){.tiers{padding:24px 0}}
-.tiers .t-body{margin:6px 0 0;max-width:768px;font-size:13px;line-height:1.45;
+.tiers .t-body{margin:6px 0 0;font-size:13px;line-height:1.45;
   color:var(--body)}
 @media (min-width:640px){.tiers .t-body{margin-top:8px;font-size:14px;line-height:1.65}}
 .tiers .t-note{margin:8px 0 0;max-width:768px;font-size:13px;line-height:1.65;
@@ -1735,16 +1735,15 @@ def tier_explainer_html():
         "whether the story was checked against a receipt, and each story "
         "explains that on its own line."
     )
-    note = (
-        f"{BOLT_SVG_SMALL}<span><b>Bolt:</b> Outlet as in a news outlet, a "
-        "news organization putting out the story. Yes, <em>outlet</em> "
-        f"{OUTLET_SVG} \u2013 the current jokes are free.</span>"
-    )
+    # The Bolt aside that stood under this block is out whole
+    # (Creative Artist placement read, 2026-12-03, item S1): the
+    # aside repeated the masthead's own telling of the Outlet
+    # definition nearly word for word, and one telling stands. No
+    # wording is rewritten; a duplicate telling is removed.
     return (
         '<section class="tiers" aria-label="How to read the coverage tiers">'
         '<span class="kicker">The three tiers \u2013 how to read the coverage bar</span>'
-        f'<p class="t-body">{body}</p>'
-        f'<p class="t-note">{note}</p></section>'
+        f'<p class="t-body">{body}</p></section>'
     )
 
 

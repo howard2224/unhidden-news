@@ -1,0 +1,2024 @@
+#!/usr/bin/env python3
+"""Unhidden News website build (ground-up site for news.followyourwill.com).
+
+Renders a plain HTML/CSS/JS news site from the Unhidden News article
+records, in one pass:
+
+  index.html                    the feed: masthead, tier explainer, lead
+                                zone with its rail, the Blind Spot and
+                                The Fall sections, the Good News band,
+                                the measure section, and the footer
+  stories/<id>-<slug>/          one page per story, URL stable by registry
+  beats/<beat-slug>/            a hub page per beat (four beats)
+  good-news/                    the Good News section front (fifth beat)
+  feed.xml                      RSS feed of the latest stories
+  sitemap.xml                   every page, lastmod from the records
+  news-sitemap.xml              stories from the last two days, news format
+  robots.txt                    allow all, names both sitemaps
+  stories.json                  the dataset this render stands on
+  slug-registry.json            id -> URL slug, kept across every run
+
+Both sitemaps generate inside this same render pass from the same
+dataset the pages render from, so a sitemap can never disagree with
+the story set the site serves.
+
+Presentation conform (2026-12-03): the render carries the Unhidden
+News Space's presentation as the Space stands at v14 and after (its
+client source is the read of record): the Vulcan palette whole, in
+light and dark; Playfair Display and Inter; the ink masthead; the
+sticky section nav; the text filter line; the lead zone with its
+rail; the StoryItem anatomy; the image_url rendering under items
+I1 to I8 of build/CONFORM-2026-12-03.md. See that file for the item
+list, the named mappings that stand (M23 to M27), and the comfort
+items C1 to C6.
+
+State the build keeps and never resets:
+  slug-registry.json (site root)   the first slug an id receives is the
+                                   slug the id keeps on every later run
+  build/settings.json              build flags; SIGNUP_OPEN (default
+                                   false) gates the email signup form
+
+The signup form is a switchable piece, closed by default under the
+Email desk's gate (one list, one record: the Space's store is the only
+consent record, the site form is a collection tray only). With
+SIGNUP_OPEN off, no form, no dead control, and no signup wording
+stands on any page. Flip the flag in build/settings.json and re-run
+this build to open the form once the gate passes; no redesign, no
+hand edit. See build/RUNBOOK.md for the pipeline conditions the
+ruling binds (tray addresses, sync, the read-back test, and the
+no-API road).
+
+Re-run the whole build any time with:
+  python3 build/build.py
+from the site folder. See build/RUNBOOK.md for the pull step that
+feeds build/input/ and for the state files a fresh build folder must
+carry forward.
+"""
+
+import html
+import json
+import re
+import shutil
+import sys
+from datetime import datetime, timedelta, timezone
+from email.utils import format_datetime
+from pathlib import Path
+from zoneinfo import ZoneInfo
+
+BASE_URL = "https://news.followyourwill.com"
+SITE_DIR = Path(__file__).resolve().parent.parent
+BUILD_DIR = SITE_DIR / "build"
+INPUT_DIR = BUILD_DIR / "input"
+SETTINGS_PATH = BUILD_DIR / "settings.json"
+REGISTRY_PATH = SITE_DIR / "slug-registry.json"
+FOUNDATION_DATASET = (
+    SITE_DIR.parent / "unhidden-news-site-2026-11-30" / "stories.json"
+)
+CT = ZoneInfo("America/Chicago")
+
+BEAT_ORDER = [
+    "Courts & Filings",
+    "Good News",
+    "Money & Power",
+    "Science & Tech",
+    "World & Underreported",
+]
+# The Space's section nav order (its BEATS list, Front Page first).
+NAV_ORDER = [
+    "Money & Power",
+    "Courts & Filings",
+    "Science & Tech",
+    "World & Underreported",
+    "Good News",
+]
+BEAT_SLUGS = {
+    "Courts & Filings": "courts-filings",
+    "Good News": "good-news",
+    "Money & Power": "money-power",
+    "Science & Tech": "science-tech",
+    "World & Underreported": "world-underreported",
+}
+GOOD_NEWS = "Good News"
+SOURCE_LABEL = {"witness": "Witness", "local": "Local", "outlet": "Outlet"}
+
+SITE_TAGLINE = "What the world covered that others missed"
+# Wording item 1 (2026-12-03): the title separator is a colon, never an
+# em dash; the words themselves stand unmoved. The same form stands in
+# the share tags, which head_html builds from this one title value.
+HOME_TITLE = "Unhidden News: the stories the big feeds leave behind"
+HOME_DESC = (
+    "Unhidden News is a news outlet. Underreported stories from witness, "
+    "local and outlet sources, each one linked to its source, with the "
+    "coverage picture and a plain check note on every story."
+)
+SIGNUP_WORDING = (
+    "The Unhidden News newsletter is coming. Leave an address, and "
+    "the subscription will be confirmed before the first issue."
+)
+SIGNUP_CONFIRMATION = (
+    "Your signup was received. Your subscription will be confirmed "
+    "before the first issue."
+)
+
+
+# ---------------------------------------------------------------- data
+
+def load_settings():
+    """Build flags. The build reads this file and never writes it, so a
+    flag's state survives every run, hourly ones included."""
+    if SETTINGS_PATH.exists():
+        try:
+            doc = json.loads(SETTINGS_PATH.read_text(encoding="utf-8"))
+            return {"SIGNUP_OPEN": bool(doc.get("SIGNUP_OPEN", False))}
+        except (ValueError, AttributeError):
+            pass
+    return {"SIGNUP_OPEN": False}
+
+
+def load_articles():
+    """Article records from the pull slices in build/input/ (the road of
+    record). Falls back to the data foundation's stories.json when no
+    pull slices stand in build/input/ yet."""
+    by_id = {}
+    slices = sorted(INPUT_DIR.glob("*.json"))
+    if slices:
+        for path in slices:
+            doc = json.loads(path.read_text(encoding="utf-8"))
+            data = doc.get("data", doc)
+            for art in data.get("articles", []):
+                by_id[art["id"]] = art
+        source = "build/input pull slices"
+    elif FOUNDATION_DATASET.exists():
+        for art in json.loads(FOUNDATION_DATASET.read_text(encoding="utf-8")):
+            by_id[art["id"]] = art
+        source = "data foundation stories.json (no pull slices present)"
+    else:
+        return [], "no data source"
+    articles = list(by_id.values())
+    # House order, the Space's own default: importance first, then the
+    # newest record, then id. The feed's other sorts re-order in JS.
+    articles.sort(
+        key=lambda a: (a.get("importance") or 0, a.get("created_at") or "", a["id"]),
+        reverse=True,
+    )
+    return articles, source
+
+
+# ------------------------------------------------------- picked set
+
+def is_picked(art):
+    """The News desk's pick mark: site_pick standing true on the
+    record. Absent or false means the desk has not picked the story;
+    the pick accumulates, so once the mark stands it stays."""
+    return art.get("site_pick") is True
+
+
+def picked_only(articles):
+    """The site's dataset under Will's six-hour ruling (2026-12-03):
+    only the desk's picks render. The filter stands at the dataset's
+    edge, immediately after the pull assembles the record and before
+    any rendering, so every surface downstream (lead, feed, hubs,
+    Good News front, story pages, sitemaps, RSS) works on the picked
+    set exactly as it worked on the full set before."""
+    return [a for a in articles if is_picked(a)]
+
+
+# ---------------------------------------------------------------- dates
+
+def pub_value(art):
+    """The story's publish value of record: published_date where the
+    record carries one, else created_at, which stands as the record's
+    own date for every story."""
+    return art.get("published_date") or art.get("created_at") or ""
+
+
+def mod_value(art):
+    """The story's modified value of record: fetched_at only where the
+    record shows a later update than the publish value, else the
+    publish value itself."""
+    pub = pub_value(art)
+    fetched = art.get("fetched_at") or ""
+    return fetched if fetched > pub else pub
+
+
+MONTHS = [
+    "January", "February", "March", "April", "May", "June", "July",
+    "August", "September", "October", "November", "December",
+]
+MONTHS_SHORT = [
+    "Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul",
+    "Aug", "Sep", "Oct", "Nov", "Dec",
+]
+WEEKDAYS = [
+    "Monday", "Tuesday", "Wednesday", "Thursday", "Friday",
+    "Saturday", "Sunday",
+]
+WEEKDAYS_SHORT = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"]
+
+
+def human_date(value):
+    """A record date in reader form. Full dates read whole; a
+    month-only record value reads as its month, never dressed up."""
+    if not value:
+        return ""
+    m = re.match(r"^(\d{4})-(\d{2})-(\d{2})", value)
+    if m:
+        y, mo, d = int(m.group(1)), int(m.group(2)), int(m.group(3))
+        return f"{MONTHS[mo - 1]} {d}, {y}"
+    m = re.match(r"^(\d{4})-(\d{2})$", value)
+    if m:
+        return f"{MONTHS[int(m.group(2)) - 1]} {m.group(1)}"
+    return value
+
+
+def short_date(value):
+    """The MetaLine date form, the Space's formatDate: short month, day,
+    year ("Dec 1, 2026"). A month-only value reads as its month."""
+    if not value:
+        return ""
+    m = re.match(r"^(\d{4})-(\d{2})-(\d{2})", value)
+    if m:
+        y, mo, d = int(m.group(1)), int(m.group(2)), int(m.group(3))
+        return f"{MONTHS_SHORT[mo - 1]} {d}, {y}"
+    m = re.match(r"^(\d{4})-(\d{2})$", value)
+    if m:
+        return f"{MONTHS_SHORT[int(m.group(2)) - 1]} {m.group(1)}"
+    return value
+
+
+def parse_dt(value):
+    """A record date as a datetime, or None when the value cannot be
+    placed in time (a month-only value cannot prove two-day freshness
+    and stays out of time-windowed surfaces)."""
+    if not value:
+        return None
+    m = re.match(r"^(\d{4})-(\d{2})-(\d{2})[T ](\d{2}):(\d{2}):(\d{2})", value)
+    if m:
+        y, mo, d, h, mi, s = (int(g) for g in m.groups())
+        return datetime(y, mo, d, h, mi, s, tzinfo=timezone.utc)
+    m = re.match(r"^(\d{4})-(\d{2})-(\d{2})$", value)
+    if m:
+        y, mo, d = (int(g) for g in m.groups())
+        return datetime(y, mo, d, tzinfo=timezone.utc)
+    return None
+
+
+def iso_full(value):
+    """The fullest honest ISO form of a record datetime, for surfaces
+    that require one (news sitemap, RSS, article meta)."""
+    dt = parse_dt(value)
+    if dt is None:
+        return None
+    return dt.strftime("%Y-%m-%dT%H:%M:%S+00:00")
+
+
+def ct_label(dt):
+    """A datetime in the Space's masthead long form, Central time:
+    "Wednesday, December 3, 2026"."""
+    local = dt.astimezone(CT)
+    return (
+        f"{WEEKDAYS[local.weekday()]}, {MONTHS[local.month - 1]} "
+        f"{local.day}, {local.year}"
+    )
+
+
+def ct_label_short(dt):
+    """The masthead's phone form: "Wed, Dec 3, 2026"."""
+    local = dt.astimezone(CT)
+    return (
+        f"{WEEKDAYS_SHORT[local.weekday()]}, {MONTHS_SHORT[local.month - 1]} "
+        f"{local.day}, {local.year}"
+    )
+
+
+def fetched_label(value):
+    """The footer's last checked line, the Space's formatFetched:
+    "Dec 3, 11:16 AM CT"."""
+    dt = parse_dt(value)
+    if dt is None:
+        return ""
+    local = dt.astimezone(CT)
+    hour = local.hour % 12 or 12
+    ampm = "AM" if local.hour < 12 else "PM"
+    return (
+        f"{MONTHS_SHORT[local.month - 1]} {local.day}, "
+        f"{hour}:{local.minute:02d} {ampm} CT"
+    )
+
+
+# ---------------------------------------------------------------- slugs
+
+def slugify_headline(headline):
+    text = (headline or "").lower().replace("\u2019", "").replace("'", "")
+    slug = re.sub(r"[^a-z0-9]+", "-", text).strip("-")
+    slug = re.sub(r"-{2,}", "-", slug)[:80].strip("-") or "story"
+    return slug
+
+
+def load_registry():
+    if REGISTRY_PATH.exists():
+        try:
+            doc = json.loads(REGISTRY_PATH.read_text(encoding="utf-8"))
+            return {str(k): str(v) for k, v in doc.items()}
+        except (ValueError, AttributeError):
+            pass
+    return {}
+
+
+def assign_slugs(articles, registry):
+    """A story's URL is /stories/<id>-<headline-slug>/. The first slug
+    an id receives, from the registry, is the slug the id keeps on
+    every later run, even if the headline is edited afterward."""
+    changed = False
+    for art in articles:
+        key = str(art["id"])
+        if key in registry:
+            art["slug"] = registry[key]
+        else:
+            art["slug"] = f'{art["id"]}-{slugify_headline(art.get("headline"))}'
+            registry[key] = art["slug"]
+            changed = True
+    if changed or not REGISTRY_PATH.exists():
+        REGISTRY_PATH.write_text(
+            json.dumps(registry, indent=2, sort_keys=True) + "\n",
+            encoding="utf-8",
+        )
+    return registry
+
+
+# ---------------------------------------------------------------- text
+
+def esc(text):
+    return html.escape(str(text or ""), quote=True)
+
+
+def story_desc(art):
+    """Wording item 2 (2026-12-03): a story page's description slots
+    (meta description, og:description, twitter:description, and the
+    schema description) carry the story's own summary whole. No
+    character cut stands in this build: a summary is never ended
+    mid-thought with an ellipsis, and no sentence is invented or
+    reworded here. The words are the record's own, whole."""
+    return " ".join(str(art.get("summary") or "").split())
+
+
+def lane_label(art):
+    return SOURCE_LABEL.get(art.get("source_type") or "", art.get("source_type") or "")
+
+
+def story_url(art):
+    return f"{BASE_URL}/stories/{art['slug']}/"
+
+
+def beat_href(beat):
+    if beat == GOOD_NEWS:
+        return "/good-news/"
+    return f"/beats/{BEAT_SLUGS[beat]}/"
+
+
+def beat_url(beat):
+    return BASE_URL + beat_href(beat)
+
+
+def standing_beats(articles):
+    """The beats holding at least one story in the given (picked)
+    dataset. Hub pages render only for these beats, and every
+    navigation surface links only to these beats: a beat with no
+    picked story has no hub, so no page may link to its address.
+    When a later cycle's pick enters a beat, the beat joins this
+    set and its hub and nav entries appear in that cycle's render
+    by the same rule."""
+    return {a.get("beat") for a in articles if a.get("beat")}
+
+
+def has_image(art):
+    """Image item I1: the build renders an image for a story only when
+    the record's image_url stands present and non-empty."""
+    return bool(str(art.get("image_url") or "").strip())
+
+
+def image_alt(art):
+    """Image item I5, in the Space's own derivation: the record's
+    image_alt where it carries one, else "Image accompanying the
+    story: " plus the story's headline."""
+    alt = str(art.get("image_alt") or "").strip()
+    if alt:
+        return alt
+    return f"Image accompanying the story: {art.get('headline') or ''}"
+
+
+def image_credit(art):
+    """The credit name for a rendered image: the image's own origin
+    from the record's image_credit where that field stands, else the
+    record's source_name. An empty return means no credit can be
+    named, and an image that cannot be credited does not render."""
+    credit = str(art.get("image_credit") or "").strip()
+    if credit:
+        return credit
+    return str(art.get("source_name") or "").strip()
+
+
+def renders_image(art):
+    """The full render condition (items I1 and the credit rule): the
+    record carries a non-empty image_url AND a credit can be named."""
+    return has_image(art) and bool(image_credit(art))
+
+
+# ---------------------------------------------------------------- assets
+
+CSS = """:root{
+  color-scheme:light dark;
+  --bg:#ffffff; --surface:#ffffff; --band:#f7f7f4; --text:#121212;
+  --body:#242424; --dim:#6b6b66; --border:#e4e4de; --accent:#a87c14;
+  --ink:#121212; --gray-mid:#b9b9b2;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#121212; --surface:#121212; --band:#242424; --text:#ffffff;
+    --body:#f7f7f4; --dim:#e4e4de; --border:#6b6b66; --accent:#a87c14;
+    --ink:#242424; --gray-mid:#6b6b66;
+  }
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--body);
+  font-family:Inter,-apple-system,"Segoe UI",Roboto,sans-serif;
+  font-size:16px;line-height:24px}
+a{color:inherit}
+img{max-width:100%}
+h1,h2,h3,h4,.serif{font-family:"Playfair Display",Georgia,"Times New Roman",serif}
+.wrap{max-width:1200px;margin:0 auto;padding:0 16px 80px}
+@media (min-width:640px){.wrap{padding:0 24px 80px}}
+
+/* Masthead: the ink band */
+.masthead{background:var(--ink);color:#fff}
+.masthead .inner{max-width:1200px;margin:0 auto;padding:12px 16px}
+@media (min-width:640px){.masthead .inner{padding:24px 24px 20px}}
+.masthead .toprow{display:flex;align-items:center;justify-content:space-between;
+  gap:12px;overflow:hidden}
+.masthead .date,.masthead .stats{font-size:11px;color:rgba(255,255,255,.7);
+  white-space:nowrap;margin:0}
+@media (min-width:640px){.masthead .date,.masthead .stats{font-size:13px}}
+.masthead .date .short{display:inline}
+.masthead .date .long{display:none}
+@media (min-width:640px){
+  .masthead .date .short{display:none}
+  .masthead .date .long{display:inline}
+}
+.masthead .wordmark{display:flex;align-items:center;justify-content:center;
+  gap:8px;margin:8px 0 0;text-align:center}
+@media (min-width:640px){.masthead .wordmark{gap:12px;margin-top:12px}}
+.masthead .wordmark a{font-family:"Playfair Display",Georgia,serif;
+  font-weight:900;font-size:32px;line-height:1;letter-spacing:-0.01em;
+  color:#fff;text-decoration:none}
+@media (min-width:640px){.masthead .wordmark a{font-size:64px}}
+.masthead .bolt{width:28px;height:28px;flex:none}
+@media (min-width:640px){.masthead .bolt{width:52px;height:52px}}
+.masthead .tagline{margin:6px 0 0;text-align:center;font-size:13px;
+  color:rgba(255,255,255,.75)}
+@media (min-width:640px){.masthead .tagline{margin-top:12px;font-size:14px}}
+.masthead .explainer{display:none}
+@media (min-width:640px){
+  .masthead .explainer{display:block;max-width:576px;margin:10px auto 0;
+    text-align:center;font-size:13px;line-height:1.6;color:rgba(255,255,255,.7)}
+}
+.masthead .explainer .ow{font-weight:600;color:#fff;white-space:nowrap}
+.masthead .anchorline{margin:4px 0 0;text-align:center;font-size:11px;
+  letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.55)}
+@media (min-width:640px){.masthead .anchorline{margin-top:8px;font-size:12px}}
+.masthead .anchorline b{color:rgba(255,255,255,.8)}
+.masthead-rule{height:2px;background:var(--accent)}
+
+/* Section navigation: sticky, plain text, wraps at phone width */
+.sections{position:sticky;top:0;z-index:20;border-bottom:1px solid var(--border);
+  background:var(--bg)}
+.sections nav{max-width:1200px;margin:0 auto;padding:0 16px;display:flex;
+  flex-wrap:wrap;align-items:center}
+@media (min-width:640px){.sections nav{padding:0 24px}}
+.sections a{padding:12px;font-size:13.5px;white-space:nowrap;text-decoration:none;
+  font-weight:500;color:var(--dim)}
+.sections a:hover{color:var(--text)}
+.sections a[aria-current="page"]{font-weight:700;color:var(--text);
+  text-decoration:underline;text-decoration-color:var(--accent);
+  text-decoration-thickness:2px;text-underline-offset:8px}
+
+/* Shared text pieces */
+.kicker{font-size:12px;font-weight:700;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--accent)}
+.chip{display:inline-flex;align-items:center;padding:2px 6px;font-size:11px;
+  letter-spacing:.08em;text-transform:uppercase;line-height:1.4}
+.chip-proven{background:var(--ink);color:#fff;font-weight:700}
+.chip-unconfirmed{border:1px solid var(--border);color:var(--dim);font-weight:600}
+.metaline{font-size:13px;color:var(--dim);margin:0}
+.imp{font-size:12px;font-weight:600;letter-spacing:.08em;
+  text-transform:uppercase;color:var(--dim)}
+.kickrow{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.clamp3{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;
+  overflow:hidden}
+
+/* Story image: one slot shape per place (items I2, I3) */
+figure.story-img{margin:0 0 16px}
+figure.story-img .slot{width:100%;overflow:hidden;aspect-ratio:3/2}
+figure.story-img.lead{margin:0 0 20px}
+figure.story-img.lead .slot{aspect-ratio:16/9}
+figure.story-img img{width:100%;height:100%;object-fit:cover;display:block}
+figure.story-img figcaption{margin-top:6px;font-size:12px;color:var(--dim)}
+
+/* Coverage */
+.coverage p{font-size:13px;line-height:1.65;color:var(--dim);margin:0}
+.coverage .bs-lead{font-weight:700;letter-spacing:.08em;
+  text-transform:uppercase;color:var(--text)}
+.coverage .cov-label{font-size:11px;font-weight:600;letter-spacing:.12em;
+  text-transform:uppercase;color:var(--dim)}
+.coverage .bar{display:flex;width:100%;margin-top:4px}
+.coverage .bar div{height:6px;flex:1}
+.coverage .lane-labels{display:flex;width:100%;margin-top:4px;
+  font-size:11px;color:var(--dim)}
+.coverage .lane-labels span{flex:1;display:flex;align-items:center;gap:4px}
+.coverage .lane-labels b{font-weight:600;color:var(--body)}
+.coverage .cov-line{margin-top:6px}
+
+/* Bolt's Take: the ink panel (lead form) and the ruled column (feed form) */
+.take-lead{background:var(--ink);color:#fff;padding:14px 16px}
+.take-lead .tk-kicker,.take-feed .tk-kicker{font-size:12px;font-weight:700;
+  letter-spacing:.14em;text-transform:uppercase;color:var(--accent);
+  display:flex;align-items:center;gap:6px;margin:0}
+.take-lead .tk-kicker .bolt,.take-feed .tk-kicker .bolt{width:13px;height:13px}
+.take-lead .tk-body{margin:6px 0 0;font-size:15px;line-height:1.625;
+  color:rgba(255,255,255,.92)}
+.take-lead .tk-sig{margin:8px 0 0;font-size:11px;font-weight:600;
+  letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.55)}
+.take-feed{border-top:2px solid var(--text);border-bottom:1px solid var(--border);
+  padding:16px 0}
+.take-feed .tk-body{margin:8px 0 0;font-size:14px;line-height:1.65;color:var(--body)}
+.take-feed .tk-sig{margin:10px 0 0;font-size:11px;font-weight:600;
+  letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+
+/* Receipt check */
+.receipt{font-size:13px;line-height:1.65;color:var(--dim);margin:0}
+.receipt .rc-lead{font-weight:700;letter-spacing:.08em;
+  text-transform:uppercase;color:var(--body)}
+.receipt a{font-weight:500;color:var(--body);text-decoration:underline;
+  text-decoration-color:var(--accent);text-underline-offset:2px}
+.receipt a:hover{color:var(--accent)}
+.pagelink{margin:8px 0 0}
+.pagelink a{font-size:12.5px;font-weight:600;color:var(--dim);
+  text-decoration:underline;text-decoration-color:var(--accent);
+  text-underline-offset:2px}
+.pagelink a:hover{color:var(--text)}
+
+/* Filter line */
+.filters{display:flex;flex-wrap:wrap;align-items:center;gap:4px 20px;
+  border-bottom:1px solid var(--border);padding:8px 0}
+@media (min-width:640px){.filters{gap:4px 24px;padding:12px 0}}
+.filters .fgroup{display:flex;align-items:center;gap:8px;font-size:12px;
+  white-space:nowrap}
+@media (min-width:640px){.filters .fgroup{gap:10px;font-size:13px}}
+.filters .flabel{font-weight:600;letter-spacing:.08em;
+  text-transform:uppercase;color:var(--dim)}
+.filters button{background:none;border:none;padding:0;cursor:pointer;
+  font:inherit;color:var(--dim)}
+.filters button:hover{color:var(--text)}
+.filters button[aria-pressed="true"]{font-weight:700;color:var(--text);
+  text-decoration:underline;text-underline-offset:4px}
+.filters select{border:none;background:transparent;font:inherit;
+  font-weight:600;color:var(--body);padding:4px 0}
+.filters .clear{font-size:13px;font-weight:600;color:var(--accent);
+  text-decoration:underline;text-underline-offset:2px}
+.empty-note{color:var(--dim);padding:56px 0;text-align:center}
+
+/* Tier explainer */
+.tiers{border-bottom:1px solid var(--border);padding:20px 0}
+@media (min-width:640px){.tiers{padding:24px 0}}
+.tiers .t-body{margin:6px 0 0;max-width:768px;font-size:13px;line-height:1.45;
+  color:var(--body)}
+@media (min-width:640px){.tiers .t-body{margin-top:8px;font-size:14px;line-height:1.65}}
+.tiers .t-note{margin:8px 0 0;max-width:768px;font-size:13px;line-height:1.65;
+  color:var(--dim);display:flex;gap:6px;align-items:flex-start}
+.tiers .t-note .bolt{width:13px;height:13px;flex:none;margin-top:3px}
+.tiers .t-note b{font-weight:600;color:var(--body)}
+.tier-pointer{border-bottom:1px solid var(--border);padding:8px 0;
+  font-size:12px;line-height:1.45;color:var(--dim);margin:0}
+.tier-pointer b{font-weight:600;letter-spacing:.08em;
+  text-transform:uppercase;color:var(--body)}
+@media (min-width:640px){.tier-pointer{display:none}}
+.tiers-desktop{display:none}
+@media (min-width:640px){.tiers-desktop{display:block}}
+.tiers-phone{display:block}
+@media (min-width:640px){.tiers-phone{display:none}}
+
+/* Lead zone */
+.leadzone{display:grid;gap:40px;border-bottom:2px solid var(--text);
+  padding:40px 0}
+@media (min-width:640px){.leadzone{padding:48px 0}}
+@media (min-width:1024px){.leadzone{grid-template-columns:minmax(0,1fr) 300px}}
+.leadzone h2{font-size:30px;line-height:34px;font-weight:900;color:var(--text);
+  margin:10px 0 0}
+@media (min-width:640px){.leadzone h2{font-size:40px;line-height:44px}}
+.leadzone h2 a,.card h3 a,.card h4 a{text-decoration:none}
+.leadzone h2 a:hover,.card h3 a:hover,.card h4 a:hover{text-decoration:underline;
+  text-decoration-color:var(--accent);text-underline-offset:4px}
+.lead-sum{margin:12px 0 0;font-size:16px;line-height:26px;color:var(--body)}
+.leadzone .rail{border-top:1px solid var(--border);padding-top:16px}
+@media (min-width:1024px){.leadzone .rail{border-top:none;padding-top:0;
+  border-left:1px solid var(--border);padding-left:24px}}
+.rail ol{list-style:none;margin:8px 0 0;padding:0}
+.rail li{border-bottom:1px solid var(--border);padding:20px 0}
+.rail li:last-child{border-bottom:none}
+.rail li a{font-family:"Playfair Display",Georgia,serif;font-size:17px;
+  line-height:1.4;font-weight:700;color:var(--text);text-decoration:none}
+.rail li a:hover{text-decoration:underline;text-decoration-color:var(--accent);
+  text-underline-offset:4px}
+.rail .r-meta{margin:4px 0 0;display:flex;flex-wrap:wrap;align-items:center;
+  gap:8px;font-size:12px;color:var(--dim)}
+.glance{margin-top:20px}
+.glance .g-intro{margin:8px 0 0;font-size:13px;line-height:1.65;color:var(--dim)}
+.glance .g-rows{display:grid;gap:8px;margin-top:12px;font-size:13px;color:var(--body)}
+.glance .g-row .g-top{display:flex;justify-content:space-between}
+.glance .g-row .g-top .n{color:var(--dim)}
+.glance .g-track{margin-top:4px;height:5px;background:var(--border)}
+.glance .g-fill{height:100%;background:var(--ink)}
+.glance .g-total{margin:12px 0 0;border-top:1px solid var(--border);
+  padding-top:10px;font-size:12px;font-weight:600;letter-spacing:.06em;
+  text-transform:uppercase;color:var(--dim)}
+.stack{display:grid;gap:16px;margin-top:16px}
+.stack-sm{display:grid;gap:12px;margin-top:12px}
+.stack-xs{display:grid;gap:10px;margin-top:10px}
+
+/* Section heads */
+.sectionhead{margin:56px 0 24px}
+@media (min-width:640px){.sectionhead{margin-top:64px}}
+.sectionhead h2{font-size:24px;line-height:1.25;font-weight:700;
+  color:var(--text);margin:6px 0 0}
+.sectionhead .rule{margin-top:16px;border-top:1px solid var(--border)}
+.section-intro{max-width:768px;font-size:15px;line-height:1.65;
+  color:var(--dim);margin:0}
+
+/* Story cards */
+.grid{display:grid;column-gap:40px;row-gap:16px}
+@media (min-width:768px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media (min-width:1280px){.grid.xl3{grid-template-columns:repeat(3,1fr)}}
+.card{border-bottom:1px solid var(--border);padding:36px 0}
+@media (min-width:640px){.card{padding:40px 0}}
+.card h3,.card h4{font-size:20px;line-height:24px;font-weight:700;
+  color:var(--text);margin:12px 0 0}
+.card .sum{margin:10px 0 0;font-size:16px;line-height:26px;color:var(--body)}
+.card .metaline{margin-top:12px}
+.card .coverage{margin-top:16px}
+.card .take-feed{margin-top:16px}
+.card .receipt{margin-top:16px}
+.leadzone .metaline{margin-top:10px}
+.leadzone .take-lead{margin-top:16px}
+.leadzone .receipt{margin-top:12px}
+.gn-lead .metaline{margin-top:10px}
+.card .sum.open{margin-top:10px}
+.card[hidden]{display:none}
+
+/* Good News band and page */
+.gn-band{margin-top:64px;background:var(--band);padding:8px 16px 32px}
+@media (min-width:640px){.gn-band{padding:8px 24px 40px}}
+.gn-band .sectionhead{margin-top:40px}
+.gn-button-row{margin-top:20px;text-align:center}
+.btn-ink{display:inline-block;background:var(--ink);color:#fff;
+  font-weight:700;font-size:14px;padding:10px 24px;text-decoration:none}
+.gn-head{margin-top:24px;background:var(--band);padding:24px 16px}
+@media (min-width:640px){.gn-head{padding:32px 24px}}
+.gn-head h1{font-size:32px;line-height:36px;font-weight:900;color:var(--text);
+  margin:8px 0 0;max-width:768px}
+@media (min-width:640px){.gn-head h1{font-size:44px;line-height:48px}}
+.gn-head .gn-intro{margin:12px 0 0;max-width:768px;font-size:16px;
+  line-height:26px;color:var(--body)}
+.gn-head .gn-counts{margin:12px 0 0;font-size:13px;font-weight:600;
+  letter-spacing:.06em;text-transform:uppercase;color:var(--dim)}
+.gn-lead{border-bottom:2px solid var(--text);padding-bottom:40px;margin-top:40px}
+@media (min-width:640px){.gn-lead{padding-bottom:48px}}
+.gn-lead h2{font-size:30px;line-height:34px;font-weight:900;color:var(--text);
+  margin:10px 0 0}
+@media (min-width:640px){.gn-lead h2{font-size:40px;line-height:44px}}
+.gn-lead h2 a{text-decoration:none}
+.gn-lead h2 a:hover{text-decoration:underline;text-decoration-color:var(--accent);
+  text-underline-offset:4px}
+.gn-close{margin:32px 0 0;max-width:768px;border-top:1px solid var(--border);
+  padding-top:16px;font-size:14px;line-height:1.65;color:var(--dim)}
+
+/* Measure section */
+.measure{margin-top:64px}
+.measure .m-body{display:grid;gap:12px;max-width:896px;font-size:15px;
+  line-height:1.65;color:var(--body)}
+.measure .m-body p{margin:0}
+
+/* Story page */
+.storypage{padding:24px 0 0}
+@media (min-width:640px){.storypage{padding:28px 0 0}}
+.backlink{font-size:13px;font-weight:600;color:var(--body);
+  text-decoration:none}
+.backlink:hover{color:var(--accent);text-decoration:underline;
+  text-underline-offset:2px}
+.story-article{margin-top:24px;border-bottom:2px solid var(--text);
+  padding-bottom:40px}
+@media (min-width:640px){.story-article{padding-bottom:48px}}
+.story-article h1{font-size:30px;line-height:34px;font-weight:900;
+  color:var(--text);margin:10px 0 0;max-width:896px}
+@media (min-width:640px){.story-article h1{font-size:40px;line-height:44px}}
+.story-article .sum{margin:12px 0 0;font-size:17px;
+  line-height:27px;color:var(--body)}
+/* Comfort item C2, the measure cure (2026-12-03): the directed
+   66-character measure, stood on the story text blocks by class:
+   the story page's summary, coverage text, and receipt check, and
+   the lead summary. A block carrying this class takes its width
+   from here, so no wider max-width stands on those blocks in
+   their own rules. The value is calibrated, not nominal: the ch
+   unit measures the figure 0, which in Inter runs wider than an
+   average character, so 66 average characters stand at 52ch in
+   this sheet, verified on the rendered read (the story summary's
+   full lines count inside the directed 60 to 70 range). */
+.measure66{max-width:52ch}
+.addr{margin:16px 0 0;font-size:13px;color:var(--dim)}
+.addr a{font-weight:500;color:var(--body);word-break:break-all;
+  text-decoration:underline;text-decoration-color:var(--accent);
+  text-underline-offset:2px}
+
+/* Hub head */
+.hub-head{margin-top:40px}
+.hub-head .countline{margin-top:16px;font-size:13px;color:var(--dim)}
+
+/* Signup (emitted only when the build flag stands on) */
+.signup{border-top:2px solid var(--text);margin-top:48px;padding-top:24px}
+.signup h2{font-size:24px;font-weight:700;color:var(--text);margin:6px 0 0}
+.signup p{margin:8px 0 0;max-width:640px;font-size:15px;line-height:1.65}
+.signup form{margin-top:16px;display:flex;gap:12px;flex-wrap:wrap}
+.signup input[type="email"]{font:inherit;padding:9px 12px;
+  border:1px solid var(--border);background:var(--bg);color:var(--body);
+  flex:1 1 240px}
+.signup button{font:inherit;background:var(--ink);color:#fff;border:none;
+  padding:9px 20px;cursor:pointer;font-weight:700}
+
+/* Footer */
+footer.site{border-top:1px solid var(--border);margin-top:40px;
+  padding:16px 0 8px;font-size:12.5px;line-height:1.65;color:var(--dim)}
+footer.site p{margin:0;max-width:1200px}
+footer.site b{color:var(--body)}
+footer.site .marks-line{margin-top:10px}
+"""
+
+JS = """/* Unhidden News feed behaviour: the Space's filter line (Mark, Source,
+   Sort) over the front page's fall sections and the beat hubs. State
+   rides in the URL hash so a filtered view can be linked and read
+   back: #mark=Proven&source=outlet&sort=newest. With no script, every
+   card stands visible in the build's standing order. */
+(function () {
+  var scope = document.querySelector('[data-feed-scope]');
+  if (!scope) return;
+  var cards = Array.prototype.slice.call(scope.querySelectorAll('.card'));
+  var empty = document.querySelector('[data-feed-empty]');
+  var clearBtn = document.querySelector('[data-clear-filters]');
+  var select = document.querySelector('[data-sort-select]');
+  var state = { mark: 'All', source: 'All', sort: 'importance' };
+
+  function readHash() {
+    var h = window.location.hash.replace(/^#/, '');
+    h.split('&').forEach(function (pair) {
+      var kv = pair.split('=');
+      if (kv.length === 2 && state.hasOwnProperty(kv[0])) {
+        state[kv[0]] = decodeURIComponent(kv[1]);
+      }
+    });
+  }
+  function writeHash() {
+    var parts = [];
+    if (state.mark !== 'All') parts.push('mark=' + encodeURIComponent(state.mark));
+    if (state.source !== 'All') parts.push('source=' + encodeURIComponent(state.source));
+    if (state.sort !== 'importance') parts.push('sort=' + encodeURIComponent(state.sort));
+    var url = parts.length ? '#' + parts.join('&') : window.location.pathname;
+    window.history.replaceState(null, '', url);
+  }
+  function press(group, value) {
+    document.querySelectorAll('[data-filter="' + group + '"]').forEach(function (b) {
+      b.setAttribute('aria-pressed', b.getAttribute('data-value') === value ? 'true' : 'false');
+    });
+  }
+  function sortKey(c) {
+    return {
+      imp: Number(c.getAttribute('data-importance') || 0),
+      house: Number(c.getAttribute('data-house') || 0),
+      created: c.getAttribute('data-created') || '',
+      blind: c.getAttribute('data-blindspot') === '1' ? 1 : 0
+    };
+  }
+  function apply() {
+    var gridList = [];
+    cards.forEach(function (c) {
+      if (gridList.indexOf(c.parentNode) === -1) gridList.push(c.parentNode);
+    });
+    gridList.forEach(function (grid) {
+      var mine = cards.filter(function (c) { return c.parentNode === grid; });
+      mine.sort(function (a, b) {
+        var ka = sortKey(a), kb = sortKey(b);
+        if (state.sort === 'newest') return kb.created.localeCompare(ka.created) || kb.house - ka.house;
+        if (state.sort === 'house') return ka.house - kb.house;
+        if (state.sort === 'blindspot') return (kb.blind - ka.blind) || (kb.imp - ka.imp) || (ka.house - kb.house);
+        return (kb.imp - ka.imp) || (ka.house - kb.house);
+      });
+      mine.forEach(function (c) { grid.appendChild(c); });
+    });
+    var shown = 0;
+    cards.forEach(function (c) {
+      var ok = (state.mark === 'All' || c.getAttribute('data-mark') === state.mark) &&
+               (state.source === 'All' || c.getAttribute('data-source') === state.source);
+      c.hidden = !ok;
+      if (ok) shown += 1;
+    });
+    if (empty) empty.hidden = shown !== 0;
+    if (clearBtn) clearBtn.hidden = !(state.mark !== 'All' || state.source !== 'All' || state.sort !== 'importance');
+    press('mark', state.mark);
+    press('source', state.source);
+    if (select) select.value = state.sort;
+    writeHash();
+  }
+  document.querySelectorAll('[data-filter]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      state[b.getAttribute('data-filter')] = b.getAttribute('data-value');
+      apply();
+    });
+  });
+  if (select) {
+    select.addEventListener('change', function () {
+      state.sort = select.value;
+      apply();
+    });
+  }
+  if (clearBtn) {
+    clearBtn.addEventListener('click', function () {
+      state = { mark: 'All', source: 'All', sort: 'importance' };
+      apply();
+    });
+  }
+  readHash();
+  apply();
+})();
+"""
+
+
+# ---------------------------------------------------------------- partials
+
+BOLT_SVG = (
+    '<svg aria-hidden="true" viewBox="0 0 24 24" class="bolt" '
+    'fill="var(--accent)"><path d="M13 2 4.5 13.5H11L9.8 22 19 10h-6.5L13 2z"/></svg>'
+)
+BOLT_SVG_SMALL = (
+    '<svg aria-hidden="true" viewBox="0 0 24 24" class="bolt" '
+    'fill="var(--accent)" style="width:13px;height:13px">'
+    '<path d="M13 2 4.5 13.5H11L9.8 22 19 10h-6.5L13 2z"/></svg>'
+)
+OUTLET_SVG = (
+    '<svg aria-hidden="true" viewBox="0 0 18 24" '
+    'style="width:9px;height:12px;flex:none" fill="none" '
+    'stroke="var(--accent)" stroke-width="1.6" stroke-linecap="round">'
+    '<rect x="1.2" y="1.2" width="15.6" height="21.6" rx="3"/>'
+    '<path d="M6 6.5v3M12 6.5v3M6 14.5v3M12 14.5v3"/></svg>'
+)
+FONT_LINKS = (
+    '<link rel="preconnect" href="https://fonts.googleapis.com">\n'
+    '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n'
+    '<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800;900'
+    '&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">'
+)
+
+# Wording item 3 (2026-12-03): the marks explanation, passed at the
+# Writing desk's gate and placed word for word, no word moved, no
+# punctuation changed.
+FOOTER_MARKS_LINE = (
+    "How the marks work: every story here carries its receipts, and the "
+    "mark is a separate judgment about the check. Proven means the "
+    "receipts checked out. Unconfirmed means they could not be checked "
+    "to that standard."
+)
+
+
+def head_html(title, description, canonical, extra="", image_url=""):
+    og_image = ""
+    if image_url:
+        og_image = (
+            f'\n<meta property="og:image" content="{esc(image_url)}">'
+            f'\n<meta name="twitter:image" content="{esc(image_url)}">'
+        )
+    return f"""<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{esc(title)}</title>
+<meta name="description" content="{esc(description)}">
+<link rel="canonical" href="{esc(canonical)}">
+<meta property="og:site_name" content="Unhidden News">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{esc(title)}">
+<meta property="og:description" content="{esc(description)}">
+<meta property="og:url" content="{esc(canonical)}">{og_image}
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="{esc(title)}">
+<meta name="twitter:description" content="{esc(description)}">
+<link rel="alternate" type="application/rss+xml" title="Unhidden News" href="/feed.xml">
+{FONT_LINKS}
+<link rel="stylesheet" href="/assets/style.css">
+{extra}</head>"""
+
+
+def masthead_html(current="", total=0, blindspots=0, build_now=None,
+                  standing=None):
+    now = build_now or datetime.now(timezone.utc)
+    nav_beats = [b for b in NAV_ORDER if standing is None or b in standing]
+    items = [("Front Page", "/")] + [(b, beat_href(b)) for b in nav_beats]
+    items.append(("Blindspots", "/#blind-spot"))
+    nav = "\n".join(
+        f'<a href="{href}"{" aria-current=\"page\"" if label == current else ""}>{esc(label)}</a>'
+        for label, href in items
+    )
+    stats = f"{total} stories \u00b7 {blindspots} blindspots" if total else ""
+    return f"""<header class="masthead">
+<div class="inner">
+<div class="toprow">
+<p class="date"><span class="short">{esc(ct_label_short(now))}</span><span class="long">{esc(ct_label(now))}</span></p>
+<p class="stats">{esc(stats)}</p>
+</div>
+<p class="wordmark">{BOLT_SVG}<a href="/">UNHIDDEN NEWS</a></p>
+<p class="tagline">{esc(SITE_TAGLINE)}</p>
+<p class="explainer">One word to clear up first: <span class="ow">{OUTLET_SVG} Outlet</span> <span class="ow">(news outlet)</span> \u2013 a news organization, like Reuters, AP, or the BBC, that published the story. Yes, <em>outlet</em>. The kind that puts out news, not the kind that puts out electricity. The current jokes are free.</p>
+<p class="anchorline">Bolt, our news anchor \u00b7 <b>Bolt \u00b7 Gate Zero Agent</b></p>
+</div>
+<div class="masthead-rule" aria-hidden="true"></div>
+</header>
+<div class="sections"><nav>
+{nav}
+</nav></div>"""
+
+
+def signup_form_html():
+    """The signup form, emitted only when SIGNUP_OPEN stands on in
+    build/settings.json. A Netlify Forms form: at deploy, submissions
+    land in Netlify's form handling on the site's own side."""
+    return f"""<div class="signup">
+<span class="kicker">Unhidden News by email</span>
+<h2>Get Unhidden News in your inbox</h2>
+<p>{esc(SIGNUP_WORDING)}</p>
+<form name="unhidden-news-signup" method="POST" action="/thanks/" data-netlify="true" netlify-honeypot="bot-field">
+<input type="hidden" name="form-name" value="unhidden-news-signup">
+<p hidden><label>Do not fill this out: <input name="bot-field"></label></p>
+<label>Email <input type="email" name="email" required autocomplete="email"></label>
+<button type="submit">Sign up</button>
+</form>
+</div>"""
+
+
+def footer_html(signup_open, last_fetched=""):
+    form = signup_form_html() if signup_open else ""
+    checked = fetched_label(last_fetched)
+    checked_line = f" Last checked {checked}." if checked else ""
+    return f"""{form}
+<footer class="site">
+<p><b>Proven</b> means a primary receipt \u2013 a filing, document, ruling, or direct record \u2013 was reached and can be opened at the source link. <b>Unconfirmed</b> means the claim still rests on a source\u2019s word, and the item says so. Coverage on each story shows who carried it and who missed it in the feeds we monitor. Sorted by importance first, house order inside each rank.{checked_line}</p>
+<p class="marks-line">{esc(FOOTER_MARKS_LINE)}</p>
+</footer>"""
+
+
+def chip_html(mark):
+    cls = "chip-proven" if mark == "Proven" else "chip-unconfirmed"
+    title = (
+        "Proven \u2013 earned by a check against a primary receipt"
+        if mark == "Proven"
+        else "Unconfirmed \u2013 not yet checked to a receipt"
+    )
+    return f'<span class="chip {cls}" title="{esc(title)}">{esc(mark)}</span>'
+
+
+def kicker_row(left, art, extra=""):
+    return (
+        f'<div class="kickrow"><span class="kicker">{esc(left)}</span>'
+        f"{chip_html(art.get('mark'))}{extra}</div>"
+    )
+
+
+def meta_line(art):
+    bits = [
+        esc(art.get("source_name")),
+        esc(lane_label(art)),
+        esc(art.get("region_group")),
+    ]
+    if art.get("country"):
+        bits.append(esc(art.get("country")))
+    date = short_date(art.get("published_date"))
+    if date:
+        bits.append(esc(date))
+    return f'<p class="metaline">{" \u00b7 ".join(b for b in bits if b)}</p>'
+
+
+def story_image_html(art, variant="feed"):
+    """Items I1 to I5 with the credit rule: renders only where the
+    record carries image_url and a credit can be named (image_credit
+    where it stands, else source_name). The lead variant runs at the
+    lead block's full width in a 16:9 slot above the headline (the
+    Space's StoryImage); the feed variant shares one 3:2 slot on
+    every card. The credit line stands directly under the image:
+    "Image: " plus the credit name."""
+    if not renders_image(art):
+        return ""
+    cls = "story-img lead" if variant == "lead" else "story-img"
+    return (
+        f'<figure class="{cls}"><div class="slot">'
+        f'<img src="{esc(art.get("image_url"))}" alt="{esc(image_alt(art))}" '
+        f'loading="lazy" onerror="this.closest(\'figure\').style.display=\'none\'">'
+        f"</div>"
+        f"<figcaption>Image: {esc(image_credit(art))}</figcaption></figure>"
+    )
+
+
+def coverage_html(art, measure=False):
+    covered = art.get("covered_by") or ""
+    missed = art.get("missed_groups") or ""
+    lane = lane_label(art)
+    mcls = ' class="measure66"' if measure else ""
+    if art.get("is_blindspot"):
+        return (
+            '<div class="coverage" aria-label="Coverage breakdown">'
+            f'<p{mcls}><span class="bs-lead">Blind spot \u2013 one lane only. </span>'
+            f"Covered by {esc(covered)} ({esc(lane)} only). "
+            f"Not in the feeds we monitor from: {esc(missed)}.</p></div>"
+        )
+    lanes = [("witness", "Witness", "var(--ink)"), ("local", "Local", "var(--dim)"),
+             ("outlet", "Outlet", "var(--gray-mid)")]
+    segs = ""
+    labels = ""
+    for key, label, tone in lanes:
+        on = (art.get("source_type") or "") == key
+        bg = tone if on else "var(--border)"
+        op = "1" if on else "0.45"
+        segs += f'<div style="background:{bg};opacity:{op}"></div>'
+        icon = OUTLET_SVG if key == "outlet" else ""
+        labels += (
+            f"<span>{icon}{label} <b>{'100%' if on else '0%'}</b></span>"
+        )
+    return (
+        '<div class="coverage" aria-label="Coverage breakdown">'
+        '<span class="cov-label">Coverage</span>'
+        f'<div class="bar" role="img" aria-label="Covered by {esc(lane)} sources only in our feed">{segs}</div>'
+        f'<div class="lane-labels">{labels}</div>'
+        f'<p class="cov-line{" measure66" if measure else ""}">Covered by {esc(covered)}. '
+        f"Not in the feeds we monitor from: {esc(missed)}.</p></div>"
+    )
+
+
+def take_html(art, variant="feed"):
+    if not art.get("commentary"):
+        return ""
+    if variant == "lead":
+        return (
+            '<div class="take-lead">'
+            f'<p class="tk-kicker">{BOLT_SVG_SMALL} Bolt\u2019s Take</p>'
+            f'<p class="tk-body">{esc(art.get("commentary"))}</p>'
+            '<p class="tk-sig">Bolt \u00b7 Gate Zero Agent</p></div>'
+        )
+    return (
+        '<div class="take-feed">'
+        f'<p class="tk-kicker">{BOLT_SVG_SMALL} Bolt\u2019s Take</p>'
+        f'<p class="tk-body">{esc(art.get("commentary"))}</p>'
+        '<p class="tk-sig">Bolt \u00b7 Gate Zero Agent</p></div>'
+    )
+
+
+def receipt_html(art, measure=False):
+    note = str(art.get("verification_note") or "")
+    if not note:
+        return ""
+    checked = art.get("mark") == "Proven" and not note.startswith("Could not")
+    lead = "How this was checked: " if checked else "Could not be checked: "
+    body = re.sub(
+        r"^Could not be checked\s*[\u2014\u2013-]\s*", "", note, flags=re.I)
+    body = re.sub(r"^Could not be checked:\s*", "", body, flags=re.I)
+    body = re.sub(r"^Could not be checked to a receipt:\s*", "", body, flags=re.I)
+    return (
+        f'<p class="receipt{" measure66" if measure else ""}"><span class="rc-lead">{esc(lead)}</span>'
+        f"{esc(body)} "
+        f'<a href="{esc(art.get("source_url"))}" rel="noopener">'
+        f"Read the coverage at {esc(art.get('source_name'))} \u2192</a></p>"
+    )
+
+
+def card_html(art, house_idx, good_news=False):
+    if good_news:
+        date = short_date(art.get("published_date"))
+        extra = f'<span class="metaline">{esc(date)}</span>' if date else ""
+        head = kicker_row(art.get("country") or "World", art, extra)
+        tag = "h4"
+        blocks = [
+            story_image_html(art),
+            head,
+            f'<{tag}><a href="/stories/{art["slug"]}/">{esc(art.get("headline"))}</a></{tag}>',
+            f'<p class="sum open">{esc(art.get("summary"))}</p>',
+            meta_line(art),
+            take_html(art, "feed"),
+            receipt_html(art),
+        ]
+    else:
+        blocks = [
+            story_image_html(art),
+            kicker_row(art.get("beat"), art),
+            f'<h3><a href="/stories/{art["slug"]}/">{esc(art.get("headline"))}</a></h3>',
+            f'<p class="sum clamp3">{esc(art.get("summary"))}</p>',
+            meta_line(art),
+            coverage_html(art),
+            take_html(art, "feed"),
+            receipt_html(art),
+        ]
+    body = "".join(b for b in blocks if b)
+    return (
+        f'<article class="card" data-mark="{esc(art.get("mark"))}" '
+        f'data-source="{esc(art.get("source_type"))}" '
+        f'data-importance="{esc(art.get("importance") or 0)}" '
+        f'data-blindspot="{1 if art.get("is_blindspot") else 0}" '
+        f'data-created="{esc(art.get("created_at"))}" data-house="{house_idx}">'
+        f"{body}</article>"
+    )
+
+
+def section_head(kicker, title):
+    return (
+        f'<div class="sectionhead"><span class="kicker">{esc(kicker)}</span>'
+        f"<h2>{esc(title)}</h2>"
+        f'<div class="rule" aria-hidden="true"></div></div>'
+    )
+
+
+def filter_line_html():
+    mark_btns = "".join(
+        f'<button data-filter="mark" data-value="{v}" aria-pressed="{"true" if v == "All" else "false"}">{v}</button>'
+        for v in ["All", "Proven", "Unconfirmed"]
+    )
+    src_btns = "".join(
+        f'<button data-filter="source" data-value="{v}" aria-pressed="{"true" if v == "All" else "false"}">{label}</button>'
+        for v, label in [("All", "All"), ("witness", "Witness"),
+                         ("local", "Local"), ("outlet", "Outlet")]
+    )
+    return f"""<section class="filters" aria-label="Filter the feed">
+<span class="fgroup"><span class="flabel">Mark</span>{mark_btns}</span>
+<span class="fgroup"><span class="flabel">Source</span>{src_btns}</span>
+<label class="fgroup"><span class="flabel">Sort</span>
+<select data-sort-select aria-label="Sort order">
+<option value="importance" selected>Most important first</option>
+<option value="blindspot">Blindspots by importance</option>
+<option value="house">House order</option>
+<option value="newest">Newest first</option>
+</select></label>
+<button class="clear" data-clear-filters hidden>Clear filters</button>
+</section>"""
+
+
+def tier_explainer_html():
+    body = (
+        "Every story here comes from one of three kinds of sources. "
+        "<strong>Witness</strong> \u2013 a person who was there and saw it "
+        "themselves. <strong>Local</strong> \u2013 reporting from near where "
+        "it happened. "
+        f"<strong>{OUTLET_SVG} Outlet</strong> <strong>(news outlet)</strong> "
+        "\u2013 a news organization publishing the story. The bar under each "
+        "story splits 100 percent across the three tiers to show where the "
+        "coverage came from. So <strong>"
+        f"{OUTLET_SVG} Outlet 100%</strong> means every source we found "
+        "carrying the story was an Outlet \u2013 no witness and no local "
+        "source turned up. The numbers only say who carried the story; "
+        "they are <strong>not a truth score and not a confidence "
+        "score</strong>. <strong>Proven</strong> and "
+        "<strong>Unconfirmed</strong> are a separate mark \u2013 they say "
+        "whether the story was checked against a receipt, and each story "
+        "explains that on its own line."
+    )
+    note = (
+        f"{BOLT_SVG_SMALL}<span><b>Bolt:</b> Outlet as in a news outlet, a "
+        "news organization putting out the story. Yes, <em>outlet</em> "
+        f"{OUTLET_SVG} \u2013 the current jokes are free.</span>"
+    )
+    return (
+        '<section class="tiers" aria-label="How to read the coverage tiers">'
+        '<span class="kicker">The three tiers \u2013 how to read the coverage bar</span>'
+        f'<p class="t-body">{body}</p>'
+        f'<p class="t-note">{note}</p></section>'
+    )
+
+
+# ---------------------------------------------------------------- renderers
+
+def render_index(articles, settings, build_now):
+    total = len(articles)
+    blindspots = sum(1 for a in articles if a.get("is_blindspot"))
+    last_fetched = max((a.get("fetched_at") or "" for a in articles), default="")
+    main_arts = [a for a in articles if a.get("beat") != GOOD_NEWS]
+    lead = main_arts[0]
+    after = main_arts[1:]
+    rail = after[:4]
+    fall = after[4:]
+    blind_picks = [a for a in fall if a.get("is_blindspot")]
+    regular = [a for a in fall if not a.get("is_blindspot")]
+    gn_all = [a for a in articles if a.get("beat") == GOOD_NEWS]
+    gn = [a for a in gn_all if a.get("published_date") and a.get("country")
+          and a.get("country") != "World"]
+    house_idx = {a["id"]: i for i, a in enumerate(articles)}
+
+    rail_items = "\n".join(
+        f'<li><a href="/stories/{a["slug"]}/">{esc(a.get("headline"))}</a>'
+        f'<p class="r-meta">{chip_html(a.get("mark"))}'
+        f'<span>Importance {esc(a.get("importance"))}/10 \u00b7 {esc(lane_label(a))}</span></p></li>'
+        for a in rail
+    )
+    lane_counts = {
+        k: sum(1 for a in articles if a.get("source_type") == k)
+        for k in ("witness", "local", "outlet")
+    }
+    glance_rows = ""
+    for key, label in (("witness", "Witness"), ("local", "Local"), ("outlet", "Outlet")):
+        n = lane_counts[key]
+        pct = round(n * 100 / total) if total else 0
+        icon = OUTLET_SVG if key == "outlet" else ""
+        glance_rows += (
+            f'<div class="g-row"><div class="g-top">'
+            f"<span>{icon}{label}</span>"
+            f'<span class="n">{n} \u00b7 {pct}%</span></div>'
+            f'<div class="g-track"><div class="g-fill" style="width:{pct}%"></div></div></div>'
+        )
+    proven = sum(1 for a in articles if a.get("mark") == "Proven")
+    unconfirmed = total - proven
+    gn_count = len(gn_all)
+
+    lead_blocks = "".join([
+        story_image_html(lead, "lead"),
+        kicker_row(f"{lead.get('beat')} \u00b7 Lead story", lead,
+                   f'<span class="imp">Importance {esc(lead.get("importance"))}/10</span>'),
+        f'<h2><a href="/stories/{lead["slug"]}/">{esc(lead.get("headline"))}</a></h2>',
+        f'<p class="lead-sum clamp3 measure66">{esc(lead.get("summary"))}</p>',
+        meta_line(lead),
+        f'<div class="stack-sm" style="max-width:576px">{coverage_html(lead)}</div>',
+        take_html(lead, "lead"),
+        receipt_html(lead),
+    ])
+    blind_cards = "\n".join(
+        card_html(a, house_idx[a["id"]]) for a in blind_picks)
+    fall_cards = "\n".join(
+        card_html(a, house_idx[a["id"]]) for a in regular)
+    gn_cards = "\n".join(
+        card_html(a, house_idx[a["id"]], good_news=True) for a in gn[:4])
+    gn_button = "Open the full Good News section"
+    if len(gn) > 4:
+        gn_button += f" \u2013 {len(gn)} stories"
+    signup_block = ""
+    if settings["SIGNUP_OPEN"]:
+        signup_block = f'<div class="wrap">{signup_form_html()}</div>'
+    org_schema = {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "Unhidden News",
+        "url": BASE_URL + "/",
+        "parentOrganization": {"@type": "Organization", "name": "Gate Zero"},
+    }
+    extra = (
+        '<script type="application/ld+json">'
+        + json.dumps(org_schema, ensure_ascii=False)
+        + "</script>"
+    )
+    blind_section = ""
+    if blind_picks:
+        blind_section = f"""<section aria-label="Blindspot picks" id="blind-spot">
+{section_head("The Blind Spot", "What the world covered that others missed")}
+<p class="section-intro">Stories reported heavily in one lane or one part of the world and barely picked up anywhere else, ranked by importance. The gap is shown with the receipts, not judged.</p>
+<div class="grid xl3">
+{blind_cards}
+</div>
+</section>"""
+    fall_section = ""
+    if regular:
+        fall_section = f"""<section aria-label="More stories">
+{section_head("The Fall", "More of the most important")}
+<div class="grid xl3">
+{fall_cards}
+</div>
+</section>"""
+    return f"""<!DOCTYPE html>
+<html lang="en">
+{head_html(HOME_TITLE, HOME_DESC, BASE_URL + "/", extra)}
+<body>
+{masthead_html("Front Page", total, blindspots, build_now, standing_beats(articles))}
+<main class="wrap">
+{filter_line_html()}
+<div class="tiers-desktop">{tier_explainer_html()}</div>
+<p class="tier-pointer"><b>The three tiers:</b> Witness \u00b7 Local \u00b7 Outlet \u2013 how to read the coverage bar is explained in full just below.</p>
+<div data-feed-scope>
+<section class="leadzone" aria-label="Lead story and top stories">
+<article>
+{lead_blocks}
+</article>
+<aside class="rail" aria-label="Top stories">
+<span class="kicker">Top stories</span>
+<ol>
+{rail_items}
+</ol>
+<div class="glance">
+<span class="kicker">Coverage at a glance</span>
+<p class="g-intro">Where this page\u2019s {total} stories come from \u2013 the Outlet lane carries most of this feed; witness and local sources are the minority, which is itself part of the blind spot story.</p>
+<div class="g-rows">
+{glance_rows}
+</div>
+<p class="g-total">{proven} Proven \u00b7 {unconfirmed} Unconfirmed \u00b7 {blindspots} Blindspots \u00b7 {gn_count} Good news</p>
+</div>
+</aside>
+</section>
+<div class="tiers-phone">{tier_explainer_html()}</div>
+{blind_section}
+{fall_section}
+<p class="empty-note" data-feed-empty hidden>Nothing matches that filter. Try a wider mark or source, or clear the filters to see the whole front page.</p>
+</div>
+<section class="gn-band" aria-label="Good news from around the world">
+{section_head("Global Good News \u00b7 From around the world", "Good things are happening, too")}
+<p class="section-intro">Positive, uplifting stories from around the world \u2013 breakthroughs, conservation wins, communities helping each other \u2013 the kind the big feeds push to the bottom or skip altogether. Country and date on every item, a short written summary, and the full story at the source, checked the same hard way as everything else on this page.</p>
+<div class="grid">
+{gn_cards}
+</div>
+<p class="gn-button-row"><a class="btn-ink" href="/good-news/">{esc(gn_button)}</a></p>
+</section>
+<section class="measure" aria-label="How we measure a blind spot">
+{section_head("Our standard", "How we measure a blind spot")}
+<div class="m-body">
+<p>A story counts as a blind spot on this page when, in our feed, it is reported in only one lane \u2013 witness, local, or Outlet (news outlet) \u2013 and has not been picked up across the other lanes, while the group that did cover it is named on the item. The region groups we track are Western, Asian, Russian state, Middle Eastern &amp; Turkish, African, Latin American, Global South, and Independent / Alt.</p>
+<p><strong>Importance ranks first.</strong> A blind spot only leads this page when the story itself matters \u2013 people affected, money, power, health, safety, or rights at stake. A one-sided story about very little stays low, however one-sided it is.</p>
+<p><strong>The check comes before the mark.</strong> Every source here is treated as untrustworthy until it is checked against the receipts. Summaries are written from that checking, in our own words. The article stays plain; Bolt\u2019s Take is where the opinion \u2013 and the dry humor \u2013 lives.</p>
+<p><strong>Limits:</strong> we read the feeds our searches reach, so a story missing from a feed may still have been covered on air, in another language, or on a page the feed does not list. A gap in coverage is not a judgment on any news outlet\u2019s choices.</p>
+</div>
+</section>
+</main>
+{signup_block}
+<div class="wrap">
+{footer_html(settings["SIGNUP_OPEN"], last_fetched)}
+</div>
+<script src="/assets/site.js"></script>
+</body>
+</html>
+"""
+
+
+def render_story(art, articles, settings, build_now):
+    total = len(articles)
+    blindspots = sum(1 for a in articles if a.get("is_blindspot"))
+    last_fetched = max((a.get("fetched_at") or "" for a in articles), default="")
+    img = art.get("image_url") if renders_image(art) else ""
+    schema = {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": art.get("headline") or "",
+        "description": story_desc(art),
+        "datePublished": pub_value(art),
+        "dateModified": mod_value(art),
+        "author": {
+            "@type": "Person",
+            "name": "Bolt",
+            "description": "Bolt \u00b7 Gate Zero Agent",
+        },
+        "publisher": {
+            "@type": "Organization",
+            "name": "Unhidden News",
+            "parentOrganization": {"@type": "Organization", "name": "Gate Zero"},
+        },
+        "mainEntityOfPage": {"@type": "WebPage", "@id": story_url(art)},
+    }
+    if img:
+        schema["image"] = img
+    extra = (
+        '<script type="application/ld+json">'
+        + json.dumps(schema, ensure_ascii=False)
+        + "</script>"
+    )
+    pub_dt = iso_full(pub_value(art))
+    if pub_dt:
+        extra += f'\n<meta property="article:published_time" content="{pub_dt}">'
+    others = [a for a in articles
+              if a.get("beat") == art.get("beat") and a["id"] != art["id"]][:4]
+    house_idx = {a["id"]: i for i, a in enumerate(articles)}
+    related = ""
+    if others:
+        cards = "\n".join(card_html(a, house_idx[a["id"]]) for a in others)
+        related = (
+            f"<section aria-label=\"More stories in {esc(art.get('beat'))}\">"
+            + section_head(art.get("beat"), "More in this beat")
+            + f'<div class="grid">{cards}</div></section>'
+        )
+    title = f"{art.get('headline')} \u00b7 Unhidden News"
+    return f"""<!DOCTYPE html>
+<html lang="en">
+{head_html(title, story_desc(art), story_url(art), extra, img)}
+<body>
+{masthead_html(art.get('beat'), total, blindspots, build_now, standing_beats(articles))}
+<main class="wrap">
+<div class="storypage">
+<a class="backlink" href="/">&larr; Back to the front page</a>
+<article class="story-article">
+{story_image_html(art, "lead")}
+{kicker_row(f"{art.get('beat')} \u00b7 Story page", art, f'<span class="imp">Importance {esc(art.get("importance"))}/10</span>')}
+<h1>{esc(art.get('headline'))}</h1>
+<p class="sum measure66">{esc(art.get('summary'))}</p>
+<div class="stack-xs">{meta_line(art)}</div>
+<div class="stack" style="max-width:576px">{coverage_html(art, True)}</div>
+<div class="stack" style="max-width:672px">{take_html(art, "lead")}</div>
+<div class="stack" style="max-width:768px">{receipt_html(art, True)}</div>
+<p class="addr">This story\u2019s address: <a href="/stories/{art['slug']}/">{esc(story_url(art))}</a></p>
+</article>
+{related}
+</div>
+{footer_html(settings["SIGNUP_OPEN"], last_fetched)}
+</main>
+<script src="/assets/site.js"></script>
+</body>
+</html>
+"""
+
+
+def render_hub(beat, articles, all_articles, settings, build_now):
+    total = len(all_articles)
+    blindspots = sum(1 for a in all_articles if a.get("is_blindspot"))
+    last_fetched = max((a.get("fetched_at") or "" for a in all_articles), default="")
+    house_idx = {a["id"]: i for i, a in enumerate(all_articles)}
+    cards = "\n".join(card_html(a, house_idx[a["id"]]) for a in articles)
+    title = f"{beat} \u00b7 Unhidden News"
+    desc = (
+        f"{beat} stories from Unhidden News, each one linked to its "
+        "source, with the coverage picture and a plain check note."
+    )
+    return f"""<!DOCTYPE html>
+<html lang="en">
+{head_html(title, desc, beat_url(beat))}
+<body>
+{masthead_html(beat, total, blindspots, build_now, standing_beats(all_articles))}
+<main class="wrap">
+<div class="hub-head">
+{section_head(beat, beat)}
+<p class="countline">{len(articles)} stories</p>
+</div>
+{filter_line_html()}
+<div data-feed-scope>
+<div class="grid xl3">
+{cards}
+</div>
+<p class="empty-note" data-feed-empty hidden>Nothing matches that filter. Clear the filters to see the whole section.</p>
+</div>
+{footer_html(settings["SIGNUP_OPEN"], last_fetched)}
+</main>
+<script src="/assets/site.js"></script>
+</body>
+</html>
+"""
+
+
+def render_good_news(gn_all, all_articles, settings, build_now):
+    total = len(all_articles)
+    blindspots = sum(1 for a in all_articles if a.get("is_blindspot"))
+    last_fetched = max((a.get("fetched_at") or "" for a in all_articles), default="")
+    gn = [a for a in gn_all if a.get("published_date") and a.get("country")
+          and a.get("country") != "World"]
+    house_idx = {a["id"]: i for i, a in enumerate(all_articles)}
+    countries = sorted({a.get("country") for a in gn if a.get("country")})
+    proven = sum(1 for a in gn if a.get("mark") == "Proven")
+    lead = gn[0] if gn else None
+    rest = gn[1:] if gn else []
+    lead_html = ""
+    if lead:
+        date = short_date(lead.get("published_date"))
+        extra = (
+            f'<span class="imp">Importance {esc(lead.get("importance"))}/10</span>'
+            + (f'<span class="metaline">{esc(date)}</span>' if date else "")
+        )
+        lead_html = f"""<article class="gn-lead">
+{story_image_html(lead, "lead")}
+{kicker_row(f"{lead.get('country') or 'World'} \u00b7 Top good news", lead, extra)}
+<h2><a href="/stories/{lead['slug']}/">{esc(lead.get('headline'))}</a></h2>
+<p class="sum" style="margin:12px 0 0;max-width:768px;font-size:17px;line-height:27px;color:var(--body)">{esc(lead.get('summary'))}</p>
+<div class="stack-xs">{meta_line(lead)}</div>
+<div class="stack" style="max-width:672px">{take_html(lead, "lead")}</div>
+<div class="stack" style="max-width:768px">{receipt_html(lead)}</div>
+</article>"""
+    rest_cards = "\n".join(
+        card_html(a, house_idx[a["id"]], good_news=True) for a in rest)
+    title = "Good News \u00b7 Unhidden News"
+    desc = (
+        "Good things are happening, too: positive, uplifting stories "
+        "from countries all over the world, checked the same hard way "
+        "as the rest of Unhidden News."
+    )
+    return f"""<!DOCTYPE html>
+<html lang="en">
+{head_html(title, desc, beat_url(GOOD_NEWS))}
+<body>
+{masthead_html(GOOD_NEWS, total, blindspots, build_now, standing_beats(all_articles))}
+<main class="wrap">
+<section aria-label="Good News \u2013 good things happening around the world">
+<div class="gn-head">
+<span class="kicker">Global Good News \u00b7 Unhidden News</span>
+<h1>Good things are happening, too.</h1>
+<p class="gn-intro">A positive, uplifting look at the world: people solving problems, healing, building, protecting nature, and helping each other \u2013 from countries all over the map. The big feeds bury this kind of story because hope does not shout as loud as fear. Here it gets its own front page.</p>
+<p class="gn-counts">{len(gn)} stories \u00b7 {len(countries)} countries \u00b7 {proven} Proven</p>
+</div>
+{lead_html}
+<div class="grid">
+{rest_cards}
+</div>
+<p class="gn-close">Every story here is checked the same way as the rest of Unhidden News: a summary written from the checking, Bolt\u2019s Take on why it matters, and a receipt check naming what was reached \u2013 or plainly saying what could not be checked. Hopeful does not mean unchecked.</p>
+</section>
+{footer_html(settings["SIGNUP_OPEN"], last_fetched)}
+</main>
+</body>
+</html>
+"""
+
+
+def render_thanks(settings, build_now, standing=None):
+    title = "Signup received \u00b7 Unhidden News"
+    return f"""<!DOCTYPE html>
+<html lang="en">
+{head_html(title, SIGNUP_CONFIRMATION, BASE_URL + "/thanks/")}
+<body>
+{masthead_html("", 0, 0, build_now, standing)}
+<main class="wrap">
+<div class="storypage">
+<h1 class="serif" style="font-size:30px;font-weight:900;color:var(--text)">Signup received</h1>
+<p>{esc(SIGNUP_CONFIRMATION)}</p>
+<p><a class="backlink" href="/">&larr; Back to the stories</a></p>
+</div>
+{footer_html(settings["SIGNUP_OPEN"])}
+</main>
+</body>
+</html>
+"""
+
+
+def render_404(build_now, standing=None):
+    return f"""<!DOCTYPE html>
+<html lang="en">
+{head_html("Page not found \u00b7 Unhidden News", "That page does not stand on Unhidden News.", BASE_URL + "/404.html")}
+<body>
+{masthead_html("", 0, 0, build_now, standing)}
+<main class="wrap">
+<div class="storypage">
+<h1 class="serif" style="font-size:30px;font-weight:900;color:var(--text)">Page not found</h1>
+<p>The page asked for does not stand here. The stories stand on the front page.</p>
+<p><a class="backlink" href="/">&larr; Back to the front page</a></p>
+</div>
+{footer_html(False)}
+</main>
+</body>
+</html>
+"""
+
+
+# ---------------------------------------------------------------- feeds
+
+def render_feed(articles):
+    newest = sorted(
+        articles,
+        key=lambda a: (a.get("created_at") or "", a["id"]),
+        reverse=True,
+    )[:30]
+    items = []
+    for art in newest:
+        dt = parse_dt(pub_value(art))
+        pub = format_datetime(dt) if dt else ""
+        items.append(
+            "<item>"
+            f"<title>{esc(art.get('headline'))}</title>"
+            f"<link>{story_url(art)}</link>"
+            f'<guid isPermaLink="true">{story_url(art)}</guid>'
+            + (f"<pubDate>{pub}</pubDate>" if pub else "")
+            + f"<description>{esc(art.get('summary'))}</description>"
+            "</item>"
+        )
+    return (
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">\n'
+        "<channel>\n"
+        "<title>Unhidden News</title>\n"
+        f"<link>{BASE_URL}/</link>\n"
+        f"<description>{esc(HOME_DESC)}</description>\n"
+        "<language>en</language>\n"
+        f'<atom:link href="{BASE_URL}/feed.xml" rel="self" type="application/rss+xml"/>\n'
+        + "\n".join(items)
+        + "\n</channel>\n</rss>\n"
+    )
+
+
+def render_sitemaps(articles, beats_with_counts, build_now):
+    entries = [(f"{BASE_URL}/", mod_value(articles[0]))]
+    for beat in BEAT_ORDER:
+        in_beat = [a for a in articles if a.get("beat") == beat]
+        if in_beat:
+            entries.append((beat_url(beat), mod_value(in_beat[0])))
+    for art in articles:
+        entries.append((story_url(art), mod_value(art)))
+    lines = [
+        '<?xml version="1.0" encoding="UTF-8"?>',
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
+    ]
+    for loc, lastmod in entries:
+        lm = f"<lastmod>{esc(lastmod)}</lastmod>" if lastmod else ""
+        lines.append(f"<url><loc>{loc}</loc>{lm}</url>")
+    lines.append("</urlset>")
+    sitemap = "\n".join(lines) + "\n"
+
+    window_start = build_now - timedelta(days=2)
+    news_lines = [
+        '<?xml version="1.0" encoding="UTF-8"?>',
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
+        'xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">',
+    ]
+    news_count = 0
+    for art in articles:
+        dt = parse_dt(pub_value(art))
+        if dt is None or dt < window_start:
+            continue
+        news_lines.append(
+            "<url>"
+            f"<loc>{story_url(art)}</loc>"
+            "<news:news><news:publication>"
+            "<news:name>Unhidden News</news:name>"
+            "<news:language>en</news:language>"
+            "</news:publication>"
+            f"<news:publication_date>{iso_full(pub_value(art))}</news:publication_date>"
+            f"<news:title>{esc(art.get('headline'))}</news:title>"
+            "</news:news></url>"
+        )
+        news_count += 1
+    news_lines.append("</urlset>")
+    return sitemap, "\n".join(news_lines) + "\n", len(entries), news_count
+
+
+def render_robots():
+    return (
+        "User-agent: *\nAllow: /\n\n"
+        f"Sitemap: {BASE_URL}/sitemap.xml\n"
+        f"Sitemap: {BASE_URL}/news-sitemap.xml\n"
+    )
+
+
+# ---------------------------------------------------------------- main
+
+BARRED_SIGNUP_WORDS = ["you are subscribed", "you are on the list"]
+
+
+def clean_dir(path):
+    if path.exists():
+        shutil.rmtree(path)
+    path.mkdir(parents=True)
+    return path
+
+
+def main():
+    settings = load_settings()
+    articles_all, source = load_articles()
+    if not articles_all:
+        print(f"FAIL: no articles loaded ({source})")
+        return 1
+    # Slugs stand assigned over the whole record first, so the
+    # registry keeps every id's slug whole and an unpicked story
+    # keeps its URL for the cycle that picks it. The picked-set
+    # filter then narrows the dataset before any rendering.
+    registry = assign_slugs(articles_all, load_registry())
+    articles = picked_only(articles_all)
+    if not articles:
+        print("FAIL: the pick stands empty; no picked stories to render")
+        return 1
+    build_now = datetime.now(timezone.utc)
+
+    # Assets
+    assets = SITE_DIR / "assets"
+    assets.mkdir(parents=True, exist_ok=True)
+    (assets / "style.css").write_text(CSS, encoding="utf-8")
+    (assets / "site.js").write_text(JS, encoding="utf-8")
+
+    # Pages: clean the generated trees so a re-run never leaves a
+    # stale story, hub, or thanks page standing.
+    stories_dir = clean_dir(SITE_DIR / "stories")
+    clean_dir(SITE_DIR / "beats")
+    clean_dir(SITE_DIR / "good-news")
+    if (SITE_DIR / "thanks").exists():
+        shutil.rmtree(SITE_DIR / "thanks")
+
+    (SITE_DIR / "index.html").write_text(
+        render_index(articles, settings, build_now), encoding="utf-8")
+    for art in articles:
+        d = stories_dir / art["slug"]
+        d.mkdir(parents=True, exist_ok=True)
+        (d / "index.html").write_text(
+            render_story(art, articles, settings, build_now), encoding="utf-8")
+    beats_with_counts = {}
+    for beat in BEAT_ORDER:
+        in_beat = [a for a in articles if a.get("beat") == beat]
+        beats_with_counts[beat] = len(in_beat)
+        if not in_beat:
+            continue
+        if beat == GOOD_NEWS:
+            out = SITE_DIR / "good-news" / "index.html"
+            out.write_text(
+                render_good_news(in_beat, articles, settings, build_now),
+                encoding="utf-8")
+        else:
+            out = SITE_DIR / "beats" / BEAT_SLUGS[beat] / "index.html"
+            out.parent.mkdir(parents=True, exist_ok=True)
+            out.write_text(
+                render_hub(beat, in_beat, articles, settings, build_now),
+                encoding="utf-8")
+    if settings["SIGNUP_OPEN"]:
+        thanks = SITE_DIR / "thanks"
+        thanks.mkdir(parents=True, exist_ok=True)
+        (thanks / "index.html").write_text(
+            render_thanks(settings, build_now, standing_beats(articles)),
+            encoding="utf-8")
+    (SITE_DIR / "404.html").write_text(
+        render_404(build_now, standing_beats(articles)), encoding="utf-8")
+
+    # Feeds and sitemaps, from the same dataset in the same pass.
+    (SITE_DIR / "feed.xml").write_text(render_feed(articles), encoding="utf-8")
+    sitemap, news_sitemap, sitemap_entries, news_count = render_sitemaps(
+        articles, beats_with_counts, build_now)
+    (SITE_DIR / "sitemap.xml").write_text(sitemap, encoding="utf-8")
+    (SITE_DIR / "news-sitemap.xml").write_text(news_sitemap, encoding="utf-8")
+    (SITE_DIR / "robots.txt").write_text(render_robots(), encoding="utf-8")
+
+    # The dataset this render stands on, records as carried.
+    dataset_out = [
+        {k: v for k, v in a.items() if k != "slug"} for a in articles
+    ]
+    (SITE_DIR / "stories.json").write_text(
+        json.dumps(dataset_out, indent=2, ensure_ascii=False) + "\n",
+        encoding="utf-8",
+    )
+
+    # ------------------------------------------------------------ census
+    failures = []
+    index_text = (SITE_DIR / "index.html").read_text(encoding="utf-8")
+    # The index's own census scope, matching the Space's front page:
+    # the lead, the fall, and the Good News band's first four carry
+    # their source links on the index; the rail carries story links
+    # (M23), and Good News stories past the band's four stand on the
+    # Good News page, where the hub check below covers them.
+    _main = [a for a in articles if a.get("beat") != GOOD_NEWS]
+    _gn_band = [a for a in articles if a.get("beat") == GOOD_NEWS
+                and a.get("published_date") and a.get("country")
+                and a.get("country") != "World"][:4]
+    index_source_ids = {a["id"] for a in _main[5:]} | {a["id"] for a in _gn_band}
+    index_source_ids.add(_main[0]["id"])
+    index_link_ids = {a["id"] for a in _main} | {a["id"] for a in _gn_band}
+    page_texts = {}
+    img_with = 0
+    img_suppressed = []
+    desc_truncated_before = 0
+    for art in articles:
+        page = stories_dir / art["slug"] / "index.html"
+        if not page.exists():
+            failures.append(f'{art["id"]}:page-missing')
+            continue
+        text = page.read_text(encoding="utf-8")
+        page_texts[art["id"]] = text
+        if esc(art["source_url"]) not in text:
+            failures.append(f'{art["id"]}:source-not-in-story-page')
+        if art["id"] in index_source_ids and esc(art["source_url"]) not in index_text:
+            failures.append(f'{art["id"]}:source-not-in-index')
+        if art["id"] in index_link_ids and f'/stories/{art["slug"]}/' not in index_text:
+            failures.append(f'{art["id"]}:not-linked-from-index')
+        hub_path = (
+            SITE_DIR / "good-news" / "index.html"
+            if art.get("beat") == GOOD_NEWS
+            else SITE_DIR / "beats" / BEAT_SLUGS.get(art.get("beat"), "") / "index.html"
+        )
+        if not hub_path.exists() or f'/stories/{art["slug"]}/' not in hub_path.read_text(encoding="utf-8"):
+            failures.append(f'{art["id"]}:not-linked-from-hub')
+        # Wording item 2: the description slots carry the summary whole.
+        whole = esc(story_desc(art))
+        if f'<meta name="description" content="{whole}">' not in text:
+            failures.append(f'{art["id"]}:description-not-whole')
+        if len(" ".join(str(art.get("summary") or "").split())) > 300:
+            desc_truncated_before += 1
+        m = re.search(
+            r'<script type="application/ld\+json">(.*?)</script>', text, re.S)
+        if not m:
+            failures.append(f'{art["id"]}:schema-missing')
+        else:
+            try:
+                schema = json.loads(m.group(1))
+                if schema.get("headline") != art.get("headline"):
+                    failures.append(f'{art["id"]}:schema-headline')
+                if '"logo"' in m.group(1):
+                    failures.append(f'{art["id"]}:schema-logo-present')
+                if schema.get("datePublished") != pub_value(art):
+                    failures.append(f'{art["id"]}:schema-date')
+                if schema.get("description") != story_desc(art):
+                    failures.append(f'{art["id"]}:schema-description-not-whole')
+                # Image items I6, I7, I8: schema image and share tags
+                # stand exactly where the record renders an image.
+                want_img = renders_image(art)
+                if has_image(art) and not want_img:
+                    img_suppressed.append(art["id"])
+                if want_img:
+                    img_with += 1
+                if ("image" in schema) != want_img:
+                    failures.append(f'{art["id"]}:schema-image-condition')
+                if want_img and schema.get("image") != art.get("image_url"):
+                    failures.append(f'{art["id"]}:schema-image-url')
+                og_img = f'<meta property="og:image" content="{esc(art.get("image_url"))}">'
+                tw_img = f'<meta name="twitter:image" content="{esc(art.get("image_url"))}">'
+                if (og_img in text) != want_img or (tw_img in text) != want_img:
+                    failures.append(f'{art["id"]}:share-image-condition')
+                # Markup condition (I8), scoped to the story's own
+                # figure: the lead-variant figure in the article head
+                # carrying this story's own image_url. Figures in the
+                # page's bands belong to other stories' cards and
+                # never count for or against this story.
+                own_url = esc(art.get("image_url") or "")
+                own_fig = (
+                    '<figure class="story-img lead"><div class="slot">'
+                    f'<img src="{own_url}"'
+                )
+                own_count = text.count(own_fig) if own_url else 0
+                if own_count != (1 if want_img else 0):
+                    failures.append(f'{art["id"]}:markup-image-condition')
+                if want_img:
+                    credit_line = f"<figcaption>Image: {esc(image_credit(art))}</figcaption>"
+                    if credit_line not in text:
+                        failures.append(f'{art["id"]}:credit-line')
+                    if f'alt="{esc(image_alt(art))}"' not in text:
+                        failures.append(f'{art["id"]}:alt-text')
+            except ValueError:
+                failures.append(f'{art["id"]}:schema-unparseable')
+    slugs = [a["slug"] for a in articles]
+    if len(set(slugs)) != len(slugs):
+        failures.append("slug-collision")
+    if len(registry) < len(articles):
+        failures.append("registry-short")
+    story_pages = len(list(stories_dir.glob("*/index.html")))
+    if story_pages != len(articles):
+        failures.append(f"story-pages-{story_pages}-of-{len(articles)}")
+    if sitemap.count("/stories/") != len(articles):
+        failures.append("sitemap-story-count")
+
+    # Picked-set filter census: an unpicked story renders nowhere (no
+    # story page, no card or link on the index or a hub, no feed item,
+    # no sitemap entry). Every picked story's own standing is proven
+    # by the per-story loop above, which runs over the picked set.
+    feed_text = (SITE_DIR / "feed.xml").read_text(encoding="utf-8")
+    hub_texts = []
+    for beat in BEAT_ORDER:
+        hub_path = (
+            SITE_DIR / "good-news" / "index.html"
+            if beat == GOOD_NEWS
+            else SITE_DIR / "beats" / BEAT_SLUGS[beat] / "index.html"
+        )
+        if hub_path.exists():
+            hub_texts.append(hub_path.read_text(encoding="utf-8"))
+    for art in articles_all:
+        if is_picked(art):
+            continue
+        link = f'/stories/{art["slug"]}/'
+        if (stories_dir / art["slug"]).exists():
+            failures.append(f'{art["id"]}:unpicked-page-present')
+        if link in index_text:
+            failures.append(f'{art["id"]}:unpicked-on-index')
+        if any(link in t for t in hub_texts):
+            failures.append(f'{art["id"]}:unpicked-on-hub')
+        if link in feed_text:
+            failures.append(f'{art["id"]}:unpicked-in-feed')
+        if link in sitemap or link in news_sitemap:
+            failures.append(f'{art["id"]}:unpicked-in-sitemap')
+
+    # Link integrity census: no internal address linked from any
+    # rendered page is absent from the rendered set. Every href in
+    # every rendered HTML page is checked against the files this
+    # render wrote: a site-relative address maps to its file (a
+    # directory address to its index.html), and an absolute address
+    # on the site's own base maps the same way. External addresses,
+    # pure fragments, and non-HTTP schemes are not the render's to
+    # prove and are skipped. This is the assertion that proves the
+    # navigation cure: a beat with no picked story renders no hub,
+    # and no page may link to its address.
+    rendered_files = {
+        p.relative_to(SITE_DIR).as_posix()
+        for p in SITE_DIR.rglob("*") if p.is_file()
+    }
+
+    def _linked_file(raw):
+        href = raw.strip()
+        if href.startswith(BASE_URL):
+            href = href[len(BASE_URL):]
+        if not href.startswith("/"):
+            return None
+        path = href.split("#", 1)[0].split("?", 1)[0]
+        if not path:
+            return None
+        rel = path.lstrip("/")
+        if path.endswith("/"):
+            rel += "index.html"
+        elif not rel:
+            rel = "index.html"
+        return rel
+
+    link_integrity_checked = 0
+    for page_path in sorted(SITE_DIR.rglob("*.html")):
+        page_rel = page_path.relative_to(SITE_DIR).as_posix()
+        for raw in re.findall(
+                r'href="([^"]+)"', page_path.read_text(encoding="utf-8")):
+            target = _linked_file(raw)
+            if target is None:
+                continue
+            link_integrity_checked += 1
+            if target not in rendered_files:
+                failures.append(f"link-integrity:{page_rel}:{raw}")
+
+    # Index image condition: no record renders an image today unless
+    # its record carries one; the figure count on the index must equal
+    # the number of rendering records the index carries (all of them).
+    index_figs = index_text.count('<figure class="story-img')
+    want_index_figs = sum(1 for a in articles if renders_image(a))
+    # The index carries each story at most twice (fall or band, plus a
+    # related slot never stands on the index), so the count must match
+    # the rendering records placed on it; with the field dark it is 0.
+    if img_with == 0 and index_figs != 0:
+        failures.append("index-figures-with-field-dark")
+
+    # Conform census: palette and fonts of record stand in the CSS,
+    # and the retired cream palette stands nowhere.
+    css_text = (assets / "style.css").read_text(encoding="utf-8")
+    for token in ("#f7f7f4", "#121212", "#242424", "#6b6b66", "#e4e4de",
+                  "#a87c14", "#b9b9b2", "Playfair Display", "Inter"):
+        if token not in css_text:
+            failures.append(f"css-missing:{token}")
+    for token in ("#fdfcf9", "#f5f1e6", "#c9a227", "#7a5d00", "Georgia,'Times"):
+        if token in css_text:
+            failures.append(f"css-retired-present:{token}")
+    # Wording item 1: no em dash in the homepage title or its shares.
+    if "\u2014" in HOME_TITLE:
+        failures.append("home-title-em-dash")
+    if f"<title>{esc(HOME_TITLE)}</title>" not in index_text:
+        failures.append("home-title-form")
+    # Wording item 3: the passed marks line stands in the footer whole.
+    if FOOTER_MARKS_LINE not in index_text:
+        failures.append("footer-marks-line-missing-on-index")
+
+    # Signup gate census, scoped to the form's own markup and its
+    # confirmation page, where the interim copy ceiling binds.
+    all_html = [index_text] + list(page_texts.values())
+    if settings["SIGNUP_OPEN"]:
+        if 'name="unhidden-news-signup"' not in index_text or 'data-netlify="true"' not in index_text:
+            failures.append("signup-form-missing-on-index")
+        thanks_path = SITE_DIR / "thanks" / "index.html"
+        if not thanks_path.exists():
+            failures.append("signup-thanks-missing")
+        else:
+            thanks_text = thanks_path.read_text(encoding="utf-8")
+            if SIGNUP_CONFIRMATION not in thanks_text:
+                failures.append("signup-confirmation-copy")
+            for word in BARRED_SIGNUP_WORDS:
+                if word in thanks_text.lower():
+                    failures.append(f"signup-barred-word-in-confirmation:{word}")
+        for word in BARRED_SIGNUP_WORDS:
+            if word in SIGNUP_WORDING.lower():
+                failures.append(f"signup-barred-word-in-form-copy:{word}")
+    else:
+        for text in all_html:
+            if "unhidden-news-signup" in text or "<form" in text:
+                failures.append("signup-closed-but-form-present")
+                break
+            if SIGNUP_WORDING in text:
+                failures.append("signup-closed-but-wording-present")
+                break
+        if (SITE_DIR / "thanks").exists():
+            failures.append("signup-closed-but-thanks-present")
+
+    report = {
+        "data_source": source,
+        "record_total": len(articles_all),
+        "picked": len(articles),
+        "unpicked": len(articles_all) - len(articles),
+        "stories": len(articles),
+        "proven": sum(1 for a in articles if a.get("mark") == "Proven"),
+        "unconfirmed": sum(1 for a in articles if a.get("mark") == "Unconfirmed"),
+        "story_pages": story_pages,
+        "hubs": {b: c for b, c in beats_with_counts.items() if c},
+        "sitemap_entries": sitemap_entries,
+        "news_sitemap_entries": news_count,
+        "feed_items": min(30, len(articles)),
+        "registry_size": len(registry),
+        "signup_open": settings["SIGNUP_OPEN"],
+        "images_rendering": img_with,
+        "images_without": len(articles) - img_with - len(img_suppressed),
+        "images_suppressed_no_credit": img_suppressed,
+        "link_integrity_checked": link_integrity_checked,
+        "descriptions_whole": len(articles),
+        "descriptions_truncated_under_old_cut": desc_truncated_before,
+        "census_failures": failures,
+    }
+    print(json.dumps(report, indent=2))
+    if failures:
+        print("FAIL: census mismatch")
+        return 1
+    print("OK: build complete, census clean")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

@@ -779,6 +779,20 @@ def article_href(art):
     return f"/articles/{art['slug']}/"
 
 
+def headline_href_for(art, article_ids):
+    """The headline rule, one form site-wide (the article-link
+    cure, 2026-12-03): a story's headline, on every card and in
+    every bespoke headline block, links to its article where the
+    article stands and to its story page where it does not. The
+    rule first stood only on the front page's lead and the day's
+    cards; every other card defaulted to the story page, so a
+    story whose article stood read as a story with no road
+    onward. The census asserts this rule over the rendered set."""
+    if article_ids and art["id"] in article_ids:
+        return article_href(art)
+    return f'/stories/{art["slug"]}/'
+
+
 def beat_href(beat):
     if beat == GOOD_NEWS:
         return "/good-news/"
@@ -2075,10 +2089,7 @@ def render_index(articles, settings, build_now, day_arts=None,
     last_fetched = max((a.get("fetched_at") or "" for a in articles), default="")
     main_arts = [a for a in articles if a.get("beat") != GOOD_NEWS]
     lead = day_arts[0] if day_arts else main_arts[0]
-    lead_href = (
-        article_href(lead) if lead["id"] in article_ids
-        else f'/stories/{lead["slug"]}/'
-    )
+    lead_href = headline_href_for(lead, article_ids)
     after = [a for a in main_arts if a["id"] != lead["id"]]
     rail = after[:4]
     fall = after[4:]
@@ -2090,7 +2101,7 @@ def render_index(articles, settings, build_now, day_arts=None,
     house_idx = {a["id"]: i for i, a in enumerate(articles)}
 
     rail_items = "\n".join(
-        f'<li><a href="/stories/{a["slug"]}/">{esc(a.get("headline"))}</a>'
+        f'<li><a href="{headline_href_for(a, article_ids)}">{esc(a.get("headline"))}</a>'
         f'<p class="r-meta">{chip_html(a.get("mark"))}'
         f'<span>Importance {esc(a.get("importance"))}/10 \u00b7 {esc(lane_label(a))}</span></p></li>'
         for a in rail
@@ -2126,11 +2137,17 @@ def render_index(articles, settings, build_now, day_arts=None,
         receipt_html(lead),
     ])
     blind_cards = "\n".join(
-        card_html(a, house_idx[a["id"]]) for a in blind_picks)
+        card_html(a, house_idx[a["id"]],
+                  headline_href=headline_href_for(a, article_ids))
+        for a in blind_picks)
     fall_cards = "\n".join(
-        card_html(a, house_idx[a["id"]]) for a in regular)
+        card_html(a, house_idx[a["id"]],
+                  headline_href=headline_href_for(a, article_ids))
+        for a in regular)
     gn_cards = "\n".join(
-        card_html(a, house_idx[a["id"]], good_news=True) for a in gn[:4])
+        card_html(a, house_idx[a["id"]], good_news=True,
+                  headline_href=headline_href_for(a, article_ids))
+        for a in gn[:4])
     gn_button = "Open the full Good News section"
     if len(gn) > 4:
         gn_button += f" \u2013 {len(gn)} stories"
@@ -2154,9 +2171,7 @@ def render_index(articles, settings, build_now, day_arts=None,
         day_cards = "\n".join(
             card_html(
                 a, house_idx[a["id"]],
-                headline_href=(
-                    article_href(a) if a["id"] in article_ids
-                    else f'/stories/{a["slug"]}/'))
+                headline_href=headline_href_for(a, article_ids))
             for a in day_arts[1:])
         if len(day_arts) >= day_total:
             day_line = f"All {day_total} of today\u2019s picks stand here."
@@ -2308,7 +2323,10 @@ def render_story(art, articles, settings, build_now, article_ids=None):
     house_idx = {a["id"]: i for i, a in enumerate(articles)}
     related = ""
     if others:
-        cards = "\n".join(card_html(a, house_idx[a["id"]]) for a in others)
+        cards = "\n".join(
+            card_html(a, house_idx[a["id"]],
+                      headline_href=headline_href_for(a, article_ids))
+            for a in others)
         related = (
             f"<section aria-label=\"More stories in {esc(art.get('beat'))}\">"
             + section_head(art.get("beat"), "More in this beat")
@@ -2474,7 +2492,10 @@ def render_hub(beat, articles, all_articles, settings, build_now,
     blindspots = sum(1 for a in articles if a.get("is_blindspot"))
     last_fetched = max((a.get("fetched_at") or "" for a in all_articles), default="")
     house_idx = {a["id"]: i for i, a in enumerate(all_articles)}
-    cards = "\n".join(card_html(a, house_idx[a["id"]]) for a in articles)
+    cards = "\n".join(
+        card_html(a, house_idx[a["id"]],
+                  headline_href=headline_href_for(a, article_ids))
+        for a in articles)
     title = f"{beat} \u00b7 Unhidden News"
     desc = (
         f"{beat} stories from Unhidden News, each one linked to its "
@@ -2531,14 +2552,16 @@ def render_good_news(gn_all, all_articles, settings, build_now,
         lead_html = f"""<article class="gn-lead">
 {story_image_html(lead, "lead")}
 {kicker_row(f"{lead.get('country') or 'World'} \u00b7 Top good news", lead, extra)}
-<h2><a href="/stories/{lead['slug']}/">{esc(lead.get('headline'))}</a></h2>
+<h2><a href="{headline_href_for(lead, article_ids)}">{esc(lead.get('headline'))}</a></h2>
 <p class="sum" style="margin:12px 0 0;max-width:768px;font-size:17px;line-height:27px;color:var(--body)">{esc(lead.get('summary'))}</p>
 <div class="stack-xs">{meta_line(lead)}</div>
 <div class="stack" style="max-width:672px">{take_html(lead, "lead")}</div>
 <div class="stack" style="max-width:768px">{receipt_html(lead)}</div>
 </article>"""
     rest_cards = "\n".join(
-        card_html(a, house_idx[a["id"]], good_news=True) for a in rest)
+        card_html(a, house_idx[a["id"]], good_news=True,
+                  headline_href=headline_href_for(a, article_ids))
+        for a in rest)
     title = "Good News \u00b7 Unhidden News"
     desc = (
         "Good things are happening, too: positive, uplifting stories "
@@ -2588,7 +2611,10 @@ def render_blindspots(blind_arts, all_articles, settings, build_now,
     last_fetched = max(
         (a.get("fetched_at") or "" for a in all_articles), default="")
     house_idx = {a["id"]: i for i, a in enumerate(all_articles)}
-    cards = "\n".join(card_html(a, house_idx[a["id"]]) for a in blind_arts)
+    cards = "\n".join(
+        card_html(a, house_idx[a["id"]],
+                  headline_href=headline_href_for(a, article_ids))
+        for a in blind_arts)
     title = "Blindspots \u00b7 Unhidden News"
     desc = (
         "The blind spots: stories reported heavily in one lane or one "
@@ -2976,14 +3002,26 @@ def main():
             failures.append(f'{art["id"]}:source-not-in-story-page')
         if art["id"] in index_source_ids and esc(art["source_url"]) not in index_text:
             failures.append(f'{art["id"]}:source-not-in-index')
-        if art["id"] in index_link_ids and f'/stories/{art["slug"]}/' not in index_text:
+        # Linked-from-index and linked-from-hub, in the cured
+        # form (the article-link cure, 2026-12-03): a story counts
+        # as linked from the index and from its hub by its
+        # headline road, the article's address where its article
+        # stands and the story page's address where it does not.
+        # The pre-cure form named the story page's address alone,
+        # which the cured headline rule cannot carry for an
+        # article-standing story; the guarantee's substance, that
+        # no standing story is stranded from the index or its
+        # hub, stands whole, and the story page's own inbound
+        # road is asserted by the article census's pair checks
+        # and the weave census below.
+        if art["id"] in index_link_ids and headline_href_for(art, article_ids) not in index_text:
             failures.append(f'{art["id"]}:not-linked-from-index')
         hub_path = (
             SITE_DIR / "good-news" / "index.html"
             if art.get("beat") == GOOD_NEWS
             else SITE_DIR / "beats" / BEAT_SLUGS.get(art.get("beat"), "") / "index.html"
         )
-        if not hub_path.exists() or f'/stories/{art["slug"]}/' not in hub_path.read_text(encoding="utf-8"):
+        if not hub_path.exists() or headline_href_for(art, article_ids) not in hub_path.read_text(encoding="utf-8"):
             failures.append(f'{art["id"]}:not-linked-from-hub')
         # Wording item 2: the description slots carry the summary whole.
         whole = esc(story_desc(art))
@@ -3253,6 +3291,79 @@ def main():
         )
         if not hub_path.exists() or article_href(art) not in hub_path.read_text(encoding="utf-8"):
             failures.append(f'{art["id"]}:article-not-linked-from-hub')
+
+    # Article-link census (the article-link cure, 2026-12-03):
+    # the headline rule (headline_href_for) stands asserted over
+    # the whole rendered set. Every rendered card of a story
+    # carries the article's address as its headline href where
+    # the story's article stands, and the story page's address
+    # where it does not; the front page's rail items and the
+    # Good News page's lead, bespoke headline blocks carrying
+    # the same rule, are read in their own forms; every story
+    # page whose article stands carries its full-article link;
+    # and no page anywhere links to the article address of a
+    # story whose article does not stand (the held-article
+    # guard: a held article's address answers nothing, so a
+    # link to it would be a dead end).
+    card_block_re = re.compile(
+        r'<article class="card"[^>]*data-house="(\d+)"[^>]*>(.*?)</article>',
+        re.S)
+    card_head_re = re.compile(r'<h[34]><a href="([^"]+)">')
+    house_by_idx = {i: a for i, a in enumerate(articles)}
+    all_page_texts = {}
+    for page_path in sorted(SITE_DIR.rglob("*.html")):
+        rel = page_path.relative_to(SITE_DIR).as_posix()
+        all_page_texts[rel] = page_path.read_text(encoding="utf-8")
+    for rel, text in all_page_texts.items():
+        for m in card_block_re.finditer(text):
+            cart = house_by_idx.get(int(m.group(1)))
+            if cart is None:
+                failures.append(f"card-house-unknown:{rel}:{m.group(1)}")
+                continue
+            hm = card_head_re.search(m.group(2))
+            if not hm:
+                failures.append(f'{cart["id"]}:card-headline-link-missing:{rel}')
+            elif hm.group(1) != headline_href_for(cart, article_ids):
+                failures.append(
+                    f'{cart["id"]}:card-headline-href:{rel}:{hm.group(1)}')
+    by_headline = {esc(a.get("headline")): a for a in articles}
+    for m in re.finditer(
+            r'<li><a href="([^"]+)">([^<]+)</a><p class="r-meta">',
+            index_text):
+        rart = by_headline.get(m.group(2))
+        if rart is not None and m.group(1) != headline_href_for(
+                rart, article_ids):
+            failures.append(
+                f'{rart["id"]}:rail-headline-href:{m.group(1)}')
+    gn_page_text = all_page_texts.get("good-news/index.html", "")
+    gn_lead_m = re.search(
+        r'<article class="gn-lead">(.*?)</article>', gn_page_text, re.S)
+    if gn_lead_m:
+        gn_candidates = [
+            a for a in articles
+            if a.get("beat") == GOOD_NEWS and a.get("published_date")
+            and a.get("country") and a.get("country") != "World"]
+        if gn_candidates:
+            gn_lead = gn_candidates[0]
+            hm = re.search(r'<h2><a href="([^"]+)">', gn_lead_m.group(1))
+            if not hm:
+                failures.append(f'{gn_lead["id"]}:gn-lead-link-missing')
+            elif hm.group(1) != headline_href_for(gn_lead, article_ids):
+                failures.append(
+                    f'{gn_lead["id"]}:gn-lead-headline-href:{hm.group(1)}')
+    for art in articles:
+        if art["id"] in article_ids:
+            full_link = (
+                f'<p class="pagelink"><a href="{article_href(art)}">'
+                "Read the full article:")
+            if full_link not in page_texts.get(art["id"], ""):
+                failures.append(f'{art["id"]}:story-full-article-link')
+        else:
+            alink = article_href(art)
+            for rel, text in all_page_texts.items():
+                if alink in text:
+                    failures.append(
+                        f'{art["id"]}:article-linked-not-standing:{rel}')
 
     # Weave census (W9): over the rendered set, no page stands alone
     # (every page but the homepage carries an inbound link), no page

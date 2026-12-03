@@ -151,6 +151,17 @@ every rendered page: a load that fails now leaves the figure,
 its alt text, and its credit line standing, and the failure
 reads as a failure.
 
+The article-link cure (2026-12-03): a story's headline links
+to its article where the article stands and to its story page
+where it does not, on every surface: every card, the front
+page's rail, and the Good News page's lead. The rule first
+stood only on the front page's lead and the day's cards, and
+every other card defaulted to the story page, so a story whose
+article stood read as a story with no road onward. The census
+asserts the rule over the rendered set, card by card, and bars
+any link to the article address of a story whose article does
+not stand.
+
 Dates, one rule from the one record: a story's publish value is its
 `published_date` where the record carries one, else its
 `created_at`; its modified value is its `fetched_at` only where the

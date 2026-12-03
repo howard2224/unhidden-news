@@ -44,27 +44,76 @@ picked-set filter: only records carrying the News desk's pick
 mark, `site_pick` standing true, render. The desk's pickbest
 action sets the mark on the Space side and the pick accumulates,
 so the site carries the picked set as it grows, cycle over cycle.
+
+Standing then runs through the publish ledger (section 3): a
+picked story's page stands in the render when the ledger records
+it published on or before the render's day, or when this cycle's
+allowance admits it (the cadence, section 6). Every admitted story
+also carries an article page at `/articles/<id>-<slug>/`, the
+fuller telling built from the same record in the article
+standard's shape: the record's facts at full length, its coverage
+picture with who covered the story and who missed it, the check
+standing in plain words, Bolt's Take under its own name, and the
+sources list at the end (the original source linked first, every
+addressed receipt linked, dockets and documents named in the text
+where no address stands), with the share ways standing in the
+closing stretch beside the sources (X, Facebook, WhatsApp, and
+email, each a plain share-intent link carrying the article's own
+canonical address, plus the copy-link way beside them as a
+reader's tool; no platform scripts, no trackers, no widgets). An
+article is admitted only where the story's record is complete for
+the article standard; where the record lacks what the article
+needs, the article holds, named in the cycle report as held for
+the record, and the story page stands regardless. The weave
+computes in the same pass: each article links to its story page,
+its beat hub, and its related set (same beat first, shared subject
+second, never random, never newest by default), each story page
+links to its article where the article stands, and the hubs link
+down to every article they hold. The front page carries the day's
+picks in pick-rank order (the picks whose pick day, the record's
+own `picked_date`, is the render day), each headline the hyperlink
+to its article where the article stands and to its story page
+where it does not; the catalogue stands behind the front page,
+and the front page's sections below the day's stories keep their
+standing forms over the catalogue.
+
 The script writes the whole site at the folder root:
-`index.html`, one page per story under `stories/`, a hub per beat
+`index.html`, one page per story under `stories/`, one page per
+article under `articles/`, a hub per beat
 under `beats/` with the Good News front at `good-news/`, `feed.xml`,
 `sitemap.xml`, `news-sitemap.xml`, `robots.txt`, `404.html`, the
 assets, and `stories.json`, the dataset the render stands on. Both
 sitemaps generate inside this same pass from the same dataset the
 pages render from, so a sitemap can never disagree with the story
 set the site serves; the news sitemap carries the last two days of
-stories as the dataset stands at the run.
+stories as the dataset stands at the run, article entries riding
+it beside their stories inside the same window, and the standard
+sitemap carries every standing article beside its story.
 
-The script then runs the census: every picked story's source link
-stands in its story page and in the index, every picked story is
+The script then runs the census: every standing story's source link
+stands in its story page and in the index, every standing story is
 linked from the index and from its beat hub, every story page's
 NewsArticle schema parses and matches its record (headline, dates,
 image field exactly where the record carries one, no logo field),
-the sitemap's story count matches the picked set, no unpicked
+the sitemap's story count matches the standing set, no unpicked
 story stands anywhere (no page, no index or hub link, no feed
-item, no sitemap entry), and the signup gate state matches the
+item, no sitemap entry), no picked-but-unadmitted story stands
+anywhere either, every article stands exactly where the ledger
+admits it and carries its sources list with the original source
+first, all four share ways and the copy-link way each holding its
+own canonical address, its schema in the standard's shape with the
+article's own address as its main entity, and its pair links both
+ways, the weave's orphan, dead-end, and unreachable counts over
+the rendered set stand at zero with no page deeper than three
+steps from the homepage, and the signup gate state matches the
 flag (below). The script prints a JSON report (record total,
-picked and unpicked counts, the picked set's marks split) and
-exits non-zero on any miss.
+picked and unpicked counts, the picked set's marks split, and the
+cycle block: the day, the stretch, the cycle's share, the admitted
+and held story ids, the article landings, the held-for-record and
+held-for-cadence ids, and the day's running counts) and
+exits non-zero on any miss. The ledger is written back only when
+the census passes, so a failed cycle records nothing it did not
+land.
 
 Fences the build holds: story text is the record's text, never
 rewritten; source links stand exactly as the record carries them;
@@ -82,9 +131,9 @@ and sitemaps all render from those two values, so the three agree.
 
 ### 3. State files: carry forward, never regenerate
 
-Two files are state, not output. Any fresh build folder receives
-both before `build.py` runs, and the six-hour pipeline preserves
-both across runs:
+Three files are state, not output. Any fresh build folder receives
+all three before `build.py` runs, and the six-hour pipeline preserves
+all three across runs:
 
 - `slug-registry.json` (site root; ships with the site build).
   Maps each story id to its URL slug. Slugs stand assigned over
@@ -95,6 +144,17 @@ both across runs:
   every later run, even if the headline is edited afterward.
   Never delete or regenerate this file; a lost registry breaks
   every published URL.
+- `publish-ledger.json` (site root; ships with the site build).
+  The admission record: one entry per picked story, carrying its
+  pick day (the record's own `picked_date` as the basis, null on
+  the catalogue picks that predate the field), the day its story
+  page first stood with the basis for that date, and the day its
+  article page first stood. The ledger is the cadence's memory:
+  the day's admission count is read off it, standing is read off
+  it, and a cycle writes back only what that cycle itself admitted,
+  in the same run that first renders it, after the census passes.
+  Never delete or regenerate this file; a lost ledger loses the
+  day counts and the first-published dates with it.
 - `build/settings.json`. The build flags. The build reads this
   file and never writes it, so a flag's state survives every run.
 
@@ -167,21 +227,69 @@ at news.followyourwill.com): the whole folder, `slug-registry.json`
 included, with `build/` carried as pipeline state for the next
 run. The Netlify copy stands as staging only.
 
-Cadence (Will's ruling, 2026-12-03): the site's road is a SIX
-HOUR picked cycle, in place of the hourly full-feed road this
-runbook first named. One cycle is the whole road in order: pull
-(step 1), filter to the picked set and render with census
-(step 2), push to the GitHub Pages destination, and verify at
-the live address (the served front page carries the picked set
-only, the picked count standing in its totals). The desk's
-pickbest runs on the Space side on its own six-hour schedule
-beside the Space's hourly refresh, which stands untouched: the
-refresh is the record's own cadence and keeps the full record
-current for the pick to draw from, while the site renders only
-what the pick has marked. An out-of-cycle run lands when the
-News desk calls one for a lead story; a failed run or a failed
-census stops the cycle before the push and reports at once with
-its cause. The signup flag opens only per section 4. Titles and descriptions on the pages stand as
-placeholders of record, filled from each story's own headline and
-summary, until the Writing gate's wording lands through the Search
-desk's lane.
+Cadence (Will's rulings, 2026-12-03, in their final steered
+form): the site's road is a SIX HOUR picked cycle, in place of
+the hourly full-feed road this runbook first named. One cycle is
+the whole road in order: pull (step 1), admit against the ledger
+and render with census (step 2), push to the GitHub Pages
+destination, and verify at the live address (the served front
+page carries the day's picks at its head and the standing
+catalogue behind them). The desk's pickbest runs on the Space
+side on its own six-hour schedule beside the Space's hourly
+refresh, which stands untouched: the refresh is the record's own
+cadence and keeps the full record current for the pick to draw
+from, while the site renders only what the pick has marked and
+the ledger has admitted.
+
+The publishing number is TEN a day, period, across everything:
+ten picked stories admitted to the site per day (America/Chicago),
+counted by story on the publish ledger. Each admitted story
+carries its hyperlink on the front page and its article as the
+same publish; the article does not count separately against the
+ten, it rides with its story, subject to the held-for-record rule
+(an article whose record is incomplete holds, named by id in the
+cycle report, and the pair completes on the day the article
+lands). A figure of twelve pairs a day stands in the history of
+this ruling as the discussion's recommended figure only; it
+governs nothing on this road.
+
+The ten land on a weighted rhythm, the frequency rising during
+the day and thinning overnight: the day splits into two stretches
+on the standing cycle anchors (about 00:42, 06:42, 12:42, and
+18:42 Central). The overnight stretch carries the 00:42 cycle
+with an allowance of two; the daytime stretch carries the 06:42,
+12:42, and 18:42 cycles with an allowance of eight, spaced evenly
+across them as three, three, two. Each cycle admits its even
+share of its stretch's remaining allowance over the stretch's
+remaining cycles, rounded up, and five admissions stand as the
+outer ceiling on any one cycle, so no cycle floods the day. (An
+earlier flat share, three-three-two-two across the four cycles,
+stands superseded by this weighted rhythm and governs nothing.)
+Admissions fill in pick-rank order: importance first, Proven
+before Unconfirmed at equal standing, a blind spot ahead, one
+Good News slot held, aim_attention ahead at equal standing; the
+Iowa pair stands first in the expansion queue when their pick
+lands. Excess holds to a later cycle, named by id in the cycle
+report, which also states the stretch, the cycle's share, and the
+day's running count of story admissions and article landings, so
+the day's total publish count reads plainly against the ten.
+Catalogue article completions (articles for stories already
+standing) ride the same cycles under the per-cycle governor of
+five, in queue order, and are counted in the report beside the
+day's story admissions. On the road's first day, which began
+mid-day 2026-12-03 after the overnight stretch had passed, the
+day's ten spread evenly over the day's remaining cycles instead,
+a partial day under the new rhythm; from the next full day the
+weighted rhythm runs whole. The front page carries the day's
+ten: the picks whose pick day (the record's `picked_date`) is the
+render day, in pick-rank order; where the day's pick stands short
+of ten, the front page carries what the day holds and its count
+line says so, never backfilling from earlier days.
+
+An out-of-cycle run lands when the News desk calls one for a
+lead story; a failed run or a failed census stops the cycle
+before the push and reports at once with its cause. The signup
+flag opens only per section 4. Titles and descriptions on the
+pages stand as placeholders of record, filled from each story's
+own headline and summary, until the Writing gate's wording lands
+through the Search desk's lane.

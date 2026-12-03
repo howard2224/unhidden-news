@@ -309,6 +309,34 @@ figure.story-img figcaption{margin-top:6px;font-size:12px;color:var(--dim)}
   text-decoration:underline;text-decoration-color:var(--accent);
   text-underline-offset:2px}
 
+/* Article page pieces: subheads, the sources list, the share ways,
+   and the weave block */
+.story-article h2.sub{font-size:22px;line-height:1.3;font-weight:700;
+  color:var(--text);margin:32px 0 0}
+.sources{margin-top:32px;border-top:1px solid var(--border);padding-top:8px}
+.sources ul{margin:10px 0 0;padding-left:20px;font-size:14px;
+  line-height:1.65;color:var(--body)}
+.sources li{margin-top:6px}
+.sources a{font-weight:500;color:var(--body);text-decoration:underline;
+  text-decoration-color:var(--accent);text-underline-offset:2px}
+.shareways{margin-top:24px;border-top:1px solid var(--border);
+  padding-top:16px;display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px}
+.shareways .sw-label{font-size:12px;font-weight:700;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--accent)}
+.shareways a{font-size:13.5px;font-weight:600;color:var(--body);
+  text-decoration:underline;text-decoration-color:var(--accent);
+  text-underline-offset:2px}
+.shareways a:hover{color:var(--accent)}
+.weave{margin-top:40px;border-top:2px solid var(--text);padding-top:8px}
+.weave ul{list-style:none;margin:12px 0 0;padding:0}
+.weave li{border-bottom:1px solid var(--border);padding:12px 0}
+.weave li a{font-family:"Playfair Display",Georgia,serif;font-size:17px;
+  line-height:1.4;font-weight:700;color:var(--text);text-decoration:none}
+.weave li a:hover{text-decoration:underline;text-decoration-color:var(--accent);
+  text-underline-offset:4px}
+.weave .w-kind{font-size:11px;font-weight:600;letter-spacing:.1em;
+  text-transform:uppercase;color:var(--dim);margin-right:8px}
+
 /* Hub head */
 .hub-head{margin-top:40px}
 .hub-head .countline{margin-top:16px;font-size:13px;color:var(--dim)}

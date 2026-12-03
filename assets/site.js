@@ -93,3 +93,22 @@
   readHash();
   apply();
 })();
+
+/* The copy-link way on article pages: a plain anchor carrying the
+   article's own address; the script adds only the clipboard act,
+   and without it the anchor still stands as a working link. No
+   platform script, no tracker, no embedded widget stands anywhere
+   in this file. */
+(function () {
+  document.querySelectorAll('[data-copy-link]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      if (!(navigator.clipboard && navigator.clipboard.writeText)) return;
+      e.preventDefault();
+      navigator.clipboard.writeText(a.href).then(function () {
+        var old = a.textContent;
+        a.textContent = 'Link copied';
+        setTimeout(function () { a.textContent = old; }, 2000);
+      }, function () {});
+    });
+  });
+})();

@@ -1,0 +1,203 @@
+{
+  "road_start": "2026-12-03T15:14:47Z",
+  "stories": {
+    "119": {
+      "article_basis": "admitted by cycle, catalogue completion",
+      "article_published": "2026-12-03",
+      "pick_day": null,
+      "pick_day_basis": "catalogue pick predating the picked_date field",
+      "story_basis": "standing sitemap lastmod 2026-11-28T18:17:07.516Z",
+      "story_published": "2026-11-28",
+      "story_stretch": null
+    },
+    "122": {
+      "article_basis": "admitted by cycle, catalogue completion",
+      "article_published": "2026-12-03",
+      "pick_day": null,
+      "pick_day_basis": "catalogue pick predating the picked_date field",
+      "story_basis": "standing sitemap lastmod 2026-11-28T22:16:53.296Z",
+      "story_published": "2026-11-28",
+      "story_stretch": null
+    },
+    "135": {
+      "article_basis": "admitted by cycle, riding with its story",
+      "article_published": "2026-12-03",
+      "pick_day": "2026-12-03",
+      "pick_day_basis": "record picked_date",
+      "story_basis": "admitted by cycle",
+      "story_published": "2026-12-03",
+      "story_stretch": "daytime"
+    },
+    "140": {
+      "article_basis": null,
+      "article_published": null,
+      "pick_day": "2026-12-03",
+      "pick_day_basis": "record picked_date",
+      "story_basis": null,
+      "story_published": null,
+      "story_stretch": null
+    },
+    "144": {
+      "article_basis": null,
+      "article_published": null,
+      "pick_day": "2026-12-03",
+      "pick_day_basis": "record picked_date",
+      "story_basis": null,
+      "story_published": null,
+      "story_stretch": null
+    },
+    "145": {
+      "article_basis": null,
+      "article_published": null,
+      "pick_day": null,
+      "pick_day_basis": "catalogue pick predating the picked_date field",
+      "story_basis": "standing sitemap lastmod 2026-11-30T18:16:53.115Z",
+      "story_published": "2026-11-30",
+      "story_stretch": null
+    },
+    "147": {
+      "article_basis": null,
+      "article_published": null,
+      "pick_day": "2026-12-03",
+      "pick_day_basis": "record picked_date",
+      "story_basis": null,
+      "story_published": null,
+      "story_stretch": null
+    },
+    "148": {
+      "article_basis": null,
+      "article_published": null,
+      "pick_day": null,
+      "pick_day_basis": "catalogue pick predating the picked_date field",
+      "story_basis": "standing sitemap lastmod 2026-12-01T04:17:27.501Z",
+      "story_published": "2026-11-30",
+      "story_stretch": null
+    },
+    "152": {
+      "article_basis": "admitted by cycle, catalogue completion",
+      "article_published": "2026-12-03",
+      "pick_day": null,
+      "pick_day_basis": "catalogue pick predating the picked_date field",
+      "story_basis": "standing sitemap lastmod 2026-12-01T18:17:06.335Z",
+      "story_published": "2026-12-01",
+      "story_stretch": null
+    },
+    "155": {
+      "article_basis": null,
+      "article_published": null,
+      "pick_day": null,
+      "pick_day_basis": "catalogue pick predating the picked_date field",
+      "story_basis": "standing sitemap lastmod 2026-12-01T23:18:10.289Z",
+      "story_published": "2026-12-01",
+      "story_stretch": null
+    },
+    "163": {
+      "article_basis": null,
+      "article_published": null,
+      "pick_day": "2026-12-03",
+      "pick_day_basis": "record picked_date",
+      "story_basis": null,
+      "story_published": null,
+      "story_stretch": null
+    },
+    "172": {
+      "article_basis": null,
+      "article_published": null,
+      "pick_day": null,
+      "pick_day_basis": "catalogue pick predating the picked_date field",
+      "story_basis": "standing sitemap lastmod 2026-12-03T05:16:29.674Z",
+      "story_published": "2026-12-02",
+      "story_stretch": null
+    },
+    "173": {
+      "article_basis": null,
+      "article_published": null,
+      "pick_day": "2026-12-03",
+      "pick_day_basis": "record picked_date",
+      "story_basis": null,
+      "story_published": null,
+      "story_stretch": null
+    },
+    "178": {
+      "article_basis": "admitted by cycle, riding with its story",
+      "article_published": "2026-12-03",
+      "pick_day": "2026-12-03",
+      "pick_day_basis": "record picked_date",
+      "story_basis": "admitted by cycle",
+      "story_published": "2026-12-03",
+      "story_stretch": "daytime"
+    },
+    "179": {
+      "article_basis": "admitted by cycle, riding with its story",
+      "article_published": "2026-12-03",
+      "pick_day": "2026-12-03",
+      "pick_day_basis": "record picked_date",
+      "story_basis": "admitted by cycle",
+      "story_published": "2026-12-03",
+      "story_stretch": "daytime"
+    },
+    "44": {
+      "article_basis": "admitted by cycle, riding with its story",
+      "article_published": "2026-12-03",
+      "pick_day": "2026-12-03",
+      "pick_day_basis": "record picked_date",
+      "story_basis": "admitted by cycle",
+      "story_published": "2026-12-03",
+      "story_stretch": "daytime"
+    },
+    "47": {
+      "article_basis": null,
+      "article_published": null,
+      "pick_day": null,
+      "pick_day_basis": "catalogue pick predating the picked_date field",
+      "story_basis": "standing sitemap lastmod 2026-11-24T21:18:58.023Z",
+      "story_published": "2026-11-24",
+      "story_stretch": null
+    },
+    "81": {
+      "article_basis": null,
+      "article_published": null,
+      "pick_day": "2026-12-03",
+      "pick_day_basis": "record picked_date",
+      "story_basis": null,
+      "story_published": null,
+      "story_stretch": null
+    },
+    "83": {
+      "article_basis": null,
+      "article_published": null,
+      "pick_day": null,
+      "pick_day_basis": "catalogue pick predating the picked_date field",
+      "story_basis": "standing sitemap lastmod 2026-11-25T22:17:14.282Z",
+      "story_published": "2026-11-25",
+      "story_stretch": null
+    },
+    "89": {
+      "article_basis": null,
+      "article_published": null,
+      "pick_day": null,
+      "pick_day_basis": "catalogue pick predating the picked_date field",
+      "story_basis": "standing sitemap lastmod 2026-11-26T13:17:18.917Z",
+      "story_published": "2026-11-26",
+      "story_stretch": null
+    },
+    "93": {
+      "article_basis": "admitted by cycle, catalogue completion",
+      "article_published": "2026-12-03",
+      "pick_day": null,
+      "pick_day_basis": "catalogue pick predating the picked_date field",
+      "story_basis": "standing sitemap lastmod 2026-11-26T22:17:15.136Z",
+      "story_published": "2026-11-26",
+      "story_stretch": null
+    },
+    "98": {
+      "article_basis": "admitted by cycle, catalogue completion",
+      "article_published": "2026-12-03",
+      "pick_day": null,
+      "pick_day_basis": "catalogue pick predating the picked_date field",
+      "story_basis": "standing sitemap lastmod 2026-11-27T01:17:35.676Z",
+      "story_published": "2026-11-26",
+      "story_stretch": null
+    }
+  }
+}

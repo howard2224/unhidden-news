@@ -147,6 +147,94 @@ def main():
     check("F standing beat hub linked on story page",
           "/beats/science-tech/" in f_page, failures)
 
+    # G: a pictured record's article page, the article standard's
+    # whole shape on one page.
+    g = record(id=9010, slug="9010-fixture-article", site_pick=True,
+               image_url=img, image_credit="Wire Photographer",
+               image_alt="A flooded street in the town center")
+    gpage = B.render_article(g, [g], {9010}, SETTINGS, NOW)
+    gcanon = B.article_url(g)
+    genc = B.quote(gcanon, safe="")
+    check("G article carries its figure",
+          '<figure class="story-img lead">' in gpage, failures)
+    check("G article credit line stands",
+          "<figcaption>Image: Wire Photographer</figcaption>" in gpage,
+          failures)
+    check("G sources list stands", '<div class="sources">' in gpage, failures)
+    gsi = gpage.find('<div class="sources">')
+    gm = re.search(r'<a href="([^"]+)"', gpage[gsi:]) if gsi >= 0 else None
+    check("G original source linked first",
+          bool(gm) and gm.group(1) == g["source_url"], failures)
+    check("G share on X holds the canonical",
+          f"https://twitter.com/intent/tweet?url={genc}" in gpage, failures)
+    check("G share on Facebook holds the canonical",
+          f"https://www.facebook.com/sharer/sharer.php?u={genc}" in gpage,
+          failures)
+    check("G share on WhatsApp holds the canonical",
+          "https://wa.me/?text=" in gpage and genc in gpage, failures)
+    check("G share by email holds the canonical in its body",
+          "mailto:?subject=" in gpage
+          and f"&amp;body={B.quote(g['headline'] + chr(10) + gcanon, safe='')}" in gpage,
+          failures)
+    check("G copy-link way stands", "data-copy-link" in gpage, failures)
+    check("G schema main entity is the article",
+          schema_of(gpage).get("mainEntityOfPage", {}).get("@id") == gcanon,
+          failures)
+    check("G article links back to its story page",
+          f'/stories/{g["slug"]}/' in gpage, failures)
+    gstory = B.render_story(g, [g], SETTINGS, NOW, {9010})
+    check("G story page links to its article",
+          f'href="{B.article_href(g)}"' in gstory, failures)
+
+    # H: an imageless record's article page.
+    h = record(id=9011, slug="9011-fixture-article-plain", site_pick=True)
+    hpage = B.render_article(h, [h], {9011}, SETTINGS, NOW)
+    check("H article carries no figure", "<figure" not in hpage, failures)
+    check("H article sources stand", '<div class="sources">' in hpage, failures)
+    check("H article share ways stand",
+          f"https://twitter.com/intent/tweet?url={B.quote(B.article_url(h), safe='')}" in hpage,
+          failures)
+    check("H article schema has no image",
+          "image" not in schema_of(hpage), failures)
+
+    # I: the sources list and the record's receipts, addressed and not.
+    i1 = record(
+        id=9012, slug="9012-fixture-receipts", site_pick=True,
+        verification_note=("Checked against the filing at "
+                           "https://example.invalid/docket-9 and the "
+                           "county record."))
+    ipage = B.render_article(i1, [i1], {9012}, SETTINGS, NOW)
+    check("I addressed receipt stands linked in the sources list",
+          '<a href="https://example.invalid/docket-9"' in ipage, failures)
+    i2 = record(
+        id=9013, slug="9013-fixture-no-address", site_pick=True,
+        verification_note=("Checked against the county docket, which "
+                           "carries no web address."))
+    i2page = B.render_article(i2, [i2], {9013}, SETTINGS, NOW)
+    i2si = i2page.find('<div class="sources">')
+    i2block = i2page[i2si:i2page.find("</ul>", i2si)] if i2si >= 0 else ""
+    check("I unaddressed receipt named in the sources text",
+          "county docket" in i2block, failures)
+    check("I no invented link stands in the sources list",
+          i2block.count('<a href') == 1, failures)
+
+    # J: the admission condition. A complete record's article lands
+    # with its story; an incomplete record's article holds for the
+    # record while its story page stands regardless.
+    j_ledger = {"road_start": "2026-12-02T15:00:00+00:00", "stories": {}}
+    j_full = record(id=9020, slug="9020-fixture-full", site_pick=True,
+                    picked_date="2026-12-03")
+    j_thin = record(id=9021, slug="9021-fixture-thin", site_pick=True,
+                    picked_date="2026-12-03", verification_note="")
+    j_standing, j_aids, j_info = B.run_admissions(
+        [j_full, j_thin], j_ledger, NOW)
+    check("J complete record's article lands with its story",
+          9020 in j_aids, failures)
+    check("J incomplete record's article holds for the record",
+          9021 in j_info["articles_held_for_record"], failures)
+    check("J held-for-record story page stands regardless",
+          9021 in {a["id"] for a in j_standing}, failures)
+
     print(json.dumps({"fixture_failures": failures}))
     return 1 if failures else 0
 

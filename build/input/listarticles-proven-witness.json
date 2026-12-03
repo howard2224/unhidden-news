@@ -129,7 +129,8 @@
     "summary": "METR staff worked inside Anthropic from August to October 2026 to assess whether AI is accelerating AI development, publishing findings on 5 November. METR said Anthropic redacted most of the evidence it considered most informative, and the issue reached the chair of the relevant Commons committee on 27 November.",
     "verification_note": "Checked against METR's published report quoted in the snippet and the Commons committee letter from Liam Byrne named in the title.",
     "aim_attention": false,
-    "site_pick": false
+    "site_pick": true,
+    "picked_date": "2026-12-03"
    },
    {
     "beat": "Money & Power",

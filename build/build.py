@@ -35,8 +35,31 @@ items C1 to C6.
 State the build keeps and never resets:
   slug-registry.json (site root)   the first slug an id receives is the
                                    slug the id keeps on every later run
+  publish-ledger.json (site root)  the admission record: each picked
+                                   story's pick day (the record's own
+                                   picked_date), the day its story page
+                                   first stood, and the day its article
+                                   page first stood. The ledger is the
+                                   cadence's memory; a cycle reads it,
+                                   admits against it, and writes back
+                                   only what the cycle itself admitted.
   build/settings.json              build flags; SIGNUP_OPEN (default
                                    false) gates the email signup form
+
+The expansion (2026-12-03): every admitted story also carries an
+article page at /articles/<id>-<slug>/, the fuller telling built from
+the same record (the article standard), woven both ways with its
+story page, its beat hub, and its related set in the same one-pass
+regeneration. Publishing runs on the ruled cadence: ten story
+admissions a day (America/Chicago) counted by story on the ledger,
+the article riding with its story as the same publish where the
+record is complete for the article standard and holding, named, where
+it is not; the weighted rhythm spaces the ten across the day (two on
+the overnight cycle, eight across the daytime cycles, each cycle
+admitting its even share of its stretch's remaining allowance), with
+five admissions as the outer ceiling on any one cycle. The figure of
+twelve pairs a day stands in the history of the ruling as the
+discussion's recommended figure only; it governs nothing here.
 
 The signup form is a switchable piece, closed by default under the
 Email desk's gate (one list, one record: the Space's store is the only
@@ -57,12 +80,14 @@ carry forward.
 
 import html
 import json
+import math
 import re
 import shutil
 import sys
 from datetime import datetime, timedelta, timezone
 from email.utils import format_datetime
 from pathlib import Path
+from urllib.parse import quote
 from zoneinfo import ZoneInfo
 
 BASE_URL = "https://news.followyourwill.com"
@@ -71,6 +96,7 @@ BUILD_DIR = SITE_DIR / "build"
 INPUT_DIR = BUILD_DIR / "input"
 SETTINGS_PATH = BUILD_DIR / "settings.json"
 REGISTRY_PATH = SITE_DIR / "slug-registry.json"
+LEDGER_PATH = SITE_DIR / "publish-ledger.json"
 FOUNDATION_DATASET = (
     SITE_DIR.parent / "unhidden-news-site-2026-11-30" / "stories.json"
 )
@@ -100,6 +126,29 @@ BEAT_SLUGS = {
 }
 GOOD_NEWS = "Good News"
 SOURCE_LABEL = {"witness": "Witness", "local": "Local", "outlet": "Outlet"}
+
+# The ruled cadence (Will's ruling, 2026-12-03, in its final steered
+# form). Ten story admissions a day, counted by story on the publish
+# ledger; the day splits into two stretches on the standing six-hour
+# anchors (00:42, 06:42, 12:42, 18:42 Central): the overnight stretch
+# carries the 00:42 cycle with an allowance of two, the daytime
+# stretch carries the other three cycles with an allowance of eight,
+# and each cycle admits its even share of its stretch's remaining
+# allowance over the stretch's remaining cycles, rounded up. Five
+# admissions stand as the outer ceiling on any one cycle. On the
+# road's first day, which began mid-day after the overnight stretch
+# had passed, the day's ten spread evenly over the day's remaining
+# cycles instead, so nothing is stranded for a stretch that passed
+# before the road stood.
+DAY_ALLOWANCE = 10
+CYCLE_GOVERNOR = 5
+OVERNIGHT_ALLOWANCE = 2
+DAYTIME_ALLOWANCE = 8
+CYCLE_ANCHORS_MIN = (42, 402, 762, 1122)
+OVERNIGHT_END_MIN = 402  # 06:42 Central: the daytime stretch opens
+# The Iowa pair stands first in the expansion queue when their pick
+# lands, on the fullness of their files (the News desk's steer).
+IOWA_PAIR = (178, 179)
 
 SITE_TAGLINE = "What the world covered that others missed"
 # Wording item 1 (2026-12-03): the title separator is a colon, never an
@@ -181,6 +230,246 @@ def picked_only(articles):
     Good News front, story pages, sitemaps, RSS) works on the picked
     set exactly as it worked on the full set before."""
     return [a for a in articles if is_picked(a)]
+
+
+# ------------------------------------------------------- publish ledger
+
+def load_ledger():
+    """The publish ledger, the cadence's memory. Created by the
+    expansion build's first run (its catalogue entries carry the
+    standing sitemap's lastmod as their basis) and carried forward
+    ever after, never regenerated: a lost ledger loses the day
+    counts and the first-published dates with it."""
+    if LEDGER_PATH.exists():
+        try:
+            doc = json.loads(LEDGER_PATH.read_text(encoding="utf-8"))
+            if isinstance(doc, dict) and isinstance(doc.get("stories"), dict):
+                return doc
+        except ValueError:
+            pass
+    return {"road_start": None, "stories": {}}
+
+
+def save_ledger(ledger):
+    LEDGER_PATH.write_text(
+        json.dumps(ledger, indent=2, sort_keys=True) + "\n",
+        encoding="utf-8",
+    )
+
+
+def pick_day_of(art):
+    """The story's pick day, on the record's own basis: the desk's
+    picked_date field as it stands on the record (the date the desk
+    picked the story), or None where the field stands null, as it
+    does on the catalogue picks that predate the field."""
+    value = art.get("picked_date")
+    if not value:
+        return None
+    return str(value)[:10]
+
+
+def pick_rank_order(arts):
+    """Pick-rank order, the desk's ranking whole: importance first,
+    Proven before Unconfirmed at equal standing, a blind spot ahead
+    at equal standing, aim_attention ahead at equal standing, then
+    the house order (newest first) inside what is left."""
+    out = sorted(
+        arts,
+        key=lambda a: (a.get("created_at") or "", a["id"]),
+        reverse=True,
+    )
+    out.sort(key=lambda a: (
+        -(a.get("importance") or 0),
+        0 if a.get("mark") == "Proven" else 1,
+        0 if a.get("is_blindspot") else 1,
+        0 if a.get("aim_attention") else 1,
+    ))
+    return out
+
+
+def admission_order(arts):
+    """The expansion queue's order: the Iowa pair first when their
+    pick has landed (internally in pick-rank order), then every
+    other candidate in pick-rank order."""
+    ranked = pick_rank_order(arts)
+    iowa = [a for a in ranked if a["id"] in IOWA_PAIR]
+    rest = [a for a in ranked if a["id"] not in IOWA_PAIR]
+    return iowa + rest
+
+
+def record_complete_for_article(art):
+    """The article admission condition (the News desk's steer): an
+    article is built only where the story's record is complete for
+    the article standard, the full-length facts (the summary), the
+    coverage picture (who covered it and who missed it), and the
+    receipts (the source link and the check note) all standing in
+    the record. Where any of them lacks, the article holds for the
+    record and the story page stands regardless."""
+    return all(
+        str(art.get(field) or "").strip()
+        for field in ("summary", "covered_by", "missed_groups",
+                      "source_url", "verification_note")
+    )
+
+
+def run_admissions(picked, ledger, build_now):
+    """One cycle's admissions under the ruled cadence. Reads the
+    ledger, admits this cycle's share of stories (each admitted
+    story's article riding with it where the record is complete),
+    then admits catalogue article completions under the per-cycle
+    governor, and returns (standing, article_ids, info): the picked
+    records whose story page stands in this render, the ids whose
+    article page stands, and the cycle's own account of itself for
+    the report. The caller saves the ledger after this runs; the
+    admissions stand recorded in the same run that first renders
+    them."""
+    now_ct = build_now.astimezone(CT)
+    today = now_ct.strftime("%Y-%m-%d")
+    now_min = now_ct.hour * 60 + now_ct.minute
+    entries = ledger.setdefault("stories", {})
+
+    for art in picked:
+        key = str(art["id"])
+        entry = entries.get(key)
+        if entry is None:
+            day = pick_day_of(art)
+            entries[key] = {
+                "story_published": None,
+                "story_basis": None,
+                "story_stretch": None,
+                "pick_day": day,
+                "pick_day_basis": (
+                    "record picked_date" if day else
+                    "first appearance in a pull under the ledger road"
+                ),
+                "article_published": None,
+                "article_basis": None,
+            }
+        elif entry.get("pick_day") is None and pick_day_of(art):
+            entry["pick_day"] = pick_day_of(art)
+            entry["pick_day_basis"] = "record picked_date"
+
+    road_start = ledger.get("road_start") or ""
+    road_day = ""
+    if road_start:
+        try:
+            road_day = datetime.fromisoformat(
+                road_start.replace("Z", "+00:00")).astimezone(CT).strftime("%Y-%m-%d")
+        except ValueError:
+            road_day = ""
+    first_day = bool(road_day) and today == road_day
+
+    def admitted_today(stretch=None):
+        n = 0
+        for e in entries.values():
+            if (e.get("story_published") == today
+                    and e.get("story_basis") == "admitted by cycle"
+                    and (stretch is None
+                         or e.get("story_stretch") == stretch)):
+                n += 1
+        return n
+
+    day_count_before = admitted_today()
+    day_remaining = DAY_ALLOWANCE - day_count_before
+    remaining_cycles = 1 + sum(1 for m in CYCLE_ANCHORS_MIN if m > now_min)
+    stretch = "overnight" if now_min < OVERNIGHT_END_MIN else "daytime"
+    if first_day:
+        # The first partial day: the overnight stretch passed before
+        # the road stood, so the day's ten spread evenly over the
+        # day's remaining cycles, this run among them.
+        share = math.ceil(day_remaining / remaining_cycles) if day_remaining > 0 else 0
+        share_basis = "first partial day: even share of the day's remaining allowance over the day's remaining cycles"
+    else:
+        stretch_total = (
+            OVERNIGHT_ALLOWANCE if stretch == "overnight" else DAYTIME_ALLOWANCE)
+        stretch_left = stretch_total - admitted_today(stretch)
+        stretch_anchors = [
+            m for m in CYCLE_ANCHORS_MIN
+            if (m < OVERNIGHT_END_MIN) == (stretch == "overnight")
+        ]
+        stretch_cycles = 1 + sum(1 for m in stretch_anchors if m > now_min)
+        share = math.ceil(stretch_left / stretch_cycles) if stretch_left > 0 else 0
+        share = min(share, day_remaining)
+        share_basis = f"{stretch} stretch: even share of the stretch's remaining allowance over the stretch's remaining cycles"
+    share = max(0, min(share, CYCLE_GOVERNOR))
+
+    candidates = admission_order([
+        a for a in picked
+        if entries[str(a["id"])].get("story_published") is None
+    ])
+    admitted_ids = []
+    for art in candidates[:share]:
+        entry = entries[str(art["id"])]
+        entry["story_published"] = today
+        entry["story_basis"] = "admitted by cycle"
+        entry["story_stretch"] = stretch
+        admitted_ids.append(art["id"])
+    held_ids = [a["id"] for a in candidates[share:]]
+
+    articles_landed = []
+    held_for_record = []
+    # Articles riding with this cycle's newly admitted stories: the
+    # article is the same publish as its story and counts nothing
+    # against the ten, subject to the held-for-record rule.
+    for art in candidates[:share]:
+        entry = entries[str(art["id"])]
+        if record_complete_for_article(art):
+            entry["article_published"] = today
+            entry["article_basis"] = "admitted by cycle, riding with its story"
+            articles_landed.append(art["id"])
+        else:
+            held_for_record.append(art["id"])
+    # Catalogue completions: articles for stories already standing,
+    # in queue order, up to the per-cycle governor. A held-for-record
+    # article consumes no completion slot; the slot passes on.
+    queue = admission_order([
+        a for a in picked
+        if entries[str(a["id"])].get("story_published") is not None
+        and entries[str(a["id"])].get("article_published") is None
+        and a["id"] not in held_for_record
+    ])
+    completions = 0
+    held_for_cadence = []
+    for art in queue:
+        if completions >= CYCLE_GOVERNOR:
+            held_for_cadence.append(art["id"])
+            continue
+        if not record_complete_for_article(art):
+            held_for_record.append(art["id"])
+            continue
+        entry = entries[str(art["id"])]
+        entry["article_published"] = today
+        entry["article_basis"] = "admitted by cycle, catalogue completion"
+        articles_landed.append(art["id"])
+        completions += 1
+
+    standing = [
+        a for a in picked
+        if entries[str(a["id"])].get("story_published")
+        and entries[str(a["id"])]["story_published"] <= today
+    ]
+    article_ids = {
+        a["id"] for a in picked
+        if entries[str(a["id"])].get("article_published")
+        and entries[str(a["id"])]["article_published"] <= today
+    }
+    info = {
+        "day": today,
+        "stretch": stretch,
+        "first_day": first_day,
+        "share": share,
+        "share_basis": share_basis,
+        "admitted_story_ids": admitted_ids,
+        "held_story_ids": held_ids,
+        "articles_landed_ids": articles_landed,
+        "articles_held_for_record": held_for_record,
+        "articles_held_for_cadence": held_for_cadence,
+        "day_story_admissions": admitted_today(),
+        "day_article_landings": sum(
+            1 for e in entries.values()
+            if e.get("article_published") == today),
+    }
+    return standing, article_ids, info
 
 
 # ---------------------------------------------------------------- dates
@@ -368,6 +657,17 @@ def lane_label(art):
 
 def story_url(art):
     return f"{BASE_URL}/stories/{art['slug']}/"
+
+
+def article_url(art):
+    """The article page's canonical address: /articles/<id>-<slug>/,
+    carrying the same registry slug as the story page, so the pair
+    shares one name across its two addresses."""
+    return f"{BASE_URL}/articles/{art['slug']}/"
+
+
+def article_href(art):
+    return f"/articles/{art['slug']}/"
 
 
 def beat_href(beat):
@@ -737,6 +1037,34 @@ figure.story-img figcaption{margin-top:6px;font-size:12px;color:var(--dim)}
   text-decoration:underline;text-decoration-color:var(--accent);
   text-underline-offset:2px}
 
+/* Article page pieces: subheads, the sources list, the share ways,
+   and the weave block */
+.story-article h2.sub{font-size:22px;line-height:1.3;font-weight:700;
+  color:var(--text);margin:32px 0 0}
+.sources{margin-top:32px;border-top:1px solid var(--border);padding-top:8px}
+.sources ul{margin:10px 0 0;padding-left:20px;font-size:14px;
+  line-height:1.65;color:var(--body)}
+.sources li{margin-top:6px}
+.sources a{font-weight:500;color:var(--body);text-decoration:underline;
+  text-decoration-color:var(--accent);text-underline-offset:2px}
+.shareways{margin-top:24px;border-top:1px solid var(--border);
+  padding-top:16px;display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px}
+.shareways .sw-label{font-size:12px;font-weight:700;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--accent)}
+.shareways a{font-size:13.5px;font-weight:600;color:var(--body);
+  text-decoration:underline;text-decoration-color:var(--accent);
+  text-underline-offset:2px}
+.shareways a:hover{color:var(--accent)}
+.weave{margin-top:40px;border-top:2px solid var(--text);padding-top:8px}
+.weave ul{list-style:none;margin:12px 0 0;padding:0}
+.weave li{border-bottom:1px solid var(--border);padding:12px 0}
+.weave li a{font-family:"Playfair Display",Georgia,serif;font-size:17px;
+  line-height:1.4;font-weight:700;color:var(--text);text-decoration:none}
+.weave li a:hover{text-decoration:underline;text-decoration-color:var(--accent);
+  text-underline-offset:4px}
+.weave .w-kind{font-size:11px;font-weight:600;letter-spacing:.1em;
+  text-transform:uppercase;color:var(--dim);margin-right:8px}
+
 /* Hub head */
 .hub-head{margin-top:40px}
 .hub-head .countline{margin-top:16px;font-size:13px;color:var(--dim)}
@@ -854,6 +1182,25 @@ JS = """/* Unhidden News feed behaviour: the Space's filter line (Mark, Source,
   }
   readHash();
   apply();
+})();
+
+/* The copy-link way on article pages: a plain anchor carrying the
+   article's own address; the script adds only the clipboard act,
+   and without it the anchor still stands as a working link. No
+   platform script, no tracker, no embedded widget stands anywhere
+   in this file. */
+(function () {
+  document.querySelectorAll('[data-copy-link]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      if (!(navigator.clipboard && navigator.clipboard.writeText)) return;
+      e.preventDefault();
+      navigator.clipboard.writeText(a.href).then(function () {
+        var old = a.textContent;
+        a.textContent = 'Link copied';
+        setTimeout(function () { a.textContent = old; }, 2000);
+      }, function () {});
+    });
+  });
 })();
 """
 
@@ -1100,7 +1447,95 @@ def receipt_html(art, measure=False):
     )
 
 
-def card_html(art, house_idx, good_news=False):
+URL_IN_TEXT = re.compile(r"https?://[^\s<>\"')\]]+")
+
+
+def sources_list_html(art):
+    """The article's sources list, standing at the end of every
+    article (the article standard): the story's original source,
+    linked, first; then every other receipt the record names that
+    carries its own address, linked, in the order the record's text
+    names them; then the check note itself as a plain item, which
+    is where the dockets and documents the record names stand in
+    text where no address stands. Nothing stands in the list that
+    the record does not carry."""
+    src = str(art.get("source_url") or "")
+    items = [
+        f'<li><a href="{esc(src)}" rel="noopener">'
+        f"{esc(art.get('source_name'))}</a> \u2013 the original source</li>"
+    ]
+    seen = {src}
+    for field in ("summary", "verification_note", "commentary"):
+        for raw in URL_IN_TEXT.findall(str(art.get(field) or "")):
+            url = raw.rstrip(".,;:")
+            if url in seen:
+                continue
+            seen.add(url)
+            host = re.sub(r"^https?://", "", url).split("/")[0]
+            items.append(
+                f'<li><a href="{esc(url)}" rel="noopener">{esc(host)}</a></li>')
+    note = str(art.get("verification_note") or "").strip()
+    if note:
+        items.append(f"<li>{esc(note)}</li>")
+    return (
+        '<div class="sources"><h2 class="sub">Sources</h2><ul>'
+        + "".join(items)
+        + "</ul></div>"
+    )
+
+
+def share_html(art):
+    """The share ways on the article's face, in its closing stretch
+    beside the sources list (Will's order): X, Facebook, WhatsApp,
+    and email, each a plain share-intent link carrying the article's
+    own canonical address and its headline, plus the copy-link way
+    beside them as a reader's tool, named as the extra it is. Plain
+    links only: no platform scripts, no trackers, no widgets."""
+    url = article_url(art)
+    headline = str(art.get("headline") or "")
+    enc_url = quote(url, safe="")
+    enc_text = quote(headline, safe="")
+    x = f"https://twitter.com/intent/tweet?url={enc_url}&text={enc_text}"
+    fb = f"https://www.facebook.com/sharer/sharer.php?u={enc_url}"
+    wa = f"https://wa.me/?text={quote(headline + ' ' + url, safe='')}"
+    mail = (
+        f"mailto:?subject={enc_text}"
+        f"&body={quote(headline + chr(10) + url, safe='')}"
+    )
+    return (
+        '<div class="shareways">'
+        '<span class="sw-label">Share this article</span>'
+        f'<a href="{esc(x)}" rel="noopener">Share on X</a>'
+        f'<a href="{esc(fb)}" rel="noopener">Share on Facebook</a>'
+        f'<a href="{esc(wa)}" rel="noopener">Share on WhatsApp</a>'
+        f'<a href="{esc(mail)}">Share by email</a>'
+        f'<a href="{article_href(art)}" data-copy-link>Copy link</a>'
+        "</div>"
+    )
+
+
+def related_set(art, standing):
+    """The weave's related set for a page (W4): the same beat first,
+    then pages sharing the story's subject (its country, then its
+    region group), then the rest of the standing set, every step in
+    pick-rank order. Never a random rotation and never the newest
+    pages by default."""
+    ranked = pick_rank_order(
+        [a for a in standing if a["id"] != art["id"]])
+    same_beat = [a for a in ranked if a.get("beat") == art.get("beat")]
+    shared = [
+        a for a in ranked
+        if a not in same_beat
+        and ((art.get("country") and a.get("country") == art.get("country"))
+             or (art.get("region_group")
+                 and a.get("region_group") == art.get("region_group")))
+    ]
+    rest = [a for a in ranked if a not in same_beat and a not in shared]
+    return (same_beat + shared + rest)[:4]
+
+
+def card_html(art, house_idx, good_news=False, headline_href=None):
+    href = headline_href or f'/stories/{art["slug"]}/'
     if good_news:
         date = short_date(art.get("published_date"))
         extra = f'<span class="metaline">{esc(date)}</span>' if date else ""
@@ -1109,7 +1544,7 @@ def card_html(art, house_idx, good_news=False):
         blocks = [
             story_image_html(art),
             head,
-            f'<{tag}><a href="/stories/{art["slug"]}/">{esc(art.get("headline"))}</a></{tag}>',
+            f'<{tag}><a href="{href}">{esc(art.get("headline"))}</a></{tag}>',
             f'<p class="sum open">{esc(art.get("summary"))}</p>',
             meta_line(art),
             take_html(art, "feed"),
@@ -1119,7 +1554,7 @@ def card_html(art, house_idx, good_news=False):
         blocks = [
             story_image_html(art),
             kicker_row(art.get("beat"), art),
-            f'<h3><a href="/stories/{art["slug"]}/">{esc(art.get("headline"))}</a></h3>',
+            f'<h3><a href="{href}">{esc(art.get("headline"))}</a></h3>',
             f'<p class="sum clamp3">{esc(art.get("summary"))}</p>',
             meta_line(art),
             coverage_html(art),
@@ -1203,13 +1638,30 @@ def tier_explainer_html():
 
 # ---------------------------------------------------------------- renderers
 
-def render_index(articles, settings, build_now):
+def render_index(articles, settings, build_now, day_arts=None,
+                 day_total=0, article_ids=None):
+    """The front page. Its lead and its day section carry the day's
+    picks (day_arts: the standing picks whose pick day is the render
+    day, in pick-rank order, capped at the day's ten), each headline
+    the hyperlink to its article where the article stands and to
+    its story page where it does not yet. The sections below the
+    day's stories (the rail, the Blind Spot, the Fall, the Good
+    News band) keep their standing forms over the catalogue, the
+    full standing set. The day section never backfills from earlier
+    days: where the day's pick stands short, the count line says
+    what the day holds."""
+    article_ids = article_ids or set()
+    day_arts = day_arts or []
     total = len(articles)
     blindspots = sum(1 for a in articles if a.get("is_blindspot"))
     last_fetched = max((a.get("fetched_at") or "" for a in articles), default="")
     main_arts = [a for a in articles if a.get("beat") != GOOD_NEWS]
-    lead = main_arts[0]
-    after = main_arts[1:]
+    lead = day_arts[0] if day_arts else main_arts[0]
+    lead_href = (
+        article_href(lead) if lead["id"] in article_ids
+        else f'/stories/{lead["slug"]}/'
+    )
+    after = [a for a in main_arts if a["id"] != lead["id"]]
     rail = after[:4]
     fall = after[4:]
     blind_picks = [a for a in fall if a.get("is_blindspot")]
@@ -1248,7 +1700,7 @@ def render_index(articles, settings, build_now):
         story_image_html(lead, "lead"),
         kicker_row(f"{lead.get('beat')} \u00b7 Lead story", lead,
                    f'<span class="imp">Importance {esc(lead.get("importance"))}/10</span>'),
-        f'<h2><a href="/stories/{lead["slug"]}/">{esc(lead.get("headline"))}</a></h2>',
+        f'<h2><a href="{lead_href}">{esc(lead.get("headline"))}</a></h2>',
         f'<p class="lead-sum clamp3 measure66">{esc(lead.get("summary"))}</p>',
         meta_line(lead),
         f'<div class="stack-sm" style="max-width:576px">{coverage_html(lead)}</div>',
@@ -1279,6 +1731,37 @@ def render_index(articles, settings, build_now):
         + json.dumps(org_schema, ensure_ascii=False)
         + "</script>"
     )
+    day_section = ""
+    if day_total > 0:
+        day_cards = "\n".join(
+            card_html(
+                a, house_idx[a["id"]],
+                headline_href=(
+                    article_href(a) if a["id"] in article_ids
+                    else f'/stories/{a["slug"]}/'))
+            for a in day_arts[1:])
+        if len(day_arts) >= day_total:
+            day_line = f"All {day_total} of today\u2019s picks stand here."
+        else:
+            day_line = (
+                f"{len(day_arts)} of {day_total} of today\u2019s picks "
+                "stand here so far.")
+        day_section = f"""<section aria-label="Today's stories">
+{section_head("Today", "The day\u2019s stories")}
+<p class="metaline">{day_line}</p>
+<div class="grid xl3">
+{day_cards}
+</div>
+</section>"""
+    lead_pair_link = ""
+    if lead["id"] in article_ids:
+        # The pair road on the front page: the lead's headline links
+        # to its article, so its story page stands linked beside the
+        # lead in the same words the story page uses back.
+        lead_pair_link = (
+            f'<p class="pagelink"><a href="/stories/{lead["slug"]}/">'
+            f"Read the story page: {esc(lead.get('headline'))}</a></p>"
+        )
     blind_section = ""
     if blind_picks:
         blind_section = f"""<section aria-label="Blindspot picks" id="blind-spot">
@@ -1325,7 +1808,9 @@ def render_index(articles, settings, build_now):
 </div>
 </aside>
 </section>
+{lead_pair_link}
 <div class="tiers-phone">{tier_explainer_html()}</div>
+{day_section}
 {blind_section}
 {fall_section}
 <p class="empty-note" data-feed-empty hidden>Nothing matches that filter. Try a wider mark or source, or clear the filters to see the whole front page.</p>
@@ -1358,11 +1843,19 @@ def render_index(articles, settings, build_now):
 """
 
 
-def render_story(art, articles, settings, build_now):
+def render_story(art, articles, settings, build_now, article_ids=None):
     total = len(articles)
     blindspots = sum(1 for a in articles if a.get("is_blindspot"))
     last_fetched = max((a.get("fetched_at") or "" for a in articles), default="")
     img = art.get("image_url") if renders_image(art) else ""
+    article_link = ""
+    if article_ids and art["id"] in article_ids:
+        # The pair road (W2): where the story's article stands, the
+        # story page links to it in words that say what it is.
+        article_link = (
+            f'<p class="pagelink"><a href="{article_href(art)}">'
+            f"Read the full article: {esc(art.get('headline'))}</a></p>"
+        )
     schema = {
         "@context": "https://schema.org",
         "@type": "NewsArticle",
@@ -1422,6 +1915,7 @@ def render_story(art, articles, settings, build_now):
 <div class="stack" style="max-width:672px">{take_html(art, "lead")}</div>
 <div class="stack" style="max-width:768px">{receipt_html(art, True)}</div>
 <p class="addr">This story\u2019s address: <a href="/stories/{art['slug']}/">{esc(story_url(art))}</a></p>
+{article_link}
 </article>
 {related}
 </div>
@@ -1433,7 +1927,130 @@ def render_story(art, articles, settings, build_now):
 """
 
 
-def render_hub(beat, articles, all_articles, settings, build_now):
+def render_article(art, articles, article_ids, settings, build_now):
+    """The article page: the fuller telling of the picked story,
+    built from the record the story already carries (the article
+    standard). The record's facts at full length, its coverage
+    picture with who covered the story and who missed it, the check
+    standing in plain words, Bolt's Take under its own name, and
+    the sources list at the end. Marks stand exactly as earned; no
+    field stands on the page that the record does not hold. The
+    weave (W2, W5) stands in the same page: back to its story, up
+    to its beat hub, and onward to its related set, each related
+    headline linking to its article where that article stands and
+    to its story page where it does not."""
+    total = len(articles)
+    blindspots = sum(1 for a in articles if a.get("is_blindspot"))
+    last_fetched = max((a.get("fetched_at") or "" for a in articles), default="")
+    img = art.get("image_url") if renders_image(art) else ""
+    schema = {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": art.get("headline") or "",
+        "description": story_desc(art),
+        "datePublished": pub_value(art),
+        "dateModified": mod_value(art),
+        "author": {
+            "@type": "Person",
+            "name": "Bolt",
+            "description": "Bolt \u00b7 Gate Zero Agent",
+        },
+        "publisher": {
+            "@type": "Organization",
+            "name": "Unhidden News",
+            "parentOrganization": {"@type": "Organization", "name": "Gate Zero"},
+        },
+        "mainEntityOfPage": {"@type": "WebPage", "@id": article_url(art)},
+    }
+    if img:
+        schema["image"] = img
+    extra = (
+        '<script type="application/ld+json">'
+        + json.dumps(schema, ensure_ascii=False)
+        + "</script>"
+    )
+    pub_dt = iso_full(pub_value(art))
+    if pub_dt:
+        extra += f'\n<meta property="article:published_time" content="{pub_dt}">'
+    related = related_set(art, articles)
+    weave_items = [
+        f'<li><span class="w-kind">The story page</span>'
+        f'<a href="/stories/{art["slug"]}/">{esc(art.get("headline"))}</a></li>',
+        f'<li><span class="w-kind">The beat</span>'
+        f'<a href="{beat_href(art.get("beat"))}">More in {esc(art.get("beat"))}</a></li>',
+    ]
+    for rel in related:
+        href = article_href(rel) if rel["id"] in article_ids else f'/stories/{rel["slug"]}/'
+        kind = "Related article" if rel["id"] in article_ids else "Related story"
+        weave_items.append(
+            f'<li><span class="w-kind">{kind}</span>'
+            f'<a href="{href}">{esc(rel.get("headline"))}</a></li>'
+        )
+    weave = (
+        '<section class="weave" aria-label="More to read">'
+        '<span class="kicker">More to read</span><ul>'
+        + "".join(weave_items)
+        + "</ul></section>"
+    )
+    title = f"{art.get('headline')} \u00b7 Unhidden News"
+    return f"""<!DOCTYPE html>
+<html lang="en">
+{head_html(title, story_desc(art), article_url(art), extra, img)}
+<body>
+{masthead_html(art.get('beat'), total, blindspots, build_now, standing_beats(articles))}
+<main class="wrap">
+<div class="storypage">
+<a class="backlink" href="/stories/{art['slug']}/">&larr; Back to the story page</a>
+<article class="story-article">
+{story_image_html(art, "lead")}
+{kicker_row(f"{art.get('beat')} \u00b7 Article", art, f'<span class="imp">Importance {esc(art.get("importance"))}/10</span>')}
+<h1>{esc(art.get('headline'))}</h1>
+<h2 class="sub">The story</h2>
+<p class="sum measure66">{esc(art.get('summary'))}</p>
+<div class="stack-xs">{meta_line(art)}</div>
+<h2 class="sub">Who covered it, and who missed it</h2>
+<div class="stack" style="max-width:576px">{coverage_html(art, True)}</div>
+<h2 class="sub">How this was checked</h2>
+<div class="stack" style="max-width:768px">{receipt_html(art, True)}</div>
+<div class="stack" style="max-width:672px">{take_html(art, "lead")}</div>
+<p class="addr">This article\u2019s address: <a href="{article_href(art)}">{esc(article_url(art))}</a></p>
+{sources_list_html(art)}
+{share_html(art)}
+</article>
+{weave}
+</div>
+{footer_html(settings["SIGNUP_OPEN"], last_fetched)}
+</main>
+<script src="/assets/site.js"></script>
+</body>
+</html>
+"""
+
+
+def hub_articles_html(beat, articles, article_ids):
+    """The hub's road down to its articles (W3): every article the
+    beat holds, linked by its headline, standing as its own list
+    under the beat's story cards. Empty where no article in the
+    beat stands yet."""
+    held = [a for a in articles if a["id"] in article_ids]
+    if not held:
+        return ""
+    items = "\n".join(
+        f'<li><span class="w-kind">Article</span>'
+        f'<a href="{article_href(a)}">{esc(a.get("headline"))}</a></li>'
+        for a in held
+    )
+    return (
+        f'<section class="weave" aria-label="Articles in {esc(beat)}">'
+        '<span class="kicker">Full articles in this beat</span><ul>'
+        + items
+        + "</ul></section>"
+    )
+
+
+def render_hub(beat, articles, all_articles, settings, build_now,
+               article_ids=None):
+    article_ids = article_ids or set()
     total = len(all_articles)
     blindspots = sum(1 for a in all_articles if a.get("is_blindspot"))
     last_fetched = max((a.get("fetched_at") or "" for a in all_articles), default="")
@@ -1461,6 +2078,7 @@ def render_hub(beat, articles, all_articles, settings, build_now):
 </div>
 <p class="empty-note" data-feed-empty hidden>Nothing matches that filter. Clear the filters to see the whole section.</p>
 </div>
+{hub_articles_html(beat, articles, article_ids)}
 {footer_html(settings["SIGNUP_OPEN"], last_fetched)}
 </main>
 <script src="/assets/site.js"></script>
@@ -1469,7 +2087,9 @@ def render_hub(beat, articles, all_articles, settings, build_now):
 """
 
 
-def render_good_news(gn_all, all_articles, settings, build_now):
+def render_good_news(gn_all, all_articles, settings, build_now,
+                     article_ids=None):
+    article_ids = article_ids or set()
     total = len(all_articles)
     blindspots = sum(1 for a in all_articles if a.get("is_blindspot"))
     last_fetched = max((a.get("fetched_at") or "" for a in all_articles), default="")
@@ -1522,6 +2142,7 @@ def render_good_news(gn_all, all_articles, settings, build_now):
 {rest_cards}
 </div>
 <p class="gn-close">Every story here is checked the same way as the rest of Unhidden News: a summary written from the checking, Bolt\u2019s Take on why it matters, and a receipt check naming what was reached \u2013 or plainly saying what could not be checked. Hopeful does not mean unchecked.</p>
+{hub_articles_html(GOOD_NEWS, gn_all, article_ids)}
 </section>
 {footer_html(settings["SIGNUP_OPEN"], last_fetched)}
 </main>
@@ -1604,7 +2225,9 @@ def render_feed(articles):
     )
 
 
-def render_sitemaps(articles, beats_with_counts, build_now):
+def render_sitemaps(articles, beats_with_counts, build_now,
+                    article_ids=None):
+    article_ids = article_ids or set()
     entries = [(f"{BASE_URL}/", mod_value(articles[0]))]
     for beat in BEAT_ORDER:
         in_beat = [a for a in articles if a.get("beat") == beat]
@@ -1612,6 +2235,10 @@ def render_sitemaps(articles, beats_with_counts, build_now):
             entries.append((beat_url(beat), mod_value(in_beat[0])))
     for art in articles:
         entries.append((story_url(art), mod_value(art)))
+        if art["id"] in article_ids:
+            # Article entries ride the standard sitemap beside their
+            # stories (the standard's item 16).
+            entries.append((article_url(art), mod_value(art)))
     lines = [
         '<?xml version="1.0" encoding="UTF-8"?>',
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
@@ -1645,6 +2272,22 @@ def render_sitemaps(articles, beats_with_counts, build_now):
             "</news:news></url>"
         )
         news_count += 1
+        if art["id"] in article_ids:
+            # The article enters the news sitemap inside the same
+            # two-day window, carrying the publication date its own
+            # schema states, so the two agree.
+            news_lines.append(
+                "<url>"
+                f"<loc>{article_url(art)}</loc>"
+                "<news:news><news:publication>"
+                "<news:name>Unhidden News</news:name>"
+                "<news:language>en</news:language>"
+                "</news:publication>"
+                f"<news:publication_date>{iso_full(pub_value(art))}</news:publication_date>"
+                f"<news:title>{esc(art.get('headline'))}</news:title>"
+                "</news:news></url>"
+            )
+            news_count += 1
     news_lines.append("</urlset>")
     return sitemap, "\n".join(news_lines) + "\n", len(entries), news_count
 
@@ -1680,11 +2323,30 @@ def main():
     # keeps its URL for the cycle that picks it. The picked-set
     # filter then narrows the dataset before any rendering.
     registry = assign_slugs(articles_all, load_registry())
-    articles = picked_only(articles_all)
-    if not articles:
+    picked_all = picked_only(articles_all)
+    if not picked_all:
         print("FAIL: the pick stands empty; no picked stories to render")
         return 1
     build_now = datetime.now(timezone.utc)
+    # The ledger governs standing: this cycle's admissions run
+    # against it, and the render below works on the standing set,
+    # the picked stories the ledger records as published on or
+    # before today plus the ones this cycle admits. The ledger is
+    # written back only after the census passes, so a failed cycle
+    # records nothing it did not land.
+    ledger = load_ledger()
+    articles, article_ids, cycle = run_admissions(
+        picked_all, ledger, build_now)
+    if not articles:
+        print("FAIL: no picked story stands admitted; nothing to render")
+        return 1
+    today_ct = build_now.astimezone(CT).strftime("%Y-%m-%d")
+    day_picks = [a for a in picked_all if pick_day_of(a) == today_ct]
+    day_total = len(day_picks)
+    standing_ids = {a["id"] for a in articles}
+    day_arts = [
+        a for a in pick_rank_order(day_picks) if a["id"] in standing_ids
+    ][:DAY_ALLOWANCE]
 
     # Assets
     assets = SITE_DIR / "assets"
@@ -1695,18 +2357,27 @@ def main():
     # Pages: clean the generated trees so a re-run never leaves a
     # stale story, hub, or thanks page standing.
     stories_dir = clean_dir(SITE_DIR / "stories")
+    articles_dir = clean_dir(SITE_DIR / "articles")
     clean_dir(SITE_DIR / "beats")
     clean_dir(SITE_DIR / "good-news")
     if (SITE_DIR / "thanks").exists():
         shutil.rmtree(SITE_DIR / "thanks")
 
     (SITE_DIR / "index.html").write_text(
-        render_index(articles, settings, build_now), encoding="utf-8")
+        render_index(articles, settings, build_now, day_arts, day_total,
+                     article_ids), encoding="utf-8")
     for art in articles:
         d = stories_dir / art["slug"]
         d.mkdir(parents=True, exist_ok=True)
         (d / "index.html").write_text(
-            render_story(art, articles, settings, build_now), encoding="utf-8")
+            render_story(art, articles, settings, build_now, article_ids),
+            encoding="utf-8")
+        if art["id"] in article_ids:
+            ad = articles_dir / art["slug"]
+            ad.mkdir(parents=True, exist_ok=True)
+            (ad / "index.html").write_text(
+                render_article(art, articles, article_ids, settings,
+                               build_now), encoding="utf-8")
     beats_with_counts = {}
     for beat in BEAT_ORDER:
         in_beat = [a for a in articles if a.get("beat") == beat]
@@ -1716,13 +2387,15 @@ def main():
         if beat == GOOD_NEWS:
             out = SITE_DIR / "good-news" / "index.html"
             out.write_text(
-                render_good_news(in_beat, articles, settings, build_now),
+                render_good_news(in_beat, articles, settings, build_now,
+                                 article_ids),
                 encoding="utf-8")
         else:
             out = SITE_DIR / "beats" / BEAT_SLUGS[beat] / "index.html"
             out.parent.mkdir(parents=True, exist_ok=True)
             out.write_text(
-                render_hub(beat, in_beat, articles, settings, build_now),
+                render_hub(beat, in_beat, articles, settings, build_now,
+                           article_ids),
                 encoding="utf-8")
     if settings["SIGNUP_OPEN"]:
         thanks = SITE_DIR / "thanks"
@@ -1736,7 +2409,7 @@ def main():
     # Feeds and sitemaps, from the same dataset in the same pass.
     (SITE_DIR / "feed.xml").write_text(render_feed(articles), encoding="utf-8")
     sitemap, news_sitemap, sitemap_entries, news_count = render_sitemaps(
-        articles, beats_with_counts, build_now)
+        articles, beats_with_counts, build_now, article_ids)
     (SITE_DIR / "sitemap.xml").write_text(sitemap, encoding="utf-8")
     (SITE_DIR / "news-sitemap.xml").write_text(news_sitemap, encoding="utf-8")
     (SITE_DIR / "robots.txt").write_text(render_robots(), encoding="utf-8")
@@ -1929,6 +2602,183 @@ def main():
             if target not in rendered_files:
                 failures.append(f"link-integrity:{page_rel}:{raw}")
 
+    # Admission census: a picked story the ledger has not admitted
+    # renders nowhere, the same bar the picked-set census sets for
+    # unpicked stories, applied to the held half of the pick.
+    for art in picked_all:
+        if art["id"] in standing_ids:
+            continue
+        link = f'/stories/{art["slug"]}/'
+        alink = article_href(art)
+        if (stories_dir / art["slug"]).exists() or (articles_dir / art["slug"]).exists():
+            failures.append(f'{art["id"]}:unadmitted-page-present')
+        if link in index_text or alink in index_text:
+            failures.append(f'{art["id"]}:unadmitted-on-index')
+        if any(link in t or alink in t for t in hub_texts):
+            failures.append(f'{art["id"]}:unadmitted-on-hub')
+        if link in feed_text or alink in feed_text:
+            failures.append(f'{art["id"]}:unadmitted-in-feed')
+        if link in sitemap or alink in sitemap or link in news_sitemap or alink in news_sitemap:
+            failures.append(f'{art["id"]}:unadmitted-in-sitemap')
+
+    # Article census: an article stands exactly where the ledger
+    # admits it, and where it stands it carries the article
+    # standard's whole shape: the record's full text, the sources
+    # list with the original source first, all four share ways plus
+    # the copy-link way each holding the article's own canonical
+    # address, the schema in the standard's shape, and the weave's
+    # pair links both ways with the hub linking down to it.
+    article_pages = len(list(articles_dir.glob("*/index.html")))
+    if article_pages != len(article_ids):
+        failures.append(f"article-pages-{article_pages}-of-{len(article_ids)}")
+    if sitemap.count("/articles/") != len(article_ids):
+        failures.append("sitemap-article-count")
+    for art in articles:
+        apath = articles_dir / art["slug"] / "index.html"
+        if art["id"] not in article_ids:
+            if apath.exists():
+                failures.append(f'{art["id"]}:article-present-unadmitted')
+            continue
+        if not apath.exists():
+            failures.append(f'{art["id"]}:article-missing')
+            continue
+        atext = apath.read_text(encoding="utf-8")
+        canon = article_url(art)
+        if esc(art.get("summary")) not in atext:
+            failures.append(f'{art["id"]}:article-summary-not-whole')
+        if esc(art.get("verification_note")) not in atext:
+            failures.append(f'{art["id"]}:article-check-note-missing')
+        whole = esc(story_desc(art))
+        if f'<meta name="description" content="{whole}">' not in atext:
+            failures.append(f'{art["id"]}:article-description-not-whole')
+        si = atext.find('<div class="sources">')
+        if si < 0:
+            failures.append(f'{art["id"]}:article-sources-missing')
+        else:
+            msrc = re.search(r'<a href="([^"]+)"', atext[si:])
+            if not msrc or msrc.group(1) != esc(art.get("source_url")):
+                failures.append(f'{art["id"]}:article-source-not-first')
+        enc_url = quote(canon, safe="")
+        enc_head = quote(str(art.get("headline") or ""), safe="")
+        # The share addresses stand in the served bytes in their
+        # attribute-escaped form (the & of a second parameter reads
+        # &amp; in the markup and resolves to & when followed), so
+        # the census reads them as served.
+        share_frags = {
+            "x": f"https://twitter.com/intent/tweet?url={enc_url}&amp;text={enc_head}",
+            "facebook": f"https://www.facebook.com/sharer/sharer.php?u={enc_url}",
+            "whatsapp": f"https://wa.me/?text={quote(str(art.get('headline') or '') + ' ' + canon, safe='')}",
+            "email": f"mailto:?subject={enc_head}&amp;body={quote(str(art.get('headline') or '') + chr(10) + canon, safe='')}",
+        }
+        for sname, frag in share_frags.items():
+            if frag not in atext:
+                failures.append(f'{art["id"]}:article-share-{sname}')
+        if "data-copy-link" not in atext or f'href="{article_href(art)}"' not in atext:
+            failures.append(f'{art["id"]}:article-copy-link')
+        m = re.search(
+            r'<script type="application/ld\+json">(.*?)</script>', atext, re.S)
+        if not m:
+            failures.append(f'{art["id"]}:article-schema-missing')
+        else:
+            try:
+                aschema = json.loads(m.group(1))
+                if aschema.get("headline") != art.get("headline"):
+                    failures.append(f'{art["id"]}:article-schema-headline')
+                if (aschema.get("mainEntityOfPage") or {}).get("@id") != canon:
+                    failures.append(f'{art["id"]}:article-schema-main-entity')
+                if aschema.get("description") != story_desc(art):
+                    failures.append(f'{art["id"]}:article-schema-description')
+                if ("image" in aschema) != renders_image(art):
+                    failures.append(f'{art["id"]}:article-schema-image-condition')
+            except ValueError:
+                failures.append(f'{art["id"]}:article-schema-unparseable')
+        want_img = renders_image(art)
+        own_url = esc(art.get("image_url") or "")
+        own_fig = (
+            '<figure class="story-img lead"><div class="slot">'
+            f'<img src="{own_url}"'
+        )
+        own_count = atext.count(own_fig) if own_url else 0
+        if own_count != (1 if want_img else 0):
+            failures.append(f'{art["id"]}:article-markup-image-condition')
+        if want_img:
+            credit_line = f"<figcaption>Image: {esc(image_credit(art))}</figcaption>"
+            if credit_line not in atext:
+                failures.append(f'{art["id"]}:article-credit-line')
+        if f'/stories/{art["slug"]}/' not in atext:
+            failures.append(f'{art["id"]}:article-story-link-missing')
+        if f'href="{article_href(art)}"' not in page_texts.get(art["id"], ""):
+            failures.append(f'{art["id"]}:story-article-link-missing')
+        hub_path = (
+            SITE_DIR / "good-news" / "index.html"
+            if art.get("beat") == GOOD_NEWS
+            else SITE_DIR / "beats" / BEAT_SLUGS.get(art.get("beat"), "") / "index.html"
+        )
+        if not hub_path.exists() or article_href(art) not in hub_path.read_text(encoding="utf-8"):
+            failures.append(f'{art["id"]}:article-not-linked-from-hub')
+
+    # Weave census (W9): over the rendered set, no page stands alone
+    # (every page but the homepage carries an inbound link), no page
+    # is a dead end (every page links onward), and no page stands
+    # deeper than three steps from the homepage. Utility pages (the
+    # 404 and the signup thanks page) stand outside the weave.
+    def _page_key(rel):
+        if rel == "index.html":
+            return "/"
+        if rel.endswith("/index.html"):
+            return "/" + rel[: -len("index.html")]
+        return None
+
+    page_files = {}
+    for p in SITE_DIR.rglob("*.html"):
+        rel = p.relative_to(SITE_DIR).as_posix()
+        if rel == "404.html" or rel.startswith("thanks/"):
+            continue
+        key = _page_key(rel)
+        if key:
+            page_files[key] = p
+    edges = {k: set() for k in page_files}
+    for key, p in page_files.items():
+        for raw in re.findall(r'href="([^"]+)"', p.read_text(encoding="utf-8")):
+            target = _linked_file(raw)
+            if target is None:
+                continue
+            tkey = _page_key(target)
+            if tkey and tkey in page_files and tkey != key:
+                edges[key].add(tkey)
+    weave_orphans = [
+        k for k in page_files
+        if k != "/" and not any(k in v for v in edges.values())
+    ]
+    weave_dead_ends = [k for k, v in edges.items() if not v]
+    depth = {"/": 0}
+    frontier = ["/"]
+    while frontier:
+        nxt = []
+        for node in frontier:
+            for tgt in edges.get(node, ()):
+                if tgt not in depth:
+                    depth[tgt] = depth[node] + 1
+                    nxt.append(tgt)
+        frontier = nxt
+    weave_unreachable = [k for k in page_files if k not in depth]
+    weave_max_depth = max(depth.values()) if depth else 0
+    if weave_orphans:
+        failures.append(f"weave-orphans-{len(weave_orphans)}")
+    if weave_dead_ends:
+        failures.append(f"weave-dead-ends-{len(weave_dead_ends)}")
+    if weave_unreachable:
+        failures.append(f"weave-unreachable-{len(weave_unreachable)}")
+    if weave_max_depth > 3:
+        failures.append(f"weave-depth-{weave_max_depth}")
+    weave_counts = {
+        "pages": len(page_files),
+        "orphans": len(weave_orphans),
+        "dead_ends": len(weave_dead_ends),
+        "unreachable": len(weave_unreachable),
+        "max_depth": weave_max_depth,
+    }
+
     # Index image condition: no record renders an image today unless
     # its record carries one; the figure count on the index must equal
     # the number of rendering records the index carries (all of them).
@@ -1989,11 +2839,24 @@ def main():
         if (SITE_DIR / "thanks").exists():
             failures.append("signup-closed-but-thanks-present")
 
+    if not failures:
+        # The admissions stand recorded in the same run that first
+        # renders them, and only in a run whose census passed: a
+        # failed cycle records nothing it did not land.
+        save_ledger(ledger)
     report = {
         "data_source": source,
         "record_total": len(articles_all),
         "picked": len(articles),
-        "unpicked": len(articles_all) - len(articles),
+        "picked_in_pull": len(picked_all),
+        "articles": len(article_ids),
+        "cycle": cycle,
+        "front_page_day": {
+            "standing": len(day_arts),
+            "picked_today": day_total,
+        },
+        "weave": weave_counts,
+        "unpicked": len(articles_all) - len(picked_all),
         "stories": len(articles),
         "proven": sum(1 for a in articles if a.get("mark") == "Proven"),
         "unconfirmed": sum(1 for a in articles if a.get("mark") == "Unconfirmed"),

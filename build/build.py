@@ -64,6 +64,25 @@ ceiling, not a quota. Correction note: the day's cap stood at ten
 fine for Google, ten at day and two at night) moved the cap to
 twelve, and the ten governs nothing here from that word on.
 
+The image standing (Will's order, 2026-12-03): every story page and
+every article page carries an image, and that image is the page's
+link thumbnail (og:image, twitter:image, and the schema image field,
+one value in all three). The image stands by one of three roads, in
+this order: the record's own image where the record carries one with
+a credit that can be named (the standing I1 to I8 contract); a real
+image recovered from the story's own source in the Road A pass,
+carried in build/source-images.json (the overlay: pipeline state,
+never a record edit; the Space record stands exactly as it stands);
+and, where no real image stands, the site's own branded card,
+generated inside the render at assets/cards/card-<id>.png (the ring
+mark of record, the wordmark, and the story's own headline, credited
+"Image: Unhidden News" so no reader mistakes it for a sourced
+photograph). The front page's thumbnail is the standing branded card
+at assets/cards/front.png. The census asserts the whole shape: every
+standing story and article pictured, the three thumbnail fields
+matching the rendered image on every such page, and the front page
+carrying its card.
+
 The signup form is a switchable piece, closed by default under the
 Email desk's gate (one list, one record: the Space's store is the only
 consent record, the site form is a collection tray only). With
@@ -111,6 +130,27 @@ FAVICON_SOURCE = Path(
     "proof/arm-b/T1-icon-site-transparent-v1.png").expanduser()
 FAVICON_SHA256 = (
     "9646d79d55fe3ee1deddd22114581696852fb69752683d9e45074a3c1f096c4d")
+# The image standing (Will's order, 2026-12-03). Road A recoveries
+# stand in build/source-images.json, an overlay the build consults
+# when the record itself carries no renderable image: pipeline
+# state in the same class as the settings file, never a record
+# edit. Road B branded cards generate into assets/cards/ inside the
+# render, drawn with the site's standing type from the local font
+# files of record (Playfair Display for the wordmark and headline,
+# Inter for the tagline), so a card renders identically on every
+# run and every machine that carries the fonts.
+OVERLAY_PATH = BUILD_DIR / "source-images.json"
+CARDS_REL = "assets/cards"
+CARD_CREDIT = "Unhidden News"
+FRONT_CARD_URL = BASE_URL + "/" + CARDS_REL + "/front.png"
+CARD_W, CARD_H = 1200, 630
+CARD_BG = (18, 18, 18)          # the masthead ink, #121212
+CARD_GOLD = (168, 124, 20)      # the standing accent, #a87c14
+CARD_WHITE = (255, 255, 255)
+CARD_DIM = (247, 247, 244)      # the standing band white, #f7f7f4
+FONT_PLAYFAIR = Path("~/.fonts/PlayfairDisplay-Variable.ttf").expanduser()
+FONT_PLAYFAIR_BOLD = Path("~/.fonts/PlayfairDisplay-Bold.ttf").expanduser()
+FONT_INTER = Path("~/.fonts/Inter.ttf").expanduser()
 FOUNDATION_DATASET = (
     SITE_DIR.parent / "unhidden-news-site-2026-11-30" / "stories.json"
 )
@@ -787,10 +827,245 @@ def image_credit(art):
     return str(art.get("source_name") or "").strip()
 
 
-def renders_image(art):
-    """The full render condition (items I1 and the credit rule): the
-    record carries a non-empty image_url AND a credit can be named."""
+def record_image(art):
+    """The record's own image, under the standing contract (items I1
+    and the credit rule): the record carries a non-empty image_url
+    AND a credit can be named. A record image failing the credit
+    rule does not render as a sourced photograph on any road."""
     return has_image(art) and bool(image_credit(art))
+
+
+_OVERLAY = None
+
+
+def load_overlay():
+    """Road A recoveries (build/source-images.json): real images
+    recovered from a story's own source where the record itself
+    carries none, each entry carrying its image_url and the credit
+    that names the image's origin. Pipeline state, read fresh on
+    first use in a run and never written by the build."""
+    global _OVERLAY
+    if _OVERLAY is None:
+        _OVERLAY = {}
+        if OVERLAY_PATH.exists():
+            try:
+                doc = json.loads(OVERLAY_PATH.read_text(encoding="utf-8"))
+                if isinstance(doc, dict):
+                    _OVERLAY = doc
+            except ValueError:
+                _OVERLAY = {}
+    return _OVERLAY
+
+
+def overlay_entry(art):
+    """The story's Road A entry, where one stands usable: a
+    non-empty image_url and a credit that can be named (the entry's
+    own image_credit where it stands, else the record's credit
+    derivation). Returns the entry dict or None."""
+    entry = load_overlay().get(str(art.get("id")))
+    if not isinstance(entry, dict):
+        return None
+    if not str(entry.get("image_url") or "").strip():
+        return None
+    credit = str(entry.get("image_credit") or "").strip() \
+        or image_credit(art)
+    if not credit:
+        return None
+    return entry
+
+
+def card_rel(art):
+    return f"{CARDS_REL}/card-{art.get('id')}.png"
+
+
+def card_url(art):
+    return BASE_URL + "/" + card_rel(art)
+
+
+def image_kind(art):
+    """Which road carries the story's image, in the order of
+    Will's ruling: the record's own image first, a Road A recovery
+    second, the site's branded card last. Every story in the
+    render carries an image by exactly one road."""
+    if record_image(art):
+        return "record"
+    if overlay_entry(art) is not None:
+        return "overlay"
+    return "card"
+
+
+def effective_image_url(art):
+    """The address of the image the story's pages render, carry in
+    their schema, and name in their share tags: one value in all
+    three places, on every page type."""
+    kind = image_kind(art)
+    if kind == "record":
+        return str(art.get("image_url") or "")
+    if kind == "overlay":
+        return str(overlay_entry(art).get("image_url") or "")
+    return card_url(art)
+
+
+def effective_credit(art):
+    """The credit name standing under the story's image: the
+    record's derivation on the record road, the entry's credit on
+    the Road A road, and the site's own name on the card road, so
+    the branded card never reads as a sourced photograph."""
+    kind = image_kind(art)
+    if kind == "record":
+        return image_credit(art)
+    if kind == "overlay":
+        entry = overlay_entry(art)
+        return str(entry.get("image_credit") or "").strip() \
+            or image_credit(art)
+    return CARD_CREDIT
+
+
+def effective_alt(art):
+    """The alt text for the story's image: the record's alt or its
+    headline derivation on the record road, the entry's own plain
+    description where the Road A pass recorded one, and on the card
+    road a plain statement of what the card is."""
+    kind = image_kind(art)
+    if kind == "record":
+        return image_alt(art)
+    if kind == "overlay":
+        entry = overlay_entry(art)
+        alt = str(entry.get("image_alt") or "").strip()
+        return alt or image_alt(art)
+    return ("Unhidden News card carrying the headline: "
+            f"{art.get('headline') or ''}")
+
+
+def renders_image(art):
+    """Whether the story's pages render an image. Under the image
+    standing of 2026-12-03 every story in the render carries one
+    (record, Road A recovery, or the branded card), so this stands
+    true across the rendered set; the road each image stands by is
+    image_kind's to say, and the census reports the split."""
+    return image_kind(art) is not None
+
+
+# ------------------------------------------------------- branded cards
+
+def _font(path, fallback, size, weight=None):
+    """A font of record at a size, with its variable weight set
+    where the file carries one. Falls back to the static file,
+    then to PIL's bundled default, so a card still renders on a
+    machine missing the font files (the census's card checks read
+    dimensions and format, never the letterforms)."""
+    from PIL import ImageFont
+    for candidate in (path, fallback):
+        if candidate and Path(candidate).exists():
+            try:
+                font = ImageFont.truetype(str(candidate), size)
+                if weight is not None:
+                    try:
+                        font.set_variation_by_axes([weight])
+                    except Exception:
+                        pass
+                return font
+            except Exception:
+                continue
+    return ImageFont.load_default()
+
+
+def _card_base():
+    from PIL import Image
+    return Image.new("RGB", (CARD_W, CARD_H), CARD_BG)
+
+
+def _paste_mark(canvas, center_x, top, height):
+    """The ring mark of record, hash-verified exactly as the
+    favicon road verifies it, pasted on its transparency. Where
+    the mark cannot be verified the card is not drawn and the
+    census fails the run on the missing file."""
+    from PIL import Image
+    if not FAVICON_SOURCE.exists():
+        return False
+    raw = FAVICON_SOURCE.read_bytes()
+    if hashlib.sha256(raw).hexdigest() != FAVICON_SHA256:
+        return False
+    mark = Image.open(FAVICON_SOURCE).convert("RGBA")
+    width = int(mark.width * height / mark.height)
+    mark = mark.resize((width, height), Image.LANCZOS)
+    canvas.paste(mark, (int(center_x - width / 2), top), mark)
+    return True
+
+
+def _wrap(draw, text, font, max_width):
+    words = str(text or "").split()
+    lines, cur = [], ""
+    for word in words:
+        trial = f"{cur} {word}".strip()
+        if draw.textlength(trial, font=font) <= max_width or not cur:
+            cur = trial
+        else:
+            lines.append(cur)
+            cur = word
+    if cur:
+        lines.append(cur)
+    return lines
+
+
+def _centered(draw, y, text, font, fill):
+    w = draw.textlength(text, font=font)
+    draw.text(((CARD_W - w) / 2, y), text, font=font, fill=fill)
+    return y + font.size + 10
+
+
+def generate_front_card(dest):
+    """The front page's standing thumbnail: the mark, the
+    wordmark, and the site's tagline, no story named, so the card
+    stands stable while the front page's lead changes."""
+    from PIL import ImageDraw
+    canvas = _card_base()
+    if not _paste_mark(canvas, CARD_W / 2, 64, 240):
+        return False
+    draw = ImageDraw.Draw(canvas)
+    wordmark = _font(FONT_PLAYFAIR, FONT_PLAYFAIR_BOLD, 92, 900)
+    _centered(draw, 330, "UNHIDDEN NEWS", wordmark, CARD_WHITE)
+    draw.rectangle([CARD_W / 2 - 90, 452, CARD_W / 2 + 90, 458],
+                   fill=CARD_GOLD)
+    tagline = _font(FONT_INTER, None, 34, 500)
+    _centered(draw, 486, SITE_TAGLINE, tagline, CARD_DIM)
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    canvas.save(dest, format="PNG")
+    return True
+
+
+def generate_story_card(art, dest):
+    """A story's branded card: the mark, the wordmark, and the
+    story's own headline in the site's standing type. The card
+    depicts the site's branding and the headline only; it never
+    depicts or claims the story's subject."""
+    from PIL import ImageDraw
+    canvas = _card_base()
+    if not _paste_mark(canvas, CARD_W / 2, 40, 150):
+        return False
+    draw = ImageDraw.Draw(canvas)
+    wordmark = _font(FONT_PLAYFAIR, FONT_PLAYFAIR_BOLD, 54, 900)
+    _centered(draw, 208, "UNHIDDEN NEWS", wordmark, CARD_WHITE)
+    draw.rectangle([CARD_W / 2 - 60, 282, CARD_W / 2 + 60, 287],
+                   fill=CARD_GOLD)
+    headline = str(art.get("headline") or "")
+    size = 58
+    while size > 30:
+        font = _font(FONT_PLAYFAIR, FONT_PLAYFAIR_BOLD, size, 700)
+        lines = _wrap(draw, headline, font, CARD_W - 160)
+        if len(lines) <= 3:
+            break
+        size -= 6
+    y = 318
+    line_h = int(size * 1.22)
+    total_h = line_h * len(lines)
+    y = 318 + max(0, (CARD_H - 40 - 318 - total_h) // 2)
+    for line in lines[:3]:
+        _centered(draw, y, line, font, CARD_WHITE)
+        y += line_h
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    canvas.save(dest, format="PNG")
+    return True
 
 
 # ---------------------------------------------------------------- assets
@@ -1317,6 +1592,10 @@ def head_html(title, description, canonical, extra="", image_url=""):
             f'\n<meta property="og:image" content="{esc(image_url)}">'
             f'\n<meta name="twitter:image" content="{esc(image_url)}">'
         )
+    # A page carrying a link thumbnail declares the large-image
+    # card, so the thumbnail stands at full size in the share
+    # surface; a page without one keeps the summary card.
+    card_type = "summary_large_image" if image_url else "summary"
     return f"""<head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -1328,7 +1607,7 @@ def head_html(title, description, canonical, extra="", image_url=""):
 <meta property="og:title" content="{esc(title)}">
 <meta property="og:description" content="{esc(description)}">
 <meta property="og:url" content="{esc(canonical)}">{og_image}
-<meta name="twitter:card" content="summary">
+<meta name="twitter:card" content="{card_type}">
 <meta name="twitter:title" content="{esc(title)}">
 <meta name="twitter:description" content="{esc(description)}">
 <link rel="alternate" type="application/rss+xml" title="Unhidden News" href="/feed.xml">
@@ -1462,22 +1741,24 @@ def meta_line(art):
 
 
 def story_image_html(art, variant="feed"):
-    """Items I1 to I5 with the credit rule: renders only where the
-    record carries image_url and a credit can be named (image_credit
-    where it stands, else source_name). The lead variant runs at the
-    lead block's full width in a 16:9 slot above the headline (the
-    Space's StoryImage); the feed variant shares one 3:2 slot on
-    every card. The credit line stands directly under the image:
-    "Image: " plus the credit name."""
+    """Items I1 to I5 with the credit rule, under the image standing
+    of 2026-12-03: every story renders an image, by the record road,
+    the Road A recovery road, or the branded card road (image_kind
+    names the road). The lead variant runs at the lead block's full
+    width in a 16:9 slot above the headline (the Space's
+    StoryImage); the feed variant shares one 3:2 slot on every
+    card. The credit line stands directly under the image:
+    "Image: " plus the credit the road carries."""
     if not renders_image(art):
         return ""
     cls = "story-img lead" if variant == "lead" else "story-img"
     return (
         f'<figure class="{cls}"><div class="slot">'
-        f'<img src="{esc(art.get("image_url"))}" alt="{esc(image_alt(art))}" '
+        f'<img src="{esc(effective_image_url(art))}" '
+        f'alt="{esc(effective_alt(art))}" '
         f'loading="lazy" onerror="this.closest(\'figure\').style.display=\'none\'">'
         f"</div>"
-        f"<figcaption>Image: {esc(image_credit(art))}</figcaption></figure>"
+        f"<figcaption>Image: {esc(effective_credit(art))}</figcaption></figure>"
     )
 
 
@@ -1897,7 +2178,7 @@ def render_index(articles, settings, build_now, day_arts=None,
 </section>"""
     return f"""<!DOCTYPE html>
 <html lang="en">
-{head_html(HOME_TITLE, HOME_DESC, BASE_URL + "/", extra)}
+{head_html(HOME_TITLE, HOME_DESC, BASE_URL + "/", extra, FRONT_CARD_URL)}
 <body>
 {masthead_html("Front Page", total, blindspots, build_now, standing_beats(articles), home=True)}
 <main class="wrap">
@@ -1963,7 +2244,7 @@ def render_story(art, articles, settings, build_now, article_ids=None):
     total = len(articles)
     blindspots = sum(1 for a in articles if a.get("is_blindspot"))
     last_fetched = max((a.get("fetched_at") or "" for a in articles), default="")
-    img = art.get("image_url") if renders_image(art) else ""
+    img = effective_image_url(art)
     article_link = ""
     if article_ids and art["id"] in article_ids:
         # The pair road (W2): where the story's article stands, the
@@ -2058,7 +2339,7 @@ def render_article(art, articles, article_ids, settings, build_now):
     total = len(articles)
     blindspots = sum(1 for a in articles if a.get("is_blindspot"))
     last_fetched = max((a.get("fetched_at") or "" for a in articles), default="")
-    img = art.get("image_url") if renders_image(art) else ""
+    img = effective_image_url(art)
     schema = {
         "@context": "https://schema.org",
         "@type": "NewsArticle",
@@ -2547,6 +2828,22 @@ def main():
         if hashlib.sha256(favicon_bytes).hexdigest() == FAVICON_SHA256:
             favicon_path.write_bytes(favicon_bytes)
 
+    # The branded cards (the image standing, 2026-12-03): generated
+    # inside the render, deterministically, one per story the card
+    # road carries, plus the front page's standing card. The folder
+    # is cleaned first so a story that gains a real image never
+    # leaves a stale card standing. Where a card cannot be drawn
+    # (the mark unverified), no file stands and the census fails
+    # the run on the missing card.
+    cards_dir = SITE_DIR / CARDS_REL
+    if cards_dir.exists():
+        shutil.rmtree(cards_dir)
+    cards_dir.mkdir(parents=True, exist_ok=True)
+    for art in articles:
+        if image_kind(art) == "card":
+            generate_story_card(art, cards_dir / f"card-{art['id']}.png")
+    generate_front_card(cards_dir / "front.png")
+
     # Pages: clean the generated trees so a re-run never leaves a
     # stale story, hub, or thanks page standing.
     stories_dir = clean_dir(SITE_DIR / "stories")
@@ -2688,40 +2985,47 @@ def main():
                     failures.append(f'{art["id"]}:schema-date')
                 if schema.get("description") != story_desc(art):
                     failures.append(f'{art["id"]}:schema-description-not-whole')
-                # Image items I6, I7, I8: schema image and share tags
-                # stand exactly where the record renders an image.
-                want_img = renders_image(art)
-                if has_image(art) and not want_img:
+                # Image items I6, I7, I8 under the image standing
+                # of 2026-12-03: every story carries an image, and
+                # the schema image, the two share tags, and the
+                # rendered figure all carry the one effective image
+                # the story's road stands (record, Road A overlay,
+                # or the branded card). A record image_url that
+                # fails the credit rule renders nowhere as a sourced
+                # photograph; its id is counted as suppressed and
+                # the card road carries the story instead.
+                eff_url = effective_image_url(art)
+                if has_image(art) and not record_image(art):
                     img_suppressed.append(art["id"])
-                if want_img:
-                    img_with += 1
-                if ("image" in schema) != want_img:
-                    failures.append(f'{art["id"]}:schema-image-condition')
-                if want_img and schema.get("image") != art.get("image_url"):
+                img_with += 1
+                if schema.get("image") != eff_url:
                     failures.append(f'{art["id"]}:schema-image-url')
-                og_img = f'<meta property="og:image" content="{esc(art.get("image_url"))}">'
-                tw_img = f'<meta name="twitter:image" content="{esc(art.get("image_url"))}">'
-                if (og_img in text) != want_img or (tw_img in text) != want_img:
+                og_img = f'<meta property="og:image" content="{esc(eff_url)}">'
+                tw_img = f'<meta name="twitter:image" content="{esc(eff_url)}">'
+                if og_img not in text or tw_img not in text:
                     failures.append(f'{art["id"]}:share-image-condition')
                 # Markup condition (I8), scoped to the story's own
                 # figure: the lead-variant figure in the article head
-                # carrying this story's own image_url. Figures in the
-                # page's bands belong to other stories' cards and
-                # never count for or against this story.
-                own_url = esc(art.get("image_url") or "")
+                # carrying this story's effective image. Figures in
+                # the page's bands belong to other stories' cards
+                # and never count for or against this story.
                 own_fig = (
                     '<figure class="story-img lead"><div class="slot">'
-                    f'<img src="{own_url}"'
+                    f'<img src="{esc(eff_url)}"'
                 )
-                own_count = text.count(own_fig) if own_url else 0
-                if own_count != (1 if want_img else 0):
+                if text.count(own_fig) != 1:
                     failures.append(f'{art["id"]}:markup-image-condition')
-                if want_img:
-                    credit_line = f"<figcaption>Image: {esc(image_credit(art))}</figcaption>"
-                    if credit_line not in text:
-                        failures.append(f'{art["id"]}:credit-line')
-                    if f'alt="{esc(image_alt(art))}"' not in text:
-                        failures.append(f'{art["id"]}:alt-text')
+                credit_line = f"<figcaption>Image: {esc(effective_credit(art))}</figcaption>"
+                if credit_line not in text:
+                    failures.append(f'{art["id"]}:credit-line')
+                if f'alt="{esc(effective_alt(art))}"' not in text:
+                    failures.append(f'{art["id"]}:alt-text')
+                if image_kind(art) == "card":
+                    card_path = SITE_DIR / card_rel(art)
+                    if not card_path.exists():
+                        failures.append(f'{art["id"]}:card-file-missing')
+                    elif card_path.read_bytes()[:8] != b"\x89PNG\r\n\x1a\n":
+                        failures.append(f'{art["id"]}:card-file-not-png')
             except ValueError:
                 failures.append(f'{art["id"]}:schema-unparseable')
     slugs = [a["slug"] for a in articles]
@@ -2893,23 +3197,25 @@ def main():
                     failures.append(f'{art["id"]}:article-schema-main-entity')
                 if aschema.get("description") != story_desc(art):
                     failures.append(f'{art["id"]}:article-schema-description')
-                if ("image" in aschema) != renders_image(art):
+                if aschema.get("image") != effective_image_url(art):
                     failures.append(f'{art["id"]}:article-schema-image-condition')
+                aeff = esc(effective_image_url(art))
+                if (f'<meta property="og:image" content="{aeff}">'
+                        not in atext
+                        or f'<meta name="twitter:image" content="{aeff}">'
+                        not in atext):
+                    failures.append(f'{art["id"]}:article-share-image-condition')
             except ValueError:
                 failures.append(f'{art["id"]}:article-schema-unparseable')
-        want_img = renders_image(art)
-        own_url = esc(art.get("image_url") or "")
         own_fig = (
             '<figure class="story-img lead"><div class="slot">'
-            f'<img src="{own_url}"'
+            f'<img src="{esc(effective_image_url(art))}"'
         )
-        own_count = atext.count(own_fig) if own_url else 0
-        if own_count != (1 if want_img else 0):
+        if atext.count(own_fig) != 1:
             failures.append(f'{art["id"]}:article-markup-image-condition')
-        if want_img:
-            credit_line = f"<figcaption>Image: {esc(image_credit(art))}</figcaption>"
-            if credit_line not in atext:
-                failures.append(f'{art["id"]}:article-credit-line')
+        credit_line = f"<figcaption>Image: {esc(effective_credit(art))}</figcaption>"
+        if credit_line not in atext:
+            failures.append(f'{art["id"]}:article-credit-line')
         if f'/stories/{art["slug"]}/' not in atext:
             failures.append(f'{art["id"]}:article-story-link-missing')
         if f'href="{article_href(art)}"' not in page_texts.get(art["id"], ""):
@@ -2984,16 +3290,23 @@ def main():
         "max_depth": weave_max_depth,
     }
 
-    # Index image condition: no record renders an image today unless
-    # its record carries one; the figure count on the index must equal
-    # the number of rendering records the index carries (all of them).
+    # Index image condition (the image standing, 2026-12-03): every
+    # standing story renders an image, so the index carries figures;
+    # and the front page carries its standing branded card as its
+    # link thumbnail, in both share tags, with the card file itself
+    # standing in the package as a PNG.
     index_figs = index_text.count('<figure class="story-img')
-    want_index_figs = sum(1 for a in articles if renders_image(a))
-    # The index carries each story at most twice (fall or band, plus a
-    # related slot never stands on the index), so the count must match
-    # the rendering records placed on it; with the field dark it is 0.
-    if img_with == 0 and index_figs != 0:
-        failures.append("index-figures-with-field-dark")
+    if index_figs == 0:
+        failures.append("index-figures-missing")
+    if f'<meta property="og:image" content="{FRONT_CARD_URL}">' not in index_text:
+        failures.append("front-thumbnail-og-missing")
+    if f'<meta name="twitter:image" content="{FRONT_CARD_URL}">' not in index_text:
+        failures.append("front-thumbnail-twitter-missing")
+    front_card_path = SITE_DIR / CARDS_REL / "front.png"
+    if not front_card_path.exists():
+        failures.append("front-card-file-missing")
+    elif front_card_path.read_bytes()[:8] != b"\x89PNG\r\n\x1a\n":
+        failures.append("front-card-file-not-png")
 
     # Conform census: palette and fonts of record stand in the CSS,
     # and the retired cream palette stands nowhere.
@@ -3169,7 +3482,11 @@ def main():
         "registry_size": len(registry),
         "signup_open": settings["SIGNUP_OPEN"],
         "images_rendering": img_with,
-        "images_without": len(articles) - img_with - len(img_suppressed),
+        "images_without": len(articles) - img_with,
+        "images_by_road": {
+            road: sum(1 for a in articles if image_kind(a) == road)
+            for road in ("record", "overlay", "card")
+        },
         "images_suppressed_no_credit": img_suppressed,
         "link_integrity_checked": link_integrity_checked,
         "descriptions_whole": len(articles),

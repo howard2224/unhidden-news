@@ -12,10 +12,20 @@ Cases:
   B. image_url + source_name only: the image renders, the credit
      line reads "Image: " plus the source_name, the alt is the
      headline derivation.
-  C. image_url + neither image_credit nor source_name: no image
-     renders anywhere (no figure, no schema image, no share tags);
-     the story keeps its typographic treatment.
-  D. no image_url: no image renders anywhere.
+  C. image_url + neither image_credit nor source_name: the
+     record's photograph renders nowhere (an image that cannot be
+     credited never stands as a sourced photograph), and the
+     branded card road carries the story instead (figure, card
+     credit, schema image and share tags all carrying the card).
+  D. no image_url: the branded card road carries the story
+     (updated 2026-12-03 under the image standing: every story
+     carries an image; the typographic-only treatment is retired).
+  M. the Road A overlay and the branded cards: an overlay entry
+     carries a story whose record is imageless (its figure, credit,
+     alt, schema image and share tags all standing on the overlay
+     values); the card generators draw real PNG files at the
+     standing size; the front page carries its standing card as
+     its link thumbnail.
   E. the picked-set filter: a record with site_pick standing true is
      kept; records with the mark false or absent are dropped by
      picked_only, and the dropped records render nowhere on the
@@ -106,18 +116,36 @@ def main():
     c = record(image_url=img, source_name="")
     page = B.render_story(c, [c], SETTINGS, NOW)
     card = B.card_html(c, 0)
-    check("C no figure on story page", "<figure" not in page, failures)
-    check("C no figure on card", "<figure" not in card, failures)
-    check("C schema has no image", "image" not in schema_of(page), failures)
-    check("C no og:image", "og:image" not in page, failures)
-    check("C no twitter:image", "twitter:image" not in page, failures)
-    check("C suppressed counted by rule", B.renders_image(c) is False and B.has_image(c) is True, failures)
+    check("C uncreditable photograph stands nowhere",
+          img not in page and img not in card, failures)
+    check("C branded card figure on story page",
+          '<figure class="story-img lead">' in page, failures)
+    check("C branded card figure on card", "<figure" in card, failures)
+    check("C card credit names the site",
+          "<figcaption>Image: Unhidden News</figcaption>" in page, failures)
+    check("C schema image is the card",
+          schema_of(page).get("image") == B.card_url(c), failures)
+    check("C og:image is the card",
+          f'<meta property="og:image" content="{B.card_url(c)}">' in page,
+          failures)
+    check("C twitter:image is the card",
+          f'<meta name="twitter:image" content="{B.card_url(c)}">' in page,
+          failures)
+    check("C suppressed counted by rule",
+          B.record_image(c) is False and B.has_image(c) is True
+          and B.image_kind(c) == "card", failures)
 
     d = record()
     page = B.render_story(d, [d], SETTINGS, NOW)
-    check("D no figure", "<figure" not in page, failures)
-    check("D schema has no image", "image" not in schema_of(page), failures)
-    check("D no og:image", "og:image" not in page, failures)
+    check("D branded card figure stands",
+          '<figure class="story-img lead">' in page, failures)
+    check("D card credit names the site",
+          "<figcaption>Image: Unhidden News</figcaption>" in page, failures)
+    check("D schema image is the card",
+          schema_of(page).get("image") == B.card_url(d), failures)
+    check("D og:image is the card",
+          f'<meta property="og:image" content="{B.card_url(d)}">' in page,
+          failures)
 
     e_pick = record(id=9002, slug="9002-fixture-picked", site_pick=True)
     e_false = record(id=9003, slug="9003-fixture-unpicked",
@@ -196,16 +224,23 @@ def main():
     check("G story page links to its article",
           f'href="{B.article_href(g)}"' in gstory, failures)
 
-    # H: an imageless record's article page.
+    # H: an imageless record's article page (the card road carries
+    # it under the image standing of 2026-12-03).
     h = record(id=9011, slug="9011-fixture-article-plain", site_pick=True)
     hpage = B.render_article(h, [h], {9011}, SETTINGS, NOW)
-    check("H article carries no figure", "<figure" not in hpage, failures)
+    check("H article carries the branded card figure",
+          '<figure class="story-img lead">' in hpage, failures)
+    check("H article card credit names the site",
+          "<figcaption>Image: Unhidden News</figcaption>" in hpage, failures)
     check("H article sources stand", '<div class="sources">' in hpage, failures)
     check("H article share ways stand",
           f"https://twitter.com/intent/tweet?url={B.quote(B.article_url(h), safe='')}" in hpage,
           failures)
-    check("H article schema has no image",
-          "image" not in schema_of(hpage), failures)
+    check("H article schema image is the card",
+          schema_of(hpage).get("image") == B.card_url(h), failures)
+    check("H article og:image is the card",
+          f'<meta property="og:image" content="{B.card_url(h)}">' in hpage,
+          failures)
 
     # I: the sources list and the record's receipts, addressed and not.
     i1 = record(
@@ -298,6 +333,60 @@ def main():
     check("L icon link stands in the story page head",
           '<link rel="icon" type="image/png" href="/favicon.ico">'
           in l_story, failures)
+
+    # M: the Road A overlay road and the branded card generators.
+    m_rec = record(id=9040, slug="9040-fixture-overlay", site_pick=True)
+    saved_overlay = B._OVERLAY
+    B._OVERLAY = {"9040": {
+        "image_url": "https://example.invalid/recovered.jpg",
+        "image_credit": "Recovered Wire",
+        "image_alt": "A plain description of the recovered picture",
+    }}
+    try:
+        mpage = B.render_story(m_rec, [m_rec], SETTINGS, NOW)
+        check("M overlay kind", B.image_kind(m_rec) == "overlay", failures)
+        check("M overlay figure stands",
+              '<figure class="story-img lead">' in mpage
+              and "https://example.invalid/recovered.jpg" in mpage,
+              failures)
+        check("M overlay credit names its origin",
+              "<figcaption>Image: Recovered Wire</figcaption>" in mpage,
+              failures)
+        check("M overlay alt is the recorded description",
+              'alt="A plain description of the recovered picture"' in mpage,
+              failures)
+        check("M overlay schema image",
+              schema_of(mpage).get("image")
+              == "https://example.invalid/recovered.jpg", failures)
+        check("M overlay og:image",
+              '<meta property="og:image" '
+              'content="https://example.invalid/recovered.jpg">' in mpage,
+              failures)
+    finally:
+        B._OVERLAY = saved_overlay
+    import tempfile
+    from PIL import Image as PILImage
+    with tempfile.TemporaryDirectory() as td:
+        m_card = Path(td) / "card-9040.png"
+        ok = B.generate_story_card(m_rec, m_card)
+        check("M story card generates", ok and m_card.exists(), failures)
+        if m_card.exists():
+            check("M story card is a PNG at the standing size",
+                  m_card.read_bytes()[:8] == b"\x89PNG\r\n\x1a\n"
+                  and PILImage.open(m_card).size == (1200, 630), failures)
+        m_front = Path(td) / "front.png"
+        ok = B.generate_front_card(m_front)
+        check("M front card generates", ok and m_front.exists(), failures)
+        if m_front.exists():
+            check("M front card is a PNG at the standing size",
+                  m_front.read_bytes()[:8] == b"\x89PNG\r\n\x1a\n"
+                  and PILImage.open(m_front).size == (1200, 630), failures)
+    m_idx = B.render_index([m_rec], SETTINGS, NOW)
+    check("M front page thumbnail is the standing card",
+          f'<meta property="og:image" content="{B.FRONT_CARD_URL}">'
+          in m_idx
+          and f'<meta name="twitter:image" content="{B.FRONT_CARD_URL}">'
+          in m_idx, failures)
 
     print(json.dumps({"fixture_failures": failures}))
     return 1 if failures else 0

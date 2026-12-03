@@ -123,6 +123,24 @@ News desk conforms wording in the Space, and a re-pull carries the
 conformed wording here; no build-side cure exists or stands to be
 made); no Gate Zero mark stands on this surface.
 
+Images (Will's order, 2026-12-03): every story page and every
+article page carries an image, and that image is the page's link
+thumbnail (og:image, twitter:image, and the schema image field,
+one value in all three). A story's image stands by one of three
+roads, in this order: the record's own image under the standing
+credit rule; a real image recovered from the story's own source,
+carried in build/source-images.json (an overlay the build
+consults where the record carries no renderable image; the pass
+that fills it is recorded in build/source-images.md, and the
+overlay never edits the record); and, where no real image stands,
+the site's own branded card, generated inside the render at
+assets/cards/card-<id>.png with the ring mark of record, the
+wordmark, and the story's headline, credited to the site itself
+so it never reads as a sourced photograph. The front page's
+thumbnail is the standing branded card at assets/cards/front.png.
+The census asserts the whole shape on every run, and the cycle
+report's images_by_road counts the split.
+
 Dates, one rule from the one record: a story's publish value is its
 `published_date` where the record carries one, else its
 `created_at`; its modified value is its `fetched_at` only where the

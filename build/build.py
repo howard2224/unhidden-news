@@ -804,6 +804,21 @@ def headline_href_for(art, article_ids):
     return f'/stories/{art["slug"]}/'
 
 
+def canonical_url_for(art, article_ids):
+    """The one URL shape (traffic plan MOVE 2, 2026-12-03): a
+    story's canonical address is its article's address where the
+    article stands and its story page's address where it does
+    not. Every surface that names a story's address in the
+    pair's name (canonical tags, both sitemaps, the feed's link
+    and guid) reads from this one helper, so the shape stands in
+    one place. The story address of an article-standing story
+    holds a forwarding stub (render_story_stub) and stands in no
+    surface's link."""
+    if article_ids and art["id"] in article_ids:
+        return article_url(art)
+    return story_url(art)
+
+
 def beat_href(beat):
     if beat == GOOD_NEWS:
         return "/good-news/"
@@ -2238,15 +2253,12 @@ def render_index(articles, settings, build_now, day_arts=None,
 {day_cards}
 </div>
 </section>"""
-    lead_pair_link = ""
-    if lead["id"] in article_ids:
-        # The pair road on the front page: the lead's headline links
-        # to its article, so its story page stands linked beside the
-        # lead in the same words the story page uses back.
-        lead_pair_link = (
-            f'<p class="pagelink"><a href="/stories/{lead["slug"]}/">'
-            f"Read the story page: {esc(lead.get('headline'))}</a></p>"
-        )
+    # The lead's pair pagelink stood here until the one URL shape
+    # (MOVE 2, 2026-12-03): where the lead's article stands, the
+    # headline already links to the article, and the story address
+    # holds a forwarding stub, so a "Read the story page" link
+    # beside the lead would road the reader to a stub. It never
+    # stood where no article stands.
     blind_section = ""
     if blind_picks:
         blind_section = f"""<section aria-label="Blindspot picks" id="blind-spot">
@@ -2293,7 +2305,6 @@ def render_index(articles, settings, build_now, day_arts=None,
 </div>
 </aside>
 </section>
-{lead_pair_link}
 <div class="tiers-phone">{tier_explainer_html()}</div>
 {day_section}
 {blind_section}
@@ -2415,6 +2426,38 @@ def render_story(art, articles, settings, build_now, article_ids=None):
 """
 
 
+def render_story_stub(art):
+    """The forwarding stub at a retired story address (traffic
+    plan MOVE 2, 2026-12-03). Where a story's article stands,
+    the article page is the pair's one canonical page and the
+    story address holds this stub: a canonical link to the
+    article address, an instant meta refresh to it, and one
+    visible line naming the story and linking its headline to
+    the article, for a reader whose browser does not follow the
+    refresh. GitHub Pages serves static files only and offers
+    no redirect mechanism, so no server 301 stands on this
+    host; the stub is the strongest forwarding the host
+    carries, and search engines treat an instant refresh paired
+    with a canonical as a permanent redirect. No schema and no
+    masthead stand here: nothing indexable remains at the old
+    address."""
+    return f"""<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{esc(art.get('headline'))} \u00b7 Unhidden News</title>
+<link rel="icon" type="image/png" href="/favicon.ico">
+<link rel="canonical" href="{article_url(art)}">
+<meta http-equiv="refresh" content="0; url={article_href(art)}">
+</head>
+<body>
+<p>This story now stands at its article page: <a href="{article_href(art)}">{esc(art.get('headline'))}</a></p>
+</body>
+</html>
+"""
+
+
 def render_article(art, articles, article_ids, settings, build_now):
     """The article page: the fuller telling of the picked story,
     built from the record the story already carries (the article
@@ -2423,10 +2466,15 @@ def render_article(art, articles, article_ids, settings, build_now):
     standing in plain words, Bolt's Take under its own name, and
     the sources list at the end. Marks stand exactly as earned; no
     field stands on the page that the record does not hold. The
-    weave (W2, W5) stands in the same page: back to its story, up
-    to its beat hub, and onward to its related set, each related
-    headline linking to its article where that article stands and
-    to its story page where it does not."""
+    weave (W2, W5) stands in the same page: up to its beat hub
+    and onward to its related set, each related headline linking
+    to its article where that article stands and to its story
+    page where it does not. Under the one URL shape (MOVE 2,
+    2026-12-03) the article page is the pair's one canonical
+    page: the top backlink roads to the front page and the weave
+    carries no story-page item, since the story address holds a
+    forwarding stub to this page and a link back would loop the
+    reader onto the same page."""
     total = len(articles)
     blindspots = sum(1 for a in articles if a.get("is_blindspot"))
     last_fetched = max((a.get("fetched_at") or "" for a in articles), default="")
@@ -2462,8 +2510,6 @@ def render_article(art, articles, article_ids, settings, build_now):
         extra += f'\n<meta property="article:published_time" content="{pub_dt}">'
     related = related_set(art, articles)
     weave_items = [
-        f'<li><span class="w-kind">The story page</span>'
-        f'<a href="/stories/{art["slug"]}/">{esc(art.get("headline"))}</a></li>',
         f'<li><span class="w-kind">The beat</span>'
         f'<a href="{beat_href(art.get("beat"))}">More in {esc(art.get("beat"))}</a></li>',
     ]
@@ -2488,7 +2534,7 @@ def render_article(art, articles, article_ids, settings, build_now):
 {masthead_html(art.get('beat'), sum(1 for a in articles if a.get('beat') == art.get('beat')), sum(1 for a in articles if a.get('beat') == art.get('beat') and a.get('is_blindspot')), build_now, standing_beats(articles))}
 <main class="wrap">
 <div class="storypage">
-<a class="backlink" href="/stories/{art['slug']}/">&larr; Back to the story page</a>
+<a class="backlink" href="/">&larr; Back to the front page</a>
 <article class="story-article">
 {story_image_html(art, "lead")}
 {kicker_row(f"{art.get('beat')} \u00b7 Article", art, f'<span class="imp">Importance {esc(art.get("importance"))}/10</span>')}
@@ -2741,7 +2787,8 @@ def render_404(build_now, standing=None):
 
 # ---------------------------------------------------------------- feeds
 
-def render_feed(articles):
+def render_feed(articles, article_ids=None):
+    article_ids = article_ids or set()
     newest = sorted(
         articles,
         key=lambda a: (a.get("created_at") or "", a["id"]),
@@ -2751,11 +2798,16 @@ def render_feed(articles):
     for art in newest:
         dt = parse_dt(pub_value(art))
         pub = format_datetime(dt) if dt else ""
+        # The feed names each story by its canonical address (the
+        # one URL shape, MOVE 2, 2026-12-03): the article's
+        # address where the article stands, the story page's
+        # where it does not.
+        canon = canonical_url_for(art, article_ids)
         items.append(
             "<item>"
             f"<title>{esc(art.get('headline'))}</title>"
-            f"<link>{story_url(art)}</link>"
-            f'<guid isPermaLink="true">{story_url(art)}</guid>'
+            f"<link>{canon}</link>"
+            f'<guid isPermaLink="true">{canon}</guid>'
             + (f"<pubDate>{pub}</pubDate>" if pub else "")
             + f"<description>{esc(art.get('summary'))}</description>"
             "</item>"
@@ -2788,11 +2840,12 @@ def render_sitemaps(articles, beats_with_counts, build_now,
         # it stands among (audit item 3).
         entries.append((f"{BASE_URL}/blindspots/", mod_value(blind[0])))
     for art in articles:
-        entries.append((story_url(art), mod_value(art)))
-        if art["id"] in article_ids:
-            # Article entries ride the standard sitemap beside their
-            # stories (the standard's item 16).
-            entries.append((article_url(art), mod_value(art)))
+        # The one URL shape (MOVE 2, 2026-12-03): each story
+        # stands in the sitemap once, at its canonical address,
+        # the article's where the article stands and the story
+        # page's where it does not. No story stands twice.
+        entries.append((canonical_url_for(art, article_ids),
+                        mod_value(art)))
     lines = [
         '<?xml version="1.0" encoding="UTF-8"?>',
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
@@ -2814,9 +2867,12 @@ def render_sitemaps(articles, beats_with_counts, build_now,
         dt = parse_dt(pub_value(art))
         if dt is None or dt < window_start:
             continue
+        # One entry per story inside the window, at its canonical
+        # address (the one URL shape, MOVE 2, 2026-12-03),
+        # carrying the publication date its own schema states.
         news_lines.append(
             "<url>"
-            f"<loc>{story_url(art)}</loc>"
+            f"<loc>{canonical_url_for(art, article_ids)}</loc>"
             "<news:news><news:publication>"
             "<news:name>Unhidden News</news:name>"
             "<news:language>en</news:language>"
@@ -2826,22 +2882,6 @@ def render_sitemaps(articles, beats_with_counts, build_now,
             "</news:news></url>"
         )
         news_count += 1
-        if art["id"] in article_ids:
-            # The article enters the news sitemap inside the same
-            # two-day window, carrying the publication date its own
-            # schema states, so the two agree.
-            news_lines.append(
-                "<url>"
-                f"<loc>{article_url(art)}</loc>"
-                "<news:news><news:publication>"
-                "<news:name>Unhidden News</news:name>"
-                "<news:language>en</news:language>"
-                "</news:publication>"
-                f"<news:publication_date>{iso_full(pub_value(art))}</news:publication_date>"
-                f"<news:title>{esc(art.get('headline'))}</news:title>"
-                "</news:news></url>"
-            )
-            news_count += 1
     news_lines.append("</urlset>")
     return sitemap, "\n".join(news_lines) + "\n", len(entries), news_count
 
@@ -2958,7 +2998,13 @@ def main():
     for art in articles:
         d = stories_dir / art["slug"]
         d.mkdir(parents=True, exist_ok=True)
+        # The story render splits by article standing (the one URL
+        # shape, MOVE 2, 2026-12-03): where the story's article
+        # stands, the story address holds the forwarding stub and
+        # the article page is the pair's canonical page; where no
+        # article stands, the full story page stands as built.
         (d / "index.html").write_text(
+            render_story_stub(art) if art["id"] in article_ids else
             render_story(art, articles, settings, build_now, article_ids),
             encoding="utf-8")
         if art["id"] in article_ids:
@@ -3008,7 +3054,8 @@ def main():
         render_404(build_now, standing_beats(articles)), encoding="utf-8")
 
     # Feeds and sitemaps, from the same dataset in the same pass.
-    (SITE_DIR / "feed.xml").write_text(render_feed(articles), encoding="utf-8")
+    (SITE_DIR / "feed.xml").write_text(
+        render_feed(articles, article_ids), encoding="utf-8")
     sitemap, news_sitemap, sitemap_entries, news_count = render_sitemaps(
         articles, beats_with_counts, build_now, article_ids)
     (SITE_DIR / "sitemap.xml").write_text(sitemap, encoding="utf-8")
@@ -3050,7 +3097,38 @@ def main():
             continue
         text = page.read_text(encoding="utf-8")
         page_texts[art["id"]] = text
-        if esc(art["source_url"]) not in text:
+        stubbed = art["id"] in article_ids
+        if stubbed:
+            # The stub census, per story (the one URL shape,
+            # MOVE 2, 2026-12-03): where the story's article
+            # stands, the story address holds the forwarding
+            # stub, and the stub names its article as canonical,
+            # refreshes to it at once, and carries one visible
+            # line linking the headline to it. No schema and no
+            # masthead stand on a stub: nothing indexable remains
+            # at the retired address. The story's image stands on
+            # its article page, whose census below carries the
+            # pair's content checks (description, schema, figure,
+            # credit) for a stubbed story, so the full-page
+            # checks further down run only where the story page
+            # stands whole.
+            if (f'<link rel="canonical" href="{article_url(art)}">'
+                    not in text):
+                failures.append(f'{art["id"]}:stub-canonical')
+            if (f'<meta http-equiv="refresh" '
+                    f'content="0; url={article_href(art)}">') not in text:
+                failures.append(f'{art["id"]}:stub-refresh')
+            if (f'<a href="{article_href(art)}">'
+                    f'{esc(art.get("headline"))}</a>') not in text:
+                failures.append(f'{art["id"]}:stub-line-link')
+            if "NewsArticle" in text:
+                failures.append(f'{art["id"]}:stub-schema-present')
+            if '<header class="masthead">' in text:
+                failures.append(f'{art["id"]}:stub-masthead-present')
+            img_with += 1
+            if has_image(art) and not record_image(art):
+                img_suppressed.append(art["id"])
+        elif esc(art["source_url"]) not in text:
             failures.append(f'{art["id"]}:source-not-in-story-page')
         if art["id"] in index_source_ids and esc(art["source_url"]) not in index_text:
             failures.append(f'{art["id"]}:source-not-in-index')
@@ -3075,6 +3153,11 @@ def main():
         )
         if not hub_path.exists() or headline_href_for(art, article_ids) not in hub_path.read_text(encoding="utf-8"):
             failures.append(f'{art["id"]}:not-linked-from-hub')
+        if stubbed:
+            # The stub carries no description, schema, or figure
+            # of its own; the article census below asserts the
+            # pair's whole shape on the canonical page.
+            continue
         # Wording item 2: the description slots carry the summary whole.
         whole = esc(story_desc(art))
         if f'<meta name="description" content="{whole}">' not in text:
@@ -3147,7 +3230,13 @@ def main():
     story_pages = len(list(stories_dir.glob("*/index.html")))
     if story_pages != len(articles):
         failures.append(f"story-pages-{story_pages}-of-{len(articles)}")
-    if sitemap.count("/stories/") != len(articles):
+    # Sitemap counts assert by canonical shape (MOVE 2,
+    # 2026-12-03), replacing the flat story count: the /stories/
+    # entries are exactly the stories holding no article, and the
+    # /articles/ entries (asserted in the article census below)
+    # are exactly the stories whose article stands, so each story
+    # stands in the sitemap once, at its canonical address.
+    if sitemap.count("/stories/") != len(articles) - len(article_ids):
         failures.append("sitemap-story-count")
 
     # Picked-set filter census: an unpicked story renders nowhere (no
@@ -3251,8 +3340,10 @@ def main():
     # standard's whole shape: the record's full text, the sources
     # list with the original source first, all four share ways plus
     # the copy-link way each holding the article's own canonical
-    # address, the schema in the standard's shape, and the weave's
-    # pair links both ways with the hub linking down to it.
+    # address, the schema in the standard's shape, and the hub
+    # linking down to it. The pair road runs one way under the
+    # one URL shape (MOVE 2, 2026-12-03): the story address
+    # forwards here, and this page links back nowhere to it.
     article_pages = len(list(articles_dir.glob("*/index.html")))
     if article_pages != len(article_ids):
         failures.append(f"article-pages-{article_pages}-of-{len(article_ids)}")
@@ -3332,8 +3423,13 @@ def main():
         credit_line = f"<figcaption>Image: {esc(effective_credit(art))}</figcaption>"
         if credit_line not in atext:
             failures.append(f'{art["id"]}:article-credit-line')
-        if f'/stories/{art["slug"]}/' not in atext:
-            failures.append(f'{art["id"]}:article-story-link-missing')
+        # The pair check, inverted under the one URL shape
+        # (MOVE 2, 2026-12-03): the article page must NOT link to
+        # its own story address, which now holds the forwarding
+        # stub; a link there would loop the reader back to this
+        # same page. (The pre-move form asserted the link stood.)
+        if f'/stories/{art["slug"]}/' in atext:
+            failures.append(f'{art["id"]}:article-links-to-stub')
         if f'href="{article_href(art)}"' not in page_texts.get(art["id"], ""):
             failures.append(f'{art["id"]}:story-article-link-missing')
         hub_path = (
@@ -3351,8 +3447,10 @@ def main():
     # the story's article stands, and the story page's address
     # where it does not; the front page's rail items and the
     # Good News page's lead, bespoke headline blocks carrying
-    # the same rule, are read in their own forms; every story
-    # page whose article stands carries its full-article link;
+    # the same rule, are read in their own forms; the story
+    # address's road to the article is asserted by the stub
+    # census since MOVE 2 (the full-article pagelink stood there
+    # until the one URL shape retired the full story page);
     # and no page anywhere links to the article address of a
     # story whose article does not stand (the held-article
     # guard: a held article's address answers nothing, so a
@@ -3405,17 +3503,59 @@ def main():
                     f'{gn_lead["id"]}:gn-lead-headline-href:{hm.group(1)}')
     for art in articles:
         if art["id"] in article_ids:
-            full_link = (
-                f'<p class="pagelink"><a href="{article_href(art)}">'
-                "Read the full article:")
-            if full_link not in page_texts.get(art["id"], ""):
-                failures.append(f'{art["id"]}:story-full-article-link')
-        else:
-            alink = article_href(art)
-            for rel, text in all_page_texts.items():
-                if alink in text:
-                    failures.append(
-                        f'{art["id"]}:article-linked-not-standing:{rel}')
+            # Under the one URL shape (MOVE 2, 2026-12-03) the
+            # story address of an article-standing story holds
+            # the forwarding stub, so the story page's
+            # full-article pagelink stands nowhere; the stub
+            # census above asserts the road in its cured form
+            # (the stub itself roads the reader to the article,
+            # and its line link is asserted per story there).
+            continue
+        alink = article_href(art)
+        for rel, text in all_page_texts.items():
+            if alink in text:
+                failures.append(
+                    f'{art["id"]}:article-linked-not-standing:{rel}')
+
+    # One-shape census (traffic plan MOVE 2, 2026-12-03): the
+    # cross-page half of the shape's assertions. No rendered page
+    # links to a stub address (a link there roads the reader to a
+    # forwarding page, never a telling); every feed item's link
+    # and guid are its story's canonical address; and the news
+    # sitemap lists each story in its window once, at its
+    # canonical address, its shape counts matching the standard
+    # sitemap's.
+    for art in articles:
+        if art["id"] not in article_ids:
+            continue
+        rel_link = f'/stories/{art["slug"]}/'
+        for rel, text in all_page_texts.items():
+            if (f'href="{rel_link}"' in text
+                    or f'href="{story_url(art)}"' in text):
+                failures.append(f'{art["id"]}:stub-address-linked:{rel}')
+    feed_set = sorted(
+        articles,
+        key=lambda a: (a.get("created_at") or "", a["id"]),
+        reverse=True,
+    )[:30]
+    for art in feed_set:
+        canon = canonical_url_for(art, article_ids)
+        if f"<link>{canon}</link>" not in feed_text:
+            failures.append(f'{art["id"]}:feed-link-not-canonical')
+        if f'<guid isPermaLink="true">{canon}</guid>' not in feed_text:
+            failures.append(f'{art["id"]}:feed-guid-not-canonical')
+    window_start = build_now - timedelta(days=2)
+    news_window = []
+    for a in articles:
+        _dt = parse_dt(pub_value(a))
+        if _dt is not None and _dt >= window_start:
+            news_window.append(a)
+    if news_sitemap.count("/stories/") != sum(
+            1 for a in news_window if a["id"] not in article_ids):
+        failures.append("news-sitemap-story-shape")
+    if news_sitemap.count("/articles/") != sum(
+            1 for a in news_window if a["id"] in article_ids):
+        failures.append("news-sitemap-article-shape")
 
     # Weave census (W9): over the rendered set, no page stands alone
     # (every page but the homepage carries an inbound link), no page
@@ -3429,14 +3569,26 @@ def main():
             return "/" + rel[: -len("index.html")]
         return None
 
+    # The weave runs over canonical pages (MOVE 2, 2026-12-03):
+    # a stub address stands outside the link graph, never a
+    # destination and never counted an orphan; each stub's
+    # target is asserted standing in its place.
+    stub_keys = {
+        f'/stories/{a["slug"]}/' for a in articles
+        if a["id"] in article_ids
+    }
     page_files = {}
     for p in SITE_DIR.rglob("*.html"):
         rel = p.relative_to(SITE_DIR).as_posix()
         if rel == "404.html" or rel.startswith("thanks/"):
             continue
         key = _page_key(rel)
-        if key:
+        if key and key not in stub_keys:
             page_files[key] = p
+    for art in articles:
+        if (art["id"] in article_ids
+                and article_href(art) not in page_files):
+            failures.append(f'{art["id"]}:stub-target-not-standing')
     edges = {k: set() for k in page_files}
     for key, p in page_files.items():
         for raw in re.findall(r'href="([^"]+)"', p.read_text(encoding="utf-8")):
@@ -3528,6 +3680,15 @@ def main():
         j = text.find("</header>", i)
         return text[i:j] if i >= 0 and j > i else ""
 
+    # Forwarding stubs (MOVE 2, 2026-12-03) carry no masthead and
+    # no nav by design, so the masthead and nav assertions below
+    # run over the site's pages and pass the stubs by; the stub
+    # census asserts the stubs' own shape.
+    stub_rels = {
+        f'stories/{a["slug"]}/index.html' for a in articles
+        if a["id"] in article_ids
+    }
+
     # Item 2: the explainers stand on the homepage only; content
     # opens every other page.
     if 'class="explainer"' not in index_text or 'class="tiers"' not in index_text:
@@ -3543,6 +3704,8 @@ def main():
     # on every page, and the second naming stands nowhere in any
     # masthead block.
     for rel, text in all_pages.items():
+        if rel in stub_rels:
+            continue
         block = _masthead_block(text)
         if "Bolt, our news anchor and a Gate Zero agent." not in block:
             failures.append(f"masthead-anchorline:{rel}")
@@ -3553,6 +3716,8 @@ def main():
     if blind_arts and "blindspots/index.html" not in all_pages:
         failures.append("blindspots-page-missing")
     for rel, text in all_pages.items():
+        if rel in stub_rels:
+            continue
         if 'href="/blindspots/"' not in text:
             failures.append(f"blindspots-nav-missing:{rel}")
     # Items 4 and 5: each beat page's masthead count matches its own

@@ -177,6 +177,29 @@ asserts the rule over the rendered set, card by card, and bars
 any link to the article address of a story whose article does
 not stand.
 
+The one URL shape (traffic plan MOVE 2, 2026-12-03): a story's
+canonical address is its article's address where the article
+stands and its story page's address where it does not, read
+from one helper (canonical_url_for) by every surface that
+names the pair: canonical tags, both sitemaps (each story
+listed once, at its canonical address), and the feed (link
+and guid alike). Where the article stands, the story address
+holds a forwarding stub (a canonical link to the article, an
+instant meta refresh, and one visible line linking the
+headline to the article); GitHub Pages serves static files
+only and offers no redirect mechanism, so no server 301
+stands on this host, and the stub is the strongest forwarding
+the host carries. No page links to a stub address: the
+article page's backlink roads to the front page and its weave
+carries no story-page item, since a link back would loop. The
+census asserts the shape whole (the stub census per story and
+across pages, feed and sitemap agreement, the weave running
+over canonical pages with stubs asserted as forwarding
+pages). The cycles render from this same builder, so the rule
+holds across cycles with no cycle-side change; when a held
+story's article lands in a later cycle, the same rule stubs
+its story page in that cycle's render on its own.
+
 Dates, one rule from the one record: a story's publish value is its
 `published_date` where the record carries one, else its
 `created_at`; its modified value is its `fetched_at` only where the

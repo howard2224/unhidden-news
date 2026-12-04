@@ -65,6 +65,15 @@ Cases:
      article page; an entry naming a different address never
      appends, and a story with no entry renders its receipt line
      exactly as before.
+  Q. the one URL shape (traffic plan MOVE 2, 2026-12-03): an
+     article-standing story's story address renders the
+     forwarding stub naming its article (canonical link, instant
+     refresh, one visible line linking the headline); a
+     no-article story renders its full story page canonical to
+     itself; the canonical helper, the sitemap, and the feed
+     carry the one shape per story; and the article page
+     carries no road back to its story address, its backlink
+     roading to the front page instead.
 """
 import json
 import re
@@ -239,8 +248,10 @@ def main():
     check("G schema main entity is the article",
           schema_of(gpage).get("mainEntityOfPage", {}).get("@id") == gcanon,
           failures)
-    check("G article links back to its story page",
-          f'/stories/{g["slug"]}/' in gpage, failures)
+    check("G article backlink roads to the front page",
+          '<a class="backlink" href="/">' in gpage, failures)
+    check("G article carries no link to its story page",
+          f'/stories/{g["slug"]}/' not in gpage, failures)
     gstory = B.render_story(g, [g], SETTINGS, NOW, {9010})
     check("G story page links to its article",
           f'href="{B.article_href(g)}"' in gstory, failures)
@@ -528,6 +539,61 @@ def main():
         B._LINK_NOTES = saved_notes
     check("P no entry resolves no note",
           B.link_note_for(p_rec) == "", failures)
+
+    # Case Q: the one URL shape (traffic plan MOVE 2, 2026-12-03).
+    # The canonical helper names the article's address where the
+    # article stands and the story page's where it does not; the
+    # stub at a retired story address names its article whole;
+    # a no-article story renders its full page; the sitemap and
+    # the feed carry the one shape per story; and the article
+    # page carries no road back to its story address.
+    q_art = record(id=9060, slug="9060-fixture-shaped", site_pick=True)
+    q_plain = record(id=9061, slug="9061-fixture-unshaped",
+                     headline="Unshaped fixture headline",
+                     site_pick=True)
+    q_aids = {9060}
+    check("Q canonical is the article where it stands",
+          B.canonical_url_for(q_art, q_aids) == B.article_url(q_art),
+          failures)
+    check("Q canonical is the story page where no article stands",
+          B.canonical_url_for(q_plain, q_aids) == B.story_url(q_plain),
+          failures)
+    q_stub = B.render_story_stub(q_art)
+    check("Q stub names its article as canonical",
+          f'<link rel="canonical" href="{B.article_url(q_art)}">'
+          in q_stub, failures)
+    check("Q stub refreshes to its article at once",
+          '<meta http-equiv="refresh" content="0; url='
+          f'{B.article_href(q_art)}">' in q_stub, failures)
+    check("Q stub line links the headline to the article",
+          f'<a href="{B.article_href(q_art)}">{q_art["headline"]}</a>'
+          in q_stub, failures)
+    check("Q stub carries no schema and no masthead",
+          "NewsArticle" not in q_stub and "masthead" not in q_stub,
+          failures)
+    q_full = B.render_story(q_plain, [q_plain], SETTINGS, NOW, q_aids)
+    check("Q no-article story renders its full page",
+          "NewsArticle" in q_full
+          and f'<link rel="canonical" href="{B.story_url(q_plain)}">'
+          in q_full, failures)
+    q_sitemap, _q_news, _q_n1, _q_n2 = B.render_sitemaps(
+        [q_art, q_plain], {"Science & Tech": 2}, NOW, q_aids)
+    check("Q sitemap lists the shaped story once, at its article",
+          q_sitemap.count(B.article_url(q_art)) == 1
+          and B.story_url(q_art) not in q_sitemap, failures)
+    check("Q sitemap lists the unshaped story at its story address",
+          q_sitemap.count(B.story_url(q_plain)) == 1, failures)
+    q_feed = B.render_feed([q_art, q_plain], q_aids)
+    check("Q feed link and guid carry the canonical shape",
+          f"<link>{B.article_url(q_art)}</link>" in q_feed
+          and f'<guid isPermaLink="true">{B.article_url(q_art)}</guid>'
+          in q_feed
+          and f"<link>{B.story_url(q_plain)}</link>" in q_feed
+          and B.story_url(q_art) not in q_feed, failures)
+    q_article = B.render_article(q_art, [q_art], q_aids, SETTINGS, NOW)
+    check("Q article page carries no road to its story address",
+          f'/stories/{q_art["slug"]}/' not in q_article
+          and '<a class="backlink" href="/">' in q_article, failures)
 
     print(json.dumps({"fixture_failures": failures}))
     return 1 if failures else 0

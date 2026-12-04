@@ -785,69 +785,111 @@ def story_desc(art):
 # the census asserts it on every rendered story and article
 # page. The contract stands whole in meta_desc's docstring:
 # the ceiling binds every description, and the floor binds
-# only where a boundary stands inside the window.
+# only where a boundary stands inside the window, both
+# measured on the served (escaped) form that stands in the
+# page's head.
 META_DESC_MIN = 150
 META_DESC_MAX = 160
+
+
+def _served_lens(text):
+    """The served length of every prefix of a text: lens[k] is
+    the length of esc(text[:k]). esc maps character by
+    character, so the served form of a prefix is the prefix of
+    the served form, and its length is the running sum of the
+    served lengths of the single characters."""
+    lens = [0]
+    for ch in text:
+        lens.append(lens[-1] + len(esc(ch)))
+    return lens
 
 
 def meta_desc(art):
     """The head description for a story or article page: the
     record's own summary (story_desc), trimmed in the builder to
-    the MOVE 4 band where it runs longer. The trim invents no
-    words and rewords nothing: where a sentence ends inside the
-    window the description ends at that sentence; else it ends
-    at the last word boundary inside the window; a summary
-    already inside the band stands whole. Where one word spans
-    the whole window (a long hyphenated compound, story 140's
-    shape, found by the 18:42 cycle on 2026-12-03), no boundary
-    stands inside the window, and the cut stands at the last
-    word boundary before it, so the description runs shorter
-    than the band's floor rather than cutting the word in two
-    or inventing words to fill the band: the ceiling binds
-    every description, and the floor binds only where a
-    boundary stands inside the window (band_boundary_stands
-    below), and the census asserts the rule in that whole form.
-    The schema description is a different slot and carries the
-    summary whole, as it always has. The record stands
-    untouched."""
+    the MOVE 4 band where it runs longer. The band is measured
+    on the SERVED form, the escaped text that stands in the
+    page's head: esc turns an apostrophe into five characters
+    (&#x27;), an ampersand into five (&amp;), and a quote into
+    six (&quot;), so a trim that lands inside the band in raw
+    characters can stand over the ceiling as served. The first
+    trim measured the raw text, and the Search desk's full SEO
+    pass of 2026-12-03 read eight standing article descriptions
+    over the ceiling on the live site (182, 44, 147 at 165;
+    152, 89 at 163; 148, 98 at 162; 144 at 164), every one of
+    them carrying apostrophes its raw measure never counted.
+    The trim invents no words and rewords nothing: where a
+    sentence ends inside the window the description ends at
+    that sentence; else it ends at the last word boundary
+    inside the window; a summary whose served form already
+    fits the band stands whole. Where one word spans the whole
+    window (a long hyphenated compound, story 140's shape,
+    found by the 18:42 cycle on 2026-12-03), no boundary stands
+    inside the window, and the cut stands at the last word
+    boundary before it, so the description runs shorter than
+    the band's floor rather than cutting the word in two or
+    inventing words to fill the band: the ceiling binds every
+    description, and the floor binds only where a boundary
+    stands inside the window (band_boundary_stands below), and
+    the census asserts the rule in that whole form, measuring
+    the description attribute as it stands in the rendered
+    page. The schema description is a different slot and
+    carries the summary whole, as it always has. The record
+    stands untouched."""
     text = story_desc(art)
-    if len(text) <= META_DESC_MAX:
+    lens = _served_lens(text)
+    if lens[-1] <= META_DESC_MAX:
         return text
+    # A sentence end inside the window, in served measure: the
+    # scan keeps the last (longest) such end as the cut.
     best = None
     for i, ch in enumerate(text):
         if ch in ".!?" and (i + 1 == len(text) or text[i + 1] == " "):
-            if META_DESC_MIN <= i + 1 <= META_DESC_MAX:
+            if META_DESC_MIN <= lens[i + 1] <= META_DESC_MAX:
                 best = i + 1
     if best is not None:
         return text[:best]
-    for j in range(META_DESC_MAX, META_DESC_MIN - 1, -1):
-        if text[j] == " ":
+    # The last word boundary inside the window, in served
+    # measure.
+    for j in range(len(text) - 1, -1, -1):
+        if text[j] == " " and META_DESC_MIN <= lens[j] <= META_DESC_MAX:
             return text[:j]
-    # No boundary inside the window (a single word spanning it):
-    # the longest word-boundary cut that stays inside the max.
-    j = text.rfind(" ", 0, META_DESC_MAX + 1)
-    if j > 0:
-        return text[:j]
-    return text[:META_DESC_MAX]
+    # No boundary inside the window in served measure (one word
+    # spans it): the last word boundary whose served length
+    # stays under the ceiling, so the description runs shorter
+    # than the floor rather than cutting the word in two.
+    for j in range(len(text) - 1, -1, -1):
+        if text[j] == " " and lens[j] <= META_DESC_MAX:
+            return text[:j]
+    # No word boundary under the ceiling at all (one word runs
+    # from the start past it): the longest prefix whose served
+    # length stays under the ceiling.
+    k = 0
+    while k < len(text) and lens[k + 1] <= META_DESC_MAX:
+        k += 1
+    return text[:k]
 
 
 def band_boundary_stands(text):
     """Whether a cut inside the MOVE 4 window stands in a text
-    that runs longer than the band: a sentence end inside the
-    window, or a space at an index inside it. Where neither
-    stands, one word spans the whole window and no trim can
-    land inside the band without cutting that word in two, so
-    the band's floor does not bind there (the cure of
-    2026-12-03, on story 140's standing)."""
-    if len(text) <= META_DESC_MAX:
+    whose served form runs longer than the band: a sentence end
+    or a word boundary whose served prefix length lands inside
+    the window. Where neither stands, one word spans the whole
+    window in served measure and no trim can land inside the
+    band without cutting that word in two, so the band's floor
+    does not bind there (the cure of 2026-12-03, on story 140's
+    standing; the served measure is the same day's cure on the
+    Search desk's full SEO pass)."""
+    lens = _served_lens(text)
+    if lens[-1] <= META_DESC_MAX:
         return False
     for i, ch in enumerate(text):
         if ch in ".!?" and text[i + 1:i + 2] == " ":
-            if META_DESC_MIN <= i + 1 <= META_DESC_MAX:
+            if META_DESC_MIN <= lens[i + 1] <= META_DESC_MAX:
                 return True
     return any(
-        text[j] == " "
-        for j in range(META_DESC_MIN, META_DESC_MAX + 1))
+        text[j] == " " and META_DESC_MIN <= lens[j] <= META_DESC_MAX
+        for j in range(len(text)))
 
 
 def lane_label(art):
@@ -1916,7 +1958,7 @@ def meta_line(art):
     return f'<p class="metaline">{" \u00b7 ".join(b for b in bits if b)}</p>'
 
 
-def story_image_html(art, variant="feed"):
+def story_image_html(art, variant="feed", loading="lazy"):
     """Items I1 to I5 with the credit rule, under the image standing
     of 2026-12-03: every story renders an image, by the record road,
     the Road A recovery road, or the branded card road (image_kind
@@ -1928,15 +1970,25 @@ def story_image_html(art, variant="feed"):
     handler stands on the img (the erasure cure, 2026-12-03): a
     load that fails in a reader's browser leaves the figure, its
     alt text, and its credit line standing, so the failure reads
-    as a failure instead of silently erasing the image."""
+    as a failure instead of silently erasing the image. The
+    loading road (Kali audit second-wave item 5, 2026-12-03):
+    every figure loads lazy by default, except the first card
+    below the day count line, whose image loads eager with high
+    fetch priority -- that card's slot is a reserved 3:2 space
+    standing directly under the line, and lazy left it blank for
+    about 300px at phone width until the reader scrolled near
+    enough to start the load, so the first card's image starts
+    with the page and stands filled before the reader scrolls
+    there. The lead stays lazy (fixture Case O)."""
     if not renders_image(art):
         return ""
     cls = "story-img lead" if variant == "lead" else "story-img"
+    fetch = ' fetchpriority="high"' if loading == "eager" else ""
     return (
         f'<figure class="{cls}"><div class="slot">'
         f'<img src="{esc(effective_image_url(art))}" '
         f'alt="{esc(effective_alt(art))}" '
-        f'loading="lazy">'
+        f'loading="{loading}"{fetch}>'
         f"</div>"
         f"<figcaption>Image: {esc(effective_credit(art))}</figcaption></figure>"
     )
@@ -2102,7 +2154,8 @@ def related_set(art, standing):
     return (same_beat + shared + rest)[:4]
 
 
-def card_html(art, house_idx, good_news=False, headline_href=None):
+def card_html(art, house_idx, good_news=False, headline_href=None,
+              image_loading="lazy"):
     href = headline_href or f'/stories/{art["slug"]}/'
     if good_news:
         date = short_date(art.get("published_date"))
@@ -2110,7 +2163,7 @@ def card_html(art, house_idx, good_news=False, headline_href=None):
         head = kicker_row(art.get("country") or "World", art, extra)
         tag = "h4"
         blocks = [
-            story_image_html(art),
+            story_image_html(art, loading=image_loading),
             head,
             f'<{tag}><a href="{href}">{esc(art.get("headline"))}</a></{tag}>',
             f'<p class="sum open">{esc(art.get("summary"))}</p>',
@@ -2120,7 +2173,7 @@ def card_html(art, house_idx, good_news=False, headline_href=None):
         ]
     else:
         blocks = [
-            story_image_html(art),
+            story_image_html(art, loading=image_loading),
             kicker_row(art.get("beat"), art),
             f'<h3><a href="{href}">{esc(art.get("headline"))}</a></h3>',
             f'<p class="sum clamp3">{esc(art.get("summary"))}</p>',
@@ -2318,8 +2371,9 @@ def render_index(articles, settings, build_now, day_arts=None,
         day_cards = "\n".join(
             card_html(
                 a, house_idx[a["id"]],
-                headline_href=headline_href_for(a, article_ids))
-            for a in day_arts[1:])
+                headline_href=headline_href_for(a, article_ids),
+                image_loading="eager" if i == 0 else "lazy")
+            for i, a in enumerate(day_arts[1:]))
         if len(day_arts) >= day_total:
             day_line = f"All {day_total} of today\u2019s picks stand here."
         else:
@@ -3297,21 +3351,35 @@ def main():
             # pair's whole shape on the canonical page.
             continue
         # MOVE 4 (2026-12-03): the head's meta description stands
-        # at the builder's trimmed form. The band's whole rule:
-        # the ceiling (META_DESC_MAX) binds every description,
-        # and the floor (META_DESC_MIN) binds only where the
-        # record's summary runs longer than the band AND a
-        # boundary stands inside the window; where one word
-        # spans the window the cut stands before it, shorter
-        # than the floor (the cure of 2026-12-03). The schema
-        # description below still carries the summary whole.
+        # at the builder's trimmed form, and the band is measured
+        # on the description as it stands in this page, the
+        # served (escaped) attribute itself. The census scope is
+        # the whole standing set: this loop runs over every
+        # standing story in every run, cycles included, so an
+        # out-of-band description surfaces in the first run that
+        # renders it, not only in the run that published it. (The
+        # first form measured the raw text and let eight
+        # standing descriptions over the ceiling stand unseen,
+        # their apostrophes expanding as served; the Search
+        # desk's full SEO pass of 2026-12-03 read them on the
+        # live site.) The band's whole rule: the ceiling
+        # (META_DESC_MAX) binds every description, and the floor
+        # (META_DESC_MIN) binds only where the record's summary
+        # runs longer than the band AND a boundary stands inside
+        # the window; where one word spans the window the cut
+        # stands before it, shorter than the floor (the cure of
+        # 2026-12-03). The schema description below still
+        # carries the summary whole.
         whole = esc(meta_desc(art))
         if f'<meta name="description" content="{whole}">' not in text:
             failures.append(f'{art["id"]}:meta-description')
-        if len(meta_desc(art)) > META_DESC_MAX or (
-                len(story_desc(art)) > META_DESC_MAX
+        desc_m = re.search(
+            r'<meta name="description" content="(.*?)">', text, re.S)
+        desc_len = len(desc_m.group(1)) if desc_m else 0
+        if desc_m is None or desc_len > META_DESC_MAX or (
+                len(esc(story_desc(art))) > META_DESC_MAX
                 and band_boundary_stands(story_desc(art))
-                and len(meta_desc(art)) < META_DESC_MIN):
+                and desc_len < META_DESC_MIN):
             failures.append(f'{art["id"]}:meta-description-band')
         if '<meta property="og:type" content="article">' not in text:
             failures.append(f'{art["id"]}:og-type-not-article')
@@ -3528,11 +3596,17 @@ def main():
             failures.append(f'{art["id"]}:article-meta-description')
         # The band's whole rule, as on the story census above:
         # the ceiling binds every description, and the floor
-        # binds only where a boundary stands inside the window.
-        if len(meta_desc(art)) > META_DESC_MAX or (
-                len(story_desc(art)) > META_DESC_MAX
+        # binds only where a boundary stands inside the window,
+        # both measured on the description attribute as it
+        # stands in this page, the served (escaped) form, over
+        # the whole standing set in every run.
+        desc_m = re.search(
+            r'<meta name="description" content="(.*?)">', atext, re.S)
+        desc_len = len(desc_m.group(1)) if desc_m else 0
+        if desc_m is None or desc_len > META_DESC_MAX or (
+                len(esc(story_desc(art))) > META_DESC_MAX
                 and band_boundary_stands(story_desc(art))
-                and len(meta_desc(art)) < META_DESC_MIN):
+                and desc_len < META_DESC_MIN):
             failures.append(f'{art["id"]}:article-meta-description-band')
         if '<meta property="og:type" content="article">' not in atext:
             failures.append(f'{art["id"]}:article-og-type-not-article')
@@ -4048,15 +4122,17 @@ def main():
         "descriptions_truncated_under_old_cut": desc_truncated_before,
         # MOVE 4: the head meta descriptions, against the band's
         # whole rule (the ceiling on every description; the
-        # floor only where a boundary stands inside the window).
+        # floor only where a boundary stands inside the window),
+        # measured on the served (escaped) form, as the census
+        # measures the attributes in the pages.
         "meta_descriptions_trimmed": sum(
             1 for a in articles if meta_desc(a) != story_desc(a)),
         "meta_descriptions_in_band": sum(
             1 for a in articles
-            if len(meta_desc(a)) <= META_DESC_MAX
-            and (len(story_desc(a)) <= META_DESC_MAX
+            if len(esc(meta_desc(a))) <= META_DESC_MAX
+            and (len(esc(story_desc(a))) <= META_DESC_MAX
                  or not band_boundary_stands(story_desc(a))
-                 or len(meta_desc(a)) >= META_DESC_MIN)),
+                 or len(esc(meta_desc(a))) >= META_DESC_MIN)),
         "census_failures": failures,
     }
     print(json.dumps(report, indent=2))

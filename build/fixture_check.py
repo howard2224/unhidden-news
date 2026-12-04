@@ -84,6 +84,12 @@ Cases:
      the feed dates an item whose published_date stands
      month-only from its created_at, and one no record date can
      place from the ledger's admission standing.
+  S. the first day card loads eager (Kali audit second-wave
+     item 5, 2026-12-03): the first card below the day count
+     line carries its image eager with high fetch priority, so
+     its reserved slot stands filled before the reader scrolls
+     there; every other figure on the index stays lazy, the
+     lead included, and the eager form carries no handler.
 """
 import json
 import re
@@ -661,6 +667,41 @@ def main():
           len(r_span_meta) <= B.META_DESC_MAX, failures)
     check("R ordinary long text holds a boundary in the window",
           B.band_boundary_stands(r_src), failures)
+    # The served-measure case (the cure of 2026-12-03, on the
+    # Search desk's full SEO pass): apostrophes inside the kept
+    # prefix expand as served (each one reads &#x27;, five
+    # characters), so a trim that lands inside the band in raw
+    # characters stands over the ceiling on the page. The trim
+    # now chooses its cut in served measure: the served form
+    # lands inside the band, the kept prefix still carries its
+    # apostrophes, and the cut still stands at a boundary.
+    r_esc = record(
+        id=9075, slug="9075-fixture-meta-served", site_pick=True,
+        summary=("The town's council took up the river's future "
+                 "on Tuesday, and the hearing ran long: farmers, "
+                 "mayors, and engineers each took a turn at the "
+                 "microphone before the vote was called at last "
+                 "in the evening session."))
+    r_esc_src = B.story_desc(r_esc)
+    r_esc_meta = B.meta_desc(r_esc)
+    check("R served form of an apostrophe summary fits the band",
+          len(B.esc(r_esc_src)) > B.META_DESC_MAX
+          and "'" in r_esc_meta
+          and len(B.esc(r_esc_meta)) > len(r_esc_meta)
+          and B.META_DESC_MIN <= len(B.esc(r_esc_meta))
+          <= B.META_DESC_MAX, failures)
+    check("R served-measure trim cuts at a boundary, invents nothing",
+          r_esc_src.startswith(r_esc_meta)
+          and r_esc_src[len(r_esc_meta)] == " "
+          and B.band_boundary_stands(r_esc_src), failures)
+    r_esc_page = B.render_story(r_esc, [r_esc], SETTINGS, NOW)
+    r_esc_attr = re.search(
+        r'<meta name="description" content="(.*?)">',
+        r_esc_page, re.S)
+    check("R story page's served description measures in band",
+          r_esc_attr is not None
+          and B.META_DESC_MIN <= len(r_esc_attr.group(1))
+          <= B.META_DESC_MAX, failures)
     r_page = B.render_story(r_long, [r_long], SETTINGS, NOW)
     check("R story page meta description is the trimmed form",
           f'<meta name="description" content="{B.esc(r_meta)}">'
@@ -715,6 +756,50 @@ def main():
           and B.feed_pub_dt(r_undated) is None
           and B.feed_pub_dt(r_undated, {"9074": "2026-11-25"}
                             ).day == 25, failures)
+
+    # Case S: the first day card loads eager (Kali audit
+    # second-wave item 5, 2026-12-03). The first card below the
+    # day count line carries its image eager with high fetch
+    # priority, so its reserved 3:2 slot stands filled before
+    # the reader scrolls there; every other figure stays lazy,
+    # the lead included, and the eager form carries no handler.
+    s_lead = record(id=9080, slug="9080-fixture-day-lead",
+                    site_pick=True, headline="Day lead fixture")
+    s_first = record(id=9081, slug="9081-fixture-day-first",
+                     site_pick=True, headline="First day fixture")
+    s_second = record(id=9082, slug="9082-fixture-day-second",
+                      site_pick=True, headline="Second day fixture")
+    check("S eager feed figure carries eager and high priority",
+          'loading="eager" fetchpriority="high">' in
+          B.story_image_html(s_first, "feed", loading="eager")
+          and "onerror" not in
+          B.story_image_html(s_first, "feed", loading="eager"),
+          failures)
+    check("S default feed figure stays lazy with no priority",
+          'loading="lazy">' in B.story_image_html(s_first, "feed")
+          and "fetchpriority" not in
+          B.story_image_html(s_first, "feed"), failures)
+    s_idx = B.render_index([s_lead, s_first, s_second], SETTINGS,
+                           NOW, day_arts=[s_lead, s_first, s_second],
+                           day_total=12)
+    check("S index carries exactly one eager image",
+          s_idx.count('loading="eager" fetchpriority="high"') == 1,
+          failures)
+    s_day = s_idx.split(
+        '<section aria-label="Today\'s stories">', 1)[1]
+    s_day_imgs = re.findall(r'<img[^>]*>', s_day)
+    check("S day section holds two card images",
+          len(s_day_imgs) == 2, failures)
+    check("S first day card image is the eager one",
+          len(s_day_imgs) == 2
+          and 'loading="eager" fetchpriority="high"'
+          in s_day_imgs[0], failures)
+    check("S second day card image stays lazy",
+          len(s_day_imgs) == 2
+          and 'loading="lazy">' in s_day_imgs[1], failures)
+    check("S lead figure stays lazy under the eager rule",
+          'loading="lazy">' in B.story_image_html(s_lead, "lead"),
+          failures)
 
     print(json.dumps({"fixture_failures": failures}))
     return 1 if failures else 0

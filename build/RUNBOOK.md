@@ -152,6 +152,16 @@ every rendered page: a load that fails now leaves the figure,
 its alt text, and its credit line standing, and the failure
 reads as a failure.
 
+The first-day-card loading cure (Kali audit second-wave item 5,
+2026-12-03): the first card below the day count line loads its
+image eager with high fetch priority; every other figure on the
+site stays lazy, the lead included. The card's slot is a
+reserved 3:2 space standing directly under the line, and lazy
+left it blank for about 300px at phone width until the reader
+scrolled near enough to start the load. The eager load starts
+with the page, so the slot stands filled before the reader
+scrolls there. The fixture asserts the shape (Case S).
+
 The source-link standing note (Kali audit medium item 1,
 2026-12-03): where a story's source address stands on the
 record but does not open (the host refuses the request, as
@@ -256,6 +266,43 @@ on every rendered description, and the floor only where a
 boundary stands inside the window (band_boundary_stands in
 the builder). The record and the pull stand untouched by
 the cure, as by every pass on this road.
+
+The description band, served measure (cure, 2026-12-03):
+the Search desk's full SEO pass of the same day read eight
+standing article descriptions over the 160 ceiling on the
+live site (182, 44, 147 at 165; 152, 89 at 163; 148, 98 at
+162; 144 at 164) while the census passed. The mechanism:
+the trim and the census measured the raw text, but the page
+serves the escaped form, and esc turns an apostrophe into
+five characters (&#x27;), an ampersand into five (&amp;),
+and a quote into six (&quot;); every one of the eight
+carried apostrophes the raw measure never counted, so each
+raw length stood inside the band while its served length
+stood over the ceiling. The cure: the trim chooses its cut
+in served measure, so the ceiling binds the description as
+it stands on the page, absolutely, with no path past it;
+where no boundary stands inside the window in served
+measure, the cut stands at the last boundary before it,
+under the floor, as the band contract above already ruled.
+The census measures the description attribute as it stands
+in each rendered page, and its scope is the whole standing
+set: the story and article censuses run over every standing
+story and article page in every run, cycles included, so
+an out-of-band description surfaces in the first run that
+renders it, not only in the run that published it. The
+band binds story and article page descriptions; the
+homepage, the hubs, and the other surfaces carry their own
+descriptions under their own rules, as the Search desk's
+pass rules. The record and the pull stand untouched.
+
+Story 119's image (note, 2026-12-03): story 119 stands on
+the house card by the standing rule; its record carries no
+image and never has; its source offers no story image, its
+only share image being the company's own brand card, the
+barred class weighed and set aside in the Road A pass of
+record at build/source-images.md; no source image exists
+to restore and none was swapped away. When the item
+surfaces in a cycle, the cycle report names this standing.
 
 Dates, one rule from the one record: a story's publish value is its
 `published_date` where the record carries one, else its

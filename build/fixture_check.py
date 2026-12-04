@@ -90,6 +90,15 @@ Cases:
      its reserved slot stands filled before the reader scrolls
      there; every other figure on the index stays lazy, the
      lead included, and the eager form carries no handler.
+  T. the visible date (cure, 2026-12-04): a post carries its
+     date on its face, in the kicker row at the headline and
+     as the metaline's last bit, on the standing date basis:
+     a placeable published_date carries it; where none stands
+     (the fresh-admission shape) created_at carries it; a
+     month-only published_date falls through to created_at,
+     never a guessed day; and the stored resolution main()
+     leaves on the record (the ledger's last resort) stands
+     where it stands.
 """
 import json
 import re
@@ -800,6 +809,78 @@ def main():
     check("S lead figure stays lazy under the eager rule",
           'loading="lazy">' in B.story_image_html(s_lead, "lead"),
           failures)
+
+    # Case T: the visible date (cure, 2026-12-04). A post
+    # carries its date on its face: in the kicker row at the
+    # headline and as the metaline's last bit, on the standing
+    # date basis (reader_date) -- a placeable published_date
+    # where the record carries one, else created_at, never a
+    # guessed day.
+    t_pub = record(id=9090, slug="9090-fixture-dated",
+                   published_date="2026-11-25",
+                   created_at="2026-11-20T00:00:00Z")
+    check("T published_date carries the reader date",
+          B.reader_date(t_pub) == "Nov 25, 2026", failures)
+    t_page = B.render_story(t_pub, [t_pub], SETTINGS, NOW)
+    check("T story page date stands at the headline",
+          '<span class="metaline">Nov 25, 2026</span>' in t_page,
+          failures)
+    check("T story page date stands in the metaline",
+          ' \u00b7 Nov 25, 2026</p>' in t_page, failures)
+    t_art_page = B.render_article(t_pub, [t_pub], {9090}, SETTINGS, NOW)
+    check("T article page date stands at the headline",
+          '<span class="metaline">Nov 25, 2026</span>' in t_art_page,
+          failures)
+    check("T article page date stands in the metaline",
+          ' \u00b7 Nov 25, 2026</p>' in t_art_page, failures)
+    t_card = B.card_html(t_pub, 0)
+    check("T card date stands in the metaline",
+          ' \u00b7 Nov 25, 2026</p>' in t_card, failures)
+    # The fall-through: no published_date stands, so
+    # created_at carries the date -- the fresh-admission shape
+    # (the front page's lead story of 2026-12-04 carried no
+    # published_date and stood dateless on every surface).
+    t_fall = record(id=9091, slug="9091-fixture-fallthrough",
+                    published_date=None,
+                    created_at="2026-12-03T21:24:22.517Z")
+    check("T fall-through reads created_at",
+          B.reader_date(t_fall) == "Dec 3, 2026", failures)
+    t_fall_page = B.render_story(t_fall, [t_fall], SETTINGS, NOW)
+    check("T fall-through date stands on the story page",
+          '<span class="metaline">Dec 3, 2026</span>' in t_fall_page
+          and ' \u00b7 Dec 3, 2026</p>' in t_fall_page, failures)
+    t_fall_card = B.card_html(t_fall, 0)
+    check("T fall-through date stands on the card",
+          ' \u00b7 Dec 3, 2026</p>' in t_fall_card, failures)
+    # The month-only fall-through (story 83's road): a
+    # published_date standing month-only cannot be placed in
+    # time, so created_at carries the day; the month is never
+    # dressed up into a guessed day, and the reader date
+    # agrees with the feed's cascade on the same record.
+    t_month = record(id=9092, slug="9092-fixture-month-only",
+                     published_date="2026-11",
+                     created_at="2026-11-25T22:17:14.282Z")
+    check("T month-only published_date falls through to created_at",
+          B.reader_date(t_month) == "Nov 25, 2026", failures)
+    check("T reader date agrees with the feed cascade",
+          B.feed_pub_dt(t_month) is not None
+          and B.reader_date(t_month) == "Nov 25, 2026", failures)
+    # The ledger last resort: where no record date can be
+    # placed, the stored resolution main() leaves on the
+    # record (resolved against the ledger's admission
+    # standing) carries the date.
+    t_ledger = record(id=9093, slug="9093-fixture-ledger-date",
+                      published_date=None, created_at="",
+                      reader_date="Dec 2, 2026")
+    check("T stored ledger resolution stands",
+          B.reader_date(t_ledger) == "Dec 2, 2026", failures)
+    # The index lead carries the date at its headline too.
+    t_idx = B.render_index([t_fall], SETTINGS, NOW)
+    check("T index lead date stands at the headline",
+          '<span class="metaline">Dec 3, 2026</span>' in t_idx,
+          failures)
+    check("T index lead date stands in the metaline",
+          ' \u00b7 Dec 3, 2026</p>' in t_idx, failures)
 
     print(json.dumps({"fixture_failures": failures}))
     return 1 if failures else 0

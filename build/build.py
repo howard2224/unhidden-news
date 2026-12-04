@@ -1952,10 +1952,26 @@ def meta_line(art):
     ]
     if art.get("country"):
         bits.append(esc(art.get("country")))
-    date = short_date(art.get("published_date"))
+    # The metaline's last bit is the story's reader date
+    # (reader_date, the visible-date cure of 2026-12-04): the
+    # standing date rule's cascade, not published_date alone, so
+    # a story whose record carries no published_date still
+    # carries its date here, from its created_at.
+    date = reader_date(art)
     if date:
         bits.append(esc(date))
     return f'<p class="metaline">{" \u00b7 ".join(b for b in bits if b)}</p>'
+
+
+def date_span(art):
+    """The story's reader date as a kicker-row span, the Good
+    News card's standing form: the date standing beside the mark
+    at the headline, so a post carries its date in the sightline
+    where the reader first meets it, not only under the summary.
+    Empty where no road dates the story; the census fails the
+    run there instead of shipping a dateless post."""
+    date = reader_date(art)
+    return f'<span class="metaline">{esc(date)}</span>' if date else ""
 
 
 def story_image_html(art, variant="feed", loading="lazy"):
@@ -2158,8 +2174,7 @@ def card_html(art, house_idx, good_news=False, headline_href=None,
               image_loading="lazy"):
     href = headline_href or f'/stories/{art["slug"]}/'
     if good_news:
-        date = short_date(art.get("published_date"))
-        extra = f'<span class="metaline">{esc(date)}</span>' if date else ""
+        extra = date_span(art)
         head = kicker_row(art.get("country") or "World", art, extra)
         tag = "h4"
         blocks = [
@@ -2328,7 +2343,7 @@ def render_index(articles, settings, build_now, day_arts=None,
     lead_blocks = "".join([
         story_image_html(lead, "lead"),
         kicker_row(f"{lead.get('beat')} \u00b7 Lead story", lead,
-                   f'<span class="imp">Importance {esc(lead.get("importance"))}/10</span>'),
+                   f'<span class="imp">Importance {esc(lead.get("importance"))}/10</span>' + date_span(lead)),
         f'<h2><a href="{lead_href}">{esc(lead.get("headline"))}</a></h2>',
         f'<p class="lead-sum clamp3 measure66">{esc(lead.get("summary"))}</p>',
         meta_line(lead),
@@ -2542,7 +2557,7 @@ def render_story(art, articles, settings, build_now, article_ids=None):
 <a class="backlink" href="/">&larr; Back to the front page</a>
 <article class="story-article">
 {story_image_html(art, "lead")}
-{kicker_row(f"{art.get('beat')} \u00b7 Story page", art, f'<span class="imp">Importance {esc(art.get("importance"))}/10</span>')}
+{kicker_row(f"{art.get('beat')} \u00b7 Story page", art, f'<span class="imp">Importance {esc(art.get("importance"))}/10</span>' + date_span(art))}
 <h1>{esc(art.get('headline'))}</h1>
 <p class="sum measure66">{esc(art.get('summary'))}</p>
 <div class="stack-xs">{meta_line(art)}</div>
@@ -2675,7 +2690,7 @@ def render_article(art, articles, article_ids, settings, build_now):
 <a class="backlink" href="/">&larr; Back to the front page</a>
 <article class="story-article">
 {story_image_html(art, "lead")}
-{kicker_row(f"{art.get('beat')} \u00b7 Article", art, f'<span class="imp">Importance {esc(art.get("importance"))}/10</span>')}
+{kicker_row(f"{art.get('beat')} \u00b7 Article", art, f'<span class="imp">Importance {esc(art.get("importance"))}/10</span>' + date_span(art))}
 <h1>{esc(art.get('headline'))}</h1>
 <h2 class="sub">The story</h2>
 <p class="sum measure66">{esc(art.get('summary'))}</p>
@@ -2780,10 +2795,9 @@ def render_good_news(gn_all, all_articles, settings, build_now,
     rest = gn[1:] if gn else []
     lead_html = ""
     if lead:
-        date = short_date(lead.get("published_date"))
         extra = (
             f'<span class="imp">Importance {esc(lead.get("importance"))}/10</span>'
-            + (f'<span class="metaline">{esc(date)}</span>' if date else "")
+            + date_span(lead)
         )
         lead_html = f"""<article class="gn-lead">
 {story_image_html(lead, "lead")}
@@ -2952,6 +2966,30 @@ def feed_pub_dt(art, ledger_dates=None):
     return None
 
 
+def reader_date(art, ledger_dates=None):
+    """The story's date as a reader meets it, in the MetaLine's
+    short form ("Nov 25, 2026"): the visible date (cure,
+    2026-12-04). The basis is the standing date rule in the
+    feed cure's cascade (feed_pub_dt): the publish value where
+    it can be placed in time, else the record's created_at,
+    else the publish ledger's admission standing. A month-only
+    or unplaceable publish value falls through to created_at;
+    no day is ever guessed. main() resolves the date once
+    against the ledger and stores the result on the record as
+    reader_date, and this returns the stored form where it
+    stands, so every surface reads the one resolved value.
+    Empty where no road dates the story, and the census fails
+    the run there, as the feed census does, instead of
+    shipping a dateless post."""
+    stored = art.get("reader_date")
+    if stored is not None:
+        return stored
+    dt = feed_pub_dt(art, ledger_dates)
+    if dt is None:
+        return ""
+    return f"{MONTHS_SHORT[dt.month - 1]} {dt.day}, {dt.year}"
+
+
 def render_feed(articles, article_ids=None, ledger_dates=None):
     article_ids = article_ids or set()
     newest = sorted(
@@ -3116,6 +3154,21 @@ def main():
         a for a in pick_rank_order(day_picks) if a["id"] in standing_ids
     ][:DAY_ALLOWANCE]
 
+    # The ledger's admission standing per story, keyed by id as
+    # the ledger carries it: the last-resort date road for the
+    # feed (MOVE 4) and for the reader date (the visible-date
+    # cure, 2026-12-04), which main() resolves once here against
+    # the ledger and stores on each standing record, so every
+    # surface reads the one resolved value and the census can
+    # assert it page by page. The same dict feeds the feed
+    # below.
+    ledger_dates = {
+        sid: (entry or {}).get("story_published")
+        for sid, entry in (ledger.get("stories") or {}).items()
+    }
+    for art in articles:
+        art["reader_date"] = reader_date(art, ledger_dates)
+
     # Assets
     assets = SITE_DIR / "assets"
     assets.mkdir(parents=True, exist_ok=True)
@@ -3238,13 +3291,8 @@ def main():
         render_404(build_now, standing_beats(articles)), encoding="utf-8")
 
     # Feeds and sitemaps, from the same dataset in the same pass.
-    # The feed's last-resort date road (MOVE 4): the ledger's
-    # admission standing per story, keyed by id as the ledger
-    # carries it.
-    ledger_dates = {
-        sid: (entry or {}).get("story_published")
-        for sid, entry in (ledger.get("stories") or {}).items()
-    }
+    # ledger_dates stands built above, beside the standing set,
+    # where the reader dates were resolved against it.
     (SITE_DIR / "feed.xml").write_text(
         render_feed(articles, article_ids, ledger_dates),
         encoding="utf-8")
@@ -3254,9 +3302,12 @@ def main():
     (SITE_DIR / "news-sitemap.xml").write_text(news_sitemap, encoding="utf-8")
     (SITE_DIR / "robots.txt").write_text(render_robots(), encoding="utf-8")
 
-    # The dataset this render stands on, records as carried.
+    # The dataset this render stands on, records as carried:
+    # the slug and the resolved reader date are the build's own
+    # workings, not the record's fields, and stand stripped.
     dataset_out = [
-        {k: v for k, v in a.items() if k != "slug"} for a in articles
+        {k: v for k, v in a.items() if k not in ("slug", "reader_date")}
+        for a in articles
     ]
     (SITE_DIR / "stories.json").write_text(
         json.dumps(dataset_out, indent=2, ensure_ascii=False) + "\n",
@@ -3345,6 +3396,28 @@ def main():
         )
         if not hub_path.exists() or headline_href_for(art, article_ids) not in hub_path.read_text(encoding="utf-8"):
             failures.append(f'{art["id"]}:not-linked-from-hub')
+        # The visible date on the card surfaces (cure,
+        # 2026-12-04): where a story's card stands -- on the
+        # index (the lead, the day section's cards, the fall,
+        # and the Good News band: the index_source_ids scope
+        # widened by the day's cards) and on its hub -- the
+        # metaline's date bit stands in the page, in the house's
+        # presence idiom, as the source-link checks above. A
+        # Good News story the Good News page's own filter sets
+        # aside (no published_date or no country standing)
+        # carries no card on that page, so its hub assertion
+        # stands down; its date is asserted on its own pages.
+        rdate_bit = f' \u00b7 {esc(reader_date(art))}</p>'
+        if art["id"] in index_source_ids | {a["id"] for a in day_arts}:
+            if rdate_bit not in index_text:
+                failures.append(f'{art["id"]}:reader-date-not-on-index')
+        gn_card_stands = (
+            art.get("beat") != GOOD_NEWS
+            or (art.get("published_date") and art.get("country")
+                and art.get("country") != "World"))
+        if gn_card_stands and hub_path.exists() \
+                and rdate_bit not in hub_path.read_text(encoding="utf-8"):
+            failures.append(f'{art["id"]}:reader-date-not-on-hub')
         if stubbed:
             # The stub carries no description, schema, or figure
             # of its own; the article census below asserts the
@@ -3381,6 +3454,23 @@ def main():
                 and band_boundary_stands(story_desc(art))
                 and desc_len < META_DESC_MIN):
             failures.append(f'{art["id"]}:meta-description-band')
+        # The visible date on the story page (cure,
+        # 2026-12-04): the story's date stands on its face
+        # twice over -- in the kicker row at the headline and
+        # as the metaline's last bit under the summary -- on
+        # the reader_date basis (the feed cascade), so a story
+        # whose record carries no published_date still carries
+        # its date from created_at, and a story no road can
+        # date fails here instead of shipping dateless. (For a
+        # stubbed story the article census below asserts the
+        # pair's date on the canonical page.)
+        if not reader_date(art):
+            failures.append(f'{art["id"]}:reader-date-missing')
+        else:
+            if f'<span class="metaline">{esc(reader_date(art))}</span>' not in text:
+                failures.append(f'{art["id"]}:reader-date-not-at-headline')
+            if rdate_bit not in text:
+                failures.append(f'{art["id"]}:reader-date-not-in-metaline')
         if '<meta property="og:type" content="article">' not in text:
             failures.append(f'{art["id"]}:og-type-not-article')
         if len(" ".join(str(art.get("summary") or "").split())) > 300:
@@ -3608,6 +3698,20 @@ def main():
                 and band_boundary_stands(story_desc(art))
                 and desc_len < META_DESC_MIN):
             failures.append(f'{art["id"]}:article-meta-description-band')
+        # The visible date on the article page (cure,
+        # 2026-12-04): as on the story census, the date stands
+        # in the kicker row at the headline and as the
+        # metaline's last bit, on the reader_date basis. For a
+        # stubbed story this page is the pair's one reading
+        # surface, and this is the pair's date check.
+        ardate = reader_date(art)
+        if not ardate:
+            failures.append(f'{art["id"]}:article-reader-date-missing')
+        else:
+            if f'<span class="metaline">{esc(ardate)}</span>' not in atext:
+                failures.append(f'{art["id"]}:article-reader-date-not-at-headline')
+            if f' \u00b7 {esc(ardate)}</p>' not in atext:
+                failures.append(f'{art["id"]}:article-reader-date-not-in-metaline')
         if '<meta property="og:type" content="article">' not in atext:
             failures.append(f'{art["id"]}:article-og-type-not-article')
         si = atext.find('<div class="sources">')
@@ -4133,6 +4237,11 @@ def main():
             and (len(esc(story_desc(a))) <= META_DESC_MAX
                  or not band_boundary_stands(story_desc(a))
                  or len(esc(meta_desc(a))) >= META_DESC_MIN)),
+        # The visible date (cure, 2026-12-04): the standing
+        # stories carrying their reader date on the resolved
+        # basis, as the census asserts it page by page.
+        "reader_dates_standing": sum(
+            1 for a in articles if reader_date(a)),
         "census_failures": failures,
     }
     print(json.dumps(report, indent=2))

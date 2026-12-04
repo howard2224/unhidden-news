@@ -295,6 +295,40 @@ homepage, the hubs, and the other surfaces carry their own
 descriptions under their own rules, as the Search desk's
 pass rules. The record and the pull stand untouched.
 
+The visible date (cure, 2026-12-04): every post carries
+its date on its face. Will's read of the live site found no
+dates on the new posts, and the census of record settled
+why: the reader-facing date read published_date alone, so
+a story whose record carries none (the fresh admissions
+among them) stood dateless on every surface a reader
+meets, and no surface carried a date at the headline at
+all; the dates a reader could not see stood machine-side
+only (schema, the published_time meta, the sitemaps, the
+feed). The cure: the visible date resolves on the feed
+cure's cascade (feed_pub_dt) -- the publish value where it
+can be placed in time, else the record's created_at, else
+the publish ledger's admission standing -- resolved once
+in main() against the ledger, stored on the record as
+reader_date, and stripped from the stories.json dataset
+with the slug, as a build working rather than a record
+field. It stands in two places on a post's own pages: in
+the kicker row at the headline (the Good News card's
+standing span form) and as the metaline's last bit under
+the summary, the metaline being the one line every card
+and post surface carries, so the lead, every card, the
+story page, and the article page all carry it. A
+month-only publish value falls through to created_at;
+no day is ever guessed, and a story no road can date
+fails the census instead of shipping dateless, as with
+the feed. The census asserts the date over the whole
+standing set in every run: at the headline and in the
+metaline on every full story page and every article
+page, and in the metaline on the index and hub cards.
+The forwarding stubs carry no date, as they carry no
+post body: the date stands on the canonical article page
+each stub names. The record and the pull stand
+untouched.
+
 Story 119's image (note, 2026-12-03): story 119 stands on
 the house card by the standing rule; its record carries no
 image and never has; its source offers no story image, its

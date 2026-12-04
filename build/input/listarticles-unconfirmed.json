@@ -32,6 +32,34 @@
       {
         "aim_attention": false,
         "beat": "Good News",
+        "commentary": "A $27,000 grant for a teacher's food systems program is concrete support for a school idea rather than another round of applause. Apparently good news does not trend when it is education quietly working, which says more about the feeds than the news.",
+        "country": "United States",
+        "covered_by": "www.voya.com",
+        "created_at": "2026-12-04T13:16:58.859Z",
+        "fetched_at": "2026-12-04T13:16:58.859Z",
+        "headline": "Tucson teacher places first in the 2026 Voya Unsung Heroes national innovation teaching competition and receives a $27,000 grant to support his “Closed-Loop Food Systems Program”",
+        "id": 188,
+        "image_alt": null,
+        "image_credit": null,
+        "image_url": null,
+        "importance": 4,
+        "is_blindspot": true,
+        "mark": "Unconfirmed",
+        "meta_description": null,
+        "missed_groups": "Asian outlets, African outlets, Local newsrooms",
+        "picked_date": null,
+        "published_date": "2026-12",
+        "region_group": "Western",
+        "site_pick": false,
+        "source_name": "www.voya.com",
+        "source_type": "outlet",
+        "source_url": "https://www.voya.com/news/2026/12/tucson-teacher-places-first-2026-voya-unsung-heroes-national-innovation-teaching",
+        "summary": "Phillip Dukes, a teacher at University High School in Tucson, Arizona, placed first in the 2026 Voya Unsung Heroes competition and received a $27,000 grant for his Closed-Loop Food Systems Program.",
+        "verification_note": "Could not be checked — the snippet is the sponsor's own Business Wire announcement, with no independent primary record reached."
+      },
+      {
+        "aim_attention": false,
+        "beat": "Good News",
         "commentary": "A story headlined by twenty-four hours of lunges and zero lunch debt matters because it turns effort into a concrete benefit people can feel straight away. The wider feeds apparently left it in a small good-news roundup, because good news does not trend, which says more about the feeds than the news.",
         "country": "United States",
         "covered_by": "theupbeatdaily.com",
@@ -523,10 +551,10 @@
         "mark": "Unconfirmed",
         "meta_description": null,
         "missed_groups": "Asian outlets, Russian state outlets, Middle Eastern & Turkish outlets, African outlets, Latin American outlets, Global South outlets, Witness / firsthand sources, Outlet write-ups",
-        "picked_date": null,
+        "picked_date": "2026-12-04",
         "published_date": null,
         "region_group": "Western",
-        "site_pick": false,
+        "site_pick": true,
         "source_name": "Caithness Business Index",
         "source_type": "local",
         "source_url": "https://caithness-business.co.uk/article/34165",
@@ -2270,8 +2298,8 @@
         "verification_note": "Could not be checked to a receipt: so far this rests on one source's word (medium.com), with no primary document or second independent source reached. Treat it as unproven until a receipt confirms it."
       }
     ],
-    "last_fetched_at": "2026-12-04T06:16:37.914Z",
-    "total": 81
+    "last_fetched_at": "2026-12-04T18:17:17.184Z",
+    "total": 82
   },
   "ok": true
 }

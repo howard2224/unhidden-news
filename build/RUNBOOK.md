@@ -239,6 +239,24 @@ for every article-standing story); it now lists each story
 once, at its canonical address, and the census asserts the
 addresses themselves unique beside the shape counts.
 
+The band contract, whole (cure, 2026-12-03): the MOVE 4 band
+binds in its whole form, after the 18:42 cycle stopped on
+story 140. A summary at or under the ceiling stands whole as
+the record carries it. A longer summary trims at a sentence
+end or the last word boundary inside the window. Where one
+word spans the whole window (story 140's shape: its summary
+runs 331 characters and the compound anti-money-laundering
+spans indexes 140 to 160, so no boundary stands inside the
+window and its first sentence ends at 201), the cut stands
+at the last word boundary before the window (139 characters
+for story 140) and runs shorter than the floor, rather than
+cutting the word in two or inventing words to fill the band.
+The census asserts the rule in that whole form: the ceiling
+on every rendered description, and the floor only where a
+boundary stands inside the window (band_boundary_stands in
+the builder). The record and the pull stand untouched by
+the cure, as by every pass on this road.
+
 Dates, one rule from the one record: a story's publish value is its
 `published_date` where the record carries one, else its
 `created_at`; its modified value is its `fetched_at` only where the

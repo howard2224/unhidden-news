@@ -783,7 +783,9 @@ def story_desc(art):
 # twitter:description, which share one value in head_html) runs
 # about 150 to 160 characters. The band stands named here and
 # the census asserts it on every rendered story and article
-# page.
+# page. The contract stands whole in meta_desc's docstring:
+# the ceiling binds every description, and the floor binds
+# only where a boundary stands inside the window.
 META_DESC_MIN = 150
 META_DESC_MAX = 160
 
@@ -795,9 +797,19 @@ def meta_desc(art):
     words and rewords nothing: where a sentence ends inside the
     window the description ends at that sentence; else it ends
     at the last word boundary inside the window; a summary
-    already inside the band stands whole. The schema description
-    is a different slot and carries the summary whole, as it
-    always has. The record stands untouched."""
+    already inside the band stands whole. Where one word spans
+    the whole window (a long hyphenated compound, story 140's
+    shape, found by the 18:42 cycle on 2026-12-03), no boundary
+    stands inside the window, and the cut stands at the last
+    word boundary before it, so the description runs shorter
+    than the band's floor rather than cutting the word in two
+    or inventing words to fill the band: the ceiling binds
+    every description, and the floor binds only where a
+    boundary stands inside the window (band_boundary_stands
+    below), and the census asserts the rule in that whole form.
+    The schema description is a different slot and carries the
+    summary whole, as it always has. The record stands
+    untouched."""
     text = story_desc(art)
     if len(text) <= META_DESC_MAX:
         return text
@@ -817,6 +829,25 @@ def meta_desc(art):
     if j > 0:
         return text[:j]
     return text[:META_DESC_MAX]
+
+
+def band_boundary_stands(text):
+    """Whether a cut inside the MOVE 4 window stands in a text
+    that runs longer than the band: a sentence end inside the
+    window, or a space at an index inside it. Where neither
+    stands, one word spans the whole window and no trim can
+    land inside the band without cutting that word in two, so
+    the band's floor does not bind there (the cure of
+    2026-12-03, on story 140's standing)."""
+    if len(text) <= META_DESC_MAX:
+        return False
+    for i, ch in enumerate(text):
+        if ch in ".!?" and text[i + 1:i + 2] == " ":
+            if META_DESC_MIN <= i + 1 <= META_DESC_MAX:
+                return True
+    return any(
+        text[j] == " "
+        for j in range(META_DESC_MIN, META_DESC_MAX + 1))
 
 
 def lane_label(art):
@@ -3266,15 +3297,21 @@ def main():
             # pair's whole shape on the canonical page.
             continue
         # MOVE 4 (2026-12-03): the head's meta description stands
-        # at the builder's trimmed form, inside the named band
-        # (META_DESC_MIN to META_DESC_MAX) wherever the record's
-        # summary runs longer than the band; the schema
+        # at the builder's trimmed form. The band's whole rule:
+        # the ceiling (META_DESC_MAX) binds every description,
+        # and the floor (META_DESC_MIN) binds only where the
+        # record's summary runs longer than the band AND a
+        # boundary stands inside the window; where one word
+        # spans the window the cut stands before it, shorter
+        # than the floor (the cure of 2026-12-03). The schema
         # description below still carries the summary whole.
         whole = esc(meta_desc(art))
         if f'<meta name="description" content="{whole}">' not in text:
             failures.append(f'{art["id"]}:meta-description')
-        if len(story_desc(art)) > META_DESC_MAX and not (
-                META_DESC_MIN <= len(meta_desc(art)) <= META_DESC_MAX):
+        if len(meta_desc(art)) > META_DESC_MAX or (
+                len(story_desc(art)) > META_DESC_MAX
+                and band_boundary_stands(story_desc(art))
+                and len(meta_desc(art)) < META_DESC_MIN):
             failures.append(f'{art["id"]}:meta-description-band')
         if '<meta property="og:type" content="article">' not in text:
             failures.append(f'{art["id"]}:og-type-not-article')
@@ -3489,8 +3526,13 @@ def main():
         whole = esc(meta_desc(art))
         if f'<meta name="description" content="{whole}">' not in atext:
             failures.append(f'{art["id"]}:article-meta-description')
-        if len(story_desc(art)) > META_DESC_MAX and not (
-                META_DESC_MIN <= len(meta_desc(art)) <= META_DESC_MAX):
+        # The band's whole rule, as on the story census above:
+        # the ceiling binds every description, and the floor
+        # binds only where a boundary stands inside the window.
+        if len(meta_desc(art)) > META_DESC_MAX or (
+                len(story_desc(art)) > META_DESC_MAX
+                and band_boundary_stands(story_desc(art))
+                and len(meta_desc(art)) < META_DESC_MIN):
             failures.append(f'{art["id"]}:article-meta-description-band')
         if '<meta property="og:type" content="article">' not in atext:
             failures.append(f'{art["id"]}:article-og-type-not-article')
@@ -4004,13 +4046,17 @@ def main():
         "link_integrity_checked": link_integrity_checked,
         "descriptions_whole": len(articles),
         "descriptions_truncated_under_old_cut": desc_truncated_before,
-        # MOVE 4: the head meta descriptions, against the band.
+        # MOVE 4: the head meta descriptions, against the band's
+        # whole rule (the ceiling on every description; the
+        # floor only where a boundary stands inside the window).
         "meta_descriptions_trimmed": sum(
             1 for a in articles if meta_desc(a) != story_desc(a)),
         "meta_descriptions_in_band": sum(
             1 for a in articles
-            if len(story_desc(a)) <= META_DESC_MAX
-            or META_DESC_MIN <= len(meta_desc(a)) <= META_DESC_MAX),
+            if len(meta_desc(a)) <= META_DESC_MAX
+            and (len(story_desc(a)) <= META_DESC_MAX
+                 or not band_boundary_stands(story_desc(a))
+                 or len(meta_desc(a)) >= META_DESC_MIN)),
         "census_failures": failures,
     }
     print(json.dumps(report, indent=2))

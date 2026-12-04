@@ -639,6 +639,28 @@ def main():
                      site_pick=True)
     check("R short summary's meta description stands whole",
           B.meta_desc(r_short) == B.story_desc(r_short), failures)
+    # The spanning-word case (the cure of 2026-12-03, story
+    # 140's shape): one long hyphenated compound spans the
+    # whole window, so no boundary stands inside it; the cut
+    # stands at the last word boundary before the window and
+    # runs shorter than the floor, and the floor does not bind.
+    r_span = record(
+        id=9073, slug="9073-fixture-meta-span", site_pick=True,
+        summary=("word " * 28
+                 + "anti-money-laundering-oversight-committee "
+                 "and more plain words follow on behind it."))
+    r_span_src = B.story_desc(r_span)
+    r_span_meta = B.meta_desc(r_span)
+    check("R word spanning the window cuts before it",
+          len(r_span_src) > B.META_DESC_MAX
+          and not B.band_boundary_stands(r_span_src)
+          and len(r_span_meta) < B.META_DESC_MIN
+          and r_span_src.startswith(r_span_meta)
+          and r_span_src[len(r_span_meta)] == " ", failures)
+    check("R spanning-word description keeps the ceiling",
+          len(r_span_meta) <= B.META_DESC_MAX, failures)
+    check("R ordinary long text holds a boundary in the window",
+          B.band_boundary_stands(r_src), failures)
     r_page = B.render_story(r_long, [r_long], SETTINGS, NOW)
     check("R story page meta description is the trimmed form",
           f'<meta name="description" content="{B.esc(r_meta)}">'

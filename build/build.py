@@ -114,6 +114,13 @@ from urllib.parse import quote
 from zoneinfo import ZoneInfo
 
 BASE_URL = "https://news.followyourwill.com"
+# The publisher standing in the article JSON-LD (traffic plan
+# MOVE 4, 2026-12-03): the Organization carries its own url and
+# a logo ImageObject naming the site's logo file (the ring mark
+# of record at a moderate size, written by the build beside the
+# favicon it already ships).
+PUBLISHER_URL = BASE_URL + "/"
+PUBLISHER_LOGO_URL = BASE_URL + "/assets/logo.png"
 SITE_DIR = Path(__file__).resolve().parent.parent
 BUILD_DIR = SITE_DIR / "build"
 INPUT_DIR = BUILD_DIR / "input"
@@ -762,13 +769,54 @@ def esc(text):
 
 
 def story_desc(art):
-    """Wording item 2 (2026-12-03): a story page's description slots
-    (meta description, og:description, twitter:description, and the
-    schema description) carry the story's own summary whole. No
-    character cut stands in this build: a summary is never ended
-    mid-thought with an ellipsis, and no sentence is invented or
-    reworded here. The words are the record's own, whole."""
+    """Wording item 2 (2026-12-03): a story's schema description
+    carries the story's own summary whole, and this helper is the
+    source text every description slot reads from. No sentence is
+    invented or reworded here. The words are the record's own,
+    whole. (The head's meta slots read the trimmed form, meta_desc
+    below, under traffic plan MOVE 4.)"""
     return " ".join(str(art.get("summary") or "").split())
+
+
+# Traffic plan MOVE 4 (2026-12-03): a story's meta description
+# (the head's meta description, og:description, and
+# twitter:description, which share one value in head_html) runs
+# about 150 to 160 characters. The band stands named here and
+# the census asserts it on every rendered story and article
+# page.
+META_DESC_MIN = 150
+META_DESC_MAX = 160
+
+
+def meta_desc(art):
+    """The head description for a story or article page: the
+    record's own summary (story_desc), trimmed in the builder to
+    the MOVE 4 band where it runs longer. The trim invents no
+    words and rewords nothing: where a sentence ends inside the
+    window the description ends at that sentence; else it ends
+    at the last word boundary inside the window; a summary
+    already inside the band stands whole. The schema description
+    is a different slot and carries the summary whole, as it
+    always has. The record stands untouched."""
+    text = story_desc(art)
+    if len(text) <= META_DESC_MAX:
+        return text
+    best = None
+    for i, ch in enumerate(text):
+        if ch in ".!?" and (i + 1 == len(text) or text[i + 1] == " "):
+            if META_DESC_MIN <= i + 1 <= META_DESC_MAX:
+                best = i + 1
+    if best is not None:
+        return text[:best]
+    for j in range(META_DESC_MAX, META_DESC_MIN - 1, -1):
+        if text[j] == " ":
+            return text[:j]
+    # No boundary inside the window (a single word spanning it):
+    # the longest word-boundary cut that stays inside the max.
+    j = text.rfind(" ", 0, META_DESC_MAX + 1)
+    if j > 0:
+        return text[:j]
+    return text[:META_DESC_MAX]
 
 
 def lane_label(art):
@@ -1681,7 +1729,8 @@ FOOTER_MARKS_LINE = (
 )
 
 
-def head_html(title, description, canonical, extra="", image_url=""):
+def head_html(title, description, canonical, extra="", image_url="",
+              og_type="website"):
     og_image = ""
     if image_url:
         og_image = (
@@ -1699,7 +1748,7 @@ def head_html(title, description, canonical, extra="", image_url=""):
 <meta name="description" content="{esc(description)}">
 <link rel="canonical" href="{esc(canonical)}">
 <meta property="og:site_name" content="Unhidden News">
-<meta property="og:type" content="website">
+<meta property="og:type" content="{og_type}">
 <meta property="og:title" content="{esc(title)}">
 <meta property="og:description" content="{esc(description)}">
 <meta property="og:url" content="{esc(canonical)}">{og_image}
@@ -2367,6 +2416,8 @@ def render_story(art, articles, settings, build_now, article_ids=None):
         "publisher": {
             "@type": "Organization",
             "name": "Unhidden News",
+            "url": PUBLISHER_URL,
+            "logo": {"@type": "ImageObject", "url": PUBLISHER_LOGO_URL},
             "parentOrganization": {"@type": "Organization", "name": "Gate Zero"},
         },
         "mainEntityOfPage": {"@type": "WebPage", "@id": story_url(art)},
@@ -2398,7 +2449,7 @@ def render_story(art, articles, settings, build_now, article_ids=None):
     title = f"{art.get('headline')} \u00b7 Unhidden News"
     return f"""<!DOCTYPE html>
 <html lang="en">
-{head_html(title, story_desc(art), story_url(art), extra, img)}
+{head_html(title, meta_desc(art), story_url(art), extra, img, og_type="article")}
 <body>
 {masthead_html(art.get('beat'), sum(1 for a in articles if a.get('beat') == art.get('beat')), sum(1 for a in articles if a.get('beat') == art.get('beat') and a.get('is_blindspot')), build_now, standing_beats(articles))}
 <main class="wrap">
@@ -2494,6 +2545,8 @@ def render_article(art, articles, article_ids, settings, build_now):
         "publisher": {
             "@type": "Organization",
             "name": "Unhidden News",
+            "url": PUBLISHER_URL,
+            "logo": {"@type": "ImageObject", "url": PUBLISHER_LOGO_URL},
             "parentOrganization": {"@type": "Organization", "name": "Gate Zero"},
         },
         "mainEntityOfPage": {"@type": "WebPage", "@id": article_url(art)},
@@ -2529,7 +2582,7 @@ def render_article(art, articles, article_ids, settings, build_now):
     title = f"{art.get('headline')} \u00b7 Unhidden News"
     return f"""<!DOCTYPE html>
 <html lang="en">
-{head_html(title, story_desc(art), article_url(art), extra, img)}
+{head_html(title, meta_desc(art), article_url(art), extra, img, og_type="article")}
 <body>
 {masthead_html(art.get('beat'), sum(1 for a in articles if a.get('beat') == art.get('beat')), sum(1 for a in articles if a.get('beat') == art.get('beat') and a.get('is_blindspot')), build_now, standing_beats(articles))}
 <main class="wrap">
@@ -2787,7 +2840,34 @@ def render_404(build_now, standing=None):
 
 # ---------------------------------------------------------------- feeds
 
-def render_feed(articles, article_ids=None):
+def feed_pub_dt(art, ledger_dates=None):
+    """The feed item's publish moment (traffic plan MOVE 4,
+    2026-12-03). The standing date rule, in order: the story's
+    publish value (published_date where the record carries one,
+    else created_at) where that value can be placed in time;
+    else the record's created_at, which covers a published_date
+    that stands month-only and so cannot be placed (story 83:
+    published_date "2026-11", created_at the full moment, and
+    the ledger's admission date agreeing on the same day); else,
+    as the last resort, the publish ledger's admission standing
+    for the story. None where no road lands, and the census
+    asserts every feed item carries its pubDate, so a story no
+    road can date fails the run loudly instead of shipping
+    dateless."""
+    dt = parse_dt(pub_value(art))
+    if dt is not None:
+        return dt
+    dt = parse_dt(art.get("created_at"))
+    if dt is not None:
+        return dt
+    if ledger_dates:
+        return parse_dt(
+            ledger_dates.get(art["id"])
+            or ledger_dates.get(str(art["id"])) or "")
+    return None
+
+
+def render_feed(articles, article_ids=None, ledger_dates=None):
     article_ids = article_ids or set()
     newest = sorted(
         articles,
@@ -2796,7 +2876,7 @@ def render_feed(articles, article_ids=None):
     )[:30]
     items = []
     for art in newest:
-        dt = parse_dt(pub_value(art))
+        dt = feed_pub_dt(art, ledger_dates)
         pub = format_datetime(dt) if dt else ""
         # The feed names each story by its canonical address (the
         # one URL shape, MOVE 2, 2026-12-03): the article's
@@ -2967,6 +3047,25 @@ def main():
         if hashlib.sha256(favicon_bytes).hexdigest() == FAVICON_SHA256:
             favicon_path.write_bytes(favicon_bytes)
 
+    # The publisher logo (traffic plan MOVE 4, 2026-12-03): the
+    # same verified mark of record, scaled straight to 512 by
+    # 512 (a scale, never a redraw), standing at /assets/logo.png
+    # where the article JSON-LD's publisher block names it.
+    # Written only where the favicon's hash verified above, so
+    # an unverified mark ships in neither place; the census
+    # asserts the file stands.
+    logo_path = assets / "logo.png"
+    if logo_path.exists():
+        logo_path.unlink()
+    if favicon_path.exists():
+        from PIL import Image
+        mark = Image.open(FAVICON_SOURCE).convert("RGBA")
+        if mark.size[0] == mark.size[1]:
+            mark = mark.resize((512, 512), Image.LANCZOS)
+        else:
+            mark.thumbnail((512, 512), Image.LANCZOS)
+        mark.save(logo_path)
+
     # The branded cards (the image standing, 2026-12-03): generated
     # inside the render, deterministically, one per story the card
     # road carries, plus the front page's standing card. The folder
@@ -3054,8 +3153,16 @@ def main():
         render_404(build_now, standing_beats(articles)), encoding="utf-8")
 
     # Feeds and sitemaps, from the same dataset in the same pass.
+    # The feed's last-resort date road (MOVE 4): the ledger's
+    # admission standing per story, keyed by id as the ledger
+    # carries it.
+    ledger_dates = {
+        sid: (entry or {}).get("story_published")
+        for sid, entry in (ledger.get("stories") or {}).items()
+    }
     (SITE_DIR / "feed.xml").write_text(
-        render_feed(articles, article_ids), encoding="utf-8")
+        render_feed(articles, article_ids, ledger_dates),
+        encoding="utf-8")
     sitemap, news_sitemap, sitemap_entries, news_count = render_sitemaps(
         articles, beats_with_counts, build_now, article_ids)
     (SITE_DIR / "sitemap.xml").write_text(sitemap, encoding="utf-8")
@@ -3158,10 +3265,19 @@ def main():
             # of its own; the article census below asserts the
             # pair's whole shape on the canonical page.
             continue
-        # Wording item 2: the description slots carry the summary whole.
-        whole = esc(story_desc(art))
+        # MOVE 4 (2026-12-03): the head's meta description stands
+        # at the builder's trimmed form, inside the named band
+        # (META_DESC_MIN to META_DESC_MAX) wherever the record's
+        # summary runs longer than the band; the schema
+        # description below still carries the summary whole.
+        whole = esc(meta_desc(art))
         if f'<meta name="description" content="{whole}">' not in text:
-            failures.append(f'{art["id"]}:description-not-whole')
+            failures.append(f'{art["id"]}:meta-description')
+        if len(story_desc(art)) > META_DESC_MAX and not (
+                META_DESC_MIN <= len(meta_desc(art)) <= META_DESC_MAX):
+            failures.append(f'{art["id"]}:meta-description-band')
+        if '<meta property="og:type" content="article">' not in text:
+            failures.append(f'{art["id"]}:og-type-not-article')
         if len(" ".join(str(art.get("summary") or "").split())) > 300:
             desc_truncated_before += 1
         m = re.search(
@@ -3173,8 +3289,14 @@ def main():
                 schema = json.loads(m.group(1))
                 if schema.get("headline") != art.get("headline"):
                     failures.append(f'{art["id"]}:schema-headline')
-                if '"logo"' in m.group(1):
-                    failures.append(f'{art["id"]}:schema-logo-present')
+                # MOVE 4 (2026-12-03): the publisher block
+                # carries its url and its logo, superseding the
+                # earlier no-logo fence on this slot.
+                pub_block = schema.get("publisher") or {}
+                if pub_block.get("url") != PUBLISHER_URL:
+                    failures.append(f'{art["id"]}:schema-publisher-url')
+                if (pub_block.get("logo") or {}).get("url") != PUBLISHER_LOGO_URL:
+                    failures.append(f'{art["id"]}:schema-publisher-logo')
                 if schema.get("datePublished") != pub_value(art):
                     failures.append(f'{art["id"]}:schema-date')
                 if schema.get("description") != story_desc(art):
@@ -3364,9 +3486,14 @@ def main():
             failures.append(f'{art["id"]}:article-summary-not-whole')
         if esc(art.get("verification_note")) not in atext:
             failures.append(f'{art["id"]}:article-check-note-missing')
-        whole = esc(story_desc(art))
+        whole = esc(meta_desc(art))
         if f'<meta name="description" content="{whole}">' not in atext:
-            failures.append(f'{art["id"]}:article-description-not-whole')
+            failures.append(f'{art["id"]}:article-meta-description')
+        if len(story_desc(art)) > META_DESC_MAX and not (
+                META_DESC_MIN <= len(meta_desc(art)) <= META_DESC_MAX):
+            failures.append(f'{art["id"]}:article-meta-description-band')
+        if '<meta property="og:type" content="article">' not in atext:
+            failures.append(f'{art["id"]}:article-og-type-not-article')
         si = atext.find('<div class="sources">')
         if si < 0:
             failures.append(f'{art["id"]}:article-sources-missing')
@@ -3404,6 +3531,11 @@ def main():
                     failures.append(f'{art["id"]}:article-schema-main-entity')
                 if aschema.get("description") != story_desc(art):
                     failures.append(f'{art["id"]}:article-schema-description')
+                apub = aschema.get("publisher") or {}
+                if apub.get("url") != PUBLISHER_URL:
+                    failures.append(f'{art["id"]}:article-schema-publisher-url')
+                if (apub.get("logo") or {}).get("url") != PUBLISHER_LOGO_URL:
+                    failures.append(f'{art["id"]}:article-schema-publisher-logo')
                 if aschema.get("image") != effective_image_url(art):
                     failures.append(f'{art["id"]}:article-schema-image-condition')
                 aeff = esc(effective_image_url(art))
@@ -3544,6 +3676,20 @@ def main():
             failures.append(f'{art["id"]}:feed-link-not-canonical')
         if f'<guid isPermaLink="true">{canon}</guid>' not in feed_text:
             failures.append(f'{art["id"]}:feed-guid-not-canonical')
+    # MOVE 4 (2026-12-03): every feed item carries its pubDate,
+    # resolved by the feed date rule (feed_pub_dt); an item the
+    # rule cannot date fails here instead of shipping dateless.
+    feed_items_by_guid = {}
+    for item_text in re.findall(r"<item>(.*?)</item>", feed_text, re.S):
+        gm = re.search(
+            r'<guid isPermaLink="true">([^<]+)</guid>', item_text)
+        if gm:
+            feed_items_by_guid[gm.group(1)] = item_text
+    for art in feed_set:
+        canon = canonical_url_for(art, article_ids)
+        item_text = feed_items_by_guid.get(canon)
+        if item_text is None or "<pubDate>" not in item_text:
+            failures.append(f'{art["id"]}:feed-pubdate-missing')
     window_start = build_now - timedelta(days=2)
     news_window = []
     for a in articles:
@@ -3556,6 +3702,13 @@ def main():
     if news_sitemap.count("/articles/") != sum(
             1 for a in news_window if a["id"] in article_ids):
         failures.append("news-sitemap-article-shape")
+    # MOVE 4 (2026-12-03): each story stands in the news sitemap
+    # once. The shape counts above fix the totals by kind; this
+    # asserts the addresses themselves, so no story can stand
+    # twice while another stands missing inside the same totals.
+    news_locs = re.findall(r"<loc>([^<]+)</loc>", news_sitemap)
+    if len(news_locs) != len(set(news_locs)):
+        failures.append("news-sitemap-duplicate-loc")
 
     # Weave census (W9): over the rendered set, no page stands alone
     # (every page but the homepage carries an inbound link), no page
@@ -3771,6 +3924,12 @@ def main():
         failures.append("favicon-missing")
     elif hashlib.sha256(favicon_path.read_bytes()).hexdigest() != FAVICON_SHA256:
         failures.append("favicon-hash")
+    # MOVE 4: the publisher logo the article JSON-LD names
+    # stands in the package, a real PNG.
+    if not logo_path.exists():
+        failures.append("publisher-logo-missing")
+    elif logo_path.read_bytes()[:8] != b"\x89PNG\r\n\x1a\n":
+        failures.append("publisher-logo-not-png")
     for rel, text in all_pages.items():
         if '<link rel="icon" type="image/png" href="/favicon.ico">' not in text:
             failures.append(f"favicon-link-missing:{rel}")
@@ -3845,6 +4004,13 @@ def main():
         "link_integrity_checked": link_integrity_checked,
         "descriptions_whole": len(articles),
         "descriptions_truncated_under_old_cut": desc_truncated_before,
+        # MOVE 4: the head meta descriptions, against the band.
+        "meta_descriptions_trimmed": sum(
+            1 for a in articles if meta_desc(a) != story_desc(a)),
+        "meta_descriptions_in_band": sum(
+            1 for a in articles
+            if len(story_desc(a)) <= META_DESC_MAX
+            or META_DESC_MIN <= len(meta_desc(a)) <= META_DESC_MAX),
         "census_failures": failures,
     }
     print(json.dumps(report, indent=2))

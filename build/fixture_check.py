@@ -74,6 +74,16 @@ Cases:
      carry the one shape per story; and the article page
      carries no road back to its story address, its backlink
      roading to the front page instead.
+  R. metadata and markup (traffic plan MOVE 4, 2026-12-03): a
+     long summary's meta description trims into the named band
+     at a sentence end where one stands in the window and at a
+     word boundary else, inventing nothing; a short summary's
+     stands whole; story and article pages carry og:type
+     article; the publisher block in both schemas carries its
+     url and logo while the schema description stays whole; and
+     the feed dates an item whose published_date stands
+     month-only from its created_at, and one no record date can
+     place from the ledger's admission standing.
 """
 import json
 import re
@@ -594,6 +604,95 @@ def main():
     check("Q article page carries no road to its story address",
           f'/stories/{q_art["slug"]}/' not in q_article
           and '<a class="backlink" href="/">' in q_article, failures)
+
+    # Case R: metadata and markup (traffic plan MOVE 4,
+    # 2026-12-03).
+    r_long = record(
+        id=9070, slug="9070-fixture-meta", site_pick=True,
+        summary=("First fixture sentence stands here in full. "
+                 "Second fixture sentence also stands in full beside "
+                 "the first one here. Third fixture sentence carries "
+                 "the summary well past the band with more plain "
+                 "words following on behind it in a row."))
+    r_src = B.story_desc(r_long)
+    r_meta = B.meta_desc(r_long)
+    check("R long summary trims into the band",
+          len(r_src) > B.META_DESC_MAX
+          and B.META_DESC_MIN <= len(r_meta) <= B.META_DESC_MAX,
+          failures)
+    check("R trim invents nothing and cuts at a boundary",
+          r_src.startswith(r_meta)
+          and (r_meta.endswith((".", "!", "?"))
+               or r_src[len(r_meta)] == " "), failures)
+    r_sent = record(
+        id=9071, slug="9071-fixture-meta-sentence", site_pick=True,
+        summary=("A fixture opening clause runs on with plain words "
+                 "filling the line until it nears the window edge "
+                 "today. This sentence ends inside the window cleanly. "
+                 "Then a long tail of further fixture words runs "
+                 "well beyond the band so the trim must choose."))
+    check("R sentence end inside the window is the cut",
+          B.meta_desc(r_sent).endswith(
+              "This sentence ends inside the window cleanly."),
+          failures)
+    r_short = record(id=9072, slug="9072-fixture-meta-short",
+                     site_pick=True)
+    check("R short summary's meta description stands whole",
+          B.meta_desc(r_short) == B.story_desc(r_short), failures)
+    r_page = B.render_story(r_long, [r_long], SETTINGS, NOW)
+    check("R story page meta description is the trimmed form",
+          f'<meta name="description" content="{B.esc(r_meta)}">'
+          in r_page, failures)
+    check("R story page og:type is article",
+          '<meta property="og:type" content="article">' in r_page,
+          failures)
+    r_schema = schema_of(r_page)
+    check("R story schema description stays whole",
+          r_schema.get("description") == r_src, failures)
+    check("R story publisher carries url and logo",
+          (r_schema.get("publisher") or {}).get("url")
+          == B.PUBLISHER_URL
+          and ((r_schema.get("publisher") or {}).get("logo") or {}
+               ).get("url") == B.PUBLISHER_LOGO_URL, failures)
+    r_article = B.render_article(r_long, [r_long], {9070},
+                                 SETTINGS, NOW)
+    check("R article page og:type is article",
+          '<meta property="og:type" content="article">' in r_article,
+          failures)
+    check("R article meta description is the trimmed form",
+          f'<meta name="description" content="{B.esc(r_meta)}">'
+          in r_article, failures)
+    ra_schema = schema_of(r_article)
+    check("R article publisher carries url and logo",
+          (ra_schema.get("publisher") or {}).get("url")
+          == B.PUBLISHER_URL
+          and ((ra_schema.get("publisher") or {}).get("logo") or {}
+               ).get("url") == B.PUBLISHER_LOGO_URL, failures)
+    # The feed date roads: a month-only published_date resolves
+    # from created_at; a record no date can place resolves from
+    # the ledger's admission standing.
+    r_month = record(id=9073, slug="9073-fixture-month-only",
+                     site_pick=True, published_date="2026-11",
+                     created_at="2026-11-25T22:17:14.282Z",
+                     fetched_at="2026-11-25T22:17:14.282Z")
+    r_feed = B.render_feed([r_month], set())
+    check("R month-only item is dated from its created_at",
+          "<pubDate>Wed, 25 Nov 2026 22:17:14 +0000</pubDate>"
+          in r_feed, failures)
+    r_undated = record(id=9074, slug="9074-fixture-undated",
+                       site_pick=True, published_date="",
+                       created_at="", fetched_at="")
+    r_feed2 = B.render_feed([r_undated], set(),
+                            {"9074": "2026-11-25"})
+    check("R undated item is dated from the ledger standing",
+          "<pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>"
+          in r_feed2, failures)
+    check("R feed date helper names the same roads",
+          B.feed_pub_dt(r_month) is not None
+          and B.feed_pub_dt(r_month).day == 25
+          and B.feed_pub_dt(r_undated) is None
+          and B.feed_pub_dt(r_undated, {"9074": "2026-11-25"}
+                            ).day == 25, failures)
 
     print(json.dumps({"fixture_failures": failures}))
     return 1 if failures else 0

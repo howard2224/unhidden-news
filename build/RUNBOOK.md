@@ -94,7 +94,8 @@ The script then runs the census: every standing story's source link
 stands in its story page and in the index, every standing story is
 linked from the index and from its beat hub, every story page's
 NewsArticle schema parses and matches its record (headline, dates,
-image field exactly where the record carries one, no logo field),
+image field exactly where the record carries one, and the
+publisher's url and logo standing as MOVE 4 sets them),
 the sitemap's story count matches the standing set, no unpicked
 story stands anywhere (no page, no index or hub link, no feed
 item, no sitemap entry), no picked-but-unadmitted story stands
@@ -199,6 +200,44 @@ pages). The cycles render from this same builder, so the rule
 holds across cycles with no cycle-side change; when a held
 story's article lands in a later cycle, the same rule stubs
 its story page in that cycle's render on its own.
+
+Metadata and markup (traffic plan MOVE 4, 2026-12-03): four
+standings ride every render from this same builder. (1) A
+story's meta description (the head's meta description,
+og:description, and twitter:description, one value in
+head_html) runs about 150 to 160 characters: the band stands
+named in the builder (META_DESC_MIN, META_DESC_MAX) and the
+trim (meta_desc) cuts the record's own summary at a sentence
+end inside the window where one stands, else at the last word
+boundary inside it, inventing and rewording nothing; a summary
+already inside the band stands whole. This supersedes wording
+item 2 for the head's meta slots only: the schema description
+still carries the summary whole, and the census asserts both
+(the trimmed form and its band on the meta slot, the whole
+summary in the schema). (2) Story and article pages carry
+og:type "article"; every other surface keeps "website", and
+the forwarding stubs carry no social tags. (3) The NewsArticle
+publisher block carries the publisher's url and a logo
+ImageObject naming /assets/logo.png, superseding the earlier
+no-logo census fence on that slot; the logo file is the ring
+mark of record scaled straight to 512 by 512 (never redrawn),
+written by the build from the same hash-verified source as
+the favicon, and the census asserts the publisher values and
+the file. (4) Every feed item carries its pubDate, resolved by
+the feed date rule (feed_pub_dt): the publish value where it
+can be placed in time, else the record's created_at (story
+83's road: its published_date stands month-only, "2026-11",
+and its created_at carries the moment, agreeing with the
+ledger's admission date), else the ledger's admission
+standing as the last resort; the census asserts a pubDate on
+every feed item, so a story no road can date fails the run
+instead of shipping dateless. The news sitemap's part of the
+move stands as MOVE 2 left it and is recorded here so the
+count is named: before MOVE 2 the news sitemap listed each
+story in its window twice (a story entry and an article entry
+for every article-standing story); it now lists each story
+once, at its canonical address, and the census asserts the
+addresses themselves unique beside the shape counts.
 
 Dates, one rule from the one record: a story's publish value is its
 `published_date` where the record carries one, else its

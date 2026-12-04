@@ -57,6 +57,14 @@ Cases:
      handler-free, so a load that fails in a reader's browser
      leaves the figure, its alt text, and its credit line
      standing instead of erasing them.
+  P. the source-link standing note (Kali audit medium item 1,
+     2026-12-03): where a story's source address stands on the
+     record but does not open, an entry in the link-notes overlay
+     naming that exact address appends its plain-words note to
+     the receipt line beside the link, on the story page and the
+     article page; an entry naming a different address never
+     appends, and a story with no entry renders its receipt line
+     exactly as before.
 """
 import json
 import re
@@ -469,6 +477,57 @@ def main():
           "onerror" not in B.story_image_html(a, "feed")
           and "<figcaption>Image: " in B.story_image_html(a, "feed"),
           failures)
+
+    # Case P: the source-link standing note. An overlay entry
+    # naming the record's own source address appends its note to
+    # the receipt line; an entry naming another address, or no
+    # entry at all, leaves the receipt line exactly as it stood.
+    p_rec = record(id=9050, slug="9050-fixture-link-note",
+                   site_pick=True,
+                   source_url="https://example.invalid/walled-source",
+                   source_name="Walled Wire",
+                   verification_note="Could not be checked: the "
+                   "receipt itself has not been re-checked here.")
+    p_note = ("The source page is not reachable from here right "
+              "now (Walled Wire answers 401).")
+    saved_notes = B._LINK_NOTES
+    B._LINK_NOTES = {"9050": {
+        "source_url": "https://example.invalid/walled-source",
+        "link_note": p_note,
+    }}
+    try:
+        check("P note resolves for the matching address",
+              B.link_note_for(p_rec) == p_note, failures)
+        p_story = B.render_story(p_rec, [p_rec], SETTINGS, NOW)
+        check("P note stands beside the link on the story page",
+              f"Read the coverage at Walled Wire \u2192</a> {p_note}"
+              in p_story, failures)
+        p_article = B.render_article(p_rec, [p_rec], {9050},
+                                     SETTINGS, NOW)
+        check("P note stands beside the link on the article page",
+              f"Read the coverage at Walled Wire \u2192</a> {p_note}"
+              in p_article, failures)
+        check("P the link itself stands unchanged",
+              'href="https://example.invalid/walled-source"' in p_story,
+              failures)
+    finally:
+        B._LINK_NOTES = saved_notes
+    B._LINK_NOTES = {"9050": {
+        "source_url": "https://example.invalid/other-source",
+        "link_note": p_note,
+    }}
+    try:
+        check("P entry naming another address never appends",
+              B.link_note_for(p_rec) == "", failures)
+        p_plain = B.render_story(p_rec, [p_rec], SETTINGS, NOW)
+        check("P receipt line stands as before under a foreign entry",
+              p_note not in p_plain
+              and "Read the coverage at Walled Wire \u2192</a></p>"
+              in p_plain, failures)
+    finally:
+        B._LINK_NOTES = saved_notes
+    check("P no entry resolves no note",
+          B.link_note_for(p_rec) == "", failures)
 
     print(json.dumps({"fixture_failures": failures}))
     return 1 if failures else 0

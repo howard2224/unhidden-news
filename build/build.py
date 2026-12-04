@@ -140,6 +140,17 @@ FAVICON_SHA256 = (
 # Inter for the tagline), so a card renders identically on every
 # run and every machine that carries the fonts.
 OVERLAY_PATH = BUILD_DIR / "source-images.json"
+# The source-link standing notes (Kali audit medium item 1,
+# 2026-12-03): where a story's source address stands on the record
+# but does not open (the host refuses the request), the receipt
+# line names that standing in plain words beside the link. The
+# notes stand in build/source-link-notes.json, an overlay in the
+# same class as the image overlay: pipeline state, read fresh on
+# first use, never a record edit, and an entry moves a receipt
+# line only where the entry's source_url matches the record's
+# source_url exactly. The pass is recorded in
+# build/source-link-notes.md.
+LINK_NOTES_PATH = BUILD_DIR / "source-link-notes.json"
 CARDS_REL = "assets/cards"
 CARD_CREDIT = "Unhidden News"
 FRONT_CARD_URL = BASE_URL + "/" + CARDS_REL + "/front.png"
@@ -890,6 +901,45 @@ def overlay_entry(art):
     if not credit:
         return None
     return entry
+
+
+_LINK_NOTES = None
+
+
+def load_link_notes():
+    """Source-link standing notes (build/source-link-notes.json):
+    one entry per story whose source address stands on the record
+    but does not open, each entry carrying the record's own
+    source_url and the plain-words note the receipt line carries
+    beside the link. Pipeline state, read fresh on first use in a
+    run and never written by the build."""
+    global _LINK_NOTES
+    if _LINK_NOTES is None:
+        _LINK_NOTES = {}
+        if LINK_NOTES_PATH.exists():
+            try:
+                doc = json.loads(
+                    LINK_NOTES_PATH.read_text(encoding="utf-8"))
+                if isinstance(doc, dict):
+                    _LINK_NOTES = doc
+            except ValueError:
+                _LINK_NOTES = {}
+    return _LINK_NOTES
+
+
+def link_note_for(art):
+    """The standing note for the story's source link, where one
+    stands: the entry applies only where the entry's source_url
+    matches the record's source_url exactly, so a note recorded
+    against one address never lands beside a different link.
+    Returns the note text or an empty string."""
+    entry = load_link_notes().get(str(art.get("id")))
+    if not isinstance(entry, dict):
+        return ""
+    entry_url = str(entry.get("source_url") or "").strip()
+    if not entry_url or entry_url != str(art.get("source_url") or ""):
+        return ""
+    return str(entry.get("link_note") or "").strip()
 
 
 def card_rel(art):
@@ -1860,11 +1910,13 @@ def receipt_html(art, measure=False):
         r"^Could not be checked\s*[\u2014\u2013-]\s*", "", note, flags=re.I)
     body = re.sub(r"^Could not be checked:\s*", "", body, flags=re.I)
     body = re.sub(r"^Could not be checked to a receipt:\s*", "", body, flags=re.I)
+    note = link_note_for(art)
+    standing = f" {esc(note)}" if note else ""
     return (
         f'<p class="receipt{" measure66" if measure else ""}"><span class="rc-lead">{esc(lead)}</span>'
         f"{esc(body)} "
         f'<a href="{esc(art.get("source_url"))}" rel="noopener">'
-        f"Read the coverage at {esc(art.get('source_name'))} \u2192</a></p>"
+        f"Read the coverage at {esc(art.get('source_name'))} \u2192</a>{standing}</p>"
     )
 
 

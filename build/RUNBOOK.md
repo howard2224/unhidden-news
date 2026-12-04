@@ -151,6 +151,21 @@ every rendered page: a load that fails now leaves the figure,
 its alt text, and its credit line standing, and the failure
 reads as a failure.
 
+The source-link standing note (Kali audit medium item 1,
+2026-12-03): where a story's source address stands on the
+record but does not open (the host refuses the request, as
+Reuters's bot wall answers 401 on story 178), the receipt line
+names that standing in plain words beside the link, on every
+surface the receipt line stands. The notes stand in
+build/source-link-notes.json, an overlay in the same class as
+the image overlay: pipeline state the build consults, never a
+record edit, and an entry applies only where the entry's
+source_url matches the record's source_url exactly, so a note
+can never land beside a different link and a re-pull carrying
+a cured address drops the note on its own. The link itself
+stands exactly as the record carries it. The pass is recorded
+in build/source-link-notes.md.
+
 The article-link cure (2026-12-03): a story's headline links
 to its article where the article stands and to its story page
 where it does not, on every surface: every card, the front

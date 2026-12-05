@@ -155,7 +155,11 @@ Where no photograph of the event itself can be verified, a
 credited image that represents the story is acceptable: the
 story moves to pick candidacy on that image, and the image
 stands on the page as a representative image, never
-presented as the event itself. On both roads the credit
+presented as the event itself. The bar for that fallback
+is a related image (Will's ruling, 2026-12-05): any real,
+credited photograph related to the story clears it, and a
+story is not held imageless while a related photograph
+stands available. On both roads the credit
 line names the image's true origin: the photographer, the
 wire, or the source it was recovered from, in the form the
 pass of record carries. One bar stands over every road and
@@ -163,7 +167,14 @@ every slot, for Unhidden News as a whole: no AI-generated
 image ever carries a news story, not as the event, not as a
 representative image, not in any slot. Every story image is
 a real photograph with a credit line naming its true
-origin. The branded card of the third road above is not an
+origin. A story may carry more than one image (Will's
+ruling, 2026-12-05): where a story's weight calls for more
+photographs, the story carries the photographs the weight
+calls for, not a single image by default. The standing bars
+hold on every image the story carries: each is a real
+photograph, never AI-generated, and each credit stands
+with its own image, naming that image's true origin. The
+branded card of the third road above is not an
 image of the story at all: it is the site's own card,
 credited to the site itself, and it stands under its own
 rule, untouched by this one.

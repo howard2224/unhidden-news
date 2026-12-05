@@ -142,6 +142,32 @@ thumbnail is the standing branded card at assets/cards/front.png.
 The census asserts the whole shape on every run, and the cycle
 report's images_by_road counts the split.
 
+The image hunt, its fallback, and the bar on made images
+(Will's ruling, 2026-12-05): when a story needs an image and
+no road above has one standing, the hunt runs in this order.
+First, hunt for a real photograph of the event itself. A
+photograph counts as the event's own only where it can be
+verified as that event: the source's own story photograph,
+read by eye as the Road A pass at build/source-images.md
+works them, or a wire photograph of the event itself, as
+story 201's Associated Press photograph of the signing.
+Where no photograph of the event itself can be verified, a
+credited image that represents the story is acceptable: the
+story moves to pick candidacy on that image, and the image
+stands on the page as a representative image, never
+presented as the event itself. On both roads the credit
+line names the image's true origin: the photographer, the
+wire, or the source it was recovered from, in the form the
+pass of record carries. One bar stands over every road and
+every slot, for Unhidden News as a whole: no AI-generated
+image ever carries a news story, not as the event, not as a
+representative image, not in any slot. Every story image is
+a real photograph with a credit line naming its true
+origin. The branded card of the third road above is not an
+image of the story at all: it is the site's own card,
+credited to the site itself, and it stands under its own
+rule, untouched by this one.
+
 The erasure cure (2026-12-03): no figure-hiding handler stands
 on any image the build emits. An earlier form hid the whole
 figure (picture, alt text, and credit line) the moment an image

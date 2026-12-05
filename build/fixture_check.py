@@ -99,6 +99,19 @@ Cases:
      never a guessed day; and the stored resolution main()
      leaves on the record (the ledger's last resort) stands
      where it stands.
+  U. the Today section and the light front page (cures,
+     2026-12-05): the day set stands on the ledger's basis --
+     a story admitted for the day stands in it on its ledger
+     standing alone, though its record carries no picked_date
+     of that day (story 81's shape), and a story the ledger
+     has not admitted stands nowhere in it, whatever its
+     record's pick day says. On the page the Today section
+     stands under the lead and above the Blind Spot stream
+     with the tiers explainer below it; the day's stories
+     stand once and not again in the streams below; and no
+     card or lead carries the full take, the full check note,
+     or the lane list, the one-line blind spot statement
+     standing in the lane list's place on blindspot cards.
 """
 import json
 import re
@@ -881,6 +894,103 @@ def main():
           failures)
     check("T index lead date stands in the metaline",
           ' \u00b7 Dec 3, 2026</p>' in t_idx, failures)
+
+    # Case U: the Today section and the light front page
+    # (cures, 2026-12-05), as the header names them.
+    u_today = NOW.astimezone(B.CT).strftime("%Y-%m-%d")
+    u_lead = record(id=9101, slug="9101-fixture-u-lead", site_pick=True,
+                    headline="U lead fixture", importance=10,
+                    picked_date=None)
+    u_day_blind = record(
+        id=9102, slug="9102-fixture-u-day-blind", site_pick=True,
+        headline="U day blind fixture", importance=9, is_blindspot=True,
+        picked_date="2026-12-01",
+        image_url="https://example.invalid/u-day-blind.jpg")
+    u_day_fall = record(id=9107, slug="9107-fixture-u-day-fall",
+                        site_pick=True, headline="U day fall fixture",
+                        importance=4, picked_date=None)
+    u_unadmitted = record(id=9110, slug="9110-fixture-u-unadmitted",
+                          site_pick=True, headline="U unadmitted fixture",
+                          importance=8, picked_date=u_today)
+    u_ledger = {"stories": {
+        "9101": {"story_published": u_today,
+                 "story_basis": "admitted by cycle"},
+        "9102": {"story_published": u_today,
+                 "story_basis": "admitted by cycle"},
+        "9107": {"story_published": u_today,
+                 "story_basis": "admitted by cycle"},
+        "9110": {"story_published": None, "story_basis": None},
+    }}
+    u_set = B.day_set_from_ledger(
+        [u_lead, u_day_blind, u_day_fall, u_unadmitted],
+        u_ledger, u_today)
+    check("U day set stands on the ledger basis",
+          [a["id"] for a in u_set] == [9101, 9102, 9107], failures)
+    check("U unadmitted pick stands nowhere in the day set",
+          9110 not in [a["id"] for a in u_set], failures)
+    u_rail = [record(id=9103 + i, slug=f"{9103 + i}-fixture-u-rail",
+                     site_pick=True, headline=f"U rail fixture {i}",
+                     importance=8 - i)
+              for i in range(4)]
+    u_blind_old = record(id=9108, slug="9108-fixture-u-blind-old",
+                         site_pick=True, headline="U blind old fixture",
+                         importance=3, is_blindspot=True)
+    u_fall_old = record(id=9109, slug="9109-fixture-u-fall-old",
+                        site_pick=True, headline="U fall old fixture",
+                        importance=2)
+    u_all = [u_lead, u_day_blind] + u_rail + [u_day_fall,
+             u_blind_old, u_fall_old]
+    u_idx = B.render_index(u_all, SETTINGS, NOW,
+                           day_arts=u_set, day_total=len(u_set))
+    u_today_sec = '<section aria-label="Today\'s stories">'
+    check("U today section stands", u_today_sec in u_idx, failures)
+    check("U section order: lead, today, explainer, blind spot",
+          -1 < u_idx.find('<section class="leadzone"')
+          < u_idx.find(u_today_sec)
+          < u_idx.find('class="tiers"')
+          < u_idx.find('id="blind-spot"'), failures)
+    u_day_text = u_idx.split(u_today_sec, 1)[1].split(
+        "</section>", 1)[0]
+    check("U day cards stand in the day's order",
+          re.findall(r'<h3><a href="([^"]+)"', u_day_text)
+          == ["/stories/9102-fixture-u-day-blind/",
+              "/stories/9107-fixture-u-day-fall/"], failures)
+    check("U count line names the whole day",
+          "All 3 of today\u2019s picks stand here." in u_day_text,
+          failures)
+    u_blind_text = u_idx.split('id="blind-spot"', 1)[1].split(
+        "</section>", 1)[0]
+    check("U blind stream carries the older blind story only",
+          "/stories/9108-fixture-u-blind-old/" in u_blind_text
+          and "/stories/9102-fixture-u-day-blind/" not in u_blind_text
+          and "/stories/9107-fixture-u-day-fall/" not in u_blind_text,
+          failures)
+    u_fall_text = u_idx.split(
+        '<section aria-label="More stories">', 1)[1].split(
+        "</section>", 1)[0]
+    check("U fall carries the older story and no day story",
+          "/stories/9109-fixture-u-fall-old/" in u_fall_text
+          and "/stories/9107-fixture-u-day-fall/" not in u_fall_text,
+          failures)
+    check("U no full take on the home page",
+          'class="take-feed"' not in u_idx
+          and 'class="take-lead"' not in u_idx, failures)
+    check("U no full check note on the home page",
+          'class="receipt"' not in u_idx, failures)
+    check("U no lane list on the home page",
+          'class="lane-labels"' not in u_idx
+          and 'class="bar"' not in u_idx, failures)
+    check("U blindspot day card carries the one-line statement",
+          "Blind spot \u2013 one lane only." in u_day_text, failures)
+    check("U day card carries image, credit, and date",
+          "<figcaption>Image: Fixture Source</figcaption>"
+          in u_day_text
+          and " \u00b7 Dec 1, 2026</p>" in u_day_text, failures)
+    check("U full card keeps its take, check note, and lane list",
+          'class="take-feed"' in B.card_html(u_fall_old, 0)
+          and 'class="receipt"' in B.card_html(u_fall_old, 0)
+          and 'class="lane-labels"' in B.card_html(u_fall_old, 0),
+          failures)
 
     print(json.dumps({"fixture_failures": failures}))
     return 1 if failures else 0

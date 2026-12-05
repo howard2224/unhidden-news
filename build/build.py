@@ -4,10 +4,11 @@
 Renders a plain HTML/CSS/JS news site from the Unhidden News article
 records, in one pass:
 
-  index.html                    the feed: masthead, tier explainer, lead
-                                zone with its rail, the Blind Spot and
-                                The Fall sections, the Good News band,
-                                the measure section, and the footer
+  index.html                    the feed: masthead, lead zone with its
+                                rail, the Today section, the tier
+                                explainer, the Blind Spot and The Fall
+                                sections, the Good News band, the
+                                measure section, and the footer
   stories/<id>-<slug>/          one page per story, URL stable by registry
   beats/<beat-slug>/            a hub page per beat (four beats)
   good-news/                    the Good News section front (fifth beat)
@@ -597,6 +598,28 @@ def standing_from_ledger(picked, ledger, build_now):
         "render_only": True,
     }
     return standing, article_ids, info
+
+
+def day_set_from_ledger(standing, ledger, today):
+    """The front page's day set (the Today-section cure,
+    2026-12-05): the stories the publish ledger admitted for
+    the day -- story_published standing at the day with the
+    cycle basis, the same predicate the cycle's own day count
+    reads -- in pick-rank order. The basis is the ledger's,
+    not the record's picked_date: an admitted story whose
+    record carries no picked_date of its admission day (story
+    81's shape) stands in the day's set on its ledger standing
+    alone, and a picked story the ledger has not admitted
+    stands nowhere in it, whatever its record's pick day
+    says."""
+    entries = ledger.get("stories", {})
+    return pick_rank_order([
+        a for a in standing
+        if (entries.get(str(a["id"])) or {}).get("story_published")
+        == today
+        and (entries.get(str(a["id"])) or {}).get("story_basis")
+        == "admitted by cycle"
+    ])
 
 
 # ---------------------------------------------------------------- dates
@@ -2171,7 +2194,15 @@ def related_set(art, standing):
 
 
 def card_html(art, house_idx, good_news=False, headline_href=None,
-              image_loading="lazy"):
+              image_loading="lazy", light=False):
+    """A story's card. The full form carries the coverage
+    breakdown, the take, and the check note under the summary.
+    The light form (the front page's cards, the reader-friendly
+    cure of 2026-12-05) carries the image with its credit, the
+    headline, the summary, and the metaline only -- the full
+    take and the full check note stand on the story's own
+    pages -- and a blindspot card carries the one-line blind
+    spot statement in place of the repeating lane list."""
     href = headline_href or f'/stories/{art["slug"]}/'
     if good_news:
         extra = date_span(art)
@@ -2183,9 +2214,9 @@ def card_html(art, house_idx, good_news=False, headline_href=None,
             f'<{tag}><a href="{href}">{esc(art.get("headline"))}</a></{tag}>',
             f'<p class="sum open">{esc(art.get("summary"))}</p>',
             meta_line(art),
-            take_html(art, "feed"),
-            receipt_html(art),
         ]
+        if not light:
+            blocks += [take_html(art, "feed"), receipt_html(art)]
     else:
         blocks = [
             story_image_html(art, loading=image_loading),
@@ -2193,10 +2224,20 @@ def card_html(art, house_idx, good_news=False, headline_href=None,
             f'<h3><a href="{href}">{esc(art.get("headline"))}</a></h3>',
             f'<p class="sum clamp3">{esc(art.get("summary"))}</p>',
             meta_line(art),
-            coverage_html(art),
-            take_html(art, "feed"),
-            receipt_html(art),
         ]
+        if light:
+            if art.get("is_blindspot"):
+                # The one-line blind spot statement, the
+                # standing single-lane form, in place of the
+                # lane list (the reader-friendly cure,
+                # 2026-12-05).
+                blocks.append(coverage_html(art))
+        else:
+            blocks += [
+                coverage_html(art),
+                take_html(art, "feed"),
+                receipt_html(art),
+            ]
     body = "".join(b for b in blocks if b)
     return (
         f'<article class="card" data-mark="{esc(art.get("mark"))}" '
@@ -2287,16 +2328,27 @@ def tier_explainer_html():
 
 def render_index(articles, settings, build_now, day_arts=None,
                  day_total=0, article_ids=None):
-    """The front page. Its lead and its day section carry the day's
-    picks (day_arts: the standing picks whose pick day is the render
-    day, in pick-rank order, capped at the day's twelve), each headline
-    the hyperlink to its article where the article stands and to
-    its story page where it does not yet. The sections below the
-    day's stories (the rail, the Blind Spot, the Fall, the Good
-    News band) keep their standing forms over the catalogue, the
-    full standing set. The day section never backfills from earlier
-    days: where the day's pick stands short, the count line says
-    what the day holds."""
+    """The front page. Its lead and its Today section carry the
+    day's stories (day_arts: the stories the publish ledger
+    admitted for the render day, in pick-rank order, on the
+    ledger's basis -- the Today-section cure, 2026-12-05), each
+    headline the hyperlink to its article where the article
+    stands and to its story page where it does not yet. The
+    Today section stands directly under the lead, above the
+    Blind Spot stream, with the three-tiers explainer below it;
+    the day's stories stand in the lead and the Today section
+    and are not duplicated in the streams below. The lead and
+    every card on this page stand light (the reader-friendly
+    cure, 2026-12-05): image with its credit, headline,
+    summary, and the metaline; the full take, the full check
+    note, and the coverage bar stand on the story's own pages,
+    and a blindspot card carries the one-line blind spot
+    statement instead of the lane list. The sections below
+    (the rail, the Blind Spot, the Fall, the Good News band)
+    keep their standing forms over the rest of the catalogue.
+    The day section never backfills from earlier days: where
+    the day stands short, the count line says what the day
+    holds."""
     article_ids = article_ids or set()
     day_arts = day_arts or []
     total = len(articles)
@@ -2305,11 +2357,18 @@ def render_index(articles, settings, build_now, day_arts=None,
     main_arts = [a for a in articles if a.get("beat") != GOOD_NEWS]
     lead = day_arts[0] if day_arts else main_arts[0]
     lead_href = headline_href_for(lead, article_ids)
+    day_ids = {a["id"] for a in day_arts}
     after = [a for a in main_arts if a["id"] != lead["id"]]
     rail = after[:4]
     fall = after[4:]
-    blind_picks = [a for a in fall if a.get("is_blindspot")]
-    regular = [a for a in fall if not a.get("is_blindspot")]
+    # The day's stories stand once, high (the Today-section
+    # cure, 2026-12-05): the streams below the Today section
+    # carry the rest of the catalogue, never a second standing
+    # of a story the lead and the Today section already carry.
+    blind_picks = [a for a in fall
+                   if a.get("is_blindspot") and a["id"] not in day_ids]
+    regular = [a for a in fall
+               if not a.get("is_blindspot") and a["id"] not in day_ids]
     gn_all = [a for a in articles if a.get("beat") == GOOD_NEWS]
     gn = [a for a in gn_all if a.get("published_date") and a.get("country")
           and a.get("country") != "World"]
@@ -2340,6 +2399,10 @@ def render_index(articles, settings, build_now, day_arts=None,
     unconfirmed = total - proven
     gn_count = len(gn_all)
 
+    # The lead stands light (the reader-friendly cure,
+    # 2026-12-05): image with its credit, headline, summary,
+    # and the metaline. The coverage bar, the full take, and
+    # the full check note stand on the story's own pages.
     lead_blocks = "".join([
         story_image_html(lead, "lead"),
         kicker_row(f"{lead.get('beat')} \u00b7 Lead story", lead,
@@ -2347,20 +2410,17 @@ def render_index(articles, settings, build_now, day_arts=None,
         f'<h2><a href="{lead_href}">{esc(lead.get("headline"))}</a></h2>',
         f'<p class="lead-sum clamp3 measure66">{esc(lead.get("summary"))}</p>',
         meta_line(lead),
-        f'<div class="stack-sm" style="max-width:576px">{coverage_html(lead)}</div>',
-        take_html(lead, "lead"),
-        receipt_html(lead),
     ])
     blind_cards = "\n".join(
-        card_html(a, house_idx[a["id"]],
+        card_html(a, house_idx[a["id"]], light=True,
                   headline_href=headline_href_for(a, article_ids))
         for a in blind_picks)
     fall_cards = "\n".join(
-        card_html(a, house_idx[a["id"]],
+        card_html(a, house_idx[a["id"]], light=True,
                   headline_href=headline_href_for(a, article_ids))
         for a in regular)
     gn_cards = "\n".join(
-        card_html(a, house_idx[a["id"]], good_news=True,
+        card_html(a, house_idx[a["id"]], good_news=True, light=True,
                   headline_href=headline_href_for(a, article_ids))
         for a in gn[:4])
     gn_button = "Open the full Good News section"
@@ -2385,7 +2445,7 @@ def render_index(articles, settings, build_now, day_arts=None,
     if day_total > 0:
         day_cards = "\n".join(
             card_html(
-                a, house_idx[a["id"]],
+                a, house_idx[a["id"]], light=True,
                 headline_href=headline_href_for(a, article_ids),
                 image_loading="eager" if i == 0 else "lazy")
             for i, a in enumerate(day_arts[1:]))
@@ -2432,8 +2492,6 @@ def render_index(articles, settings, build_now, day_arts=None,
 {masthead_html("Front Page", total, blindspots, build_now, standing_beats(articles), home=True)}
 <main class="wrap">
 {filter_line_html()}
-<div class="tiers-desktop">{tier_explainer_html()}</div>
-<p class="tier-pointer"><b>The three tiers:</b> Witness \u00b7 Local \u00b7 Outlet \u2013 how to read the coverage bar is explained in full just below.</p>
 <div data-feed-scope>
 <section class="leadzone" aria-label="Lead story and top stories">
 <article>
@@ -2454,8 +2512,10 @@ def render_index(articles, settings, build_now, day_arts=None,
 </div>
 </aside>
 </section>
-<div class="tiers-phone">{tier_explainer_html()}</div>
 {day_section}
+<div class="tiers-desktop">{tier_explainer_html()}</div>
+<p class="tier-pointer"><b>The three tiers:</b> Witness \u00b7 Local \u00b7 Outlet \u2013 how to read the coverage bar is explained in full just below.</p>
+<div class="tiers-phone">{tier_explainer_html()}</div>
 {blind_section}
 {fall_section}
 <p class="empty-note" data-feed-empty hidden>Nothing matches that filter. Try a wider mark or source, or clear the filters to see the whole front page.</p>
@@ -3147,12 +3207,19 @@ def main():
         print("FAIL: no picked story stands admitted; nothing to render")
         return 1
     today_ct = build_now.astimezone(CT).strftime("%Y-%m-%d")
-    day_picks = [a for a in picked_all if pick_day_of(a) == today_ct]
-    day_total = len(day_picks)
+    # The front page's day set stands on the ledger's basis (the
+    # Today-section cure, 2026-12-05): the stories the ledger
+    # admitted for the render day, in pick-rank order. The
+    # record's own picked_date no longer gates the section --
+    # admitted stories have repeatedly carried no picked_date of
+    # their admission day (story 121's pick day moved by the
+    # owner's swap; story 81 admitted on the ledger with no
+    # record picked_date of its day), so the section stood
+    # absent on days the site did publish and the day's stories
+    # rode scattered in the streams below.
+    day_arts = day_set_from_ledger(articles, ledger, today_ct)
+    day_total = len(day_arts)
     standing_ids = {a["id"] for a in articles}
-    day_arts = [
-        a for a in pick_rank_order(day_picks) if a["id"] in standing_ids
-    ][:DAY_ALLOWANCE]
 
     # The ledger's admission standing per story, keyed by id as
     # the ledger carries it: the last-resort date road for the
@@ -3326,8 +3393,23 @@ def main():
     _gn_band = [a for a in articles if a.get("beat") == GOOD_NEWS
                 and a.get("published_date") and a.get("country")
                 and a.get("country") != "World"][:4]
-    index_source_ids = {a["id"] for a in _main[5:]} | {a["id"] for a in _gn_band}
-    index_source_ids.add(_main[0]["id"])
+    # The index's card scope, mirroring render_index's own
+    # partition: the lead, the Today section's cards, the Blind
+    # Spot and Fall cards, and the Good News band's first four
+    # carry their metalines on the index; the rail carries
+    # headline links only. (The reader-friendly cure of
+    # 2026-12-05 retired the index's per-card source-link
+    # assertion with the check note's move to the story's own
+    # pages: the source link stands on the story page and the
+    # article page, asserted there, and the index links every
+    # story by its headline, asserted below.)
+    _day_ids = {a["id"] for a in day_arts}
+    _lead_id = day_arts[0]["id"] if day_arts else _main[0]["id"]
+    _after = [a for a in _main if a["id"] != _lead_id]
+    _stream_ids = {a["id"] for a in _after[4:]} - _day_ids
+    index_card_ids = (
+        {_lead_id} | _day_ids | _stream_ids
+        | {a["id"] for a in _gn_band})
     index_link_ids = {a["id"] for a in _main} | {a["id"] for a in _gn_band}
     page_texts = {}
     img_with = 0
@@ -3373,8 +3455,12 @@ def main():
                 img_suppressed.append(art["id"])
         elif esc(art["source_url"]) not in text:
             failures.append(f'{art["id"]}:source-not-in-story-page')
-        if art["id"] in index_source_ids and esc(art["source_url"]) not in index_text:
-            failures.append(f'{art["id"]}:source-not-in-index')
+        # No source-link-on-index assertion stands (the
+        # reader-friendly cure, 2026-12-05): the check note and
+        # its source link stand on the story's own pages; the
+        # story-page assertion above and the article census
+        # carry the link, and the index links every story by
+        # its headline (asserted just below).
         # Linked-from-index and linked-from-hub, in the cured
         # form (the article-link cure, 2026-12-03): a story counts
         # as linked from the index and from its hub by its
@@ -3398,9 +3484,9 @@ def main():
             failures.append(f'{art["id"]}:not-linked-from-hub')
         # The visible date on the card surfaces (cure,
         # 2026-12-04): where a story's card stands -- on the
-        # index (the lead, the day section's cards, the fall,
-        # and the Good News band: the index_source_ids scope
-        # widened by the day's cards) and on its hub -- the
+        # index (the lead, the Today section's cards, the Blind
+        # Spot and Fall cards, and the Good News band: the
+        # index_card_ids scope) and on its hub -- the
         # metaline's date bit stands in the page, in the house's
         # presence idiom, as the source-link checks above. A
         # Good News story the Good News page's own filter sets
@@ -3408,7 +3494,7 @@ def main():
         # carries no card on that page, so its hub assertion
         # stands down; its date is asserted on its own pages.
         rdate_bit = f' \u00b7 {esc(reader_date(art))}</p>'
-        if art["id"] in index_source_ids | {a["id"] for a in day_arts}:
+        if art["id"] in index_card_ids:
             if rdate_bit not in index_text:
                 failures.append(f'{art["id"]}:reader-date-not-on-index')
         gn_card_stands = (
@@ -4021,6 +4107,72 @@ def main():
         failures.append("front-card-file-missing")
     elif front_card_path.read_bytes()[:8] != b"\x89PNG\r\n\x1a\n":
         failures.append("front-card-file-not-png")
+
+    # The Today section and the light front page (cures,
+    # 2026-12-05): where the ledger admitted stories for the
+    # render day, the Today section stands directly under the
+    # lead and above the Blind Spot stream, carrying the day's
+    # stories in the day's order (the lead is the day's first
+    # story; the section's cards carry the rest, in order),
+    # with the three-tiers explainer below it; the day's
+    # stories stand nowhere in the streams below; and no lead
+    # or card on the page carries the full take, the full
+    # check note, or the coverage lane list -- the one-line
+    # blind spot statement stands in the lane list's place on
+    # blindspot cards.
+    if day_arts:
+        _today_pos = index_text.find(
+            '<section aria-label="Today\'s stories">')
+        _lead_pos = index_text.find('<section class="leadzone"')
+        _tiers_pos = index_text.find('class="tiers"')
+        _blind_pos = index_text.find('id="blind-spot"')
+        if _today_pos < 0:
+            failures.append("today-section-missing")
+        else:
+            if not (_lead_pos < _today_pos):
+                failures.append("today-section-not-under-lead")
+            if not (_today_pos < _tiers_pos):
+                failures.append("explainer-not-below-today")
+            if _blind_pos >= 0 and not (_tiers_pos < _blind_pos):
+                failures.append("explainer-not-above-blind-spot")
+            _today_text = index_text[_today_pos:]
+            _today_text = _today_text[:_today_text.find("</section>")]
+            if len(day_arts) >= day_total:
+                _want_line = (
+                    f"All {day_total} of today\u2019s picks stand here.")
+            else:
+                _want_line = (
+                    f"{len(day_arts)} of {day_total} of today\u2019s "
+                    "picks stand here so far.")
+            if _want_line not in _today_text:
+                failures.append("today-count-line")
+            _day_hrefs = re.findall(r'<h3><a href="([^"]+)"', _today_text)
+            _want_hrefs = [
+                headline_href_for(a, article_ids) for a in day_arts[1:]]
+            if _day_hrefs != _want_hrefs:
+                failures.append("today-section-set-or-order")
+            _lead_href = headline_href_for(day_arts[0], article_ids)
+            if f'<h2><a href="{_lead_href}">' not in index_text:
+                failures.append("today-lead-not-day-first")
+        for _marker, _name in (
+                ('id="blind-spot"', "blind-spot"),
+                ('<section aria-label="More stories">', "fall")):
+            _p = index_text.find(_marker)
+            if _p < 0:
+                continue
+            _stream = index_text[_p:]
+            _stream = _stream[:_stream.find("</section>")]
+            for a in day_arts:
+                if headline_href_for(a, article_ids) in _stream:
+                    failures.append(
+                        f'{a["id"]}:day-story-duplicated-in-{_name}')
+    if 'class="take-feed"' in index_text \
+            or 'class="take-lead"' in index_text:
+        failures.append("index-carries-full-take")
+    if 'class="receipt"' in index_text:
+        failures.append("index-carries-full-check-note")
+    if 'class="lane-labels"' in index_text or 'class="bar"' in index_text:
+        failures.append("index-carries-lane-list")
 
     # Conform census: palette and fonts of record stand in the CSS,
     # and the retired cream palette stands nowhere.

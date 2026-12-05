@@ -70,8 +70,8 @@ its beat hub, and its related set (same beat first, shared subject
 second, never random, never newest by default), each story page
 links to its article where the article stands, and the hubs link
 down to every article they hold. The front page carries the day's
-picks in pick-rank order (the picks whose pick day, the record's
-own `picked_date`, is the render day), each headline the hyperlink
+stories in pick-rank order (the stories the publish ledger
+admitted for the render day, on the ledger's basis), each headline the hyperlink
 to its article where the article stands and to its story page
 where it does not; the catalogue stands behind the front page,
 and the front page's sections below the day's stories keep their
@@ -91,7 +91,7 @@ it beside their stories inside the same window, and the standard
 sitemap carries every standing article beside its story.
 
 The script then runs the census: every standing story's source link
-stands in its story page and in the index, every standing story is
+stands in its story page and in its article page, every standing story is
 linked from the index and from its beat hub, every story page's
 NewsArticle schema parses and matches its record (headline, dates,
 image field exactly where the record carries one, and the
@@ -366,6 +366,45 @@ post body: the date stands on the canonical article page
 each stub names. The record and the pull stand
 untouched.
 
+The Today section and the light front page (cures,
+2026-12-05): Will's read found the day's stories too far
+down the front page, and the page long to read. The day
+section's basis is the publish ledger: the day's stories
+are the stories the ledger admitted for the render day
+(story_published standing at the day with the cycle basis,
+the same predicate the cycle's own day count reads),
+resolved by day_set_from_ledger in the builder in
+pick-rank order. The record's own picked_date no longer
+gates the section: admitted stories have repeatedly
+carried no picked_date of their admission day (story
+121's pick day moved by the owner's swap; story 81
+admitted on the ledger with none), so the section stood
+absent on days the site did publish, and the day's
+stories rode scattered inside the Blind Spot stream.
+The section stands directly under the lead story and
+above the Blind Spot stream, carrying the day's admitted
+stories in the day's order (the lead is the day's first
+story; the section's cards carry the rest) with the
+standing count line; the three-tiers explainer stands
+below the section, between it and the Blind Spot stream.
+The day's stories stand in the lead and the section and
+nowhere else on the page: the Blind Spot stream and the
+Fall carry the rest of the catalogue, never a second
+standing. The page's lead and cards stand light in the
+same pass: image with its credit, headline, summary, and
+the metaline. The full take and the full check note
+stand on the story's own pages, where they already live,
+and the coverage bar with its lane labels stands there
+too; a blindspot card on the front page carries the
+one-line blind spot statement in the lane list's place.
+The census asserts the shape whole in every run: the
+section's standing, place, set, and order, the explainer
+below it, no day story duplicated in the streams, and no
+full take, full check note, or lane list anywhere on the
+page. The fixture carries the case as Case U, including
+the 81 shape. The record, the pull, and the ledger stand
+untouched by the pass.
+
 Story 119's image (note, 2026-12-03): story 119 stands on
 the house card by the standing rule; its record carries no
 image and never has; its source offers no story image, its
@@ -539,11 +578,11 @@ first day, which began mid-day 2026-12-03 after the overnight
 stretch had passed, the day's twelve spread evenly over the
 day's remaining cycles instead, a partial day under the new
 rhythm; from the next full day the weighted rhythm runs whole.
-The front page carries the day's twelve: the picks whose pick
-day (the record's `picked_date`) is the render day, in pick-rank
-order; where the day's pick stands short of twelve, the front
-page carries what the day holds and its count line says so,
-never backfilling from earlier days.
+The front page carries the day's twelve: the stories the ledger
+admitted for the render day, in pick-rank order; where the day
+stands short of twelve, the front page carries what the day
+holds and its count line says so, never backfilling from
+earlier days.
 
 A render-only run (`python3 build/build.py --render-only`)
 renders the standing admitted set exactly as the ledger records

@@ -74,13 +74,13 @@
       "story_stretch": "daytime"
     },
     "142": {
-      "article_basis": null,
-      "article_published": null,
+      "article_basis": "admitted by cycle, riding with its story",
+      "article_published": "2026-12-05",
       "pick_day": "2026-12-04",
       "pick_day_basis": "record picked_date",
-      "story_basis": null,
-      "story_published": null,
-      "story_stretch": null
+      "story_basis": "admitted by cycle",
+      "story_published": "2026-12-05",
+      "story_stretch": "overnight"
     },
     "144": {
       "article_basis": "admitted by cycle, riding with its story",
@@ -218,13 +218,13 @@
       "story_stretch": "daytime"
     },
     "180": {
-      "article_basis": null,
-      "article_published": null,
+      "article_basis": "admitted by cycle, riding with its story",
+      "article_published": "2026-12-05",
       "pick_day": "2026-12-04",
       "pick_day_basis": "record picked_date",
-      "story_basis": null,
-      "story_published": null,
-      "story_stretch": null
+      "story_basis": "admitted by cycle",
+      "story_published": "2026-12-05",
+      "story_stretch": "overnight"
     },
     "182": {
       "article_basis": "admitted by cycle, riding with its story",

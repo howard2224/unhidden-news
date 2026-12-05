@@ -112,6 +112,18 @@ Cases:
      card or lead carries the full take, the full check note,
      or the lane list, the one-line blind spot statement
      standing in the lane list's place on blindspot cards.
+  V. the named catch-up (Will's ruling, 2026-12-05): a named
+     set larger than the per-cycle governor is admitted whole
+     on the catch-up road, every admission carrying the
+     catch-up basis, while an unnamed run over the same bench
+     still caps at the governor; a named story already
+     standing takes its article completion on the catch-up
+     road; a named story whose record is incomplete holds its
+     article for the record while its story stands; a named
+     id that is not picked, and one not in the pull at all,
+     are admitted never and named in the run's catch_up
+     block; and a catch-up admission stands in its admission
+     day's day set on the ledger basis.
 """
 import json
 import re
@@ -990,6 +1002,81 @@ def main():
           'class="take-feed"' in B.card_html(u_fall_old, 0)
           and 'class="receipt"' in B.card_html(u_fall_old, 0)
           and 'class="lane-labels"' in B.card_html(u_fall_old, 0),
+          failures)
+
+    # Case V: the named catch-up (Will's ruling, 2026-12-05),
+    # as the header names it.
+    v_today = NOW.astimezone(B.CT).strftime("%Y-%m-%d")
+    v_bench = [record(id=9201 + i, slug=f"{9201 + i}-fixture-v-bench",
+                      site_pick=True, headline=f"V bench fixture {i}",
+                      importance=10 - i, picked_date="2026-12-04")
+               for i in range(7)]
+    v_incomplete = record(id=9209, slug="9209-fixture-v-incomplete",
+                          site_pick=True, headline="V incomplete fixture",
+                          importance=3, picked_date="2026-12-04",
+                          summary="")
+    v_standing = record(id=9208, slug="9208-fixture-v-standing",
+                        site_pick=True, headline="V standing fixture",
+                        importance=2, picked_date="2026-12-01")
+    v_unpicked = record(id=9210, slug="9210-fixture-v-unpicked",
+                        site_pick=False, headline="V unpicked fixture",
+                        importance=1)
+    v_picked = v_bench + [v_incomplete, v_standing]
+    v_named = [a["id"] for a in v_bench] + [9209, 9208, 9210, 9999]
+    v_ledger = {"road_start": None, "stories": {
+        "9208": {"story_published": "2026-12-01",
+                 "story_basis": "admitted by cycle",
+                 "story_stretch": "daytime",
+                 "pick_day": "2026-12-01",
+                 "pick_day_basis": "record picked_date",
+                 "article_published": None,
+                 "article_basis": None},
+    }}
+    v_all_ids = {a["id"] for a in v_picked} | {9210}
+    v_standing_set, v_article_ids, v_info = B.run_catch_up(
+        v_picked, v_ledger, NOW, v_named, all_ids=v_all_ids)
+    v_entries = v_ledger["stories"]
+    v_admitted = [9201 + i for i in range(7)] + [9209]
+    check("V named set larger than the governor admitted whole",
+          sorted(v_info["admitted_story_ids"]) == sorted(v_admitted)
+          and len(v_admitted) > B.CYCLE_GOVERNOR, failures)
+    check("V every catch-up admission carries the catch-up basis",
+          all(v_entries[str(i)]["story_basis"] == B.CATCH_UP_BASIS
+              and v_entries[str(i)]["story_published"] == v_today
+              for i in v_admitted), failures)
+    check("V articles ride with the admitted stories",
+          all(v_entries[str(i)]["article_published"] == v_today
+              and v_entries[str(i)]["article_basis"].startswith(
+                  B.CATCH_UP_BASIS)
+              for i in range(9201, 9208)), failures)
+    check("V incomplete record holds its article for the record",
+          v_entries["9209"]["story_published"] == v_today
+          and v_entries["9209"]["article_published"] is None
+          and v_info["articles_held_for_record"] == [9209], failures)
+    check("V standing named story takes its article completion",
+          v_entries["9208"]["article_published"] == v_today
+          and v_entries["9208"]["article_basis"] == (
+              B.CATCH_UP_BASIS + ", catalogue completion")
+          and v_entries["9208"]["story_basis"] == "admitted by cycle",
+          failures)
+    check("V named ids accounted on the face of the run",
+          v_info["catch_up"]["named_ids"] == v_named
+          and v_info["catch_up"]["already_standing_ids"] == [9208]
+          and v_info["catch_up"]["not_admissible"] == [
+              {"id": 9210, "reason": "not picked"},
+              {"id": 9999, "reason": "not in the pull"}], failures)
+    check("V catch-up counts stand apart from the cycle counts",
+          v_info["day_catch_up_admissions"] == len(v_admitted)
+          and v_info["day_story_admissions"] == 0, failures)
+    v_day = B.day_set_from_ledger(v_standing_set, v_ledger, v_today)
+    check("V catch-up admissions stand in the admission day's set",
+          sorted(a["id"] for a in v_day) == sorted(v_admitted),
+          failures)
+    v_ledger2 = {"road_start": None, "stories": {}}
+    _, _, v_cycle_info = B.run_admissions(v_picked, v_ledger2, NOW)
+    check("V an unnamed run over the same bench stays capped",
+          len(v_cycle_info["admitted_story_ids"]) <= B.CYCLE_GOVERNOR
+          and len(v_cycle_info["admitted_story_ids"]) < len(v_admitted),
           failures)
 
     print(json.dumps({"fixture_failures": failures}))

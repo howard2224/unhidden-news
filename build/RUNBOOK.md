@@ -371,10 +371,11 @@ The Today section and the light front page (cures,
 down the front page, and the page long to read. The day
 section's basis is the publish ledger: the day's stories
 are the stories the ledger admitted for the render day
-(story_published standing at the day with the cycle basis,
-the same predicate the cycle's own day count reads),
-resolved by day_set_from_ledger in the builder in
-pick-rank order. The record's own picked_date no longer
+(story_published standing at the day under an admission
+basis, the cycle's or the named catch-up's; the cycle's
+own day count is a different figure and reads the cycle
+basis alone), resolved by day_set_from_ledger in the
+builder in pick-rank order. The record's own picked_date no longer
 gates the section: admitted stories have repeatedly
 carried no picked_date of their admission day (story
 121's pick day moved by the owner's swap; story 81
@@ -591,6 +592,37 @@ and fixture run whole in that mode. Design and audit fix passes
 land through this mode, so a pass over the standing set never
 moves the cadence. The cycle report of a render-only run carries
 `render_only: true` and zero admissions.
+
+The named catch-up (Will's ruling, 2026-12-05): beside the
+cycle stands a second admission road. A named catch-up runs
+only on the owner's direct order naming the story set, and
+it is invoked by name, never inferred: after the pull (step
+1), run `python3 build/build.py --catch-up ID,ID,...` with
+the ordered ids in place of the cycle's admission step. The
+run admits exactly the named stories that stand picked and
+unpublished, each with its article where the record is
+complete for the article standard (an incomplete record
+holds its article, named in the report as held for the
+record, and the story page stands regardless), and a named
+story whose story page already stands takes its article
+completion on this road. The cadence numbers govern cycles
+only and never bind a named catch-up: the twelve a day, the
+stretch allowances, and the per-cycle governor of five all
+stand untouched for cycles, and a named set larger than the
+governor is admitted whole. The ledger records each
+admission under the basis "admitted by named catch-up",
+articles riding or completing under the same naming, so
+the record shows the road each admission took, and the
+cycle's own day counts, which read the cycle basis alone,
+never move for a catch-up admission. The run's report names
+the set on its face: the named ids, the ones already
+standing, and any named id not admitted, with its reason
+(not picked, or not in the pull). The census binds a
+catch-up run exactly as it binds a cycle, and the ledger
+is written back only when the census passes, so a failed
+catch-up records nothing it did not land. A catch-up
+admission stands in its admission day's front-page day set
+on the same ledger basis as a cycle admission.
 
 An out-of-cycle run lands when the News desk calls one for a
 lead story; a failed run or a failed census stops the cycle

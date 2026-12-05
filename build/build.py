@@ -227,6 +227,15 @@ OVERNIGHT_END_MIN = 402  # 06:42 Central: the daytime stretch opens
 # lands, on the fullness of their files (the News desk's steer).
 IOWA_PAIR = (178, 179)
 
+# The named catch-up (Will's ruling, 2026-12-05): a second admission
+# road beside the cycle. A catch-up runs only on the owner's direct
+# order naming the story set, and admits exactly the named set past
+# the per-cycle governor and the stretch allowances, which govern
+# cycles only. Its admissions carry this basis on the ledger, so the
+# record shows the road each admission took, and the cycle's own day
+# counts, which read the cycle basis alone, never move for them.
+CATCH_UP_BASIS = "admitted by named catch-up"
+
 SITE_TAGLINE = "What the world covered that others missed"
 # Wording item 1 (2026-12-03): the title separator is a colon, never an
 # em dash; the words themselves stand unmoved. The same form stands in
@@ -389,22 +398,14 @@ def record_complete_for_article(art):
     )
 
 
-def run_admissions(picked, ledger, build_now):
-    """One cycle's admissions under the ruled cadence. Reads the
-    ledger, admits this cycle's share of stories (each admitted
-    story's article riding with it where the record is complete),
-    then admits catalogue article completions under the per-cycle
-    governor, and returns (standing, article_ids, info): the picked
-    records whose story page stands in this render, the ids whose
-    article page stands, and the cycle's own account of itself for
-    the report. The caller saves the ledger after this runs; the
-    admissions stand recorded in the same run that first renders
-    them."""
-    now_ct = build_now.astimezone(CT)
-    today = now_ct.strftime("%Y-%m-%d")
-    now_min = now_ct.hour * 60 + now_ct.minute
+def seed_ledger_entries(picked, ledger):
+    """One ledger entry per picked story, created where none stands:
+    the pick day on the record's own basis, the published fields
+    standing null until an admission road lands the story. Every
+    admission road (the cycle, the named catch-up) seeds through
+    this one form, so an entry's shape never depends on the road
+    that first met the story. Returns the ledger's stories dict."""
     entries = ledger.setdefault("stories", {})
-
     for art in picked:
         key = str(art["id"])
         entry = entries.get(key)
@@ -425,6 +426,24 @@ def run_admissions(picked, ledger, build_now):
         elif entry.get("pick_day") is None and pick_day_of(art):
             entry["pick_day"] = pick_day_of(art)
             entry["pick_day_basis"] = "record picked_date"
+    return entries
+
+
+def run_admissions(picked, ledger, build_now):
+    """One cycle's admissions under the ruled cadence. Reads the
+    ledger, admits this cycle's share of stories (each admitted
+    story's article riding with it where the record is complete),
+    then admits catalogue article completions under the per-cycle
+    governor, and returns (standing, article_ids, info): the picked
+    records whose story page stands in this render, the ids whose
+    article page stands, and the cycle's own account of itself for
+    the report. The caller saves the ledger after this runs; the
+    admissions stand recorded in the same run that first renders
+    them."""
+    now_ct = build_now.astimezone(CT)
+    today = now_ct.strftime("%Y-%m-%d")
+    now_min = now_ct.hour * 60 + now_ct.minute
+    entries = seed_ledger_entries(picked, ledger)
 
     road_start = ledger.get("road_start") or ""
     road_day = ""
@@ -549,6 +568,137 @@ def run_admissions(picked, ledger, build_now):
     return standing, article_ids, info
 
 
+def run_catch_up(picked, ledger, build_now, named_ids, all_ids=None):
+    """A named catch-up run (Will's ruling, 2026-12-05): the owner's
+    direct order names the story set, and this road admits exactly
+    the named stories that stand picked and unpublished, each with
+    its article where the record is complete, past the per-cycle
+    governor and the stretch allowances, which govern cycles only
+    and stand untouched here. A named story whose story page
+    already stands takes its article completion on this road where
+    the record allows, so the named set stands whole, story and
+    article, when the run closes. Named ids that do not stand
+    picked and unpublished (already standing, not picked, or not
+    in the pull) are named in the info's catch_up block and
+    admitted never. Returns the same triple as run_admissions; the
+    caller saves the ledger only after the census passes, exactly
+    as for a cycle, so a failed catch-up records nothing it did
+    not land."""
+    now_ct = build_now.astimezone(CT)
+    today = now_ct.strftime("%Y-%m-%d")
+    entries = seed_ledger_entries(picked, ledger)
+    picked_by_id = {a["id"]: a for a in picked}
+    if all_ids is None:
+        all_ids = set(picked_by_id)
+
+    named = list(dict.fromkeys(named_ids))
+    candidates = admission_order([
+        picked_by_id[i] for i in named
+        if i in picked_by_id
+        and entries[str(i)].get("story_published") is None
+    ])
+    admitted_ids = []
+    for art in candidates:
+        entry = entries[str(art["id"])]
+        entry["story_published"] = today
+        entry["story_basis"] = CATCH_UP_BASIS
+        entry["story_stretch"] = None
+        admitted_ids.append(art["id"])
+
+    articles_landed = []
+    held_for_record = []
+    # Articles riding with this run's newly admitted stories: the
+    # article is the same publish as its story, subject to the
+    # held-for-record rule, exactly as on the cycle road.
+    for art in candidates:
+        entry = entries[str(art["id"])]
+        if record_complete_for_article(art):
+            entry["article_published"] = today
+            entry["article_basis"] = (
+                f"{CATCH_UP_BASIS}, riding with its story")
+            articles_landed.append(art["id"])
+        else:
+            held_for_record.append(art["id"])
+    # Named stories already standing take their article completion
+    # on this road, in the order named.
+    for i in named:
+        art = picked_by_id.get(i)
+        if art is None or i in admitted_ids:
+            continue
+        entry = entries[str(i)]
+        if (entry.get("story_published") is not None
+                and entry.get("article_published") is None):
+            if record_complete_for_article(art):
+                entry["article_published"] = today
+                entry["article_basis"] = (
+                    f"{CATCH_UP_BASIS}, catalogue completion")
+                articles_landed.append(i)
+            elif i not in held_for_record:
+                held_for_record.append(i)
+
+    already_standing = [
+        i for i in named
+        if i in picked_by_id
+        and entries[str(i)].get("story_published") is not None
+        and i not in admitted_ids
+    ]
+    not_admissible = []
+    for i in named:
+        if i in admitted_ids or i in already_standing:
+            continue
+        if i not in picked_by_id:
+            not_admissible.append({
+                "id": i,
+                "reason": ("not picked" if i in all_ids
+                           else "not in the pull"),
+            })
+
+    standing = [
+        a for a in picked
+        if entries[str(a["id"])].get("story_published")
+        and entries[str(a["id"])]["story_published"] <= today
+    ]
+    article_ids = {
+        a["id"] for a in picked
+        if entries[str(a["id"])].get("article_published")
+        and entries[str(a["id"])]["article_published"] <= today
+    }
+    info = {
+        "day": today,
+        "stretch": "named catch-up",
+        "first_day": False,
+        "share": len(admitted_ids),
+        "share_basis": (
+            "named catch-up (Will's ruling, 2026-12-05): the owner's "
+            "direct order names the set; the per-cycle governor and "
+            "the stretch allowances govern cycles only and do not "
+            "bind this road"
+        ),
+        "admitted_story_ids": admitted_ids,
+        "held_story_ids": [],
+        "articles_landed_ids": articles_landed,
+        "articles_held_for_record": held_for_record,
+        "articles_held_for_cadence": [],
+        "day_story_admissions": sum(
+            1 for e in entries.values()
+            if e.get("story_published") == today
+            and e.get("story_basis") == "admitted by cycle"),
+        "day_catch_up_admissions": sum(
+            1 for e in entries.values()
+            if e.get("story_published") == today
+            and e.get("story_basis") == CATCH_UP_BASIS),
+        "day_article_landings": sum(
+            1 for e in entries.values()
+            if e.get("article_published") == today),
+        "catch_up": {
+            "named_ids": named,
+            "already_standing_ids": already_standing,
+            "not_admissible": not_admissible,
+        },
+    }
+    return standing, article_ids, info
+
+
 def standing_from_ledger(picked, ledger, build_now):
     """Render-only mode (the fix-pass road, 2026-12-03): the standing
     admitted set exactly as the ledger records it, with nothing
@@ -603,9 +753,12 @@ def standing_from_ledger(picked, ledger, build_now):
 def day_set_from_ledger(standing, ledger, today):
     """The front page's day set (the Today-section cure,
     2026-12-05): the stories the publish ledger admitted for
-    the day -- story_published standing at the day with the
-    cycle basis, the same predicate the cycle's own day count
-    reads -- in pick-rank order. The basis is the ledger's,
+    the day -- story_published standing at the day with an
+    admission basis, the cycle's or the named catch-up's (the
+    day's stories are the day's admissions, by whichever road
+    the ledger records; the cycle's own day count, a different
+    figure, reads the cycle basis alone) -- in pick-rank
+    order. The basis is the ledger's,
     not the record's picked_date: an admitted story whose
     record carries no picked_date of its admission day (story
     81's shape) stands in the day's set on its ledger standing
@@ -618,7 +771,7 @@ def day_set_from_ledger(standing, ledger, today):
         if (entries.get(str(a["id"])) or {}).get("story_published")
         == today
         and (entries.get(str(a["id"])) or {}).get("story_basis")
-        == "admitted by cycle"
+        in ("admitted by cycle", CATCH_UP_BASIS)
     ])
 
 
@@ -3175,6 +3328,29 @@ def main():
     # writing the ledger never. The fix-pass road for design and
     # audit passes that must land on the standing set alone.
     render_only = "--render-only" in sys.argv
+    # A named catch-up (--catch-up ID,ID,...): the owner's direct
+    # order names the story set, and the run admits exactly that
+    # set on the catch-up road (run_catch_up). A catch-up is
+    # always named, never inferred: a --catch-up flag carrying no
+    # readable ids fails the run before anything is admitted.
+    catch_up_ids = None
+    if "--catch-up" in sys.argv:
+        idx = sys.argv.index("--catch-up")
+        raw = sys.argv[idx + 1] if idx + 1 < len(sys.argv) else ""
+        try:
+            catch_up_ids = [
+                int(tok) for tok in raw.split(",") if tok.strip()]
+        except ValueError:
+            catch_up_ids = []
+        if not catch_up_ids:
+            print("FAIL: --catch-up names no story ids; a catch-up "
+                  "is always named, and an unnamed run admits "
+                  "nothing on this road")
+            return 1
+    if render_only and catch_up_ids is not None:
+        print("FAIL: --render-only and --catch-up name two "
+              "different runs; pass one")
+        return 1
     settings = load_settings()
     articles_all, source = load_articles()
     if not articles_all:
@@ -3200,6 +3376,10 @@ def main():
     if render_only:
         articles, article_ids, cycle = standing_from_ledger(
             picked_all, ledger, build_now)
+    elif catch_up_ids is not None:
+        articles, article_ids, cycle = run_catch_up(
+            picked_all, ledger, build_now, catch_up_ids,
+            all_ids={a["id"] for a in articles_all})
     else:
         articles, article_ids, cycle = run_admissions(
             picked_all, ledger, build_now)

@@ -29,12 +29,12 @@
       "story_stretch": null
     },
     "133": {
-      "article_basis": null,
-      "article_published": null,
+      "article_basis": "admitted by named catch-up, riding with its story",
+      "article_published": "2026-12-05",
       "pick_day": "2026-12-04",
       "pick_day_basis": "record picked_date",
-      "story_basis": null,
-      "story_published": null,
+      "story_basis": "admitted by named catch-up",
+      "story_published": "2026-12-05",
       "story_stretch": null
     },
     "135": {
@@ -47,12 +47,12 @@
       "story_stretch": "daytime"
     },
     "137": {
-      "article_basis": null,
-      "article_published": null,
+      "article_basis": "admitted by named catch-up, riding with its story",
+      "article_published": "2026-12-05",
       "pick_day": "2026-12-04",
       "pick_day_basis": "record picked_date",
-      "story_basis": null,
-      "story_published": null,
+      "story_basis": "admitted by named catch-up",
+      "story_published": "2026-12-05",
       "story_stretch": null
     },
     "138": {
@@ -191,12 +191,12 @@
       "story_stretch": "daytime"
     },
     "174": {
-      "article_basis": null,
-      "article_published": null,
+      "article_basis": "admitted by named catch-up, riding with its story",
+      "article_published": "2026-12-05",
       "pick_day": "2026-12-04",
       "pick_day_basis": "record picked_date",
-      "story_basis": null,
-      "story_published": null,
+      "story_basis": "admitted by named catch-up",
+      "story_published": "2026-12-05",
       "story_stretch": null
     },
     "178": {
@@ -260,6 +260,15 @@
       "pick_day_basis": "record picked_date",
       "story_basis": "admitted by cycle",
       "story_published": "2026-12-04",
+      "story_stretch": "daytime"
+    },
+    "201": {
+      "article_basis": "admitted by cycle, riding with its story",
+      "article_published": "2026-12-05",
+      "pick_day": "2026-12-05",
+      "pick_day_basis": "record picked_date",
+      "story_basis": "admitted by cycle",
+      "story_published": "2026-12-05",
       "story_stretch": "daytime"
     },
     "44": {

@@ -28,6 +28,15 @@
       "story_published": "2026-11-28",
       "story_stretch": null
     },
+    "133": {
+      "article_basis": null,
+      "article_published": null,
+      "pick_day": "2026-12-04",
+      "pick_day_basis": "record picked_date",
+      "story_basis": null,
+      "story_published": null,
+      "story_stretch": null
+    },
     "135": {
       "article_basis": "admitted by cycle, riding with its story",
       "article_published": "2026-12-03",
@@ -36,6 +45,15 @@
       "story_basis": "admitted by cycle",
       "story_published": "2026-12-03",
       "story_stretch": "daytime"
+    },
+    "137": {
+      "article_basis": null,
+      "article_published": null,
+      "pick_day": "2026-12-04",
+      "pick_day_basis": "record picked_date",
+      "story_basis": null,
+      "story_published": null,
+      "story_stretch": null
     },
     "138": {
       "article_basis": "admitted by cycle, riding with its story",
@@ -54,6 +72,15 @@
       "story_basis": "admitted by cycle",
       "story_published": "2026-12-03",
       "story_stretch": "daytime"
+    },
+    "142": {
+      "article_basis": null,
+      "article_published": null,
+      "pick_day": "2026-12-04",
+      "pick_day_basis": "record picked_date",
+      "story_basis": null,
+      "story_published": null,
+      "story_stretch": null
     },
     "144": {
       "article_basis": "admitted by cycle, riding with its story",
@@ -100,6 +127,15 @@
       "story_published": "2026-12-01",
       "story_stretch": null
     },
+    "154": {
+      "article_basis": "admitted by cycle, riding with its story",
+      "article_published": "2026-12-04",
+      "pick_day": "2026-12-04",
+      "pick_day_basis": "record picked_date",
+      "story_basis": "admitted by cycle",
+      "story_published": "2026-12-04",
+      "story_stretch": "daytime"
+    },
     "155": {
       "article_basis": "admitted by cycle, catalogue completion",
       "article_published": "2026-12-03",
@@ -116,6 +152,24 @@
       "pick_day_basis": "record picked_date",
       "story_basis": "admitted by cycle",
       "story_published": "2026-12-03",
+      "story_stretch": "daytime"
+    },
+    "164": {
+      "article_basis": "admitted by cycle, riding with its story",
+      "article_published": "2026-12-04",
+      "pick_day": "2026-12-04",
+      "pick_day_basis": "record picked_date",
+      "story_basis": "admitted by cycle",
+      "story_published": "2026-12-04",
+      "story_stretch": "daytime"
+    },
+    "171": {
+      "article_basis": "admitted by cycle, riding with its story",
+      "article_published": "2026-12-04",
+      "pick_day": "2026-12-04",
+      "pick_day_basis": "record picked_date",
+      "story_basis": "admitted by cycle",
+      "story_published": "2026-12-04",
       "story_stretch": "daytime"
     },
     "172": {
@@ -136,6 +190,15 @@
       "story_published": "2026-12-03",
       "story_stretch": "daytime"
     },
+    "174": {
+      "article_basis": null,
+      "article_published": null,
+      "pick_day": "2026-12-04",
+      "pick_day_basis": "record picked_date",
+      "story_basis": null,
+      "story_published": null,
+      "story_stretch": null
+    },
     "178": {
       "article_basis": "admitted by cycle, riding with its story",
       "article_published": "2026-12-03",
@@ -154,6 +217,15 @@
       "story_published": "2026-12-03",
       "story_stretch": "daytime"
     },
+    "180": {
+      "article_basis": null,
+      "article_published": null,
+      "pick_day": "2026-12-04",
+      "pick_day_basis": "record picked_date",
+      "story_basis": null,
+      "story_published": null,
+      "story_stretch": null
+    },
     "182": {
       "article_basis": "admitted by cycle, riding with its story",
       "article_published": "2026-12-03",
@@ -164,6 +236,24 @@
       "story_stretch": "daytime"
     },
     "186": {
+      "article_basis": "admitted by cycle, riding with its story",
+      "article_published": "2026-12-04",
+      "pick_day": "2026-12-04",
+      "pick_day_basis": "record picked_date",
+      "story_basis": "admitted by cycle",
+      "story_published": "2026-12-04",
+      "story_stretch": "daytime"
+    },
+    "187": {
+      "article_basis": "admitted by cycle, riding with its story",
+      "article_published": "2026-12-04",
+      "pick_day": "2026-12-04",
+      "pick_day_basis": "record picked_date",
+      "story_basis": "admitted by cycle",
+      "story_published": "2026-12-04",
+      "story_stretch": "daytime"
+    },
+    "189": {
       "article_basis": "admitted by cycle, riding with its story",
       "article_published": "2026-12-04",
       "pick_day": "2026-12-04",

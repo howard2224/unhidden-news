@@ -1,117 +1,109 @@
-News pipeline: publish run at 2026-12-06T15:54:20Z
+News pipeline: publish run at 2026-12-06T15:57:07Z
 == scouts
-SCOUT: read 22 of 23 feeds, saved 4 new finds
+SCOUT: read 22 of 23 feeds, saved 0 new finds
 INVESTIGATORS: 0 scout files, 0 good finds, 0 bad lines, 0 new
 SCOUT feed error: HumAngle: HTTPError: HTTP Error 429: Too Many Requests
 == shortlist (rules only, top 30)
-SHORTLIST: 30 of 105 new finds ranked by rules (shortlist 2026-12-06T15:54Z)
+SHORTLIST: 30 of 101 new finds ranked by rules (shortlist 2026-12-06T15:57Z)
 == picks (enter a new batch from the news-picks branch)
-PICKS: batch 2026-12-06T15:57Z-a by Claude (catch-up for Will): entered 4 (this run's share of 4), 0 held for a later batch: 100001, 100002, 100003, 100004
-  100001 [Unconfirmed, card] EFF warns a must-pass defense bill could carry the STOP CSAM Act and put encrypted messaging at risk
-  100002 [Unconfirmed, card] Kyiv judge applies to step down after questions about her husband's US and Dubai properties
-  100003 [Unconfirmed, card] SERAP sues the Humanitarian Ministry for not disclosing ₦50,000 relief payments and who received them
-  100004 [Unconfirmed, card] American Economic Review retracts a 2019 UCLA paper after fonts in its images proved too modern
-== build (admit 100001,100002,100003,100004)
+PICKS: batch 2026-12-06T16:00Z-b by Claude (catch-up for Will): entered 3 (this run's share of 3), 0 held for a later batch: 100005, 100006, 100007
+  100005 [Unconfirmed, card] Hegseth promised to livestream Nidal Hasan's execution, but only invited guests got to see it
+  100006 [Unconfirmed, card] A Borgu village head was killed with his relatives in a November attack, and a writer wants a real crackdown
+  100007 [Unconfirmed, card] Jared Kushner sued over a new book, and The Intercept says the judge he drew writes like a Truth Social poster
+== build (admit 100005,100006,100007)
 {
   "data_source": "build/input pull slices",
   "render_only": false,
-  "record_total": 232,
-  "picked": 53,
-  "picked_in_pull": 53,
-  "articles": 53,
+  "record_total": 235,
+  "picked": 56,
+  "picked_in_pull": 56,
+  "articles": 56,
   "cycle": {
     "day": "2026-12-06",
     "stretch": "named catch-up",
     "first_day": false,
-    "share": 4,
+    "share": 3,
     "share_basis": "named catch-up (Will's ruling, 2026-12-05): the owner's direct order names the set; the per-cycle governor and the stretch allowances govern cycles only and do not bind this road",
     "admitted_story_ids": [
-      100001,
-      100003,
-      100002,
-      100004
+      100005,
+      100006,
+      100007
     ],
     "held_story_ids": [],
     "articles_landed_ids": [
-      100001,
-      100003,
-      100002,
-      100004
+      100005,
+      100006,
+      100007
     ],
     "articles_held_for_record": [],
     "articles_held_for_cadence": [],
     "day_story_admissions": 5,
-    "day_catch_up_admissions": 4,
-    "day_article_landings": 9,
+    "day_catch_up_admissions": 7,
+    "day_article_landings": 12,
     "catch_up": {
       "named_ids": [
-        100001,
-        100002,
-        100003,
-        100004
+        100005,
+        100006,
+        100007
       ],
       "already_standing_ids": [],
       "not_admissible": []
     }
   },
   "front_page_day": {
-    "standing": 9,
-    "picked_today": 9
+    "standing": 12,
+    "picked_today": 12
   },
   "weave": {
-    "pages": 60,
+    "pages": 63,
     "orphans": 0,
     "dead_ends": 0,
     "unreachable": 0,
     "max_depth": 1
   },
   "unpicked": 179,
-  "stories": 53,
+  "stories": 56,
   "proven": 35,
-  "unconfirmed": 18,
-  "story_pages": 53,
+  "unconfirmed": 21,
+  "story_pages": 56,
   "hubs": {
     "Courts & Filings": 23,
     "Good News": 2,
-    "Money & Power": 7,
+    "Money & Power": 9,
     "Science & Tech": 11,
-    "World & Underreported": 10
+    "World & Underreported": 11
   },
-  "sitemap_entries": 60,
-  "news_sitemap_entries": 8,
+  "sitemap_entries": 63,
+  "news_sitemap_entries": 11,
   "feed_items": 30,
-  "registry_size": 232,
+  "registry_size": 235,
   "signup_open": false,
-  "images_rendering": 53,
+  "images_rendering": 56,
   "images_without": 0,
   "images_by_road": {
     "record": 32,
     "overlay": 5,
-    "card": 16
+    "card": 19
   },
   "images_suppressed_no_credit": [],
-  "link_integrity_checked": 1582,
-  "descriptions_whole": 53,
+  "link_integrity_checked": 1666,
+  "descriptions_whole": 56,
   "descriptions_truncated_under_old_cut": 0,
-  "meta_descriptions_trimmed": 53,
-  "meta_descriptions_in_band": 53,
-  "reader_dates_standing": 53,
+  "meta_descriptions_trimmed": 56,
+  "meta_descriptions_in_band": 56,
+  "reader_dates_standing": 56,
   "census_failures": []
 }
 OK: build complete, census clean
 == published to main
 asked GitHub Pages to build
 == live-page check
-FAIL: the live-page check found problems:
-  - story 100001 is not in the news sitemap search engines read
-  - story 100002 is not in the news sitemap search engines read
-  - story 100004 is not in the news sitemap search engines read
-FAIL: live-page check exited 1
+CHECK: all 3 new stories stand on https://news.followyourwill.com with working images: 100005, 100006, 100007
 == social posting
-SOCIAL: queued 27 new posts, posted 0
+SOCIAL: queued 15 new posts, posted 0
 SOCIAL bluesky: OFF (switched off in pipeline/social.json; also waiting for repo secrets: BLUESKY_HANDLE, BLUESKY_APP_PASSWORD)
 SOCIAL x: OFF (switched off in pipeline/social.json; also waiting for repo secrets: X_API_KEY, X_API_SECRET, X_ACCESS_TOKEN, X_ACCESS_SECRET)
 SOCIAL facebook: OFF (switched off in pipeline/social.json; also waiting for repo secrets: FACEBOOK_PAGE_ID, FACEBOOK_PAGE_TOKEN)
 SOCIAL telegram: OFF (switched off in pipeline/social.json; also waiting for repo secrets: TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID)
 SOCIAL mastodon: OFF (switched off in pipeline/social.json; also waiting for repo secrets: MASTODON_URL, MASTODON_TOKEN)
-RESULT: FAIL
+RESULT: PASS

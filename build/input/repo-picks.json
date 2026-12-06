@@ -216,8 +216,43 @@
       "pick_road": "repo pipeline: rules shortlist, picked by Claude (catch-up for Will)",
       "pick_why": "A powerful family using the courts against a book, before a judge critics call partisan",
       "image_note": "representative photograph stands on the record: The Intercept's own lead photograph, Jared Kushner with Sheikh Abdullah bin Zayed Al Nahyan, credit Altaf Qadri/Pool/AFP via Getty Images"
+    },
+    {
+      "id": 100008,
+      "headline": "Three held over leaked SPM exam papers to be charged in Ipoh Sessions Court",
+      "summary": "Three people held over the leak of SPM examination papers will be charged in the Ipoh Sessions Court, Malaysiakini reports. The Attorney General says the trio will be charged under the Official Secrets Act.",
+      "written_by": "the Analyst",
+      "skills_applied": [
+        "skills/seo.md"
+      ],
+      "beat": "World & Underreported",
+      "importance": 8,
+      "mark": "Unconfirmed",
+      "source_type": "local",
+      "source_name": "Malaysiakini",
+      "source_url": "https://www.malaysiakini.com/news/890615-3-held-over-spm-papers-leak-to-be-charged-in-ipoh-sessions-court-tomorrow",
+      "covered_by": "Malaysiakini",
+      "missed_groups": "Primary sources (courts, regulators, agencies), Independent investigative desks we monitor, Other independent outlets we monitor",
+      "is_blindspot": true,
+      "aim_attention": false,
+      "verification_note": "Rests on Malaysiakini's reporting, linked as the source; the scouts reached no primary document of their own.",
+      "commentary": "The receipts, plain: one ground report from Malaysiakini, and the Attorney General's own word that three people will be charged under the Official Secrets Act. No court document stands in this record yet, so the charge itself stands Unconfirmed. Who benefited sits in the dark the leak made: whoever held those papers early held an edge over every candidate who sat the exam honestly, and the record does not name them. The Act names the punishment. Who names the buyers?",
+      "country": null,
+      "region_group": null,
+      "image_url": "https://s.malaysiakini.com/i/BPb1ySp_2h09be6BuyTxmuorixQ=/900x0/filters:strip_exif()/file/attachments/orphans/MohdDusukiMokhtar20261006_691083.png",
+      "image_credit": "Photo: Malaysiakini",
+      "image_alt": "Three held over leaked SPM exam papers to be charged in Ipoh Sessions Court",
+      "meta_description": "Three people held over the leak of SPM examination papers will be charged in the Ipoh Sessions Court, Malaysiakini reports. The Attorney General says the trio",
+      "created_at": "2026-12-06T16:25:13Z",
+      "fetched_at": "2026-12-06T17:39:23Z",
+      "published_date": "2026-12-06",
+      "picked_date": "2026-12-06",
+      "site_pick": true,
+      "pick_road": "repo pipeline: rules shortlist, picked by the Analyst (proof run, GZ-2026-12-06-0038)",
+      "pick_why": "Exam papers leaked before the sitting; a ground report no wire in our feeds carried.",
+      "image_note": "The source's own story photograph, carried on the record from Malaysiakini."
     }
   ],
-  "total": 7,
-  "last_fetched_at": "2026-12-06T15:57:19Z"
+  "total": 8,
+  "last_fetched_at": "2026-12-06T17:39:23Z"
 }

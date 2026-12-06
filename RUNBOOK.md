@@ -97,3 +97,7 @@ A platform posts only when both are true: its secrets are set, and `"enabled": t
 - Never handle keys or passwords. Secrets are set by Will or Kali.
 - Send each job through Gate Zero first (the owner's standing order), and cite its order id in PLAN.md.
 - Keep PLAN.md current after every step, with proof (file, line, or report) for anything marked done.
+
+## The investigator scouts
+
+The hourly feed timer is the baseline. The investigator scouts are AIs that hunt for sidelined and covered-up news, ten clones per scout, four runs a day. Any AI runs them by [scouts/README.md](scouts/README.md): the scouts are listed in `scouts/roster.json`, each has a profile in `scouts/profiles/`, and their search skills are in `scouts/SKILLS.md`. They push their finds to the `scout-finds` branch, and the hourly scout run brings them into the shortlist as Unconfirmed. Check a run by the `INVESTIGATORS:` line in `report.txt` on `pipeline-state`.

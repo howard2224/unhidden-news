@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Hourly scout run: read every feed in pipeline/sources.json and save the new finds.
 
+It also brings in the investigator scouts' finds from the scout-finds branch (pipeline/investigators.py).
+
 No AI here. A find is new when its address and its headline are not already in
 finds.jsonl on the pipeline-state branch or in the story record. Finds older than the rules'
 max age are not saved, and finds older than seven days are dropped from the file.
@@ -15,6 +17,7 @@ from datetime import datetime, timezone
 
 sys.path.insert(0, str(__import__("pathlib").Path(__file__).resolve().parent))
 import common as C  # noqa: E402
+import investigators  # noqa: E402
 
 NS = {"atom": "http://www.w3.org/2005/Atom", "media": "http://search.yahoo.com/mrss/",
       "content": "http://purl.org/rss/1.0/modules/content/", "dc": "http://purl.org/dc/elements/1.1/"}
@@ -77,7 +80,7 @@ def parse_feed(raw, feed):
     return out
 
 
-def run(fetcher=C.fetch, now=None):
+def run(fetcher=C.fetch, now=None, investigator_reader=None):
     now = now or C.now()
     rules = C.load_json(C.PIPE / "rules.json", {})
     feeds = [f for f in C.load_json(C.PIPE / "sources.json", {}).get("feeds", []) if f.get("enabled", True)]
@@ -111,10 +114,30 @@ def run(fetcher=C.fetch, now=None):
             known_keys.add(f["key"])
             known_titles.append(f["title"])
             added.append(f)
+    # The investigator scouts' finds (scouts/README.md), from the scout-finds branch, pass the
+    # same age, avoid-word and same-story checks as the feed finds.
+    inv, inv_report = investigators.load_from_branch(now, investigator_reader)
+    inv_added = 0
+    for f in inv:
+        if f["key"] in known_keys or f["found_at"] < C.iso(keep_after):
+            continue
+        if f["published"] and f["published"] < C.iso(now - max_age):
+            continue
+        low = (f["title"] + " " + f["text"]).lower()
+        if any(w in low for w in avoid) or any(C.similar(f["title"], t) for t in known_titles):
+            continue
+        known_keys.add(f["key"])
+        known_titles.append(f["title"])
+        added.append(f)
+        inv_added += 1
     C.save_finds(finds + added)
     report = {"ran_at": C.iso(now), "feeds": len(feeds), "feeds_read": read_ok, "new_finds": len(added),
-              "errors": errors}
-    print(f"SCOUT: read {read_ok} of {len(feeds)} feeds, saved {len(added)} new finds")
+              "errors": errors, "investigators": dict(inv_report, added=inv_added)}
+    print(f"SCOUT: read {read_ok} of {len(feeds)} feeds, saved {len(added) - inv_added} new finds")
+    print(f"INVESTIGATORS: {inv_report.get('note') or str(inv_report['files']) + ' scout files'}, "
+          f"{inv_report['good']} good finds, {len(inv_report['bad'])} bad lines, {inv_added} new")
+    for b in inv_report["bad"][:20]:
+        print(f"INVESTIGATOR bad line: {b}")
     for e in errors:
         print(f"SCOUT feed error: {e}")
     if feeds and read_ok == 0:

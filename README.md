@@ -2,6 +2,8 @@
 
 **Running the company? Start with [RUNBOOK.md](RUNBOOK.md); the plan and who owns what is [PLAN.md](PLAN.md).**
 
+**Running the investigator scouts? Start with [scouts/README.md](scouts/README.md).**
+
 The public Unhidden News site, served at https://news.followyourwill.com
 by GitHub Pages from this repository's main branch.
 

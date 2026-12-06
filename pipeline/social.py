@@ -265,7 +265,8 @@ def platform_state(name, rules, env):
         return "OFF", f"no adapter built for {name} yet"
     need = [k for k in ADAPTERS[name][1] if not env.get(k)]
     if not rules.get("enabled"):
-        return "OFF", "switched off in pipeline/social.json"
+        return "OFF", "switched off in pipeline/social.json" + (
+            "; also waiting for repo secrets: " + ", ".join(need) if need else "")
     if need:
         return "OFF", "waiting for repo secrets: " + ", ".join(need)
     return "ON", ""

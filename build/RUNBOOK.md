@@ -406,6 +406,41 @@ page. The fixture carries the case as Case U, including
 the 81 shape. The record, the pull, and the ledger stand
 untouched by the pass.
 
+The image fit (cure, 2026-12-05): Will's read found the
+images did not fit their slots, and the visual census of
+record settled why. Every figure stood in a fixed-shape
+slot (3:2 on a card, 16:9 at the lead and the article head)
+under object-fit: cover, so the slot cropped every image
+whose own shape differed. The shape most images arrive in,
+the 1200x630 share graphic, lost a fifth of its width to
+the 3:2 slot: the branded cards' headlines clipped at both
+edges (the Veterans, Lead Azide, Suburban, Robinhood, and
+Eritrea cards on the standing page), text-bearing source
+graphics clipped the same way, a panorama lost over half
+its width, and a portrait photograph showed only its
+middle band. The cure: the image stands whole inside its
+slot under object-fit: contain, one rule on every surface.
+The slot keeps its standing shape; its ground is the
+page's band for a photograph, so the matting reads as
+matting, and a branded card's slot (the cardfit class,
+standing on the card road's figures only) takes the
+card's own ink ground, so the card letterboxes whole on
+its own ground and the bars read as the card's field. The
+census asserts the shape whole in every run: the contain
+rule stands in the CSS and no cover rule stands, the
+cardfit ground stands exactly on the card road's figures
+across the rendered pages, and every generated card file
+stands at the composed card size. A remote image's own
+aspect is not the build's to measure, so the contain rule
+is the fit's guarantee for photographs, and a visual pass
+reads the fit by eye at both widths when the rule changes.
+The fit rule cures cropping only: a source that serves a
+non-image for an image address (story 174's source serving
+an HTML page at its webp address, found by the same census)
+stands outside this cure, on the Road A pass's ground. The
+record, the pull, and the ledger stand untouched by the
+pass.
+
 Story 119's image (note, 2026-12-03): story 119 stands on
 the house card by the standing rule; its record carries no
 image and never has; its source offers no story image, its

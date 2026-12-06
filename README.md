@@ -1,5 +1,7 @@
 # Unhidden News
 
+**Running the company? Start with [RUNBOOK.md](RUNBOOK.md); the plan and who owns what is [PLAN.md](PLAN.md).**
+
 The public Unhidden News site, served at https://news.followyourwill.com
 by GitHub Pages from this repository's main branch.
 

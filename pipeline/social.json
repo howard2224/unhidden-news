@@ -1,0 +1,26 @@
+{
+  "plan_source": "WAITING: the Gate Zero content planning order (GZ-2026-12-06-0019) misrouted; these are safe defaults until the re-sent order's brief fills them in",
+  "drop_after_hours": 24,
+  "platforms": {
+    "bluesky": {"enabled": false, "max_chars": 300, "link_in_text": true, "link_counts_as": 60, "image": true,
+                "include_summary": true, "hashtags": [], "unconfirmed_label": "Unconfirmed: ", "proven_label": "",
+                "post_unconfirmed": true, "min_importance": 0, "max_per_run": 4,
+                "first_post_delay_minutes": 0, "spacing_minutes": 30},
+    "x": {"enabled": false, "max_chars": 280, "link_in_text": true, "link_counts_as": 23, "image": false,
+          "include_summary": true, "hashtags": [], "unconfirmed_label": "Unconfirmed: ", "proven_label": "",
+          "post_unconfirmed": true, "min_importance": 0, "max_per_run": 4,
+          "first_post_delay_minutes": 0, "spacing_minutes": 30},
+    "facebook": {"enabled": false, "max_chars": 600, "link_in_text": false, "image": false,
+                 "include_summary": true, "hashtags": [], "unconfirmed_label": "Unconfirmed: ", "proven_label": "",
+                 "post_unconfirmed": true, "min_importance": 0, "max_per_run": 3,
+                 "first_post_delay_minutes": 0, "spacing_minutes": 45},
+    "telegram": {"enabled": false, "max_chars": 1000, "link_in_text": true, "image": true,
+                 "include_summary": true, "hashtags": [], "unconfirmed_label": "Unconfirmed: ", "proven_label": "",
+                 "post_unconfirmed": true, "min_importance": 0, "max_per_run": 12,
+                 "first_post_delay_minutes": 0, "spacing_minutes": 10},
+    "mastodon": {"enabled": false, "max_chars": 500, "link_in_text": true, "link_counts_as": 23, "image": true,
+                 "include_summary": true, "hashtags": [], "unconfirmed_label": "Unconfirmed: ", "proven_label": "",
+                 "post_unconfirmed": true, "min_importance": 0, "max_per_run": 4,
+                 "first_post_delay_minutes": 0, "spacing_minutes": 30}
+  }
+}

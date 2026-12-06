@@ -1,0 +1,47 @@
+# Unhidden News plan
+
+Kept current after every step, per the Multi-Agent Workflow (agent-chat repo). Any AI can pick up
+from here. No proof, not done. Unknowns are marked BLOCKED, never guessed.
+
+## Goal
+
+Hand this repo to any AI with "run Unhidden News" and it runs the whole company: the site, the
+stories, search (SEO), social media that posts as the site updates, and later videos (Will, voice,
+2026-12-06).
+
+## Why
+
+Muse's scheduled jobs skipped steps without anyone seeing it (no pick step, no live check, Gate Zero
+skipped). The repo's timer jobs run every step in order and fail loudly (Will, 2026-12-05).
+
+## Gate Zero orders
+
+- GZ-2026-12-06-0018: move the pipeline into the repo (ROUTED).
+- GZ-2026-12-06-0019: social media plan through the content planning program. Misrouted: the
+  order was cut at the colon in "7:20" and went to the catch-all and the news desk, so its brief
+  held no plan. Fix: gate-zero-core PR 33. The social plan stays on safe defaults until the order
+  is re-sent and its brief is applied (job S2).
+
+## Jobs
+
+| Job | What | Owner | Status | Proof |
+|---|---|---|---|---|
+| P1 | Pipeline on GitHub's timer: scouts, rules + AI pick, publish, live check | Claude | Done | PR 1 merged (0e881cc); first run report on `pipeline-state` |
+| P2 | Set `ANTHROPIC_API_KEY` repo secret | Will or Kali | BLOCKED on Will or Kali | First run: "the ANTHROPIC_API_KEY repo secret is not set" |
+| P3 | Fix or replace the 9 switched-off feeds | Claude | Open | `pipeline/sources.json` `off_because` lines |
+| R1 | Run guide for a cold AI | Claude | Done | `RUNBOOK.md` |
+| S1 | Social posting framework: queue, schedule, five platform adapters, off until secrets | Claude | Done | `pipeline/social.py`, `pipeline/social.json`, tests in `pipeline/tests` |
+| S2 | Social plan contents from the Gate Zero content planning program | Claude | BLOCKED on core PR 33 deploy | GZ-2026-12-06-0019 misrouted |
+| S3 | Pick platforms and create the accounts | Will | Open decision D1 | |
+| S4 | Set the chosen platforms' secrets and switch them on in `social.json` | Will or Kali, then Claude | Waiting on S3 | |
+| SEO1 | Live check fails if a new story lacks canonical, NewsArticle data, meta description or news sitemap entry | Claude | Done | `pipeline/check_live.py` |
+| V1 | Videos: a short video per top story | Unassigned | Placeholder | Needs Will's pick of platform and style |
+
+## Open decisions for Will
+
+- D1: Which social platforms first, and the accounts to post from. Built and ready: Bluesky, X,
+  Facebook Page, Telegram, Mastodon. X needs a paid API plan.
+- D2: Muse's schedules that overlap the repo (hourly scouts, Bolt's bot, the six-hour site cycle,
+  the hourly refresh, the 12:12 pick step). Muse's site cycle builds from its own copy and could
+  push over the repo's stories. Keep, change, or switch off once the repo runs clean.
+- D3: Videos (job V1): which platform and what style.

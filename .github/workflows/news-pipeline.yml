@@ -10,12 +10,13 @@ on:
   schedule:
     - cron: "5 * * * *"           # scouts, every hour at :05
     - cron: "20 1,7,13,19 * * *"  # pick and publish: 7:20 PM, 1:20 AM, 7:20 AM, 1:20 PM Central
+    - cron: "35 * * * *"          # social posting: queue new stories, post what is due
   workflow_dispatch:
     inputs:
       mode:
-        description: "scout or publish"
+        description: "scout, publish or social"
         type: choice
-        options: [publish, scout]
+        options: [publish, scout, social]
         default: publish
   push:
     branches: [main]
@@ -46,7 +47,21 @@ jobs:
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           GH_TOKEN: ${{ github.token }}
-          MODE: ${{ (github.event_name == 'schedule' && github.event.schedule == '5 * * * *') && 'scout' || (github.event_name == 'workflow_dispatch' && inputs.mode || 'publish') }}
+          # Social accounts: each platform posts only once its secrets are set and it is switched on
+          # in pipeline/social.json. Will or Kali sets these; nobody else handles them.
+          BLUESKY_HANDLE: ${{ secrets.BLUESKY_HANDLE }}
+          BLUESKY_APP_PASSWORD: ${{ secrets.BLUESKY_APP_PASSWORD }}
+          MASTODON_URL: ${{ secrets.MASTODON_URL }}
+          MASTODON_TOKEN: ${{ secrets.MASTODON_TOKEN }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          FACEBOOK_PAGE_ID: ${{ secrets.FACEBOOK_PAGE_ID }}
+          FACEBOOK_PAGE_TOKEN: ${{ secrets.FACEBOOK_PAGE_TOKEN }}
+          X_API_KEY: ${{ secrets.X_API_KEY }}
+          X_API_SECRET: ${{ secrets.X_API_SECRET }}
+          X_ACCESS_TOKEN: ${{ secrets.X_ACCESS_TOKEN }}
+          X_ACCESS_SECRET: ${{ secrets.X_ACCESS_SECRET }}
+          MODE: ${{ (github.event_name == 'schedule' && github.event.schedule == '5 * * * *') && 'scout' || (github.event_name == 'schedule' && github.event.schedule == '35 * * * *') && 'social' || (github.event_name == 'workflow_dispatch' && inputs.mode || 'publish') }}
           NEWS_REPO_DIR: ${{ github.workspace }}
         # Run a copy, since the publish resets the checkout to the newest main mid-run.
         run: cp pipeline/run.sh "$RUNNER_TEMP/run.sh" && bash "$RUNNER_TEMP/run.sh" "$MODE"

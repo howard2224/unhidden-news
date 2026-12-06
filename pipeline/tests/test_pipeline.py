@@ -70,13 +70,25 @@ class TestPick(Sandbox):
         C.save_finds([f])
         return f
 
+    TAKE = ("The receipts line up plain: the regulator's own release names the hidden fees. "
+            "The lender benefited while borrowers paid. Who pays when the fees stay hidden?")
+    LONG_SUMMARY = (
+        "A regulator fined a lender after finding the lender hid fees from borrowers in its loan papers. "
+        "The agency said the fees were charged on many loans over several years and were never plainly told to the people who paid them. "
+        "The lender agreed to pay the fine and to change how it shows its charges, the release said.")
+
     def _batch(self, key, batch_id="2026-12-06T00:50Z", **extra):
         pick_ = {"key": key, "headline": "Lender fined — hidden fees", "summary": "A regulator fined a lender.",
+                 "take": self.TAKE,
                  "beat": "Money & Power", "importance": 8, "why": "primary", "image_fits": True,
                  "image_note": "photo of the lender"}
         pick_.update(extra)
         C.save_json(C.PICKS_FILE, {"batch_id": batch_id, "picked_at": "2026-12-06T00:50:00Z",
                                    "picked_by": "test AI", "shortlist_id": "x", "picks": [pick_], "passed_over": ""})
+
+    def _entered(self):
+        doc = C.load_json(C.PICKS, {"articles": []})
+        return doc.get("articles", [])
 
     def test_shortlist_uses_rules_only_and_writes_both_files(self):
         f = self._find()
@@ -92,7 +104,7 @@ class TestPick(Sandbox):
 
     def test_apply_enters_complete_record_marked_picked(self):
         f = self._find()
-        self._batch(f["key"])
+        self._batch(f["key"], summary=self.LONG_SUMMARY)
         code, report = pick.apply_picks(now=NOW, require=True)
         self.assertEqual(code, 0)
         self.assertEqual(report["picked_ids"], [C.FIRST_REPO_ID])
@@ -103,7 +115,19 @@ class TestPick(Sandbox):
         self.assertIn("test AI", art["pick_road"])
         for field in ("summary", "covered_by", "missed_groups", "source_url", "verification_note"):
             self.assertTrue(art[field], field)
+        # The commentary cure: the pick's take lands as the record's commentary,
+        # written by the Analyst with the pool's SEO skill applied.
+        self.assertEqual(art["commentary"], self.TAKE)
+        self.assertNotIn("—", art["commentary"])
+        self.assertEqual(art["written_by"], "the Analyst")
+        self.assertEqual(art["skills_applied"], ["skills/seo.md"])
+        served = len(pick._esc(art["meta_description"]))
+        self.assertTrue(150 <= served <= 160, f"meta_description served length {served}")
+        self.assertTrue(self.LONG_SUMMARY.startswith(art["meta_description"].rstrip(".")))
+        # The image gate's positive case: the three image fields stand.
         self.assertEqual(art["image_url"], "https://example.org/a.jpg")
+        self.assertTrue(art["image_credit"])
+        self.assertTrue(art["image_alt"])
         self.assertEqual(C.load_finds()[0]["status"], "picked")
         self.assertEqual(pending.pending(NOW), [C.FIRST_REPO_ID])
         # the same batch is never entered twice; a run inside 7 hours passes quietly
@@ -128,6 +152,51 @@ class TestPick(Sandbox):
         code, report = pick.apply_picks(now=NOW)
         self.assertEqual(code, 1)
         self.assertTrue(any("five beats" in p for p in report["problems"]))
+
+    def test_batch_without_a_take_is_refused_by_the_commentary_gate(self):
+        f = self._find()
+        for batch_id, mutate in (
+                ("no-take", lambda p: p.pop("take")),
+                ("empty-take", lambda p: p.update(take="  "))):
+            self._batch(f["key"], batch_id=batch_id)
+            doc = C.load_json(C.PICKS_FILE, {})
+            mutate(doc["picks"][0])
+            C.save_json(C.PICKS_FILE, doc)
+            code, report = pick.apply_picks(now=NOW)
+            self.assertEqual(code, 1, batch_id)
+            self.assertTrue(any("commentary gate" in p and "Bolt's Take does not land" in p
+                                for p in report["problems"]), (batch_id, report["problems"]))
+            self.assertEqual(self._entered(), [], batch_id)
+            self.assertEqual(C.load_finds()[0]["status"], "new", batch_id)
+
+    def test_batch_without_a_standing_photograph_is_refused_by_the_image_gate(self):
+        f = self._find()
+        self._batch(f["key"], batch_id="no-photo-fit", image_fits=False)
+        code, report = pick.apply_picks(now=NOW)
+        self.assertEqual(code, 1)
+        self.assertTrue(any("image gate" in p and "cannot picture" in p
+                            for p in report["problems"]), report["problems"])
+        self.assertEqual(self._entered(), [])
+        # A find carrying no image_url fails the same gate even with image_fits true.
+        f2 = dict(f, key="k2", url="https://example.org/b", image_url=None)
+        C.save_finds([f, f2])
+        self._batch("k2", batch_id="no-photo-url")
+        code, report = pick.apply_picks(now=NOW)
+        self.assertEqual(code, 1)
+        self.assertTrue(any("image gate" in p for p in report["problems"]), report["problems"])
+        self.assertEqual(self._entered(), [])
+
+    def test_record_raises_on_empty_take_and_unpictured_pick(self):
+        f = self._find()
+        base = {"key": f["key"], "headline": "Lender fined", "summary": "A regulator fined a lender.",
+                "take": self.TAKE, "beat": "Money & Power", "importance": 8,
+                "image_fits": True, "image_note": "photo"}
+        with self.assertRaises(ValueError) as ctx:
+            pick.record(f, dict(base, take=""), C.FIRST_REPO_ID, NOW, {})
+        self.assertIn("commentary gate", str(ctx.exception))
+        with self.assertRaises(ValueError) as ctx:
+            pick.record(f, dict(base, image_fits=False), C.FIRST_REPO_ID, NOW, {})
+        self.assertIn("image gate", str(ctx.exception))
 
     def test_apply_takes_only_this_runs_share(self):
         f = self._find()
@@ -183,11 +252,14 @@ class TestHiddenFirst(Sandbox):
     def test_bolts_take_becomes_the_signed_commentary(self):
         f = dict(self._f("Ministry withholds relief list", "Local Paper"), coverage=["Local Paper"], source_type="outlet")
         pick_ = {"headline": "h", "summary": "s", "beat": "Money & Power",
-                 "bolts_take": "Nothing says transparency \u2014 like a lawsuit."}
+                 "take": "Nothing says transparency \u2014 like a lawsuit.", "image_fits": True}
+        f["image_url"] = "https://x.org/photo.jpg"
         rec = pick.record(f, pick_, 1, NOW, {})
         self.assertEqual(rec["commentary"], "Nothing says transparency, like a lawsuit.")
-        self.assertIsNone(pick.record(f, {"headline": "h", "summary": "s", "beat": "Money & Power"},
-                                      2, NOW, {})["commentary"])
+        # The commentary gate (GZ-2026-12-06-0038): a pick with no Take at all raises.
+        with self.assertRaises(ValueError):
+            pick.record(f, {"headline": "h", "summary": "s", "beat": "Money & Power",
+                            "image_fits": True}, 2, NOW, {})
 
     def test_shortlist_shows_why_and_keeps_unconfirmed(self):
         f = self._f("Firm quietly drops safety recall", "Local Paper", found_by="investigator", scout="partial-truth",

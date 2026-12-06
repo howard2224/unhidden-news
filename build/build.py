@@ -415,19 +415,65 @@ def admission_order(arts):
     return iowa + rest
 
 
-def record_complete_for_article(art):
-    """The article admission condition (the News desk's steer): an
-    article is built only where the story's record is complete for
-    the article standard, the full-length facts (the summary), the
-    coverage picture (who covered it and who missed it), and the
-    receipts (the source link and the check note) all standing in
-    the record. Where any of them lacks, the article holds for the
-    record and the story page stands regardless."""
-    return all(
+def publish_gate_missing(art):
+    """THE PUBLISH GATE (Will's order, 2026-12-06, GZ-2026-12-06-0038):
+    no article goes live until four things stand on the record, and
+    this returns the named legs the record misses (an empty list
+    means the gate passes whole):
+
+      image:      a real credited photograph, the record's image_url,
+                  image_credit, and image_alt all standing, or a Road A
+                  overlay entry standing for the story in
+                  build/source-images.json. The site's branded card
+                  never satisfies this leg.
+      sources:    source_url standing, the address the article's
+                  sources list builds from, original source first.
+      date:       a date the face of the post can show, resolvable
+                  from the record alone: a published_date placeable
+                  in time, or created_at standing (the reader_date
+                  cascade's roads, minus the ledger leg, which is the
+                  build's own output, not the record's).
+      commentary: Bolt's Take standing non-empty. This leg binds
+                  every record at article admission, Space records
+                  included (it supersedes the pipeline-only scoping
+                  first briefed for this order).
+
+    Beside the four legs, the standing article-standard fields (the
+    summary, the coverage picture, and the check note) are named in
+    the return by their field names where they lack, as before.
+    The gate binds new admissions and catalogue completions, exactly
+    as the completeness rule did: standing articles are not re-gated,
+    because the ledger's standing computation does not re-check
+    completeness."""
+    missing = []
+    for field in ("summary", "covered_by", "missed_groups",
+                  "verification_note"):
+        if not str(art.get(field) or "").strip():
+            missing.append(field)
+    record_image_stands = all(
         str(art.get(field) or "").strip()
-        for field in ("summary", "covered_by", "missed_groups",
-                      "source_url", "verification_note")
-    )
+        for field in ("image_url", "image_credit", "image_alt"))
+    if not record_image_stands and overlay_entry(art) is None:
+        missing.append("image")
+    if not str(art.get("source_url") or "").strip():
+        missing.append("sources")
+    if parse_dt(pub_value(art)) is None \
+            and parse_dt(art.get("created_at")) is None:
+        missing.append("date")
+    if not str(art.get("commentary") or "").strip():
+        missing.append("commentary")
+    return missing
+
+
+def record_complete_for_article(art):
+    """The article admission condition, in the publish gate's whole
+    form (see publish_gate_missing): an article is built only where
+    the story's record is complete for the article standard and all
+    four publish-gate legs stand (the image, the sources, the date,
+    and the commentary). Where anything lacks, the article holds for
+    the record, named held for the record in the cycle report, and
+    the story page stands regardless."""
+    return not publish_gate_missing(art)
 
 
 def seed_ledger_entries(picked, ledger):
@@ -581,6 +627,10 @@ def run_admissions(picked, ledger, build_now):
         if entries[str(a["id"])].get("article_published")
         and entries[str(a["id"])]["article_published"] <= today
     }
+    held_missing = {
+        str(a["id"]): publish_gate_missing(a)
+        for a in picked if a["id"] in held_for_record
+    }
     info = {
         "day": today,
         "stretch": stretch,
@@ -591,6 +641,7 @@ def run_admissions(picked, ledger, build_now):
         "held_story_ids": held_ids,
         "articles_landed_ids": articles_landed,
         "articles_held_for_record": held_for_record,
+        "articles_held_missing": held_missing,
         "articles_held_for_cadence": held_for_cadence,
         "day_story_admissions": admitted_today(),
         "day_article_landings": sum(
@@ -710,6 +761,10 @@ def run_catch_up(picked, ledger, build_now, named_ids, all_ids=None):
         "held_story_ids": [],
         "articles_landed_ids": articles_landed,
         "articles_held_for_record": held_for_record,
+        "articles_held_missing": {
+            str(a["id"]): publish_gate_missing(a)
+            for a in picked if a["id"] in held_for_record
+        },
         "articles_held_for_cadence": [],
         "day_story_admissions": sum(
             1 for e in entries.values()
@@ -769,6 +824,7 @@ def standing_from_ledger(picked, ledger, build_now):
             a["id"] for a in picked if a["id"] not in standing_ids],
         "articles_landed_ids": [],
         "articles_held_for_record": [],
+        "articles_held_missing": {},
         "articles_held_for_cadence": [],
         "day_story_admissions": sum(
             1 for e in entries.values()

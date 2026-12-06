@@ -45,6 +45,8 @@ count against it (read from `publish-ledger.json`).
   Unconfirmed stories are labeled. It comes from the Gate Zero content planning program.
 - `build/RUNBOOK.md`: the site build in depth (marks, ledger, slugs, census). Read it before
   touching `build/build.py`.
+- `skills/`: the shared skill pool for the Unhidden News desk (see `skills/README.md`), holding the
+  desk's standing methods in skill form, including the SEO skill the Analyst carries when writing.
 
 ## Secrets (names only; Will or Kali sets them in the repo's Settings, Secrets, Actions)
 

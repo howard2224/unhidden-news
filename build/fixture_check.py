@@ -124,6 +124,18 @@ Cases:
      are admitted never and named in the run's catch_up
      block; and a catch-up admission stands in its admission
      day's day set on the ledger basis.
+  W. the publish gate (Will's order, 2026-12-06,
+     GZ-2026-12-06-0038): no article goes live until four legs
+     stand on the record -- the image (a real credited
+     photograph with credit and alt standing, or a Road A
+     overlay entry; the branded card never satisfies it), the
+     sources (source_url standing), the date (a date resolvable
+     from the record), and the commentary (Bolt's Take standing).
+     One record per missing leg is refused with that leg named
+     by publish_gate_missing, and one complete record passes
+     the gate whole. The standing synthetic records that stand
+     as article candidates (Cases J and V) carry the four legs
+     where their cases mean them to pass.
 """
 import json
 import re
@@ -350,9 +362,13 @@ def main():
     # record while its story page stands regardless.
     j_ledger = {"road_start": "2026-12-02T15:00:00+00:00", "stories": {}}
     j_full = record(id=9020, slug="9020-fixture-full", site_pick=True,
-                    picked_date="2026-12-03")
+                    picked_date="2026-12-03",
+                    image_url=img, image_credit="Wire Photographer",
+                    image_alt="A fixture photograph for the full record")
     j_thin = record(id=9021, slug="9021-fixture-thin", site_pick=True,
-                    picked_date="2026-12-03", verification_note="")
+                    picked_date="2026-12-03", verification_note="",
+                    image_url=img, image_credit="Wire Photographer",
+                    image_alt="A fixture photograph for the thin record")
     j_standing, j_aids, j_info = B.run_admissions(
         [j_full, j_thin], j_ledger, NOW)
     check("J complete record's article lands with its story",
@@ -361,6 +377,9 @@ def main():
           9021 in j_info["articles_held_for_record"], failures)
     check("J held-for-record story page stands regardless",
           9021 in {a["id"] for a in j_standing}, failures)
+    check("J report names what the held record misses",
+          j_info["articles_held_missing"] == {"9021": ["verification_note"]},
+          failures)
 
     # K: the singular-count case. One blind story in the beat: the
     # hub's masthead and count line read the singular whole.
@@ -1009,15 +1028,21 @@ def main():
     v_today = NOW.astimezone(B.CT).strftime("%Y-%m-%d")
     v_bench = [record(id=9201 + i, slug=f"{9201 + i}-fixture-v-bench",
                       site_pick=True, headline=f"V bench fixture {i}",
-                      importance=10 - i, picked_date="2026-12-04")
+                      importance=10 - i, picked_date="2026-12-04",
+                      image_url=img, image_credit="Wire Photographer",
+                      image_alt="A fixture photograph for the bench record")
                for i in range(7)]
     v_incomplete = record(id=9209, slug="9209-fixture-v-incomplete",
                           site_pick=True, headline="V incomplete fixture",
                           importance=3, picked_date="2026-12-04",
-                          summary="")
+                          summary="",
+                          image_url=img, image_credit="Wire Photographer",
+                          image_alt="A fixture photograph for the incomplete record")
     v_standing = record(id=9208, slug="9208-fixture-v-standing",
                         site_pick=True, headline="V standing fixture",
-                        importance=2, picked_date="2026-12-01")
+                        importance=2, picked_date="2026-12-01",
+                        image_url=img, image_credit="Wire Photographer",
+                        image_alt="A fixture photograph for the standing record")
     v_unpicked = record(id=9210, slug="9210-fixture-v-unpicked",
                         site_pick=False, headline="V unpicked fixture",
                         importance=1)
@@ -1078,6 +1103,38 @@ def main():
           len(v_cycle_info["admitted_story_ids"]) <= B.CYCLE_GOVERNOR
           and len(v_cycle_info["admitted_story_ids"]) < len(v_admitted),
           failures)
+
+    # Case W: the publish gate (Will's order, 2026-12-06,
+    # GZ-2026-12-06-0038), as the header names it. Each record
+    # below misses exactly one leg; the gate refuses each with
+    # that leg named, and the complete record passes whole.
+    w_kwargs = dict(site_pick=True, picked_date="2026-12-04",
+                    image_url=img, image_credit="Wire Photographer",
+                    image_alt="A fixture photograph for the gate record")
+    w_no_image = record(id=9301, slug="9301-fixture-w-no-image",
+                        site_pick=True, picked_date="2026-12-04")
+    check("W record missing only the image is refused with the image leg named",
+          B.publish_gate_missing(w_no_image) == ["image"]
+          and not B.record_complete_for_article(w_no_image), failures)
+    w_no_sources = record(id=9302, slug="9302-fixture-w-no-sources",
+                          source_url="", **w_kwargs)
+    check("W record missing only the sources is refused with the sources leg named",
+          B.publish_gate_missing(w_no_sources) == ["sources"]
+          and not B.record_complete_for_article(w_no_sources), failures)
+    w_no_date = record(id=9303, slug="9303-fixture-w-no-date",
+                       published_date="", created_at="", **w_kwargs)
+    check("W record missing only the date is refused with the date leg named",
+          B.publish_gate_missing(w_no_date) == ["date"]
+          and not B.record_complete_for_article(w_no_date), failures)
+    w_no_commentary = record(id=9304, slug="9304-fixture-w-no-commentary",
+                             commentary="", **w_kwargs)
+    check("W record missing only the commentary is refused with the commentary leg named",
+          B.publish_gate_missing(w_no_commentary) == ["commentary"]
+          and not B.record_complete_for_article(w_no_commentary), failures)
+    w_complete = record(id=9305, slug="9305-fixture-w-complete", **w_kwargs)
+    check("W complete record passes the publish gate whole",
+          B.publish_gate_missing(w_complete) == []
+          and B.record_complete_for_article(w_complete), failures)
 
     print(json.dumps({"fixture_failures": failures}))
     return 1 if failures else 0

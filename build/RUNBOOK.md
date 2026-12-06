@@ -77,7 +77,35 @@ where it does not; the catalogue stands behind the front page,
 and the front page's sections below the day's stories keep their
 standing forms over the catalogue.
 
-The script writes the whole site at the folder root:
+The publish gate (2026-12-06, order GZ-2026-12-06-0038): no
+article goes live until four things stand on the record.
+(1) The image: a real credited photograph, with its credit and
+its alt text standing on the record, or a Road A overlay entry
+standing for the story in build/source-images.json; the site's
+branded card never satisfies this leg. (2) The sources:
+source_url standing, the address the article's sources list
+builds from, the original source first. (3) The date: a date
+the face of the post can show, resolvable from the record
+itself, a placeable published_date or a standing created_at.
+(4) The commentary: Bolt's Take standing non-empty on the
+record. The builder refuses a live publish missing any one of
+the four: the article holds, named held for the record in the
+cycle report, and the report names what is missing per held
+record (the publish gate's missing legs, in the report's
+articles_held_missing map); the story page stands regardless.
+The gate binds new admissions and catalogue completions;
+standing articles are not re-gated. Two writer-level gates in
+the pipeline stand in front of it: in pipeline/pick.py, the
+Analyst's writing step (record()) writes Bolt's Take from the
+pick's take field into every pipeline record's commentary, and
+the pipeline's publish road refuses a record whose commentary
+stands empty (the commentary gate); and the same writing step
+requires the record's image fields standing, and the publish
+road refuses a record whose image fields do not stand (the
+image gate). A pipeline record carries its sources and its
+date by construction, and its Take and its picture by those
+writer gates, so a pipeline record reaches the builder with
+the four legs standing. The script writes the whole site at the folder root:
 `index.html`, one page per story under `stories/`, one page per
 article under `articles/`, a hub per beat
 under `beats/` with the Good News front at `good-news/`, `feed.xml`,

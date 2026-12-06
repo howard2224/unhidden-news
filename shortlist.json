@@ -1,9 +1,9 @@
 {
-  "shortlist_id": "2026-12-06T15:54Z",
-  "made_at": "2026-12-06T15:54:27Z",
+  "shortlist_id": "2026-12-06T15:57Z",
+  "made_at": "2026-12-06T15:57:15Z",
   "pick_count": 12,
   "how_to_pick": "Read PICKS.md on the main branch. Pick up to pick_count stories, best first, write picks.json on the news-picks branch, add a line to PICKS-LOG.md there, push.",
-  "candidate_count": 105,
+  "candidate_count": 101,
   "candidates": [
     {
       "key": "8c965976771f04d0",
@@ -81,19 +81,19 @@
       "rule_score": 9
     },
     {
-      "key": "a00b5e9e9fa07c67",
-      "title": "Journal’s investigation into paper finds modern text in images “produced” in mid-20th century",
-      "text": "The sharp lens of a font detective has exposed typographic anachronisms in an article claiming to recount a work program from post-World War II Italy – leading to its retraction. The 2019 paper by University of California, Los Angeles professor Michela Giorcelli and published by American Economic Review, examined a management training program in the … Continue reading Journal’s investigation into paper finds modern text in images “produced” in mid-20th century",
+      "key": "80cdd91d50547b66",
+      "title": "Weekend reads: Retraction Watch’s parent nonprofit wins Einstein Award; 20,000 journals boast dubious ‘impact factors’; ‘The edge of AI chaos’",
+      "text": "If your week flew by — we know ours did — catch up here with what you might have missed. The Center for Scientific Integrity, the parent nonprofit of Retraction Watch, is honored to be this year’s institutional winner of the Einstein Foundation Award for Promoting Quality in Research. The week at Retraction Watch featured: … Continue reading Weekend reads: Retraction Watch’s parent nonprofit wins Einstein Award; 20,000 journals boast dubious ‘impact factors’; ‘The edge of AI chaos’",
       "source": "Retraction Watch",
       "source_kind": "independent",
       "beat": "Science & Tech",
-      "published": "2026-12-04T18:31:22Z",
-      "url": "https://retractionwatch.com/2026/12/04/journals-investigation-into-paper-finds-modern-text-in-images-produced-in-mid-20th-century/",
-      "image_url": "https://retractionwatch.com/wp-content/uploads/2026/12/Screenshot-2026-12-04-at-1.12.11-PM-1.png",
+      "published": "2026-12-05T11:00:00Z",
+      "url": "https://retractionwatch.com/2026/12/05/weekend-reads-retraction-watchs-parent-nonprofit-wins-einstein-award-20000-journals-boast-dubious-impact-factors-the-edge-of-ai-chaos/",
+      "image_url": "https://retractionwatch.com/wp-content/uploads/2024/01/rw.jpeg",
       "carried_by": [
         "Retraction Watch"
       ],
-      "rule_score": 5
+      "rule_score": 4
     },
     {
       "key": "f6a50047e5fcb5e0",
@@ -141,17 +141,17 @@
       "rule_score": 9
     },
     {
-      "key": "80cdd91d50547b66",
-      "title": "Weekend reads: Retraction Watch’s parent nonprofit wins Einstein Award; 20,000 journals boast dubious ‘impact factors’; ‘The edge of AI chaos’",
-      "text": "If your week flew by — we know ours did — catch up here with what you might have missed. The Center for Scientific Integrity, the parent nonprofit of Retraction Watch, is honored to be this year’s institutional winner of the Einstein Foundation Award for Promoting Quality in Research. The week at Retraction Watch featured: … Continue reading Weekend reads: Retraction Watch’s parent nonprofit wins Einstein Award; 20,000 journals boast dubious ‘impact factors’; ‘The edge of AI chaos’",
-      "source": "Retraction Watch",
-      "source_kind": "independent",
+      "key": "14cae30ec3317c31",
+      "title": "Behind the Blog: You Can Hear Everything",
+      "text": "This week, we discuss bad summaries and worse ads.",
+      "source": "404 Media",
+      "source_kind": "investigative",
       "beat": "Science & Tech",
-      "published": "2026-12-05T11:00:00Z",
-      "url": "https://retractionwatch.com/2026/12/05/weekend-reads-retraction-watchs-parent-nonprofit-wins-einstein-award-20000-journals-boast-dubious-impact-factors-the-edge-of-ai-chaos/",
-      "image_url": "https://retractionwatch.com/wp-content/uploads/2024/01/rw.jpeg",
+      "published": "2026-12-04T16:29:13Z",
+      "url": "https://www.404media.co/behind-the-blog-you-can-hear-everything/",
+      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/apple-watch-nl-1.png",
       "carried_by": [
-        "Retraction Watch"
+        "404 Media"
       ],
       "rule_score": 4
     },
@@ -201,60 +201,15 @@
       "rule_score": 8
     },
     {
-      "key": "14cae30ec3317c31",
-      "title": "Behind the Blog: You Can Hear Everything",
-      "text": "This week, we discuss bad summaries and worse ads.",
-      "source": "404 Media",
-      "source_kind": "investigative",
-      "beat": "Science & Tech",
-      "published": "2026-12-04T16:29:13Z",
-      "url": "https://www.404media.co/behind-the-blog-you-can-hear-everything/",
-      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/apple-watch-nl-1.png",
-      "carried_by": [
-        "404 Media"
-      ],
-      "rule_score": 4
-    },
-    {
-      "key": "c01e4493a22c9f0d",
-      "title": "Ukrainian Judge Seeks to Resign After Asset Questions",
-      "text": "The Kyiv judge applied to step down while awaiting a permanent appointment, after Schemes questioned her about her husband’s U.S. and Dubai properties, not listed in her declaration.",
-      "source": "OCCRP",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-04T18:45:00Z",
-      "url": "https://www.occrp.org/en/news/ukrainian-judge-seeks-to-resign-after-asset-questions",
-      "image_url": "https://www.occrp.org/processed/containers/assets/news/larysa-radutska.jpg/98134c4170f5ea2bb1c0500c488cd467/larysa-radutska.jpg",
-      "carried_by": [
-        "OCCRP"
-      ],
-      "rule_score": 5
-    },
-    {
-      "key": "80a666e184077be9",
-      "title": "214 UNICAL law students want VC, registrar jailed for alleged contempt",
-      "text": "The dispute arose after the university directed the 214 students to leave its Faculty of Law and return to the departments where they were originally admitted, prompting the students to challenge that decision in court in August. The post 214 UNICAL law students want VC, registrar jailed for alleged contempt appeared first on Premium Times Nigeria .",
-      "source": "Premium Times",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-06T11:40:03Z",
-      "url": "https://www.premiumtimesng.com/news/top-news/930435-214-unical-law-students-want-vc-registrar-jailed-for-alleged-contempt.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2022/12/unical-gate.jpg",
-      "carried_by": [
-        "Premium Times"
-      ],
-      "rule_score": 8
-    },
-    {
-      "key": "fe22f5ee66eefa02",
-      "title": "Congress Could Put Encrypted Messaging at Risk in Next Week’s Defense Vote",
-      "text": "Congress is likely to vote next week on “must-pass” legislation that could include the STOP CSAM Act , a bill that threatens the privacy and security of anyone who uses encrypted messaging. In July, Senator Josh Hawley (R-MO) announced he had this legislation added to the Senate version of the National Defense Authorization Act (NDAA). Lawmakers should not pass this misguided bill as currently written at all, much less include it in a defense bill like the final NDAA, a process that would sharply limit debate and changes. Under federal law, it is already a serious crime to knowingly possess or distribute child sexual abuse material, or CSAM. These crimes carry stiff prison sentences. It is also illegal for online platforms to know about CSAM and not do anything about it. Online services that learn of apparent CSAM on their platforms have a legal duty to report it to the National Center...",
+      "key": "149774eb547b279f",
+      "title": "How EFF and Certbot Are Working to Protect Websites",
+      "text": "Earlier this week, news broke about encryption algorithms that will require an urgent push from industry to remedy. Right now, there’s a lot of work to do to protect people’s privacy, but we’re hard at work getting software like Certbot ready to protect nearly 50 million domains. If you’re a current Certbot user and just need to know what to do, jump down to directions at the bottom of this post. What Is Certbot? EFF has a long history of helping to spread the use of encryption. Certbot is part of EFF’s successful moonshot to encrypt the entire web and ensure we can connect and communicate privately and securely on the world’s websites. The modern web is an encrypted web because EFF builds and maintains its backbone. Secure communications over the web rely on HTTPS, which lets browsers verify the identity of web servers. For example, it lets you know that you really are on your bank’s...",
       "source": "EFF",
       "source_kind": "independent",
       "beat": "Science & Tech",
-      "published": "2026-12-05T00:04:57Z",
-      "url": "https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote",
-      "image_url": "https://www.eff.org/files/banner_library/icon-2019-privacy.png",
+      "published": "2026-12-04T23:38:28Z",
+      "url": "https://www.eff.org/deeplinks/2026/12/how-eff-and-certbot-are-working-protect-websites",
+      "image_url": "https://www.eff.org/files/banner_library/certbot-logo-type-1.png",
       "carried_by": [
         "EFF"
       ],
@@ -276,34 +231,19 @@
       "rule_score": 4
     },
     {
-      "key": "f03f2219a02de078",
-      "title": "[OPINION] Why protect the ICC? Because humanity must win",
-      "text": "There is no evidence that the Trump administration will not act on its threats to dismantle the International Criminal Court. Amnesty International calls on State Parties to stop offering appeasement to this predatory conduct.",
-      "source": "Rappler",
+      "key": "80a666e184077be9",
+      "title": "214 UNICAL law students want VC, registrar jailed for alleged contempt",
+      "text": "The dispute arose after the university directed the 214 students to leave its Faculty of Law and return to the departments where they were originally admitted, prompting the students to challenge that decision in court in August. The post 214 UNICAL law students want VC, registrar jailed for alleged contempt appeared first on Premium Times Nigeria .",
+      "source": "Premium Times",
       "source_kind": "ground",
       "beat": "World & Underreported",
-      "published": "2026-12-06T09:00:00Z",
-      "url": "https://www.rappler.com/voices/thought-leaders/protect-international-criminal-court-humanity-must-win/",
-      "image_url": "https://www.rappler.com/tachyon/2026/12/WHY-PROTECT-ICC-DEC-5-2026.jpg",
+      "published": "2026-12-06T11:40:03Z",
+      "url": "https://www.premiumtimesng.com/news/top-news/930435-214-unical-law-students-want-vc-registrar-jailed-for-alleged-contempt.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2022/12/unical-gate.jpg",
       "carried_by": [
-        "Rappler"
+        "Premium Times"
       ],
       "rule_score": 8
-    },
-    {
-      "key": "149774eb547b279f",
-      "title": "How EFF and Certbot Are Working to Protect Websites",
-      "text": "Earlier this week, news broke about encryption algorithms that will require an urgent push from industry to remedy. Right now, there’s a lot of work to do to protect people’s privacy, but we’re hard at work getting software like Certbot ready to protect nearly 50 million domains. If you’re a current Certbot user and just need to know what to do, jump down to directions at the bottom of this post. What Is Certbot? EFF has a long history of helping to spread the use of encryption. Certbot is part of EFF’s successful moonshot to encrypt the entire web and ensure we can connect and communicate privately and securely on the world’s websites. The modern web is an encrypted web because EFF builds and maintains its backbone. Secure communications over the web rely on HTTPS, which lets browsers verify the identity of web servers. For example, it lets you know that you really are on your bank’s...",
-      "source": "EFF",
-      "source_kind": "independent",
-      "beat": "Science & Tech",
-      "published": "2026-12-04T23:38:28Z",
-      "url": "https://www.eff.org/deeplinks/2026/12/how-eff-and-certbot-are-working-protect-websites",
-      "image_url": "https://www.eff.org/files/banner_library/certbot-logo-type-1.png",
-      "carried_by": [
-        "EFF"
-      ],
-      "rule_score": 3
     },
     {
       "key": "605c75f52a39da77",
@@ -321,17 +261,17 @@
       "rule_score": 4
     },
     {
-      "key": "f3a35eb238e6c597",
-      "title": "SERAP sues Humanitarian Ministry over failure to disclose details of ₦50,000 relief payments, beneficiaries",
-      "text": "SERAP is also arguing that, “The failure to disclose the relevant information makes it difficult for citizens to assess whether the intervention is reaching those who need assistance.\" The post SERAP sues Humanitarian Ministry over failure to disclose details of ₦50,000 relief payments, beneficiaries appeared first on Premium Times Nigeria .",
-      "source": "Premium Times",
+      "key": "f03f2219a02de078",
+      "title": "[OPINION] Why protect the ICC? Because humanity must win",
+      "text": "There is no evidence that the Trump administration will not act on its threats to dismantle the International Criminal Court. Amnesty International calls on State Parties to stop offering appeasement to this predatory conduct.",
+      "source": "Rappler",
       "source_kind": "ground",
       "beat": "World & Underreported",
-      "published": "2026-12-06T08:39:38Z",
-      "url": "https://www.premiumtimesng.com/news/more-news/930407-serap-sues-humanitarian-ministry-over-failure-to-disclose-details-of-%e2%82%a650000-relief-payments-beneficiaries.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/12/Untitled-Design-29.jpg",
+      "published": "2026-12-06T09:00:00Z",
+      "url": "https://www.rappler.com/voices/thought-leaders/protect-international-criminal-court-humanity-must-win/",
+      "image_url": "https://www.rappler.com/tachyon/2026/12/WHY-PROTECT-ICC-DEC-5-2026.jpg",
       "carried_by": [
-        "Premium Times"
+        "Rappler"
       ],
       "rule_score": 8
     },
@@ -452,6 +392,66 @@
       "image_url": "https://www.rappler.com/tachyon/2026/12/932957189_1559433199547322_6806116589230420205_n-1.jpg",
       "carried_by": [
         "Rappler"
+      ],
+      "rule_score": 7
+    },
+    {
+      "key": "c4d8a24a6aa9ce01",
+      "title": "Johari, Amir to assess impact of US chip export restrictions - Anwar",
+      "text": "PM says matter quite worrying, but situation is under control for now.",
+      "source": "Malaysiakini",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-06T06:52:23Z",
+      "url": "https://www.malaysiakini.com/news/890604-johari-amir-to-assess-impact-of-us-chip-export-restrictions-anwar",
+      "image_url": "https://s.malaysiakini.com/i/4vYARQzM0sbuKm_DkE5sbe9_ouQ=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/02/67c1756f0c926fa108a0f17ab1d1c262.jpg",
+      "carried_by": [
+        "Malaysiakini"
+      ],
+      "rule_score": 7
+    },
+    {
+      "key": "055846a7b1de0740",
+      "title": "Do not belittle women, PKR leader tells PN chief",
+      "text": "Women have contributed to nation's development, education, family institution - Siti Aishah.",
+      "source": "Malaysiakini",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-06T04:45:00Z",
+      "url": "https://www.malaysiakini.com/news/890599-do-not-belittle-women-pkr-leader-tells-pn-chief",
+      "image_url": "https://s.malaysiakini.com/i/gsocCtUwDY-TCG3Hp22Je9N7kjU=/900x0/filters:strip_exif()/file/attachments/orphans/DrAhmadSamsuriMokhtar3454_880736.jpg",
+      "carried_by": [
+        "Malaysiakini"
+      ],
+      "rule_score": 7
+    },
+    {
+      "key": "732134599d4bcc6d",
+      "title": "Next supermarket continues Abuja operations despite AMAC seal",
+      "text": "A notice pasted on the perimeter fence said the facility had been sealed by the AMAC Department of Radio and Television in compliance with a court order. The post Next supermarket continues Abuja operations despite AMAC seal appeared first on Premium Times Nigeria .",
+      "source": "Premium Times",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-06T04:30:07Z",
+      "url": "https://www.premiumtimesng.com/news/top-news/930387-next-supermarket-continues-abuja-operations-despite-amac-seal.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/12/Untitled-Design-21.jpg",
+      "carried_by": [
+        "Premium Times"
+      ],
+      "rule_score": 8
+    },
+    {
+      "key": "f1a71354d66adda1",
+      "title": "Meta AI error could have caused blockage of Fadhlina's social media accounts - Teo",
+      "text": "Deputy minister says yet to obtain full details on restriction.",
+      "source": "Malaysiakini",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-06T04:18:06Z",
+      "url": "https://www.malaysiakini.com/news/890597-meta-ai-error-could-have-caused-blockage-of-fadhlinas-social-media-accounts-teo",
+      "image_url": "https://i.newscdn.net/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2022/06/909694ab49fa247f61bf3cb989a99877.jpg",
+      "carried_by": [
+        "Malaysiakini"
       ],
       "rule_score": 7
     }

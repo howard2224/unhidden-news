@@ -155,7 +155,11 @@ Cases:
      stand unpicked); and the EMPTY BENCH condition fires on
      exactly that one condition -- a picked record standing
      unpublished clears it, and a pool holding no pictured
-     story never raises it.
+     story never raises it. The day-complete case stands
+     apart from the pick-missing case: where the ledger
+     shows the render day already admitted at the day's
+     allowance, the same bench and pool standing carries
+     day_complete and raises no headline.
 """
 import json
 import re
@@ -1250,7 +1254,9 @@ def main():
     # Case Y: the bench (rule, 2026-12-04), as the header
     # names it. The bench is the picked-and-unpublished set;
     # the counts stand at a run's start; the EMPTY BENCH
-    # condition fires on exactly one condition.
+    # condition fires on exactly one condition, and the
+    # day-complete case stands apart from it.
+    y_today = NOW.astimezone(B.CT).strftime("%Y-%m-%d")
     y_pictured = dict(image_url=img, image_credit="Wire Photographer",
                       image_alt="A fixture photograph for the bench record")
     y_pool_pic = record(id=9501, slug="9501-fixture-y-pool-pictured",
@@ -1273,30 +1279,56 @@ def main():
                  "article_basis": "admitted by cycle, riding with its story"},
     }}
     y_state = B.bench_state([y_pool_pic, y_pool_bare, y_standing],
-                            [y_standing], y_ledger)
+                            [y_standing], y_ledger, y_today)
     check("Y empty bench fires on the one condition",
           y_state["bench_at_start"] == 0
           and y_state["pool_unpicked"] == 2
           and y_state["pool_unpicked_pictured"] == 1
-          and y_state["bench_empty"] is True, failures)
+          and y_state["day_admissions"] == 0
+          and y_state["bench_empty"] is True
+          and y_state["day_complete"] is False, failures)
     y_bench_rec = record(id=9504, slug="9504-fixture-y-bench",
                          site_pick=True, headline="Y bench fixture",
                          importance=6, picked_date="2026-12-04",
                          **y_pictured)
     y_state2 = B.bench_state(
         [y_pool_pic, y_pool_bare, y_standing, y_bench_rec],
-        [y_standing, y_bench_rec], y_ledger)
+        [y_standing, y_bench_rec], y_ledger, y_today)
     check("Y a picked unpublished record clears the condition",
           y_state2["bench_at_start"] == 1
           and y_state2["bench_at_start_ids"] == [9504]
           and y_state2["bench_empty"] is False, failures)
     y_state3 = B.bench_state([y_pool_bare, y_standing], [y_standing],
-                             y_ledger)
+                             y_ledger, y_today)
     check("Y a pool with no pictured story never raises it",
           y_state3["bench_at_start"] == 0
           and y_state3["pool_unpicked"] == 1
           and y_state3["pool_unpicked_pictured"] == 0
           and y_state3["bench_empty"] is False, failures)
+    # The day-complete case: the same bench and pool standing
+    # as the first check (the bench at zero, a pictured story
+    # waiting), told apart by the ledger alone -- the render
+    # day already stands admitted at the day's allowance, so
+    # the bench reads zero because the day is finished, and
+    # no headline stands.
+    y_done_stories = dict(y_ledger["stories"])
+    for i in range(B.DAY_ALLOWANCE):
+        y_done_stories[str(9600 + i)] = {
+            "story_published": y_today,
+            "story_basis": "admitted by cycle",
+            "story_stretch": "daytime",
+            "pick_day": y_today,
+            "pick_day_basis": "record picked_date"}
+    y_done_ledger = {"road_start": None, "stories": y_done_stories}
+    y_state4 = B.bench_state([y_pool_pic, y_pool_bare, y_standing],
+                             [y_standing], y_done_ledger, y_today)
+    check("Y a day admitted whole reads day complete, not empty bench",
+          y_state4["bench_at_start"] == 0
+          and y_state4["pool_unpicked"] == 2
+          and y_state4["pool_unpicked_pictured"] == 1
+          and y_state4["day_admissions"] == B.DAY_ALLOWANCE
+          and y_state4["day_complete"] is True
+          and y_state4["bench_empty"] is False, failures)
     y_ledger_run = {"road_start": None, "stories": {}}
     _, _, y_info = B.run_admissions([y_bench_rec], y_ledger_run, NOW,
                                     bench=y_state2)

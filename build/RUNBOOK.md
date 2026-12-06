@@ -805,7 +805,13 @@ when no pick pass ran and three cycles reported clean over
 an empty bench): a day the pick does not run now reads as an
 empty bench on the face of the first cycle's report, and the
 desk answers it by running the pick, never by reading the
-cycle as clean.
+cycle as clean. One standing apart: where the bench reads zero
+and pictured stories wait but the ledger shows the day's
+admissions already at the day's allowance, the day stands
+complete rather than the pick missing, and the report carries
+a DAY COMPLETE line in place of the headline, naming the day's
+admitted count and leaving the waiting pictured stories as
+the next day's ground.
 
 An out-of-cycle run lands when the News desk calls one for a
 lead story; a failed run or a failed census stops the cycle

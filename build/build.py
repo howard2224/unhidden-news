@@ -522,7 +522,7 @@ def seed_ledger_entries(picked, ledger):
     return entries
 
 
-def bench_state(all_articles, picked, ledger):
+def bench_state(all_articles, picked, ledger, today):
     """The bench (rule, 2026-12-04): the picked-and-unpublished
     set, counted at the start of a run, before the run's own
     admissions move anything. bench_at_start is the bench's
@@ -533,17 +533,28 @@ def bench_state(all_articles, picked, ledger):
     the publish gate's image leg can stand on it, where an
     unpictured record would hold its article for the record).
     The floor rule: the bench never stands at zero while
-    pictured admissible stories stand unpicked. bench_empty
-    carries exactly that one condition -- the bench at zero
-    with pictured admissible stories standing -- and no other:
-    a bench at zero with nothing pictured to pick is a quiet
-    pool, not an empty bench. December 5 is the hole this
+    pictured admissible stories stand unpicked. Two standings
+    can wear that shape, and the day's admissions tell them
+    apart (the day-complete case, named 2026-12-06): the count
+    is the ledger's, every entry whose story_published stands
+    on the render day, the ledger's admission day being the
+    basis as it is everywhere in this builder. bench_empty
+    carries the pick-missing case only -- the bench at zero
+    with pictured admissible stories standing AND the day's
+    admissions below the day's allowance, so a pick that
+    should have marked the bench has not run. day_complete
+    carries the other case: the same bench and pool standing
+    with the day's admissions at the allowance, where the
+    bench reads zero because the day's pick set stands
+    admitted whole, a finished day rather than a missing
+    pick. A bench at zero with nothing pictured to pick is
+    a quiet pool, neither case. December 5 is the hole this
     closes: no pick pass ran, the bench stood at zero through
     three cycles, and every cycle reported clean, because
     nothing in the builder counted the bench. The counts ride
     every run's report (see main), so a silent pick day reads
     as an empty bench on the face of the report, never as a
-    clean day."""
+    clean day, and a finished day reads as finished."""
     entries = ledger.get("stories", {}) or {}
     bench = [
         a for a in picked
@@ -553,12 +564,20 @@ def bench_state(all_articles, picked, ledger):
     pictured = [
         a for a in unpicked if image_kind(a) in ("record", "overlay")
     ]
+    day_admissions = sum(
+        1 for e in entries.values()
+        if (e or {}).get("story_published") == today)
     return {
         "bench_at_start": len(bench),
         "bench_at_start_ids": [a["id"] for a in bench],
         "pool_unpicked": len(unpicked),
         "pool_unpicked_pictured": len(pictured),
-        "bench_empty": len(bench) == 0 and len(pictured) > 0,
+        "day_admissions": day_admissions,
+        "day_allowance": DAY_ALLOWANCE,
+        "bench_empty": len(bench) == 0 and len(pictured) > 0
+        and day_admissions < DAY_ALLOWANCE,
+        "day_complete": len(bench) == 0 and len(pictured) > 0
+        and day_admissions >= DAY_ALLOWANCE,
     }
 
 
@@ -3778,7 +3797,8 @@ def main():
     # road admits, and carried on every road's report alike,
     # so the bench's standing reads the same on a cycle, a
     # catch-up, and a render-only pass.
-    bench = bench_state(articles_all, picked_all, ledger)
+    bench = bench_state(articles_all, picked_all, ledger,
+                        build_now.astimezone(CT).strftime("%Y-%m-%d"))
     if render_only:
         articles, article_ids, cycle = standing_from_ledger(
             picked_all, ledger, build_now, bench=bench)
@@ -5076,10 +5096,12 @@ def main():
     if bench["bench_empty"]:
         # The EMPTY BENCH headline (the bench rule, 2026-12-04):
         # it fires on exactly one condition, the bench at zero
-        # while pictured admissible stories stand unpicked, and
-        # it stands on the face of the report ahead of the run's
-        # account of itself, so the day the pick silently does
-        # not run reads as an empty bench, never as a clean day.
+        # while pictured admissible stories stand unpicked and
+        # the day's admissions stand below the day's allowance,
+        # and it stands on the face of the report ahead of the
+        # run's account of itself, so the day the pick silently
+        # does not run reads as an empty bench, never as a
+        # clean day.
         print(
             "EMPTY BENCH: the bench stands at zero while "
             f"{bench['pool_unpicked_pictured']} pictured admissible "
@@ -5087,6 +5109,24 @@ def main():
             f"{bench['pool_unpicked']}); the pick has not marked "
             "the bench, and this run admits nothing new until "
             "the pick runs")
+    elif bench["day_complete"]:
+        # The DAY COMPLETE line (the bench rule's second case,
+        # named apart 2026-12-06): the same bench and pool
+        # standing as the headline's, told apart by the ledger:
+        # the day's admissions stand at the day's allowance, so
+        # the bench reads zero because the day's pick set stands
+        # admitted whole. The line stands where the headline
+        # would have stood, so a finished day is never answered
+        # as a missing pick, and the waiting pictured stories
+        # are named as the next day's ground.
+        print(
+            "DAY COMPLETE: the bench stands at zero because "
+            f"the day stands admitted whole, {bench['day_admissions']} "
+            f"stories admitted today against the day's allowance "
+            f"of {bench['day_allowance']}; no pick stands missing, "
+            f"and the {bench['pool_unpicked_pictured']} pictured "
+            "stories waiting in the pool stand as the next "
+            "day's ground")
     print(json.dumps(report, indent=2))
     if failures:
         print("FAIL: census mismatch")

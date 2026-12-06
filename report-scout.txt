@@ -1,5 +1,9 @@
-News pipeline: scout run at 2026-12-06T11:44:20Z
+News pipeline: scout run at 2026-12-06T15:32:33Z
 == scouts
-SCOUT: read 22 of 23 feeds, saved 36 new finds
+SCOUT: read 22 of 23 feeds, saved 14 new finds
 SCOUT feed error: HumAngle: HTTPError: HTTP Error 429: Too Many Requests
+== shortlist (rules only, top 30)
+SHORTLIST: 30 of 103 new finds ranked by rules (shortlist 2026-12-06T15:32Z)
+== picks (enter a new batch from the news-picks branch)
+PICKS: no picks.json on the news-picks branch yet
 RESULT: PASS

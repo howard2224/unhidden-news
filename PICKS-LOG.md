@@ -4,3 +4,4 @@ One line per completed pick, newest last. The last line is where the schedule le
 Format: `- <picked_at UTC> | batch <batch_id> | <count> picks | by <who picked> | shortlist <shortlist_id>`
 
 - 2026-12-06T15:53:57Z | batch 2026-12-06T15:57Z-a | 4 picks | by Claude (catch-up for Will) | shortlist 2026-12-06T15:32Z
+- 2026-12-06T15:56:45Z | batch 2026-12-06T16:00Z-b | 3 picks | by Claude (catch-up for Will) | shortlist 2026-12-06T15:54Z

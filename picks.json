@@ -1,49 +1,39 @@
 {
-  "batch_id": "2026-12-06T15:57Z-a",
-  "picked_at": "2026-12-06T15:53:57Z",
+  "batch_id": "2026-12-06T16:00Z-b",
+  "picked_at": "2026-12-06T15:56:45Z",
   "picked_by": "Claude (catch-up for Will)",
-  "shortlist_id": "2026-12-06T15:32Z",
+  "shortlist_id": "2026-12-06T15:54Z",
   "picks": [
     {
-      "key": "fe22f5ee66eefa02",
-      "headline": "EFF warns a must-pass defense bill could carry the STOP CSAM Act and put encrypted messaging at risk",
-      "summary": "Congress is likely to vote next week on must-pass defense legislation that could include the STOP CSAM Act, EFF says. Senator Josh Hawley (R-MO) announced in July that he had the bill added to the Senate version of the National Defense Authorization Act. EFF says the bill threatens the privacy and security of anyone who uses encrypted messaging, and that putting it in a defense bill would sharply limit debate.",
-      "beat": "Science & Tech",
-      "importance": 8,
-      "why": "A quiet rule change riding inside a must-pass bill, with a vote expected next week",
-      "image_fits": false,
-      "image_note": "could not open the photo from the picking machine; the site card stands"
-    },
-    {
-      "key": "c01e4493a22c9f0d",
-      "headline": "Kyiv judge applies to step down after questions about her husband's US and Dubai properties",
-      "summary": "A judge in Kyiv applied to step down while awaiting a permanent appointment, OCCRP reports. She applied after Schemes questioned her about her husband's U.S. and Dubai properties. OCCRP says those properties were not listed in her declaration.",
+      "key": "3acfdbb4ab45b7b2",
+      "headline": "Hegseth promised to livestream Nidal Hasan's execution, but only invited guests got to see it",
+      "summary": "Nidal Hasan was executed by firing squad, and Hegseth had promised the public could watch it live. The Intercept talked to people who were there and reports the execution was instead tightly staged, cleaned up, and seen only by invited guests. When officials promise openness about putting someone to death and then choose the audience, the rest of us only get the version they want us to see.",
       "beat": "Money & Power",
-      "importance": 7,
-      "why": "Follow-the-money trail: undeclared foreign property and a judge leaving the bench",
+      "importance": 8,
+      "why": "A broken promise of openness on the most serious thing a government can do",
       "image_fits": false,
       "image_note": "could not open the photo from the picking machine; the site card stands"
     },
     {
-      "key": "f3a35eb238e6c597",
-      "headline": "SERAP sues the Humanitarian Ministry for not disclosing ₦50,000 relief payments and who received them",
-      "summary": "SERAP has sued the Humanitarian Ministry over its failure to disclose details of ₦50,000 relief payments and their beneficiaries, Premium Times reports. SERAP argues that without that information, citizens cannot judge whether the help is reaching the people who need it.",
-      "beat": "Courts & Filings",
+      "key": "60ec2bd8897b7e34",
+      "headline": "A Borgu village head was killed with his relatives in a November attack, and a writer wants a real crackdown",
+      "summary": "On November 21, attackers hit the village of Lumma Ba'are in Borgu, killing the village head, Malam Bawa Muhammad, along with his relatives and other residents, Samuel Aruwan writes in Premium Times. Houses, shops and other property were looted and set on fire. Aruwan is calling for an aggressive campaign against terrorism and insurgency in the region. This is one writer's opinion column, so it does not give a full death toll or say who carried out the attack.",
+      "beat": "World & Underreported",
       "importance": 7,
-      "why": "A court filing that asks where public relief money went",
+      "why": "Rural killings that barely reach the news outside the region",
       "image_fits": false,
       "image_note": "could not open the photo from the picking machine; the site card stands"
     },
     {
-      "key": "a00b5e9e9fa07c67",
-      "headline": "American Economic Review retracts a 2019 UCLA paper after fonts in its images proved too modern",
-      "summary": "A 2019 paper by UCLA professor Michela Giorcelli, published by the American Economic Review, has been retracted, Retraction Watch reports. The paper examined a management training program in post-World War II Italy. A journal investigation found modern text in images said to have been produced in the mid-20th century.",
-      "beat": "Science & Tech",
-      "importance": 7,
-      "why": "A top economics journal retracts a paper over evidence that does not add up",
+      "key": "f6a50047e5fcb5e0",
+      "headline": "Jared Kushner sued over a new book, and The Intercept says the judge he drew writes like a Truth Social poster",
+      "summary": "Jared Kushner has filed a lawsuit against a new book, The Intercept reports. The Intercept calls the case weak and says it landed with a judge whose opinions read like Truth Social posts. The story does not name the book or the judge, so those details are still missing.",
+      "beat": "Money & Power",
+      "importance": 6,
+      "why": "A powerful family using the courts against a book, before a judge critics call partisan",
       "image_fits": false,
       "image_note": "could not open the photo from the picking machine; the site card stands"
     }
   ],
-  "passed_over": "SEC releases with names only, fundraising and blog roundups, opinion columns, and routine politics and culture pieces"
+  "passed_over": "Stories already published or near-duplicates (the exam leak), SEC name-only releases, fundraising and blog roundups, and routine politics and culture pieces"
 }

@@ -471,7 +471,7 @@ def main():
     check("L second naming nowhere in the masthead block",
           "Gate Zero Agent" not in l_block, failures)
     check("L icon link stands in the story page head",
-          '<link rel="icon" type="image/png" href="/favicon.ico">'
+          '<link rel="icon" type="image/x-icon" href="/favicon.ico">'
           in l_story, failures)
 
     # M: the Road A overlay road and the branded card generators.

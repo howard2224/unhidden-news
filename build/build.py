@@ -117,9 +117,12 @@ from zoneinfo import ZoneInfo
 BASE_URL = "https://news.followyourwill.com"
 # The publisher standing in the article JSON-LD (traffic plan
 # MOVE 4, 2026-12-03): the Organization carries its own url and
-# a logo ImageObject naming the site's logo file (the ring mark
-# of record at a moderate size, written by the build beside the
-# favicon it already ships).
+# a logo ImageObject naming the site's logo file, written by the
+# build beside the favicon it ships. The image the logo file
+# carries is the logo of record below (Will's uploaded gold bolt
+# on a black field, order GZ-2026-12-06-0070), generated from
+# the hash-verified master; MOVE 4's first standing, the ring
+# mark scaled to the slot, stands as history.
 PUBLISHER_URL = BASE_URL + "/"
 PUBLISHER_LOGO_URL = BASE_URL + "/assets/logo.png"
 SITE_DIR = Path(__file__).resolve().parent.parent
@@ -153,14 +156,30 @@ FAVICON_SOURCE = _first_existing(
     BRAND_DIR / "T1-icon-site-transparent-v1.png")
 FAVICON_SHA256 = (
     "9646d79d55fe3ee1deddd22114581696852fb69752683d9e45074a3c1f096c4d")
-# The news favicon (Will's order, 2026-12-05): the gold bolt Will
-# uploaded stands as the site's favicon, apart from the ring mark.
-# The ring stays the mark of record for the branded cards and the
-# publisher logo above; only /favicon.ico ships the bolt, verified
-# by its hash the same way, from the source file kept in the repo.
-NEWS_FAVICON_SOURCE = BUILD_DIR / "favicon-source-bolt.png"
+# The news favicon: a genuine multi-size ICO (16, 32, 48) built
+# from the logo of record below, kept in the repo and verified
+# by its hash the same way as every mark the build ships; the
+# build copies the verified file to /favicon.ico in the site
+# package. The 2026-12-05 standing (Will's gold bolt glyph as a
+# PNG shipped under the .ico name) stands as history.
+NEWS_FAVICON_SOURCE = BUILD_DIR / "favicon-source.ico"
 NEWS_FAVICON_SHA256 = (
-    "1edbc09bed98b666dc8ed8c0b85aa0a3f0f2ce2add25c3874f2f678353d0d152")
+    "a329b8436db86b2a4b1d4e5336e982ab17fa4c4a4c7838bda5ac489d5d205030")
+# The logo of record (Will's order, 2026-12-06,
+# GZ-2026-12-06-0070): the image Will uploaded himself, a gold
+# lightning bolt on a black field, filed in the repo at
+# assets/logo-master.png with its bytes unchanged. The build
+# verifies the master by its hash, then writes the publisher
+# logo at /assets/logo.png from it: the square crop below (the
+# bolt centered on its black field, a crop and a scale of the
+# master only, never a redraw). The crop box is stated against
+# the verified master, so it can only ever be applied to this
+# image. The ring mark above stays the mark of record for the
+# branded cards only.
+LOGO_MASTER_PATH = SITE_DIR / "assets" / "logo-master.png"
+LOGO_MASTER_SHA256 = (
+    "e3eff0e978ad081c143247c9eeb87e6c15945c7bc04db5257d04417dd2e83cb5")
+LOGO_CROP_BOX = (4, 33, 194, 223)
 # The image standing (Will's order, 2026-12-03). Road A recoveries
 # stand in build/source-images.json, an overlay the build consults
 # when the record itself carries no renderable image: pipeline
@@ -2641,7 +2660,7 @@ def head_html(title, description, canonical, extra="", image_url="",
 <meta name="twitter:title" content="{esc(title)}">
 <meta name="twitter:description" content="{esc(description)}">
 <link rel="alternate" type="application/rss+xml" title="Unhidden News" href="/feed.xml">
-<link rel="icon" type="image/png" href="/favicon.ico">
+<link rel="icon" type="image/x-icon" href="/favicon.ico">
 {FONT_LINKS}
 <link rel="stylesheet" href="/assets/style.css">
 {extra}</head>"""
@@ -3445,7 +3464,7 @@ def render_story_stub(art):
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{esc(art.get('headline'))} \u00b7 Unhidden News</title>
-<link rel="icon" type="image/png" href="/favicon.ico">
+<link rel="icon" type="image/x-icon" href="/favicon.ico">
 <link rel="canonical" href="{article_url(art)}">
 <meta http-equiv="refresh" content="0; url={article_href(art)}">
 </head>
@@ -4094,9 +4113,10 @@ def main():
     assets.mkdir(parents=True, exist_ok=True)
     (assets / "style.css").write_text(CSS, encoding="utf-8")
     (assets / "site.js").write_text(JS, encoding="utf-8")
-    # The favicon: Will's gold bolt (2026-12-05), copied byte for
-    # byte where its hash verifies; where it does not, no file
-    # stands and the census below fails the run on the missing file.
+    # The favicon: the genuine ICO built from the logo of record
+    # (order GZ-2026-12-06-0070), copied byte for byte where its
+    # hash verifies; where it does not, no file stands and the
+    # census below fails the run on the missing file.
     favicon_path = SITE_DIR / "favicon.ico"
     if favicon_path.exists():
         favicon_path.unlink()
@@ -4105,24 +4125,28 @@ def main():
         if hashlib.sha256(favicon_bytes).hexdigest() == NEWS_FAVICON_SHA256:
             favicon_path.write_bytes(favicon_bytes)
 
-    # The publisher logo (traffic plan MOVE 4, 2026-12-03): the
-    # same verified mark of record, scaled straight to 512 by
-    # 512 (a scale, never a redraw), standing at /assets/logo.png
-    # where the article JSON-LD's publisher block names it.
-    # Written only where the favicon's hash verified above, so
-    # an unverified mark ships in neither place; the census
+    # The publisher logo (traffic plan MOVE 4, 2026-12-03),
+    # standing at /assets/logo.png where the article JSON-LD's
+    # publisher block names it. The image it carries is the logo
+    # of record (Will's order, 2026-12-06, GZ-2026-12-06-0070):
+    # the square crop of the hash-verified master (the bolt
+    # centered on its black field), scaled straight to 512 by
+    # 512, a crop and a scale of the master only, never a
+    # redraw. Written only where the master's hash verifies, so
+    # an unverified image ships in neither place; the census
     # asserts the file stands.
     logo_path = assets / "logo.png"
     if logo_path.exists():
         logo_path.unlink()
-    if favicon_path.exists():
-        from PIL import Image
-        mark = Image.open(FAVICON_SOURCE).convert("RGBA")
-        if mark.size[0] == mark.size[1]:
-            mark = mark.resize((512, 512), Image.LANCZOS)
-        else:
-            mark.thumbnail((512, 512), Image.LANCZOS)
-        mark.save(logo_path)
+    if LOGO_MASTER_PATH.exists():
+        master_bytes = LOGO_MASTER_PATH.read_bytes()
+        if hashlib.sha256(master_bytes).hexdigest() == LOGO_MASTER_SHA256:
+            from PIL import Image
+            import io
+            mark = Image.open(io.BytesIO(master_bytes)).convert("RGB")
+            mark = mark.crop(LOGO_CROP_BOX).resize((512, 512),
+                                                   Image.LANCZOS)
+            mark.save(logo_path)
 
     # The branded cards (the image standing, 2026-12-03): generated
     # inside the render, deterministically, one per story the card
@@ -5219,8 +5243,9 @@ def main():
     if not _wm or "UNHIDDEN NEWS" not in _wm.group(1):
         failures.append("home-h1-wordmark")
     # Item 8: the favicon stands in the package with the news
-    # favicon's hash (Will's gold bolt, 2026-12-05), and the icon
-    # link stands in every head.
+    # favicon's hash (the genuine ICO built from the logo of
+    # record, order GZ-2026-12-06-0070), and the icon link
+    # stands in every head.
     if not favicon_path.exists():
         failures.append("favicon-missing")
     elif hashlib.sha256(favicon_path.read_bytes()).hexdigest() != NEWS_FAVICON_SHA256:
@@ -5232,7 +5257,7 @@ def main():
     elif logo_path.read_bytes()[:8] != b"\x89PNG\r\n\x1a\n":
         failures.append("publisher-logo-not-png")
     for rel, text in all_pages.items():
-        if '<link rel="icon" type="image/png" href="/favicon.ico">' not in text:
+        if '<link rel="icon" type="image/x-icon" href="/favicon.ico">' not in text:
             failures.append(f"favicon-link-missing:{rel}")
 
     # Signup gate census, scoped to the form's own markup and its

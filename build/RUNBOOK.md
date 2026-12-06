@@ -314,6 +314,26 @@ for every article-standing story); it now lists each story
 once, at its canonical address, and the census asserts the
 addresses themselves unique beside the shape counts.
 
+The logo of record (Will's order, 2026-12-06,
+GZ-2026-12-06-0070): the site's logo and favicon both carry
+the image Will uploaded himself, a gold lightning bolt on a
+black field, filed in the repo at assets/logo-master.png
+with its bytes unchanged (sha256 e3eff0e9, the file as
+sent). The build verifies the master by its hash on every
+run. The publisher logo at /assets/logo.png is generated
+from the master: the square crop that centers the bolt on
+its black field (LOGO_CROP_BOX in build.py, stated against
+the verified master), scaled to 512 by 512; a crop and a
+scale only, never a redraw. The favicon at /favicon.ico is
+a genuine multi-size ICO (16, 32, 48) built from the same
+crop, kept at build/favicon-source.ico, hash-pinned in the
+builder, and copied byte for byte to the site root where
+its hash verifies. This supersedes item (3) above in its
+first standing (the ring mark in the logo slot) and the
+2026-12-05 favicon standing (the bolt glyph PNG shipped
+under the .ico name). The ring mark of record still
+governs the branded cards only.
+
 The band contract, whole (cure, 2026-12-03): the MOVE 4 band
 binds in its whole form, after the 18:42 cycle stopped on
 story 140. A summary at or under the ceiling stands whole as

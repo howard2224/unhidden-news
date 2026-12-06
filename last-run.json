@@ -1,46 +1,39 @@
 {
-  "ran_at": "2026-12-06T15:54:30Z",
+  "ran_at": "2026-12-06T15:57:19Z",
   "picked_ids": [
-    100001,
-    100002,
-    100003,
-    100004
+    100005,
+    100006,
+    100007
   ],
-  "last_applied_batch": null,
-  "batch_id": "2026-12-06T15:57Z-a",
+  "last_applied_batch": "2026-12-06T15:57Z-a",
+  "batch_id": "2026-12-06T16:00Z-b",
   "picked_by": "Claude (catch-up for Will)",
-  "picked_at": "2026-12-06T15:53:57Z",
-  "in_batch": 4,
-  "usable": 4,
+  "picked_at": "2026-12-06T15:56:45Z",
+  "in_batch": 3,
+  "usable": 3,
   "problems": [],
-  "allowed": 4,
-  "published_today": 5,
+  "allowed": 3,
+  "published_today": 9,
   "daily_cap": 12,
   "held_for_later": 0,
-  "passed_over": "SEC releases with names only, fundraising and blog roundups, opinion columns, and routine politics and culture pieces",
+  "passed_over": "Stories already published or near-duplicates (the exam leak), SEC name-only releases, fundraising and blog roundups, and routine politics and culture pieces",
   "with_photo": 0,
   "picks": [
     {
-      "id": 100001,
-      "headline": "EFF warns a must-pass defense bill could carry the STOP CSAM Act and put encrypted messaging at risk",
+      "id": 100005,
+      "headline": "Hegseth promised to livestream Nidal Hasan's execution, but only invited guests got to see it",
       "mark": "Unconfirmed",
       "photo": false
     },
     {
-      "id": 100002,
-      "headline": "Kyiv judge applies to step down after questions about her husband's US and Dubai properties",
+      "id": 100006,
+      "headline": "A Borgu village head was killed with his relatives in a November attack, and a writer wants a real crackdown",
       "mark": "Unconfirmed",
       "photo": false
     },
     {
-      "id": 100003,
-      "headline": "SERAP sues the Humanitarian Ministry for not disclosing ₦50,000 relief payments and who received them",
-      "mark": "Unconfirmed",
-      "photo": false
-    },
-    {
-      "id": 100004,
-      "headline": "American Economic Review retracts a 2019 UCLA paper after fonts in its images proved too modern",
+      "id": 100007,
+      "headline": "Jared Kushner sued over a new book, and The Intercept says the judge he drew writes like a Truth Social poster",
       "mark": "Unconfirmed",
       "photo": false
     }

@@ -80,7 +80,7 @@ def parse_feed(raw, feed):
 def run(fetcher=C.fetch, now=None):
     now = now or C.now()
     rules = C.load_json(C.PIPE / "rules.json", {})
-    feeds = C.load_json(C.PIPE / "sources.json", {}).get("feeds", [])
+    feeds = [f for f in C.load_json(C.PIPE / "sources.json", {}).get("feeds", []) if f.get("enabled", True)]
     max_age = timedelta(hours=rules.get("max_age_hours", 48))
     avoid = [w.lower() for w in rules.get("avoid", [])]
     finds = C.load_finds()

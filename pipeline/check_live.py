@@ -3,7 +3,8 @@
 
 After the publish, read https://news.followyourwill.com itself and fail loudly unless
 every story this run picked stands there: its headline on the front page, its own
-page answering at /articles/<slug>/, and its image loading as a real picture. Waits for GitHub Pages to
+page answering at /articles/<slug>/ with its search tags (canonical address, NewsArticle
+data, meta description), its image loading as a real picture, and its place in the news sitemap. Waits for GitHub Pages to
 serve the new build (up to about 15 minutes) before calling a miss a miss.
 
 Exit 0 when the check passes or the run picked nothing because the day's cap was met.
@@ -89,7 +90,12 @@ def check(report, fetcher=C.fetch, wait_s=900, step_s=30, sleep=time.sleep):
         except Exception as exc:
             problems.append(f"story {i}'s page did not load at {url} ({type(exc).__name__})")
             continue
-        m = _OG.search(raw.decode("utf-8", "replace"))
+        page = raw.decode("utf-8", "replace")
+        for need, label in (('rel="canonical"', "a canonical address"), ('"NewsArticle"', "NewsArticle structured data"),
+                            ('name="description"', "a meta description")):
+            if need not in page:
+                problems.append(f"story {i}'s page is missing {label} (search engines need it)")
+        m = _OG.search(page)
         if not m:
             problems.append(f"story {i}'s page carries no image")
             continue
@@ -99,6 +105,15 @@ def check(report, fetcher=C.fetch, wait_s=900, step_s=30, sleep=time.sleep):
         ok, note = image_ok(img, fetcher)
         if not ok:
             problems.append(f"story {i}'s image fails: {note} ({img})")
+    try:
+        raw, _ = fetcher(f"{BASE}/news-sitemap.xml?check={int(time.time())}", timeout=20)
+        sitemap = raw.decode("utf-8", "replace")
+        for i in ids:
+            slug = registry.get(str(i))
+            if slug and f"/articles/{slug}/" not in sitemap:
+                problems.append(f"story {i} is not in the news sitemap search engines read")
+    except Exception as exc:
+        problems.append(f"the news sitemap did not load ({type(exc).__name__})")
     return problems
 
 

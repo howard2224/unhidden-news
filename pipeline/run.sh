@@ -2,7 +2,8 @@
 # The repo news pipeline driver, run by .github/workflows/news-pipeline.yml.
 #   pipeline/run.sh scout     hourly: the scouts read the feed list and save finds
 #   pipeline/run.sh publish   six-hourly: scouts, then rules + AI pick, record,
-#                             build and push the site, then the live-page check
+#                             build and push the site, the live-page check, then social
+#   pipeline/run.sh social    hourly: queue posts for newly published stories, post due ones
 # The run state (finds, ids, reports) lives on the pipeline-state branch, so hourly
 # runs add no commits to main; only a publish touches main (the picks, then the site).
 # Every run writes report.txt on that branch, pass or fail, so the result can be read
@@ -55,7 +56,11 @@ push_state() { # push_state MESSAGE: commit the state folder and push the pipeli
 }
 
 log "News pipeline: $MODE run at $(date -u +%Y-%m-%dT%H:%M:%SZ)"
-step "scouts" python3 pipeline/scout.py || status=1
+if [ "$MODE" = "social" ]; then
+  step "social posting" python3 pipeline/social.py || status=1
+else
+  step "scouts" python3 pipeline/scout.py || status=1
+fi
 
 if [ "$MODE" = "publish" ]; then
   if step "pick (rules, then the AI judgment step)" python3 pipeline/pick.py; then
@@ -89,6 +94,7 @@ if [ "$MODE" = "publish" ]; then
             && log "asked GitHub Pages to build" || log "note: the Pages build request was not accepted; the push itself starts one"
         fi
         step "live-page check" python3 pipeline/check_live.py || status=1
+        step "social posting" python3 pipeline/social.py || status=1
       elif [ "$status" = 0 ]; then
         log "FAIL: the publish never reached main"; status=1
       fi
@@ -100,7 +106,7 @@ fi
 
 [ "$status" = 0 ] && log "RESULT: PASS" || log "RESULT: FAIL"
 cp "$REPORT_TMP" "$STATE_DIR/report.txt"
-if [ "$MODE" = "publish" ]; then cp "$REPORT_TMP" "$STATE_DIR/report-publish.txt"; fi
+cp "$REPORT_TMP" "$STATE_DIR/report-$MODE.txt"
 push_state "$MODE run report ($( [ "$status" = 0 ] && echo pass || echo FAIL ))" \
   || { echo "FAIL: could not push the run report"; status=1; }
 exit "$status"

@@ -132,3 +132,60 @@ class TestCheckLive(Sandbox):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+import social  # noqa: E402
+
+
+class TestSocial(Sandbox):
+    def setUp(self):
+        super().setUp()
+        C.save_json(C.ROOT / "slug-registry.json", {"100001": "100001-lender-fined"})
+        C.save_json(C.PICKS, {"articles": [{"id": 100001, "headline": "Lender fined — hidden fees",
+                                            "summary": "A regulator fined a lender for hiding fees from borrowers.",
+                                            "mark": "Unconfirmed", "importance": 7, "image_url": None}]})
+        self.plan = {"platforms": {"bluesky": {"enabled": True, "max_chars": 300, "link_counts_as": 60,
+                                               "spacing_minutes": 30, "max_per_run": 4}}}
+
+    def test_first_run_seeds_without_flooding_then_queues_new(self):
+        C.save_json(C.LEDGER, {"stories": {"5": {}}})
+        self.assertEqual(social.queue_new(NOW, self.plan), [])
+        C.save_json(C.LEDGER, {"stories": {"5": {}, "100001": {}}})
+        added = social.queue_new(NOW, self.plan)
+        self.assertEqual(len(added), 1)
+        post = added[0]
+        self.assertTrue(post["text"].startswith("Unconfirmed: Lender fined"))
+        self.assertNotIn("—", post["text"])
+        self.assertIn("https://news.followyourwill.com/articles/100001-lender-fined/", post["text"])
+        self.assertLessEqual(len(post["text"]) - len(post["url"]) + 60, 300)
+        self.assertEqual(post["image"], "https://news.followyourwill.com/assets/cards/card-100001.png")
+
+    def test_no_secrets_is_off_not_a_failure(self):
+        C.save_json(C.LEDGER, {"stories": {}})
+        social.queue_new(NOW, self.plan)
+        C.save_json(C.LEDGER, {"stories": {"100001": {}}})
+        social.queue_new(NOW, self.plan)
+        posted, waiting, problems = social.post_due(NOW, self.plan, env={})
+        self.assertEqual((posted, problems), ([], []))
+        self.assertIn("BLUESKY_APP_PASSWORD", waiting["bluesky"])
+
+    def test_live_platform_posts_and_a_failure_is_loud(self):
+        C.save_json(C.LEDGER, {"stories": {}})
+        social.queue_new(NOW, self.plan)
+        C.save_json(C.LEDGER, {"stories": {"100001": {}}})
+        social.queue_new(NOW, self.plan)
+        env = {"BLUESKY_HANDLE": "h", "BLUESKY_APP_PASSWORD": "p"}
+
+        def boom(item, env):
+            raise OSError("refused")
+        posted, waiting, problems = social.post_due(NOW, self.plan, env=env, adapters={"bluesky": boom})
+        self.assertTrue(problems)
+        posted, waiting, problems = social.post_due(NOW, self.plan, env=env,
+                                                    adapters={"bluesky": lambda item, env: "at://ok"})
+        self.assertEqual(posted, ["bluesky-100001"])
+        self.assertEqual(problems, [])
+
+    def test_oauth1_header_is_signed(self):
+        env = {"X_API_KEY": "k", "X_API_SECRET": "s", "X_ACCESS_TOKEN": "t", "X_ACCESS_SECRET": "a"}
+        h = social._oauth1_header("POST", "https://api.x.com/2/tweets", env)
+        self.assertTrue(h.startswith("OAuth ") and "oauth_signature=" in h)

@@ -277,6 +277,30 @@ IOWA_PAIR = (178, 179)
 # counts, which read the cycle basis alone, never move for them.
 CATCH_UP_BASIS = "admitted by named catch-up"
 
+# The fast road (Will's order, 2026-12-06, GZ-2026-12-06-0067): a
+# third admission road beside the cycle and the named catch-up. A
+# scout find from an independent source at importance 8 or above
+# does not wait for the six-hour cycle or the pick pass: on the
+# scout's delivery the chain runs verification, the image under
+# the four rulings of 2026-12-05, Bolt's Take at entry, the record
+# complete, the publish gate whole, and publish as a single-story
+# out-of-cycle build. Will's order is the authorization for the
+# fast road's publishes. Speed comes from removing waiting, never
+# from skipping checks: the gate and the freshness checks stand
+# whole on this road exactly as on the others. Its admissions
+# carry this basis on the ledger, so the record shows the road
+# each admission took, and the cycle's own day counts, which read
+# the cycle basis alone, never move for them.
+FAST_BASIS = "admitted by fast road (order GZ-2026-12-06-0067)"
+FAST_MIN_IMPORTANCE = 8
+# The independent outlets of record: the repo's own scout source
+# list (pipeline/sources.json), whose every feed stands at a tier
+# of record (investigative, ground, primary, independent). A
+# record on the witness or local tier qualifies on its type
+# alone; an outlet record qualifies only where its source stands
+# on that list, ahead of wire and outlet aggregation.
+INDEPENDENT_SOURCES_PATH = SITE_DIR / "pipeline" / "sources.json"
+
 # Bolt is the only voice on the site (Will, 2026-12-06): every line a
 # reader sees below is written as Bolt. See VOICE.md.
 SITE_TAGLINE = "The news they hoped you'd miss"
@@ -858,6 +882,197 @@ def run_catch_up(picked, ledger, build_now, named_ids, all_ids=None,
             "named_ids": named,
             "already_standing_ids": already_standing,
             "not_admissible": not_admissible,
+        },
+    }
+    if bench is not None:
+        info["bench"] = bench
+    return standing, article_ids, info
+
+
+def independent_outlets_of_record():
+    """The names standing on the repo's scout source list
+    (pipeline/sources.json), read fresh on each call: the
+    independent outlets of record for the fast road's
+    qualification. A list that cannot be read names no outlets,
+    and qualification then rests on the record's source_type
+    alone."""
+    try:
+        doc = json.loads(
+            INDEPENDENT_SOURCES_PATH.read_text(encoding="utf-8"))
+        return {
+            str(f.get("name") or "").strip().lower()
+            for f in doc.get("feeds", []) if f.get("name")
+        }
+    except (OSError, ValueError):
+        return set()
+
+
+def fast_qualification(art):
+    """The fast road's trigger, judged from the record alone
+    (Will's order, 2026-12-06, GZ-2026-12-06-0067): a scout find
+    from an independent source at importance 8 or above. Returns
+    (True, "") where the record qualifies, else (False, reason)
+    with the failing standing named. Independent reads in the
+    scout order's own terms: independent sources stand first,
+    ahead of outlet pickup -- the witness and local tier, and
+    the independent outlets of record, before wire and outlet
+    aggregation. So a record on the witness or local tier
+    qualifies on its type; an outlet record qualifies only
+    where its source stands among the independent outlets of
+    record (the repo's scout source list); and a wire or
+    aggregation outlet never qualifies on its type."""
+    importance = art.get("importance") or 0
+    if importance < FAST_MIN_IMPORTANCE:
+        return False, (
+            f"importance {importance} stands below the fast "
+            f"road's floor of {FAST_MIN_IMPORTANCE}")
+    source_type = (art.get("source_type") or "").strip().lower()
+    if source_type in ("witness", "local"):
+        return True, ""
+    name = (art.get("source_name") or "").strip().lower()
+    if name and name in independent_outlets_of_record():
+        return True, ""
+    return False, (
+        "the source does not stand as an independent source: "
+        f"source_type {art.get('source_type')!r} with "
+        f"source_name {art.get('source_name')!r}, not among the "
+        "independent outlets of record")
+
+
+def run_fast(picked, ledger, build_now, named_id, all_ids=None,
+             bench=None):
+    """The fast road (Will's order, 2026-12-06,
+    GZ-2026-12-06-0067): a single-story out-of-cycle publish,
+    invoked by name with the one story's id. The story must
+    stand entered and picked: the chain's entry steps stand
+    before this invocation, at the desk (verification, the
+    image under the four rulings of 2026-12-05, Bolt's Take at
+    entry, the record complete and marked picked on delivery).
+    The trigger is judged here from the record (an independent
+    source at importance 8 or above, see fast_qualification),
+    and the publish gate then runs whole: where any leg misses,
+    the story is refused with the leg named and nothing is
+    admitted on this road, story or article -- the gate stands
+    before the publish here, not beside it, so a refused
+    story's page never stands. Where the gate passes, the
+    story is admitted with its article riding, past the
+    per-cycle governor and the day allowance, which govern the
+    cycle's day set only and stand untouched; the six-hour
+    cycle keeps carrying the regular day set unchanged. A
+    named story already standing takes its article completion
+    on this road where the gate passes whole. Every standing
+    is named on the face of the run's fast block. Returns the
+    same triple as run_admissions; the caller saves the ledger
+    only after the census passes, exactly as for a cycle, so a
+    failed run records nothing it did not land."""
+    now_ct = build_now.astimezone(CT)
+    today = now_ct.strftime("%Y-%m-%d")
+    entries = seed_ledger_entries(picked, ledger)
+    picked_by_id = {a["id"]: a for a in picked}
+    if all_ids is None:
+        all_ids = set(picked_by_id)
+
+    art = picked_by_id.get(named_id)
+    admitted_ids = []
+    articles_landed = []
+    refused = None
+    already_standing = False
+    if art is None:
+        refused = {
+            "id": named_id,
+            "reason": ("not picked" if named_id in all_ids
+                       else "not in the pull"),
+            "missing": [],
+        }
+    else:
+        entry = entries[str(named_id)]
+        missing = publish_gate_missing(art)
+        if entry.get("story_published") is not None:
+            already_standing = True
+            if entry.get("article_published") is None:
+                if not missing:
+                    entry["article_published"] = today
+                    entry["article_basis"] = (
+                        f"{FAST_BASIS}, catalogue completion")
+                    articles_landed.append(named_id)
+                else:
+                    refused = {
+                        "id": named_id,
+                        "reason": (
+                            "the story stands already; its "
+                            "article completion is refused by "
+                            "the publish gate"),
+                        "missing": missing,
+                    }
+        else:
+            qualifies, why_not = fast_qualification(art)
+            if not qualifies:
+                refused = {"id": named_id, "reason": why_not,
+                           "missing": []}
+            elif missing:
+                refused = {
+                    "id": named_id,
+                    "reason": (
+                        "the publish gate refuses the record; "
+                        "nothing is admitted on the fast road "
+                        "until the record stands complete"),
+                    "missing": missing,
+                }
+            else:
+                entry["story_published"] = today
+                entry["story_basis"] = FAST_BASIS
+                entry["story_stretch"] = None
+                admitted_ids.append(named_id)
+                entry["article_published"] = today
+                entry["article_basis"] = (
+                    f"{FAST_BASIS}, riding with its story")
+                articles_landed.append(named_id)
+
+    standing = [
+        a for a in picked
+        if entries[str(a["id"])].get("story_published")
+        and entries[str(a["id"])]["story_published"] <= today
+    ]
+    article_ids = {
+        a["id"] for a in picked
+        if entries[str(a["id"])].get("article_published")
+        and entries[str(a["id"])]["article_published"] <= today
+    }
+    info = {
+        "day": today,
+        "stretch": "fast road",
+        "first_day": False,
+        "share": len(admitted_ids),
+        "share_basis": (
+            "fast road (Will's order, 2026-12-06, "
+            "GZ-2026-12-06-0067): one story from an independent "
+            "source at importance 8 or above, published out of "
+            "cycle on the scout's delivery; the per-cycle "
+            "governor and the day allowance govern the cycle's "
+            "day set only and do not bind this road"
+        ),
+        "admitted_story_ids": admitted_ids,
+        "held_story_ids": [],
+        "articles_landed_ids": articles_landed,
+        "articles_held_for_record": [],
+        "articles_held_missing": {},
+        "articles_held_for_cadence": [],
+        "day_story_admissions": sum(
+            1 for e in entries.values()
+            if e.get("story_published") == today
+            and e.get("story_basis") == "admitted by cycle"),
+        "day_fast_admissions": sum(
+            1 for e in entries.values()
+            if e.get("story_published") == today
+            and e.get("story_basis") == FAST_BASIS),
+        "day_article_landings": sum(
+            1 for e in entries.values()
+            if e.get("article_published") == today),
+        "fast": {
+            "named_id": named_id,
+            "admitted": bool(admitted_ids),
+            "already_standing": already_standing,
+            "refused": refused,
         },
     }
     if bench is not None:
@@ -3766,8 +3981,28 @@ def main():
                   "is always named, and an unnamed run admits "
                   "nothing on this road")
             return 1
-    if render_only and catch_up_ids is not None:
-        print("FAIL: --render-only and --catch-up name two "
+    # The fast road (--fast ID): Will's order GZ-2026-12-06-0067
+    # names the road and the invocation names the one story, a
+    # scout find from an independent source at importance 8 or
+    # above, published out of cycle on its delivery (run_fast).
+    # A --fast flag carrying no readable id fails the run before
+    # anything is admitted, exactly as on the catch-up road.
+    fast_id = None
+    if "--fast" in sys.argv:
+        idx = sys.argv.index("--fast")
+        raw = sys.argv[idx + 1] if idx + 1 < len(sys.argv) else ""
+        try:
+            fast_id = int(raw)
+        except (TypeError, ValueError):
+            fast_id = None
+        if fast_id is None:
+            print("FAIL: --fast names no story id; the fast road "
+                  "publishes one named story, and an unnamed run "
+                  "admits nothing on this road")
+            return 1
+    if sum([render_only, catch_up_ids is not None,
+            fast_id is not None]) > 1:
+        print("FAIL: --render-only, --catch-up and --fast name "
               "different runs; pass one")
         return 1
     settings = load_settings()
@@ -3805,6 +4040,10 @@ def main():
     elif catch_up_ids is not None:
         articles, article_ids, cycle = run_catch_up(
             picked_all, ledger, build_now, catch_up_ids,
+            all_ids={a["id"] for a in articles_all}, bench=bench)
+    elif fast_id is not None:
+        articles, article_ids, cycle = run_fast(
+            picked_all, ledger, build_now, fast_id,
             all_ids={a["id"] for a in articles_all}, bench=bench)
     else:
         articles, article_ids, cycle = run_admissions(

@@ -12,14 +12,6 @@ to push one branch (`news-picks`). No AI key, no merge, no pull request. Will's 
 | **The pick (this job)** | **any AI** | **00:50, 06:50, 12:50, 18:50** | **6:50 PM, 12:50 AM, 6:50 AM, 12:50 PM** |
 | Publish: enter the picks, build, push the site, live check | GitHub Actions, by itself | 01:20, 07:20, 13:20, 19:20 | 7:20 PM, 1:20 AM, 7:20 AM, 1:20 PM |
 
-The scout order: the scouts work the independent sources first, ahead of outlet pickup. An
-independent find is worked before the outlets' stories are picked up.
-
-One exception to the pick times: an independent-source find at importance 8 or above does not
-wait for a pick pass. It takes the fast chain in `build/RUNBOOK.md` (verification, image, Take,
-publish gate, publish) as soon as it is found, with every gate and check standing whole. The
-regular set still waits for the pick, and the pick times above stand unchanged for it.
-
 A pick that comes in late is still published by the next hourly run, so a missed time is not lost.
 If no new pick has come in for 7 hours, the next six-hour publish run fails on purpose with
 "The picking AI missed its run", so nobody can miss it.
@@ -124,6 +116,25 @@ If the push is refused because the branch moved, run `git pull --rebase origin n
 After the next run (hourly at :05 or the six-hour publish), `report.txt` on `pipeline-state` shows
 `PICKS: batch <your batch_id> by <you>: entered N`, then the build, `published to main`, and the
 live-page check. The stories appear on https://news.followyourwill.com.
+
+## The scout order and the fast road (Will's order, 2026-12-06, GZ-2026-12-06-0067)
+
+The scout order: independent sources stand first in every scout pass, ahead of outlet
+pickup. The witness and local tier, and the independent outlets of record (the repo's
+scout source list, `pipeline/sources.json`), stand before wire and outlet aggregation.
+A story found first by an independent source is credited to that find, not to the
+outlet that picks it up later.
+
+The fast trigger: a scout find from an independent source at importance 8 or above
+does not wait for the six-hour cycle or for a pick time in the table above. On the
+scout's delivery it runs the fast chain (verification, the image under the four
+rulings of 2026-12-05, Bolt's Take at entry, the record complete, the publish gate,
+and publish as a single-story out-of-cycle build and push), and Will's order is the
+authorization for its publish. The publish half of the chain stands in
+`build/RUNBOOK.md` section 6 under "The fast road"; the invocation is
+`python3 build/build.py --fast ID`. A qualifying find is not held for a pick batch:
+enter it complete, Take standing, and run the fast road. The pick keeps carrying the
+regular day set on the schedule above, unchanged.
 
 ## Rules every picker follows
 

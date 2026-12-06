@@ -773,6 +773,75 @@ catch-up records nothing it did not land. A catch-up
 admission stands in its admission day's front-page day set
 on the same ledger basis as a cycle admission.
 
+The fast road (Will's order, 2026-12-06, GZ-2026-12-06-0067):
+beside the cycle and the named catch-up stands a third
+admission road, for one story at a time. Its trigger is a
+scout find from an independent source at importance 8 or
+above. Independent stands in the scout order's terms (the
+scout order stands on its face in PICKS.md and in
+scouts/README.md): independent sources stand first in every
+scout pass, ahead of outlet pickup -- the witness and local
+tier, and the independent outlets of record, the repo's scout
+source list at pipeline/sources.json, before wire and outlet
+aggregation. A find at that standing does not wait for the
+six-hour cycle or the pick pass. Will's order is the
+authorization for the fast road's publishes; no per-story
+owner order stands between a qualifying find and its publish,
+as one does on the catch-up road. On the scout's delivery the
+chain runs in order:
+
+1. Verification: the find is checked, its mark set (Proven or
+Unconfirmed, never upgraded past the check), and its check
+note written on the record.
+2. The image, under the four rulings of 2026-12-05: the
+event's own photograph first; where none verifies, a real
+credited representative photograph; any related real credited
+photograph is better than none; and more than one photograph
+where the story's weight calls for it. No AI-generated image
+ever carries a story, and the credit names the photograph's
+true origin.
+3. Bolt's Take at entry: the commentary stands on the record
+as the record is entered, in the Take form (the receipts
+lined up plain, then who benefited, then the closing
+question).
+4. The record complete and entered: headline, summary,
+sources, a date the face of the post can show, and the pick
+mark standing, so the record stands in the pull as a picked
+record carrying every leg the gate reads.
+5. The publish gate, whole: after the pull (step 1), run
+`python3 build/build.py --fast ID` with the one story's id
+in place of the cycle's admission step. The invocation
+judges the trigger from the record (importance and the
+independent standing, read as above) and runs the publish
+gate whole -- the image, the sources, the date, and the
+commentary, with the article-standard fields beside them.
+Where any leg misses, the run refuses the story with the
+leg named and admits nothing, story or article: on this
+road the gate stands before the publish, not beside it.
+6. Publish: the single-story out-of-cycle build and push,
+on the same hosting leg as a cycle. The ledger records the
+admission under the basis "admitted by fast road (order
+GZ-2026-12-06-0067)", its article riding under the same
+naming, so the record shows the road the admission took.
+
+The cadence numbers govern the cycle's day set only and
+never bind the fast road: the twelve a day, the stretch
+allowances, and the per-cycle governor of five all stand
+untouched for cycles, and the six-hour cycle keeps carrying
+the regular day set unchanged; the fast road is an addition,
+not a change to the cycle. A named story already standing
+takes its article completion on this road where the gate
+passes whole. The run's report names the story's standing in
+its fast block: admitted, already standing, or refused, with
+the reason and any missing legs on its face. A refused story
+waits where it stands: cure the record and invoke the road
+again, or let the ordinary pick carry the story in its own
+time. Speed on this road comes from removing waiting, never
+from skipping checks: the gate and the freshness checks
+stand whole, exactly as on the other roads. One road stands
+per run: --fast with --catch-up or --render-only in one run
+fails the run before anything is admitted.
+
 The bench (rule, 2026-12-04): the bench is the set of stories
 the desk has picked and the site has not yet published --
 picked on the record, standing in no ledger entry's published
@@ -820,49 +889,3 @@ flag opens only per section 4. Titles and descriptions on the
 pages stand as placeholders of record, filled from each story's
 own headline and summary, until the Writing gate's wording lands
 through the Search desk's lane.
-
-## The fast road (Will's ruling, 2026-12-06, order GZ-2026-12-06-0067)
-
-Beside the six-hour cycle stands a shorter road for one kind
-of find. The trigger: a find from an independent source,
-standing at importance 8 or above. A find that meets the
-trigger does not wait for its cycle, and does not wait for
-a pick pass. It runs one short chain, in this order:
-verification, image, Take, publish gate, publish. The chain
-starts when the find lands, and each step hands to the next
-with no scheduled wait between them: the two waits the road
-removes are the cycle wait and the pick-pass wait, named as
-such.
-
-The checks stand whole on the fast road. The publish gate
-keeps its four legs: (1) the image, (2) the sources, (3)
-the date, (4) the commentary. The freshness checks stand
-as they stand for the cycle. The road's speed comes from
-removing waiting only; no check is skipped, shortened, or
-read lighter because the road is fast. A fast-road record
-that fails a leg holds exactly as a cycle record holds,
-named in the report with its missing legs.
-
-The regular set is untouched by this road: a story that
-does not meet the trigger still travels the six-hour picked
-cycle on the standing cadence, and the cycle's allowances
-and counts govern it as before. A fast-road publish counts
-against the day's twelve like a publish on any road, on
-the publish ledger's basis.
-
-### The baseline the fast road beats
-
-The waits below are the standing delays on the regular
-road, as the News desk's record names them (2026-12-06).
-The fast road exists to beat them for a triggered find, by
-removing the wait, never by removing a check.
-
-1. The scout interval: up to about three hours by day,
-   and longer overnight, on the ten-search rhythm.
-2. The pick pass: historically late or absent; on
-   December 5 it never ran.
-3. The cycle wait: up to six hours after a pick, while a
-   picked story waits for its cycle.
-4. The hand waits between the steps: entry, image hunt,
-   Take, pull, build, and push.
-5. The approval-card waits on pushes.

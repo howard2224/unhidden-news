@@ -160,6 +160,21 @@ Cases:
      shows the render day already admitted at the day's
      allowance, the same bench and pool standing carries
      day_complete and raises no headline.
+  Z. the fast road (Will's order, 2026-12-06,
+     GZ-2026-12-06-0067): a complete record from an independent
+     source (the local tier) at importance 8 or above publishes
+     through the --fast road's run_fast alone, story and article
+     together under the fast basis, counted apart from the
+     cycle's day count, and nothing else in the run's set moves;
+     a record missing a publish-gate leg is refused with the leg
+     named and admitted never, story or article; a record below
+     importance 8 is refused on its standing, and an outlet
+     record whose source stands outside the independent outlets
+     of record is refused on its source, each named in the run's
+     fast block; an outlet record whose source stands among the
+     independent outlets of record qualifies; and a named id
+     that is not picked, and one not in the pull at all, are
+     admitted never and named.
 """
 import json
 import re
@@ -1336,6 +1351,109 @@ def main():
           y_info["bench"]["bench_at_start"] == 1
           and y_info["bench"]["pool_unpicked"] == 2
           and y_info["admitted_story_ids"] == [9504], failures)
+
+    # Case Z: the fast road (Will's order, 2026-12-06,
+    # GZ-2026-12-06-0067), as the header names it. One story,
+    # out of cycle: the trigger judged from the record, the
+    # publish gate whole before the publish, and every refusal
+    # named on the face of the run's fast block.
+    z_today = NOW.astimezone(B.CT).strftime("%Y-%m-%d")
+    z_img = dict(image_url=img, image_credit="Ground Photographer",
+                 image_alt="A fixture photograph for the fast record")
+    z_ok = record(id=9701, slug="9701-fixture-z-fast",
+                  site_pick=True, headline="Z fast fixture",
+                  source_type="local",
+                  source_name="Fixture Local Desk",
+                  importance=9, picked_date="2026-12-06", **z_img)
+    z_gate = record(id=9702, slug="9702-fixture-z-gate",
+                    site_pick=True, headline="Z gate fixture",
+                    source_type="local",
+                    source_name="Fixture Local Desk",
+                    importance=9, picked_date="2026-12-06",
+                    commentary="", **z_img)
+    z_low = record(id=9703, slug="9703-fixture-z-low",
+                   site_pick=True, headline="Z low fixture",
+                   source_type="local",
+                   source_name="Fixture Local Desk",
+                   importance=7, picked_date="2026-12-06", **z_img)
+    z_outlet = record(id=9704, slug="9704-fixture-z-outlet",
+                      site_pick=True, headline="Z outlet fixture",
+                      source_type="outlet",
+                      source_name="Fixture Wire Roundup",
+                      importance=10, picked_date="2026-12-06",
+                      **z_img)
+    z_picked = [z_ok, z_gate, z_low, z_outlet]
+    z_all_ids = {a["id"] for a in z_picked} | {9706}
+
+    z_ledger = {"road_start": None, "stories": {}}
+    z_standing, z_article_ids, z_info = B.run_fast(
+        z_picked, z_ledger, NOW, 9701, all_ids=z_all_ids)
+    z_entries = z_ledger["stories"]
+    check("Z qualifying record publishes through the fast road",
+          z_info["fast"] == {"named_id": 9701, "admitted": True,
+                             "already_standing": False,
+                             "refused": None}
+          and z_info["admitted_story_ids"] == [9701]
+          and z_entries["9701"]["story_published"] == z_today
+          and z_entries["9701"]["story_basis"] == B.FAST_BASIS
+          and z_entries["9701"]["article_published"] == z_today
+          and z_entries["9701"]["article_basis"].startswith(
+              B.FAST_BASIS)
+          and [a["id"] for a in z_standing] == [9701]
+          and z_article_ids == {9701}, failures)
+    check("Z fast admissions count apart from the cycle count",
+          z_info["day_fast_admissions"] == 1
+          and z_info["day_story_admissions"] == 0, failures)
+    check("Z nothing else in the run's set moves",
+          all(z_entries[str(i)]["story_published"] is None
+              for i in (9702, 9703, 9704)), failures)
+
+    z_ledger_g = {"road_start": None, "stories": {}}
+    _, _, z_info_g = B.run_fast(
+        z_picked, z_ledger_g, NOW, 9702, all_ids=z_all_ids)
+    check("Z a record missing a gate leg is refused with the leg named",
+          z_info_g["fast"]["admitted"] is False
+          and z_info_g["fast"]["refused"]["missing"] == ["commentary"]
+          and z_ledger_g["stories"]["9702"]["story_published"] is None
+          and z_ledger_g["stories"]["9702"]["article_published"]
+          is None, failures)
+
+    z_ledger_l = {"road_start": None, "stories": {}}
+    _, _, z_info_l = B.run_fast(
+        z_picked, z_ledger_l, NOW, 9703, all_ids=z_all_ids)
+    check("Z a record below the importance floor is refused on its standing",
+          z_info_l["fast"]["admitted"] is False
+          and "importance 7" in z_info_l["fast"]["refused"]["reason"]
+          and z_ledger_l["stories"]["9703"]["story_published"]
+          is None, failures)
+
+    z_ledger_o = {"road_start": None, "stories": {}}
+    _, _, z_info_o = B.run_fast(
+        z_picked, z_ledger_o, NOW, 9704, all_ids=z_all_ids)
+    check("Z an outlet outside the independent outlets of record is refused on its source",
+          z_info_o["fast"]["admitted"] is False
+          and "independent" in z_info_o["fast"]["refused"]["reason"]
+          and z_ledger_o["stories"]["9704"]["story_published"]
+          is None, failures)
+
+    z_listed = record(id=9705, slug="9705-fixture-z-listed",
+                      site_pick=True, headline="Z listed fixture",
+                      source_type="outlet", source_name="ProPublica",
+                      importance=8, picked_date="2026-12-06",
+                      **z_img)
+    check("Z an outlet among the independent outlets of record qualifies",
+          B.fast_qualification(z_listed) == (True, ""), failures)
+
+    z_ledger_n = {"road_start": None, "stories": {}}
+    _, _, z_info_n = B.run_fast(
+        z_picked, z_ledger_n, NOW, 9706, all_ids=z_all_ids)
+    _, _, z_info_x = B.run_fast(
+        z_picked, {"road_start": None, "stories": {}}, NOW, 9999,
+        all_ids=z_all_ids)
+    check("Z named ids outside the picked set are admitted never and named",
+          z_info_n["fast"]["refused"]["reason"] == "not picked"
+          and z_info_x["fast"]["refused"]["reason"]
+          == "not in the pull", failures)
 
     print(json.dumps({"fixture_failures": failures}))
     return 1 if failures else 0

@@ -25,6 +25,8 @@ The list is in `scouts/roster.json`, and each scout has one profile in `scouts/p
 
 Every feed in `pipeline/sources.json` has exactly one owner scout. A test checks that (`pipeline/tests/test_investigators.py`).
 
+**The scout order (Will's order, 2026-12-06, GZ-2026-12-06-0067):** independent sources stand first in every scout pass, ahead of outlet pickup. The witness and local tier, and the independent outlets of record (the feeds in `pipeline/sources.json`), stand before wire and outlet aggregation. Hunt the independent source first; where an outlet and an independent source both carry a story, the find is credited to the independent source, and the outlet's pickup is coverage, not the find.
+
 ## 2. When to run
 
 Four runs a day, each before a pick time so the finds can reach the shortlist:
@@ -59,8 +61,6 @@ A find needs at least one of these signs, written in its `sidelined.sign` field,
 - **pattern**: separate signals pointing the same way that nobody has connected. Proof: the dots (see the PATTERN rule in section 5).
 
 Loud and everywhere is not sidelined, however important. Leave those to the feed timer.
-
-What to hunt first, in Will's own requests (most controversial and hidden first, source priority, the distraction test, quiet rule changes, censored angles): `scouts/SKILLS.md`, S16. The shortlist ranks finds with sidelined proof first, so the `sidelined` field is what gets a find picked.
 
 ## 5. The find format
 
@@ -108,6 +108,8 @@ If the push is refused because someone else pushed first, run `git pull --rebase
 Add one line to `RUNS-LOG.md` on the same branch: the time in UTC, the scout id, how many finds, and "clones" or "lanes in order".
 
 Lines older than 7 days are dropped by the pipeline anyway, so you may delete them from your file.
+
+**The fast trigger (Will's order, 2026-12-06, GZ-2026-12-06-0067):** a find from an independent source (its tier, its `source_type` of local or witness, or its source's place on `pipeline/sources.json`) on a story that stands at the top of the importance scale, 8 or above as the desk enters it, does not wait for the next run or the next pick. Hand the find to the desk at once, on delivery, for the fast chain: verification, the image under the four rulings of 2026-12-05, Bolt's Take at entry, the record complete, the publish gate, and publish as a single-story out-of-cycle build and push. The publish half stands in `build/RUNBOOK.md` section 6 under "The fast road". The check in this section still stands first: a find that fails the check never rides the fast road.
 
 ## 7. Rules every clone follows
 

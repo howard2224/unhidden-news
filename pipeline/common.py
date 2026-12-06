@@ -2,8 +2,9 @@
 
 The pipeline runs on GitHub's timer from .github/workflows/news-pipeline.yml:
   scout.py      hourly: reads the fixed feed list, saves new finds
-  pick.py       every six hours: ranks finds by rules, asks the AI to pick
-                the best, enters and marks them in build/input/repo-picks.json
+  pick.py       hourly: ranks finds by rules and writes the shortlist (top 30);
+                then, when an AI has pushed a new picks batch to the news-picks
+                branch, enters those picks in build/input/repo-picks.json
   check_live.py after the publish: reads the live page and fails loudly
                 when the new stories or their images are missing
 """
@@ -28,6 +29,12 @@ FINDS = STATE / "finds.jsonl"
 STATE_FILE = STATE / "state.json"
 LAST_RUN = STATE / "last-run.json"
 PICKS = ROOT / "build" / "input" / "repo-picks.json"
+SHORTLIST = STATE / "shortlist.json"
+SHORTLIST_MD = STATE / "shortlist.md"
+# The picks an AI writes (any AI, see PICKS.md) live on their own branch, news-picks,
+# checked out read-only by run.sh into NEWS_PICKS_DIR. The pipeline never writes there.
+PICKS_DIR = Path(os.environ.get("NEWS_PICKS_DIR") or (PIPE / "news-picks"))
+PICKS_FILE = PICKS_DIR / "picks.json"
 INPUT_DIR = ROOT / "build" / "input"
 LEDGER = ROOT / "publish-ledger.json"
 CT = ZoneInfo("America/Chicago")

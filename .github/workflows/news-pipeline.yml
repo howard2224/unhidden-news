@@ -1,9 +1,10 @@
 # Unhidden News on GitHub's timer (Will's order, 2026-12-05): the whole pipeline
-# runs here. Hourly the scouts read the fixed feed list; every six hours the run
-# ranks the finds by rules, asks the AI only to judge (pick the best, write the
-# summaries, judge photo fit), enters and marks the picks, builds and publishes
-# the site, and checks the live page. Any skipped or empty step fails the run.
-# The AI key is the ANTHROPIC_API_KEY repo secret, set by Will or Kali.
+# runs here. Hourly the scouts read the fixed feed list and the rules write the
+# shortlist (top 30) to the pipeline-state branch. Any AI picks up to 12 from it
+# every six hours and pushes picks.json to the news-picks branch (PICKS.md). The
+# next run enters its share of those picks, builds and publishes the site, and
+# checks the live page. No AI key is used (Will, 2026-12-06). The six-hour runs
+# fail loudly when no picks batch has come in for 7 hours.
 name: News pipeline
 
 on:
@@ -42,10 +43,9 @@ jobs:
         with:
           python-version: "3.12"
       - name: Install
-        run: pip install --quiet anthropic pillow
+        run: pip install --quiet pillow
       - name: Run the pipeline
         env:
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           GH_TOKEN: ${{ github.token }}
           # Social accounts: each platform posts only once its secrets are set and it is switched on
           # in pipeline/social.json. Will or Kali sets these; nobody else handles them.

@@ -2,7 +2,8 @@
 
 Read this first if you were handed this repo and asked to "run Unhidden News". It says what the
 company is, what runs by itself, how to run each step by hand, where the rules live, and what to do
-when something breaks. The plan and who owns what is in [PLAN.md](PLAN.md).
+when something breaks. The plan and who owns what is in [PLAN.md](PLAN.md). The six-hour story pick, which any AI can do,
+is in [PICKS.md](PICKS.md).
 
 ## What the company is
 
@@ -18,8 +19,9 @@ Everything runs from one GitHub Actions workflow, `.github/workflows/news-pipeli
 
 | Step | Mode | When | What it does |
 |---|---|---|---|
-| Scouts | `scout` | every hour at :05 | Reads the feed list in `pipeline/sources.json`, saves new finds |
-| Pick and publish | `publish` | 7:20 PM, 1:20 AM, 7:20 AM, 1:20 PM | Scouts once more, ranks finds by rules, asks the AI to judge only (pick, summarize, judge photo fit), enters the picks in `build/input/repo-picks.json`, builds the site with `build/build.py --catch-up <ids>`, pushes to `main`, checks the live page, then queues social posts |
+| Scouts and shortlist | `scout` | every hour at :05 | Reads the feed list in `pipeline/sources.json`, saves new finds, ranks them by rules and writes the top 30 to `shortlist.json` and `shortlist.md` on `pipeline-state`. If an AI pushed a new picks batch since the last run, it publishes it (as below) |
+| The pick | not a workflow: any AI | 6:50 PM, 12:50 AM, 6:50 AM, 12:50 PM | An AI reads the shortlist, picks up to 12 best first and pushes `picks.json` to the `news-picks` branch. Steps, format and where the schedule left off: [PICKS.md](PICKS.md) |
+| Publish | `publish` | 7:20 PM, 1:20 AM, 7:20 AM, 1:20 PM | Scouts and shortlist once more, enters this run's share of the newest picks batch in `build/input/repo-picks.json`, builds the site with `build/build.py --catch-up <ids>`, pushes to `main`, checks the live page, then queues social posts. Fails loudly if no picks batch came in for 7 hours |
 | Social | `social` | every hour at :35 | Queues posts for newly published stories and posts the ones that are due, on platforms that are switched on and have their secrets |
 | SEO | part of `publish` | with every build | The build writes `sitemap.xml`, `news-sitemap.xml`, `feed.xml`, canonical addresses, meta descriptions and NewsArticle structured data; the live check fails the run if a new story lacks any of them |
 | Videos | not built yet | | Placeholder: see PLAN.md job V1 |
@@ -42,12 +44,14 @@ count against it (read from `publish-ledger.json`).
 
 | Secret | Needed for |
 |---|---|
-| `ANTHROPIC_API_KEY` | The AI judgment step. Without it every publish run fails at the pick step on purpose. |
 | `BLUESKY_HANDLE`, `BLUESKY_APP_PASSWORD` | Posting to Bluesky |
 | `X_API_KEY`, `X_API_SECRET`, `X_ACCESS_TOKEN`, `X_ACCESS_SECRET` | Posting to X (needs a paid X API plan) |
 | `FACEBOOK_PAGE_ID`, `FACEBOOK_PAGE_TOKEN` | Posting to a Facebook Page |
 | `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID` | Posting to a Telegram channel |
 | `MASTODON_URL`, `MASTODON_TOKEN` | Posting to Mastodon |
+
+No AI key is used anywhere: the pick is done by an AI from outside, through the `news-picks`
+branch (Will, 2026-12-06). If an `ANTHROPIC_API_KEY` secret was ever added, it is no longer read.
 
 A platform posts only when both are true: its secrets are set, and `"enabled": true` for it in
 `pipeline/social.json`.
@@ -57,7 +61,7 @@ A platform posts only when both are true: its secrets are set, and `"enabled": t
 - From GitHub: Actions, "News pipeline", Run workflow, pick `publish`, `scout` or `social`.
 - Without the Actions page: change any text in `pipeline/run-now` and push it to `main`; that
   starts a publish run.
-- On a machine: `pip install anthropic pillow`, then `bash pipeline/run.sh publish` from the repo
+- On a machine: `pip install pillow`, then `bash pipeline/run.sh publish` from the repo
   root (it pushes, so only with write access). Offline tests: `python3 -m unittest discover -s pipeline/tests`.
 
 ## How to check that it worked
@@ -67,6 +71,8 @@ A platform posts only when both are true: its secrets are set, and `"enabled": t
 - The publish run's own live check reads https://news.followyourwill.com and fails unless each new
   story is on the front page, its page at `/articles/<slug>/` loads with its search tags, its image
   is a real picture, and it is in the news sitemap.
+- The pick schedule's state: the last line of `PICKS-LOG.md` on `news-picks` (last pick made) and
+  `last_applied_batch` in `state.json` on `pipeline-state` (last pick used).
 - The run state (finds, picked ids, the social queue) is also on `pipeline-state`, so `main` only
   changes when something is published.
 
@@ -74,7 +80,9 @@ A platform posts only when both are true: its secrets are set, and `"enabled": t
 
 | Report says | What it means | What to do |
 |---|---|---|
-| `the ANTHROPIC_API_KEY repo secret is not set` | The AI step could not run | Ask Will or Kali to set the secret. Never paste a key anywhere else. |
+| `The picking AI missed its run` | No picks batch on `news-picks` for 7 hours | Do the pick now as [PICKS.md](PICKS.md) says; the next hourly run publishes it. Then check whoever runs the six-hour pick |
+| `PICKS note: pick N ...` | One pick in the batch was skipped (wrong key, already picked, unknown beat) | Fix it in the next batch; the rest were used |
+| `picks batch <id> had no usable picks` | Every pick in the batch was refused | Read the notes above it and write a new batch with a new `batch_id` |
 | `SCOUT feed error: <name>` | One feed did not answer or is not a feed | Find its current feed address; if it refuses robots, set `"enabled": false` with `off_because` |
 | `no new scout finds to pick from` | Scouts found nothing new in 48 hours | Check the scout reports; add or fix feeds |
 | `push raced another commit` then FAIL | Another publisher (Muse's site cycle) pushed at the same time three times | Run publish again by hand; see PLAN.md decision D2 |

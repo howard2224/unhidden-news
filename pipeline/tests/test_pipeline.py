@@ -4,7 +4,6 @@ import json
 import os
 import sys
 import tempfile
-import types
 import unittest
 from datetime import datetime, timezone
 from pathlib import Path
@@ -34,30 +33,19 @@ class Sandbox(unittest.TestCase):
         t = Path(self.tmp.name)
         (t / "build" / "input").mkdir(parents=True)
         self.saved = {k: getattr(C, k) for k in ("ROOT", "STATE", "FINDS", "STATE_FILE", "LAST_RUN", "PICKS",
-                                                 "INPUT_DIR", "LEDGER")}
+                                                 "INPUT_DIR", "LEDGER", "SHORTLIST", "SHORTLIST_MD",
+                                                 "PICKS_DIR", "PICKS_FILE")}
         C.ROOT, C.STATE = t, t / "pipeline" / "state"
         C.FINDS, C.STATE_FILE, C.LAST_RUN = C.STATE / "finds.jsonl", C.STATE / "state.json", C.STATE / "last-run.json"
         C.PICKS, C.INPUT_DIR, C.LEDGER = t / "build/input/repo-picks.json", t / "build/input", t / "publish-ledger.json"
-        self.key = os.environ.pop("ANTHROPIC_API_KEY", None)
+        C.SHORTLIST, C.SHORTLIST_MD = C.STATE / "shortlist.json", C.STATE / "shortlist.md"
+        C.PICKS_DIR = t / "news-picks"
+        C.PICKS_FILE = C.PICKS_DIR / "picks.json"
 
     def tearDown(self):
         for k, v in self.saved.items():
             setattr(C, k, v)
-        if self.key is not None:
-            os.environ["ANTHROPIC_API_KEY"] = self.key
         self.tmp.cleanup()
-
-
-def fake_client(answer):
-    class Client:
-        class beta:
-            class messages:
-                @staticmethod
-                def create(**kw):
-                    Client.kwargs = kw
-                    return types.SimpleNamespace(stop_reason="end_turn",
-                                                 content=[types.SimpleNamespace(type="text", text=json.dumps(answer))])
-    return Client()
 
 
 class TestScout(Sandbox):
@@ -77,37 +65,79 @@ class TestPick(Sandbox):
         ledger = {"stories": {str(i): {"story_published": "2026-12-05"} for i in range(11)}}
         self.assertEqual(pick.allowance(NOW, rules, ledger)[0], 1)
 
-    def test_no_key_fails_loudly(self):
-        with self.assertRaises(RuntimeError) as err:
-            pick.ai_pick([{"key": "k", "image_url": None, "title": "t", "text": "", "source_name": "s",
-                           "tier": "primary", "beat": "Money & Power"}], 1, {})
-        self.assertIn("ANTHROPIC_API_KEY", str(err.exception))
-
-    def test_run_enters_complete_record_marked_picked(self):
+    def _find(self):
         f = dict(scout.parse_feed(RSS, FEED)[0], found_at=C.iso(NOW), status="new")
         C.save_finds([f])
-        answer = {"picks": [{"key": f["key"], "headline": "Lender fined — hidden fees", "summary": "A regulator fined a lender.",
-                             "beat": "Money & Power", "importance": 8, "why": "primary", "image_fits": True,
-                             "image_note": "photo of the lender"}], "passed_over": ""}
-        client = fake_client(answer)
-        code, report = pick.run(now=NOW, client=client, fetcher=lambda *a, **k: (b"", "text/html"))
+        return f
+
+    def _batch(self, key, batch_id="2026-12-06T00:50Z", **extra):
+        pick_ = {"key": key, "headline": "Lender fined — hidden fees", "summary": "A regulator fined a lender.",
+                 "beat": "Money & Power", "importance": 8, "why": "primary", "image_fits": True,
+                 "image_note": "photo of the lender"}
+        pick_.update(extra)
+        C.save_json(C.PICKS_FILE, {"batch_id": batch_id, "picked_at": "2026-12-06T00:50:00Z",
+                                   "picked_by": "test AI", "shortlist_id": "x", "picks": [pick_], "passed_over": ""})
+
+    def test_shortlist_uses_rules_only_and_writes_both_files(self):
+        f = self._find()
+        code, doc = pick.make_shortlist(now=NOW, fetcher=lambda *a, **k: (b"", "text/html"))
+        self.assertEqual(code, 0)
+        self.assertEqual([c["key"] for c in doc["candidates"]], [f["key"]])
+        self.assertEqual(doc["pick_count"], 12)
+        self.assertEqual(json.loads(C.SHORTLIST.read_text())["shortlist_id"], doc["shortlist_id"])
+        md = C.SHORTLIST_MD.read_text()
+        self.assertIn(f["key"], md)
+        self.assertIn("PICKS.md", md)
+        self.assertEqual(C.load_finds()[0]["status"], "new")  # the shortlist marks nothing
+
+    def test_apply_enters_complete_record_marked_picked(self):
+        f = self._find()
+        self._batch(f["key"])
+        code, report = pick.apply_picks(now=NOW, require=True)
         self.assertEqual(code, 0)
         self.assertEqual(report["picked_ids"], [C.FIRST_REPO_ID])
-        self.assertEqual(client.kwargs["model"], "claude-opus-5-5")
         art = json.loads(C.PICKS.read_text())["articles"][0]
         self.assertTrue(art["site_pick"])
         self.assertEqual(art["mark"], "Proven")
         self.assertNotIn("—", art["headline"])
+        self.assertIn("test AI", art["pick_road"])
         for field in ("summary", "covered_by", "missed_groups", "source_url", "verification_note"):
             self.assertTrue(art[field], field)
         self.assertEqual(art["image_url"], "https://example.org/a.jpg")
         self.assertEqual(C.load_finds()[0]["status"], "picked")
         self.assertEqual(pending.pending(NOW), [C.FIRST_REPO_ID])
+        # the same batch is never entered twice; a run inside 7 hours passes quietly
+        code, report = pick.apply_picks(now=NOW, require=True)
+        self.assertEqual(code, 0)
+        self.assertEqual(report["picked_ids"], [])
 
-    def test_no_finds_fails_loudly(self):
-        code, report = pick.run(now=NOW, client=fake_client({"picks": [], "passed_over": ""}))
+    def test_publish_run_without_picks_fails_loudly(self):
+        code, report = pick.apply_picks(now=NOW, require=True)
         self.assertEqual(code, 1)
-        self.assertIn("no new scout finds", report["error"])
+        self.assertIn("PICKS.md", report["error"])
+        code, report = pick.apply_picks(now=NOW, require=False)  # the hourly run only notes it
+        self.assertEqual(code, 0)
+
+    def test_bad_picks_are_refused(self):
+        f = self._find()
+        self._batch("not-a-key")
+        code, report = pick.apply_picks(now=NOW)
+        self.assertEqual(code, 1)
+        self.assertIn("no usable picks", report["error"])
+        self._batch(f["key"], batch_id="b2", beat="Sports")
+        code, report = pick.apply_picks(now=NOW)
+        self.assertEqual(code, 1)
+        self.assertTrue(any("five beats" in p for p in report["problems"]))
+
+    def test_apply_takes_only_this_runs_share(self):
+        f = self._find()
+        self._batch(f["key"])
+        ledger = {"stories": {str(i): {"story_published": "2026-12-05"} for i in range(12)}}
+        C.save_json(C.LEDGER, ledger)
+        code, report = pick.apply_picks(now=NOW)
+        self.assertEqual(code, 0)
+        self.assertEqual(report["picked_ids"], [])
+        self.assertIn("cap", report["note"])
 
 
 class TestCheckLive(Sandbox):
@@ -127,7 +157,7 @@ class TestCheckLive(Sandbox):
         self.assertTrue(any("image fails" in p for p in problems))
 
     def test_pick_failure_is_a_check_failure(self):
-        self.assertTrue(check_live.check({"error": "the AI pick step was skipped"}))
+        self.assertTrue(check_live.check({"error": "no new picks batch"}))
 
 
 if __name__ == "__main__":

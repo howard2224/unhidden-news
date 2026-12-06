@@ -1,0 +1,5 @@
+News pipeline: scout run at 2026-12-06T11:44:20Z
+== scouts
+SCOUT: read 22 of 23 feeds, saved 36 new finds
+SCOUT feed error: HumAngle: HTTPError: HTTP Error 429: Too Many Requests
+RESULT: PASS

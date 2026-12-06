@@ -469,6 +469,82 @@ stands outside this cure, on the Road A pass's ground. The
 record, the pull, and the ledger stand untouched by the
 pass.
 
+Image resizing (Will's ruling, 2026-12-06: "The images
+always need resizing"): the contain rule above is the
+safety net, not the fit itself. Every photograph placed on
+the site is resized to fit its slot as a standing step of
+the build, so a photograph meets its slot at the slot's own
+shape and no matting or cropping stands between the reader
+and the picture. The slots: the card slot stands at 3:2,
+and the lead slot and the article head slot stand at 16:9
+(the standing CSS geometry). The step runs inside build.py,
+over the standing set, before the render, on every run,
+cycles included:
+
+1. For every story the photograph roads carry (the record's
+   own image, or a Road A recovery in
+   build/source-images.json), take the source photograph
+   from its standing address.
+2. Produce two derivatives with PIL: the card derivative at
+   900 by 600 (the 3:2 slot) and the head derivative at
+   1280 by 720 (the 16:9 slot). A source wider or taller
+   than the slot is cropped around its focus center (the
+   image's center weighted toward its busiest band, so the
+   subject stands inside the window) and resized straight
+   to the slot's size; a source already at the slot's
+   aspect takes a straight resize with no crop.
+3. The derivatives stand under the site's assets in one
+   naming shape: assets/img/story-<id>-card.jpg and
+   assets/img/story-<id>-head.jpg. The pages reference the
+   card derivative in every card slot and the head
+   derivative in the lead and article head slots; the head
+   derivative is also the story's link thumbnail (og:image,
+   twitter:image, and the schema image field, one value in
+   all three).
+4. The step keeps a manifest at build/img-derivatives.json
+   naming the source address each derivative was made from.
+   A run reuses a derivative whose source stands unchanged,
+   with both files standing at the slot sizes, and remakes
+   only what moved; the manifest is build state in the
+   overlay's class, never a record edit.
+5. A source the step cannot fetch, or whose bytes are not
+   an image the build can decode, names its story on the
+   fallback road: the story renders its standing address
+   under the contain rule, and the run's report names the
+   story and the cause in its resize_fallbacks map, every
+   run, never silently. Two standings of record: story 174's
+   source serves an HTML page at its image address, so 174
+   stands on the fallback road until the Road A recovery
+   lands a real photograph for it; and an AVIF source (story
+   47's overlay photograph) decodes through ffmpeg, which
+   the step falls to where PIL cannot identify the bytes,
+   with heif-convert behind it. A story that leaves the
+   fallback road (its source cured, or a recovery landed)
+   takes its derivatives on the next run on its own.
+6. The branded cards stand outside the step whole: a card
+   is the site's own composed graphic, not a photograph, and
+   it keeps its own geometry (1200 by 630) and its own
+   ground (the cardfit class, standing on the card road's
+   figures only, takes the ink ground #121212 under the
+   contain rule, so the card letterboxes whole on its own
+   field). The photograph slot's ground is the page's band.
+
+The census asserts the whole shape on every run: the
+contain rule stands in the CSS and no cover rule stands;
+the cardfit ground stands exactly on the card road's
+figures across the rendered pages, in both directions; and
+every photograph the step carries stands with both
+derivatives at the slots' exact sizes, while a story named
+on the fallback road carries none. The fixture carries the
+step's cases as Case X (a wide source, a tall source, a
+matching source, and an unfetchable-named source whose
+bytes are not an image). The derivative files are binaries:
+on the push-files road they travel the GitHub web-upload
+road and are committed before the text push that references
+them, each verified serving; on the repo's own git publish
+road they ride the tree whole. The record, the pull, and
+the ledger stand untouched by the step.
+
 Story 119's image (note, 2026-12-03): story 119 stands on
 the house card by the standing rule; its record carries no
 image and never has; its source offers no story image, its
@@ -589,7 +665,17 @@ the whole road in order: pull (step 1), admit against the ledger
 and render with census (step 2), push to the GitHub Pages
 destination, and verify at the live address (the served front
 page carries the day's picks at its head and the standing
-catalogue behind them). The desk's pickbest runs on the Space
+catalogue behind them). One guard stands at the head of every
+local cycle, named here after the 2026-12-06 divergence: before
+the render, compare the tree's build/build.py against repo
+main's build/build.py (the git blob hashes). Where the two
+differ, the cycle stops before the push and reports the
+divergence by name; the builder is never edited in a cycle,
+and a builder change lands on its own push first, so the tree
+and the repo head carry one builder before any cycle builds on
+it. The Actions road carries its own form of the same guard:
+pipeline/run.sh resets its checkout to the newest main before
+every build attempt. The desk's pickbest runs on the Space
 side on its own six-hour schedule beside the Space's hourly
 refresh, which stands untouched: the refresh is the record's own
 cadence and keeps the full record current for the pick to draw
@@ -686,6 +772,40 @@ is written back only when the census passes, so a failed
 catch-up records nothing it did not land. A catch-up
 admission stands in its admission day's front-page day set
 on the same ledger basis as a cycle admission.
+
+The bench (rule, 2026-12-04): the bench is the set of stories
+the desk has picked and the site has not yet published --
+picked on the record, standing in no ledger entry's published
+standing. The desk marks its picks before the day's first
+cycle runs, so each day opens with the day's bench standing;
+a cycle then admits from the bench against the day's
+allowance, and what the allowance does not reach stays on the
+bench for a later cycle. Every run counts the bench before
+anything is admitted and carries the count on its report, on
+every road alike (a cycle, a named catch-up, a render-only
+pass): `bench_at_start`, the bench's size at the run's start,
+with the bench's ids beside it; and `pool_unpicked`, the
+pull's records the desk has not picked, with
+`pool_unpicked_pictured` naming how many of those carry a
+photograph (on the record or through a Road A entry) and so
+stand ready for the pick to mark. The floor rule: the bench
+never stands at zero while pictured admissible stories stand
+unpicked. Where a run opens on exactly that standing -- the
+bench at zero and pictured stories waiting in the pool -- the
+run's report carries the headline EMPTY BENCH on its face,
+ahead of the run's account of itself, and the run admits
+nothing new, because nothing stands picked for it to admit.
+The headline fires on that one condition and no other: a
+bench at zero with no pictured story in the pool is a quiet
+pool, and the report carries the counts with no headline. A
+report whose bench stands above zero, or whose pool holds
+nothing pictured, is never read as an empty bench. This is
+the guard against the silent pick day (December 5, 2026,
+when no pick pass ran and three cycles reported clean over
+an empty bench): a day the pick does not run now reads as an
+empty bench on the face of the first cycle's report, and the
+desk answers it by running the pick, never by reading the
+cycle as clean.
 
 An out-of-cycle run lands when the News desk calls one for a
 lead story; a failed run or a failed census stops the cycle

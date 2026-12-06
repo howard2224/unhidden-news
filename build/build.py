@@ -522,7 +522,47 @@ def seed_ledger_entries(picked, ledger):
     return entries
 
 
-def run_admissions(picked, ledger, build_now):
+def bench_state(all_articles, picked, ledger):
+    """The bench (rule, 2026-12-04): the picked-and-unpublished
+    set, counted at the start of a run, before the run's own
+    admissions move anything. bench_at_start is the bench's
+    size; pool_unpicked counts the pull's records the desk has
+    not picked, and pool_unpicked_pictured the ones among them
+    carrying a photograph on the record road or the Road A road
+    (a pictured story is admissible: the pick can mark it and
+    the publish gate's image leg can stand on it, where an
+    unpictured record would hold its article for the record).
+    The floor rule: the bench never stands at zero while
+    pictured admissible stories stand unpicked. bench_empty
+    carries exactly that one condition -- the bench at zero
+    with pictured admissible stories standing -- and no other:
+    a bench at zero with nothing pictured to pick is a quiet
+    pool, not an empty bench. December 5 is the hole this
+    closes: no pick pass ran, the bench stood at zero through
+    three cycles, and every cycle reported clean, because
+    nothing in the builder counted the bench. The counts ride
+    every run's report (see main), so a silent pick day reads
+    as an empty bench on the face of the report, never as a
+    clean day."""
+    entries = ledger.get("stories", {}) or {}
+    bench = [
+        a for a in picked
+        if not (entries.get(str(a["id"])) or {}).get("story_published")
+    ]
+    unpicked = [a for a in all_articles if not is_picked(a)]
+    pictured = [
+        a for a in unpicked if image_kind(a) in ("record", "overlay")
+    ]
+    return {
+        "bench_at_start": len(bench),
+        "bench_at_start_ids": [a["id"] for a in bench],
+        "pool_unpicked": len(unpicked),
+        "pool_unpicked_pictured": len(pictured),
+        "bench_empty": len(bench) == 0 and len(pictured) > 0,
+    }
+
+
+def run_admissions(picked, ledger, build_now, bench=None):
     """One cycle's admissions under the ruled cadence. Reads the
     ledger, admits this cycle's share of stories (each admitted
     story's article riding with it where the record is complete),
@@ -663,10 +703,13 @@ def run_admissions(picked, ledger, build_now):
             1 for e in entries.values()
             if e.get("article_published") == today),
     }
+    if bench is not None:
+        info["bench"] = bench
     return standing, article_ids, info
 
 
-def run_catch_up(picked, ledger, build_now, named_ids, all_ids=None):
+def run_catch_up(picked, ledger, build_now, named_ids, all_ids=None,
+                 bench=None):
     """A named catch-up run (Will's ruling, 2026-12-05): the owner's
     direct order names the story set, and this road admits exactly
     the named stories that stand picked and unpublished, each with
@@ -798,10 +841,12 @@ def run_catch_up(picked, ledger, build_now, named_ids, all_ids=None):
             "not_admissible": not_admissible,
         },
     }
+    if bench is not None:
+        info["bench"] = bench
     return standing, article_ids, info
 
 
-def standing_from_ledger(picked, ledger, build_now):
+def standing_from_ledger(picked, ledger, build_now, bench=None):
     """Render-only mode (the fix-pass road, 2026-12-03): the standing
     admitted set exactly as the ledger records it, with nothing
     admitted, nothing completed, and the ledger never written. A
@@ -850,6 +895,8 @@ def standing_from_ledger(picked, ledger, build_now):
             if e.get("article_published") == today),
         "render_only": True,
     }
+    if bench is not None:
+        info["bench"] = bench
     return standing, article_ids, info
 
 
@@ -3726,16 +3773,22 @@ def main():
     # written back only after the census passes, so a failed cycle
     # records nothing it did not land.
     ledger = load_ledger()
+    # The bench (rule, 2026-12-04): counted once, at the start
+    # of the run, against the ledger as it stands before any
+    # road admits, and carried on every road's report alike,
+    # so the bench's standing reads the same on a cycle, a
+    # catch-up, and a render-only pass.
+    bench = bench_state(articles_all, picked_all, ledger)
     if render_only:
         articles, article_ids, cycle = standing_from_ledger(
-            picked_all, ledger, build_now)
+            picked_all, ledger, build_now, bench=bench)
     elif catch_up_ids is not None:
         articles, article_ids, cycle = run_catch_up(
             picked_all, ledger, build_now, catch_up_ids,
-            all_ids={a["id"] for a in articles_all})
+            all_ids={a["id"] for a in articles_all}, bench=bench)
     else:
         articles, article_ids, cycle = run_admissions(
-            picked_all, ledger, build_now)
+            picked_all, ledger, build_now, bench=bench)
     if not articles:
         print("FAIL: no picked story stands admitted; nothing to render")
         return 1
@@ -4966,6 +5019,7 @@ def main():
         "picked": len(articles),
         "picked_in_pull": len(picked_all),
         "articles": len(article_ids),
+        "bench": bench,
         "cycle": cycle,
         "front_page_day": {
             "standing": len(day_arts),
@@ -5019,6 +5073,20 @@ def main():
             1 for a in articles if reader_date(a)),
         "census_failures": failures,
     }
+    if bench["bench_empty"]:
+        # The EMPTY BENCH headline (the bench rule, 2026-12-04):
+        # it fires on exactly one condition, the bench at zero
+        # while pictured admissible stories stand unpicked, and
+        # it stands on the face of the report ahead of the run's
+        # account of itself, so the day the pick silently does
+        # not run reads as an empty bench, never as a clean day.
+        print(
+            "EMPTY BENCH: the bench stands at zero while "
+            f"{bench['pool_unpicked_pictured']} pictured admissible "
+            f"stories stand unpicked (pool_unpicked "
+            f"{bench['pool_unpicked']}); the pick has not marked "
+            "the bench, and this run admits nothing new until "
+            "the pick runs")
     print(json.dumps(report, indent=2))
     if failures:
         print("FAIL: census mismatch")

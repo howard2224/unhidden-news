@@ -144,6 +144,18 @@ Cases:
      source whose bytes are not an image names its story on
      the fallback road, with no derivative standing and the
      standing address rendering in its slots.
+  Y. the bench (rule, 2026-12-04; built 2026-12-06 under
+     GZ-2026-12-06-0054; the drafted design named this case U,
+     a letter the Today-section cure had already taken, so the
+     bench case stands at Y): the bench is the
+     picked-and-unpublished set, counted at a run's start;
+     bench_at_start and pool_unpicked ride the cycle info of
+     every admission road; the floor rule holds (the bench
+     never stands at zero while pictured admissible stories
+     stand unpicked); and the EMPTY BENCH condition fires on
+     exactly that one condition -- a picked record standing
+     unpublished clears it, and a pool holding no pictured
+     story never raises it.
 """
 import json
 import re
@@ -1234,6 +1246,64 @@ def main():
                   == B.effective_image_url(x_bad), failures)
     finally:
         B._fetch_image_bytes = saved_fetch
+
+    # Case Y: the bench (rule, 2026-12-04), as the header
+    # names it. The bench is the picked-and-unpublished set;
+    # the counts stand at a run's start; the EMPTY BENCH
+    # condition fires on exactly one condition.
+    y_pictured = dict(image_url=img, image_credit="Wire Photographer",
+                      image_alt="A fixture photograph for the bench record")
+    y_pool_pic = record(id=9501, slug="9501-fixture-y-pool-pictured",
+                        site_pick=False, headline="Y pool pictured fixture",
+                        importance=4, **y_pictured)
+    y_pool_bare = record(id=9502, slug="9502-fixture-y-pool-bare",
+                         site_pick=False, headline="Y pool bare fixture",
+                         importance=3)
+    y_standing = record(id=9503, slug="9503-fixture-y-standing",
+                        site_pick=True, headline="Y standing fixture",
+                        importance=2, picked_date="2026-12-01",
+                        **y_pictured)
+    y_ledger = {"road_start": None, "stories": {
+        "9503": {"story_published": "2026-12-01",
+                 "story_basis": "admitted by cycle",
+                 "story_stretch": "daytime",
+                 "pick_day": "2026-12-01",
+                 "pick_day_basis": "record picked_date",
+                 "article_published": "2026-12-01",
+                 "article_basis": "admitted by cycle, riding with its story"},
+    }}
+    y_state = B.bench_state([y_pool_pic, y_pool_bare, y_standing],
+                            [y_standing], y_ledger)
+    check("Y empty bench fires on the one condition",
+          y_state["bench_at_start"] == 0
+          and y_state["pool_unpicked"] == 2
+          and y_state["pool_unpicked_pictured"] == 1
+          and y_state["bench_empty"] is True, failures)
+    y_bench_rec = record(id=9504, slug="9504-fixture-y-bench",
+                         site_pick=True, headline="Y bench fixture",
+                         importance=6, picked_date="2026-12-04",
+                         **y_pictured)
+    y_state2 = B.bench_state(
+        [y_pool_pic, y_pool_bare, y_standing, y_bench_rec],
+        [y_standing, y_bench_rec], y_ledger)
+    check("Y a picked unpublished record clears the condition",
+          y_state2["bench_at_start"] == 1
+          and y_state2["bench_at_start_ids"] == [9504]
+          and y_state2["bench_empty"] is False, failures)
+    y_state3 = B.bench_state([y_pool_bare, y_standing], [y_standing],
+                             y_ledger)
+    check("Y a pool with no pictured story never raises it",
+          y_state3["bench_at_start"] == 0
+          and y_state3["pool_unpicked"] == 1
+          and y_state3["pool_unpicked_pictured"] == 0
+          and y_state3["bench_empty"] is False, failures)
+    y_ledger_run = {"road_start": None, "stories": {}}
+    _, _, y_info = B.run_admissions([y_bench_rec], y_ledger_run, NOW,
+                                    bench=y_state2)
+    check("Y bench counts ride the cycle report",
+          y_info["bench"]["bench_at_start"] == 1
+          and y_info["bench"]["pool_unpicked"] == 2
+          and y_info["admitted_story_ids"] == [9504], failures)
 
     print(json.dumps({"fixture_failures": failures}))
     return 1 if failures else 0

@@ -820,3 +820,49 @@ flag opens only per section 4. Titles and descriptions on the
 pages stand as placeholders of record, filled from each story's
 own headline and summary, until the Writing gate's wording lands
 through the Search desk's lane.
+
+## The fast road (Will's ruling, 2026-12-06, order GZ-2026-12-06-0067)
+
+Beside the six-hour cycle stands a shorter road for one kind
+of find. The trigger: a find from an independent source,
+standing at importance 8 or above. A find that meets the
+trigger does not wait for its cycle, and does not wait for
+a pick pass. It runs one short chain, in this order:
+verification, image, Take, publish gate, publish. The chain
+starts when the find lands, and each step hands to the next
+with no scheduled wait between them: the two waits the road
+removes are the cycle wait and the pick-pass wait, named as
+such.
+
+The checks stand whole on the fast road. The publish gate
+keeps its four legs: (1) the image, (2) the sources, (3)
+the date, (4) the commentary. The freshness checks stand
+as they stand for the cycle. The road's speed comes from
+removing waiting only; no check is skipped, shortened, or
+read lighter because the road is fast. A fast-road record
+that fails a leg holds exactly as a cycle record holds,
+named in the report with its missing legs.
+
+The regular set is untouched by this road: a story that
+does not meet the trigger still travels the six-hour picked
+cycle on the standing cadence, and the cycle's allowances
+and counts govern it as before. A fast-road publish counts
+against the day's twelve like a publish on any road, on
+the publish ledger's basis.
+
+### The baseline the fast road beats
+
+The waits below are the standing delays on the regular
+road, as the News desk's record names them (2026-12-06).
+The fast road exists to beat them for a triggered find, by
+removing the wait, never by removing a check.
+
+1. The scout interval: up to about three hours by day,
+   and longer overnight, on the ten-search rhythm.
+2. The pick pass: historically late or absent; on
+   December 5 it never ran.
+3. The cycle wait: up to six hours after a pick, while a
+   picked story waits for its cycle.
+4. The hand waits between the steps: entry, image hunt,
+   Take, pull, build, and push.
+5. The approval-card waits on pushes.

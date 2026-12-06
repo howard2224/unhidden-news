@@ -171,14 +171,14 @@ def record(find, pick, new_id, now, finds_by_name, picked_by="an AI"):
         "source_name": find["source_name"],
         "source_url": find["url"],
         "covered_by": ", ".join(carried),
-        "missed_groups": ", ".join(missed) if missed else "None of the feed groups we monitor",
+        "missed_groups": ", ".join(missed) if missed else "None of the feed groups I watch",
         "is_blindspot": len(carried) == 1 and not proven,
         "aim_attention": False,
         "verification_note": (
-            f"Taken from {find['source_name']}'s own published release, linked as the source."
+            f"This comes straight from {find['source_name']}'s own published release. It's linked, so check me."
             if proven else
-            f"Rests on {find['source_name']}'s reporting, linked as the source; "
-            "the scouts reached no primary document of their own."),
+            f"This rests on {find['source_name']}'s reporting, linked above. I haven't reached "
+            "the original documents myself yet, so treat it as their word until I do."),
         # Bolt's Take: optional, written by the picker in Bolt's voice (VOICE.md); shown on the
         # site under the summary, signed by Bolt. Never a new fact.
         "commentary": (no_dashes(str(pick.get("bolts_take") or "")).strip()[:600] or None),
@@ -266,11 +266,14 @@ def shortlist_md(doc, rules):
         "",
         "Writing rules for each pick (the full voice guide is VOICE.md on main):",
         *[f"- {r}" for r in rules.get("writing", [])],
-        "- headline: one plain sentence a person would say out loud, no hype, no question marks, under 120 characters.",
+        "- headline: one plain sentence a person would say out loud: who did what to whom, and why a regular "
+        "reader should care. No hype, no question marks, under 120 characters.",
         "- summary: three or four short, warm, plain sentences, in this order: what happened, why it matters to "
         "the reader, and what is still left out or unknown. Explain any acronym or term in a few words. Use only "
         "facts in the candidate's own text. Never add a fact, number, name, place or date that is not in that "
-        "text. Say who says it (\"the report says\").",
+        "text. Say who says it (\"the report says\"). Lead with the people hurt or helped. Money in another "
+        "currency gets an about-US-dollars figure at the pick day's rate, with the original kept (\"₦50,000, about $36\"); "
+        "that conversion is the one number you may add, and you must look the rate up, never guess it.",
         "- bolts_take (optional, recommended): Bolt's Take, one to three short sentences in Bolt's voice. Bolt is the "
         "Robin Hood of the news: he takes the truth the powerful keep to themselves and hands it to regular people. Dry, "
         "sarcastic, down to earth and on the little guy's side. A news sniper: one target (the spin or the powerful player), "

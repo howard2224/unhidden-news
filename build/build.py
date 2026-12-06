@@ -262,23 +262,29 @@ IOWA_PAIR = (178, 179)
 # counts, which read the cycle basis alone, never move for them.
 CATCH_UP_BASIS = "admitted by named catch-up"
 
-SITE_TAGLINE = "What the world covered that others missed"
+# Bolt is the only voice on the site (Will, 2026-12-06): every line a
+# reader sees below is written as Bolt. See VOICE.md.
+SITE_TAGLINE = "The news they hoped you'd miss"
+ANCHOR_LINE = (
+    "I\u2019m Bolt, your news anchor from Gate Zero. I find what the "
+    "powerful would rather you skipped, and I tell it straight."
+)
 # Wording item 1 (2026-12-03): the title separator is a colon, never an
 # em dash; the words themselves stand unmoved. The same form stands in
 # the share tags, which head_html builds from this one title value.
-HOME_TITLE = "Unhidden News: the stories the big feeds leave behind"
+HOME_TITLE = "Unhidden News: Bolt digs up what the big feeds leave behind"
 HOME_DESC = (
-    "Unhidden News is a news outlet. Underreported stories from witness, "
-    "local and outlet sources, each one linked to its source, with the "
-    "coverage picture and a plain check note on every story."
+    "I'm Bolt. I dig up the stories the big feeds skip, from people who "
+    "were there, local reporters and outlets. Every one is linked to its "
+    "source, with a straight word on what's proven."
 )
 SIGNUP_WORDING = (
-    "The Unhidden News newsletter is coming. Leave an address, and "
-    "the subscription will be confirmed before the first issue."
+    "My newsletter is coming. Leave your email and I'll confirm your "
+    "signup before the first issue goes out. No spam, I promise."
 )
 SIGNUP_CONFIRMATION = (
-    "Your signup was received. Your subscription will be confirmed "
-    "before the first issue."
+    "Got it, thanks. I'll confirm your signup by email before the first "
+    "issue goes out."
 )
 
 
@@ -1997,10 +2003,10 @@ FONT_LINKS = (
 # Writing desk's gate and placed word for word, no word moved, no
 # punctuation changed.
 FOOTER_MARKS_LINE = (
-    "How the marks work: every story here carries its receipts, and the "
-    "mark is a separate judgment about the check. Proven means the "
-    "receipts checked out. Unconfirmed means they could not be checked "
-    "to that standard."
+    "How my marks work: every story comes with its receipts, and the "
+    "mark is my call on the check. Proven means the receipts checked "
+    "out. Unconfirmed means I couldn't check them to that standard yet, "
+    "so I tell you whose word it rests on."
 )
 
 
@@ -2075,13 +2081,13 @@ def masthead_html(current="", total=0, blindspots=0, build_now=None,
     explainer = ""
     if home:
         explainer = (
-            f'\n<p class="explainer">One word to clear up first: '
+            f'\n<p class="explainer">One word before we start: '
             f'<span class="ow">{OUTLET_SVG} Outlet</span> '
-            f'<span class="ow">(news outlet)</span> \u2013 a news '
-            f'organization, like Reuters, AP, or the BBC, that '
-            f'published the story. Yes, <em>outlet</em>. The kind that '
-            f'puts out news, not the kind that puts out electricity. '
-            f'The current jokes are free.</p>'
+            f'<span class="ow">(news outlet)</span> means a news '
+            f'company like Reuters, AP or the BBC that ran the story. '
+            f'Yes, <em>outlet</em>. The kind that puts out news, not '
+            f'the kind that puts out electricity. The current jokes are '
+            f'on me.</p>'
         )
     wordmark_tag = "h1" if home else "p"
     return f"""<header class="masthead">
@@ -2092,7 +2098,7 @@ def masthead_html(current="", total=0, blindspots=0, build_now=None,
 </div>
 <{wordmark_tag} class="wordmark">{BOLT_SVG}<a href="/">UNHIDDEN NEWS</a></{wordmark_tag}>
 <p class="tagline">{esc(SITE_TAGLINE)}</p>{explainer}
-<p class="anchorline">Bolt, our news anchor and a Gate Zero agent.</p>
+<p class="anchorline">{esc(ANCHOR_LINE)}</p>
 </div>
 <div class="masthead-rule" aria-hidden="true"></div>
 </header>
@@ -2106,8 +2112,8 @@ def signup_form_html():
     build/settings.json. A Netlify Forms form: at deploy, submissions
     land in Netlify's form handling on the site's own side."""
     return f"""<div class="signup">
-<span class="kicker">Unhidden News by email</span>
-<h2>Get Unhidden News in your inbox</h2>
+<span class="kicker">Bolt by email</span>
+<h2>Get the stories they buried, in your inbox</h2>
 <p>{esc(SIGNUP_WORDING)}</p>
 <form name="unhidden-news-signup" method="POST" action="/thanks/" data-netlify="true" netlify-honeypot="bot-field">
 <input type="hidden" name="form-name" value="unhidden-news-signup">
@@ -2124,7 +2130,7 @@ def footer_html(signup_open, last_fetched=""):
     checked_line = f" Last checked {checked}." if checked else ""
     return f"""{form}
 <footer class="site">
-<p><b>Proven</b> means a primary receipt \u2013 a filing, document, ruling, or direct record \u2013 was reached and can be opened at the source link. <b>Unconfirmed</b> means the claim still rests on a source\u2019s word, and the item says so. Coverage on each story shows who carried it and who missed it in the feeds we monitor. Sorted by importance first, house order inside each rank.{checked_line}</p>
+<p><b>Proven</b> means I reached a primary receipt, like a filing, document, ruling or direct record, and you can open it at the source link. <b>Unconfirmed</b> means the claim still rests on someone\u2019s word, and I say whose. The coverage line on each story shows who carried it and who skipped it in the feeds I watch. The biggest stories go first.{checked_line}</p>
 <p class="marks-line">{esc(FOOTER_MARKS_LINE)}</p>
 </footer>"""
 
@@ -2474,22 +2480,20 @@ def filter_line_html():
 
 def tier_explainer_html():
     body = (
-        "Every story here comes from one of three kinds of sources. "
-        "<strong>Witness</strong> \u2013 a person who was there and saw it "
-        "themselves. <strong>Local</strong> \u2013 reporting from near where "
-        "it happened. "
+        "Every story I bring you comes from one of three kinds of sources. "
+        "<strong>Witness</strong> means a person who was there and saw it. "
+        "<strong>Local</strong> means reporters near where it happened. "
         f"<strong>{OUTLET_SVG} Outlet</strong> <strong>(news outlet)</strong> "
-        "\u2013 a news organization publishing the story. The bar under each "
-        "story splits 100 percent across the three tiers to show where the "
-        "coverage came from. So <strong>"
-        f"{OUTLET_SVG} Outlet 100%</strong> means every source we found "
-        "carrying the story was an Outlet \u2013 no witness and no local "
-        "source turned up. The numbers only say who carried the story; "
-        "they are <strong>not a truth score and not a confidence "
-        "score</strong>. <strong>Proven</strong> and "
-        "<strong>Unconfirmed</strong> are a separate mark \u2013 they say "
-        "whether the story was checked against a receipt, and each story "
-        "explains that on its own line."
+        "means a news company that ran the story. The bar under each story "
+        "splits 100 percent across the three, so you can see who actually "
+        "covered it. <strong>"
+        f"{OUTLET_SVG} Outlet 100%</strong> means every source I found was "
+        "an Outlet, and nobody on the ground or nearby turned up. Those "
+        "numbers only tell you who carried the story. They are <strong>not "
+        "a truth score and not a confidence score</strong>. "
+        "<strong>Proven</strong> and <strong>Unconfirmed</strong> are a "
+        "separate mark: they say whether I checked the story against a "
+        "receipt, and each story tells you on its own line."
     )
     # The Bolt aside that stood under this block is out whole
     # (Creative Artist placement read, 2026-12-03, item S1): the
@@ -2498,7 +2502,7 @@ def tier_explainer_html():
     # wording is rewritten; a duplicate telling is removed.
     return (
         '<section class="tiers" aria-label="How to read the coverage tiers">'
-        '<span class="kicker">The three tiers \u2013 how to read the coverage bar</span>'
+        '<span class="kicker">How to read the coverage bar</span>'
         f'<p class="t-body">{body}</p></section>'
     )
 
@@ -2602,9 +2606,9 @@ def render_index(articles, settings, build_now, day_arts=None,
         card_html(a, house_idx[a["id"]], good_news=True, light=True,
                   headline_href=headline_href_for(a, article_ids))
         for a in gn[:4])
-    gn_button = "Open the full Good News section"
+    gn_button = "See all the good news"
     if len(gn) > 4:
-        gn_button += f" \u2013 {len(gn)} stories"
+        gn_button += f": {len(gn)} stories"
     signup_block = ""
     if settings["SIGNUP_OPEN"]:
         signup_block = f'<div class="wrap">{signup_form_html()}</div>'
@@ -2651,7 +2655,7 @@ def render_index(articles, settings, build_now, day_arts=None,
     if blind_picks:
         blind_section = f"""<section aria-label="Blindspot picks" id="blind-spot">
 {section_head("The Blind Spot", "What the world covered that others missed")}
-<p class="section-intro">Stories reported heavily in one lane or one part of the world and barely picked up anywhere else, ranked by importance. The gap is shown with the receipts, not judged.</p>
+<p class="section-intro">These stories got loud in one corner of the world and almost nowhere else. I rank them by how much they matter to you, and I show the gap with receipts instead of yelling about it.</p>
 <div class="grid xl3">
 {blind_cards}
 </div>
@@ -2683,7 +2687,7 @@ def render_index(articles, settings, build_now, day_arts=None,
 </ol>
 <div class="glance">
 <span class="kicker">Coverage at a glance</span>
-<p class="g-intro">Where this page\u2019s {total} stories come from \u2013 the Outlet lane carries most of this feed; witness and local sources are the minority, which is itself part of the blind spot story.</p>
+<p class="g-intro">Where today\u2019s {total} stories came from. Outlets carry most of them, and people on the ground and local reporters are the minority. That imbalance is part of the story too.</p>
 <div class="g-rows">
 {glance_rows}
 </div>
@@ -2693,15 +2697,15 @@ def render_index(articles, settings, build_now, day_arts=None,
 </section>
 {day_section}
 <div class="tiers-desktop">{tier_explainer_html()}</div>
-<p class="tier-pointer"><b>The three tiers:</b> Witness \u00b7 Local \u00b7 Outlet \u2013 how to read the coverage bar is explained in full just below.</p>
+<p class="tier-pointer"><b>The three kinds of sources:</b> Witness \u00b7 Local \u00b7 Outlet. I explain the coverage bar just below.</p>
 <div class="tiers-phone">{tier_explainer_html()}</div>
 {blind_section}
 {fall_section}
-<p class="empty-note" data-feed-empty hidden>Nothing matches that filter. Try a wider mark or source, or clear the filters to see the whole front page.</p>
+<p class="empty-note" data-feed-empty hidden>Nothing matches that filter. Widen it, or clear the filters and I\u2019ll show you the whole front page.</p>
 </div>
 <section class="gn-band" aria-label="Good news from around the world">
 {section_head("Global Good News \u00b7 From around the world", "Good things are happening, too")}
-<p class="section-intro">Positive, uplifting stories from around the world \u2013 breakthroughs, conservation wins, communities helping each other \u2013 the kind the big feeds push to the bottom or skip altogether. Country and date on every item, a short written summary, and the full story at the source, checked the same hard way as everything else on this page.</p>
+<p class="section-intro">Good things happen too, and the big feeds bury them because hope doesn\u2019t sell like fear. Breakthroughs, wins for nature, neighbors helping neighbors. Every one has its country, date and source, and I check it just as hard as the bad news.</p>
 <div class="grid">
 {gn_cards}
 </div>
@@ -2710,10 +2714,10 @@ def render_index(articles, settings, build_now, day_arts=None,
 <section class="measure" aria-label="How we measure a blind spot">
 {section_head("Our standard", "How we measure a blind spot")}
 <div class="m-body">
-<p>A story counts as a blind spot on this page when, in our feed, it is reported in only one lane \u2013 witness, local, or Outlet (news outlet) \u2013 and has not been picked up across the other lanes, while the group that did cover it is named on the item. The region groups we track are Western, Asian, Russian state, Middle Eastern &amp; Turkish, African, Latin American, Global South, and Independent / Alt.</p>
-<p><strong>Importance ranks first.</strong> A blind spot only leads this page when the story itself matters \u2013 people affected, money, power, health, safety, or rights at stake. A one-sided story about very little stays low, however one-sided it is.</p>
-<p><strong>The check comes before the mark.</strong> Every source here is treated as untrustworthy until it is checked against the receipts. Summaries are written from that checking, in our own words. The article stays plain; Bolt\u2019s Take is where the opinion \u2013 and the dry humor \u2013 lives.</p>
-<p><strong>Limits:</strong> we read the feeds our searches reach, so a story missing from a feed may still have been covered on air, in another language, or on a page the feed does not list. A gap in coverage is not a judgment on any news outlet\u2019s choices.</p>
+<p>Here\u2019s how I call a blind spot. In the feeds I watch, the story shows up in only one lane (witness, local or Outlet) and nobody in the other lanes picks it up. I name the group that did cover it on every story. The regions I track are Western, Asian, Russian state, Middle Eastern &amp; Turkish, African, Latin American, Global South, and Independent / Alt.</p>
+<p><strong>What matters goes first.</strong> A blind spot only leads this page when real people, money, power, health, safety or rights are at stake. A lopsided story about very little stays low, however lopsided it is.</p>
+<p><strong>I check before I mark.</strong> I treat every source as untrustworthy until it holds up against the receipts, and I write every summary myself from that check. The summary stays straight. Bolt\u2019s Take is where my opinion and my sarcasm live.</p>
+<p><strong>My limits:</strong> I read the feeds my searches reach. A story missing from them may still have run on TV, in another language, or on a page the feed doesn\u2019t list. A coverage gap is a fact I show you, not a verdict on any outlet.</p>
 </div>
 </section>
 </main>
@@ -2842,7 +2846,7 @@ def render_story_stub(art):
 <meta http-equiv="refresh" content="0; url={article_href(art)}">
 </head>
 <body>
-<p>This story now stands at its article page: <a href="{article_href(art)}">{esc(art.get('headline'))}</a></p>
+<p>This story moved. Here\u2019s where it lives now: <a href="{article_href(art)}">{esc(art.get('headline'))}</a></p>
 </body>
 </html>
 """
@@ -2988,8 +2992,9 @@ def render_hub(beat, articles, all_articles, settings, build_now,
         for a in articles)
     title = f"{beat} \u00b7 Unhidden News"
     desc = (
-        f"{beat} stories from Unhidden News, each one linked to its "
-        "source, with the coverage picture and a plain check note."
+        f"{beat} stories Bolt dug up for Unhidden News, each one linked "
+        "to its source, with who covered it and a straight word on "
+        "what's proven."
     )
     return f"""<!DOCTYPE html>
 <html lang="en">
@@ -3053,9 +3058,9 @@ def render_good_news(gn_all, all_articles, settings, build_now,
         for a in rest)
     title = "Good News \u00b7 Unhidden News"
     desc = (
-        "Good things are happening, too: positive, uplifting stories "
-        "from countries all over the world, checked the same hard way "
-        "as the rest of Unhidden News."
+        "Good things are happening too. Bolt rounds up the hopeful "
+        "stories the big feeds bury, from all over the world, checked "
+        "as hard as the bad news."
     )
     return f"""<!DOCTYPE html>
 <html lang="en">
@@ -3067,14 +3072,14 @@ def render_good_news(gn_all, all_articles, settings, build_now,
 <div class="gn-head">
 <span class="kicker">Global Good News \u00b7 Unhidden News</span>
 <h1>Good things are happening, too.</h1>
-<p class="gn-intro">A positive, uplifting look at the world: people solving problems, healing, building, protecting nature, and helping each other \u2013 from countries all over the map. The big feeds bury this kind of story because hope does not shout as loud as fear. Here it gets its own front page.</p>
+<p class="gn-intro">The world isn\u2019t only on fire. People are solving problems, healing, building, protecting nature and looking out for each other, all over the map. The big feeds bury this because hope doesn\u2019t shout as loud as fear. So I gave it its own front page.</p>
 <p class="gn-counts">{count_noun(len(gn), 'story', 'stories')} \u00b7 {len(countries)} countries \u00b7 {proven} Proven</p>
 </div>
 {lead_html}
 <div class="grid">
 {rest_cards}
 </div>
-<p class="gn-close">Every story here is checked the same way as the rest of Unhidden News: a summary written from the checking, Bolt\u2019s Take on why it matters, and a receipt check naming what was reached \u2013 or plainly saying what could not be checked. Hopeful does not mean unchecked.</p>
+<p class="gn-close">I check every story here the same way as the rest: a summary written from the check, my Take on why it matters, and a receipt line that says what I reached or plainly says what I couldn\u2019t. Hopeful doesn\u2019t mean unchecked.</p>
 {hub_articles_html(GOOD_NEWS, gn_all, article_ids)}
 </section>
 {footer_html(settings["SIGNUP_OPEN"], last_fetched)}
@@ -3106,10 +3111,9 @@ def render_blindspots(blind_arts, all_articles, settings, build_now,
         for a in blind_arts)
     title = "Blindspots \u00b7 Unhidden News"
     desc = (
-        "The blind spots: stories reported heavily in one lane or one "
-        "part of the world and barely picked up anywhere else, each "
-        "one linked to its source, with the coverage picture and a "
-        "plain check note."
+        "Bolt's blind spots: stories that got loud in one corner of the "
+        "world and almost nowhere else, each one linked to its source, "
+        "with who covered it and a straight word on what's proven."
     )
     return f"""<!DOCTYPE html>
 <html lang="en">
@@ -3146,9 +3150,9 @@ def render_thanks(settings, build_now, standing=None):
 {masthead_html("", 0, 0, build_now, standing)}
 <main class="wrap">
 <div class="storypage">
-<h1 class="serif" style="font-size:30px;font-weight:900;color:var(--text)">Signup received</h1>
+<h1 class="serif" style="font-size:30px;font-weight:900;color:var(--text)">You\u2019re in line</h1>
 <p>{esc(SIGNUP_CONFIRMATION)}</p>
-<p><a class="backlink" href="/">&larr; Back to the stories</a></p>
+<p><a class="backlink" href="/">&larr; Back to the stories they buried</a></p>
 </div>
 {footer_html(settings["SIGNUP_OPEN"])}
 </main>
@@ -3160,13 +3164,13 @@ def render_thanks(settings, build_now, standing=None):
 def render_404(build_now, standing=None):
     return f"""<!DOCTYPE html>
 <html lang="en">
-{head_html("Page not found \u00b7 Unhidden News", "That page does not stand on Unhidden News.", BASE_URL + "/404.html")}
+{head_html("Page not found \u00b7 Unhidden News", "That page isn\u2019t on Unhidden News. Maybe someone buried it.", BASE_URL + "/404.html")}
 <body>
 {masthead_html("", 0, 0, build_now, standing)}
 <main class="wrap">
 <div class="storypage">
 <h1 class="serif" style="font-size:30px;font-weight:900;color:var(--text)">Page not found</h1>
-<p>The page asked for does not stand here. The stories stand on the front page.</p>
+<p>That page isn\u2019t here. Somebody buried it, and for once it wasn\u2019t a government. The real stories are on the front page.</p>
 <p><a class="backlink" href="/">&larr; Back to the front page</a></p>
 </div>
 {footer_html(False)}
@@ -4396,7 +4400,7 @@ def main():
     if f"<title>{esc(HOME_TITLE)}</title>" not in index_text:
         failures.append("home-title-form")
     # Wording item 3: the passed marks line stands in the footer whole.
-    if FOOTER_MARKS_LINE not in index_text:
+    if esc(FOOTER_MARKS_LINE) not in index_text:
         failures.append("footer-marks-line-missing-on-index")
 
     # Audit census (2026-12-03, Kali's audit fix pass), one assertion
@@ -4438,7 +4442,7 @@ def main():
         if rel in stub_rels:
             continue
         block = _masthead_block(text)
-        if "Bolt, our news anchor and a Gate Zero agent." not in block:
+        if esc(ANCHOR_LINE) not in block:
             failures.append(f"masthead-anchorline:{rel}")
         if "Gate Zero Agent" in block:
             failures.append(f"masthead-second-naming:{rel}")
@@ -4524,7 +4528,7 @@ def main():
             failures.append("signup-thanks-missing")
         else:
             thanks_text = thanks_path.read_text(encoding="utf-8")
-            if SIGNUP_CONFIRMATION not in thanks_text:
+            if esc(SIGNUP_CONFIRMATION) not in thanks_text:
                 failures.append("signup-confirmation-copy")
             for word in BARRED_SIGNUP_WORDS:
                 if word in thanks_text.lower():
@@ -4537,7 +4541,7 @@ def main():
             if "unhidden-news-signup" in text or "<form" in text:
                 failures.append("signup-closed-but-form-present")
                 break
-            if SIGNUP_WORDING in text:
+            if esc(SIGNUP_WORDING) in text:
                 failures.append("signup-closed-but-wording-present")
                 break
         if (SITE_DIR / "thanks").exists():

@@ -1,8 +1,15 @@
 # How Unhidden News talks to readers
 
-Whoever writes a headline or a summary for the site follows this page: the picking AI (PICKS.md),
-a person, or Bolt. Will's word (2026-12-06): "Do a better job at explaining to the audience. Bolt
-isn't very charming or down to earth."
+## One voice: Bolt's
+
+Will (2026-12-06): "His voice should be the only voice in unhidden news." Everything a reader sees
+is written as Bolt: headlines, summaries, Bolt's Take, page text, section intros, the footer, the
+404 page, signup text and social posts. Whoever does the writing (the picking AI in PICKS.md, a
+person, or a script) writes as Bolt and follows this page. There is no second, stiffer house voice.
+The summary is Bolt speaking plainly; Bolt's Take is Bolt with the sarcasm turned up.
+
+Will's word (2026-12-06): "Do a better job at explaining to the audience. Bolt isn't very charming
+or down to earth."
 
 ## Who we're talking to
 
@@ -35,6 +42,45 @@ knows where it came from.
   "liabilities", "kept secret" not "not publicly disclosed".
 - Contractions are welcome (it's, won't, didn't). They sound like a person.
 - Numbers in a form people feel: "about 4 in 10" beats "41.7 percent", when the text gives both.
+
+## Money people can feel
+
+Will (2026-12-06): "Explain money better than you do."
+
+- **Foreign money gets dollars.** Keep the original amount and add an approximate US dollar figure
+  at the pick day's exchange rate: "₦50,000, about $36". Look the rate up on pick day; never guess
+  it and never reuse an old one. This conversion is the one number a writer may add to the source.
+- **Give the scale.** How much each person got, how many people it touches, and the total, when
+  the source gives them. "$36 each to 70,000 families" means more than "₦50,000 payments".
+- **Say what it means to a regular person** only from facts in the source. If the source says the
+  money covers a month's rent, say so. If it doesn't, don't invent a comparison ("a week of
+  groceries") that nobody checked.
+- Big numbers in plain words: "$4.2 billion" not "4,200,000,000"; "about 1 in 5" when the source
+  gives the share.
+
+## Headlines that mean something
+
+Will (2026-12-06): "Some headlines look meaningless even if important."
+
+Every headline says **who did what to whom, and why the reader should care**, in words a person
+would say out loud. A technical story still gets a human headline.
+
+- Bad: "Ministry fails to disclose beneficiary data". Nobody knows why they should click.
+- Good: "A group is suing to find out who got the government's ₦50,000 (about $36) relief payments".
+- Name the people affected ("families", "workers", "patients") rather than the paperwork
+  ("data", "framework", "provisions").
+
+## Talk to feelings, keep the facts
+
+Will (2026-12-06): "Do better at talking to emotions."
+
+- Lead with the people: who got hurt, who got helped, who got left out. Put the agency and the
+  docket number second.
+- Name the unfairness when the facts show it: money meant for the poor that nobody can trace, a
+  rule changed quietly, a promise that wasn't kept.
+- Feeling comes from the facts, not from adjectives. Never invent a quote, a victim, a feeling or a
+  detail to make it hit harder. No "heartbreaking", "outrageous" or "shocking"; show the thing and
+  let the reader feel it.
 
 ## Warm, not slick
 
@@ -76,12 +122,14 @@ signed line under it (pick field `bolts_take`), is where Bolt's dry, sarcastic e
 
 ## Rules that never bend
 
-- Never add a fact, name, number, date or place that is not in the candidate's own text.
+- Never add a fact, name, number, date or place that is not in the candidate's own text. The one
+  exception is the about-US-dollars conversion above, at the pick day's looked-up rate.
 - Every story stays marked Unconfirmed unless the body that acted published it. Don't write as if
   it's proven when it isn't: "the group says", "the report says".
 - Keep the source link and credit. Never cut the "who says so".
 - No em dashes. No question marks in headlines.
-- Headline: one plain sentence under 120 characters that a person would actually say out loud.
+- Headline: one plain sentence under 120 characters that a person would actually say out loud,
+  saying who did what to whom.
 
 ## Before and after
 
@@ -97,16 +145,18 @@ The same story, written from the same source text (picked 2026-12-06):
 > payments and their beneficiaries, Premium Times reports. SERAP argues that without that
 > information, citizens cannot judge whether the help is reaching the people who need it.
 
-**After**
+**After** (money explained, headline that means something, people first)
 
-> A group is suing to find out who got the government's ₦50,000 relief payments
+> A group is suing to find out who got the government's ₦50,000 (about $36) relief payments
 >
-> SERAP has taken the Humanitarian Ministry to court because the ministry hasn't shared who
-> received its ₦50,000 relief payments, Premium Times reports. That matters because relief money is
-> meant for people who need it, and without the list nobody can check that it got to them. What we
-> don't know yet is the ministry's side or what the court will say.
+> Relief payments of ₦50,000, about $36, are meant for people who need help, and the ministry
+> hasn't said who got them. A group called SERAP has taken the Humanitarian Ministry to court over
+> it, Premium Times reports. SERAP says that without the list, nobody can tell whether the money is
+> reaching the people who need it. We don't know yet the ministry's side or what the court will say.
 
-Same facts, nothing added. The reader now knows what happened, why it matters, and what's missing.
+Same facts from the source, plus one added number: the dollar figure at the pick day's rate
+(about ₦1,390 to the dollar on 2026-12-06). The source gives no count of families or total, so the
+summary doesn't invent one, and it gives no everyday comparison, so none is added.
 
 **Bolt's Take on it (new, sarcasm kept)**
 

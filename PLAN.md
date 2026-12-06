@@ -31,9 +31,10 @@ skipped). The repo's timer jobs run every step in order and fail loudly (Will, 2
 | P1 | Pipeline on GitHub's timer: scouts, rules + AI pick, publish, live check | Claude | Done | PR 1 merged (0e881cc); first run report on `pipeline-state` |
 | P2 | ~~Set `ANTHROPIC_API_KEY` repo secret~~ | | Dropped: Will said no to an API key (2026-12-06) | Replaced by P4 |
 | P4 | Picks without an AI key: rules shortlist (top 30) hourly, any AI picks 12 every six hours into the `news-picks` branch, the pipeline publishes it | Claude | Done | PR 3 merged (2786cb1); first batches entered and published 2026-12-06 (stories 100001 to 100007); `pipeline/pick.py` (`shortlist`, `apply`), [PICKS.md](PICKS.md), 13 tests pass, local end-to-end publish of a test batch |
-| P5 | The six-hour pick itself (00:50, 06:50, 12:50, 18:50 UTC) | Any AI; first one a scheduled Claude run set up from the main chat | Open | Last line of `PICKS-LOG.md` on `news-picks` |
+| P5 | The six-hour pick itself (00:50, 06:50, 12:50, 18:50 UTC) | Any AI; first one a scheduled Claude run set up from the main chat | Open: the pick routine has been off since 06:51 UTC 2026-12-06; catch-up picks were made by hand at 15:53 and 15:56 UTC | Last line of `PICKS-LOG.md` on `news-picks` |
 | P3 | Fix or replace the 9 switched-off feeds | Claude | Open | `pipeline/sources.json` `off_because` lines |
 | R1 | Run guide for a cold AI | Claude | Done | `RUNBOOK.md` |
+| R2 | Hidden and controversial first: shortlist ranking, VOICE.md (Robin Hood, news sniper, sarcasm kept), bolts_take field, scout hunt order S16, failure-alert issue | Claude | Built, waiting on merge | PR 5 |
 | S1 | Social posting framework: queue, schedule, five platform adapters, off until secrets | Claude | Done | `pipeline/social.py`, `pipeline/social.json`, tests in `pipeline/tests` |
 | S2 | Social plan contents from the Gate Zero content planning program | Claude | BLOCKED on core PR 33 deploy | GZ-2026-12-06-0019 misrouted |
 | S3 | Pick platforms and create the accounts | Will | Open decision D1 | |

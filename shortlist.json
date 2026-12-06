@@ -1,9 +1,9 @@
 {
-  "shortlist_id": "2026-12-06T15:32Z",
-  "made_at": "2026-12-06T15:32:41Z",
+  "shortlist_id": "2026-12-06T15:54Z",
+  "made_at": "2026-12-06T15:54:27Z",
   "pick_count": 12,
   "how_to_pick": "Read PICKS.md on the main branch. Pick up to pick_count stories, best first, write picks.json on the news-picks branch, add a line to PICKS-LOG.md there, push.",
-  "candidate_count": 103,
+  "candidate_count": 105,
   "candidates": [
     {
       "key": "8c965976771f04d0",
@@ -36,15 +36,15 @@
       "rule_score": 7
     },
     {
-      "key": "f6a50047e5fcb5e0",
-      "title": "Kushner’s Lawsuit Is Such B.S. That This Trumpy Judge Might Be His Only Hope",
-      "text": "Jared Kushner’s weak-sauce lawsuit against a new book got assigned to a judge who writes opinions that read like Truth Social posts. The post Kushner’s Lawsuit Is Such B.S. That This Trumpy Judge Might Be His Only Hope appeared first on The Intercept .",
+      "key": "3acfdbb4ab45b7b2",
+      "title": "Witnesses React to Nidal Hasan’s “Surreal” Firing Squad Execution",
+      "text": "Despite Hegseth’s promise to livestream Hasan’s execution, it was highly orchestrated, sanitized, and witnessed only by invited guests. The post Witnesses React to Nidal Hasan’s “Surreal” Firing Squad Execution appeared first on The Intercept .",
       "source": "The Intercept",
       "source_kind": "investigative",
       "beat": "Money & Power",
-      "published": "2026-12-05T09:03:00Z",
-      "url": "https://theintercept.com/2026/12/05/kushner-lawsuit-matthew-cole-trump-judge/",
-      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2303998782-e1796403399580.jpg?fit=6540%2C3270",
+      "published": "2026-12-06T15:38:24Z",
+      "url": "https://theintercept.com/2026/12/06/nidal-hasan-firing-squad-execution/",
+      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/AP26339637389271-e1796535662930.jpg?fit=4617%2C2308",
       "carried_by": [
         "The Intercept"
       ],
@@ -96,19 +96,19 @@
       "rule_score": 5
     },
     {
-      "key": "c01e4493a22c9f0d",
-      "title": "Ukrainian Judge Seeks to Resign After Asset Questions",
-      "text": "The Kyiv judge applied to step down while awaiting a permanent appointment, after Schemes questioned her about her husband’s U.S. and Dubai properties, not listed in her declaration.",
-      "source": "OCCRP",
+      "key": "f6a50047e5fcb5e0",
+      "title": "Kushner’s Lawsuit Is Such B.S. That This Trumpy Judge Might Be His Only Hope",
+      "text": "Jared Kushner’s weak-sauce lawsuit against a new book got assigned to a judge who writes opinions that read like Truth Social posts. The post Kushner’s Lawsuit Is Such B.S. That This Trumpy Judge Might Be His Only Hope appeared first on The Intercept .",
+      "source": "The Intercept",
       "source_kind": "investigative",
       "beat": "Money & Power",
-      "published": "2026-12-04T18:45:00Z",
-      "url": "https://www.occrp.org/en/news/ukrainian-judge-seeks-to-resign-after-asset-questions",
-      "image_url": "https://www.occrp.org/processed/containers/assets/news/larysa-radutska.jpg/98134c4170f5ea2bb1c0500c488cd467/larysa-radutska.jpg",
+      "published": "2026-12-05T09:03:00Z",
+      "url": "https://theintercept.com/2026/12/05/kushner-lawsuit-matthew-cole-trump-judge/",
+      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2303998782-e1796403399580.jpg?fit=6540%2C3270",
       "carried_by": [
-        "OCCRP"
+        "The Intercept"
       ],
-      "rule_score": 5
+      "rule_score": 6
     },
     {
       "key": "4aa35edc2429c4f9",
@@ -141,17 +141,17 @@
       "rule_score": 9
     },
     {
-      "key": "14cae30ec3317c31",
-      "title": "Behind the Blog: You Can Hear Everything",
-      "text": "This week, we discuss bad summaries and worse ads.",
-      "source": "404 Media",
-      "source_kind": "investigative",
+      "key": "80cdd91d50547b66",
+      "title": "Weekend reads: Retraction Watch’s parent nonprofit wins Einstein Award; 20,000 journals boast dubious ‘impact factors’; ‘The edge of AI chaos’",
+      "text": "If your week flew by — we know ours did — catch up here with what you might have missed. The Center for Scientific Integrity, the parent nonprofit of Retraction Watch, is honored to be this year’s institutional winner of the Einstein Foundation Award for Promoting Quality in Research. The week at Retraction Watch featured: … Continue reading Weekend reads: Retraction Watch’s parent nonprofit wins Einstein Award; 20,000 journals boast dubious ‘impact factors’; ‘The edge of AI chaos’",
+      "source": "Retraction Watch",
+      "source_kind": "independent",
       "beat": "Science & Tech",
-      "published": "2026-12-04T16:29:13Z",
-      "url": "https://www.404media.co/behind-the-blog-you-can-hear-everything/",
-      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/apple-watch-nl-1.png",
+      "published": "2026-12-05T11:00:00Z",
+      "url": "https://retractionwatch.com/2026/12/05/weekend-reads-retraction-watchs-parent-nonprofit-wins-einstein-award-20000-journals-boast-dubious-impact-factors-the-edge-of-ai-chaos/",
+      "image_url": "https://retractionwatch.com/wp-content/uploads/2024/01/rw.jpeg",
       "carried_by": [
-        "404 Media"
+        "Retraction Watch"
       ],
       "rule_score": 4
     },
@@ -201,34 +201,34 @@
       "rule_score": 8
     },
     {
-      "key": "80cdd91d50547b66",
-      "title": "Weekend reads: Retraction Watch’s parent nonprofit wins Einstein Award; 20,000 journals boast dubious ‘impact factors’; ‘The edge of AI chaos’",
-      "text": "If your week flew by — we know ours did — catch up here with what you might have missed. The Center for Scientific Integrity, the parent nonprofit of Retraction Watch, is honored to be this year’s institutional winner of the Einstein Foundation Award for Promoting Quality in Research. The week at Retraction Watch featured: … Continue reading Weekend reads: Retraction Watch’s parent nonprofit wins Einstein Award; 20,000 journals boast dubious ‘impact factors’; ‘The edge of AI chaos’",
-      "source": "Retraction Watch",
-      "source_kind": "independent",
+      "key": "14cae30ec3317c31",
+      "title": "Behind the Blog: You Can Hear Everything",
+      "text": "This week, we discuss bad summaries and worse ads.",
+      "source": "404 Media",
+      "source_kind": "investigative",
       "beat": "Science & Tech",
-      "published": "2026-12-05T11:00:00Z",
-      "url": "https://retractionwatch.com/2026/12/05/weekend-reads-retraction-watchs-parent-nonprofit-wins-einstein-award-20000-journals-boast-dubious-impact-factors-the-edge-of-ai-chaos/",
-      "image_url": "https://retractionwatch.com/wp-content/uploads/2024/01/rw.jpeg",
+      "published": "2026-12-04T16:29:13Z",
+      "url": "https://www.404media.co/behind-the-blog-you-can-hear-everything/",
+      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/apple-watch-nl-1.png",
       "carried_by": [
-        "Retraction Watch"
+        "404 Media"
       ],
       "rule_score": 4
     },
     {
-      "key": "000913519eb1f8cd",
-      "title": "A Parent Raised Concerns About a Private School. His Son Wasn’t Allowed to Return.",
-      "text": "The post A Parent Raised Concerns About a Private School. His Son Wasn’t Allowed to Return. appeared first on ProPublica .",
-      "source": "ProPublica",
+      "key": "c01e4493a22c9f0d",
+      "title": "Ukrainian Judge Seeks to Resign After Asset Questions",
+      "text": "The Kyiv judge applied to step down while awaiting a permanent appointment, after Schemes questioned her about her husband’s U.S. and Dubai properties, not listed in her declaration.",
+      "source": "OCCRP",
       "source_kind": "investigative",
       "beat": "Money & Power",
-      "published": "2026-12-05T10:00:00Z",
-      "url": "https://www.propublica.org/article/private-school-enrollment-contracts-expulsions",
-      "image_url": "https://www.propublica.org/wp-content/uploads/2026/11/20261111-Gordon-vouchers-expulsions-3x2_maxHeight_3000_maxWidth_3000.jpg?resize=2000,1333",
+      "published": "2026-12-04T18:45:00Z",
+      "url": "https://www.occrp.org/en/news/ukrainian-judge-seeks-to-resign-after-asset-questions",
+      "image_url": "https://www.occrp.org/processed/containers/assets/news/larysa-radutska.jpg/98134c4170f5ea2bb1c0500c488cd467/larysa-radutska.jpg",
       "carried_by": [
-        "ProPublica"
+        "OCCRP"
       ],
-      "rule_score": 4
+      "rule_score": 5
     },
     {
       "key": "80a666e184077be9",
@@ -261,64 +261,19 @@
       "rule_score": 3
     },
     {
-      "key": "605c75f52a39da77",
-      "title": "Citing ProPublica, Democratic Lawmakers Demand Answers From VA Secretary on Dire Staff Shortages, Diminished Care",
-      "text": "The post Citing ProPublica, Democratic Lawmakers Demand Answers From VA Secretary on Dire Staff Shortages, Diminished Care appeared first on ProPublica .",
+      "key": "000913519eb1f8cd",
+      "title": "A Parent Raised Concerns About a Private School. His Son Wasn’t Allowed to Return.",
+      "text": "The post A Parent Raised Concerns About a Private School. His Son Wasn’t Allowed to Return. appeared first on ProPublica .",
       "source": "ProPublica",
       "source_kind": "investigative",
       "beat": "Money & Power",
-      "published": "2026-12-04T22:25:00Z",
-      "url": "https://www.propublica.org/article/east-orange-new-jersey-staff-shortages-veterans-care-impact",
-      "image_url": "https://www.propublica.org/wp-content/uploads/2026/12/GettyImages-2240795821_maxHeight_3000_maxWidth_3000.jpg?resize=2000,1333",
+      "published": "2026-12-05T10:00:00Z",
+      "url": "https://www.propublica.org/article/private-school-enrollment-contracts-expulsions",
+      "image_url": "https://www.propublica.org/wp-content/uploads/2026/11/20261111-Gordon-vouchers-expulsions-3x2_maxHeight_3000_maxWidth_3000.jpg?resize=2000,1333",
       "carried_by": [
         "ProPublica"
       ],
       "rule_score": 4
-    },
-    {
-      "key": "c501abd311cd6332",
-      "title": "A Bicol musical turns Marian devotion into social action",
-      "text": "For Jobert Gray Landeza, the playwright of Bicol musical ‘Inang Mapag-ampon,’ faith means little if it stays detached from everyday struggles",
-      "source": "Rappler",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-06T11:15:00Z",
-      "url": "https://www.rappler.com/people/human-interest/bicol-musical-inang-mapag-ampon-marian-devotion-social-action/",
-      "image_url": "https://www.rappler.com/tachyon/2026/12/MAPAG-AMPON-PHOTO-7.jpg",
-      "carried_by": [
-        "Rappler"
-      ],
-      "rule_score": 7
-    },
-    {
-      "key": "149774eb547b279f",
-      "title": "How EFF and Certbot Are Working to Protect Websites",
-      "text": "Earlier this week, news broke about encryption algorithms that will require an urgent push from industry to remedy. Right now, there’s a lot of work to do to protect people’s privacy, but we’re hard at work getting software like Certbot ready to protect nearly 50 million domains. If you’re a current Certbot user and just need to know what to do, jump down to directions at the bottom of this post. What Is Certbot? EFF has a long history of helping to spread the use of encryption. Certbot is part of EFF’s successful moonshot to encrypt the entire web and ensure we can connect and communicate privately and securely on the world’s websites. The modern web is an encrypted web because EFF builds and maintains its backbone. Secure communications over the web rely on HTTPS, which lets browsers verify the identity of web servers. For example, it lets you know that you really are on your bank’s...",
-      "source": "EFF",
-      "source_kind": "independent",
-      "beat": "Science & Tech",
-      "published": "2026-12-04T23:38:28Z",
-      "url": "https://www.eff.org/deeplinks/2026/12/how-eff-and-certbot-are-working-protect-websites",
-      "image_url": "https://www.eff.org/files/banner_library/certbot-logo-type-1.png",
-      "carried_by": [
-        "EFF"
-      ],
-      "rule_score": 3
-    },
-    {
-      "key": "b147c853957d44ff",
-      "title": "As DepEd catches up with laptop distribution, teachers also seek AI training",
-      "text": "Now with new laptops, some public school teachers look to explore how artificial intelligence can complement their teaching",
-      "source": "Rappler",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-06T10:10:29Z",
-      "url": "https://www.rappler.com/philippines/deped-laptop-distribution-teachers-seek-artificial-intelligence-training/",
-      "image_url": "https://www.youtube.com/embed/tFvVs_sGT-A",
-      "carried_by": [
-        "Rappler"
-      ],
-      "rule_score": 7
     },
     {
       "key": "f03f2219a02de078",
@@ -336,19 +291,34 @@
       "rule_score": 8
     },
     {
-      "key": "bd0b930d9962c74d",
-      "title": "[Vantage Point] What VP Sara’s own testimony confirms",
-      "text": "A chronic inability to explain one’s own money trail is not a clerical quirk; it is a failure of transparency.",
-      "source": "Rappler",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-06T08:58:04Z",
-      "url": "https://www.rappler.com/voices/thought-leaders/vantage-point-what-sara-duterte-own-testimony-trial-confirms/",
-      "image_url": "https://www.youtube.com/embed/NzV1WK3E8NQ",
+      "key": "149774eb547b279f",
+      "title": "How EFF and Certbot Are Working to Protect Websites",
+      "text": "Earlier this week, news broke about encryption algorithms that will require an urgent push from industry to remedy. Right now, there’s a lot of work to do to protect people’s privacy, but we’re hard at work getting software like Certbot ready to protect nearly 50 million domains. If you’re a current Certbot user and just need to know what to do, jump down to directions at the bottom of this post. What Is Certbot? EFF has a long history of helping to spread the use of encryption. Certbot is part of EFF’s successful moonshot to encrypt the entire web and ensure we can connect and communicate privately and securely on the world’s websites. The modern web is an encrypted web because EFF builds and maintains its backbone. Secure communications over the web rely on HTTPS, which lets browsers verify the identity of web servers. For example, it lets you know that you really are on your bank’s...",
+      "source": "EFF",
+      "source_kind": "independent",
+      "beat": "Science & Tech",
+      "published": "2026-12-04T23:38:28Z",
+      "url": "https://www.eff.org/deeplinks/2026/12/how-eff-and-certbot-are-working-protect-websites",
+      "image_url": "https://www.eff.org/files/banner_library/certbot-logo-type-1.png",
       "carried_by": [
-        "Rappler"
+        "EFF"
       ],
-      "rule_score": 7
+      "rule_score": 3
+    },
+    {
+      "key": "605c75f52a39da77",
+      "title": "Citing ProPublica, Democratic Lawmakers Demand Answers From VA Secretary on Dire Staff Shortages, Diminished Care",
+      "text": "The post Citing ProPublica, Democratic Lawmakers Demand Answers From VA Secretary on Dire Staff Shortages, Diminished Care appeared first on ProPublica .",
+      "source": "ProPublica",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2026-12-04T22:25:00Z",
+      "url": "https://www.propublica.org/article/east-orange-new-jersey-staff-shortages-veterans-care-impact",
+      "image_url": "https://www.propublica.org/wp-content/uploads/2026/12/GettyImages-2240795821_maxHeight_3000_maxWidth_3000.jpg?resize=2000,1333",
+      "carried_by": [
+        "ProPublica"
+      ],
+      "rule_score": 4
     },
     {
       "key": "f3a35eb238e6c597",
@@ -379,6 +349,51 @@
         "Premium Times"
       ],
       "rule_score": 8
+    },
+    {
+      "key": "c501abd311cd6332",
+      "title": "A Bicol musical turns Marian devotion into social action",
+      "text": "For Jobert Gray Landeza, the playwright of Bicol musical ‘Inang Mapag-ampon,’ faith means little if it stays detached from everyday struggles",
+      "source": "Rappler",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-06T11:15:00Z",
+      "url": "https://www.rappler.com/people/human-interest/bicol-musical-inang-mapag-ampon-marian-devotion-social-action/",
+      "image_url": "https://www.rappler.com/tachyon/2026/12/MAPAG-AMPON-PHOTO-7.jpg",
+      "carried_by": [
+        "Rappler"
+      ],
+      "rule_score": 7
+    },
+    {
+      "key": "b147c853957d44ff",
+      "title": "As DepEd catches up with laptop distribution, teachers also seek AI training",
+      "text": "Now with new laptops, some public school teachers look to explore how artificial intelligence can complement their teaching",
+      "source": "Rappler",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-06T10:10:29Z",
+      "url": "https://www.rappler.com/philippines/deped-laptop-distribution-teachers-seek-artificial-intelligence-training/",
+      "image_url": "https://www.youtube.com/embed/tFvVs_sGT-A",
+      "carried_by": [
+        "Rappler"
+      ],
+      "rule_score": 7
+    },
+    {
+      "key": "bd0b930d9962c74d",
+      "title": "[Vantage Point] What VP Sara’s own testimony confirms",
+      "text": "A chronic inability to explain one’s own money trail is not a clerical quirk; it is a failure of transparency.",
+      "source": "Rappler",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-06T08:58:04Z",
+      "url": "https://www.rappler.com/voices/thought-leaders/vantage-point-what-sara-duterte-own-testimony-trial-confirms/",
+      "image_url": "https://www.youtube.com/embed/NzV1WK3E8NQ",
+      "carried_by": [
+        "Rappler"
+      ],
+      "rule_score": 7
     },
     {
       "key": "a3447770a9f46ab9",
@@ -437,21 +452,6 @@
       "image_url": "https://www.rappler.com/tachyon/2026/12/932957189_1559433199547322_6806116589230420205_n-1.jpg",
       "carried_by": [
         "Rappler"
-      ],
-      "rule_score": 7
-    },
-    {
-      "key": "c4d8a24a6aa9ce01",
-      "title": "Johari, Amir to assess impact of US chip export restrictions - Anwar",
-      "text": "PM says matter quite worrying, but situation is under control for now.",
-      "source": "Malaysiakini",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-06T06:52:23Z",
-      "url": "https://www.malaysiakini.com/news/890604-johari-amir-to-assess-impact-of-us-chip-export-restrictions-anwar",
-      "image_url": "https://s.malaysiakini.com/i/4vYARQzM0sbuKm_DkE5sbe9_ouQ=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/02/67c1756f0c926fa108a0f17ab1d1c262.jpg",
-      "carried_by": [
-        "Malaysiakini"
       ],
       "rule_score": 7
     }

@@ -1,0 +1,94 @@
+{
+  "_about": "Will's story rules for the repo pipeline. Each line traces to his words, the site's runbook (build/RUNBOOK.md) or Muse's scout instructions. Correct a line here and the next run follows it.",
+  "best_means": [
+    "hidden or underreported news with receipts behind it: official stories that do not add up, quiet filings and rule changes, local stories with national weight, censored or ignored angles, follow-the-money trails (scout order, 2026-11-18)",
+    "alternative and independent coverage leads, not what the mainstream wires lead with (Will, 2026-11-22)",
+    "source priority: eyes on the ground, then local reporting from where it happened, then alt and undercover outlets, then curated outlets; a higher source carrying the same story wins (Will, 2026-11-22)",
+    "only the juiciest: the biggest, most consequential, most hidden stories, the ones with the most leads to pull, and breaking news that is backed on the ground (Will, 2026-11-22)",
+    "the distraction test: a loud breaking story with nothing on the ground under it, timed against a quieter and bigger one, fails; pick the quieter one",
+    "routine stories, minor updates with nothing new, and stories carried everywhere already do not make it",
+    "picking only our best stories from our scouts (Will, 2026-12-03)",
+    "Proven only where the body that acted published it; everything else stands Unconfirmed and says what is missing"
+  ],
+  "avoid": [
+    "celebrity",
+    "gossip",
+    "horoscope",
+    "sponsored",
+    "advertorial",
+    "op-ed",
+    "opinion:",
+    "podcast",
+    "quiz",
+    "crossword",
+    "recipe",
+    "deal of the day",
+    "sale:",
+    "webinar",
+    "job opening"
+  ],
+  "signal_words": [
+    "lawsuit",
+    "sues",
+    "sued",
+    "indict",
+    "charged",
+    "charges",
+    "settle",
+    "fine",
+    "fined",
+    "sanction",
+    "ruling",
+    "judge",
+    "court",
+    "leak",
+    "leaked",
+    "investigation",
+    "whistleblower",
+    "fraud",
+    "bribe",
+    "laundering",
+    "detention",
+    "deported",
+    "breach",
+    "surveillance",
+    "retract",
+    "famine",
+    "killed",
+    "corruption",
+    "subpoena",
+    "unsealed",
+    "probe",
+    "warrant"
+  ],
+  "tier_weight": {
+    "ground": 4,
+    "investigative": 3,
+    "primary": 3,
+    "independent": 2
+  },
+  "max_age_hours": 48,
+  "shortlist_size": 24,
+  "daily_cap": 12,
+  "run_share": {
+    "overnight": 2,
+    "day": [
+      4,
+      3,
+      3
+    ]
+  },
+  "photo_rules": [
+    "every story carries a real photograph with a credit naming its true origin (Will, 2026-12-05)",
+    "the event's own photograph first: the source's own story photograph",
+    "where none is verifiable, a real credited photograph related to the story is acceptable, presented as representative",
+    "no AI-generated image ever carries a news story, in any slot",
+    "a photo that does not fit the story is dropped; the site's own branded card stands instead, credited to the site"
+  ],
+  "writing": [
+    "plain words at a high school reading level",
+    "no em dashes anywhere",
+    "headline and a short summary only, never a long write-up",
+    "never fill a gap from memory or invent a link, date or detail"
+  ]
+}

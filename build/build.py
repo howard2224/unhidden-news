@@ -133,9 +133,24 @@ LEDGER_PATH = SITE_DIR / "publish-ledger.json"
 # ships; the build copies the verified file to /favicon.ico in the
 # site package and the census fails the run where the file of record
 # cannot be verified, so no unverified mark ever ships.
-FAVICON_SOURCE = Path(
-    "~/workspace/goals/ai-agent-agency/hidden_files/creative-artist/"
-    "proof/arm-b/T1-icon-site-transparent-v1.png").expanduser()
+# Repo copies of the mark and fonts (2026-12-06) let the build run on
+# a machine that is not Muse's, such as the repo's own timer jobs. The
+# home-folder file wins where it exists; the repo copy is checked by
+# the same hash.
+BRAND_DIR = BUILD_DIR / "brand"
+
+
+def _first_existing(*paths):
+    for candidate in paths:
+        if Path(candidate).exists():
+            return Path(candidate)
+    return Path(paths[0])
+
+
+FAVICON_SOURCE = _first_existing(
+    Path("~/workspace/goals/ai-agent-agency/hidden_files/creative-artist/"
+         "proof/arm-b/T1-icon-site-transparent-v1.png").expanduser(),
+    BRAND_DIR / "T1-icon-site-transparent-v1.png")
 FAVICON_SHA256 = (
     "9646d79d55fe3ee1deddd22114581696852fb69752683d9e45074a3c1f096c4d")
 # The news favicon (Will's order, 2026-12-05): the gold bolt Will
@@ -175,9 +190,12 @@ CARD_BG = (18, 18, 18)          # the masthead ink, #121212
 CARD_GOLD = (168, 124, 20)      # the standing accent, #a87c14
 CARD_WHITE = (255, 255, 255)
 CARD_DIM = (247, 247, 244)      # the standing band white, #f7f7f4
-FONT_PLAYFAIR = Path("~/.fonts/PlayfairDisplay-Variable.ttf").expanduser()
+FONT_PLAYFAIR = _first_existing(
+    Path("~/.fonts/PlayfairDisplay-Variable.ttf").expanduser(),
+    BRAND_DIR / "PlayfairDisplay-Variable.ttf")
 FONT_PLAYFAIR_BOLD = Path("~/.fonts/PlayfairDisplay-Bold.ttf").expanduser()
-FONT_INTER = Path("~/.fonts/Inter.ttf").expanduser()
+FONT_INTER = _first_existing(
+    Path("~/.fonts/Inter.ttf").expanduser(), BRAND_DIR / "Inter.ttf")
 FOUNDATION_DATASET = (
     SITE_DIR.parent / "unhidden-news-site-2026-11-30" / "stories.json"
 )

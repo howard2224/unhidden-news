@@ -1,0 +1,459 @@
+{
+  "shortlist_id": "2026-12-06T15:32Z",
+  "made_at": "2026-12-06T15:32:41Z",
+  "pick_count": 12,
+  "how_to_pick": "Read PICKS.md on the main branch. Pick up to pick_count stories, best first, write picks.json on the news-picks branch, add a line to PICKS-LOG.md there, push.",
+  "candidate_count": 103,
+  "candidates": [
+    {
+      "key": "8c965976771f04d0",
+      "title": "3 held over SPM papers leak to be charged in Ipoh Sessions Court tomorrow",
+      "text": "Trio to be charged under Official Secrets Act, says AG.",
+      "source": "Malaysiakini",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-06T10:26:33Z",
+      "url": "https://www.malaysiakini.com/news/890615-3-held-over-spm-papers-leak-to-be-charged-in-ipoh-sessions-court-tomorrow",
+      "image_url": "https://s.malaysiakini.com/i/BPb1ySp_2h09be6BuyTxmuorixQ=/900x0/filters:strip_exif()/file/attachments/orphans/MohdDusukiMokhtar20261006_691083.png",
+      "carried_by": [
+        "Malaysiakini"
+      ],
+      "rule_score": 10
+    },
+    {
+      "key": "2fba1c892806e000",
+      "title": "This Animal Can Live Longer Than 1,000 Years, Scientists Discover",
+      "text": "A pair of new studies probe the mysteries of anhydrobiosis, a state of suspended animation that allows tardigrades to endure without water for decades, or perhaps centuries.",
+      "source": "404 Media",
+      "source_kind": "investigative",
+      "beat": "Science & Tech",
+      "published": "2026-12-06T04:41:24Z",
+      "url": "https://www.404media.co/this-animal-can-live-longer-than-1-000-years-scientists-discover/",
+      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/data-src-image-dc490000-39e5-4fb6-894b-43350902a308-1.jpeg",
+      "carried_by": [
+        "404 Media"
+      ],
+      "rule_score": 7
+    },
+    {
+      "key": "f6a50047e5fcb5e0",
+      "title": "Kushner’s Lawsuit Is Such B.S. That This Trumpy Judge Might Be His Only Hope",
+      "text": "Jared Kushner’s weak-sauce lawsuit against a new book got assigned to a judge who writes opinions that read like Truth Social posts. The post Kushner’s Lawsuit Is Such B.S. That This Trumpy Judge Might Be His Only Hope appeared first on The Intercept .",
+      "source": "The Intercept",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2026-12-05T09:03:00Z",
+      "url": "https://theintercept.com/2026/12/05/kushner-lawsuit-matthew-cole-trump-judge/",
+      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2303998782-e1796403399580.jpg?fit=6540%2C3270",
+      "carried_by": [
+        "The Intercept"
+      ],
+      "rule_score": 6
+    },
+    {
+      "key": "f663e395a4edfa9c",
+      "title": "Nathan Fuller",
+      "text": "Nathan Fuller",
+      "source": "SEC litigation releases",
+      "source_kind": "primary",
+      "beat": "Courts & Filings",
+      "published": "2026-12-04T20:04:11Z",
+      "url": "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26702",
+      "image_url": null,
+      "carried_by": [
+        "SEC litigation releases"
+      ],
+      "rule_score": 3
+    },
+    {
+      "key": "51e8a8d87c7bea79",
+      "title": "The widow in Yeoville and the professor’s quietist’s alibi, By Ademola Rabiu",
+      "text": "The Professor closes with a metaphor: “Nobody settles a land case in Jankara.” He is right. But nobody settled the killings in the quiet room either. The choice is not between a Jankara and a quiet diplomacy. It is between Jankara and a court that never convenes. Until the Badejos can name a single case […] The post The widow in Yeoville and the professor’s quietist’s alibi, By Ademola Rabiu appeared first on Premium Times Nigeria .",
+      "source": "Premium Times",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-06T12:43:09Z",
+      "url": "https://www.premiumtimesng.com/opinion/930457-the-widow-in-yeoville-and-the-professors-quietists-alibi-by-ademola-rabiu.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/11/Ademola-Rabiu.jpeg",
+      "carried_by": [
+        "Premium Times"
+      ],
+      "rule_score": 9
+    },
+    {
+      "key": "a00b5e9e9fa07c67",
+      "title": "Journal’s investigation into paper finds modern text in images “produced” in mid-20th century",
+      "text": "The sharp lens of a font detective has exposed typographic anachronisms in an article claiming to recount a work program from post-World War II Italy – leading to its retraction. The 2019 paper by University of California, Los Angeles professor Michela Giorcelli and published by American Economic Review, examined a management training program in the … Continue reading Journal’s investigation into paper finds modern text in images “produced” in mid-20th century",
+      "source": "Retraction Watch",
+      "source_kind": "independent",
+      "beat": "Science & Tech",
+      "published": "2026-12-04T18:31:22Z",
+      "url": "https://retractionwatch.com/2026/12/04/journals-investigation-into-paper-finds-modern-text-in-images-produced-in-mid-20th-century/",
+      "image_url": "https://retractionwatch.com/wp-content/uploads/2026/12/Screenshot-2026-12-04-at-1.12.11-PM-1.png",
+      "carried_by": [
+        "Retraction Watch"
+      ],
+      "rule_score": 5
+    },
+    {
+      "key": "c01e4493a22c9f0d",
+      "title": "Ukrainian Judge Seeks to Resign After Asset Questions",
+      "text": "The Kyiv judge applied to step down while awaiting a permanent appointment, after Schemes questioned her about her husband’s U.S. and Dubai properties, not listed in her declaration.",
+      "source": "OCCRP",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2026-12-04T18:45:00Z",
+      "url": "https://www.occrp.org/en/news/ukrainian-judge-seeks-to-resign-after-asset-questions",
+      "image_url": "https://www.occrp.org/processed/containers/assets/news/larysa-radutska.jpg/98134c4170f5ea2bb1c0500c488cd467/larysa-radutska.jpg",
+      "carried_by": [
+        "OCCRP"
+      ],
+      "rule_score": 5
+    },
+    {
+      "key": "4aa35edc2429c4f9",
+      "title": "Ronald Cordas; Christophe Dong; Dev Durai; and Samy Khouadja",
+      "text": "Ronald Cordas; Christophe Dong; Dev Durai; and Samy Khouadja",
+      "source": "SEC litigation releases",
+      "source_kind": "primary",
+      "beat": "Courts & Filings",
+      "published": "2026-12-04T19:41:44Z",
+      "url": "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26701",
+      "image_url": null,
+      "carried_by": [
+        "SEC litigation releases"
+      ],
+      "rule_score": 3
+    },
+    {
+      "key": "dda536803c154d17",
+      "title": "Why court sealed Next Cash & Carry supermarket – AMAC",
+      "text": "The Abuja Municipal Area Council (AMAC) said the enforcement action followed the management’s alleged failure to settle outstanding radio and television licence fees despite several demand notices and court processes The post Why court sealed Next Cash & Carry supermarket – AMAC appeared first on Premium Times Nigeria .",
+      "source": "Premium Times",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-06T09:24:49Z",
+      "url": "https://www.premiumtimesng.com/business/business-news/930420-why-court-sealed-next-cash-carry-supermarket-amac.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/12/Untitled-Design-28.jpg",
+      "carried_by": [
+        "Premium Times"
+      ],
+      "rule_score": 9
+    },
+    {
+      "key": "14cae30ec3317c31",
+      "title": "Behind the Blog: You Can Hear Everything",
+      "text": "This week, we discuss bad summaries and worse ads.",
+      "source": "404 Media",
+      "source_kind": "investigative",
+      "beat": "Science & Tech",
+      "published": "2026-12-04T16:29:13Z",
+      "url": "https://www.404media.co/behind-the-blog-you-can-hear-everything/",
+      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/apple-watch-nl-1.png",
+      "carried_by": [
+        "404 Media"
+      ],
+      "rule_score": 4
+    },
+    {
+      "key": "517cae5fa534e9b4",
+      "title": "Donate to ICIJ",
+      "text": "Support our journalism.",
+      "source": "ICIJ",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": null,
+      "url": "https://www.icij.org/donate/",
+      "image_url": "https://media.icij.org/uploads/2023/12/Give.jpg",
+      "carried_by": [
+        "ICIJ"
+      ],
+      "rule_score": 5
+    },
+    {
+      "key": "e40202b126c4a0a1",
+      "title": "Alexander Mashinsky",
+      "text": "Alexander Mashinsky",
+      "source": "SEC litigation releases",
+      "source_kind": "primary",
+      "beat": "Courts & Filings",
+      "published": "2026-12-04T18:21:24Z",
+      "url": "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26700",
+      "image_url": null,
+      "carried_by": [
+        "SEC litigation releases"
+      ],
+      "rule_score": 3
+    },
+    {
+      "key": "60ec2bd8897b7e34",
+      "title": "Borgu region: The need for an aggressive counterterrorism and counterinsurgency campaign, By Samuel Aruwan",
+      "text": "In “Vicious banditry and reprisal killings in Borgu”, published on 29 November, I wrote about the barbaric attack on Lumma Ba’are on 21 November, in which the village head, Malam Bawa Muhammad, was brutally killed alongside his relatives and other residents, while houses, shops and other property were looted and set ablaze. Media reports attributed […] The post Borgu region: The need for an aggressive counterterrorism and counterinsurgency campaign, By Samuel Aruwan appeared first on Premium Times Nigeria .",
+      "source": "Premium Times",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-06T13:16:35Z",
+      "url": "https://www.premiumtimesng.com/opinion/930465-borgu-region-the-need-for-an-aggressive-counterterrorism-and-counterinsurgency-campaign-by-samuel-aruwan.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/02/Samuel-Aruwan.jpeg",
+      "carried_by": [
+        "Premium Times"
+      ],
+      "rule_score": 8
+    },
+    {
+      "key": "80cdd91d50547b66",
+      "title": "Weekend reads: Retraction Watch’s parent nonprofit wins Einstein Award; 20,000 journals boast dubious ‘impact factors’; ‘The edge of AI chaos’",
+      "text": "If your week flew by — we know ours did — catch up here with what you might have missed. The Center for Scientific Integrity, the parent nonprofit of Retraction Watch, is honored to be this year’s institutional winner of the Einstein Foundation Award for Promoting Quality in Research. The week at Retraction Watch featured: … Continue reading Weekend reads: Retraction Watch’s parent nonprofit wins Einstein Award; 20,000 journals boast dubious ‘impact factors’; ‘The edge of AI chaos’",
+      "source": "Retraction Watch",
+      "source_kind": "independent",
+      "beat": "Science & Tech",
+      "published": "2026-12-05T11:00:00Z",
+      "url": "https://retractionwatch.com/2026/12/05/weekend-reads-retraction-watchs-parent-nonprofit-wins-einstein-award-20000-journals-boast-dubious-impact-factors-the-edge-of-ai-chaos/",
+      "image_url": "https://retractionwatch.com/wp-content/uploads/2024/01/rw.jpeg",
+      "carried_by": [
+        "Retraction Watch"
+      ],
+      "rule_score": 4
+    },
+    {
+      "key": "000913519eb1f8cd",
+      "title": "A Parent Raised Concerns About a Private School. His Son Wasn’t Allowed to Return.",
+      "text": "The post A Parent Raised Concerns About a Private School. His Son Wasn’t Allowed to Return. appeared first on ProPublica .",
+      "source": "ProPublica",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2026-12-05T10:00:00Z",
+      "url": "https://www.propublica.org/article/private-school-enrollment-contracts-expulsions",
+      "image_url": "https://www.propublica.org/wp-content/uploads/2026/11/20261111-Gordon-vouchers-expulsions-3x2_maxHeight_3000_maxWidth_3000.jpg?resize=2000,1333",
+      "carried_by": [
+        "ProPublica"
+      ],
+      "rule_score": 4
+    },
+    {
+      "key": "80a666e184077be9",
+      "title": "214 UNICAL law students want VC, registrar jailed for alleged contempt",
+      "text": "The dispute arose after the university directed the 214 students to leave its Faculty of Law and return to the departments where they were originally admitted, prompting the students to challenge that decision in court in August. The post 214 UNICAL law students want VC, registrar jailed for alleged contempt appeared first on Premium Times Nigeria .",
+      "source": "Premium Times",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-06T11:40:03Z",
+      "url": "https://www.premiumtimesng.com/news/top-news/930435-214-unical-law-students-want-vc-registrar-jailed-for-alleged-contempt.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2022/12/unical-gate.jpg",
+      "carried_by": [
+        "Premium Times"
+      ],
+      "rule_score": 8
+    },
+    {
+      "key": "fe22f5ee66eefa02",
+      "title": "Congress Could Put Encrypted Messaging at Risk in Next Week’s Defense Vote",
+      "text": "Congress is likely to vote next week on “must-pass” legislation that could include the STOP CSAM Act , a bill that threatens the privacy and security of anyone who uses encrypted messaging. In July, Senator Josh Hawley (R-MO) announced he had this legislation added to the Senate version of the National Defense Authorization Act (NDAA). Lawmakers should not pass this misguided bill as currently written at all, much less include it in a defense bill like the final NDAA, a process that would sharply limit debate and changes. Under federal law, it is already a serious crime to knowingly possess or distribute child sexual abuse material, or CSAM. These crimes carry stiff prison sentences. It is also illegal for online platforms to know about CSAM and not do anything about it. Online services that learn of apparent CSAM on their platforms have a legal duty to report it to the National Center...",
+      "source": "EFF",
+      "source_kind": "independent",
+      "beat": "Science & Tech",
+      "published": "2026-12-05T00:04:57Z",
+      "url": "https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote",
+      "image_url": "https://www.eff.org/files/banner_library/icon-2019-privacy.png",
+      "carried_by": [
+        "EFF"
+      ],
+      "rule_score": 3
+    },
+    {
+      "key": "605c75f52a39da77",
+      "title": "Citing ProPublica, Democratic Lawmakers Demand Answers From VA Secretary on Dire Staff Shortages, Diminished Care",
+      "text": "The post Citing ProPublica, Democratic Lawmakers Demand Answers From VA Secretary on Dire Staff Shortages, Diminished Care appeared first on ProPublica .",
+      "source": "ProPublica",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2026-12-04T22:25:00Z",
+      "url": "https://www.propublica.org/article/east-orange-new-jersey-staff-shortages-veterans-care-impact",
+      "image_url": "https://www.propublica.org/wp-content/uploads/2026/12/GettyImages-2240795821_maxHeight_3000_maxWidth_3000.jpg?resize=2000,1333",
+      "carried_by": [
+        "ProPublica"
+      ],
+      "rule_score": 4
+    },
+    {
+      "key": "c501abd311cd6332",
+      "title": "A Bicol musical turns Marian devotion into social action",
+      "text": "For Jobert Gray Landeza, the playwright of Bicol musical ‘Inang Mapag-ampon,’ faith means little if it stays detached from everyday struggles",
+      "source": "Rappler",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-06T11:15:00Z",
+      "url": "https://www.rappler.com/people/human-interest/bicol-musical-inang-mapag-ampon-marian-devotion-social-action/",
+      "image_url": "https://www.rappler.com/tachyon/2026/12/MAPAG-AMPON-PHOTO-7.jpg",
+      "carried_by": [
+        "Rappler"
+      ],
+      "rule_score": 7
+    },
+    {
+      "key": "149774eb547b279f",
+      "title": "How EFF and Certbot Are Working to Protect Websites",
+      "text": "Earlier this week, news broke about encryption algorithms that will require an urgent push from industry to remedy. Right now, there’s a lot of work to do to protect people’s privacy, but we’re hard at work getting software like Certbot ready to protect nearly 50 million domains. If you’re a current Certbot user and just need to know what to do, jump down to directions at the bottom of this post. What Is Certbot? EFF has a long history of helping to spread the use of encryption. Certbot is part of EFF’s successful moonshot to encrypt the entire web and ensure we can connect and communicate privately and securely on the world’s websites. The modern web is an encrypted web because EFF builds and maintains its backbone. Secure communications over the web rely on HTTPS, which lets browsers verify the identity of web servers. For example, it lets you know that you really are on your bank’s...",
+      "source": "EFF",
+      "source_kind": "independent",
+      "beat": "Science & Tech",
+      "published": "2026-12-04T23:38:28Z",
+      "url": "https://www.eff.org/deeplinks/2026/12/how-eff-and-certbot-are-working-protect-websites",
+      "image_url": "https://www.eff.org/files/banner_library/certbot-logo-type-1.png",
+      "carried_by": [
+        "EFF"
+      ],
+      "rule_score": 3
+    },
+    {
+      "key": "b147c853957d44ff",
+      "title": "As DepEd catches up with laptop distribution, teachers also seek AI training",
+      "text": "Now with new laptops, some public school teachers look to explore how artificial intelligence can complement their teaching",
+      "source": "Rappler",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-06T10:10:29Z",
+      "url": "https://www.rappler.com/philippines/deped-laptop-distribution-teachers-seek-artificial-intelligence-training/",
+      "image_url": "https://www.youtube.com/embed/tFvVs_sGT-A",
+      "carried_by": [
+        "Rappler"
+      ],
+      "rule_score": 7
+    },
+    {
+      "key": "f03f2219a02de078",
+      "title": "[OPINION] Why protect the ICC? Because humanity must win",
+      "text": "There is no evidence that the Trump administration will not act on its threats to dismantle the International Criminal Court. Amnesty International calls on State Parties to stop offering appeasement to this predatory conduct.",
+      "source": "Rappler",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-06T09:00:00Z",
+      "url": "https://www.rappler.com/voices/thought-leaders/protect-international-criminal-court-humanity-must-win/",
+      "image_url": "https://www.rappler.com/tachyon/2026/12/WHY-PROTECT-ICC-DEC-5-2026.jpg",
+      "carried_by": [
+        "Rappler"
+      ],
+      "rule_score": 8
+    },
+    {
+      "key": "bd0b930d9962c74d",
+      "title": "[Vantage Point] What VP Sara’s own testimony confirms",
+      "text": "A chronic inability to explain one’s own money trail is not a clerical quirk; it is a failure of transparency.",
+      "source": "Rappler",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-06T08:58:04Z",
+      "url": "https://www.rappler.com/voices/thought-leaders/vantage-point-what-sara-duterte-own-testimony-trial-confirms/",
+      "image_url": "https://www.youtube.com/embed/NzV1WK3E8NQ",
+      "carried_by": [
+        "Rappler"
+      ],
+      "rule_score": 7
+    },
+    {
+      "key": "f3a35eb238e6c597",
+      "title": "SERAP sues Humanitarian Ministry over failure to disclose details of ₦50,000 relief payments, beneficiaries",
+      "text": "SERAP is also arguing that, “The failure to disclose the relevant information makes it difficult for citizens to assess whether the intervention is reaching those who need assistance.\" The post SERAP sues Humanitarian Ministry over failure to disclose details of ₦50,000 relief payments, beneficiaries appeared first on Premium Times Nigeria .",
+      "source": "Premium Times",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-06T08:39:38Z",
+      "url": "https://www.premiumtimesng.com/news/more-news/930407-serap-sues-humanitarian-ministry-over-failure-to-disclose-details-of-%e2%82%a650000-relief-payments-beneficiaries.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/12/Untitled-Design-29.jpg",
+      "carried_by": [
+        "Premium Times"
+      ],
+      "rule_score": 8
+    },
+    {
+      "key": "f2b6f85296e47a48",
+      "title": "REPORTER’S DIARY: When FIJ journalist Ojukwu collapsed in court",
+      "text": "When the case came up in court on Tuesday, I wanted to take a photograph of apparently distressed Mr Ojukwu for my report to show how unwell he looked. But seeing his condition, I wondered whether a photograph was really more important at that poin The post REPORTER’S DIARY: When FIJ journalist Ojukwu collapsed in court appeared first on Premium Times Nigeria .",
+      "source": "Premium Times",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-06T08:19:30Z",
+      "url": "https://www.premiumtimesng.com/news/top-news/930403-reporters-diary-when-fij-journalist-ojukwu-collapsed-in-court.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/12/MixCollage-01-Dec-2026-11-52-AM-4125.jpg",
+      "carried_by": [
+        "Premium Times"
+      ],
+      "rule_score": 8
+    },
+    {
+      "key": "a3447770a9f46ab9",
+      "title": "Dong Abay: ‘The only goal is to make music timeless’",
+      "text": "Even as his songwriting grew lighter and more poetic after a hiatus, Dong Abay kept his cynical edge — and he could still write a banger of a middle finger to the status quo",
+      "source": "Rappler",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-06T08:00:00Z",
+      "url": "https://www.rappler.com/people/artists/dong-abay-tribute-only-goal-make-music-timeless/",
+      "image_url": "https://www.rappler.com/tachyon/2026/12/dong-abay-live-jam-august-15-2017-004-scaled.jpg",
+      "carried_by": [
+        "Rappler"
+      ],
+      "rule_score": 7
+    },
+    {
+      "key": "117397c9f9209f2c",
+      "title": "No country dares offer petrol at M'sia's price, says PM",
+      "text": "Except Brunei, Anwar says even Arab states' petrol costs more.",
+      "source": "Malaysiakini",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-06T07:49:08Z",
+      "url": "https://www.malaysiakini.com/news/890607-no-country-dares-offer-petrol-at-msias-price-says-pm",
+      "image_url": "https://s.malaysiakini.com/i/DGsVepvBvUCsWzZyk9zsSBaWdFo=/900x0/filters:strip_exif()/file/attachments/orphans/4564564_387754.jpg",
+      "carried_by": [
+        "Malaysiakini"
+      ],
+      "rule_score": 7
+    },
+    {
+      "key": "d1c46898c6107ebc",
+      "title": "DAP to draw up 40-week plan for GE16: Teo",
+      "text": "Party vice-chair says it will include efforts to step up youth engagement.",
+      "source": "Malaysiakini",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-06T07:35:32Z",
+      "url": "https://www.malaysiakini.com/news/890606-dap-to-draw-up-40-week-plan-for-ge16-teo",
+      "image_url": "https://s.malaysiakini.com/i/wXzT8lTt_aZTUrhJgh1lkG1mOqM=/900x0/filters:strip_exif()/file/attachments/orphans/podcast24234_100725.png",
+      "carried_by": [
+        "Malaysiakini"
+      ],
+      "rule_score": 7
+    },
+    {
+      "key": "e8d111c4661a86e0",
+      "title": "In new book, love is more than romance for indigenous young women",
+      "text": "Drawing from the experiences of young women from four indigenous communities in Mindanao, LILAK's new book documents their stories of love, marriage, motherhood, and aspirations",
+      "source": "Rappler",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-06T07:00:00Z",
+      "url": "https://www.rappler.com/people/human-interest/book-love-romance-mindanao-indigenous-women/",
+      "image_url": "https://www.rappler.com/tachyon/2026/12/932957189_1559433199547322_6806116589230420205_n-1.jpg",
+      "carried_by": [
+        "Rappler"
+      ],
+      "rule_score": 7
+    },
+    {
+      "key": "c4d8a24a6aa9ce01",
+      "title": "Johari, Amir to assess impact of US chip export restrictions - Anwar",
+      "text": "PM says matter quite worrying, but situation is under control for now.",
+      "source": "Malaysiakini",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-06T06:52:23Z",
+      "url": "https://www.malaysiakini.com/news/890604-johari-amir-to-assess-impact-of-us-chip-export-restrictions-anwar",
+      "image_url": "https://s.malaysiakini.com/i/4vYARQzM0sbuKm_DkE5sbe9_ouQ=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/02/67c1756f0c926fa108a0f17ab1d1c262.jpg",
+      "carried_by": [
+        "Malaysiakini"
+      ],
+      "rule_score": 7
+    }
+  ]
+}

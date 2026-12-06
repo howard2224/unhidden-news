@@ -1,5 +1,9 @@
-News pipeline: scout run at 2026-12-06T11:44:20Z
-== scouts
-SCOUT: read 22 of 23 feeds, saved 36 new finds
-SCOUT feed error: HumAngle: HTTPError: HTTP Error 429: Too Many Requests
+News pipeline: social run at 2026-12-06T12:31:05Z
+== social posting
+SOCIAL: queued 0 new posts, posted 0
+SOCIAL bluesky: OFF (switched off in pipeline/social.json; also waiting for repo secrets: BLUESKY_HANDLE, BLUESKY_APP_PASSWORD)
+SOCIAL x: OFF (switched off in pipeline/social.json; also waiting for repo secrets: X_API_KEY, X_API_SECRET, X_ACCESS_TOKEN, X_ACCESS_SECRET)
+SOCIAL facebook: OFF (switched off in pipeline/social.json; also waiting for repo secrets: FACEBOOK_PAGE_ID, FACEBOOK_PAGE_TOKEN)
+SOCIAL telegram: OFF (switched off in pipeline/social.json; also waiting for repo secrets: TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID)
+SOCIAL mastodon: OFF (switched off in pipeline/social.json; also waiting for repo secrets: MASTODON_URL, MASTODON_TOKEN)
 RESULT: PASS

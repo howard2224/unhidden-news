@@ -59,7 +59,7 @@ One file, `finds/world-crisis.jsonl`, on the `scout-finds` branch: one JSON line
 
 ## Skills it leans on
 
-From `scouts/SKILLS.md`: Upstreaming (S3); Data check (S6); Lateral reading (S1); Coverage count (S2); Name the distraction (S10).
+From `scouts/SKILLS.md`: Upstreaming (S3); Data check (S6); Lateral reading (S1); Coverage count (S2); Name the distraction (S10); Hunt order (S16).
 
 ## How to check that it worked
 

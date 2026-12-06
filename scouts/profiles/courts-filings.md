@@ -31,7 +31,7 @@ Each clone takes one lane, so each clone looks from a different angle. An AI tha
 
 1. Sweep the starting feeds and keep every filing-based item
 2. Court dockets: new and unsealed filings in federal and state courts (CourtListener and RECAP, court press pages)
-3. State attorneys general and state courts: actions announced quietly or late on a Friday
+3. State attorneys general and state courts: actions announced quietly or late on a Friday, and official accounts that do not add up against the filings
 4. FOIA lawsuits, released records and document dumps (MuckRock, DocumentCloud, agency reading rooms)
 5. Appeals and supreme court opinions that overturn or limit a lower ruling
 6. Follow-ups: older cases on the site or the shortlist that had a new ruling or a quiet settlement
@@ -52,7 +52,7 @@ One file, `finds/courts-filings.jsonl`, on the `scout-finds` branch: one JSON li
 
 ## Skills it leans on
 
-From `scouts/SKILLS.md`: Upstreaming (S3); Document check (S5); Custody (S4); Hidden source map: court records, FOIA (S9); Coverage count (S2).
+From `scouts/SKILLS.md`: Upstreaming (S3); Document check (S5); Custody (S4); Hidden source map: court records, FOIA (S9); Coverage count (S2); Hunt order (S16).
 
 ## How to check that it worked
 

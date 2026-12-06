@@ -54,7 +54,7 @@ One file, `finds/science-tech.jsonl`, on the `scout-finds` branch: one JSON line
 
 ## Skills it leans on
 
-From `scouts/SKILLS.md`: Retraction check (S1); Data check (S6); Document check (S5); Upstreaming (S3); Coverage count (S2).
+From `scouts/SKILLS.md`: Retraction check (S1); Data check (S6); Document check (S5); Upstreaming (S3); Coverage count (S2); Hunt order (S16).
 
 ## How to check that it worked
 

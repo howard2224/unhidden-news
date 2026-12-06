@@ -60,6 +60,8 @@ A find needs at least one of these signs, written in its `sidelined.sign` field,
 
 Loud and everywhere is not sidelined, however important. Leave those to the feed timer.
 
+What to hunt first, in Will's own requests (most controversial and hidden first, source priority, the distraction test, quiet rule changes, censored angles): `scouts/SKILLS.md`, S16. The shortlist ranks finds with sidelined proof first, so the `sidelined` field is what gets a find picked.
+
 ## 5. The find format
 
 One JSON object per line in `finds/<scout-id>.jsonl`. Required fields: `url`, `title`, `text`, `source_name`, `beat`, `scout`, `found_at`, `sources`, `sidelined`, `fact_label`.

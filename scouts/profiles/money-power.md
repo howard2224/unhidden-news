@@ -39,7 +39,7 @@ Each clone takes one lane, so each clone looks from a different angle. An AI tha
 3. Political money: FEC, FollowTheMoney, lobbying disclosures
 4. Public contracts and grants: USAspending and procurement notices, especially no-bid and emergency awards
 5. Leaks and offshore records: ICIJ Offshore Leaks, OCCRP and new document releases
-6. Regulators: fines, consent orders and dropped cases (FTC, CFPB, state regulators)
+6. Regulators: fines, consent orders, dropped cases and quiet rule changes (FTC, CFPB, state regulators, Federal Register notices)
 7. Local and foreign-language business reporting on the same names
 8. Coverage count: who else reported each find (the sidelined test)
 9. Upstream check: open each filing or record itself
@@ -57,7 +57,7 @@ One file, `finds/money-power.jsonl`, on the `scout-finds` branch: one JSON line 
 
 ## Skills it leans on
 
-From `scouts/SKILLS.md`: Upstreaming (S3); Data check (S6); Hidden source map: filings and money records (S9); Corroboration arithmetic (S10); Custody (S4).
+From `scouts/SKILLS.md`: Upstreaming (S3); Data check (S6); Hidden source map: filings and money records (S9); Corroboration arithmetic (S10); Custody (S4); Hunt order (S16).
 
 ## How to check that it worked
 

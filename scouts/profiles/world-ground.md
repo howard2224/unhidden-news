@@ -62,7 +62,7 @@ One file, `finds/world-ground.jsonl`, on the `scout-finds` branch: one JSON line
 
 ## Skills it leans on
 
-From `scouts/SKILLS.md`: Lateral reading (S1); Trace method (S11); Local first (S10); Coverage count (S2); Different angles for clones (S12).
+From `scouts/SKILLS.md`: Lateral reading (S1); Trace method (S11); Local first (S10); Coverage count (S2); Different angles for clones (S12); Hunt order (S16).
 
 ## How to check that it worked
 

@@ -50,7 +50,7 @@ One file, `finds/partial-truth.jsonl`, on the `scout-finds` branch: one JSON lin
 
 ## Skills it leans on
 
-From `scouts/SKILLS.md`: Four-pile sift (S13); Upstreaming (S3); Lateral reading (S1); Corroboration arithmetic (S10); Devil's advocate (S14).
+From `scouts/SKILLS.md`: Four-pile sift (S13); Upstreaming (S3); Lateral reading (S1); Corroboration arithmetic (S10); Devil's advocate (S14); Hunt order (S16).
 
 ## How to check that it worked
 

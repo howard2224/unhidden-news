@@ -31,7 +31,7 @@ Each clone takes one lane, so each clone looks from a different angle. An AI tha
 2. Dropped stories: covered once in the last 30 days with open questions and no follow-up
 3. Documents with no coverage: new filings, audits, inspector-general and watchdog reports nobody wrote up
 4. Buried by timing: releases on Friday night, holidays, or on the day of a louder story
-5. Vanished stories: pulled, edited or corrected pages (check archived copies)
+5. Vanished and censored stories: pulled, edited or corrected pages, takedowns and reporters silenced (check archived copies)
 6. Foreign-press only: stories big abroad and missing at home
 7. Local only: local stories with national weight
 8. The distraction test: a loud story timed against a quieter, bigger one
@@ -50,7 +50,7 @@ One file, `finds/blindspot.jsonl`, on the `scout-finds` branch: one JSON line pe
 
 ## Skills it leans on
 
-From `scouts/SKILLS.md`: Coverage count (S2); Lateral reading (S1); Fragmentation check (S10); Name the distraction (S10); Custody (S4).
+From `scouts/SKILLS.md`: Coverage count (S2); Lateral reading (S1); Fragmentation check (S10); Name the distraction (S10); Custody (S4); Hunt order (S16).
 
 ## How to check that it worked
 

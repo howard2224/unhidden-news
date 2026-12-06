@@ -37,6 +37,11 @@ publishes it.
      and `.../pipeline-state/shortlist.json`.
    - Or with git: `git fetch origin pipeline-state && git show origin/pipeline-state:shortlist.md`.
 2. **Choose up to 12, best first.** Judge them by the rules printed at the top of `shortlist.md`.
+   The most controversial and hidden stories go first (Will, 2026-12-06): scout finds with
+   sidelined proof, stories few outlets carried, dropped stories, records nobody covered, and what
+   the big outlets left out. The shortlist is already ranked that way and shows why each story
+   ranked. Routine announcements and stories carried everywhere go last or not at all. Every story
+   stays Unconfirmed until checked.
    Order matters: the publish run takes its share of the day from the top of your list (the daily
    cap is 12 stories, shared 2 overnight, then 4, 3 and 3), and the rest wait for a later batch.
    Fewer than 12 is fine if fewer are worth publishing.
@@ -77,6 +82,7 @@ If the push is refused because the branch moved, run `git pull --rebase origin n
       "beat": "Courts & Filings | Money & Power | Science & Tech | World & Underreported | Good News",
       "importance": 8,
       "why": "one short line on why it made the cut",
+      "bolts_take": "optional: Bolt's Take, one to three short sarcastic, plain sentences (VOICE.md)",
       "image_fits": true,
       "image_note": "what the photo shows, or why it was refused"
     }
@@ -87,7 +93,11 @@ If the push is refused because the branch moved, run `git pull --rebase origin n
 
 - `batch_id` must be new each time (the pick time in UTC is the easy choice). The pipeline enters
   each batch once and never again.
-- All eight fields are required on every pick. A pick whose key is not on the shortlist, is
+- How to write the headline, summary and Bolt's Take: [VOICE.md](VOICE.md). Each summary says what
+  happened, why it matters to the reader, and what is still left out, in warm, plain words. Bolt's
+  Take keeps his sarcasm, aimed at the powerful, never at victims.
+- All eight fields are required on every pick; `bolts_take` is optional and shows on the site as
+  Bolt's Take. A pick whose key is not on the shortlist, is
   already picked, or names another beat is skipped and listed in the run report.
 - No em dashes; the pipeline turns any it finds into commas.
 

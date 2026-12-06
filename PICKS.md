@@ -12,6 +12,14 @@ to push one branch (`news-picks`). No AI key, no merge, no pull request. Will's 
 | **The pick (this job)** | **any AI** | **00:50, 06:50, 12:50, 18:50** | **6:50 PM, 12:50 AM, 6:50 AM, 12:50 PM** |
 | Publish: enter the picks, build, push the site, live check | GitHub Actions, by itself | 01:20, 07:20, 13:20, 19:20 | 7:20 PM, 1:20 AM, 7:20 AM, 1:20 PM |
 
+The scout order: the scouts work the independent sources first, ahead of outlet pickup. An
+independent find is worked before the outlets' stories are picked up.
+
+One exception to the pick times: an independent-source find at importance 8 or above does not
+wait for a pick pass. It takes the fast chain in `build/RUNBOOK.md` (verification, image, Take,
+publish gate, publish) as soon as it is found, with every gate and check standing whole. The
+regular set still waits for the pick, and the pick times above stand unchanged for it.
+
 A pick that comes in late is still published by the next hourly run, so a missed time is not lost.
 If no new pick has come in for 7 hours, the next six-hour publish run fails on purpose with
 "The picking AI missed its run", so nobody can miss it.

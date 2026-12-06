@@ -3,11 +3,13 @@
 #   pipeline/run.sh scout     hourly: the scouts read the feed list and save finds
 #   pipeline/run.sh publish   six-hourly: scouts, then rules + AI pick, record,
 #                             build and push the site, then the live-page check
-# Every run writes pipeline/state/report.txt and commits it, pass or fail, so the
-# result can be read in the repo. The run exits 1 when any step fails or is skipped.
+# The run state (finds, ids, reports) lives on the pipeline-state branch, so hourly
+# runs add no commits to main; only a publish touches main (the picks, then the site).
+# Every run writes report.txt on that branch, pass or fail, so the result can be read
+# in the repo. The run exits 1 when any step fails or is skipped.
 set -uo pipefail
 MODE="${1:-scout}"
-cd "$(git rev-parse --show-toplevel)"
+cd "${NEWS_REPO_DIR:-$(git rev-parse --show-toplevel)}"
 git config user.name "Unhidden News pipeline"
 git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 REPORT_TMP="$(mktemp)"
@@ -34,6 +36,24 @@ push_paths() { # push_paths MESSAGE PATH...: commit the paths and push to main, 
   return 1
 }
 
+# The state branch, in its own folder.
+STATE_DIR="$(mktemp -d)/state"
+git worktree prune
+trap 'git worktree remove --force "$STATE_DIR" 2>/dev/null' EXIT
+if git fetch -q origin "+refs/heads/pipeline-state:refs/remotes/origin/pipeline-state" 2>/dev/null; then
+  git worktree add -q -B pipeline-state "$STATE_DIR" origin/pipeline-state
+else
+  git worktree add -q --detach "$STATE_DIR"
+  (cd "$STATE_DIR" && git checkout -q --orphan pipeline-state && git rm -rqf . && \
+   echo "Run state of the news pipeline (finds, ids, reports). Written by pipeline/run.sh." > README.md)
+fi
+[ -d "$STATE_DIR" ] || { echo "FAIL: could not open the pipeline-state branch"; exit 1; }
+export NEWS_STATE_DIR="$STATE_DIR"
+push_state() { # push_state MESSAGE: commit the state folder and push the pipeline-state branch
+  (cd "$STATE_DIR" && git add -A && { git diff --cached --quiet || git commit -q -m "$1"; } && \
+   for i in 1 2 3; do git push -q origin HEAD:refs/heads/pipeline-state && exit 0; sleep $((i * 10)); done; exit 1)
+}
+
 log "News pipeline: $MODE run at $(date -u +%Y-%m-%dT%H:%M:%SZ)"
 step "scouts" python3 pipeline/scout.py || status=1
 
@@ -41,7 +61,8 @@ if [ "$MODE" = "publish" ]; then
   if step "pick (rules, then the AI judgment step)" python3 pipeline/pick.py; then
     IDS="$(python3 pipeline/pending.py)"
     if [ -n "$IDS" ]; then
-      if ! push_paths "News pipeline: picks $IDS entered in the record" pipeline/state build/input/repo-picks.json; then
+      push_state "Picks $IDS entered" || log "note: could not save the run state yet"
+      if ! push_paths "News pipeline: picks $IDS entered in the record" build/input/repo-picks.json; then
         log "FAIL: could not push the picks"; status=1; IDS=""
       fi
     fi
@@ -78,9 +99,8 @@ if [ "$MODE" = "publish" ]; then
 fi
 
 [ "$status" = 0 ] && log "RESULT: PASS" || log "RESULT: FAIL"
-mkdir -p pipeline/state
-cp "$REPORT_TMP" pipeline/state/report.txt
-if [ "$MODE" = "publish" ]; then cp "$REPORT_TMP" pipeline/state/report-publish.txt; fi
-push_paths "News pipeline: $MODE run report ($( [ "$status" = 0 ] && echo pass || echo FAIL ))" pipeline/state \
+cp "$REPORT_TMP" "$STATE_DIR/report.txt"
+if [ "$MODE" = "publish" ]; then cp "$REPORT_TMP" "$STATE_DIR/report-publish.txt"; fi
+push_state "$MODE run report ($( [ "$status" = 0 ] && echo pass || echo FAIL ))" \
   || { echo "FAIL: could not push the run report"; status=1; }
 exit "$status"

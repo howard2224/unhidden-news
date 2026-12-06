@@ -11,6 +11,7 @@ The pipeline runs on GitHub's timer from .github/workflows/news-pipeline.yml:
 import hashlib
 import html
 import json
+import os
 import re
 import urllib.request
 from datetime import datetime, timezone
@@ -20,7 +21,9 @@ from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parent.parent
 PIPE = ROOT / "pipeline"
-STATE = PIPE / "state"
+# The run state (finds, ids, reports) lives on its own branch, pipeline-state, checked
+# out by run.sh into NEWS_STATE_DIR, so the hourly scout runs never add commits to main.
+STATE = Path(os.environ.get("NEWS_STATE_DIR") or (PIPE / "state"))
 FINDS = STATE / "finds.jsonl"
 STATE_FILE = STATE / "state.json"
 LAST_RUN = STATE / "last-run.json"

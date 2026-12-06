@@ -2,7 +2,7 @@
 """Hourly scout run: read every feed in pipeline/sources.json and save the new finds.
 
 No AI here. A find is new when its address and its headline are not already in
-pipeline/state/finds.jsonl or in the story record. Finds older than the rules'
+finds.jsonl on the pipeline-state branch or in the story record. Finds older than the rules'
 max age are not saved, and finds older than seven days are dropped from the file.
 Exit code 1 when no feed could be read at all, so a broken scout run shows red.
 """

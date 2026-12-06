@@ -6,7 +6,7 @@ Will's order (2026-12-03): "Have the news site on a six hour schedule, picking o
 our best stories from our scouts". His 2026-12-05 picks: rules plus a check, and an AI
 only for the judgment step (pick the best stories, write the summaries, judge photo fit).
 
-Writes pipeline/state/last-run.json with the picked ids, for the publish and the check.
+Writes last-run.json (on the pipeline-state branch) with the picked ids, for the publish and the check.
 Exit codes: 0 picked (or nothing allowed today), 1 a loud failure: no key, the AI step
 skipped, refused or empty, or no finds to pick from while the day still has room.
 """

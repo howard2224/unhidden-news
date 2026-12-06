@@ -138,6 +138,14 @@ FAVICON_SOURCE = Path(
     "proof/arm-b/T1-icon-site-transparent-v1.png").expanduser()
 FAVICON_SHA256 = (
     "9646d79d55fe3ee1deddd22114581696852fb69752683d9e45074a3c1f096c4d")
+# The news favicon (Will's order, 2026-12-05): the gold bolt Will
+# uploaded stands as the site's favicon, apart from the ring mark.
+# The ring stays the mark of record for the branded cards and the
+# publisher logo above; only /favicon.ico ships the bolt, verified
+# by its hash the same way, from the source file kept in the repo.
+NEWS_FAVICON_SOURCE = BUILD_DIR / "favicon-source-bolt.png"
+NEWS_FAVICON_SHA256 = (
+    "1edbc09bed98b666dc8ed8c0b85aa0a3f0f2ce2add25c3874f2f678353d0d152")
 # The image standing (Will's order, 2026-12-03). Road A recoveries
 # stand in build/source-images.json, an overlay the build consults
 # when the record itself carries no renderable image: pipeline
@@ -3421,15 +3429,15 @@ def main():
     assets.mkdir(parents=True, exist_ok=True)
     (assets / "style.css").write_text(CSS, encoding="utf-8")
     (assets / "site.js").write_text(JS, encoding="utf-8")
-    # The favicon: the verified mark of record, copied byte for byte
-    # where its hash verifies; where it does not, no file stands and
-    # the census below fails the run on the missing file.
+    # The favicon: Will's gold bolt (2026-12-05), copied byte for
+    # byte where its hash verifies; where it does not, no file
+    # stands and the census below fails the run on the missing file.
     favicon_path = SITE_DIR / "favicon.ico"
     if favicon_path.exists():
         favicon_path.unlink()
-    if FAVICON_SOURCE.exists():
-        favicon_bytes = FAVICON_SOURCE.read_bytes()
-        if hashlib.sha256(favicon_bytes).hexdigest() == FAVICON_SHA256:
+    if NEWS_FAVICON_SOURCE.exists():
+        favicon_bytes = NEWS_FAVICON_SOURCE.read_bytes()
+        if hashlib.sha256(favicon_bytes).hexdigest() == NEWS_FAVICON_SHA256:
             favicon_path.write_bytes(favicon_bytes)
 
     # The publisher logo (traffic plan MOVE 4, 2026-12-03): the
@@ -4470,11 +4478,12 @@ def main():
     _wm = re.search(r'<h1 class="wordmark">(.*?)</h1>', index_text, re.S)
     if not _wm or "UNHIDDEN NEWS" not in _wm.group(1):
         failures.append("home-h1-wordmark")
-    # Item 8: the favicon stands in the package with the mark of
-    # record's hash, and the icon link stands in every head.
+    # Item 8: the favicon stands in the package with the news
+    # favicon's hash (Will's gold bolt, 2026-12-05), and the icon
+    # link stands in every head.
     if not favicon_path.exists():
         failures.append("favicon-missing")
-    elif hashlib.sha256(favicon_path.read_bytes()).hexdigest() != FAVICON_SHA256:
+    elif hashlib.sha256(favicon_path.read_bytes()).hexdigest() != NEWS_FAVICON_SHA256:
         failures.append("favicon-hash")
     # MOVE 4: the publisher logo the article JSON-LD names
     # stands in the package, a real PNG.

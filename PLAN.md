@@ -30,7 +30,7 @@ skipped). The repo's timer jobs run every step in order and fail loudly (Will, 2
 |---|---|---|---|---|
 | P1 | Pipeline on GitHub's timer: scouts, rules + AI pick, publish, live check | Claude | Done | PR 1 merged (0e881cc); first run report on `pipeline-state` |
 | P2 | ~~Set `ANTHROPIC_API_KEY` repo secret~~ | | Dropped: Will said no to an API key (2026-12-06) | Replaced by P4 |
-| P4 | Picks without an AI key: rules shortlist (top 30) hourly, any AI picks 12 every six hours into the `news-picks` branch, the pipeline publishes it | Claude | Built, waiting on merge | `pipeline/pick.py` (`shortlist`, `apply`), [PICKS.md](PICKS.md), 13 tests pass, local end-to-end publish of a test batch |
+| P4 | Picks without an AI key: rules shortlist (top 30) hourly, any AI picks 12 every six hours into the `news-picks` branch, the pipeline publishes it | Claude | Done | PR 3 merged (2786cb1); first batches entered and published 2026-12-06 (stories 100001 to 100007); `pipeline/pick.py` (`shortlist`, `apply`), [PICKS.md](PICKS.md), 13 tests pass, local end-to-end publish of a test batch |
 | P5 | The six-hour pick itself (00:50, 06:50, 12:50, 18:50 UTC) | Any AI; first one a scheduled Claude run set up from the main chat | Open | Last line of `PICKS-LOG.md` on `news-picks` |
 | P3 | Fix or replace the 9 switched-off feeds | Claude | Open | `pipeline/sources.json` `off_because` lines |
 | R1 | Run guide for a cold AI | Claude | Done | `RUNBOOK.md` |
@@ -40,7 +40,7 @@ skipped). The repo's timer jobs run every step in order and fail loudly (Will, 2
 | S4 | Set the chosen platforms' secrets and switch them on in `social.json` | Will or Kali, then Claude | Waiting on S3 | |
 | SEO1 | Live check fails if a new story lacks canonical, NewsArticle data, meta description or news sitemap entry | Claude | Done | `pipeline/check_live.py` |
 | V1 | Videos: a short video per top story | Unassigned | Placeholder | Needs Will's pick of platform and style |
-| SC1 | Investigator scouts: 10 scout profiles (6 beat, 4 new), 10 clones each, take-over guide, search skills from Sophia, Bolt and Mimir, finds merged hourly from `scout-finds` | Claude | Built, waiting on merge | `scouts/README.md`, `scouts/roster.json`, `pipeline/investigators.py`, tests in `pipeline/tests/test_investigators.py`; order GZ-2026-12-06-0001 (local gate on gate-zero-core) |
+| SC1 | Investigator scouts: 10 scout profiles (6 beat, 4 new), 10 clones each, take-over guide, search skills from Sophia, Bolt and Mimir, finds merged hourly from `scout-finds` | Claude | Done | PR 4 merged (7e4f6ef); `scouts/README.md`, `scouts/roster.json`, `pipeline/investigators.py`, tests in `pipeline/tests/test_investigators.py`; order GZ-2026-12-06-0001 (local gate on gate-zero-core) |
 | SC2 | Routine that starts an investigator run at 23:30, 05:30, 11:30 and 17:30 UTC | Main chat | Open | The routine's first run line in `RUNS-LOG.md` on `scout-finds` |
 
 ## Open decisions for Will

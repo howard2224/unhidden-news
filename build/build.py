@@ -183,6 +183,21 @@ OVERLAY_PATH = BUILD_DIR / "source-images.json"
 # build/source-link-notes.md.
 LINK_NOTES_PATH = BUILD_DIR / "source-link-notes.json"
 CARDS_REL = "assets/cards"
+# Image resizing (Will's ruling, 2026-12-06: "The images always
+# need resizing."): every photograph placed on the site is
+# resized to fit its slot as a standing build step. The card
+# slot stands at 3:2 and the lead and article head slot at 16:9
+# (the standing CSS geometry below); the step produces one
+# derivative per slot per photograph under assets/img, and the
+# pages reference the derivative in each slot. The manifest is
+# build state in the overlay's class: it records the source
+# address each derivative was made from, so a later run reuses
+# a derivative whose source stands unchanged and remakes only
+# what moved.
+DERIV_REL = "assets/img"
+DERIV_CARD_SIZE = (900, 600)     # the 3:2 card slot
+DERIV_HEAD_SIZE = (1280, 720)    # the 16:9 lead and article head slot
+DERIV_MANIFEST_PATH = BUILD_DIR / "img-derivatives.json"
 CARD_CREDIT = "Unhidden News"
 FRONT_CARD_URL = BASE_URL + "/" + CARDS_REL + "/front.png"
 CARD_W, CARD_H = 1200, 630
@@ -1427,6 +1442,257 @@ def renders_image(art):
     return image_kind(art) is not None
 
 
+# ------------------------------------------------- image resizing
+
+def derivative_rel(art, slot):
+    return f"{DERIV_REL}/story-{art.get('id')}-{slot}.jpg"
+
+
+def derivative_url(art, slot):
+    return BASE_URL + "/" + derivative_rel(art, slot)
+
+
+def slot_src(art, variant="feed"):
+    """The address a figure's img carries in its slot: the slot's
+    derivative where the resizing step produced one for the
+    story, else the story's effective image address standing as
+    it does today (the card road, and a photograph the step named
+    on the fallback road, both render their standing address)."""
+    deriv = art.get("_deriv") or {}
+    slot = "head" if variant == "lead" else "card"
+    return deriv.get(slot) or effective_image_url(art)
+
+
+def share_image_url(art):
+    """The story's link thumbnail (og:image, twitter:image, and
+    the schema image field, one value in all three): the head
+    derivative where the resizing step produced one, else the
+    effective image address."""
+    deriv = art.get("_deriv") or {}
+    return deriv.get("head") or effective_image_url(art)
+
+
+def figure_cls(art, variant="feed"):
+    """The figure's class: the lead form on the lead variant, and
+    the cardfit class standing on the branded card road's figures
+    only, so the card's slot takes the card's own ink ground
+    under the contain rule (the image fit cure, restored
+    2026-12-06)."""
+    cls = "story-img lead" if variant == "lead" else "story-img"
+    if image_kind(art) == "card":
+        cls += " cardfit"
+    return cls
+
+
+def _fetch_image_bytes(url):
+    """The source photograph's bytes. The address is quoted
+    before the request (story 213's address carries characters
+    no request line may carry raw). Raises on any failure; the
+    caller names the story on the fallback road."""
+    import urllib.parse
+    import urllib.request
+    safe = urllib.parse.quote(url, safe=":/?&=%#@!$'()*+,;[]~")
+    req = urllib.request.Request(
+        safe, headers={"User-Agent": "Mozilla/5.0"})
+    with urllib.request.urlopen(req, timeout=30) as resp:
+        return resp.read()
+
+
+def _decode_image(data):
+    """A PIL image from fetched bytes, or None where the bytes
+    are not an image this build can read. PIL carries no AVIF
+    decoder in this environment, so where PIL cannot identify
+    the bytes the decode falls to ffmpeg (story 47's overlay
+    photograph stands in AVIF), and to heif-convert behind it.
+    Bytes that are not image bytes at all (story 174's source
+    serves an HTML page at its image address) decode on no road
+    and return None."""
+    import io
+    import subprocess
+    import tempfile
+    from PIL import Image
+    try:
+        im = Image.open(io.BytesIO(data))
+        im.load()
+        return im
+    except Exception:
+        pass
+    suffix = ".bin"
+    head = data[:16]
+    if b"ftyp" in head:
+        suffix = ".avif"
+    for tool in ("ffmpeg", "heif-convert"):
+        try:
+            with tempfile.TemporaryDirectory() as td:
+                src = Path(td) / ("src" + suffix)
+                dst = Path(td) / "out.png"
+                src.write_bytes(data)
+                if tool == "ffmpeg":
+                    cmd = ["ffmpeg", "-y", "-v", "error", "-i",
+                           str(src), str(dst)]
+                else:
+                    cmd = ["heif-convert", str(src), str(dst)]
+                run = subprocess.run(cmd, capture_output=True,
+                                     timeout=60)
+                if run.returncode == 0 and dst.exists():
+                    im = Image.open(dst)
+                    im.load()
+                    return im.copy()
+        except Exception:
+            continue
+    return None
+
+
+def _focus_centering(im, crop_w, crop_h):
+    """Where the crop window centers, as (x, y) fractions: the
+    image's center, weighted toward the busiest band along the
+    cropped axis, so the subject the photograph carries stands
+    a better chance of standing inside the window than a blind
+    center crop gives it. The blend is half center, half the
+    busiest band's middle, on the cropped axis only."""
+    from PIL import ImageFilter
+    w, h = im.size
+    small = im.convert("L")
+    small.thumbnail((96, 96))
+    edges = small.filter(ImageFilter.FIND_EDGES)
+    px = edges.load()
+    sw, sh = edges.size
+    cx, cy = 0.5, 0.5
+    try:
+        if crop_w < w:  # cropping left and right: busiest column band
+            keep = max(1, int(sw * crop_w / w))
+            col = [sum(px[x, y] for y in range(sh)) for x in range(sw)]
+            best = max(range(sw - keep + 1),
+                       key=lambda i: sum(col[i:i + keep]))
+            cx = 0.5 * 0.5 + 0.5 * ((best + keep / 2) / sw)
+        if crop_h < h:  # cropping top and bottom: busiest row band
+            keep = max(1, int(sh * crop_h / h))
+            row = [sum(px[x, y] for x in range(sw)) for y in range(sh)]
+            best = max(range(sh - keep + 1),
+                       key=lambda i: sum(row[i:i + keep]))
+            cy = 0.5 * 0.5 + 0.5 * ((best + keep / 2) / sh)
+    except Exception:
+        return (0.5, 0.5)
+    return (cx, cy)
+
+
+def fit_derivative(im, size):
+    """One slot-fit derivative: the photograph cropped to the
+    slot's aspect around its focus center and resized straight
+    to the slot's size. A source already at the slot's aspect
+    takes a straight resize with no crop."""
+    from PIL import Image
+    tw, th = size
+    w, h = im.size
+    target = tw / th
+    source = w / h
+    if abs(source - target) < 0.005:
+        out = im.resize((tw, th), Image.LANCZOS)
+    else:
+        if source > target:
+            crop_w, crop_h = int(h * target), h
+        else:
+            crop_w, crop_h = w, int(w / target)
+        cx, cy = _focus_centering(im, crop_w, crop_h)
+        left = min(max(int(cx * w - crop_w / 2), 0), w - crop_w)
+        top = min(max(int(cy * h - crop_h / 2), 0), h - crop_h)
+        out = im.crop((left, top, left + crop_w, top + crop_h))
+        out = out.resize((tw, th), Image.LANCZOS)
+    if out.mode != "RGB":
+        out = out.convert("RGB")
+    return out
+
+
+def load_deriv_manifest(path=None):
+    path = path or DERIV_MANIFEST_PATH
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+        return data if isinstance(data, dict) else {}
+    except Exception:
+        return {}
+
+
+def produce_derivatives(articles, site_dir=None, manifest_path=None):
+    """The resizing step (Will's ruling, 2026-12-06), run over
+    the standing set before the render: for every story the
+    photograph roads carry (the record's own image, or a Road A
+    recovery), produce the card and head derivatives from the
+    source photograph and stand them on the record as the
+    build working _deriv, which the dataset write strips like
+    reader_date. A derivative whose manifest entry names the
+    story's standing source address, with both files standing
+    at the slot sizes, is reused without a fetch. A source the
+    step cannot fetch or cannot decode names the story on the
+    fallback road instead: the story renders its standing
+    address under the contain rule, and the run's report names
+    the story and the cause, every run, never silently. The
+    branded card road stands outside the step whole: the cards
+    keep their own geometry and ground. Returns (produced,
+    fallbacks): the count of stories carrying derivatives, and
+    a map of story id to the named cause for the rest."""
+    from PIL import Image
+    site_dir = site_dir or SITE_DIR
+    manifest_path = manifest_path or DERIV_MANIFEST_PATH
+    manifest = load_deriv_manifest(manifest_path)
+    out_dir = site_dir / DERIV_REL
+    produced = 0
+    fallbacks = {}
+    changed = False
+    for art in articles:
+        if image_kind(art) == "card":
+            continue
+        sid = str(art.get("id"))
+        src_url = effective_image_url(art)
+        card_path = site_dir / derivative_rel(art, "card")
+        head_path = site_dir / derivative_rel(art, "head")
+        entry = manifest.get(sid) or {}
+        if entry.get("url") == src_url and card_path.exists() \
+                and head_path.exists():
+            try:
+                with Image.open(card_path) as cim:
+                    cok = cim.size == DERIV_CARD_SIZE
+                with Image.open(head_path) as him:
+                    hok = him.size == DERIV_HEAD_SIZE
+            except Exception:
+                cok = hok = False
+            if cok and hok:
+                art["_deriv"] = {
+                    "card": derivative_url(art, "card"),
+                    "head": derivative_url(art, "head"),
+                }
+                produced += 1
+                continue
+        try:
+            data = _fetch_image_bytes(src_url)
+        except Exception as ex:
+            fallbacks[sid] = f"fetch failed: {type(ex).__name__}"
+            continue
+        im = _decode_image(data)
+        if im is None:
+            fallbacks[sid] = ("source bytes are not an image this "
+                              "build can decode")
+            continue
+        out_dir.mkdir(parents=True, exist_ok=True)
+        fit_derivative(im, DERIV_CARD_SIZE).save(
+            card_path, "JPEG", quality=82)
+        fit_derivative(im, DERIV_HEAD_SIZE).save(
+            head_path, "JPEG", quality=82)
+        art["_deriv"] = {
+            "card": derivative_url(art, "card"),
+            "head": derivative_url(art, "head"),
+        }
+        manifest[sid] = {"url": src_url,
+                         "card": list(DERIV_CARD_SIZE),
+                         "head": list(DERIV_HEAD_SIZE)}
+        changed = True
+        produced += 1
+    if changed:
+        manifest_path.write_text(
+            json.dumps(manifest, indent=1, sort_keys=True),
+            encoding="utf-8")
+    return produced, fallbacks
+
+
 # ------------------------------------------------------- branded cards
 
 def _font(path, fallback, size, weight=None):
@@ -1642,10 +1908,11 @@ h1,h2,h3,h4,.serif{font-family:"Playfair Display",Georgia,"Times New Roman",seri
 
 /* Story image: one slot shape per place (items I2, I3) */
 figure.story-img{margin:0 0 16px}
-figure.story-img .slot{width:100%;overflow:hidden;aspect-ratio:3/2}
+figure.story-img .slot{width:100%;overflow:hidden;aspect-ratio:3/2;background:var(--band)}
 figure.story-img.lead{margin:0 0 20px}
 figure.story-img.lead .slot{aspect-ratio:16/9}
-figure.story-img img{width:100%;height:100%;object-fit:cover;display:block}
+figure.story-img.cardfit .slot{background:#121212}
+figure.story-img img{width:100%;height:100%;object-fit:contain;display:block}
 figure.story-img figcaption{margin-top:6px;font-size:12px;color:var(--dim)}
 
 /* Coverage */
@@ -2262,11 +2529,11 @@ def story_image_html(art, variant="feed", loading="lazy"):
     there. The lead stays lazy (fixture Case O)."""
     if not renders_image(art):
         return ""
-    cls = "story-img lead" if variant == "lead" else "story-img"
+    cls = figure_cls(art, variant)
     fetch = ' fetchpriority="high"' if loading == "eager" else ""
     return (
         f'<figure class="{cls}"><div class="slot">'
-        f'<img src="{esc(effective_image_url(art))}" '
+        f'<img src="{esc(slot_src(art, variant))}" '
         f'alt="{esc(effective_alt(art))}" '
         f'loading="{loading}"{fetch}>'
         f"</div>"
@@ -2791,7 +3058,7 @@ def render_story(art, articles, settings, build_now, article_ids=None):
     total = len(articles)
     blindspots = sum(1 for a in articles if a.get("is_blindspot"))
     last_fetched = max((a.get("fetched_at") or "" for a in articles), default="")
-    img = effective_image_url(art)
+    img = share_image_url(art)
     article_link = ""
     if article_ids and art["id"] in article_ids:
         # The pair road (W2): where the story's article stands, the
@@ -2928,7 +3195,7 @@ def render_article(art, articles, article_ids, settings, build_now):
     total = len(articles)
     blindspots = sum(1 for a in articles if a.get("is_blindspot"))
     last_fetched = max((a.get("fetched_at") or "" for a in articles), default="")
-    img = effective_image_url(art)
+    img = share_image_url(art)
     schema = {
         "@context": "https://schema.org",
         "@type": "NewsArticle",
@@ -3502,6 +3769,14 @@ def main():
     for art in articles:
         art["reader_date"] = reader_date(art, ledger_dates)
 
+    # The resizing step (Will's ruling, 2026-12-06): every
+    # photograph on the standing set is resized to fit its slot
+    # before the render, and the pages below reference the
+    # derivatives. A story the step names on the fallback road
+    # renders its standing address under the contain rule, and
+    # the run's report names the story and the cause.
+    images_resized, resize_fallbacks = produce_derivatives(articles)
+
     # Assets
     assets = SITE_DIR / "assets"
     assets.mkdir(parents=True, exist_ok=True)
@@ -3639,7 +3914,8 @@ def main():
     # the slug and the resolved reader date are the build's own
     # workings, not the record's fields, and stand stripped.
     dataset_out = [
-        {k: v for k, v in a.items() if k not in ("slug", "reader_date")}
+        {k: v for k, v in a.items()
+         if k not in ("slug", "reader_date", "_deriv")}
         for a in articles
     ]
     (SITE_DIR / "stories.json").write_text(
@@ -3861,20 +4137,26 @@ def main():
                 if has_image(art) and not record_image(art):
                     img_suppressed.append(art["id"])
                 img_with += 1
-                if schema.get("image") != eff_url:
+                # The share and schema value is the share image:
+                # the head derivative where the resizing step
+                # produced one, else the effective address (the
+                # resizing step, 2026-12-06).
+                share_url = share_image_url(art)
+                if schema.get("image") != share_url:
                     failures.append(f'{art["id"]}:schema-image-url')
-                og_img = f'<meta property="og:image" content="{esc(eff_url)}">'
-                tw_img = f'<meta name="twitter:image" content="{esc(eff_url)}">'
+                og_img = f'<meta property="og:image" content="{esc(share_url)}">'
+                tw_img = f'<meta name="twitter:image" content="{esc(share_url)}">'
                 if og_img not in text or tw_img not in text:
                     failures.append(f'{art["id"]}:share-image-condition')
                 # Markup condition (I8), scoped to the story's own
                 # figure: the lead-variant figure in the article head
-                # carrying this story's effective image. Figures in
+                # carrying this story's slot image (its head
+                # derivative where one stands). Figures in
                 # the page's bands belong to other stories' cards
                 # and never count for or against this story.
                 own_fig = (
-                    '<figure class="story-img lead"><div class="slot">'
-                    f'<img src="{esc(eff_url)}"'
+                    f'<figure class="{figure_cls(art, "lead")}"><div class="slot">'
+                    f'<img src="{esc(slot_src(art, "lead"))}"'
                 )
                 if text.count(own_fig) != 1:
                     failures.append(f'{art["id"]}:markup-image-condition')
@@ -3899,6 +4181,74 @@ def main():
     story_pages = len(list(stories_dir.glob("*/index.html")))
     if story_pages != len(articles):
         failures.append(f"story-pages-{story_pages}-of-{len(articles)}")
+
+    # The image fit census (the fit cure of 2026-12-05, restored
+    # with the resizing step, 2026-12-06): the contain rule
+    # stands in the CSS and no cover rule stands; the photograph
+    # slot's ground is the page's band and the cardfit ground
+    # stands exactly on the branded card road's figures across
+    # the rendered pages, in both directions (a card figure
+    # without the class, or the class on a photograph, both
+    # fail); and every photograph the resizing step carries
+    # stands with both derivatives at the slots' exact sizes,
+    # while a story the step named on the fallback road carries
+    # none and stands named in the report instead.
+    css_now = (assets / "style.css").read_text(encoding="utf-8")
+    if "object-fit:contain" not in css_now:
+        failures.append("fit-contain-rule-missing")
+    if "object-fit:cover" in css_now:
+        failures.append("fit-cover-rule-standing")
+    if "figure.story-img.cardfit .slot{background:#121212}" not in css_now:
+        failures.append("fit-cardfit-ground-missing")
+    if "aspect-ratio:3/2;background:var(--band)" not in css_now:
+        failures.append("fit-slot-band-ground-missing")
+    from PIL import Image as _PilImage
+    for art in articles:
+        if image_kind(art) == "card":
+            if art.get("_deriv"):
+                failures.append(f'{art["id"]}:deriv-on-card-road')
+            continue
+        if str(art["id"]) in resize_fallbacks:
+            if art.get("_deriv"):
+                failures.append(f'{art["id"]}:deriv-on-fallback-road')
+            continue
+        deriv = art.get("_deriv") or {}
+        if not deriv:
+            failures.append(f'{art["id"]}:deriv-missing')
+            continue
+        for slot, size in (("card", DERIV_CARD_SIZE),
+                           ("head", DERIV_HEAD_SIZE)):
+            dpath = SITE_DIR / derivative_rel(art, slot)
+            if not dpath.exists():
+                failures.append(f'{art["id"]}:deriv-{slot}-file-missing')
+                continue
+            try:
+                with _PilImage.open(dpath) as dim:
+                    if dim.size != size:
+                        failures.append(
+                            f'{art["id"]}:deriv-{slot}-size-{dim.size}')
+            except Exception:
+                failures.append(f'{art["id"]}:deriv-{slot}-unreadable')
+    fig_re = re.compile(
+        r'<figure class="(story-img[^"]*)"><div class="slot">'
+        r'<img src="([^"]*)"')
+    scan_paths = [SITE_DIR / "index.html",
+                  SITE_DIR / "good-news" / "index.html",
+                  SITE_DIR / "blindspots" / "index.html"]
+    for pat in ("stories/*/index.html", "articles/*/index.html",
+                "beats/*/index.html"):
+        scan_paths.extend(sorted(SITE_DIR.glob(pat)))
+    for spath in scan_paths:
+        if not spath.exists():
+            continue
+        stext = spath.read_text(encoding="utf-8")
+        for m in fig_re.finditer(stext):
+            cls, src = m.group(1), m.group(2)
+            is_card = "/assets/cards/" in src
+            has_fit = "cardfit" in cls.split()
+            if is_card != has_fit:
+                failures.append(
+                    f"fit-cardfit-scan:{spath.relative_to(SITE_DIR)}:{src}")
     # Sitemap counts assert by canonical shape (MOVE 2,
     # 2026-12-03), replacing the flat story count: the /stories/
     # entries are exactly the stories holding no article, and the
@@ -4108,9 +4458,9 @@ def main():
                     failures.append(f'{art["id"]}:article-schema-publisher-url')
                 if (apub.get("logo") or {}).get("url") != PUBLISHER_LOGO_URL:
                     failures.append(f'{art["id"]}:article-schema-publisher-logo')
-                if aschema.get("image") != effective_image_url(art):
+                if aschema.get("image") != share_image_url(art):
                     failures.append(f'{art["id"]}:article-schema-image-condition')
-                aeff = esc(effective_image_url(art))
+                aeff = esc(share_image_url(art))
                 if (f'<meta property="og:image" content="{aeff}">'
                         not in atext
                         or f'<meta name="twitter:image" content="{aeff}">'
@@ -4119,8 +4469,8 @@ def main():
             except ValueError:
                 failures.append(f'{art["id"]}:article-schema-unparseable')
         own_fig = (
-            '<figure class="story-img lead"><div class="slot">'
-            f'<img src="{esc(effective_image_url(art))}"'
+            f'<figure class="{figure_cls(art, "lead")}"><div class="slot">'
+            f'<img src="{esc(slot_src(art, "lead"))}"'
         )
         if atext.count(own_fig) != 1:
             failures.append(f'{art["id"]}:article-markup-image-condition')
@@ -4640,6 +4990,12 @@ def main():
             for road in ("record", "overlay", "card")
         },
         "images_suppressed_no_credit": img_suppressed,
+        # The resizing step (Will's ruling, 2026-12-06): the
+        # stories carrying slot-fit derivatives, and the stories
+        # named on the fallback road with the cause for each,
+        # named every run, never silently.
+        "images_resized": images_resized,
+        "resize_fallbacks": resize_fallbacks,
         "link_integrity_checked": link_integrity_checked,
         "descriptions_whole": len(articles),
         "descriptions_truncated_under_old_cut": desc_truncated_before,

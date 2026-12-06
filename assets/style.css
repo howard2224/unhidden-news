@@ -89,10 +89,11 @@ h1,h2,h3,h4,.serif{font-family:"Playfair Display",Georgia,"Times New Roman",seri
 
 /* Story image: one slot shape per place (items I2, I3) */
 figure.story-img{margin:0 0 16px}
-figure.story-img .slot{width:100%;overflow:hidden;aspect-ratio:3/2}
+figure.story-img .slot{width:100%;overflow:hidden;aspect-ratio:3/2;background:var(--band)}
 figure.story-img.lead{margin:0 0 20px}
 figure.story-img.lead .slot{aspect-ratio:16/9}
-figure.story-img img{width:100%;height:100%;object-fit:cover;display:block}
+figure.story-img.cardfit .slot{background:#121212}
+figure.story-img img{width:100%;height:100%;object-fit:contain;display:block}
 figure.story-img figcaption{margin-top:6px;font-size:12px;color:var(--dim)}
 
 /* Coverage */

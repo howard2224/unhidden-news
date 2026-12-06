@@ -136,6 +136,14 @@ Cases:
      the gate whole. The standing synthetic records that stand
      as article candidates (Cases J and V) carry the four legs
      where their cases mean them to pass.
+  X. the resizing step (Will's ruling, 2026-12-06): a wide
+     source and a tall source crop to both slots' exact sizes;
+     a source already at the head slot's aspect takes a
+     straight resize; the step produces both derivatives for a
+     pictured story and stands them on the record; and a
+     source whose bytes are not an image names its story on
+     the fallback road, with no derivative standing and the
+     standing address rendering in its slots.
 """
 import json
 import re
@@ -211,7 +219,7 @@ def main():
     check("C uncreditable photograph stands nowhere",
           img not in page and img not in card, failures)
     check("C branded card figure on story page",
-          '<figure class="story-img lead">' in page, failures)
+          '<figure class="story-img lead cardfit">' in page, failures)
     check("C branded card figure on card", "<figure" in card, failures)
     check("C card credit names the site",
           "<figcaption>Image: Unhidden News</figcaption>" in page, failures)
@@ -230,7 +238,7 @@ def main():
     d = record()
     page = B.render_story(d, [d], SETTINGS, NOW)
     check("D branded card figure stands",
-          '<figure class="story-img lead">' in page, failures)
+          '<figure class="story-img lead cardfit">' in page, failures)
     check("D card credit names the site",
           "<figcaption>Image: Unhidden News</figcaption>" in page, failures)
     check("D schema image is the card",
@@ -323,7 +331,7 @@ def main():
     h = record(id=9011, slug="9011-fixture-article-plain", site_pick=True)
     hpage = B.render_article(h, [h], {9011}, SETTINGS, NOW)
     check("H article carries the branded card figure",
-          '<figure class="story-img lead">' in hpage, failures)
+          '<figure class="story-img lead cardfit">' in hpage, failures)
     check("H article card credit names the site",
           "<figcaption>Image: Unhidden News</figcaption>" in hpage, failures)
     check("H article sources stand", '<div class="sources">' in hpage, failures)
@@ -1135,6 +1143,97 @@ def main():
     check("W complete record passes the publish gate whole",
           B.publish_gate_missing(w_complete) == []
           and B.record_complete_for_article(w_complete), failures)
+
+    # Case X: the resizing step (Will's ruling, 2026-12-06:
+    # "The images always need resizing"). Synthetic photographs
+    # stand in memory and through a stubbed fetch, so no real
+    # story and no network is touched: a wide source and a tall
+    # source crop to both slots' exact sizes, a source already
+    # at the head slot's aspect takes a straight resize, and a
+    # source whose bytes are not an image (an HTML page standing
+    # at an image address, story 174's shape) names its story
+    # on the fallback road with no derivative standing.
+    import io as _io
+    import tempfile as _tempfile
+    from PIL import Image as _PilImage
+
+    def _png_bytes(w, h, color):
+        buf = _io.BytesIO()
+        _PilImage.new("RGB", (w, h), color).save(buf, "PNG")
+        return buf.getvalue()
+
+    x_wide = _PilImage.new("RGB", (2400, 1000), (30, 90, 160))
+    check("X wide source crops to the card slot's exact size",
+          B.fit_derivative(x_wide, B.DERIV_CARD_SIZE).size
+          == B.DERIV_CARD_SIZE, failures)
+    check("X wide source crops to the head slot's exact size",
+          B.fit_derivative(x_wide, B.DERIV_HEAD_SIZE).size
+          == B.DERIV_HEAD_SIZE, failures)
+    x_tall = _PilImage.new("RGB", (800, 2000), (160, 90, 30))
+    check("X tall source crops to the card slot's exact size",
+          B.fit_derivative(x_tall, B.DERIV_CARD_SIZE).size
+          == B.DERIV_CARD_SIZE, failures)
+    check("X tall source crops to the head slot's exact size",
+          B.fit_derivative(x_tall, B.DERIV_HEAD_SIZE).size
+          == B.DERIV_HEAD_SIZE, failures)
+    x_match = _PilImage.new("RGB", (1600, 900), (90, 160, 90))
+    check("X matching source resizes straight to the head slot",
+          B.fit_derivative(x_match, B.DERIV_HEAD_SIZE).size
+          == B.DERIV_HEAD_SIZE, failures)
+    check("X matching source still fits the card slot exactly",
+          B.fit_derivative(x_match, B.DERIV_CARD_SIZE).size
+          == B.DERIV_CARD_SIZE, failures)
+
+    x_good = record(id=9401, slug="9401-fixture-x-good", site_pick=True,
+                    image_url="https://example.invalid/wide.png",
+                    image_credit="Wire Photographer",
+                    image_alt="A wide fixture photograph")
+    x_bad = record(id=9402, slug="9402-fixture-x-bad", site_pick=True,
+                   image_url="https://example.invalid/not-an-image.webp",
+                   image_credit="Wire Photographer",
+                   image_alt="A fixture photograph that is not one")
+    x_bytes = {
+        "https://example.invalid/wide.png": _png_bytes(2400, 1000, (30, 90, 160)),
+        "https://example.invalid/not-an-image.webp":
+            b"<html><head><title>Not an image</title></head></html>",
+    }
+    saved_fetch = B._fetch_image_bytes
+    B._fetch_image_bytes = lambda url: x_bytes[url]
+    try:
+        with _tempfile.TemporaryDirectory() as td:
+            td = Path(td)
+            x_produced, x_fallbacks = B.produce_derivatives(
+                [x_good, x_bad], site_dir=td,
+                manifest_path=td / "img-derivatives.json")
+            x_card = td / B.derivative_rel(x_good, "card")
+            x_head = td / B.derivative_rel(x_good, "head")
+            check("X step produces derivatives for the pictured story",
+                  x_produced == 1 and x_good.get("_deriv", {}).get("card")
+                  == B.derivative_url(x_good, "card")
+                  and x_card.exists() and x_head.exists(), failures)
+            with _PilImage.open(x_card) as _im:
+                x_card_size = _im.size
+            with _PilImage.open(x_head) as _im:
+                x_head_size = _im.size
+            check("X produced derivatives stand at the slots' exact sizes",
+                  x_card_size == B.DERIV_CARD_SIZE
+                  and x_head_size == B.DERIV_HEAD_SIZE, failures)
+            check("X unfetchable-named: the non-image source names its story on the fallback road",
+                  x_fallbacks.get("9402", "").startswith(
+                      "source bytes are not an image")
+                  and not x_bad.get("_deriv"), failures)
+            check("X slot sources read the derivatives in each slot",
+                  B.slot_src(x_good, "feed")
+                  == B.derivative_url(x_good, "card")
+                  and B.slot_src(x_good, "lead")
+                  == B.derivative_url(x_good, "head")
+                  and B.share_image_url(x_good)
+                  == B.derivative_url(x_good, "head"), failures)
+            check("X fallback story renders its standing address",
+                  B.slot_src(x_bad, "lead")
+                  == B.effective_image_url(x_bad), failures)
+    finally:
+        B._fetch_image_bytes = saved_fetch
 
     print(json.dumps({"fixture_failures": failures}))
     return 1 if failures else 0

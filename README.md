@@ -1,5 +1,7 @@
 # Unhidden News
 
+**First read: [BOLT.md](BOLT.md). Bolt's profile stands first in this repo; read it before anything else.**
+
 **Running the company? Start with [RUNBOOK.md](RUNBOOK.md); the plan and who owns what is [PLAN.md](PLAN.md).**
 
 **Running the investigator scouts? Start with [scouts/README.md](scouts/README.md).**

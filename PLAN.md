@@ -36,6 +36,8 @@ skipped). The repo's timer jobs run every step in order and fail loudly (Will, 2
 | S4 | Set the chosen platforms' secrets and switch them on in `social.json` | Will or Kali, then Claude | Waiting on S3 | |
 | SEO1 | Live check fails if a new story lacks canonical, NewsArticle data, meta description or news sitemap entry | Claude | Done | `pipeline/check_live.py` |
 | V1 | Videos: a short video per top story | Unassigned | Placeholder | Needs Will's pick of platform and style |
+| SC1 | Investigator scouts: 10 scout profiles (6 beat, 4 new), 10 clones each, take-over guide, search skills from Sophia, Bolt and Mimir, finds merged hourly from `scout-finds` | Claude | Built, waiting on merge | `scouts/README.md`, `scouts/roster.json`, `pipeline/investigators.py`, tests in `pipeline/tests/test_investigators.py`; order GZ-2026-12-06-0001 (local gate on gate-zero-core) |
+| SC2 | Routine that starts an investigator run at 23:30, 05:30, 11:30 and 17:30 UTC | Main chat | Open | The routine's first run line in `RUNS-LOG.md` on `scout-finds` |
 
 ## Open decisions for Will
 

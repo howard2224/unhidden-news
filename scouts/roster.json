@@ -1,0 +1,380 @@
+{
+  "_about": "The Unhidden News investigator scouts (Will, voice, 2026-12-06): one profile per scout, 10 clones per scout on every run, any AI can run them. The hourly feed timer (pipeline/scout.py reading pipeline/sources.json) stays as the baseline; every feed in it has one owner scout here. Guide: scouts/README.md.",
+  "clones_per_run": 10,
+  "run_times_utc": [
+    "23:30",
+    "05:30",
+    "11:30",
+    "17:30"
+  ],
+  "scouts": [
+    {
+      "id": "courts-filings",
+      "name": "Courts and Filings scout",
+      "kind": "beat scout (updated)",
+      "beat": "Courts & Filings",
+      "watches": "Lawsuits, rulings, indictments, unsealed filings, FOIA fights and settlements that change people's lives but get one wire paragraph or none.",
+      "starting_feeds": [
+        {
+          "name": "U.S. Department of Justice",
+          "status": "on"
+        },
+        {
+          "name": "SEC litigation releases",
+          "status": "on"
+        },
+        {
+          "name": "National Security Archive",
+          "status": "off: feed address not found (HTTP 404 on 2026-12-06); find the new address"
+        }
+      ],
+      "lanes": [
+        "Sweep the starting feeds and keep every filing-based item",
+        "Court dockets: new and unsealed filings in federal and state courts (CourtListener and RECAP, court press pages)",
+        "State attorneys general and state courts: actions announced quietly or late on a Friday",
+        "FOIA lawsuits, released records and document dumps (MuckRock, DocumentCloud, agency reading rooms)",
+        "Appeals and supreme court opinions that overturn or limit a lower ruling",
+        "Follow-ups: older cases on the site or the shortlist that had a new ruling or a quiet settlement",
+        "Local and foreign-language court reporting on the same cases",
+        "Coverage count: who else reported each find (the sidelined test)",
+        "Upstream check: open each filing itself, not a story about it",
+        "Checker: run the hand-off check on every find and write the scout's file"
+      ],
+      "clones_per_run": 10,
+      "profile": "scouts/profiles/courts-filings.md",
+      "finds_file": "finds/courts-filings.jsonl on the scout-finds branch"
+    },
+    {
+      "id": "money-power",
+      "name": "Money and Power scout",
+      "kind": "beat scout (updated)",
+      "beat": "Money & Power",
+      "watches": "Follow-the-money trails: who paid whom, conflicts of interest, insider selling, contracts, lobbying, offshore structures, corporate fraud and regulators who looked away.",
+      "starting_feeds": [
+        {
+          "name": "ProPublica",
+          "status": "on"
+        },
+        {
+          "name": "The Intercept",
+          "status": "on"
+        },
+        {
+          "name": "ICIJ",
+          "status": "on"
+        },
+        {
+          "name": "OCCRP",
+          "status": "on"
+        },
+        {
+          "name": "The Bureau of Investigative Journalism",
+          "status": "off: feed address not found (HTTP 404 on 2026-12-06); find the new address"
+        },
+        {
+          "name": "amaBhungane",
+          "status": "on"
+        },
+        {
+          "name": "SEC",
+          "status": "on"
+        },
+        {
+          "name": "FTC",
+          "status": "on"
+        }
+      ],
+      "lanes": [
+        "Sweep the starting feeds and keep every money-trail item",
+        "Company filings: SEC EDGAR (8-K, Form 4 insider sales, enforcement), and the same for other countries' registries",
+        "Political money: FEC, FollowTheMoney, lobbying disclosures",
+        "Public contracts and grants: USAspending and procurement notices, especially no-bid and emergency awards",
+        "Leaks and offshore records: ICIJ Offshore Leaks, OCCRP and new document releases",
+        "Regulators: fines, consent orders and dropped cases (FTC, CFPB, state regulators)",
+        "Local and foreign-language business reporting on the same names",
+        "Coverage count: who else reported each find (the sidelined test)",
+        "Upstream check: open each filing or record itself",
+        "Checker: run the hand-off check on every find and write the scout's file"
+      ],
+      "clones_per_run": 10,
+      "profile": "scouts/profiles/money-power.md",
+      "finds_file": "finds/money-power.jsonl on the scout-finds branch"
+    },
+    {
+      "id": "world-ground",
+      "name": "World Ground scout",
+      "kind": "beat scout (updated)",
+      "beat": "World & Underreported",
+      "watches": "What local reporters on the ground report that the global wires flatten or skip, across Africa, Asia, the Middle East and Latin America.",
+      "starting_feeds": [
+        {
+          "name": "HumAngle",
+          "status": "on"
+        },
+        {
+          "name": "Premium Times",
+          "status": "on"
+        },
+        {
+          "name": "Sahara Reporters",
+          "status": "off: refuses the timer's requests (HTTP 403 on 2026-12-06)"
+        },
+        {
+          "name": "Rappler",
+          "status": "on"
+        },
+        {
+          "name": "Malaysiakini",
+          "status": "on"
+        },
+        {
+          "name": "Zan Times",
+          "status": "on"
+        },
+        {
+          "name": "The Wire",
+          "status": "off: address serves a web page, not a feed (2026-12-06); find the feed address"
+        },
+        {
+          "name": "+972 Magazine",
+          "status": "off: refuses the timer's requests (HTTP 403 on 2026-12-06)"
+        },
+        {
+          "name": "Middle East Eye",
+          "status": "off: address serves a web page, not a feed (2026-12-06); find the feed address"
+        }
+      ],
+      "lanes": [
+        "Sweep the starting feeds that work",
+        "Find working feeds or pages for the switched-off starting points, and read them by hand meanwhile",
+        "Africa: local and independent outlets beyond the starting list",
+        "Asia and the Pacific: local and independent outlets beyond the starting list",
+        "Middle East and North Africa: local outlets, including Arabic, Persian and Hebrew press",
+        "Latin America: local outlets, including Spanish and Portuguese press",
+        "Local-versus-wire check: where the local account and the wire version disagree, record both",
+        "Coverage count: who else reported each find (the sidelined test)",
+        "Trace check: outlet to local to eyewitness, naming any missing link",
+        "Checker: run the hand-off check on every find and write the scout's file"
+      ],
+      "clones_per_run": 10,
+      "profile": "scouts/profiles/world-ground.md",
+      "finds_file": "finds/world-ground.jsonl on the scout-finds branch"
+    },
+    {
+      "id": "world-crisis",
+      "name": "Rights and Crisis scout",
+      "kind": "beat scout (updated)",
+      "beat": "World & Underreported",
+      "watches": "Humanitarian emergencies, outbreaks, famines, displacement and rights abuses that UN and aid bodies report but the news barely covers.",
+      "starting_feeds": [
+        {
+          "name": "The New Humanitarian",
+          "status": "on"
+        },
+        {
+          "name": "UN Human Rights (OHCHR)",
+          "status": "on"
+        },
+        {
+          "name": "ReliefWeb",
+          "status": "on"
+        },
+        {
+          "name": "Bellingcat",
+          "status": "on"
+        },
+        {
+          "name": "Drop Site News",
+          "status": "on"
+        },
+        {
+          "name": "Forbidden Stories",
+          "status": "off: feed gone (HTTP 410 on 2026-12-06)"
+        }
+      ],
+      "lanes": [
+        "Sweep the starting feeds that work",
+        "UN and aid situation reports: OCHA, WHO outbreak news, UNHCR, WFP, ReliefWeb updates",
+        "Rights groups' reports and urgent appeals (Amnesty, Human Rights Watch, local rights groups)",
+        "Open-source investigations: satellite, video and photo checks of claims (Bellingcat-style work)",
+        "Journalists killed, jailed or silenced, and the stories they were working on",
+        "Local and foreign-language reporting from the affected place",
+        "Numbers check: compare death, case and displacement counts across sources and name any gap",
+        "Coverage count: who else reported each find (the sidelined test)",
+        "Upstream check: open each report itself",
+        "Checker: run the hand-off check on every find and write the scout's file"
+      ],
+      "clones_per_run": 10,
+      "profile": "scouts/profiles/world-crisis.md",
+      "finds_file": "finds/world-crisis.jsonl on the scout-finds branch"
+    },
+    {
+      "id": "science-tech",
+      "name": "Science and Tech scout",
+      "kind": "beat scout (updated)",
+      "beat": "Science & Tech",
+      "watches": "Retracted studies, data breaches, surveillance, AI and platform harms, unsafe products and science that was buried or bent.",
+      "starting_feeds": [
+        {
+          "name": "404 Media",
+          "status": "on"
+        },
+        {
+          "name": "The Markup",
+          "status": "on"
+        },
+        {
+          "name": "EFF",
+          "status": "on"
+        },
+        {
+          "name": "Retraction Watch",
+          "status": "on"
+        },
+        {
+          "name": "DataBreaches.net",
+          "status": "off: feed came back broken (2026-12-06); recheck"
+        }
+      ],
+      "lanes": [
+        "Sweep the starting feeds that work",
+        "Retractions and corrections: Retraction Watch and journal notices",
+        "Data breach notices filed with state attorneys general and regulators",
+        "Surveillance and privacy: court cases, contracts and rule changes",
+        "Recalls and safety notices (FDA, CPSC, NHTSA and other countries' regulators)",
+        "AI and platform harms: lawsuits, regulator letters, redacted reports",
+        "Preprints and studies with public-interest findings that got no coverage",
+        "Coverage count: who else reported each find (the sidelined test)",
+        "Upstream check: open each study, notice or filing itself",
+        "Checker: run the hand-off check on every find and write the scout's file"
+      ],
+      "clones_per_run": 10,
+      "profile": "scouts/profiles/science-tech.md",
+      "finds_file": "finds/science-tech.jsonl on the scout-finds branch"
+    },
+    {
+      "id": "good-news",
+      "name": "Good News scout",
+      "kind": "beat scout (updated)",
+      "beat": "Good News",
+      "watches": "Real wins that the news ignores: diseases eliminated, ordinary people winning in court, communities fixing things, rights restored. Fills the one Good News slot the site holds each day.",
+      "starting_feeds": [
+        {
+          "name": "Positive News",
+          "status": "off: refuses the timer's requests (HTTP 403 on 2026-12-06)"
+        }
+      ],
+      "lanes": [
+        "Find a working way to read the starting feed, and read it by hand meanwhile",
+        "Public health milestones (WHO certifications, eliminated diseases, vaccine and water wins)",
+        "Ordinary people winning against powerful ones in court or at a regulator",
+        "Community projects and local fixes reported by local outlets",
+        "Environmental recoveries with data behind them",
+        "Rights restored: releases, reversals, new protections",
+        "Local and foreign-language good news the wires skip",
+        "Coverage count: who else reported each find (the sidelined test)",
+        "Upstream check: open the record behind each win",
+        "Checker: run the hand-off check on every find and write the scout's file"
+      ],
+      "clones_per_run": 10,
+      "profile": "scouts/profiles/good-news.md",
+      "finds_file": "finds/good-news.jsonl on the scout-finds branch"
+    },
+    {
+      "id": "blindspot",
+      "name": "Blindspot scout",
+      "kind": "new investigator scout",
+      "beat": "any",
+      "watches": "Sidelined and covered-up news across every beat: stories one outlet ran and the rest dropped, documents with no coverage, stories that vanished or were buried by timing.",
+      "new_because": "Will's mission to uncover what is buried or hidden needs a scout whose whole job is the sidelined test across every beat, not one beat's feeds.",
+      "starting_feeds": [],
+      "lanes": [
+        "Single-source finds: shortlist and finds.jsonl items only one outlet carried; dig for more",
+        "Dropped stories: covered once in the last 30 days with open questions and no follow-up",
+        "Documents with no coverage: new filings, audits, inspector-general and watchdog reports nobody wrote up",
+        "Buried by timing: releases on Friday night, holidays, or on the day of a louder story",
+        "Vanished stories: pulled, edited or corrected pages (check archived copies)",
+        "Foreign-press only: stories big abroad and missing at home",
+        "Local only: local stories with national weight",
+        "The distraction test: a loud story timed against a quieter, bigger one",
+        "Upstream check: trace each find to its origin",
+        "Checker: run the hand-off check on every find and write the scout's file"
+      ],
+      "clones_per_run": 10,
+      "profile": "scouts/profiles/blindspot.md",
+      "finds_file": "finds/blindspot.jsonl on the scout-finds branch"
+    },
+    {
+      "id": "partial-truth",
+      "name": "Partial Truth scout",
+      "kind": "new investigator scout",
+      "beat": "any",
+      "watches": "The big outlets' own top stories, read for what they left out: the missing fact, the missing document, the spin. Finds the fuller story and makes the left-out part lead.",
+      "new_because": "Will's mission says to dismantle the news outlets' rhetoric and fully cover their partial truths, with what they left out made loud. No other scout reads the mainstream; they avoid it.",
+      "starting_feeds": [],
+      "lanes": [
+        "Pick today's most-pushed stories from the big outlets and wires",
+        "For each, find the primary document behind it and what it says that the story does not",
+        "Find the local or ground reporting on the same event and what it adds",
+        "Find the people or places affected and whether their side is in the story",
+        "Spin read: name loaded words, missing context and unnamed sources",
+        "Numbers check: compare the story's figures with the source data",
+        "Compare outlets: what each one left out or added",
+        "Sort each piece into verified, reported, spin and unknown",
+        "Upstream check: every claim traced to its origin",
+        "Checker: run the hand-off check on every find and write the scout's file"
+      ],
+      "clones_per_run": 10,
+      "profile": "scouts/profiles/partial-truth.md",
+      "finds_file": "finds/partial-truth.jsonl on the scout-finds branch"
+    },
+    {
+      "id": "eyewitness-trace",
+      "name": "Eyewitness Trace scout",
+      "kind": "new investigator scout",
+      "beat": "any",
+      "watches": "People on the ground: local journalists and residents posting on social media, Reddit and smaller apps. Runs Will's trace method, outlet to local to eyewitness, and verifies before anything is handed on.",
+      "new_because": "Will's truthfulness pyramid puts eyewitness at the top and his trace method goes outlet to local to eyewitness. The feed scouts cannot reach that layer.",
+      "starting_feeds": [],
+      "lanes": [
+        "Take the newest big finds from the other scouts and look for ground accounts of each",
+        "Local journalists' and stringers' public posts",
+        "Residents' and witnesses' public posts and videos",
+        "Reddit and community forums for the place",
+        "Smaller and non-mainstream apps where people post from the scene",
+        "Earliest upload: find the first copy of each post, not the biggest repost",
+        "Place and date check: geolocate and date each post on its own",
+        "Trace check: outlet to local to eyewitness, naming any missing link",
+        "Safety check: no private person named or exposed who did not choose to be public",
+        "Checker: run the hand-off check on every find and write the scout's file"
+      ],
+      "clones_per_run": 10,
+      "profile": "scouts/profiles/eyewitness-trace.md",
+      "finds_file": "finds/eyewitness-trace.jsonl on the scout-finds branch"
+    },
+    {
+      "id": "pattern",
+      "name": "Pattern scout",
+      "kind": "new investigator scout",
+      "beat": "any",
+      "watches": "Connections others do not see: separate signals across finds and beats pointing the same way. Reports them only in the PATTERN lane, with the dots, the link and what is missing.",
+      "new_because": "Will's news mission includes making connections and finding patterns others do not see, and his PATTERN lane rule needs a scout that works across all finds.",
+      "starting_feeds": [],
+      "lanes": [
+        "Read the last 7 days of finds and the site's stories for repeated names, places and companies",
+        "Money links: shared owners, donors, contractors or lawyers across stories",
+        "Timing links: events that line up in time across beats",
+        "Place links: several stories from the same place or facility",
+        "Revisit older patterns on the site and check whether new signals support or break them",
+        "Devil's advocate: argue each pattern is coincidence or one source repeated",
+        "Missing piece hunt: look for the one record that would confirm or kill each pattern",
+        "Coverage count: has anyone else made the connection",
+        "Upstream check: every dot traced to its origin",
+        "Checker: run the hand-off check on every find and write the scout's file"
+      ],
+      "clones_per_run": 10,
+      "profile": "scouts/profiles/pattern.md",
+      "finds_file": "finds/pattern.jsonl on the scout-finds branch"
+    }
+  ]
+}

@@ -68,7 +68,7 @@
     "independent": 2
   },
   "max_age_hours": 48,
-  "shortlist_size": 24,
+  "shortlist_size": 30,
   "daily_cap": 12,
   "run_share": {
     "overnight": 2,

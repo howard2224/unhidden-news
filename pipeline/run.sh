@@ -1,8 +1,12 @@
 #!/usr/bin/env bash
 # The repo news pipeline driver, run by .github/workflows/news-pipeline.yml.
-#   pipeline/run.sh scout     hourly: the scouts read the feed list and save finds
-#   pipeline/run.sh publish   six-hourly: scouts, then rules + AI pick, record,
-#                             build and push the site, the live-page check, then social
+#   pipeline/run.sh scout     hourly: the scouts read the feed list and save finds, the rules
+#                             write the shortlist (top 30), and a picks batch that an AI pushed
+#                             to the news-picks branch since the last run is published
+#   pipeline/run.sh publish   six-hourly: the same, but it fails loudly when no picks batch has
+#                             come in for 7 hours; then build and push the site, the live-page
+#                             check, then social
+# No AI runs here and no AI key is needed: any AI picks from the shortlist (see PICKS.md).
 #   pipeline/run.sh social    hourly: queue posts for newly published stories, post due ones
 # The run state (finds, ids, reports) lives on the pipeline-state branch, so hourly
 # runs add no commits to main; only a publish touches main (the picks, then the site).
@@ -50,6 +54,16 @@ else
 fi
 [ -d "$STATE_DIR" ] || { echo "FAIL: could not open the pipeline-state branch"; exit 1; }
 export NEWS_STATE_DIR="$STATE_DIR"
+
+# The picks branch, read only: an AI writes picks.json there (PICKS.md); the pipeline never pushes it.
+PICKS_DIR="$(mktemp -d)/picks"
+trap 'git worktree remove --force "$STATE_DIR" 2>/dev/null; git worktree remove --force "$PICKS_DIR" 2>/dev/null' EXIT
+if git fetch -q origin "+refs/heads/news-picks:refs/remotes/origin/news-picks" 2>/dev/null; then
+  git worktree add -q --detach "$PICKS_DIR" origin/news-picks
+else
+  mkdir -p "$PICKS_DIR"
+fi
+export NEWS_PICKS_DIR="$PICKS_DIR"
 push_state() { # push_state MESSAGE: commit the state folder and push the pipeline-state branch
   (cd "$STATE_DIR" && git add -A && { git diff --cached --quiet || git commit -q -m "$1"; } && \
    for i in 1 2 3; do git push -q origin HEAD:refs/heads/pipeline-state && exit 0; sleep $((i * 10)); done; exit 1)
@@ -62,8 +76,12 @@ else
   step "scouts" python3 pipeline/scout.py || status=1
 fi
 
-if [ "$MODE" = "publish" ]; then
-  if step "pick (rules, then the AI judgment step)" python3 pipeline/pick.py; then
+if [ "$MODE" != "social" ]; then
+  step "shortlist (rules only, top 30)" python3 pipeline/pick.py shortlist || status=1
+  push_state "Shortlist $(date -u +%Y-%m-%dT%H:%MZ)" || log "note: could not save the shortlist yet"
+  REQUIRE=""
+  [ "$MODE" = "publish" ] && REQUIRE="--require"
+  if step "picks (enter a new batch from the news-picks branch)" python3 pipeline/pick.py apply $REQUIRE; then
     IDS="$(python3 pipeline/pending.py)"
     if [ -n "$IDS" ]; then
       push_state "Picks $IDS entered" || log "note: could not save the run state yet"

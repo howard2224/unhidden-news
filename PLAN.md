@@ -17,6 +17,8 @@ skipped). The repo's timer jobs run every step in order and fail loudly (Will, 2
 ## Gate Zero orders
 
 - GZ-2026-12-06-0018: move the pipeline into the repo (ROUTED).
+- GZ-2026-12-06-0002 (local gate on gate-zero-core c5d3330): story picks without an AI key, rules
+  shortlist plus any AI picking (ROUTED to Coder).
 - GZ-2026-12-06-0019: social media plan through the content planning program. Misrouted: the
   order was cut at the colon in "7:20" and went to the catch-all and the news desk, so its brief
   held no plan. Fix: gate-zero-core PR 33. The social plan stays on safe defaults until the order
@@ -27,7 +29,9 @@ skipped). The repo's timer jobs run every step in order and fail loudly (Will, 2
 | Job | What | Owner | Status | Proof |
 |---|---|---|---|---|
 | P1 | Pipeline on GitHub's timer: scouts, rules + AI pick, publish, live check | Claude | Done | PR 1 merged (0e881cc); first run report on `pipeline-state` |
-| P2 | Set `ANTHROPIC_API_KEY` repo secret | Will or Kali | BLOCKED on Will or Kali | First run: "the ANTHROPIC_API_KEY repo secret is not set" |
+| P2 | ~~Set `ANTHROPIC_API_KEY` repo secret~~ | | Dropped: Will said no to an API key (2026-12-06) | Replaced by P4 |
+| P4 | Picks without an AI key: rules shortlist (top 30) hourly, any AI picks 12 every six hours into the `news-picks` branch, the pipeline publishes it | Claude | Built, waiting on merge | `pipeline/pick.py` (`shortlist`, `apply`), [PICKS.md](PICKS.md), 13 tests pass, local end-to-end publish of a test batch |
+| P5 | The six-hour pick itself (00:50, 06:50, 12:50, 18:50 UTC) | Any AI; first one a scheduled Claude run set up from the main chat | Open | Last line of `PICKS-LOG.md` on `news-picks` |
 | P3 | Fix or replace the 9 switched-off feeds | Claude | Open | `pipeline/sources.json` `off_because` lines |
 | R1 | Run guide for a cold AI | Claude | Done | `RUNBOOK.md` |
 | S1 | Social posting framework: queue, schedule, five platform adapters, off until secrets | Claude | Done | `pipeline/social.py`, `pipeline/social.json`, tests in `pipeline/tests` |

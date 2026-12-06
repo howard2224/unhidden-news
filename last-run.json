@@ -1,0 +1,9 @@
+{
+  "ran_at": "2026-12-06T02:07:17Z",
+  "allowed": 3,
+  "published_today": 6,
+  "daily_cap": 12,
+  "picked_ids": [],
+  "model": "claude-opus-5-5",
+  "error": "the AI pick step was skipped: the ANTHROPIC_API_KEY repo secret is not set"
+}

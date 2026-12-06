@@ -1,0 +1,18 @@
+News pipeline: publish run at 2026-12-06T02:07:09Z
+== scouts
+SCOUT: read 21 of 32 feeds, saved 85 new finds
+SCOUT feed error: OCCRP: HTTPError: HTTP Error 404: Not Found
+SCOUT feed error: Forbidden Stories: HTTPError: HTTP Error 410: Gone
+SCOUT feed error: The Bureau of Investigative Journalism: HTTPError: HTTP Error 404: Not Found
+SCOUT feed error: HumAngle: HTTPError: HTTP Error 429: Too Many Requests
+SCOUT feed error: Sahara Reporters: HTTPError: HTTP Error 403: Forbidden
+SCOUT feed error: The Wire: ParseError: syntax error: line 1, column 0
+SCOUT feed error: +972 Magazine: HTTPError: HTTP Error 403: Forbidden
+SCOUT feed error: Middle East Eye: ParseError: not well-formed (invalid token): line 1, column 0
+SCOUT feed error: National Security Archive: HTTPError: HTTP Error 404: Not Found
+SCOUT feed error: DataBreaches.net: ParseError: mismatched tag: line 93, column 2
+SCOUT feed error: Positive News: HTTPError: HTTP Error 403: Forbidden
+== pick (rules, then the AI judgment step)
+FAIL: the AI pick step was skipped: the ANTHROPIC_API_KEY repo secret is not set
+FAIL: pick (rules, then the AI judgment step) exited 1
+RESULT: FAIL

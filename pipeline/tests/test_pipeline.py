@@ -140,6 +140,70 @@ class TestPick(Sandbox):
         self.assertIn("cap", report["note"])
 
 
+class TestHiddenFirst(Sandbox):
+    """Will, 2026-12-06: choose the most controversial and hidden stories."""
+    RULES = json.loads((Path(__file__).resolve().parent.parent / "rules.json").read_text())
+
+    def _f(self, title, source, **kw):
+        f = {"key": C.key_for("https://x.org/" + title), "url": "https://x.org/" + title, "title": title,
+             "text": kw.pop("text", ""), "source_name": source, "beat": kw.pop("beat", "Money & Power"),
+             "tier": kw.pop("tier", "independent"), "found_at": C.iso(NOW), "status": "new"}
+        f.update(kw)
+        return f
+
+    def test_sidelined_scout_find_outranks_routine_announcement(self):
+        routine = self._f("Agency announces new partnership", "Example Agency", tier="primary",
+                          text="The agency announced today a new program. Press release.")
+        hidden = self._f("County quietly settles jail death suit", "Local Paper", tier="ground",
+                         found_by="investigator", scout="blindspot", fact_label="REPORTED",
+                         sidelined={"sign": "no coverage of the record", "evidence": "docket, no stories found"},
+                         sources=[{"url": "https://x.org/docket", "shows": "the filing"}])
+        finds = [routine, hidden]
+        short = pick.shortlist(finds, finds, self.RULES, NOW)
+        self.assertEqual(short[0]["key"], hidden["key"])
+        parts = pick.score_parts(hidden, finds, self.RULES, NOW)
+        self.assertIn("sidelined", parts)
+        self.assertLess(pick.score_parts(routine, finds, self.RULES, NOW)["routine"], 0)
+
+    def test_story_carried_everywhere_ranks_below_one_few_carried(self):
+        same = [self._f(f"Senate passes budget bill tonight", f"Outlet {i}") for i in range(5)]
+        lone = self._f("Records show contractor overbilled army base", "Small Outlet")
+        finds = same + [lone]
+        self.assertGreater(pick.score(lone, finds, self.RULES, NOW), pick.score(same[0], finds, self.RULES, NOW))
+        self.assertEqual(pick.score_parts(same[0], finds, self.RULES, NOW)["few outlets"], -2)
+
+    def test_list_reads_best_first_across_beats(self):
+        a = self._f("Routine update one", "A", beat="Good News")
+        b = self._f("Leaked documents show secret fraud probe", "B", beat="Courts & Filings")
+        finds = [a, b]
+        short = pick.shortlist(finds, finds, self.RULES, NOW)
+        scores = [pick.score(f, finds, self.RULES, NOW) for f in short]
+        self.assertEqual(scores, sorted(scores, reverse=True))
+
+    def test_bolts_take_becomes_the_signed_commentary(self):
+        f = dict(self._f("Ministry withholds relief list", "Local Paper"), coverage=["Local Paper"], source_type="outlet")
+        pick_ = {"headline": "h", "summary": "s", "beat": "Money & Power",
+                 "bolts_take": "Nothing says transparency \u2014 like a lawsuit."}
+        rec = pick.record(f, pick_, 1, NOW, {})
+        self.assertEqual(rec["commentary"], "Nothing says transparency, like a lawsuit.")
+        self.assertIsNone(pick.record(f, {"headline": "h", "summary": "s", "beat": "Money & Power"},
+                                      2, NOW, {})["commentary"])
+
+    def test_shortlist_shows_why_and_keeps_unconfirmed(self):
+        f = self._f("Firm quietly drops safety recall", "Local Paper", found_by="investigator", scout="partial-truth",
+                    fact_label="REPORTED", sidelined={"sign": "partial truth", "evidence": "wire left out recall"},
+                    sources=[{"url": "https://x.org/recall", "shows": "the recall notice"}])
+        C.save_finds([f])
+        _, doc = pick.make_shortlist(now=NOW, fetcher=lambda *a, **k: (b"", "text/html"))
+        c = doc["candidates"][0]
+        self.assertEqual(c["confirmation"], "Unconfirmed")
+        self.assertEqual(c["sidelined"]["sign"], "partial truth")
+        self.assertIn("sidelined", c["why_ranked"])
+        md = C.SHORTLIST_MD.read_text()
+        self.assertIn("sidelined: partial truth", md)
+        self.assertIn("Unconfirmed until checked", md)
+
+
 class TestCheckLive(Sandbox):
     def test_missing_story_and_image_fail(self):
         C.save_json(C.PICKS, {"articles": [{"id": 100001, "headline": "Lender fined over hidden fees"}]})

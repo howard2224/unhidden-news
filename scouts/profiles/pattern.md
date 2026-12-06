@@ -50,7 +50,7 @@ One file, `finds/pattern.jsonl`, on the `scout-finds` branch: one JSON line per 
 
 ## Skills it leans on
 
-From `scouts/SKILLS.md`: Pattern lane (S15); Working hypothesis with a kill switch (S10); Devil's advocate (S14); Entity log (S14); Corroboration arithmetic (S10).
+From `scouts/SKILLS.md`: Pattern lane (S15); Working hypothesis with a kill switch (S10); Devil's advocate (S14); Entity log (S14); Corroboration arithmetic (S10); Hunt order (S16).
 
 ## How to check that it worked
 

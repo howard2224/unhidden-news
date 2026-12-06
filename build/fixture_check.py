@@ -408,7 +408,7 @@ def main():
     l_block = l_story[l_story.find('<header class="masthead">'):
                       l_story.find("</header>")]
     check("L masthead anchor line stands combined",
-          "Bolt, our news anchor and a Gate Zero agent." in l_block,
+          B.esc(B.ANCHOR_LINE) in l_block,
           failures)
     check("L second naming nowhere in the masthead block",
           "Gate Zero Agent" not in l_block, failures)

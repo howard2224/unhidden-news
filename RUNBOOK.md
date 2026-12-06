@@ -32,7 +32,13 @@ count against it (read from `publish-ledger.json`).
 ## Where the rules and preferences live
 
 - `pipeline/rules.json`: what "best" means, writing rules, what to avoid, photo rules, the cap and
-  the shares. Will's own words, dated. Change these when Will corrects them.
+  the shares. Will's own words, dated. Change these when Will corrects them. It also holds the
+  shortlist ranking: hidden and controversial stories first (`hidden_words`, `routine_words`,
+  `hidden_weights`), and each shortlist candidate shows why it ranked.
+- `VOICE.md`: how headlines, summaries and Bolt's Take are written. Warm and plain for a regular
+  reader; Bolt is the Robin Hood of the news and a news sniper, with his sarcasm kept.
+- `.github/workflows/news-pipeline.yml`: a failed run opens or comments on one GitHub issue
+  labelled `pipeline-failure`, so no failure is silent. Close it once runs pass again.
 - `pipeline/sources.json`: the feed list with each source's tier (ground, investigative, primary,
   independent). A feed with `"enabled": false` is skipped, and `off_because` says why.
 - `pipeline/social.json`: the social plan: which platforms, how often, what a post holds, how

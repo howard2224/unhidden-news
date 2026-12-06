@@ -26,6 +26,7 @@ on:
 permissions:
   contents: write
   pages: write
+  issues: write   # the failure alert below opens or updates one issue, so a failed run is never silent
 
 concurrency:
   group: news-pipeline
@@ -65,3 +66,21 @@ jobs:
           NEWS_REPO_DIR: ${{ github.workspace }}
         # Run a copy, since the publish resets the checkout to the newest main mid-run.
         run: cp pipeline/run.sh "$RUNNER_TEMP/run.sh" && bash "$RUNNER_TEMP/run.sh" "$MODE"
+      # A failed run used to fail silently (three overnight publishes on 2026-12-06). Now any
+      # failed run opens one GitHub issue labelled pipeline-failure, or adds a comment to the
+      # open one, so GitHub notifies the repo owner and the next AI sees it at a glance.
+      - name: Alert on failure
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          MODE_NAME: ${{ (github.event_name == 'schedule' && github.event.schedule == '5 * * * *') && 'scout' || (github.event_name == 'schedule' && github.event.schedule == '35 * * * *') && 'social' || (github.event_name == 'workflow_dispatch' && inputs.mode || 'publish') }}
+        run: |
+          gh label create pipeline-failure --color B60205 --description "News pipeline run failed" 2>/dev/null || true
+          body="The $MODE_NAME run failed at $(date -u +%Y-%m-%dT%H:%MZ). Log: $RUN_URL. The run's own report is report.txt on the pipeline-state branch. Close this issue once runs pass again."
+          open=$(gh issue list --label pipeline-failure --state open --json number --jq '.[0].number')
+          if [ -n "$open" ]; then
+            gh issue comment "$open" --body "$body"
+          else
+            gh issue create --title "News pipeline run failed" --label pipeline-failure --body "$body"
+          fi

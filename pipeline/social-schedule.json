@@ -1,0 +1,33 @@
+{
+  "source": "Will's direct order, GZ-2026-12-06-0077: put all platforms on the same schedule as the news site, make sure they publish, run schedule checks, and put these schedules on the repo. This file is the schedule of record for the Unhidden News social lanes; it rides with pipeline/social.json (conformed under GZ-2026-12-06-0075).",
+  "cycle": {
+    "name": "The news site's six-hour cycle",
+    "marks_central": ["00:00", "06:00", "12:00", "18:00"],
+    "timezone": "America/Chicago",
+    "rule": "Every platform lane rides this one cycle and fires when the cycle publishes. No platform runs on a clock of its own. Meta first inside every turn: Facebook first in line, Threads second (order GZ-2026-12-06-0075)."
+  },
+  "fast_road": {
+    "rule": "A story that stands live through the News desk's fast road fires its platform posts on its fast publish, off-cycle, under the fast lane order GZ-2026-12-06-0067, gated by the finish pass and the canonical link check. Breaking Tier A stories only."
+  },
+  "platforms": {
+    "facebook": {"schedule": "cycle", "state": "riding", "note": "Will's profile leads as the launch pad; the Unhidden News Page posts alongside it. Connector only."},
+    "threads": {"schedule": "cycle", "state": "riding", "note": "Threads threads for the cycle's stories, second in line after Facebook."},
+    "instagram": {"schedule": "cycle", "state": "gated", "gate": "Will's handle call at the trademark gate. Created inside Will's own Accounts Center when the call lands; joins this same schedule the moment the gate clears."},
+    "x": {"schedule": "cycle", "state": "standing-but-not-yet-riding", "gate": "A verified posting route. The account @unhiddennews stands; joins this same schedule the moment a posting route verifies."},
+    "linkedin": {"schedule": "cycle", "state": "gated", "gate": "Will's word, with his own account in hand. Joins this same schedule the moment the gate clears."},
+    "tiktok": {"schedule": "cycle", "state": "gated", "gate": "The @UnhiddenNews ban appeal landing. No workaround account ever. Joins this same schedule the moment the gate clears."},
+    "substack": {"schedule": "cycle, 18:00 turn only, one daily post", "state": "standing-but-not-yet-riding", "gate": "A signed-in posting session standing in the publishing desk's browser. The publication stands created and free. Joins this same schedule the moment the session stands."},
+    "bluesky": {"schedule": "none", "state": "presence only", "note": "No daily lane. Earns a lane only from the Audience evening counts, on Will's word."},
+    "mastodon": {"schedule": "none", "state": "presence only", "note": "No daily lane. Earns a lane only from the Audience evening counts, on Will's word."},
+    "reddit": {"schedule": "none", "state": "presence only", "note": "No daily lane. Earns a lane only from the Audience evening counts, on Will's word."},
+    "pinterest": {"schedule": "none", "state": "presence only", "note": "No daily lane. Earns a lane only from the Audience evening counts, on Will's word."},
+    "medium": {"schedule": "none", "state": "presence only", "note": "No daily lane. Earns a lane only from the Audience evening counts, on Will's word."},
+    "rumble": {"schedule": "none", "state": "presence only", "note": "No daily lane. Earns a lane only from the Audience evening counts, on Will's word."},
+    "discord": {"schedule": "none", "state": "presence only", "note": "No daily lane. Earns a lane only from the Audience evening counts, on Will's word."},
+    "tumblr": {"schedule": "none", "state": "presence only", "note": "No daily lane. Earns a lane only from the Audience evening counts, on Will's word."}
+  },
+  "schedule_checks": {
+    "rule": "Each cycle, one check per enabled platform in pipeline/social.json: that platform's posts for that cycle actually went out, read at the destination. A miss is named in the same run's report, with its cause; a miss is never carried silent and never filled from memory. A gated or not-yet-riding platform is named in the report with its state, never checked as if it rode. The fast road carries the same check on its own runs.",
+    "per_cycle": "For each enabled platform: read the platform at the destination after the turn's posts fire; confirm each post of the cycle stands live with its filed text and its canonical article address; log one line per platform, landed or missed."
+  }
+}

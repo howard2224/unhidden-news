@@ -7,6 +7,9 @@ to hand off to the next AI. Read [BOLT.md](BOLT.md) second: it is the profile of
 voice, the mission, the marks, the image law). Then use the guides named below for each job.
 
 Owner: Will. Site: https://news.followyourwill.com (GitHub Pages, served from this repo's `main`).
+Operator and sole runner of the gate-connected automated run path: Kali.
+
+Operator changed from Devi to Kali on Will's order, 2026-12-07.
 
 ## 1. The first command
 

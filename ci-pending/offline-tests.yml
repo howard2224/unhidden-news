@@ -1,0 +1,27 @@
+# PENDING: not active. The box login that wrote this has no `workflow` scope, so it cannot push
+# files under .github/workflows/. To switch it on, someone with that scope copies this file to
+# .github/workflows/offline-tests.yml. It runs the offline tests on every pull request and push
+# to main. It uses no secrets and posts nothing.
+name: Offline tests
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install
+        run: pip install --quiet pillow
+      - name: Offline tests
+        run: PYTHONDONTWRITEBYTECODE=1 python3 -m unittest discover -s pipeline/tests

@@ -143,6 +143,10 @@ fi
 [ "$status" = 0 ] && log "RESULT: PASS" || log "RESULT: FAIL"
 cp "$REPORT_TMP" "$STATE_DIR/report.txt"
 cp "$REPORT_TMP" "$STATE_DIR/report-$MODE.txt"
+# The machine-readable handoff for the next AI (AGENTS.md): last run, what's next, what's blocked.
+# Written into the state checkout so the push below saves it. It never changes the run's result.
+step "handoff state (handoff.json)" python3 pipeline/handoff.py write --mode "$MODE" --status "$status" \
+  || log "note: handoff.json was not written this run"
 push_state "$MODE run report ($( [ "$status" = 0 ] && echo pass || echo FAIL ))" \
   || { echo "FAIL: could not push the run report"; status=1; }
 exit "$status"

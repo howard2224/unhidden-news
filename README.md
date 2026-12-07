@@ -1,3 +1,5 @@
+**Taking over the operation? Start with [AGENTS.md](AGENTS.md): the one entry point for any AI, with the next command, the run loop and the handoff.**
+
 # Unhidden News
 
 **First read: [BOLT.md](BOLT.md). Bolt's profile stands first in this repo; read it before anything else.**

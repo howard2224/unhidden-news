@@ -1,0 +1,5 @@
+name: "bolt_verification_osint"
+title: "Bolt, Verification and OSINT"
+description: "The deep verification method coded from First Draft, the Verification Handbook, Bellingcat, and the Berkeley Protocol: the master frameworks, photo and video verification (reverse search, keyframes, the three-clue geolocation rule, chronolocation by shadows and weather), source verification, triangulation under the two-independent-sources standard, and the planted-narrative taxonomy of Wardle and Derakhshan."
+category: "Work and knowledge"
+include_in_prompt: false

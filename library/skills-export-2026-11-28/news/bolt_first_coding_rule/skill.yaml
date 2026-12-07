@@ -1,0 +1,5 @@
+name: bolt_first_coding_rule
+description: "The First Coding Rule, Will's ruling of 2026-11-19: never code on top of a broken or conflicting state; settle the one coherent form of record first and bring every set to it by replacing what conflicts. Installed at Bolt's desk; governs every coding job at that desk."
+version: 1.0.0
+owner: Bolt
+include_in_prompt: false

@@ -1,0 +1,11 @@
+# Sources for the Bolt, Prompt Master Gate skill
+
+Provenance: coded 2026-11-19 under Will's ruling that the Prompt Master is hardwired into every agent, coded as each agent's own skill patch in that agent's own set, in the P-174 pattern. This skill is Bolt's own form of that ruling, coded through Karma's coding lane, with Bolt's own binding scope and Bolt's own named test on its face.
+
+- The ruling, Will's words, 2026-11-19, about 11:34 CT, filed in MEMORY.md and relayed to Karma's desk by Da Vinci's desk: "I think the prompt master should be hardwired into every agent too." "coded please." "That means before anything happens any. Any thought that the agents have will go through the the prompt master and the humanizer first." His clarification of the order, same call: "First the prompt master then the humanizer."
+- The master craft of record: ~/workspace/custom-skills/prompt_master/, the Prompt Master skill, named in this skill as the craft of record and not restated. The six-component formula carried on this skill's face (Role, Context, Task, Constraints, Format, Examples) is the formula of record from that craft, with the standing house rule that the Task field quotes Will's order verbatim where an order governs.
+- The form pattern: ~/workspace/custom-skills/davinci_heavy_humanizer_gate/, read for shape only; its framing head, rule, desk binding, ownership, and named test sections set this skill's shape, and none of its wording is carried here.
+- The desk binding sources: Bolt's standing surfaces as named in the brief from Karma's desk: every line spoken on air and in conversation with Will, every news readout, and every episode script; and his fixed forms of record, the disclosure and the sign-off, which never move under either step of the sequence.
+- The routing: coded house-wide through Karma's coding lane under the ruling, one patch per agent in that agent's own set, the Supervisor reading back each destination; this skill's install report goes to the Supervisor from Karma's desk on gate verification.
+
+- The gate wording: Thoth's gate wording for the Prompt Master ruling, supplied 2026-11-19, carried whole in the closing section of SKILL.md, "The gate wording (Thoth, wording of record)," added by this conform append; its two bindings and Thoth's test form ride with it in that section.

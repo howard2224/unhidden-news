@@ -1,0 +1,5 @@
+name: "bolt_prompt_check_route"
+title: "Bolt, Prompt Check Route"
+description: "Route every generation prompt to Da Vinci and Thoth together for a check before it runs, Da Vinci on the visual prompting and Thoth on the wording and prompt craft, and route every creative question that is Will's to Will directly, never decided at a desk."
+category: "Work and knowledge"
+include_in_prompt: false

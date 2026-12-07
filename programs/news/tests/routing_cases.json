@@ -1,0 +1,22 @@
+[
+  {
+    "order": "Please script a news anchor segment for our audience.",
+    "program": "Bolt: news",
+    "skill": "bolt_news_anchoring"
+  },
+  {
+    "order": "Please verify a news claim with osint.",
+    "program": "bolt_verification_osint",
+    "skill": "bolt_verification_osint"
+  },
+  {
+    "order": "Please check receipts for a news claim.",
+    "program": "bolt_verification_receipts",
+    "skill": "bolt_verification_receipts"
+  },
+  {
+    "order": "Please humanize a news script.",
+    "program": "bolt_heavy_humanizer_gate",
+    "skill": "bolt_heavy_humanizer_gate"
+  }
+]

@@ -1,0 +1,5 @@
+name: "bolt_two_category_sort"
+title: "Bolt, Two-Category Sort"
+description: "Sort every news item into Will's two categories, public news (mainstream and official, untrusted on its face) and hidden news (the verified truth and the possible truth underneath a lie), hunt the hidden source classes first, run the four-pile sift (verified, reported, spin, unknown) when versions conflict, and carry the fact labels inside the sort."
+category: "Work and knowledge"
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: "bolt_verification_receipts"
+title: "Bolt, Verification and Receipts"
+description: "Verify footage, documents, and scout leads for Bolt's news segments and present the receipts on screen: label discipline, five-pillar pre-flight, gate split, geolocation, claim log, and public corrections."
+category: "Work and knowledge"
+include_in_prompt: false

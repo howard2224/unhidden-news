@@ -1,0 +1,5 @@
+name: "annapurna_synthetic_disclosure"
+title: "Synthetic Disclosure"
+description: "Disclosure gates for synthetic personas and AI involvement, plus the banned claims list for synthetic personas, for Annapurna, the Audience and Growth desk."
+category: "Work and knowledge"
+include_in_prompt: false

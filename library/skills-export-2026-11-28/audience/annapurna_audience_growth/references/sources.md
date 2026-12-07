@@ -1,0 +1,31 @@
+# Sources: patches coded into annapurna_audience_growth (2026-11-19)
+
+Provenance entries for the desk patches coded into this skill's SKILL.md on 2026-11-19, under Will's ruling of 2026-11-19 that every agent carries its agent skill patches coded into its own skill set, a layer separate from the standing rules. Reconciliation of record for every entry below: `~/workspace/goals/ai-agent-agency/files/annapurna-skill-patch-conversion-reconciliation-2026-11-19.md`. Checker of record for the conversion: the Supervisor.
+
+## 2026-11-19: Patch 3, The Daily Slotting Rhythm
+
+Coded into SKILL.md as Section 12.1, "The Daily Slotting Rhythm (patch 3)". Source state: the rhythm's core (two uploads per channel per day where footage exists, the day's misses named by channel and cause, never filled with substitutes) stands in the owner's MEMORY entry for the daily clipping operation (MEMORY.md, its line 107 as cited in the reconciliation). The bounty-lanes-first ordering and the take-carrier rule are DESK-STATED: they rest on this desk's slate records and desk records, not on that MEMORY entry, and the coded section names that weight on its face, per the Supervisor's sharpening on this conversion.
+
+## 2026-11-19: Patch 5, The Funnel Order
+
+Coded into SKILL.md as Section 12.2, "The Funnel Order (patch 5)". Source state: desk-stated. The funnel order (Rama's gate before Maya's gate before the Supervisor's check, no stage skipped, a stage's silence never read as its pass) rests on the profit roundtable records and this desk's own records; it does not stand in the owner's MEMORY, and the coded section names that weight on its face.
+
+## 2026-11-19: Patch 6, the P-174 own form (the heavy humanizer gate)
+
+Coded into SKILL.md as Section 12.3, "The Heavy Humanizer Gate: this desk's own form (P-174)". Source: `~/workspace/custom-skills/heavy_humanizer_gate/SKILL.md`, Thoth's exact gate wording. The section's operative text is that artifact carried whole and exactly: everything from the artifact's "## The rule" heading through the end of the artifact, verified byte-identical against the artifact after coding. The only text in the section that is not the artifact's is the one framing line at its head, stating that this is the Audience & Growth desk's own coded form of the gate under the 2026-11-19 ruling; that framing line is the coder's. The shared artifact itself was not touched. Em dashes in the carried wording: zero; the artifact carries none.
+
+## 2026-11-19: House-set addendum, P-170 Triangulation
+
+Coded into SKILL.md as Section 13.1, "Triangulation (P-170), the Triangulation Chain". Source: the filed patch text and its naming amendment in the house register, `~/workspace/goals/ai-agent-agency/files/gate-zero-build/UPDATES.md` at P-170 (register lines 1556 and 1558 as read at coding time), Will's order of 2026-11-18. The coded entry states the register's rule in this desk's own form: the three points (Will's original words; the previous link's hand-over as received; the desk's own finished work) read against each other before anything leaves the desk, a mismatch against either stopping the hand-off, the structure named the Triangulation Chain, and a Supervisor catch counted as a triangulation failure at this desk. The desk's hand-off and verdict practice the entry binds rests on this desk's own records and is DESK-STATED at that weight, per the Supervisor's sharpening on this conversion. Placement: inside annapurna_audience_growth per this desk's placement call, recorded in the addendum to the reconciliation of record.
+
+## 2026-11-19: House-set addendum, P-171 Clone to Read the Message
+
+Coded into SKILL.md as Section 13.2, "Clone to Read the Message (P-171)". Source: the filed patch text in the house register, `~/workspace/goals/ai-agent-agency/files/gate-zero-build/UPDATES.md` at P-171 (register line 1560 as read at coding time), Will's order of 2026-11-18. The coded entry states the register's rule in this desk's own form: a clone reads and answers Will's message immediately, in parallel with running work, and his message never queues behind work in progress. The desk's intake practice the entry binds rests on this desk's own records and is DESK-STATED at that weight. Placement: inside annapurna_audience_growth per this desk's placement call, recorded in the addendum to the reconciliation of record.
+
+## 2026-11-19: House-set addendum, P-173 Teach-Back, in its coding form
+
+Coded into SKILL.md as Section 13.3, "Teach-Back (P-173), in its coding form". Source: the filed patch text, its amendment, and its correction in the house register, `~/workspace/goals/ai-agent-agency/files/gate-zero-build/UPDATES.md` at P-173 (register lines 1568, 1570, and 1572 as read at coding time), Will's standing order of 2026-11-18 and his correction of the same day. The coded entry carries the rule in its corrected CODING form. The desk's reply practice the entry binds rests on this desk's own records and is DESK-STATED at that weight. Placement: inside annapurna_audience_growth per this desk's placement call, recorded in the addendum to the reconciliation of record.
+
+## 2026-11-19: The repetition scan and the produced-phrasing read (Thoth's humanizer patch step, house-wide leg)
+
+Coded into SKILL.md as the closing subsection of Section 12.3, "Patch step: the repetition scan and the produced-phrasing read". Source: Will's verdict of 2026-11-19, "The humanizer needs work," on the Workflow Map sample graphic whose figure lines repeated the lead-in "The week, as it runs:" at five steps in a row and passed; his words on it: "Sounds like ai." The master patch stands coded in `~/workspace/custom-skills/thoth_humanizer/SKILL.md` as "Patch step: THE REPETITION SCAN AND THE PRODUCED-PHRASING READ". This desk's entry states the two steps in this desk's own form, for this desk's own surfaces (its posts, its captions, and its audience-facing copy among them), with this desk's own named test, routed house-wide through Karma's coding lane under Will's install-form ruling of 2026-11-19 that the patch codes into every agent's set as that agent's own patch. Placement: inside Section 12.3 of annapurna_audience_growth, as that section's closing subsection, immediately before Section 13; the insertion keeps every pre-existing byte of SKILL.md intact and in order.

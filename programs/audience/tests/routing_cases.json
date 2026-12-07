@@ -1,0 +1,22 @@
+[
+  {
+    "order": "Please analyze our audience growth using our channel data.",
+    "program": "annapurna_audience_growth",
+    "skill": "annapurna_audience_growth"
+  },
+  {
+    "order": "Please interpret viewer demand signals from this month's feedback.",
+    "program": "annapurna_signal_reading",
+    "skill": "annapurna_signal_reading"
+  },
+  {
+    "order": "Plan a challenge for tradespeople in our community.",
+    "program": "annapurna_trades_challenge",
+    "skill": "annapurna_trades_challenge"
+  },
+  {
+    "order": "Please plan a channel sunset and describe the notice.",
+    "program": "annapurna_launch_sunset_gates",
+    "skill": "annapurna_launch_sunset_gates"
+  }
+]

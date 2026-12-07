@@ -1,0 +1,1 @@
+The revert-first rule (Will, My Desk, 2026-11-19): "Mistakes never get built on. They'll always reverse." Coded on Will's order "Code." as one coherent form under the First Coding Rule; every set carries this section identically.

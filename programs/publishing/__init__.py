@@ -1,4 +1,4 @@
-"""Publishing program definition."""
+"""Platforms program definition."""
 from pathlib import Path
 
 from gatezero.program_kit import Program, Skill
@@ -21,7 +21,7 @@ def _read(path):
     text = path.read_text(encoding="utf-8")
     for phrase in ("Work as Narada, Platforms.", "Work as Narada, the Platforms desk.",
                    "Work as Narada at the Platforms, Publishing & Repurposing desk."):
-        text = text.replace(phrase, "Work at the Publishing desk.")
+        text = text.replace(phrase, "Work at the Platforms desk.")
     return text
 
 
@@ -29,7 +29,7 @@ def _instructions(name, triggers, outputs):
     parts = []
     if name not in _REMOVED:
         source = _EXPORT / name / "SKILL.md"
-        parts.append(f"Publishing source `{source.relative_to(_REPO).as_posix()}`:\n\n{_read(source)}")
+        parts.append(f"Platforms source `{source.relative_to(_REPO).as_posix()}`:\n\n{_read(source)}")
         scores = source.parent / "scores.md"
         if scores.is_file():
             parts.append(f"Scores record `{scores.relative_to(_REPO).as_posix()}`:\n\n{_read(scores)}")
@@ -41,26 +41,26 @@ def _instructions(name, triggers, outputs):
         parts.append(f"Use the canonical shared gate `{canonical.relative_to(_REPO).as_posix()}`.")
         addendum = shared / "addenda" / "publishing.md"
         if addendum.is_file():
-            parts.append(f"Publishing addendum `{addendum.relative_to(_REPO).as_posix()}`:\n\n{_read(addendum)}")
+            parts.append(f"Platforms addendum `{addendum.relative_to(_REPO).as_posix()}`:\n\n{_read(addendum)}")
         elif name in _REMOVED:
             raise FileNotFoundError(addendum)
     for gate in ("heavy_humanizer_gate", "prompt_master_gate"):
         canonical = _SHARED / gate / "SKILL.md"
         if not canonical.is_file():
             raise FileNotFoundError(canonical)
-        parts.append(f"When the source names the {gate} house gate, use `{canonical.relative_to(_REPO).as_posix()}` and its Publishing addendum.")
+        parts.append(f"When the source names the {gate} house gate, use `{canonical.relative_to(_REPO).as_posix()}` and its Platforms addendum.")
 
     return f"""## Role
-Perform `{name}` as a neutral, engine-agnostic Publishing skill, without adopting a persona.
+Perform `{name}` as a neutral, engine-agnostic Platforms skill, without adopting a persona.
 
 ## Context
 {chr(10).join(parts)}
 
 ## Task
-Apply the complete source and shared-gate requirements to the requested Publishing work.
+Apply the complete source and shared-gate requirements to the requested Platforms work.
 
 ## Constraints
-Preserve every source rule, fact, limit, test, ownership statement and unresolved state. Historical names identify records, not personas. Use the canonical shared gates and their Publishing addenda rather than removed local copies. Do not invent evidence, approvals, scores, platform confirmation or settled decisions.
+Preserve every source rule, fact, limit, test, ownership statement and unresolved state. Historical names identify records, not personas. Use the canonical shared gates and their Platforms addenda rather than removed local copies. Do not invent evidence, approvals, scores, platform confirmation or settled decisions.
 
 ## Format
 Follow the source's required format and return: {", ".join(outputs)}. Keep evidence, gate results and unresolved matters explicit.
@@ -114,7 +114,7 @@ _SKILLS = [
 ]
 
 PROGRAM = Program(
-    role="Publishing",
+    role="Platforms",
     folder="publishing",
     job="platform publishing, distribution and repurposing",
     index_slug="narada",

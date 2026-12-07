@@ -18,7 +18,7 @@ the copy here by name, and the copy is read back after the carry.
   the prompt master gate, and the rest of the shared pool).
 
 The programs copied: News (Bolt's program; BOLT.md at the repo root stands
-first and is the profile of record), Publishing, Audience, Community and
+first and is the profile of record), Platforms, Audience, Community and
 Carousels (the Social Media Division), Front-End (the finish gate rides in
 its copy), Automation (whole), Search (the SEO program), Research (Sophia's
 program, the research ground), and Verification (the skills the checks run

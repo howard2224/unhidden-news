@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Tests for the Publishing program."""
+"""Tests for the Platforms program."""
 import json
 from pathlib import Path
 import sys
@@ -16,7 +16,7 @@ SHARED = REPO / "library" / "skills" / "shared"
 REMOVED = {"narada_heavy_humanizer_gate", "narada_prompt_master_gate"}
 
 
-class PublishingTests(unittest.TestCase):
+class PlatformsTests(unittest.TestCase):
     def test_inventory_and_six_part_instructions(self):
         exported = {path.parent.name for path in EXPORT.glob("*/SKILL.md")}
         self.assertEqual({skill.name for skill in PROGRAM.skills}, exported | REMOVED)
@@ -55,7 +55,7 @@ class PublishingTests(unittest.TestCase):
                 result = skill_picker.preview(case["order"], index)
                 self.assertEqual((result["status"], result["desk"], result["slug"],
                                   result["skill"], result["program"]),
-                                 ("picked", "Publishing", "narada", case["skill"], case["program"]), result)
+                                 ("picked", "Platforms", "narada", case["skill"], case["program"]), result)
         for order in ("upload to youtube", "publish on youtube", "youtube upload"):
             with self.subTest(order=order):
                 self.assertEqual(skill_picker.preview(order, index)["skill"], "narada_youtube_publishing")

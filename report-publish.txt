@@ -1,10 +1,11 @@
-News pipeline: publish run at 2026-12-06T16:25:03Z
+News pipeline: publish run at 2026-12-07T01:14:20Z
 == scouts
-SCOUT: read 22 of 23 feeds, saved 0 new finds
+SCOUT: read 22 of 23 feeds, saved 15 new finds
 INVESTIGATORS: 0 scout files, 0 good finds, 0 bad lines, 0 new
 SCOUT feed error: HumAngle: HTTPError: HTTP Error 429: Too Many Requests
 == shortlist (rules only, top 30)
-SHORTLIST: 30 of 97 new finds ranked by rules (shortlist 2026-12-06T16:25Z)
+SHORTLIST: 30 of 108 new finds ranked by rules (shortlist 2026-12-07T01:14Z)
 == picks (enter a new batch from the news-picks branch)
-PICKS: no new picks batch (batch 2026-12-06T16:00Z-b was already entered)
-RESULT: PASS
+FAIL: no new picks batch (batch 2026-12-06T16:00Z-b was already entered); last batch entered 2026-12-06T15:57:19Z. The picking AI missed its run: see PICKS.md
+FAIL: picks (enter a new batch from the news-picks branch) exited 1
+RESULT: FAIL

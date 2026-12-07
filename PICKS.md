@@ -160,3 +160,24 @@ regular day set on the schedule above, unchanged.
   no photograph standing is not picked; it waits until the photograph stands.
 - Behind these writer gates stands the builder's publish gate: no article goes live
   until the image, the sources, the date, and the commentary all stand on the record.
+
+## The pick on the repo's own clock (order GZ-2026-12-07-0001)
+
+The pick step stands on the repo's timer now. Four times a day, ahead of each publish
+(6:50 PM, 12:50 AM, 6:50 AM, 12:50 PM Central), the workflow runs `pipeline/run.sh pick`,
+which refreshes the shortlist and runs `pipeline/cycle.py pick`. That step assembles the
+pick packet from the shortlist, names the candidates at the top of the ranking, and names
+the programs the writing applies, in order: the News program (`programs/news`, with
+Bolt's Take per `skills/take.md`), the Analyst's writing (`skills/analyst-writing.md`)
+with the SEO skill (`skills/seo.md`), and the gates in this file.
+
+The writing itself is the picker work described in the steps above: read the shortlist,
+write the batch in the format above, and push `picks.json` to the `news-picks` branch.
+The publish run then enters the batch through `pipeline/pick.py apply`, as before. When
+a batch already stands written, the timed step reports it standing and the publish run
+enters it. When no batch stands written, the timed step fails loudly in its own report
+and names the writing as open: the step ran on the clock and entered nothing, and the
+commentary and image gates hold every candidate until the writing stands. A Take is
+never written by template and a photograph is never approved unseen; those are the
+picker's judgment, and the timed step exists so the judgment is called for on the clock,
+in the open, never skipped in silence.

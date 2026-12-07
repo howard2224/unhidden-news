@@ -9,7 +9,8 @@ is in [PICKS.md](PICKS.md).
 
 Unhidden News (https://news.followyourwill.com) publishes hidden and underreported news with the
 receipts behind it: up to 12 stories a day, each a headline, a short summary, a Proven or
-Unconfirmed mark, the source link, and a real credited photo or the site's branded card. The site is
+Unconfirmed mark, the source link, and a real credited photo. The branded card never stands in for
+a story's photograph (BOLT.md's image law). The site is
 plain files served by GitHub Pages from this repo's `main` branch. Owner: Will.
 
 ## What runs by itself
@@ -20,7 +21,7 @@ Everything runs from one GitHub Actions workflow, `.github/workflows/news-pipeli
 | Step | Mode | When | What it does |
 |---|---|---|---|
 | Scouts and shortlist | `scout` | every hour at :05 | Reads the feed list in `pipeline/sources.json`, saves new finds, ranks them by rules and writes the top 30 to `shortlist.json` and `shortlist.md` on `pipeline-state`. If an AI pushed a new picks batch since the last run, it publishes it (as below) |
-| The pick | not a workflow: any AI | 6:50 PM, 12:50 AM, 6:50 AM, 12:50 PM | An AI reads the shortlist, picks up to 12 best first and pushes `picks.json` to the `news-picks` branch. Steps, format and where the schedule left off: [PICKS.md](PICKS.md) |
+| The pick | `pick` | 6:50 PM, 12:50 AM, 6:50 AM, 12:50 PM | A timed step of the repo's own clock (order GZ-2026-12-07-0001): `pipeline/cycle.py pick` assembles the pick packet from the shortlist and names the programs the writing applies (the News program in `programs/news`, `skills/take.md`, the Analyst's writing with `skills/seo.md`). The writing lands as `picks.json` on the `news-picks` branch; a turn with the writing still open fails loudly in its report, named, never skipped in silence. Steps and format: [PICKS.md](PICKS.md) |
 | Publish | `publish` | 7:20 PM, 1:20 AM, 7:20 AM, 1:20 PM | Scouts and shortlist once more, enters this run's share of the newest picks batch in `build/input/repo-picks.json`, builds the site with `build/build.py --catch-up <ids>`, pushes to `main`, checks the live page, then queues social posts. Fails loudly if no picks batch came in for 7 hours |
 | Social | `social` | every hour at :35 | Queues posts for newly published stories and posts the ones that are due, on platforms that are switched on and have their secrets |
 | SEO | part of `publish` | with every build | The build writes `sitemap.xml`, `news-sitemap.xml`, `feed.xml`, canonical addresses, meta descriptions and NewsArticle structured data; the live check fails the run if a new story lacks any of them |
@@ -103,7 +104,7 @@ A platform posts only when both are true: its secrets are set, and `"enabled": t
 - Plain words, no em dashes, never invent a link, date or detail.
 - Proven only when the body that acted published it; everything else is Unconfirmed and says so.
 - Never handle keys or passwords. Secrets are set by Will or Kali.
-- Send each job through Gate Zero first (the owner's standing order), and cite its order id in PLAN.md.
+- The news operation runs from this repo alone (Will's ruling, 2026-12-06, order GZ-2026-12-07-0001): the Gate Zero programs the cycle calls stand copied into this repo under `programs/` and `library/`, whole and permanent, and the cycle calls them here. Jobs outside the news operation still go through Gate Zero first, with the order id cited in PLAN.md.
 - Keep PLAN.md current after every step, with proof (file, line, or report) for anything marked done.
 
 ## The investigator scouts

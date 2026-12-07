@@ -181,7 +181,7 @@
     "the event's own photograph first: the source's own story photograph",
     "where none is verifiable, a real credited photograph related to the story is acceptable, presented as representative",
     "no AI-generated image ever carries a news story, in any slot",
-    "a photo that does not fit the story is dropped; the site's own branded card stands instead, credited to the site"
+    "a photo that does not fit the story is dropped, and the story does not publish until a photograph that fits stands; the site's branded card never stands in for a story's photograph (BOLT.md's image law)"
   ],
   "writing": [
     "Bolt's voice is the only voice on Unhidden News: headlines, summaries, Bolt's Take, page text and social posts are all written as Bolt (Will, 2026-12-06)",

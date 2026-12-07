@@ -1,0 +1,42 @@
+[
+  {
+    "order": "map how work currently flows",
+    "program": "talos_map_the_work_as_it_runs",
+    "skill": "talos_map_the_work_as_it_runs"
+  },
+  {
+    "order": "score automation candidates and calculate their return",
+    "program": "talos_score_the_work_prove_the_return",
+    "skill": "talos_score_the_work_prove_the_return"
+  },
+  {
+    "order": "compare workflow tools against must-have requirements",
+    "program": "talos_audit_the_stack_choose_the_tool",
+    "skill": "talos_audit_the_stack_choose_the_tool"
+  },
+  {
+    "order": "design an automation with safe retries and failure paths",
+    "program": "Talos: automate",
+    "skill": "talos_build_it_so_it_does_not_break"
+  },
+  {
+    "order": "place human approvals in an AI workflow",
+    "program": "talos_ai_steps_and_human_gates",
+    "skill": "talos_ai_steps_and_human_gates"
+  },
+  {
+    "order": "create a cold-testable knowledge base for this process",
+    "program": "talos_sops_and_knowledge_base",
+    "skill": "talos_sops_and_knowledge_base"
+  },
+  {
+    "order": "monitor workflow runs and silent failures",
+    "program": "talos_test_watch_keep_running",
+    "skill": "talos_test_watch_keep_running"
+  },
+  {
+    "order": "design a data sync with field ownership rules",
+    "program": "talos_move_data_without_twins",
+    "skill": "talos_move_data_without_twins"
+  }
+]

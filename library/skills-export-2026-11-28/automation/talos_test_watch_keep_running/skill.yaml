@@ -1,0 +1,5 @@
+name: talos_test_watch_keep_running
+title: "Test It, Watch It, Keep It Running"
+description: "Talos's coded form of Skill 7 of his formation harvest sift: 51 methods, Testing T1 to T11, Error handling E1 to E20, Monitoring M1 to M10, and Upkeep U1 to U10, on testing before launch, picking the failure response per step, watching for silent stops, and running upkeep on a loop, with the sift's leaves carried as fences. Internal house skill for the Automation and Business Systems desk."
+category: "Work and knowledge"
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: talos_build_it_so_it_does_not_break
+title: "Build It So It Does Not Break"
+description: "Talos's coded form of Skill 4 of his formation harvest sift: 34 methods, M1 to M34, on one sentence builds, helper steps and cost, paper first design, one job per workflow and per branch, early guards and stable filters, branches that cannot overlap with a catch all, failure paths chosen in advance with the never skip fence, three layer error handling, zero count checks, writes safe to run twice, find or create guards, credential fences, real shape tests, and batched calls, with the Clone 3 leaves carried as fences. Internal house skill for the Automation and Business Systems desk."
+category: "Work and knowledge"
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: "supervisor_destination_check"
+title: "Supervisor: The Destination Check"
+description: "Check claimed work at the destination it was meant to land on, against the order of record, and issue one verdict per claim from an auditable session sheet."
+category: "Work and knowledge"
+include_in_prompt: false

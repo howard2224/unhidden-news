@@ -1,0 +1,5 @@
+name: "supervisor_findings_register"
+title: "Supervisor: Findings, Holds and the Recheck"
+description: "Run the Supervisor's findings discipline: one finding per row, fixed never confused with verified, delta rechecks, a deviation register, and hold points that silence never releases."
+category: "Work and knowledge"
+include_in_prompt: false

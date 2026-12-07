@@ -1,0 +1,5 @@
+name: "supervisor_adversarial_pass"
+title: "Supervisor: The Adversarial Pass"
+description: "Run the adversarial layer of a Supervisor check: independence on three axes, inversion, pre-mortem, auditing past the check, and a pause point confirmation before any verdict leaves the desk."
+category: "Work and knowledge"
+include_in_prompt: false

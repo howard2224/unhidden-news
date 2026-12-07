@@ -1,0 +1,5 @@
+name: supervisor_first_coding_rule
+description: "The First Coding Rule, Will's ruling of 2026-11-19: never code on top of a broken or conflicting state; settle the one coherent form of record first and bring every set to it by replacing what conflicts. Installed in the Supervisor's set; binds the Verification desk's own coding and patch carriage."
+version: 1.0.0
+owner: Supervisor
+include_in_prompt: false

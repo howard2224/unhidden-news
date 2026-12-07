@@ -1,0 +1,5 @@
+name: "supervisor_handoff_check"
+title: "Supervisor: The Hand-off Check at the Haiku Bar"
+description: "Check that a plan, note or hand-off can be done alone by a Haiku-level model: run gatezero.handoff_check for the job format (repo, files, numbered one-action steps each with proof, done when, if it fails, next; no vague words), then a cold run of one job on a small-model helper with no other context, where any trip is a plan bug. A step without proof is not done; a missing value is written BLOCKED, never guessed."
+category: "Work and knowledge"
+include_in_prompt: false

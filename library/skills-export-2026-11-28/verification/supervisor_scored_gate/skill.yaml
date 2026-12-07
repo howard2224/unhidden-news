@@ -1,0 +1,5 @@
+name: "supervisor_scored_gate"
+title: "Supervisor: The Scored Gate"
+description: "The Supervisor desk's own coded form of the scored gate, settled 2026-11-19 on Will's order "Code it.": every gate at the Verification desk carries named checks returning numbers against hard pass lines, scores kept per run in the desk's scores record and carried inside every report, and a pass with no scores travelling UNVERIFIED, for the Supervisor, the Verification desk. This install is checked by Karma, not by this desk."
+category: "Work and knowledge"
+include_in_prompt: true

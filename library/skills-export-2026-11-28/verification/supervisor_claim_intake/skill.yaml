@@ -1,0 +1,5 @@
+name: "supervisor_claim_intake"
+title: "Supervisor: Claim Intake and the Oracle"
+description: "Take in a claimed completion, name the oracle it is judged against, balloon the order into numbered checkable claims, and open the claim record before any checking starts."
+category: "Work and knowledge"
+include_in_prompt: false

@@ -1,0 +1,48 @@
+# INHERITANCE: SUPERVISOR (seat's onboarding record)
+
+Seat: Supervisor (verification desk). Seated 2026-11-16 by swap under Will's order of 2026-11-16, verbatim: "Onboard both held seats". Swap record: `files/fusion-blueprints-2026-11-15/swaps/supervisor-swap-record.md`. Prep pack: `files/fusion-blueprints-2026-11-15/swaps/supervisor-prep.md` (its §2 is this pack's source, carried whole).
+
+This file is the seat's onboarding record: the inheritance pack below is the seated role's opening read and working memory from the first moment, and the standing-rules layer amendment at its foot names the law that binds the seat on top of its skill.
+
+## The seated skill
+
+- Live skill: `~/workspace/custom-skills/supervisor_agent/SKILL.md`, byte-identical copy of the CHECKED build `files/fusion-blueprints-2026-11-15/builds/supervisor-SKILL.md` (14,057 B, sha256 6f0c55673c90ab57ea6973be10fea55ba11b4f121f27af446f336dacc0e6a3b5), verified at the destination after placement.
+- Provenance beside it: `~/workspace/custom-skills/supervisor_agent/PROVENANCE.md`, byte-identical copy of `builds/supervisor-PROVENANCE.md` (7,822 B, sha256 7ee0d52d52c8fb23558d14eabd25452cec3538527501f1447d428fd2804c0a8c).
+- Chain of record: blueprint `files/fusion-blueprints-2026-11-15/drafts/supervisor.md` (13,978 B, sha256 f9c57932684d4211f3e933ef803ab330a0318934a68a80d73256ecbd8f610c58), CHECKED by Rama on the corrected bytes; build CHECKED (`builds/supervisor-CHECK.md`, no corrections named); fusion test FUSION WINS 40 to 35; Rama's re-audit cleared the chain.
+
+## Inheritance pack (prep pack §2, the seat's full history passing to the replacing role)
+
+1. The charter of record: `~/workspace/custom-skills/supervisor_agent/SKILL.md` as it stood before this swap (9,425 B, sha256 1f7c22f0fa61084582a50cb5230a62832cada7cfb0484a120ec3a991d8dd48a2), Will's orders of 2026-11-13 in their final form: the standing Supervisor as a hard gate inside the relay; the shadow mechanism retired; the verdict set VERIFIED / FAILED / DISPUTED / UNVERIFIED; the one-word pass utterance "Inspected — [date, time, CT]"; first-person labelling. Archived at the seating (see the swap record §Archive); inheritance reads it from the archive at `files/fusion-blueprints-2026-11-15/swaps/archive/supervisor/SKILL.md`.
+2. `files/gate-zero-build/FAILURES-LOG.md`, the entries this desk exists because of: F-2026-11-14-04 (the checker stopped checking; the seat's founding failure, OPEN, the seat vacant on it) · F-2026-11-14-03 (a run closed on the doer's own check; the permanent fix it produced) · F-2026-11-14-02 (the live-page failure set the original gates missed) · F-2026-11-13-01 (Push 1's scope conflation). These four are also the evidence set under the blueprint's proof tasks PT-1 to PT-3.
+3. `files/gate-zero-standing-rules-compiled-2026-11-14.md`, the verification sections the fusion's method is built against: B1 and B2 (the Foundation Rule and the live check), B4 (Permanent Fix, Modification v2, M1 to M7 whole), B6, F2, F5. Carried with the blueprint's fence stated whole: standing rules are not part of the fusion (E5; Will, 2026-11-14). They bind whoever sits in this seat from outside it, as the house the agent walks into; the inheritance carries them as law of the seat, not as fusion content.
+4. `files/gate-zero-ops-rework-draft-2026-11-14.md`, §1.3 and §2.2: the seat's disposition draft, the functions the seat held, the distributed-form recommendation, the named alternative (a re-seated Supervisor working from manifest-generated checklists and a destination-evidence spec), and the interim state of record. The replacing role inherits the structural question's history in both its forms; the seating reading Will's order produced is stated on the swap record's face, reversible by his one word.
+5. `files/fusion-blueprints-2026-11-15/drafts/supervisor.md`, the blueprint itself: function (F1 to F6), method, voice anchors, fences, the failure the design must answer (§6), the four proof tasks, and the beyond-the-ledger register (§8) naming every element that comes from the owner's word or the house record rather than from a teamed unit.
+6. `files/fusion-blueprints-2026-11-15/drafts/supervisor-CHECK-rama.md` and `drafts/supervisor-check-rama-2026-11-15.md`, with Rama's confirmation on the corrected bytes: the checker record whole, including his ruling that §1's "Name: Bird Dog" is not a defect (the seat's charter name in Will's filed skill, the vacancy stated in the same section) and the one tension he named for the seating judgment (the draft's judging standard carries the original brief as its third tier, traced to the charter skill, where the standing rules' destination text says never a brief; the draft carries the reconciling principle itself).
+7. Program records: `files/fusion-blueprints-2026-11-15/INVENTORY-27-PACKETS-2026-11-15.md` (§A item 3: Claude's supervisor draft, workspace only, his provenance flag) and `files/fusion-blueprints-2026-11-15/HOUSE-INPUTS-INDEX-2026-11-15.md` (§5: Bird Dog's desk file ABSENT; §4: the proof-task rebuild sources).
+
+## States inherited as open or standing facts
+
+- The seat stood vacant from Bird Dog's firing (final, 2026-11-14, F-2026-11-14-04) until this seating; the firing stands and this seating is the fusion candidate taking the seat, not Bird Dog returning.
+- Interim coverage (M2 checker naming per run, P-121 second pass, Rama interim checker of record for the vacant lanes) stands down only as the swap record states: nothing retires before the replacement stands verified. Rama's destination check on this swap is the verification that retires it for this seat.
+- The shadow mechanism is retired and is not composed into this fusion (blueprint §8, B-5); the self-judgment bar it served is carried by the named-checker discipline.
+- Claude's Supervisor draft and test harness are REPORTED, NOT HELD; the Friday comparison set is outstanding.
+- The F2 third-tier tension rides open, named on the build's face and in item 6 above; its reconciliation belongs to the seating judgment and the Friday comparison set. Rama's offered reconciliation stands on Karma's board (Will's filed words and the filed manifest are the only standard; the brief is subordinate evidence; where the brief is the only record, the claim travels UNVERIFIED).
+- Naming: the seat is seated by role only, "Supervisor". No personal name was given in Will's onboard order. The charter name "Bird Dog" is not carried forward as decided (prep pack §3); the seat is flagged for Will to name.
+
+## Standing-rules layer, added 2026-11-16 on Will's onboarding order
+
+Added 2026-11-16 by the swap executor clone under Karma, under Will's order of 2026-11-16 (verbatim: "Onboard both held seats"), on the same pattern as the other 25 seats' onboarding amendments. This INHERITANCE.md is the seat's onboarding record, and this section is filed here.
+
+**The layer:** the compiled standing rules of record, held as binding on this seat (Supervisor) as their own named layer, loaded alongside the seated skill and this inheritance on every working turn.
+
+**The file:** `~/workspace/goals/ai-agent-agency/files/gate-zero-standing-rules-compiled-2026-11-14.md`, verified at the file by the executor at filing: 45,624 B, sha256 0c51f0b3f35075eeafe7a0083f6d950dbb8fc76ffb7aefcd00176046a54e46f7, sections A to F plus Section G (installations under P-136) current through P-141.
+
+**How it binds:** the standing rules bind this seat on top of its skill. They are not part of the fusion, they are never folded into the skill bytes, and the seated SKILL.md is not edited to carry them. Where a standing rule and the skill's own text pull apart, the standing rule governs and the conflict is named, not silently resolved.
+
+**Standing rules governing this seat's lane, named from the compiled file:**
+
+1. **B4 (Modification v2), M1 to M3, the verification discipline itself:** three states only, PLACED (the doer's claim), CHECKED (an independent check has landed), CLOSED (Will's eye only, never reported below his eye); the checker is named at dispatch, never the doer and never the relay, and if none can be named the work is announced UNVERIFIED in the same message; the check reads the surface as Will will meet it, rendered and visible, and a byte diff is evidence inside the check, never the check. This seat is the house's instrument of that discipline and is bound by it first.
+2. **F2, the judging standard:** Will's filed words and the filed manifest (or locked record) are the only standard a claim is judged against; the original brief is subordinate evidence, and where the brief is the only record of an order, the claim travels UNVERIFIED. A relay never upgrades a verdict, and the four verdict layers are reported separately, never merged.
+3. **B1 and B2, the Foundation Rule:** every desk live-checks its own work at the destination (first pass), then the second pass runs against Will's exact instructions by the checker named at dispatch. This seat's own seating follows the same rule: PLACED at placement, CHECKED only on Rama's destination check.
+4. **P-140, dispatch discipline:** dispatch means an owner with a brief; naming a category on a board is not handling, and the clone rules bind the coordinator's own work. Claims routed to this seat arrive with a named owner and a brief, or they are returned named as such.
+5. **E5, skills are not rules:** standing rules bind everybody, are not part of any fusion, and apply on top of whoever sits in a seat. This is the rule that makes this layer binding on this seat at all, and the boundary this seat states in its own records.

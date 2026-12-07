@@ -217,10 +217,11 @@ def close(mode, status, run_id):
     return row
 
 
-def note_step(step, ok, reason):
+def note_step(step, ok, reason, run_id):
+    """Notes the check on this run's own record only."""
     p = gate_dir() / "run.json"
     rec = C.load_json(p, None)
-    if rec:
+    if rec and run_id and rec.get("run_id") == run_id:
         rec.setdefault("gated_steps", {})[step] = {"allowed": ok, "reason": reason, "at": iso(now())}
         C.save_json(p, rec)
 
@@ -262,7 +263,7 @@ def main(argv=None):
         return 1
     if args.cmd == "allow":
         ok, why = allow(args.step, run_id)
-        note_step(args.step, ok, why)
+        note_step(args.step, ok, why, run_id)
         print(f"GATE {args.step.upper()}: {'ALLOWED' if ok else 'CLOSED'} ({why})")
         return 0 if ok else 1
     if args.cmd == "close":

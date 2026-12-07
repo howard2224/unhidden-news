@@ -84,7 +84,8 @@ class GateTest(unittest.TestCase):
 
     def test_close_appends_the_record(self):
         self.opened(ROUTED)
-        G.note_step("publish", True, "ok")
+        G.note_step("publish", True, "ok", "scout-1")
+        G.note_step("publish", False, "another run's check", "scout-2")
         row = G.close("scout", "0", "scout-1")
         self.assertEqual((row["result"], row["order_id"], row["client"]), ("PASS", "GZ-2026-12-07-0001", "kali"))
         lines = (Path(self.tmp.name) / "gate" / "runs.jsonl").read_text().splitlines()

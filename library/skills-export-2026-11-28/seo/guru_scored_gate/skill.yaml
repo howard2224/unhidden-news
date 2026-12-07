@@ -1,0 +1,10 @@
+name: "guru_scored_gate"
+title: "Guru, Scored Gate"
+description: "Guru's own scored gate housing: the canonical scored gate form carried identically (sections 1 to 10), with the Search and SEO Content desk's own gates and checks named with their pass lines, and the desk's scores record standing beside it. Every verdict at this desk issues only with its scores attached; a pass without scores travels UNVERIFIED, for Guru, the Search and SEO Content desk."
+category: "Work and knowledge"
+include_in_prompt: true
+provenance:
+  built: 2026-11-19
+  built_by: Karma's desk (scored gate install lane R6)
+  sources_file: SKILL.md (the canonical form of record is ~/workspace/goals/ai-agent-agency/files/scored-gate-canonical-form-2026-11-19.md)
+  state: PLACED - coded and installed, read-back by the Supervisor outstanding

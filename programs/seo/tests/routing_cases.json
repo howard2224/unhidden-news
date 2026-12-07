@@ -1,0 +1,22 @@
+[
+  {
+    "order": "Build a search intent map for our website.",
+    "program": "guru_search_content",
+    "skill": "guru_search_content"
+  },
+  {
+    "order": "Make this SEO report easy to understand.",
+    "program": "guru_feynman_test",
+    "skill": "guru_feynman_test"
+  },
+  {
+    "order": "Score this SEO audit against its pass lines.",
+    "program": "guru_scored_gate",
+    "skill": "guru_scored_gate"
+  },
+  {
+    "order": "Structure this SEO request as a prompt.",
+    "program": "guru_prompt_master_gate",
+    "skill": "guru_prompt_master_gate"
+  }
+]

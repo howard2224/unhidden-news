@@ -1,0 +1,22 @@
+[
+  {
+    "order": "build a platform distribution matrix",
+    "program": "narada_platforms",
+    "skill": "narada_platforms"
+  },
+  {
+    "order": "repurpose a long video into shorts",
+    "program": "Narada: repurpose",
+    "skill": "narada_repurposing_pipeline"
+  },
+  {
+    "order": "diagnose a short form account before recovery",
+    "program": "narada_shortform_account_health",
+    "skill": "narada_shortform_account_health"
+  },
+  {
+    "order": "check platform confirmation and live link",
+    "program": "narada_publishing_policy",
+    "skill": "narada_publishing_policy"
+  }
+]

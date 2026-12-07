@@ -1,0 +1,1 @@
+Consistency harvest patches (2026-11-20): coded from the keeper-read sift (SIFT-AS-KEEPER-READ.md), home Narada; entries coded, held out, and amended counts as reported to Karma; struck entries excluded whole; the rejected section never coded.

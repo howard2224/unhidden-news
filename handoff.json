@@ -1,12 +1,12 @@
 {
   "schema": "unhidden-news-handoff/1",
   "read_first": "AGENTS.md",
-  "updated_at": "2026-12-07T22:12:38Z",
-  "updated_at_central": "2026-12-07 4:12 PM CT",
+  "updated_at": "2026-12-07T23:03:52Z",
+  "updated_at_central": "2026-12-07 5:03 PM CT",
   "last_run": {
-    "mode": "social",
-    "at": "2026-12-07T22:12:38Z",
-    "at_central": "2026-12-07 4:12 PM CT",
+    "mode": "pick",
+    "at": "2026-12-07T23:03:35Z",
+    "at_central": "2026-12-07 5:03 PM CT",
     "result": "PASS",
     "failures": []
   },
@@ -29,7 +29,7 @@
   "engagement_watch_today": "NOT RUN",
   "next": [
     {
-      "what": "The pick is overdue: no new picks batch since the last one was entered 30.3 hours ago. Do the pick now, as PICKS.md says: read the shortlist, choose up to 12, write each headline, summary and Take, push picks.json to news-picks.",
+      "what": "The pick is overdue: no new picks batch since the last one was entered 31.1 hours ago. Do the pick now, as PICKS.md says: read the shortlist, choose up to 12, write each headline, summary and Take, push picks.json to news-picks.",
       "command": "git fetch origin news-picks pipeline-state && git show origin/pipeline-state:shortlist.md"
     }
   ],
@@ -195,5 +195,16 @@
       "adapter_in_repo": true
     }
   ],
+  "gate": {
+    "runner_client": "kali",
+    "last_order_id": "GZ-2026-12-07-0003",
+    "last_order_status": "ROUTED",
+    "last_order_client": "kali",
+    "last_order_route_line": 126,
+    "last_order_opened_at": "2026-12-07T23:03:36Z",
+    "gated_steps": {},
+    "primer": "gate/primer.md on pipeline-state",
+    "primer_fetched_at": "2026-12-07T23:03:36Z"
+  },
   "handoff": "Before you stop, run: python3 pipeline/handoff.py write --push . The next AI reads handoff.json on pipeline-state, or runs python3 pipeline/handoff.py status."
 }

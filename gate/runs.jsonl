@@ -1,0 +1,1 @@
+{"run_id": "pick-20261207T230335Z-389264", "mode": "pick", "closed_at": "2026-12-07T23:03:52Z", "result": "PASS", "order_id": "GZ-2026-12-07-0003", "gate_status": "ROUTED", "client": "kali", "route_line": 126, "row_sha256": "59e8e48896853380f5e34f49b6f50bc3ecf2c99de3d8336f94d1d7a33178b908", "gated_steps": {}}

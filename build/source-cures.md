@@ -197,6 +197,31 @@ text stands at 160 served characters, in band, verified on
 the served measure at this desk on filing. The job's
 verdict rides on the served page read back whole.
 
+## Standing entries (hand-run batch, stories 204 and 207, 2026-12-07)
+
+The Writing gate's hand-run batch filing of 2026-12-07
+(news-descriptions-hand-run-batch-gate-thoth-2026-12-07.md),
+filed under the hand operation of order GZ-2026-12-07-0040,
+stands as two entries, each carrying a meta_description and
+a published_date together. Story 204, the Commons committee
+letter to Anthropic over the unredacted METR evaluation,
+takes published_date 2026-12-02, the News Anchor desk's
+read of the story's own source page (the innoparkit page's
+own stamp); the record carries no date for the story, so
+the overlay supplies the date leg whole. Story 207, the
+R21 malaria vaccine study in The Gambia and Burkina Faso,
+takes published_date 2026-11-19, the News Anchor desk's
+read of the Medical Xpress page's own stamp; the record
+carries only the bare month 2026-11, so the overlay
+supplies the day. Each gate text was written from the
+record's summary as the News desk supplied it and passed
+at the gate on the served measure: 151 served for story
+204, 159 served for story 207, each in band, verified on
+the served measure at the Search desk's road as the gate
+filed them. The pair publishes through the hand run beside
+story 260, and the run's verdict rides on the served pages
+read back whole.
+
 ## Standing to land through this road
 
 Further batches of the gate's rewrites (the queue behind this

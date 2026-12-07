@@ -1,0 +1,199 @@
+{
+  "schema": "unhidden-news-handoff/1",
+  "read_first": "AGENTS.md",
+  "updated_at": "2026-12-07T22:12:38Z",
+  "updated_at_central": "2026-12-07 4:12 PM CT",
+  "last_run": {
+    "mode": "social",
+    "at": "2026-12-07T22:12:38Z",
+    "at_central": "2026-12-07 4:12 PM CT",
+    "result": "PASS",
+    "failures": []
+  },
+  "pick": {
+    "newest_batch_on_news_picks": "2026-12-06T16:00Z-b",
+    "newest_batch_picked_by": "Claude (catch-up for Will)",
+    "last_applied_batch": "2026-12-06T16:00Z-b",
+    "last_applied_at": "2026-12-06T15:57:19Z",
+    "last_applied_at_central": "2026-12-06 9:57 AM CT",
+    "batch_waiting_to_be_entered": false,
+    "overdue": true,
+    "next_pick_slot": "2026-12-08T00:50:00Z",
+    "next_publish_slot": "2026-12-08T01:20:00Z"
+  },
+  "site": {
+    "published_today": 12,
+    "daily_cap": 12
+  },
+  "investigator_runs_logged": 0,
+  "engagement_watch_today": "NOT RUN",
+  "next": [
+    {
+      "what": "The pick is overdue: no new picks batch since the last one was entered 30.3 hours ago. Do the pick now, as PICKS.md says: read the shortlist, choose up to 12, write each headline, summary and Take, push picks.json to news-picks.",
+      "command": "git fetch origin news-picks pipeline-state && git show origin/pipeline-state:shortlist.md"
+    }
+  ],
+  "blocked": [
+    {
+      "what": "No investigator scout run is logged on scout-finds (RUNS-LOG.md is empty). PLAN.md job SC2, the routine that starts them, is open.",
+      "owner": "any AI can run them by hand now, by scouts/README.md",
+      "kind": "operational"
+    },
+    {
+      "what": "The engagement watch has no record for today, so every cycle report names it NOT RUN.",
+      "owner": "any AI with a signed-in read of the profile, the Page and Threads: python3 pipeline/handoff.py record-engagement ...",
+      "kind": "operational"
+    },
+    {
+      "what": "Social lanes that do not post from the repo road: facebook, threads, instagram, x, linkedin, tiktok, substack, bluesky, mastodon, reddit, pinterest, medium, rumble, discord, tumblr, telegram. Switched on in social.json: facebook, threads. Facebook and Threads ride through the house connector lanes, outside this repo.",
+      "owner": "Will: which platforms, and their secrets (names in RUNBOOK.md, 'Secrets')",
+      "kind": "will_decision"
+    },
+    {
+      "what": "Muse's schedules overlap the repo's (PLAN.md decision D2): keep, change, or switch off.",
+      "owner": "Will",
+      "kind": "will_decision"
+    },
+    {
+      "what": "Videos (PLAN.md job V1, decision D3): platform and style.",
+      "owner": "Will",
+      "kind": "will_decision"
+    },
+    {
+      "what": "The CTA slide: skills/carousels.md says the closing call to action carries the article page address. Any other destination (follow, subscribe, app) is Will's call.",
+      "owner": "Will, only if a different destination is wanted",
+      "kind": "will_decision"
+    }
+  ],
+  "social": [
+    {
+      "platform": "facebook",
+      "enabled_in_social_json": true,
+      "repo_road": "OFF",
+      "repo_road_reason": "waiting for repo secrets: FACEBOOK_PAGE_ID, FACEBOOK_PAGE_TOKEN",
+      "schedule_state": "riding",
+      "adapter_in_repo": true
+    },
+    {
+      "platform": "threads",
+      "enabled_in_social_json": true,
+      "repo_road": "OFF",
+      "repo_road_reason": "no adapter built for threads yet",
+      "schedule_state": "riding",
+      "adapter_in_repo": false
+    },
+    {
+      "platform": "instagram",
+      "enabled_in_social_json": false,
+      "repo_road": "OFF",
+      "repo_road_reason": "no adapter built for instagram yet",
+      "schedule_state": "gated",
+      "adapter_in_repo": false
+    },
+    {
+      "platform": "x",
+      "enabled_in_social_json": false,
+      "repo_road": "OFF",
+      "repo_road_reason": "switched off in pipeline/social.json; also waiting for repo secrets: X_API_KEY, X_API_SECRET, X_ACCESS_TOKEN, X_ACCESS_SECRET",
+      "schedule_state": "standing-but-not-yet-riding",
+      "adapter_in_repo": true
+    },
+    {
+      "platform": "linkedin",
+      "enabled_in_social_json": false,
+      "repo_road": "OFF",
+      "repo_road_reason": "no adapter built for linkedin yet",
+      "schedule_state": "gated",
+      "adapter_in_repo": false
+    },
+    {
+      "platform": "tiktok",
+      "enabled_in_social_json": false,
+      "repo_road": "OFF",
+      "repo_road_reason": "no adapter built for tiktok yet",
+      "schedule_state": "gated",
+      "adapter_in_repo": false
+    },
+    {
+      "platform": "substack",
+      "enabled_in_social_json": false,
+      "repo_road": "OFF",
+      "repo_road_reason": "no adapter built for substack yet",
+      "schedule_state": "standing-but-not-yet-riding",
+      "adapter_in_repo": false
+    },
+    {
+      "platform": "bluesky",
+      "enabled_in_social_json": false,
+      "repo_road": "OFF",
+      "repo_road_reason": "switched off in pipeline/social.json; also waiting for repo secrets: BLUESKY_HANDLE, BLUESKY_APP_PASSWORD",
+      "schedule_state": "presence only",
+      "adapter_in_repo": true
+    },
+    {
+      "platform": "mastodon",
+      "enabled_in_social_json": false,
+      "repo_road": "OFF",
+      "repo_road_reason": "switched off in pipeline/social.json; also waiting for repo secrets: MASTODON_URL, MASTODON_TOKEN",
+      "schedule_state": "presence only",
+      "adapter_in_repo": true
+    },
+    {
+      "platform": "reddit",
+      "enabled_in_social_json": false,
+      "repo_road": "OFF",
+      "repo_road_reason": "no adapter built for reddit yet",
+      "schedule_state": "presence only",
+      "adapter_in_repo": false
+    },
+    {
+      "platform": "pinterest",
+      "enabled_in_social_json": false,
+      "repo_road": "OFF",
+      "repo_road_reason": "no adapter built for pinterest yet",
+      "schedule_state": "presence only",
+      "adapter_in_repo": false
+    },
+    {
+      "platform": "medium",
+      "enabled_in_social_json": false,
+      "repo_road": "OFF",
+      "repo_road_reason": "no adapter built for medium yet",
+      "schedule_state": "presence only",
+      "adapter_in_repo": false
+    },
+    {
+      "platform": "rumble",
+      "enabled_in_social_json": false,
+      "repo_road": "OFF",
+      "repo_road_reason": "no adapter built for rumble yet",
+      "schedule_state": "presence only",
+      "adapter_in_repo": false
+    },
+    {
+      "platform": "discord",
+      "enabled_in_social_json": false,
+      "repo_road": "OFF",
+      "repo_road_reason": "no adapter built for discord yet",
+      "schedule_state": "presence only",
+      "adapter_in_repo": false
+    },
+    {
+      "platform": "tumblr",
+      "enabled_in_social_json": false,
+      "repo_road": "OFF",
+      "repo_road_reason": "no adapter built for tumblr yet",
+      "schedule_state": "presence only",
+      "adapter_in_repo": false
+    },
+    {
+      "platform": "telegram",
+      "enabled_in_social_json": false,
+      "repo_road": "OFF",
+      "repo_road_reason": "switched off in pipeline/social.json; also waiting for repo secrets: TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID",
+      "schedule_state": null,
+      "adapter_in_repo": true
+    }
+  ],
+  "handoff": "Before you stop, run: python3 pipeline/handoff.py write --push . The next AI reads handoff.json on pipeline-state, or runs python3 pipeline/handoff.py status."
+}

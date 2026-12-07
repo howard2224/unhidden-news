@@ -1,10 +1,38 @@
 {
-  "shortlist_id": "2026-12-07T01:14Z",
-  "made_at": "2026-12-07T01:14:27Z",
+  "shortlist_id": "2026-12-07T02:28Z",
+  "made_at": "2026-12-07T02:28:33Z",
   "pick_count": 12,
   "how_to_pick": "Read PICKS.md on the main branch. Pick up to pick_count stories, best first, write picks.json on the news-picks branch, add a line to PICKS-LOG.md there, push.",
-  "candidate_count": 108,
+  "candidate_count": 110,
   "candidates": [
+    {
+      "key": "c9e73388947840c3",
+      "title": "The War Beneath Their Feet: Two years after Assad’s fall, landmines kill civilians and threaten Syria’s recovery",
+      "text": "Country: Syrian Arab Republic Source: HALO Trust Damascus, 4 December 2026: Two years after the fall of Bashar al-Assad's regime landmines and unexploded ordnance (UXO) continue to kill and maim civilians across Syria, threatening lives and holding back reconstruction and recovery. Following 14 years of conflict, Syria remains one of the most landmine-contaminated countries in the world. Explosive ordnance casualties have risen sharply over the past two years as more than 1.2 million refugees and 1.9 million internally displaced people returned home, often travelling through unfamiliar territory littered with bombs, rockets, missiles and grenades. “Most civilians are unaware of the life-threatening explosives which still lie hidden in rubble, crop fields, homes and school grounds, or strewn along roadsides. Someone - often a child - is killed or injured every six hours by these...",
+      "source": "ReliefWeb",
+      "source_kind": "primary",
+      "beat": "World & Underreported",
+      "published": "2026-12-07T00:48:14Z",
+      "url": "https://reliefweb.int/report/syrian-arab-republic/war-beneath-their-feet-two-years-after-assads-fall-landmines-kill-civilians-and-threaten-syrias-recovery",
+      "image_url": "https://reliefweb.int/modules/custom/reliefweb_meta/images/icons/Syrian_AR_SYR.png",
+      "carried_by": [
+        "ReliefWeb"
+      ],
+      "rule_score": 11,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 3,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
     {
       "key": "600834eb36b61fdc",
       "title": "2027: Despite court ruling on SDP ticket, Adebayo promises free education, N200 petrol",
@@ -62,22 +90,22 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "c9e73388947840c3",
-      "title": "The War Beneath Their Feet: Two years after Assad’s fall, landmines kill civilians and threaten Syria’s recovery",
-      "text": "Country: Syrian Arab Republic Source: HALO Trust Damascus, 4 December 2026: Two years after the fall of Bashar al-Assad's regime landmines and unexploded ordnance (UXO) continue to kill and maim civilians across Syria, threatening lives and holding back reconstruction and recovery. Following 14 years of conflict, Syria remains one of the most landmine-contaminated countries in the world. Explosive ordnance casualties have risen sharply over the past two years as more than 1.2 million refugees and 1.9 million internally displaced people returned home, often travelling through unfamiliar territory littered with bombs, rockets, missiles and grenades. “Most civilians are unaware of the life-threatening explosives which still lie hidden in rubble, crop fields, homes and school grounds, or strewn along roadsides. Someone - often a child - is killed or injured every six hours by these...",
-      "source": "ReliefWeb",
-      "source_kind": "primary",
+      "key": "89172978440e954e",
+      "title": "Top 3 Duterte ICC trial moments: Ex-president in court, Ressa testifies",
+      "text": "Rappler’s Jairo Bolledo gives a rundown of the top three highlights of the trial from November 30 to December 4",
+      "source": "Rappler",
+      "source_kind": "ground",
       "beat": "World & Underreported",
-      "published": "2026-12-07T00:48:14Z",
-      "url": "https://reliefweb.int/report/syrian-arab-republic/war-beneath-their-feet-two-years-after-assads-fall-landmines-kill-civilians-and-threaten-syrias-recovery",
-      "image_url": "https://reliefweb.int/modules/custom/reliefweb_meta/images/icons/Syrian_AR_SYR.png",
+      "published": "2026-12-07T01:00:45Z",
+      "url": "https://www.rappler.com/philippines/top-moments-duterte-icc-trial-maria-ressa-testimony-december-4-2026/",
+      "image_url": "https://www.rappler.com/tachyon/2026/12/rodrigo-duterte-icc-trial-december-1-2026-002-scaled.jpg",
       "carried_by": [
-        "ReliefWeb"
+        "Rappler"
       ],
-      "rule_score": 11,
+      "rule_score": 10,
       "why_ranked": {
-        "tier": 3,
-        "controversy words": 3,
+        "tier": 4,
+        "controversy words": 1,
         "few outlets": 2,
         "fresh": 2,
         "photo": 1
@@ -118,15 +146,15 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "b7d128f70c23382a",
-      "title": "Ashinze: Through adversity to the top, By Mukhtar Ya’u Madobi",
-      "text": "In the demanding world of military intelligence, where operational successes are often classified and controversies attract public scrutiny, the career of Major General-designate Nicholas Ashinze offers a compelling account of professional excellence, personal resilience and technological innovation. For an officer whose military service spans nearly three decades, his promotion from Brigadier General to Major General […] The post Ashinze: Through adversity to the top, By Mukhtar Ya’u Madobi appeared first on Premium Times Nigeria .",
+      "key": "3cc816d2a8f6cff7",
+      "title": "NDC accuses APC of holding secret meetings with INEC ahead of 2027 elections",
+      "text": "The opposition party claimed it gathered that the INEC's resident electoral commissioners and administrative secretaries across several states have been instructed to “collaborate” with governors, ministers and government officials from the APC in their respective states ahead of next year's general elections The post NDC accuses APC of holding secret meetings with INEC ahead of 2027 elections appeared first on Premium Times Nigeria .",
       "source": "Premium Times",
       "source_kind": "ground",
       "beat": "World & Underreported",
-      "published": "2026-12-06T13:49:29Z",
-      "url": "https://www.premiumtimesng.com/opinion/930472-ashinze-through-adversity-to-the-top-by-mukhtar-yau-madobi.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2024/01/Mukhtar-Yau-Madobi.jpeg",
+      "published": "2026-12-06T20:59:21Z",
+      "url": "https://www.premiumtimesng.com/news/top-news/930536-ndc-accuses-apc-of-holding-secret-meetings-with-inec-ahead-of-2027-elections.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/05/ndc-logo2.jpeg",
       "carried_by": [
         "Premium Times"
       ],
@@ -134,6 +162,34 @@
       "why_ranked": {
         "tier": 4,
         "hidden words": 1,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "eb6cb4751aadc32f",
+      "title": "When courts are outlaws and the police protect criminals, By Chidi Anselm Odinkalu",
+      "text": "“Nigeria’s condition today…. is…. too dangerous for silence.” – Chinua Achebe, 15 October 2004 Around 10 July 2003, it emerged that a team of over 200 officers of the Nigeria Police Force had abducted the governor of Anambra State, Dr. Chris Ngige, who was also reported to have resigned from office. After his abduction, the police […] The post When courts are outlaws and the police protect criminals, By Chidi Anselm Odinkalu appeared first on Premium Times Nigeria .",
+      "source": "Premium Times",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-06T20:28:30Z",
+      "url": "https://www.premiumtimesng.com/opinion/930511-when-courts-are-outlaws-and-the-police-protect-criminals-by-chidi-anselm-odinkalu.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2023/01/chidi-odinkalu-632x441-1.jpg",
+      "carried_by": [
+        "Premium Times"
+      ],
+      "rule_score": 10,
+      "why_ranked": {
+        "tier": 4,
+        "controversy words": 1,
         "few outlets": 2,
         "fresh": 2,
         "photo": 1
@@ -257,22 +313,48 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "89172978440e954e",
-      "title": "Top 3 Duterte ICC trial moments: Ex-president in court, Ressa testifies",
-      "text": "Rappler’s Jairo Bolledo gives a rundown of the top three highlights of the trial from November 30 to December 4",
+      "key": "2c3908bcbb9e7902",
+      "title": "What we know: China research ships off the coast of Ilocos Norte, Batanes",
+      "text": "The Philippine Coast Guard says at least three Chinese ‘research and test’ vessels are in waters off the coast of Batanes and Ilocos Norte, the home province of President Marcos",
       "source": "Rappler",
       "source_kind": "ground",
       "beat": "World & Underreported",
-      "published": "2026-12-07T01:00:45Z",
-      "url": "https://www.rappler.com/philippines/top-moments-duterte-icc-trial-maria-ressa-testimony-december-4-2026/",
-      "image_url": "https://www.rappler.com/tachyon/2026/12/rodrigo-duterte-icc-trial-december-1-2026-002-scaled.jpg",
+      "published": "2026-12-07T01:52:20Z",
+      "url": "https://www.rappler.com/philippines/things-to-know-china-research-ship-batanes-ilocos-norte-december-2026/",
+      "image_url": "https://www.youtube.com/embed/Jhphv4YYXLA",
       "carried_by": [
         "Rappler"
       ],
-      "rule_score": 10,
+      "rule_score": 9,
       "why_ranked": {
         "tier": 4,
-        "controversy words": 1,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "b50f4517fe4f4750",
+      "title": "Broken compass: Charles tells Guan Eng he is headed in the wrong direction",
+      "text": "Former DAP MP calls party veteran's targeting of migrant workers' wages misguided.",
+      "source": "Malaysiakini",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-07T01:10:22Z",
+      "url": "https://www.malaysiakini.com/news/890623-broken-compass-charles-tells-guan-eng-he-is-headed-in-the-wrong-direction",
+      "image_url": "https://s.malaysiakini.com/i/FQsQC0RfTsfR0VlCUDu1fDdfXg0=/900x0/filters:strip_exif()/file/attachments/orphans/LimGuanEng1_172518.png",
+      "carried_by": [
+        "Malaysiakini"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 4,
         "few outlets": 2,
         "fresh": 2,
         "photo": 1
@@ -300,62 +382,6 @@
       "rule_score": 9,
       "why_ranked": {
         "tier": 4,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "3cc816d2a8f6cff7",
-      "title": "NDC accuses APC of holding secret meetings with INEC ahead of 2027 elections",
-      "text": "The opposition party claimed it gathered that the INEC's resident electoral commissioners and administrative secretaries across several states have been instructed to “collaborate” with governors, ministers and government officials from the APC in their respective states ahead of next year's general elections The post NDC accuses APC of holding secret meetings with INEC ahead of 2027 elections appeared first on Premium Times Nigeria .",
-      "source": "Premium Times",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-06T20:59:21Z",
-      "url": "https://www.premiumtimesng.com/news/top-news/930536-ndc-accuses-apc-of-holding-secret-meetings-with-inec-ahead-of-2027-elections.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/05/ndc-logo2.jpeg",
-      "carried_by": [
-        "Premium Times"
-      ],
-      "rule_score": 10,
-      "why_ranked": {
-        "tier": 4,
-        "hidden words": 1,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "eb6cb4751aadc32f",
-      "title": "When courts are outlaws and the police protect criminals, By Chidi Anselm Odinkalu",
-      "text": "“Nigeria’s condition today…. is…. too dangerous for silence.” – Chinua Achebe, 15 October 2004 Around 10 July 2003, it emerged that a team of over 200 officers of the Nigeria Police Force had abducted the governor of Anambra State, Dr. Chris Ngige, who was also reported to have resigned from office. After his abduction, the police […] The post When courts are outlaws and the police protect criminals, By Chidi Anselm Odinkalu appeared first on Premium Times Nigeria .",
-      "source": "Premium Times",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-06T20:28:30Z",
-      "url": "https://www.premiumtimesng.com/opinion/930511-when-courts-are-outlaws-and-the-police-protect-criminals-by-chidi-anselm-odinkalu.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2023/01/chidi-odinkalu-632x441-1.jpg",
-      "carried_by": [
-        "Premium Times"
-      ],
-      "rule_score": 10,
-      "why_ranked": {
-        "tier": 4,
-        "controversy words": 1,
         "few outlets": 2,
         "fresh": 2,
         "photo": 1
@@ -638,6 +664,34 @@
       "confirmation": "Unconfirmed"
     },
     {
+      "key": "b7d128f70c23382a",
+      "title": "Ashinze: Through adversity to the top, By Mukhtar Ya’u Madobi",
+      "text": "In the demanding world of military intelligence, where operational successes are often classified and controversies attract public scrutiny, the career of Major General-designate Nicholas Ashinze offers a compelling account of professional excellence, personal resilience and technological innovation. For an officer whose military service spans nearly three decades, his promotion from Brigadier General to Major General […] The post Ashinze: Through adversity to the top, By Mukhtar Ya’u Madobi appeared first on Premium Times Nigeria .",
+      "source": "Premium Times",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-06T13:49:29Z",
+      "url": "https://www.premiumtimesng.com/opinion/930472-ashinze-through-adversity-to-the-top-by-mukhtar-yau-madobi.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2024/01/Mukhtar-Yau-Madobi.jpeg",
+      "carried_by": [
+        "Premium Times"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 4,
+        "hidden words": 1,
+        "few outlets": 2,
+        "fresh": 1,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
       "key": "80a666e184077be9",
       "title": "214 UNICAL law students want VC, registrar jailed for alleged contempt",
       "text": "The dispute arose after the university directed the 214 students to leave its Faculty of Law and return to the departments where they were originally admitted, prompting the students to challenge that decision in court in August. The post 214 UNICAL law students want VC, registrar jailed for alleged contempt appeared first on Premium Times Nigeria .",
@@ -647,62 +701,6 @@
       "published": "2026-12-06T11:40:03Z",
       "url": "https://www.premiumtimesng.com/news/top-news/930435-214-unical-law-students-want-vc-registrar-jailed-for-alleged-contempt.html",
       "image_url": "https://media.premiumtimesng.com/wp-content/files/2022/12/unical-gate.jpg",
-      "carried_by": [
-        "Premium Times"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 4,
-        "controversy words": 1,
-        "few outlets": 2,
-        "fresh": 1,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "f03f2219a02de078",
-      "title": "[OPINION] Why protect the ICC? Because humanity must win",
-      "text": "There is no evidence that the Trump administration will not act on its threats to dismantle the International Criminal Court. Amnesty International calls on State Parties to stop offering appeasement to this predatory conduct.",
-      "source": "Rappler",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-06T09:00:00Z",
-      "url": "https://www.rappler.com/voices/thought-leaders/protect-international-criminal-court-humanity-must-win/",
-      "image_url": "https://www.rappler.com/tachyon/2026/12/WHY-PROTECT-ICC-DEC-5-2026.jpg",
-      "carried_by": [
-        "Rappler"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 4,
-        "controversy words": 1,
-        "few outlets": 2,
-        "fresh": 1,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "f2b6f85296e47a48",
-      "title": "REPORTER’S DIARY: When FIJ journalist Ojukwu collapsed in court",
-      "text": "When the case came up in court on Tuesday, I wanted to take a photograph of apparently distressed Mr Ojukwu for my report to show how unwell he looked. But seeing his condition, I wondered whether a photograph was really more important at that poin The post REPORTER’S DIARY: When FIJ journalist Ojukwu collapsed in court appeared first on Premium Times Nigeria .",
-      "source": "Premium Times",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-06T08:19:30Z",
-      "url": "https://www.premiumtimesng.com/news/top-news/930403-reporters-diary-when-fij-journalist-ojukwu-collapsed-in-court.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/12/MixCollage-01-Dec-2026-11-52-AM-4125.jpg",
       "carried_by": [
         "Premium Times"
       ],
@@ -762,11 +760,10 @@
       "carried_by": [
         "ICIJ"
       ],
-      "rule_score": 7,
+      "rule_score": 6,
       "why_ranked": {
         "tier": 3,
         "few outlets": 2,
-        "fresh": 1,
         "photo": 1
       },
       "found_by": "feed",

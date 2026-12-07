@@ -142,6 +142,13 @@ class TestPick(Sandbox):
         code, report = pick.apply_picks(now=NOW, require=False)  # the hourly run only notes it
         self.assertEqual(code, 0)
 
+    def test_publish_run_with_the_cap_met_does_not_fail_for_missing_picks(self):
+        ledger = {"stories": {str(i): {"story_published": "2026-12-05"} for i in range(12)}}
+        C.save_json(C.LEDGER, ledger)
+        code, report = pick.apply_picks(now=NOW, require=True)
+        self.assertEqual(code, 0)
+        self.assertIn("cap", report["note"])
+
     def test_bad_picks_are_refused(self):
         f = self._find()
         self._batch("not-a-key")

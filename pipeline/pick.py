@@ -455,7 +455,11 @@ def apply_picks(now=None, require=False):
         note = ("no picks.json on the news-picks branch yet" if batch is None
                 else f"no new picks batch (batch {batch_id} was already entered)")
         report["note"] = note
-        if require and (last_at is None or now - last_at > timedelta(hours=STALE_HOURS)):
+        n_left, _, cap = allowance(now, rules, ledger)
+        if require and n_left == 0:
+            note += f"; the day's cap of {cap} is already met, so no batch was due"
+            report["note"] = note
+        elif require and (last_at is None or now - last_at > timedelta(hours=STALE_HOURS)):
             since = state.get("last_applied_at") or "never"
             report["error"] = f"{note}; last batch entered {since}. The picking AI missed its run: see PICKS.md"
             C.save_json(C.LAST_RUN, report)

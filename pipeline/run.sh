@@ -76,8 +76,21 @@ push_state() { # push_state MESSAGE: commit the state folder and push the pipeli
 }
 
 log "News pipeline: $MODE run at $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+
+# Gate Zero (Will's order, 2026-12-07): every run is a REAL WORK order on the gate. The primer (roster,
+# desks' skills, handoffs, house rules) is saved first as gate/primer.md on pipeline-state, then the
+# run's order is filed. Publishing and social posting run only when that order stands ROUTED in the
+# gate ledger (pipeline/gate.py allow); anything else closes them for this run (fail closed).
+export GATE_RUN_ID="$MODE-$(date -u +%Y%m%dT%H%M%SZ)-$$"
+step "gate: primer (roster and house rules)" python3 pipeline/gate.py primer || status=1
+step "gate: file this run as an order" python3 pipeline/gate.py open --mode "$MODE" || status=1
+gate_allows() { step "gate: allow $1" python3 pipeline/gate.py allow --step "$1"; }
 if [ "$MODE" = "social" ]; then
-  step "social posting" python3 pipeline/social.py || status=1
+  if gate_allows social; then
+    step "social posting" python3 pipeline/social.py || status=1
+  else
+    status=1
+  fi
 else
   step "scouts" python3 pipeline/scout.py || status=1
 fi
@@ -94,7 +107,10 @@ if [ "$MODE" = "pick" ]; then
 elif [ "$MODE" != "social" ]; then
   REQUIRE=""
   [ "$MODE" = "publish" ] && REQUIRE="--require"
-  if step "picks (enter a new batch from the news-picks branch)" python3 pipeline/pick.py apply $REQUIRE; then
+  if ! gate_allows publish; then
+    log "the gate has not allowed publishing this run: no picks entered, nothing built or pushed"
+    status=1
+  elif step "picks (enter a new batch from the news-picks branch)" python3 pipeline/pick.py apply $REQUIRE; then
     IDS="$(python3 pipeline/pending.py)"
     if [ -n "$IDS" ]; then
       push_state "Picks $IDS entered" || log "note: could not save the run state yet"
@@ -125,7 +141,11 @@ elif [ "$MODE" != "social" ]; then
             && log "asked GitHub Pages to build" || log "note: the Pages build request was not accepted; the push itself starts one"
         fi
         step "live-page check" python3 pipeline/check_live.py || status=1
-        step "social posting" python3 pipeline/social.py || status=1
+        if gate_allows social; then
+          step "social posting" python3 pipeline/social.py || status=1
+        else
+          status=1
+        fi
       elif [ "$status" = 0 ]; then
         log "FAIL: the publish never reached main"; status=1
       fi
@@ -140,6 +160,8 @@ if [ "$MODE" = "social" ]; then
   step "cycle report" python3 pipeline/cycle.py report || status=1
 fi
 
+step "gate: record the run under its order (gate/runs.jsonl)" python3 pipeline/gate.py close --mode "$MODE" --status "$status" \
+  || log "note: the gate record was not written this run"
 [ "$status" = 0 ] && log "RESULT: PASS" || log "RESULT: FAIL"
 cp "$REPORT_TMP" "$STATE_DIR/report.txt"
 cp "$REPORT_TMP" "$STATE_DIR/report-$MODE.txt"

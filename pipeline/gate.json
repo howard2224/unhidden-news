@@ -1,0 +1,8 @@
+{
+  "note": "Gate Zero settings for the Unhidden News pipeline (pipeline/gate.py). Will, 2026-12-07: Kali is the operator and sole runner of Unhidden News, taking it over from Devi. A gated run counts only when the hosted gate binds the order to the runner client below; an order filed by any other client closes publishing and social posting for that run. No secret lives here: the credential is read by name only (GZ_GATE_CREDENTIAL or GZ_GATE_CREDENTIAL_FILE).",
+  "gate_url": "https://gate-production-4fa89cef.up.railway.app/mcp",
+  "runner_client": "kali",
+  "runner_sender": "Kali",
+  "gated_steps": ["publish", "social"],
+  "run_max_age_hours": 3
+}

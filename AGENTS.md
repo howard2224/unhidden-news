@@ -97,6 +97,35 @@ Bolt, in the forms in [VOICE.md](VOICE.md). The timed pick step in the code
 (`pipeline/cycle.py pick`) names an open pick; it does not write one, and the workflow has no
 timer for the `pick` mode, so the pick is yours.
 
+## 4a. Gate Zero: every run goes through the gate (the run path)
+
+Will, 2026-12-07: Unhidden News is a Gate Zero-managed workstream, and Kali (gate client `kali`) is
+its operator and sole runner, taking it over from Devi. Every `pipeline/run.sh` run does this
+itself, so the runner never routes by hand ([pipeline/gate.py](pipeline/gate.py), settings in
+[pipeline/gate.json](pipeline/gate.json)):
+
+1. **Primer.** It fetches the Gate Zero primer (`gate_zero_primer`: the roster, the desks' skill
+   ids, the handoffs, the house rules) from the hosted gate and saves it as `gate/primer.md` on
+   `pipeline-state`. Read it there before you work: `git show origin/pipeline-state:gate/primer.md`.
+2. **Order.** It files the run as a `REAL WORK` order (`gate_zero_order`, run `hand`: the route row
+   goes into the gate's signed ledger first, nothing is queued, no model is called) and saves the
+   answer as `gate/run.json`: order id, status, ledger line, row hash, client, programs, and the
+   kinds of step the gate says need the OK first (`client_ok`).
+3. **The check before publishing and posting.** The picks entry, the build and push of the site, and
+   every social post run only when `python3 pipeline/gate.py allow --step publish|social` passes:
+   this run's order stands ROUTED, carries its ledger line and row hash, was filed by client `kali`
+   (the sole runner) and is under 3 hours old. Anything else (no credential, the gate unreachable,
+   REFUSED, HELD, STOPPED, another client, another run) closes those steps for the run and the run
+   ends FAIL. There is no off switch.
+4. **The record.** At the end it appends the result to `gate/runs.jsonl` on `pipeline-state` under
+   the order id and ledger line, then writes `handoff.json`, whose `gate` block names the last order.
+
+`handoff.json` is the live state; section 2 above is a dated snapshot and is not rewritten by runs.
+Gate HELD: answer only the gate's `held_question`, then run again. Gate REFUSED: do not do the work
+another way; tell Will. The credential is read by name only (`GZ_GATE_CREDENTIAL`, or the file in
+`GZ_GATE_CREDENTIAL_FILE`); the GitHub timer has neither yet, so timer runs close publishing and
+posting until Will decides how the timer runs as Kali (see [ci-pending/](ci-pending/)).
+
 ## 5. The posting schedule (social)
 
 The schedule of record is [pipeline/social-schedule.json](pipeline/social-schedule.json): every
@@ -222,6 +251,10 @@ social lanes.
 | `BLUESKY_HANDLE`, `BLUESKY_APP_PASSWORD` | Bluesky |
 | `MASTODON_URL`, `MASTODON_TOKEN` | Mastodon |
 | `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID` | Telegram |
+
+The Gate Zero credential for the sole runner (client `kali`) is `GZ_GATE_CREDENTIAL` (or a file
+named by `GZ_GATE_CREDENTIAL_FILE`). It lives only in Kali's secret files and Railway variables, not
+in the repo's secrets, until Will rules otherwise (section 4a).
 
 No AI key is used anywhere (Will, 2026-12-06). An `ANTHROPIC_API_KEY` repo secret exists and is
 not read by any code here.

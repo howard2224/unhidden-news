@@ -182,6 +182,11 @@ def preflight(env=None, fetch=True):
         else:
             lines.append(f"SOCIAL {name}: SKIP ({why}); not a failure")
     lines.append("PREFLIGHT: PASS" if ok else "PREFLIGHT: FAIL")
+    import gate as G  # the Gate Zero run path (AGENTS.md, section 4a)
+    lines.append("OK: Gate Zero runner is client " + G.RUNNER_CLIENT + " (pipeline/gate.json)"
+                 if G.credential(env) else
+                 "WARN: no Gate Zero credential (GZ_GATE_CREDENTIAL or GZ_GATE_CREDENTIAL_FILE); "
+                 "runs here will close publishing and social posting (fail closed)")
     return ok, lines
 
 
@@ -291,6 +296,16 @@ def build_handoff(now=None, env=None, mode=None, status=None, fetch=True):
                         "owner": "any AI with a signed-in read of the profile, the Page and Threads: "
                                  "python3 pipeline/handoff.py record-engagement ...", "kind": "operational"})
 
+    gate_run = loads(show("pipeline-state", "gate/run.json"), {})
+    gate_primer = loads(show("pipeline-state", "gate/primer.json"), {})
+    if gate_run.get("status") != "ROUTED":
+        blocked.append({"what": "The last run's Gate Zero order did not stand ROUTED ("
+                                + str(gate_run.get("status") or "no gate order on file")
+                                + (": " + str(gate_run.get("reason")) if gate_run.get("reason") else "")
+                                + "), so publishing and social posting were closed for that run.",
+                        "owner": "Kali, the sole runner (gate client kali): run pipeline/run.sh with her gate "
+                                 "credential; see AGENTS.md, 'Gate Zero'", "kind": "operational"})
+
     lanes = social_lanes(env)
     off_lanes = [l["platform"] for l in lanes if l["repo_road"] != "ON"]
     if off_lanes:
@@ -337,6 +352,17 @@ def build_handoff(now=None, env=None, mode=None, status=None, fetch=True):
         "next": nxt,
         "blocked": blocked,
         "social": lanes,
+        "gate": {
+            "runner_client": "kali",
+            "last_order_id": gate_run.get("order_id"),
+            "last_order_status": gate_run.get("status"),
+            "last_order_client": gate_run.get("client"),
+            "last_order_route_line": gate_run.get("route_line"),
+            "last_order_opened_at": gate_run.get("opened_at"),
+            "gated_steps": gate_run.get("gated_steps", {}),
+            "primer": "gate/primer.md on pipeline-state",
+            "primer_fetched_at": gate_primer.get("fetched_at"),
+        },
         "handoff": "Before you stop, run: python3 pipeline/handoff.py write --push . "
                    "The next AI reads handoff.json on pipeline-state, or runs python3 pipeline/handoff.py status.",
     }
@@ -351,6 +377,9 @@ def summary(doc):
                f"at {p['last_applied_at_central']}; " + ("OVERDUE" if p["overdue"] else
                "a batch waits to be entered" if p["batch_waiting_to_be_entered"] else "on schedule"))
     out.append(f"SITE: {doc['site']['published_today']} of {doc['site']['daily_cap']} published today")
+    g = doc.get("gate") or {}
+    out.append(f"GATE: last order {g.get('last_order_id') or 'none'} {g.get('last_order_status') or ''}; "
+               f"runner {g.get('runner_client')}; primer fetched {g.get('primer_fetched_at') or 'never'}")
     for n in doc["next"]:
         out.append(f"NEXT: {n['what']}")
         out.append(f"  command: {n['command']}")

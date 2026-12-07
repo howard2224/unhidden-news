@@ -8,6 +8,12 @@
 #                             check, then social
 # No AI runs here and no AI key is needed: any AI picks from the shortlist (see PICKS.md).
 #   pipeline/run.sh social    hourly: queue posts for newly published stories, post due ones
+#   pipeline/run.sh pick      four times a day, ahead of each publish: refresh the shortlist,
+#                             then the timed pick step (pipeline/cycle.py): the pick stands as
+#                             a step of the repo's own clock, and a turn with the writing
+#                             still open fails loudly, named, never skipped in silence.
+#                             The cycle report (pipeline/cycle.py report) is appended to
+#                             scout, publish and social reports in the shape of record.
 # The run state (finds, ids, reports) lives on the pipeline-state branch, so hourly
 # runs add no commits to main; only a publish touches main (the picks, then the site).
 # Every run writes report.txt on that branch, pass or fail, so the result can be read
@@ -79,6 +85,13 @@ fi
 if [ "$MODE" != "social" ]; then
   step "shortlist (rules only, top 30)" python3 pipeline/pick.py shortlist || status=1
   push_state "Shortlist $(date -u +%Y-%m-%dT%H:%MZ)" || log "note: could not save the shortlist yet"
+  step "fast-road scan" python3 pipeline/cycle.py fastcheck || status=1
+fi
+
+if [ "$MODE" = "pick" ]; then
+  step "the pick step (timed, on the repo's own clock)" python3 pipeline/cycle.py pick || status=1
+  step "cycle report" python3 pipeline/cycle.py report || status=1
+elif [ "$MODE" != "social" ]; then
   REQUIRE=""
   [ "$MODE" = "publish" ] && REQUIRE="--require"
   if step "picks (enter a new batch from the news-picks branch)" python3 pipeline/pick.py apply $REQUIRE; then
@@ -120,6 +133,11 @@ if [ "$MODE" != "social" ]; then
   else
     status=1
   fi
+  step "cycle report" python3 pipeline/cycle.py report || status=1
+fi
+
+if [ "$MODE" = "social" ]; then
+  step "cycle report" python3 pipeline/cycle.py report || status=1
 fi
 
 [ "$status" = 0 ] && log "RESULT: PASS" || log "RESULT: FAIL"

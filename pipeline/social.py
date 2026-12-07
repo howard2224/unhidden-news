@@ -52,7 +52,11 @@ def story_url(art, registry):
 
 
 def story_image(art):
-    return art.get("image_url") or f"{BASE}/assets/cards/card-{art['id']}.png"
+    """The story's own photograph, and nothing else. The site's branded card
+    never stands in for it (BOLT.md's image law; Will's rulings of 2026-12-05
+    and 2026-12-06). A record with no photograph of its own carries no image
+    here, and queue_new gates the post and names the miss in the report."""
+    return art.get("image_url") or None
 
 
 def fit(text, limit):
@@ -64,8 +68,19 @@ def fit(text, limit):
 
 
 def build_text(art, url, rules):
-    """One post's words from the story record, by the platform's rules. Never invents anything:
-    every word comes from the record's headline, summary and mark, plus the plan's fixed labels."""
+    """One post's words, in the post shape of record (Will, 2026-12-06): Bolt's
+    Take leads the post and stands whole, never trimmed. The story's
+    description (its summary, in plain words) rides in the room the platform's
+    limit leaves and takes any forced cut, tightened around the Take. The
+    article link stands alongside, never a bare link, and the platform's
+    hashtags close the post. Nothing is invented: every word comes from the
+    record's commentary and summary, plus the plan's fixed labels.
+
+    Returns None when the post cannot be built to the shape: the record
+    carries no Take (the commentary gate refuses it), or the Take cannot
+    stand whole inside the platform's limit even with the description cut
+    away entirely. The caller gates those posts and names them in the run's
+    report; the Take is never trimmed to force a fit."""
     limit = int(rules.get("max_chars", 280))
     link_cost = int(rules.get("link_counts_as", len(url))) if rules.get("link_in_text", True) else 0
     tags = " ".join(rules.get("hashtags", []))
@@ -74,19 +89,25 @@ def build_text(art, url, rules):
         label = rules.get("unconfirmed_label", "Unconfirmed: ")
     elif art.get("mark") == "Proven":
         label = rules.get("proven_label", "")
-    head = label + C.plain(art.get("headline", ""))
-    parts_cost = len(head) + link_cost + (len(tags) + 1 if tags else 0) + 4
+    take = C.plain(art.get("commentary", "")).replace("—", ", ")
+    if not take:
+        return None
+    head = label + take
+    fixed = len(head) + link_cost + len(tags)
+    fixed += 2 * ((1 if rules.get("link_in_text", True) else 0) + (1 if tags else 0))
+    if fixed > limit:
+        return None
+    lines = [head]
     summary = ""
     if rules.get("include_summary", True):
-        summary = fit(C.plain(art.get("summary", "")), max(0, limit - parts_cost))
-    lines = [fit(head, limit - link_cost - 2)]
+        summary = fit(C.plain(art.get("summary", "")).replace("—", ", "), max(0, limit - fixed - 2))
     if summary:
         lines.append(summary)
     if rules.get("link_in_text", True):
         lines.append(url)
     if tags:
         lines.append(tags)
-    return ("\n\n".join(lines)).replace("—", ", ")
+    return "\n\n".join(lines)
 
 
 def eligible(art, rules):
@@ -132,13 +153,28 @@ def queue_new(now, plan=None):
         gap = timedelta(minutes=int(rules.get("spacing_minutes", 30)))
         for n, art in enumerate(stories):
             url = story_url(art, registry)
+            text = build_text(art, url, rules)
+            image = story_image(art) if rules.get("image", True) else None
+            gate = None
+            if text is None:
+                gate = ("the commentary gate: the record carries no Bolt's Take"
+                        if not C.plain(art.get("commentary", ""))
+                        else "Bolt's Take cannot stand whole inside the platform's limit")
+            elif rules.get("image", True) and not image:
+                gate = "the image gate: the story's own photograph does not stand on the record"
             item = {"id": f"{name}-{art['id']}", "platform": name, "story_id": art["id"],
-                    "text": build_text(art, url, rules), "url": url,
-                    "image": story_image(art) if rules.get("image", True) else None,
-                    "due": C.iso(start + gap * n), "status": "queued", "queued_at": C.iso(now)}
+                    "text": text or "", "url": url, "image": image,
+                    "due": C.iso(start + gap * n),
+                    "status": "gated" if gate else "queued",
+                    "queued_at": C.iso(now)}
+            if gate:
+                item["note"] = gate
             if not any(q["id"] == item["id"] for q in queue):
                 queue.append(item)
-                added.append(item)
+                if gate:
+                    print(f"SOCIAL GATED {name} story {art['id']}: {gate}")
+                else:
+                    added.append(item)
     save_queue(queue)
     seen_ids.update(new_ids)
     C.save_json(seen_path(), {"ids": sorted(seen_ids), "started": seen.get("started")})

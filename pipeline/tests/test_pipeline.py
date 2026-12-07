@@ -309,7 +309,10 @@ class TestSocial(Sandbox):
         C.save_json(C.ROOT / "slug-registry.json", {"100001": "100001-lender-fined"})
         C.save_json(C.PICKS, {"articles": [{"id": 100001, "headline": "Lender fined — hidden fees",
                                             "summary": "A regulator fined a lender for hiding fees from borrowers.",
-                                            "mark": "Unconfirmed", "importance": 7, "image_url": None}]})
+                                            "commentary": "The receipts say the fees were buried in the fine print. "
+                                                          "Who benefited? The lender, until the fine landed.",
+                                            "mark": "Unconfirmed", "importance": 7,
+                                            "image_url": "https://example.org/lender.jpg"}]})
         self.plan = {"platforms": {"bluesky": {"enabled": True, "max_chars": 300, "link_counts_as": 60,
                                                "spacing_minutes": 30, "max_per_run": 4}}}
 
@@ -320,11 +323,43 @@ class TestSocial(Sandbox):
         added = social.queue_new(NOW, self.plan)
         self.assertEqual(len(added), 1)
         post = added[0]
-        self.assertTrue(post["text"].startswith("Unconfirmed: Lender fined"))
+        # The post shape of record (Will, 2026-12-06): Bolt's Take leads and
+        # stands whole; the description rides after it; the link stands alongside.
+        self.assertTrue(post["text"].startswith("Unconfirmed: The receipts say the fees were buried"))
+        self.assertIn("Who benefited? The lender, until the fine landed.", post["text"])
+        self.assertIn("A regulator fined a lender for hiding fees from borrowers.", post["text"])
         self.assertNotIn("—", post["text"])
         self.assertIn("https://news.followyourwill.com/articles/100001-lender-fined/", post["text"])
         self.assertLessEqual(len(post["text"]) - len(post["url"]) + 60, 300)
-        self.assertEqual(post["image"], "https://news.followyourwill.com/assets/cards/card-100001.png")
+        # The story's own photograph, never the branded card.
+        self.assertEqual(post["image"], "https://example.org/lender.jpg")
+
+    def test_post_without_a_take_is_gated_and_named(self):
+        C.save_json(C.PICKS, {"articles": [{"id": 100001, "headline": "Lender fined",
+                                            "summary": "A regulator fined a lender.",
+                                            "mark": "Unconfirmed", "importance": 7,
+                                            "image_url": "https://example.org/lender.jpg"}]})
+        C.save_json(C.LEDGER, {"stories": {"5": {}}})
+        self.assertEqual(social.queue_new(NOW, self.plan), [])
+        C.save_json(C.LEDGER, {"stories": {"5": {}, "100001": {}}})
+        self.assertEqual(social.queue_new(NOW, self.plan), [])
+        gated = [q for q in social.load_queue() if q.get("status") == "gated"]
+        self.assertEqual(len(gated), 1)
+        self.assertIn("commentary gate", gated[0]["note"])
+
+    def test_post_without_the_storys_photograph_is_gated_and_named(self):
+        C.save_json(C.PICKS, {"articles": [{"id": 100001, "headline": "Lender fined",
+                                            "summary": "A regulator fined a lender.",
+                                            "commentary": "The receipts say the fees were buried.",
+                                            "mark": "Unconfirmed", "importance": 7,
+                                            "image_url": None}]})
+        C.save_json(C.LEDGER, {"stories": {"5": {}}})
+        self.assertEqual(social.queue_new(NOW, self.plan), [])
+        C.save_json(C.LEDGER, {"stories": {"5": {}, "100001": {}}})
+        self.assertEqual(social.queue_new(NOW, self.plan), [])
+        gated = [q for q in social.load_queue() if q.get("status") == "gated"]
+        self.assertEqual(len(gated), 1)
+        self.assertIn("image gate", gated[0]["note"])
 
     def test_no_secrets_is_off_not_a_failure(self):
         C.save_json(C.LEDGER, {"stories": {}})

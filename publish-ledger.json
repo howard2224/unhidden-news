@@ -451,6 +451,60 @@
       "story_published": "2026-12-06",
       "story_stretch": "daytime"
     },
+    "237": {
+      "article_basis": null,
+      "article_published": null,
+      "pick_day": null,
+      "pick_day_basis": "first appearance in a pull under the ledger road",
+      "story_basis": null,
+      "story_published": null,
+      "story_stretch": null
+    },
+    "247": {
+      "article_basis": null,
+      "article_published": null,
+      "pick_day": null,
+      "pick_day_basis": "first appearance in a pull under the ledger road",
+      "story_basis": "admitted by cycle",
+      "story_published": "2026-12-07",
+      "story_stretch": "daytime"
+    },
+    "260": {
+      "article_basis": null,
+      "article_published": null,
+      "pick_day": "2026-12-07",
+      "pick_day_basis": "record picked_date",
+      "story_basis": null,
+      "story_published": null,
+      "story_stretch": null
+    },
+    "261": {
+      "article_basis": "admitted by cycle, riding with its story",
+      "article_published": "2026-12-07",
+      "pick_day": "2026-12-07",
+      "pick_day_basis": "record picked_date",
+      "story_basis": "admitted by cycle",
+      "story_published": "2026-12-07",
+      "story_stretch": "daytime"
+    },
+    "262": {
+      "article_basis": null,
+      "article_published": null,
+      "pick_day": "2026-12-07",
+      "pick_day_basis": "record picked_date",
+      "story_basis": "admitted by cycle",
+      "story_published": "2026-12-07",
+      "story_stretch": "daytime"
+    },
+    "263": {
+      "article_basis": "admitted by cycle, riding with its story",
+      "article_published": "2026-12-07",
+      "pick_day": "2026-12-07",
+      "pick_day_basis": "record picked_date",
+      "story_basis": "admitted by cycle",
+      "story_published": "2026-12-07",
+      "story_stretch": "daytime"
+    },
     "44": {
       "article_basis": "admitted by cycle, riding with its story",
       "article_published": "2026-12-03",

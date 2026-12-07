@@ -116,6 +116,65 @@ meta_description fields in build/input/repo-picks.json now
 carry the Writing gate's batch 1 texts of 2026-12-06, word
 for word.
 
+## Standing entries (batch 3 description, 2026-12-07)
+
+The Writing gate's batch 3 filing of 2026-12-07 stands as a
+meta_description entry for one story: 237, the San Antonio
+painter shooting, whose record carries no description of
+record and whose summary holds no sentence end at or under
+the ceiling, so no lawful cut stood. The gate's text was
+written from the record's summary as the News desk supplied
+it, and keeps the record's two accounts standing in conflict,
+the witness's and ICE's, upgrading neither. The text stands
+at 159 served characters, in band, verified on the served
+measure at this desk on filing. The batch as first asked
+carried story 247 beside 237; 247 stands down whole as a
+duplicate of story 173, as the News desk's narrowing states,
+and no entry stands for it.
+
+## Standing entries (batch 4 descriptions, 2026-12-07)
+
+The Writing gate's batch 4 filing of 2026-12-07 stands as
+meta_description entries for two stories: 261, the Concord
+grand jury pair who refused to answer on James Chambers,
+and 262, CENTCOM's account of a US aircraft mistakenly
+targeting a US F-16 near the Strait of Hormuz. Each record
+carries no description of record and each summary is one
+sentence running past the ceiling with its only sentence
+end at its end, so no lawful cut stood for either. Story
+261's text was written from the record's summary as the
+News desk supplied it and upgrades nothing past the
+piece's own reporting; story 262's text was written from
+the record's summary as Front-End's bench sweep supplied
+it, and keeps the account standing as CENTCOM's account,
+named as theirs. The texts stand at 156 and 158 served
+characters, both in band, verified on the served measure
+at this desk on filing. Story 247 stood in the batch as
+first swept; 247 stands as a duplicate of story 173 on
+the record surface's call, and no entry stands for it.
+
+## Standing entries (batch 4 supplement, story 247, 2026-12-07)
+
+The Writing gate's batch 4 supplement filing of 2026-12-07
+stands as a meta_description entry for one story: 247, the
+SEC suit against American Ventures of Austin, on the News
+Anchor desk's narrow reversal. Story 247's duplicate ruling
+on publication stands whole: the story never publishes, and
+its article stays held. The entry stands as a machine
+unblock only. Story 247's pick flag never moved under the
+News desk's unpick (site_pick true, picked_date null), so
+the cycle census failed on its missing description and
+stopped the whole cycle; this entry cures that census
+standing so the stuck flag cannot hold the site's push. The
+text was written from the record's summary as the News desk
+supplied it, keeps the summary's own hedges standing (at
+least on the sum raised, roughly on the markups), and frames
+the charge as the SEC's suit speaking, not as a settled
+fact. The text stands at 159 served characters, in band,
+verified on the served measure at this desk on filing. The
+flag cure at the record's own surface remains the root fix
+and stays owed by name.
+
 ## Standing to land through this road
 
 Further batches of the gate's rewrites (the queue behind this

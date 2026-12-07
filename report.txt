@@ -1,10 +1,20 @@
-News pipeline: scout run at 2026-12-07T02:28:24Z
-== scouts
-SCOUT: read 22 of 23 feeds, saved 3 new finds
-INVESTIGATORS: 0 scout files, 0 good finds, 0 bad lines, 0 new
-SCOUT feed error: HumAngle: HTTPError: HTTP Error 429: Too Many Requests
-== shortlist (rules only, top 30)
-SHORTLIST: 30 of 110 new finds ranked by rules (shortlist 2026-12-07T02:28Z)
-== picks (enter a new batch from the news-picks branch)
-PICKS: no new picks batch (batch 2026-12-06T16:00Z-b was already entered)
+News pipeline: social run at 2026-12-07T02:50:39Z
+== social posting
+SOCIAL: queued 0 new posts, posted 0
+SOCIAL facebook: OFF (waiting for repo secrets: FACEBOOK_PAGE_ID, FACEBOOK_PAGE_TOKEN)
+SOCIAL threads: OFF (no adapter built for threads yet)
+SOCIAL instagram: OFF (no adapter built for instagram yet)
+SOCIAL x: OFF (switched off in pipeline/social.json; also waiting for repo secrets: X_API_KEY, X_API_SECRET, X_ACCESS_TOKEN, X_ACCESS_SECRET)
+SOCIAL linkedin: OFF (no adapter built for linkedin yet)
+SOCIAL tiktok: OFF (no adapter built for tiktok yet)
+SOCIAL substack: OFF (no adapter built for substack yet)
+SOCIAL bluesky: OFF (switched off in pipeline/social.json; also waiting for repo secrets: BLUESKY_HANDLE, BLUESKY_APP_PASSWORD)
+SOCIAL mastodon: OFF (switched off in pipeline/social.json; also waiting for repo secrets: MASTODON_URL, MASTODON_TOKEN)
+SOCIAL reddit: OFF (no adapter built for reddit yet)
+SOCIAL pinterest: OFF (no adapter built for pinterest yet)
+SOCIAL medium: OFF (no adapter built for medium yet)
+SOCIAL rumble: OFF (no adapter built for rumble yet)
+SOCIAL discord: OFF (no adapter built for discord yet)
+SOCIAL tumblr: OFF (no adapter built for tumblr yet)
+SOCIAL telegram: OFF (switched off in pipeline/social.json; also waiting for repo secrets: TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID)
 RESULT: PASS

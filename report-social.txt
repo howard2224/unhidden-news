@@ -1,9 +1,20 @@
-News pipeline: social run at 2026-12-06T20:52:33Z
+News pipeline: social run at 2026-12-07T02:50:39Z
 == social posting
-SOCIAL: queued 5 new posts, posted 0
-SOCIAL bluesky: OFF (switched off in pipeline/social.json; also waiting for repo secrets: BLUESKY_HANDLE, BLUESKY_APP_PASSWORD)
+SOCIAL: queued 0 new posts, posted 0
+SOCIAL facebook: OFF (waiting for repo secrets: FACEBOOK_PAGE_ID, FACEBOOK_PAGE_TOKEN)
+SOCIAL threads: OFF (no adapter built for threads yet)
+SOCIAL instagram: OFF (no adapter built for instagram yet)
 SOCIAL x: OFF (switched off in pipeline/social.json; also waiting for repo secrets: X_API_KEY, X_API_SECRET, X_ACCESS_TOKEN, X_ACCESS_SECRET)
-SOCIAL facebook: OFF (switched off in pipeline/social.json; also waiting for repo secrets: FACEBOOK_PAGE_ID, FACEBOOK_PAGE_TOKEN)
-SOCIAL telegram: OFF (switched off in pipeline/social.json; also waiting for repo secrets: TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID)
+SOCIAL linkedin: OFF (no adapter built for linkedin yet)
+SOCIAL tiktok: OFF (no adapter built for tiktok yet)
+SOCIAL substack: OFF (no adapter built for substack yet)
+SOCIAL bluesky: OFF (switched off in pipeline/social.json; also waiting for repo secrets: BLUESKY_HANDLE, BLUESKY_APP_PASSWORD)
 SOCIAL mastodon: OFF (switched off in pipeline/social.json; also waiting for repo secrets: MASTODON_URL, MASTODON_TOKEN)
+SOCIAL reddit: OFF (no adapter built for reddit yet)
+SOCIAL pinterest: OFF (no adapter built for pinterest yet)
+SOCIAL medium: OFF (no adapter built for medium yet)
+SOCIAL rumble: OFF (no adapter built for rumble yet)
+SOCIAL discord: OFF (no adapter built for discord yet)
+SOCIAL tumblr: OFF (no adapter built for tumblr yet)
+SOCIAL telegram: OFF (switched off in pipeline/social.json; also waiting for repo secrets: TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID)
 RESULT: PASS

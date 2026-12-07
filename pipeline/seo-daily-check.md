@@ -20,6 +20,7 @@ Every address in sitemap.xml, read as served from https://news.followyourwill.co
 10. The weave: zero orphans, zero dead ends, no page deeper than three steps from the homepage, nothing in the set unreached.
 11. The pushed stories: the previous day's social posts checked against their pages under the site-side push check (the post's address is the story's canonical article page, live, in the sitemap, its title reading as the post's headline reads).
 12. The Google side, each claim on its own line, never merged: the Search Console property verified or the block named in the words the sign in gives; sitemaps submitted or not; pages indexed and seen-not-indexed as the Console reports them; clicks, impressions, and average position with the exact dates the read covers. A figure the read did not reach stands as unread, never estimated.
+13. The favicon: the homepage's icon link read as served, the icon file answering, its format and size read off the file itself against Google's rule (a square whose side is a multiple of 48 pixels, in a format Google takes, and crawlable under robots). The search-result standing is reported as its own claim, as Google shows the result that day, never merged with the served claim: a cured icon and a shown icon are two standings, and the report names each. Where the served icon stands and the shown icon does not, the report names the recrawl ask and where that ask stands.
 
 ## The report and the cures
 

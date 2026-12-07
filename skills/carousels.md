@@ -9,7 +9,7 @@ The carousel lane turns Unhidden News stories into swipeable sets. Any AI runnin
 
 ## The form, in order
 
-1. Six slides, one point per slide: cover hook, the description's first point, its second point, its third point, the honest check (the story's own check note, shortened only), and one closing call to action carrying the article page address.
+1. Five slides, one point per slide: cover hook, the description's first point, its second point, its third point, and one closing call to action carrying the article page address.
 2. Headlines 3 to 8 words. Every slide under 50 words. Every slide stands alone as a screenshot, with Unhidden News named on the cover and the close.
 3. The caption is drawn from the story's own Take and description only: Bolt's Take whole and leading, then the description whole, then the article page address.
 4. The set goes on the platform schedule. It is never hand posted.
@@ -21,7 +21,8 @@ No coverage boilerplate anywhere: no covered-by lists and no missed-group lists,
 ## The fences
 
 - The picture is the story's own head photo, credited on every photo slide. No AI generated image ever carries a news story.
-- Claims stay at the story's own marks. A story marked reportedly stays reportedly in every slide and in the caption. Claims are named as claims, and a check note's limit stands carried honestly on the check slide.
+- Claims stay at the story's own marks. A story marked reportedly stays reportedly in every slide and in the caption. Claims are named as claims.
+- No scouts talk and no receipts talk on slides or in captions, and no slide or caption prints a check step or any promise the desk has not already kept (Will's ruling, 2026-12-07: the honest check slide is out of the form whole, and public copy makes no false promises).
 - A set never upgrades a story past its article page.
 - The publish gate stands: no set goes out until the image, the sources, and the date stand on the set's record.
 - Bolt's Take belongs to Bolt. The caption carries the Take word for word from the record; the lane writes no Take of its own.

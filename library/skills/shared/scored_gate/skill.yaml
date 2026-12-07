@@ -1,0 +1,5 @@
+name: "scored_gate"
+title: "The Scored Gate"
+description: "Shared the scored gate owned by Verification."
+owner: "Verification"
+include_in_prompt: true

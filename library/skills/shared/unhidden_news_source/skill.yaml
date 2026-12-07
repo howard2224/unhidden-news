@@ -1,0 +1,5 @@
+name: sophia_unhidden_news_source
+description: Use and identify the Unhidden News material as the source for house clipping, ideation, and inspiration.
+version: 1.0.0
+owner: Research
+include_in_prompt: false

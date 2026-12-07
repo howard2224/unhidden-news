@@ -1,0 +1,5 @@
+name: supervisor_house_patches
+description: Convert approved house patches into owned, scoped, testable rules while preserving their authority and numbers.
+version: 1.0.0
+owner: Verification
+include_in_prompt: false

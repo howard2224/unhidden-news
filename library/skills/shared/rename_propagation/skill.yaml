@@ -1,0 +1,5 @@
+name: karma_rename_propagation
+description: Propagate an approved rename across owned records while preserving explicitly protected history and identifiers.
+version: 1.0.0
+owner: Coder
+include_in_prompt: false

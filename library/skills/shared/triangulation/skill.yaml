@@ -1,0 +1,5 @@
+name: sophia_triangulation
+description: Check finished work against its original instruction and handover before any hand-off; stop on mismatch.
+version: 1.0.0
+owner: Research
+include_in_prompt: false

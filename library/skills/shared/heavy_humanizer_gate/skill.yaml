@@ -1,0 +1,7 @@
+name: heavy_humanizer_gate
+title: Heavy Humanizer Gate
+description: Shared humanizer gate owned by Writing; wording changes but facts, fixed forms, and locked strings do not.
+category: Work and knowledge
+version: 2
+owner: Writing
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: athena_teach_back
+description: Explain genuine AI-concept correspondences in plain language as part of the reply in which they arise.
+version: 1.0.0
+owner: Courses
+include_in_prompt: false

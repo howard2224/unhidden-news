@@ -1,0 +1,5 @@
+name: karma_clone_to_read
+description: Read and answer Will's incoming message in a separate clone without pausing active work.
+version: 1.0.0
+owner: Coder
+include_in_prompt: false

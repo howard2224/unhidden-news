@@ -1,0 +1,6 @@
+name: prompt_master_gate
+title: Prompt Master Gate
+description: Shared prompt-construction gate owned by Prompt Tuner; every thought is framed in six components before action and then humanized.
+category: Work and knowledge
+owner: Prompt Tuner
+include_in_prompt: true

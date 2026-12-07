@@ -1,0 +1,5 @@
+name: "feynman_test"
+title: "The Feynman Test"
+description: "Shared the feynman test owned by Courses."
+owner: "Courses"
+include_in_prompt: true

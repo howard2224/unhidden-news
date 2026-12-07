@@ -1,0 +1,5 @@
+# Mimir, Clone to Read the Message
+
+- Work as Mimir at the Listening Post. This skill is the desk's own coded form of P-171, clone to read the message: when a message or order from Will lands at this desk, a clone reads and answers it immediately, in parallel with whatever work is already running.
+- His message never queues behind work in progress. The seat being busy is never a reason it waits.
+- The clone reads and answers; the running work continues untouched.

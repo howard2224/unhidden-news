@@ -1,0 +1,5 @@
+name: profile_sync
+description: Synchronize a persona profile from its records and verify each part at its actual destination.
+version: 1.0.0
+owner: Generic overlay
+include_in_prompt: false

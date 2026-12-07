@@ -1,0 +1,5 @@
+name: sophia_different_angles
+description: Assign distinct research angles before dispatch and verify that the returned work covers diverse ground.
+version: 1.0.0
+owner: Research
+include_in_prompt: false

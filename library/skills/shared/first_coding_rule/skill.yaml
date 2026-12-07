@@ -1,0 +1,5 @@
+name: "first_coding_rule"
+title: "The First Coding Rule"
+description: "Shared the first coding rule owned by Coder."
+owner: "Coder"
+include_in_prompt: true

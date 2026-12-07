@@ -1,0 +1,3 @@
+name: scored_gate
+description: "The shared set's housing of the scored gate form of record (Will's order, 2026-11-19, verbatim: Code it.): every gate in the house is a scored test, carrying named checks that return numbers against hard pass lines, with scores kept per run and per desk and carried inside every report that carries a verdict. This artifact carries the canonical form's operative text identically and names the house's shared gates and their checks: the heavy humanizer gate, the verification of claimed completion, the Prompt Master gate, and the Feynman test. For the shared set, the house's own gate artifacts."
+include_in_prompt: true

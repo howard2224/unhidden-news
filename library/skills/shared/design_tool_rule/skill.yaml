@@ -1,0 +1,5 @@
+name: vulcan_design_tool_rule
+description: Select tools appropriate to layout and document design, keeping editable design distinct from generated imagery.
+version: 1.0.0
+owner: Design
+include_in_prompt: false

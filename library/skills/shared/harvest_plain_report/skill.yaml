@@ -1,0 +1,5 @@
+name: thoth_harvest_plain_report
+description: Close each harvest with a complete, plain-language report delivered and verified at its named destination.
+version: 1.0.0
+owner: Writing
+include_in_prompt: false

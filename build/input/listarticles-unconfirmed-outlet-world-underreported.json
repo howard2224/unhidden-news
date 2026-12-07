@@ -200,6 +200,34 @@
       {
         "aim_attention": false,
         "beat": "World & Underreported",
+        "commentary": "A war roundup that has to call itself under-reported is already telling you the main story is not just the ground gained near Komar. The bigger feeds apparently had room for the war in general, just not for the week where Ukrainian units took back the most territory this year.",
+        "country": "Ukraine",
+        "covered_by": "underreported.substack.com",
+        "created_at": "2026-12-07T20:16:25.682Z",
+        "fetched_at": "2026-12-07T20:16:25.682Z",
+        "headline": "The Under Reported War Issue 59",
+        "id": 279,
+        "image_alt": "Image accompanying the story: The Under Reported War Issue 59",
+        "image_credit": null,
+        "image_url": "https://substackcdn.com/image/fetch/$s_!PnOz!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8023056e-0812-4f99-a205-0aecf5fd0cb0_1456x762.jpeg",
+        "importance": 8,
+        "is_blindspot": true,
+        "mark": "Unconfirmed",
+        "meta_description": null,
+        "missed_groups": "Western outlets, Asian outlets, Local newsrooms",
+        "picked_date": null,
+        "published_date": null,
+        "region_group": "Independent / Alt",
+        "site_pick": false,
+        "source_name": "underreported.substack.com",
+        "source_type": "outlet",
+        "source_url": "https://underreported.substack.com/p/the-under-reported-war-issue-59",
+        "summary": "A weekly roundup collects Ukraine war developments from 29 November to 5 December 2026 that the author says received little attention. It highlights an operation in which Ukrainian air assault units near Komar retook the largest area reported so far this year.",
+        "verification_note": "Could not be checked — the snippet aggregates linked reports but reaches no named primary filing, document or dataset."
+      },
+      {
+        "aim_attention": false,
+        "beat": "World & Underreported",
         "commentary": "Documented airbursts of white phosphorus over populated areas are a civilian safety issue that deserves more than an algorithmic shrug. Instead the story sits in a suppression roundup on Medium, apparently because grave allegations travel poorly when the algorithm decides they are not engaging enough.",
         "country": "Lebanon",
         "covered_by": "medium.com",
@@ -758,8 +786,8 @@
         "verification_note": "Could not be checked to a receipt: so far this rests on one source's word (medium.com), with no primary document or second independent source reached. Treat it as unproven until a receipt confirms it."
       }
     ],
-    "last_fetched_at": "2026-12-07T18:16:23.254Z",
-    "total": 27
+    "last_fetched_at": "2026-12-07T21:16:33.083Z",
+    "total": 28
   },
   "ok": true
 }

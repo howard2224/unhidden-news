@@ -144,6 +144,34 @@
       {
         "aim_attention": false,
         "beat": "Science & Tech",
+        "commentary": "A dry-looking theory result matters because it sets a boundary on what duplicate-checking systems can promise as data grows. It is being left to a specialist analysis site while bigger tech feeds chase product launches, which is apparently where hard limits go to be ignored.",
+        "country": "World",
+        "covered_by": "www.jetsonsage.com",
+        "created_at": "2026-12-07T21:16:33.083Z",
+        "fetched_at": "2026-12-07T21:16:33.083Z",
+        "headline": "OpenAI’s matrix paper points to a new limit on checking for duplicates",
+        "id": 280,
+        "image_alt": "OpenAI’s matrix paper points to a new limit on checking for duplicates",
+        "image_credit": "AI-generated editorial illustration for JetsonsAge",
+        "image_url": "https://www.jetsonsage.com/api/social-image?src=https%3A%2F%2Fqouhhftaskkprugfuvew.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fmedia%2Fdb388f24d31d40659dfc93525dea2911_cover.jpg",
+        "importance": 4,
+        "is_blindspot": true,
+        "mark": "Unconfirmed",
+        "meta_description": null,
+        "missed_groups": "Western outlets, Asian outlets, Local newsrooms, Witness sources",
+        "picked_date": null,
+        "published_date": null,
+        "region_group": "Independent / Alt",
+        "site_pick": false,
+        "source_name": "www.jetsonsage.com",
+        "source_type": "outlet",
+        "source_url": "https://www.jetsonsage.com/analysis/openai-matrix-duplicate-check-bound",
+        "summary": "Research building on OpenAI's November work on multiplying matrices has produced a fresh constraint on identifying repeated entries in the lists examined. The follow-up authors conclude that a set allowance of logic gates for each input bit will eventually prove inadequate.",
+        "verification_note": "Could not be checked — the snippet summarizes OpenAI's paper and two follow-up notes but does not reach a primary document a reader can open."
+      },
+      {
+        "aim_attention": false,
+        "beat": "Science & Tech",
         "commentary": "A result reportedly outshining the headline claim in an AI-written maths paper matters because the fine print may be the actual story. The peer-review gap and the secondhand quoting are sitting right there, apparently too unglamorous for the louder AI feeds to slow down for.",
         "country": "World",
         "covered_by": "bleen.au",
@@ -926,8 +954,8 @@
         "verification_note": "Could not be checked to the standard: only a social post linking to a PBS report was reached, and no original document was reached."
       }
     ],
-    "last_fetched_at": "2026-12-07T18:16:23.254Z",
-    "total": 33
+    "last_fetched_at": "2026-12-07T21:16:33.083Z",
+    "total": 34
   },
   "ok": true
 }

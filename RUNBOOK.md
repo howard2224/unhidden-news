@@ -110,3 +110,113 @@ A platform posts only when both are true: its secrets are set, and `"enabled": t
 ## The investigator scouts
 
 The hourly feed timer is the baseline. The investigator scouts are AIs that hunt for sidelined and covered-up news, ten clones per scout, four runs a day. Any AI runs them by [scouts/README.md](scouts/README.md): the scouts are listed in `scouts/roster.json`, each has a profile in `scouts/profiles/`, and their search skills are in `scouts/SKILLS.md`. They push their finds to the `scout-finds` branch, and the hourly scout run brings them into the shortlist as Unconfirmed. Check a run by the `INVESTIGATORS:` line in `report.txt` on `pipeline-state`.
+
+## The Instagram lane: the adopted strategy set (order GZ-2026-12-07-0054)
+
+Adopted from the @sascha.lexx study by the Audience desk, fitted to a news
+account. The standing rules govern every rule below: Bolt's Take leads every
+post and stands whole; every post carries the story's own photograph; no copy
+promises growth, reach, or results; no scouts talk and no receipts talk in
+public copy beyond the story itself. Her claims stand as her claims in the
+study file; what runs here is what her record supports and what fits the news.
+
+### Carried
+
+1. One keyword per post, and the keyword buys the reader something real. Each
+   story post names one short keyword from the story; a reader who comments
+   it gets the goods by DM: the source list, the full fact sheet, or the
+   timeline. The same keyword can return when the story returns. Measure:
+   keyword comments counted apart, per post, against the rolling median of
+   the last 10 posts.
+2. Build the save shape into every story that has parts worth keeping. A
+   story with a timeline, a list of names, a set of documents, or a
+   what-we-know and what-we-do-not-know split runs as a carousel or a list
+   reel, the save order in the first line, Bolt's Take as the opening card or
+   line. Measure: saves per post against the rolling median.
+3. Write the send ask for one named kind of person, in plain words tied to
+   the story, for example "send this to someone who still thinks this was
+   settled." Never a bare "share this." Measure: sends and shares per post
+   against the rolling median.
+4. The first line carries the whole hook, clear in under two seconds. The
+   first line of every caption and the first card of every carousel is Bolt's
+   sharpest true line on the story, specific, names and stakes in it. If the
+   line could sit on any story, it is rewritten until it could only sit on
+   this one. Measure: profile visits, follows, and comments per post at 72
+   hours.
+5. The first hour after posting is worked, not watched. Every comment gets
+   an answer inside the first hour, ending with a real question about the
+   story where one exists. One pinned comment per post: what Unhidden News
+   is, what the Take is, and why to follow. Measure: comment threads reaching
+   three or more turns, and follows won per post.
+6. A Story rides with every post, in parallel, carrying the story's own head
+   photo and the article link, with a poll or quiz sticker built from the
+   story's own facts. Measure: Story taps through to the post and Story
+   replies, per post.
+7. Test first lines with trial reels before the feed post: the same clip,
+   two opening lines, the winning line's shape leads the feed post. Trials
+   judge the line, never the facts. Measure: views and sends per trial,
+   line against line.
+8. When a shape wins, run the shape again on the next stories. The desk
+   keeps a short list of shapes beating the rolling median; a winning shape
+   is reused while it keeps winning and retired when two runs in a row fall
+   under the median. Measure: the rolling median of the last 10 posts.
+9. Judge a post at 72 hours, not before. At 72 hours the desk reads
+   comments, saves, sends, and follows, names the post against the rolling
+   median, and writes down what the next test changes. The 72 hour read is
+   kept for every post, no gaps.
+10. The weekly rhythm runs on story kinds, five to six posts a week: the
+    hidden act story, the receipts story, the plain explainer, Bolt's hot
+    Take on the week's coverage, and the follow-up on a story already run.
+    One rest day is fine; two silent days in a row is a miss against the
+    plan. Measure: posts per week against the plan, follower change per
+    week against the baseline frozen the first day this set runs.
+
+### Adapted
+
+11. Search words at the foot of the caption, kept short and honest: the
+    plain names of the people, places, and bodies in the story, plus
+    Unhidden News and Bolt's Take. No stuffed term lists, no terms the
+    story does not carry. Measure: reach from search, read monthly.
+12. Two kinds of posts, reach and connection, balanced on purpose. Reach
+    posts are the big hidden stories, built for strangers. Connection posts
+    speak to the readers already here: Take follow-ups, what changed since
+    we ran this, the answer to a reader's sharp question. Measure: reach
+    posts on new followers won; connection posts on comments with substance
+    and returning commenters.
+13. Keep the sharp comment, answer it with facts. Sharp disagreement stays
+    and gets one factual answer with the receipt. A comment carrying a
+    false fact gets a correction reply, not a like. Nothing is deleted for
+    being harsh; claims are answered, people are not attacked. Measure:
+    correction replies per week, and threads that stay on the story.
+14. Warm the ground around a post with real comments on other accounts:
+    around posting, the account leaves real comments on news and community
+    accounts, a fact added, a source named, a real question. No link drops.
+    Measure: profile visits in the two hours after posting, against the
+    same hours on no-comment days.
+15. The weekly plan shapes, remapped: the story that changed; the receipts
+    story, one claim checked step by step; the explainer; Bolt's Take,
+    unsoftened; the desk itself, how a story was checked; Sunday evening
+    carries the week's strongest story into Monday. Measure: the plan
+    filled each week, each slot's posts read at 72 hours.
+
+### Not carried, as fences
+
+16. The keyword never buys a call, a course, or a masterclass. The account
+    sells nothing; the keyword mechanic runs with the receipts as the goods.
+17. No boosting a post from a second account, and no liking, saving, or
+    sharing our own post to fake a first signal. Engagement here is real
+    readers or it is nothing.
+18. No DMing posts to friends from the account. The send ask belongs in the
+    caption, aimed at readers.
+19. No personal hero journey as the account's core story. The account's
+    face is Bolt's Take on the news; its standing story is the coverage.
+20. No client proof posts, no follower milestone posts, no scarcity selling.
+    The account's proof is the receipts on each story.
+
+### Gaps the set carries, named
+
+The study's pull held no view, save, or share counts for her posts, and
+likes on only 2 of 76 feed posts, so her formats stand judged by comments
+alone. No rule here sets a reel length or a carousel card count, because
+the pull carries neither. The fit of every rule to a news account is this
+house's judgment, untested until the set runs and the 72 hour reads come in.

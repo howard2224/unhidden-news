@@ -1,0 +1,22 @@
+[
+  {
+    "order": "launch an owner-operated customer community",
+    "program": "Hestia: community",
+    "skill": "hestia_community"
+  },
+  {
+    "order": "write a weekly member engagement rhythm",
+    "program": "Hestia: community",
+    "skill": "hestia_community"
+  },
+  {
+    "order": "moderate a community member dispute",
+    "program": "Hestia: community",
+    "skill": "hestia_community"
+  },
+  {
+    "order": "plan a run of show for a community event",
+    "program": "Hestia: community",
+    "skill": "hestia_community"
+  }
+]

@@ -1,0 +1,5 @@
+name: "front_end_feynman_test"
+title: "Front-End, The Feynman Test"
+description: "Front-End's own coded form of the Feynman test, a core tenet at Gate Zero under Will's order of 2026-11-19: what this desk presents and builds, page formats, hooks, packaging, pages, first screens, and site presentations, must be simply understood with the pass of an eye, and if it cannot be, the presenter does not understand it well enough and the failure is the presenter's, not the visitor's, with the first screen tested first because a page whose first screen needs focus to be understood has failed before it is read, for Front-End, the Front-End desk."
+category: "Work and knowledge"
+include_in_prompt: false

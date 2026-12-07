@@ -1,0 +1,21 @@
+# Sources
+
+## 2026-11-19: P-171 clone to read the message coded into janus_front_end
+
+The clone to read the message section in SKILL.md, standing in the workflow and intake part of the skill, was coded on 2026-11-19 under Will's agent skill patch ruling of the same date, as addendum lane J4 of this desk's conversion. Source: the filed patch text at ~/workspace/goals/ai-agent-agency/files/gate-zero-build/UPDATES.md, entry P-171 (Will's order, Sophia's chat, 2026-11-18). Placement: Janus's placement call for the house set addendum, P-171 in the workflow and intake part of janus_front_end. Reconciliation of record: ~/workspace/goals/ai-agent-agency/files/janus-skill-patch-conversion-reconciliation-2026-11-19.md, programme addendum (this desk's total stands at eleven items).
+
+## 2026-11-19: P-172 different angles coded into janus_front_end
+
+The dispatch section in SKILL.md, headed Dispatch: different angles (P-172), was coded on 2026-11-19 under Will's agent skill patch ruling of the same date, as addendum lane J4 of this desk's conversion. Source: the filed patch text at ~/workspace/goals/ai-agent-agency/files/gate-zero-build/UPDATES.md, entry P-172 with its Amendment 1 (the three levels of distinctness: thing, type, and category) and its Amendment 2 (diversity of returns as the success measure), Will's orders, Roundtable Live, 2026-11-18. Placement: Janus's placement call for the house set addendum, P-172 as the dispatch section of janus_front_end, with this desk's harvest method skills carrying pointers to the section, not copies. Reconciliation of record: ~/workspace/goals/ai-agent-agency/files/janus-skill-patch-conversion-reconciliation-2026-11-19.md, programme addendum (this desk's total stands at eleven items).
+
+## 2026-11-19: P-173 teach-back coded into janus_front_end
+
+The teach-back section in SKILL.md, standing as its own section beside the P-174 own form section, was coded on 2026-11-19 under Will's agent skill patch ruling of the same date, as addendum lane J4 of this desk's conversion. Source: the filed patch text at ~/workspace/goals/ai-agent-agency/files/gate-zero-build/UPDATES.md, entry P-173 with its correction amendment (the word is coding, Will's correction, Roundtable Live, 2026-11-18). Placement: Janus's placement call for the house set addendum, P-173 as its own section beside the P-174 own form section in janus_front_end. Reconciliation of record: ~/workspace/goals/ai-agent-agency/files/janus-skill-patch-conversion-reconciliation-2026-11-19.md, programme addendum (this desk's total stands at eleven items).
+
+## 2026-11-19: P-174 own form coded into janus_front_end
+
+The heavy humanizer gate section in SKILL.md was coded on 2026-11-19 under Will's agent skill patch ruling of the same date, per the reconciliation of record at ~/workspace/goals/ai-agent-agency/files/janus-skill-patch-conversion-reconciliation-2026-11-19.md (item 3, the P-174 own form). The gate wording is carried whole and verbatim from ~/workspace/custom-skills/heavy_humanizer_gate/SKILL.md, Thoth's gate wording, from its rule through the owner's-words paragraph and the closing note on where the other forms live; only the source file's own title and its opening paragraph about the gate skill file itself were not carried. The framing line above the carried text is the coding lane's own.
+
+## 2026-11-19: repetition scan and produced-phrasing read coded into janus_front_end
+
+The closing subsection of the heavy humanizer gate section in SKILL.md, headed Patch step in this desk's gate: THE REPETITION SCAN AND THE PRODUCED-PHRASING READ, was coded on 2026-11-19. Source: Will's verdict of 2026-11-19 ("The humanizer needs work"; on the Workflow Map evidence, "Sounds like ai."), carried as Thoth's master patch in ~/workspace/custom-skills/thoth_humanizer/SKILL.md (Patch step: THE REPETITION SCAN AND THE PRODUCED-PHRASING READ) and routed house-wide through Karma's coding lane under Will's install-form ruling of the same date, which sends the patch into every desk's set in that desk's own form. Placement: the closing subsection of this desk's P-174 own form section in janus_front_end, beside the gate it amends, with this desk's own named test standing on its face.

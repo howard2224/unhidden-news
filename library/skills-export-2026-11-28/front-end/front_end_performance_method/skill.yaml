@@ -1,0 +1,5 @@
+name: "front_end_performance_method"
+title: "Front-End Performance Method"
+description: "Hold a hand-built static page to the Core Web Vitals pass numbers and the image, font, and budget discipline that earns them, whenever Front-End builds, rebuilds, or gates a page for speed."
+category: "Work and knowledge"
+include_in_prompt: false

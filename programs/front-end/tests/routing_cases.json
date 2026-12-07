@@ -1,0 +1,6 @@
+[
+  {"order": "Please audit front-end page performance.", "skill": "front_end_performance_method", "program": "front_end_performance_method"},
+  {"order": "Please review checkout page friction.", "skill": "front_end_checkout_method", "program": "front_end_checkout_method"},
+  {"order": "Please write ranked video opening hooks.", "skill": "front_end_hooks", "program": "front_end_hooks"},
+  {"order": "Please run the front-end finish gate.", "skill": "front_end_finish_gate_method", "program": "front_end_finish_gate_method"}
+]

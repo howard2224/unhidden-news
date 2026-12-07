@@ -1,0 +1,5 @@
+name: front_end_accessibility_method
+title: Front-End Accessibility Method
+description: Accessibility build and verification rules for Front-End pages, covering landmarks, headings, links, labels, errors, focus, contrast, alt text, motion, and text spacing.
+category: "Work and knowledge"
+include_in_prompt: false

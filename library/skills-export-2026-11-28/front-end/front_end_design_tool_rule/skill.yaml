@@ -1,0 +1,5 @@
+name: front_end_design_tool_rule
+title: "Front-End, The Design Tool Rule"
+description: "Front-End's own coded form of Will's design tool rule (order, 2026-11-19, verbatim: Use them for the site too help.): design work and document work at the Front-End desk default to Figma or Canva, for the site above all; the page is designed in the tool first, the brand gate reads the design before code, and the build follows the design; image generation is for art only, never for layout or typed work, for Front-End, the Front-End and Finish desk."
+category: "Work and knowledge"
+include_in_prompt: true

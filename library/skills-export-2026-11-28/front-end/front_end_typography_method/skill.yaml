@@ -1,0 +1,5 @@
+name: front_end_typography_method
+title: Front-End Typography Method
+description: Sets and checks web type for Front-End-built pages, covering measure, modular and fluid scales, capitals and letter-spacing discipline, metric-matched fallbacks, and plain-CSS token tiers.
+category: "Work and knowledge"
+include_in_prompt: false

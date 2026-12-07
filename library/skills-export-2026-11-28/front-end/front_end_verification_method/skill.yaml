@@ -1,0 +1,5 @@
+name: "front_end_verification_method"
+title: "Front-End Verification Method"
+description: "Verify everything Front-End places at its destination against the manifest of record, never against the build's own inputs, with the maker's triangulation run before anything leaves the desk."
+category: "Work and knowledge"
+include_in_prompt: false

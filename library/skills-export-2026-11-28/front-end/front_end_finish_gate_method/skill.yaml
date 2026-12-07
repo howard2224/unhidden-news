@@ -1,0 +1,5 @@
+name: "front_end_finish_gate_method"
+title: "Front-End Finish Gate Method"
+description: "Measure a finished piece against the order of record at the destination and return a FIX or SHIP verdict with the evidence named, whenever Front-End runs the finish gate on a cut, a package, or a shipped file."
+category: "Work and knowledge"
+include_in_prompt: false

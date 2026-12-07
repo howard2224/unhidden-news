@@ -673,9 +673,11 @@ the news site, alongside the standing post shape (the
 story's own photograph with its credit in the text,
 Bolt's Take whole and leading, the description beside
 it). No share of the Page post stands on the profile
-in any turn from the ruling forward; story 262's share
-stood stopped in the pass the ruling landed. Shares
-landed before the ruling stand as they landed.
+in any turn from the ruling forward. Story 262's share
+landed at about 9:24 AM, ahead of the ruling, verified
+once on the profile, and stands in the landed set under
+the ruling's own terms; no share ran after the ruling,
+and shares landed before the ruling stand as they landed.
 
 Story 119's image (note, 2026-12-03): story 119 stands on
 the house card by the standing rule; its record carries no

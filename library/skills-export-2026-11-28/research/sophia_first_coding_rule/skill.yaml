@@ -1,0 +1,5 @@
+name: sophia_first_coding_rule
+description: "The First Coding Rule, Will's ruling of 2026-11-19: never code on top of a broken or conflicting state. Settle the one coherent form of record first. Bring every set to it by replacing what conflicts."
+version: 1.0.0
+owner: Sophia
+include_in_prompt: false

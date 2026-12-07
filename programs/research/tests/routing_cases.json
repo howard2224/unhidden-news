@@ -1,0 +1,17 @@
+[
+  {
+    "order": "Check this spreadsheet's data quality.",
+    "program": "research_data_verification",
+    "skill": "research_data_verification"
+  },
+  {
+    "order": "Trace this claim back to its original source.",
+    "program": "research_lateral_reading",
+    "skill": "research_lateral_reading"
+  },
+  {
+    "order": "Verify this document's metadata and integrity.",
+    "program": "research_document_verification",
+    "skill": "research_document_verification"
+  }
+]

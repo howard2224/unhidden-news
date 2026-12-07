@@ -1,0 +1,5 @@
+name: "sophia_document_verification"
+title: "Sophia, Document Verification"
+description: "Sophia's own coded form of the document verification skill proposed in section 8 of her own-five sift of 2026-11-23, from Territory 5's Documents part, takes 1 to 11: the freeze rule homed here as the real rule, the metadata cluster as one principle (metadata before content, the two-system cross-check, the timeline test, the producer test), the file integrity cluster (incremental update excavation, the redaction audit, the signature state check, Content Credentials verification with its fence), and the comparison cluster (official template and record comparison, the scan against itself with its single-source flag on its face); every rule named with a test that could fail, for Sophia, the Sourced Research desk."
+category: "Work and knowledge"
+include_in_prompt: false

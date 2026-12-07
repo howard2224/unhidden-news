@@ -1,0 +1,5 @@
+name: "sophia_custody"
+title: "Sophia, Preservation-First Custody"
+description: "Sophia's own coded form of the preservation-first custody patch (patch C of her skill patch conversion): archive any source before analysing it, hash the archived copy with SHA-256, and keep a custody log, so the thing checked can always be shown to be the thing that was found; includes the test (produce the archived copy, its hash, and the log entry for any verdict) and the sift debt carried on its face, for Sophia, the Sourced Research desk."
+category: "Work and knowledge"
+include_in_prompt: false

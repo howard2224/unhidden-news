@@ -1,0 +1,5 @@
+name: "sophia_data_verification"
+title: "Sophia, Data Verification"
+description: "Sophia's own coded form of the data verification skill proposed in her own-five sift of 2026-11-23: the intake cluster (the dataset as a source, methodology before numbers as the data application of the metadata principle, and reverse-engineering the collection), the soundness cluster (the record count test, extremes and ranges, duplicates before summing, recomputed totals, label consistency, and missing values), the Benford's law digit test with its fence on its face, and the data diary cross-referenced to the replication packet and the custody log, each rule carrying its name and a test that could fail, for Sophia, the Sourced Research desk."
+category: "Work and knowledge"
+include_in_prompt: false

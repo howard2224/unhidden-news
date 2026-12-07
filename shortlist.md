@@ -1,6 +1,6 @@
-# Unhidden News shortlist 2026-12-07T09:53Z
+# Unhidden News shortlist 2026-12-07T13:06Z
 
-Made 2026-12-07T09:53:05Z by the rules in `pipeline/rules.json` (no AI). 30 of 130 new finds. Full instructions: `PICKS.md` on the `main` branch.
+Made 2026-12-07T13:06:37Z by the rules in `pipeline/rules.json` (no AI). 30 of 171 new finds. Full instructions: `PICKS.md` on the `main` branch.
 
 ## Your job: pick up to 12 stories, best first
 
@@ -75,15 +75,15 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: No reports confirm any active arrest warrants against the couple
 
-### 3. The War Beneath Their Feet: Two years after Assad’s fall, landmines kill civilians and threaten Syria’s recovery
-- key: `c9e73388947840c3`
-- source: ReliefWeb (primary), beat World & Underreported, published 2026-12-07T00:48:14Z
-- carried by: ReliefWeb
-- link: https://reliefweb.int/report/syrian-arab-republic/war-beneath-their-feet-two-years-after-assads-fall-landmines-kill-civilians-and-threaten-syrias-recovery
-- photo: https://reliefweb.int/modules/custom/reliefweb_meta/images/icons/Syrian_AR_SYR.png
-- rule score: 11 (tier +3, controversy words +3, few outlets +2, fresh +2, photo +1)
+### 3. 2027 Politics Watch: From over 60 pending court cases to 2,363 voter cards found in Lagos
+- key: `e1b5f850d98df765`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-07T09:31:58Z
+- carried by: Premium Times
+- link: https://www.premiumtimesng.com/news/top-news/930670-2027-politics-watch-from-over-60-pending-court-cases-to-2363-voter-cards-found-in-lagos.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2026/12/936665088_2003913690582819_7925143070929448710_n-1-e1796635777258.jpg
+- rule score: 11 (tier +4, controversy words +2, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
-- text: Country: Syrian Arab Republic Source: HALO Trust Damascus, 4 December 2026: Two years after the fall of Bashar al-Assad's regime landmines and unexploded ordnance (UXO) continue to kill and maim civilians across Syria, threatening lives and holding back reconstruction and recovery. Following 14 years of conflict, Syria remains one of the most landmine-contaminated countries in the world. Explosive ordnance casualties have risen sharply over the past two years as more than 1.2 million refugees and 1.9 million internally displaced people returned home, often travelling through unfamiliar territory littered with bombs, rockets, missiles and grenades. “Most civilians are unaware of the life-threatening explosives which still lie hidden in rubble, crop fields, homes and school grounds, or strewn along roadsides. Someone - often a child - is killed or injured every six hours by these...
+- text: INEC says it has received full election funding and completed nine of its 14 timetable milestones, as opposition parties seek visa restrictions over alleged judicial misconduct and presidential candidates outline competing economic policies. The post 2027 Politics Watch: From over 60 pending court cases to 2,363 voter cards found in Lagos appeared first on Premium Times Nigeria .
 
 ### 4. Jail SPM leakers and parents who bought them for life: Kudat MP
 - key: `c9205450a101823b`
@@ -105,7 +105,27 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: PARLIAMENT | This is part of tightening security measures following recent leaks.
 
-### 6. Slower growth is a price worth paying to clean up government – BSP chief
+### 6. Death of alleged UP hazing victim Nico Sebastian Roque: What we know
+- key: `07516976c7e2c737`
+- source: Rappler (ground), beat World & Underreported, published 2026-12-07T04:45:37Z
+- carried by: Rappler
+- link: https://www.rappler.com/people/crimes/things-to-know-nico-sebastian-roque-alleged-hazing-death/
+- photo: https://www.rappler.com/tachyon/2026/12/Nico-Basti-Roque.jpg
+- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: The mother of Nico Sebastian ‘Basti’ Roque says the University of the Philippines Diliman student was ‘sanctioned’ by his fraternity, Upsilon Sigma Phi, days before his death. She calls on Upsilon members to tell the truth.
+
+### 7. Fuel prices rise on December 8, ending weeks of rollbacks
+- key: `b9b33e6c82284e66`
+- source: Rappler (ground), beat World & Underreported, published 2026-12-07T04:01:03Z
+- carried by: Rappler
+- link: https://www.rappler.com/business/fuel-prices-adjustments-december-8-2026/
+- photo: https://www.rappler.com/tachyon/2026/03/fuel-price-increase-manila-march-17-2026-001-scaled.jpg
+- rule score: 10 (tier +4, hidden words +1, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Energy Secretary Sharon Garin cites three reasons for the price increase
+
+### 8. Slower growth is a price worth paying to clean up government – BSP chief
 - key: `9624c886b7bbb1f3`
 - source: Rappler (ground), beat World & Underreported, published 2026-12-07T01:10:44Z
 - carried by: Rappler
@@ -115,27 +135,17 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The central bank governor sees room for further rate hikes to tame stubborn inflation, even as the fallout from recent corruption scandals weigh on economic growth
 
-### 7. Top 3 Duterte ICC trial moments: Ex-president in court, Ressa testifies
-- key: `89172978440e954e`
-- source: Rappler (ground), beat World & Underreported, published 2026-12-07T01:00:45Z
-- carried by: Rappler
-- link: https://www.rappler.com/philippines/top-moments-duterte-icc-trial-maria-ressa-testimony-december-4-2026/
-- photo: https://www.rappler.com/tachyon/2026/12/rodrigo-duterte-icc-trial-december-1-2026-002-scaled.jpg
-- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
+### 9. The War Beneath Their Feet: Two years after Assad’s fall, landmines kill civilians and threaten Syria’s recovery
+- key: `c9e73388947840c3`
+- source: ReliefWeb (primary), beat World & Underreported, published 2026-12-07T00:48:14Z
+- carried by: ReliefWeb
+- link: https://reliefweb.int/report/syrian-arab-republic/war-beneath-their-feet-two-years-after-assads-fall-landmines-kill-civilians-and-threaten-syrias-recovery
+- photo: https://reliefweb.int/modules/custom/reliefweb_meta/images/icons/Syrian_AR_SYR.png
+- rule score: 10 (tier +3, controversy words +3, few outlets +2, fresh +1, photo +1)
 - status: Unconfirmed until checked
-- text: Rappler’s Jairo Bolledo gives a rundown of the top three highlights of the trial from November 30 to December 4
+- text: Country: Syrian Arab Republic Source: HALO Trust Damascus, 4 December 2026: Two years after the fall of Bashar al-Assad's regime landmines and unexploded ordnance (UXO) continue to kill and maim civilians across Syria, threatening lives and holding back reconstruction and recovery. Following 14 years of conflict, Syria remains one of the most landmine-contaminated countries in the world. Explosive ordnance casualties have risen sharply over the past two years as more than 1.2 million refugees and 1.9 million internally displaced people returned home, often travelling through unfamiliar territory littered with bombs, rockets, missiles and grenades. “Most civilians are unaware of the life-threatening explosives which still lie hidden in rubble, crop fields, homes and school grounds, or strewn along roadsides. Someone - often a child - is killed or injured every six hours by these...
 
-### 8. LIST: The many times Sara Duterte said ‘I don’t know’ during her trial testimony
-- key: `2f49574fe35091a9`
-- source: Rappler (ground), beat World & Underreported, published 2026-12-07T00:32:07Z
-- carried by: Rappler
-- link: https://www.rappler.com/philippines/list-instances-sara-duterte-claimed-lack-knowledge-impeachment-trial-testimony/
-- photo: https://www.youtube.com/embed/__s07ubs0GA
-- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: The Vice President repeatedly professes ignorance of details about her wealth, from properties to bank accounts, during her testimony before the impeachment court
-
-### 9. 2027: Despite court ruling on SDP ticket, Adebayo promises free education, N200 petrol
+### 10. 2027: Despite court ruling on SDP ticket, Adebayo promises free education, N200 petrol
 - key: `600834eb36b61fdc`
 - source: Premium Times (ground), beat World & Underreported, published 2026-12-06T16:25:52Z
 - carried by: Premium Times
@@ -144,16 +154,6 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - rule score: 10 (tier +4, controversy words +2, few outlets +2, fresh +1, photo +1)
 - status: Unconfirmed until checked
 - text: Mr Adebayo made the declaration of his policy promises at an SDP town hall meeting in Jalingo, Taraba State The post 2027: Despite court ruling on SDP ticket, Adebayo promises free education, N200 petrol appeared first on Premium Times Nigeria .
-
-### 10. The widow in Yeoville and the professor’s quietist’s alibi, By Ademola Rabiu
-- key: `51e8a8d87c7bea79`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-06T12:43:09Z
-- carried by: Premium Times
-- link: https://www.premiumtimesng.com/opinion/930457-the-widow-in-yeoville-and-the-professors-quietists-alibi-by-ademola-rabiu.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2026/11/Ademola-Rabiu.jpeg
-- rule score: 10 (tier +4, controversy words +2, few outlets +2, fresh +1, photo +1)
-- status: Unconfirmed until checked
-- text: The Professor closes with a metaphor: “Nobody settles a land case in Jankara.” He is right. But nobody settled the killings in the quiet room either. The choice is not between a Jankara and a quiet diplomacy. It is between Jankara and a court that never convenes. Until the Badejos can name a single case […] The post The widow in Yeoville and the professor’s quietist’s alibi, By Ademola Rabiu appeared first on Premium Times Nigeria .
 
 ### 11. PDP, stakeholders hail court ruling disarming Ebonyi security outfit
 - key: `bc2397b138673c45`
@@ -165,7 +165,87 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Justice Hilary Oshomah, on Thursday in Abakaliki, issued a perpetual injunction restraining the state government-backed Neighbourhood Security Watch from bearing firearms. The post PDP, stakeholders hail court ruling disarming Ebonyi security outfit appeared first on Premium Times Nigeria .
 
-### 12. Why Sol Iglesias’ testimony matters in Duterte’s ICC trial
+### 12. MCMC obtains interim injunction against Albert over grossly offensive content
+- key: `e249ab47e35022ce`
+- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-07T13:00:00Z
+- carried by: Malaysiakini
+- link: https://www.malaysiakini.com/news/890706-mcmc-obtains-interim-injunction-against-albert-over-grossly-offensive-content
+- photo: https://s.malaysiakini.com/i/fMLO2e-kQe1s70pkLO9MWqkwyR8=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/03/7720a19454c3238f5bbbc0f222023188.jpg
+- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Order takes effect from today.
+
+### 13. Exhibition of 1MDB-related artworks draws nearly 1,000 visitors in a week
+- key: `7d5ab4186d8a136b`
+- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-07T12:30:00Z
+- carried by: Malaysiakini
+- link: https://www.malaysiakini.com/news/890701-exhibition-of-1mdb-related-artworks-draws-nearly-1000-visitors-in-a-week
+- photo: https://s.malaysiakini.com/i/Kcciuly5RIj9oL7oJo6EXGe1_Vc=/900x0/filters:strip_exif()/file/attachments/orphans/AzreenMadzlan8_358281.jpg
+- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: 'Every painting carries value and meaning.'
+
+### 14. Proposal to teach 'Thirukkural', Confucianism in schools sparks war of words in Dewan
+- key: `3c8b18f921bdaff6`
+- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-07T12:12:52Z
+- carried by: Malaysiakini
+- link: https://www.malaysiakini.com/news/890693-proposal-to-teach-thirukkural-confucianism-in-schools-sparks-war-of-words-in-dewan
+- photo: https://s.malaysiakini.com/i/6dJ5sf0lU0uCKS1yIdyHu4HlrdI=/900x0/filters:strip_exif()/file/attachments/orphans/New-Big-Picture-03112026-20_762769.jpg
+- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: PARLIAMENT | Rayer explains the teachings have no religious elements, PAS MPs insist otherwise.
+
+### 15. Student groups sceptical of UUCA amendments, insist on full abolishment
+- key: `087b8a5620441e32`
+- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-07T12:00:00Z
+- carried by: Malaysiakini
+- link: https://www.malaysiakini.com/news/890683-student-groups-sceptical-of-uuca-amendments-insist-on-full-abolishment
+- photo: https://s.malaysiakini.com/i/FnTc1peJp7HQSnG5tfauGCeVlOs=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/02/fd64aae04908c08a8657140f80890e60.jpg
+- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: They say changes will not necessarily address the culture of control.
+
+### 16. Preparing to commit illicit sex: Teens sentenced to public whipping
+- key: `46de82f412dc0439`
+- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-07T11:56:17Z
+- carried by: Malaysiakini
+- link: https://www.malaysiakini.com/news/890691-preparing-to-commit-illicit-sex-teens-sentenced-to-public-whipping
+- photo: https://s.malaysiakini.com/i/m2Iu6PC1ze08UhCEX5LryfFCSTM=/900x0/filters:strip_exif()/file/1307/a21a0e2836057f4b10e8c8081bac3ce2.jpeg
+- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Couple spotted behaving suspiciously in Besut recreational area.
+
+### 17. Sandiganbayan issues hold departure order vs Legarda, Leviste, Cusi
+- key: `73ffaf595dc9505a`
+- source: Rappler (ground), beat World & Underreported, published 2026-12-07T11:32:55Z
+- carried by: Rappler
+- link: https://www.rappler.com/philippines/sandiganbayan-hold-departure-order-loren-legarda-leandro-leviste-alfonso-cusi/
+- photo: https://www.rappler.com/tachyon/2026/11/LEGARDA-LEVISTE-SOLAR-EMPIRE-NOV-27-2026.jpg
+- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: The hold departure order against Senator Loren Legarda and Batangas 1st District Representative Leandro Leviste, who are currently abroad, will take effect upon their return to the Philippines
+
+### 18. UP forms special investigating committee to probe Basti Roque’s death
+- key: `a5a998eb304ffef8`
+- source: Rappler (ground), beat World & Underreported, published 2026-12-07T10:30:00Z
+- carried by: Rappler
+- link: https://www.rappler.com/philippines/metro-manila/university-forms-special-investigating-committee-nico-sebastian-roque-death/
+- photo: https://www.rappler.com/tachyon/2026/02/UP-Diliman.jpg
+- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: The five-person special investigating committee will be based at the University of the Philippines Manila
+
+### 19. [Rappler’s Best] Davao’s infamous mayors
+- key: `ff7706b8939499cb`
+- source: Rappler (ground), beat World & Underreported, published 2026-12-07T10:00:00Z
+- carried by: Rappler
+- link: https://www.rappler.com/voices/newsletters/best-davao-mayors-simultaneous-sara-duterte-impeachment-rodrigo-icc-trial/
+- photo: https://www.rappler.com/tachyon/2026/12/china-coast-guard-water-cannon-devcember-6-2026.jpeg
+- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: The Dutertes are in the dock against the backdrop of a polarized nation that will be electing its new president in less than two years
+
+### 20. Why Sol Iglesias’ testimony matters in Duterte’s ICC trial
 - key: `f632ba5a4ca73fca`
 - source: Rappler (ground), beat World & Underreported, published 2026-12-07T09:48:41Z
 - carried by: Rappler
@@ -175,7 +255,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Sol Iglesias, an assistant professor of political science at the University of the Philippines Diliman, takes the witness stand after examining the patterns and factors that shaped Duterte’s war on drugs, including the escalation and de-escalation of killings
 
-### 13. No Metro Manila water crisis expected despite Super El Niño – MWSS
+### 21. No Metro Manila water crisis expected despite Super El Niño – MWSS
 - key: `258bc17bb7cc58f7`
 - source: Rappler (ground), beat World & Underreported, published 2026-12-07T09:01:35Z
 - carried by: Rappler
@@ -185,7 +265,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: 'We don't see any problem next year. We are very confident actually that we will not have any water crisis in Metro Manila,' says Metropolitan Waterworks and Sewerage System Chief Regulator Patrick Ty
 
-### 14. Ex-Sabah Umno grassroots leader suspected mastermind of drug ring using military assets
+### 22. Ex-Sabah Umno grassroots leader suspected mastermind of drug ring using military assets
 - key: `6ea861b6e10a0284`
 - source: Malaysiakini (ground), beat World & Underreported, published 2026-12-07T08:43:50Z
 - carried by: Malaysiakini
@@ -195,7 +275,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Police on the hunt for Devid Udin, two others, IGP says.
 
-### 15. PM calls for negotiations to preserve Tambun cave monastery
+### 23. PM calls for negotiations to preserve Tambun cave monastery
 - key: `ee7323bfa271cbc0`
 - source: Malaysiakini (ground), beat World & Underreported, published 2026-12-07T08:37:40Z
 - carried by: Malaysiakini
@@ -205,105 +285,25 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Address matter with due consideration for site's historical, heritage value – Anwar.
 
-### 16. End-to-end encryption no barrier to action against online offences - Teo
-- key: `6a3c744eff78300d`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-07T08:10:35Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/890664-end-to-end-encryption-no-barrier-to-action-against-online-offences-teo
-- photo: https://s.malaysiakini.com/i/V9ngo0k2zVFCADYhBfzSOTRhqls=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/81a40cdb613670446bba23ddb76ace96.png
-- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+### 24. Why Trump’s “Board of Peace” Is Sending Moroccan Troops to Gaza
+- key: `d33efdd86fd5f8ac`
+- source: The Intercept (investigative), beat Money & Power, published 2026-12-07T11:07:00Z
+- carried by: The Intercept
+- link: https://theintercept.com/2026/12/07/trump-board-peace-gaza-israel-morocco/
+- photo: https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2307428068-e1796421211967.jpg?fit=3000%2C1500
+- rule score: 8 (tier +3, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
-- text: Enforcement done based on complaints, digital evidence, findings from digital forensic analysis, says deputy minister.
+- text: The long U.S. push for Israeli dominance in the Middle East deepened ties with Morocco — so much that Moroccan soldiers are headed to Rafah. The post Why Trump’s “Board of Peace” Is Sending Moroccan Troops to Gaza appeared first on The Intercept .
 
-### 17. Rafizi warns vote-buying becoming normalised as campaign costs soar
-- key: `c4b204c7112aa2b3`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-07T06:55:23Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/890655-rafizi-warns-vote-buying-becoming-normalised-as-campaign-costs-soar
-- photo: https://s.malaysiakini.com/i/d786ppE-k6Ku_g6GzhUa4Uqf2qc=/900x0/filters:strip_exif()/file/attachments/orphans/ruff2_763255.jpeg
-- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+### 25. Fraud, Politics and the Vilification of Immigrants: What Really Happened in Ohio’s Medicaid System?
+- key: `7739216c6a06e599`
+- source: ProPublica (investigative), beat Money & Power, published 2026-12-07T11:00:00Z
+- carried by: ProPublica
+- link: https://www.propublica.org/article/medicaid-fraud-ohio-somali-home-healthcare
+- photo: https://www.propublica.org/wp-content/uploads/2026/12/ohio_fraud_SQUARE3_maxHeight_3000_maxWidth_3000.jpg?resize=1600,1600
+- rule score: 9 (tier +3, controversy words +1, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
-- text: Bersama reports RM537k spent in Malacca polls, will seek role in consultations on proposed Political Financing Act.
-
-### 18. PAC presses Defence Ministry to resolve missile contract as LCS handover nears
-- key: `fb819bad08ff784b`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-07T06:00:04Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/890645-pac-presses-defence-ministry-to-resolve-missile-contract-as-lcs-handover-nears
-- photo: https://s.malaysiakini.com/i/nhDtFb6Dmr8_4HHlkg9aXpgREYc=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2022/10/8afcff62f64e73cb81c8c87dac9ec361.jpg
-- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: Committee calls for diplomatic negotiations, legal action, and tighter safeguards following Norway's missile export restrictions.
-
-### 19. Opposition MP questions why Loke's seat remains on cabinet bench
-- key: `c1553c9f5069eada`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-07T05:58:36Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/890651-opposition-mp-questions-why-lokes-seat-remains-on-cabinet-bench
-- photo: https://s.malaysiakini.com/i/swXI36W45WOMoaG7gCTTzcXrLZM=/900x0/filters:strip_exif()/file/attachments/orphans/afsdasdadasd_800299.png
-- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: PARLIAMENT | Ronald says arrangement contradicts Federal Constitution.
-
-### 20. [EDITORIAL] Ano ang strategy sa likod ng selective amnesia ni Sara Duterte?
-- key: `32d905a9b9513b3d`
-- source: Rappler (ground), beat World & Underreported, published 2026-12-07T05:49:43Z
-- carried by: Rappler
-- link: https://www.rappler.com/voices/editorials/sara-duterte-strategy-selective-amnesia-filipino-version/
-- photo: https://www.rappler.com/tachyon/2026/12/animated-Sara-Duterte-Senate-hearing-December-7-2026.gif
-- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: Bakit tumaya si Sara Duterte sa isang dehadong sugal?
-
-### 21. FACT CHECK: Duterte not released; ICC trial is ongoing
-- key: `16827fb71ff6cd26`
-- source: Rappler (ground), beat World & Underreported, published 2026-12-07T05:30:03Z
-- carried by: Rappler
-- link: https://www.rappler.com/newsbreak/fact-check/rodrigo-duterte-not-released-icc-trial-ongoing/
-- photo: https://www.rappler.com/tachyon/2026/12/fact-check-inline-duterte-released-icc.jpg
-- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: Former president Rodrigo Duterte’s trial for his crimes against humanity case has been ongoing since November 30, and no verdict has been released
-
-### 22. Death of alleged UP hazing victim Nico Sebastian Roque: What we know
-- key: `07516976c7e2c737`
-- source: Rappler (ground), beat World & Underreported, published 2026-12-07T04:45:37Z
-- carried by: Rappler
-- link: https://www.rappler.com/people/crimes/things-to-know-nico-sebastian-roque-alleged-hazing-death/
-- photo: https://www.rappler.com/tachyon/2026/12/Nico-Basti-Roque.jpg
-- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: The mother of Nico Sebastian ‘Basti’ Roque says the University of the Philippines Diliman student was ‘sanctioned’ by his fraternity, Upsilon Sigma Phi, days before his death. She calls on Upsilon members to tell the truth.
-
-### 23. Fuel prices rise on December 8, ending weeks of rollbacks
-- key: `b9b33e6c82284e66`
-- source: Rappler (ground), beat World & Underreported, published 2026-12-07T04:01:03Z
-- carried by: Rappler
-- link: https://www.rappler.com/business/fuel-prices-adjustments-december-8-2026/
-- photo: https://www.rappler.com/tachyon/2026/03/fuel-price-increase-manila-march-17-2026-001-scaled.jpg
-- rule score: 10 (tier +4, hidden words +1, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: Energy Secretary Sharon Garin cites three reasons for the price increase
-
-### 24. Guan Eng wants RM84m compensation given to 420k SPM resit candidates for mental anguish
-- key: `565358bef95b531b`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-07T03:37:35Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/890635-guan-eng-wants-rm84m-compensation-for-420k-spm-resit-candidates-for-mental-anguish
-- photo: https://s.malaysiakini.com/i/n-Zks_H3pOOV0J7o6oX2vntoEzY=/900x0/filters:strip_exif()/file/1163/d1af48095f811fcf71c0d4e3dc8e4c9e.jpeg
-- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: This will show a genuine empathy for the students, says ex-minister.
-
-### 25. What we know: China research ships off the coast of Ilocos Norte, Batanes
-- key: `2c3908bcbb9e7902`
-- source: Rappler (ground), beat World & Underreported, published 2026-12-07T01:52:20Z
-- carried by: Rappler
-- link: https://www.rappler.com/philippines/things-to-know-china-research-ship-batanes-ilocos-norte-december-2026/
-- photo: https://www.youtube.com/embed/Jhphv4YYXLA
-- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: The Philippine Coast Guard says at least three Chinese ‘research and test’ vessels are in waters off the coast of Batanes and Ilocos Norte, the home province of President Marcos
+- text: The post Fraud, Politics and the Vilification of Immigrants: What Really Happened in Ohio’s Medicaid System? appeared first on ProPublica .
 
 ### 26. Inside the Secret Grand Jury Fishing for Info on Fergie Chambers’s Posts About Gaza
 - key: `7557357359c07f46`
@@ -325,7 +325,27 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: A pair of new studies probe the mysteries of anhydrobiosis, a state of suspended animation that allows tardigrades to endure without water for decades, or perhaps centuries.
 
-### 28. Donate to ICIJ
+### 28. “We’ve Gone Backward”: How Pete Hegseth Is Unraveling Efforts to Prevent Military Sexual Assault
+- key: `ab9e435bf1c56af1`
+- source: ProPublica (investigative), beat Money & Power, published 2026-12-07T10:00:00Z
+- carried by: ProPublica
+- link: https://www.propublica.org/article/sexual-violence-military-reforms-pete-hegseth
+- photo: https://www.propublica.org/wp-content/uploads/2026/12/20261204-samilitary.jpg?resize=2000,1333
+- rule score: 8 (tier +3, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: The post “We’ve Gone Backward”: How Pete Hegseth Is Unraveling Efforts to Prevent Military Sexual Assault appeared first on ProPublica .
+
+### 29. Help Us Report on Military Sexual Violence and the Challenges Women in Uniform Face Under Trump
+- key: `a162713174ba0f1e`
+- source: ProPublica (investigative), beat Money & Power, published 2026-12-07T09:55:00Z
+- carried by: ProPublica
+- link: https://www.propublica.org/getinvolved/sexual-violence-military-callout
+- photo: https://www.propublica.org/wp-content/uploads/2026/12/20261204-samilitary-callout02.jpg?resize=2000,1333
+- rule score: 8 (tier +3, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: The post Help Us Report on Military Sexual Violence and the Challenges Women in Uniform Face Under Trump appeared first on ProPublica .
+
+### 30. Donate to ICIJ
 - key: `517cae5fa534e9b4`
 - source: ICIJ (investigative), beat Money & Power, published unknown
 - carried by: ICIJ
@@ -334,24 +354,4 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - rule score: 6 (tier +3, few outlets +2, photo +1)
 - status: Unconfirmed until checked
 - text: Support our journalism.
-
-### 29. Weekend reads: Retraction Watch’s parent nonprofit wins Einstein Award; 20,000 journals boast dubious ‘impact factors’; ‘The edge of AI chaos’
-- key: `80cdd91d50547b66`
-- source: Retraction Watch (independent), beat Science & Tech, published 2026-12-05T11:00:00Z
-- carried by: Retraction Watch
-- link: https://retractionwatch.com/2026/12/05/weekend-reads-retraction-watchs-parent-nonprofit-wins-einstein-award-20000-journals-boast-dubious-impact-factors-the-edge-of-ai-chaos/
-- photo: https://retractionwatch.com/wp-content/uploads/2024/01/rw.jpeg
-- rule score: 6 (tier +2, controversy words +1, few outlets +2, photo +1)
-- status: Unconfirmed until checked
-- text: If your week flew by — we know ours did — catch up here with what you might have missed. The Center for Scientific Integrity, the parent nonprofit of Retraction Watch, is honored to be this year’s institutional winner of the Einstein Foundation Award for Promoting Quality in Research. The week at Retraction Watch featured: … Continue reading Weekend reads: Retraction Watch’s parent nonprofit wins Einstein Award; 20,000 journals boast dubious ‘impact factors’; ‘The edge of AI chaos’
-
-### 30. A Parent Raised Concerns About a Private School. His Son Wasn’t Allowed to Return.
-- key: `000913519eb1f8cd`
-- source: ProPublica (investigative), beat Money & Power, published 2026-12-05T10:00:00Z
-- carried by: ProPublica
-- link: https://www.propublica.org/article/private-school-enrollment-contracts-expulsions
-- photo: https://www.propublica.org/wp-content/uploads/2026/11/20261111-Gordon-vouchers-expulsions-3x2_maxHeight_3000_maxWidth_3000.jpg?resize=2000,1333
-- rule score: 6 (tier +3, few outlets +2, photo +1)
-- status: Unconfirmed until checked
-- text: The post A Parent Raised Concerns About a Private School. His Son Wasn’t Allowed to Return. appeared first on ProPublica .
 

@@ -1,6 +1,6 @@
-# Unhidden News shortlist 2026-12-07T13:06Z
+# Unhidden News shortlist 2026-12-07T23:03Z
 
-Made 2026-12-07T13:06:37Z by the rules in `pipeline/rules.json` (no AI). 30 of 171 new finds. Full instructions: `PICKS.md` on the `main` branch.
+Made 2026-12-07T23:03:45Z by the rules in `pipeline/rules.json` (no AI). 30 of 201 new finds. Full instructions: `PICKS.md` on the `main` branch.
 
 ## Your job: pick up to 12 stories, best first
 
@@ -61,161 +61,71 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - carried by: Malaysiakini
 - link: https://www.malaysiakini.com/news/890646-three-teachers-face-24-charges-over-spm-leak-court-denies-bail
 - photo: https://s.malaysiakini.com/i/i6VPiKFciKeNMgxu41SJ8bwLyd0=/900x0/filters:strip_exif()/file/attachments/orphans/3individuals1_374533.jpg
-- rule score: 12 (tier +4, controversy words +3, few outlets +2, fresh +2, photo +1)
+- rule score: 11 (tier +4, controversy words +3, few outlets +2, fresh +1, photo +1)
 - status: Unconfirmed until checked
 - text: Judge says the highly extraordinary nature of the case warrants bail denial.
 
-### 2. FACT CHECK: Supreme Court did not order arrest of Raffy and Jocelyn Tulfo
-- key: `c232aae9e7aea6fc`
-- source: Rappler (ground), beat World & Underreported, published 2026-12-07T08:36:48Z
-- carried by: Rappler
-- link: https://www.rappler.com/newsbreak/fact-check/supreme-court-no-order-arrest-raffy-jocelyn-tulfo/
-- photo: https://www.rappler.com/tachyon/2026/12/2023-fact-check-full-post-raffy-jocelyn-tulfo-arrest.jpg
-- rule score: 11 (tier +4, controversy words +2, few outlets +2, fresh +2, photo +1)
+### 2. ‘War Thunder’ Forum, Famous for Leaking Government Secrets, Is Shutting Down
+- key: `fce003522375d033`
+- source: 404 Media (investigative), beat Science & Tech, published 2026-12-07T20:52:13Z
+- carried by: 404 Media
+- link: https://www.404media.co/war-thunder-shutting-down/
+- photo: https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/WarThunder.jpg
+- rule score: 10 (tier +3, hidden words +1, controversy words +1, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
-- text: No reports confirm any active arrest warrants against the couple
+- text: The forum for the video game War Thunder is shutting down after more than a decade.
 
-### 3. 2027 Politics Watch: From over 60 pending court cases to 2,363 voter cards found in Lagos
-- key: `e1b5f850d98df765`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-07T09:31:58Z
-- carried by: Premium Times
-- link: https://www.premiumtimesng.com/news/top-news/930670-2027-politics-watch-from-over-60-pending-court-cases-to-2363-voter-cards-found-in-lagos.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2026/12/936665088_2003913690582819_7925143070929448710_n-1-e1796635777258.jpg
-- rule score: 11 (tier +4, controversy words +2, few outlets +2, fresh +2, photo +1)
+### 3. SEC Charges Recently Extradited Russian National in $40 Million Fake CD Investment Scheme
+- key: `dfee031c8b38dc24`
+- source: SEC (primary), beat Money & Power, published 2026-12-07T17:58:00Z
+- carried by: SEC
+- link: https://www.sec.gov/newsroom/press-releases/2026-124-sec-charges-recently-extradited-russian-national-40-million-fake-cd-investment-scheme
+- photo: https://www.sec.gov/files/styles/open_graph/public/images/social-media-card-press-release.png?itok=1Ho6-daG
+- rule score: 11 (tier +3, controversy words +3, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
-- text: INEC says it has received full election funding and completed nine of its 14 timetable milestones, as opposition parties seek visa restrictions over alleged judicial misconduct and presidential candidates outline competing economic policies. The post 2027 Politics Watch: From over 60 pending court cases to 2,363 voter cards found in Lagos appeared first on Premium Times Nigeria .
+- text: The Securities and Exchange Commission today charged Viacheslav Slabenko, a Russian national who was recently extradited to the United States, for his alleged role in a long-running fraudulent scheme that used websites offering fake certificates of…
 
-### 4. Jail SPM leakers and parents who bought them for life: Kudat MP
-- key: `c9205450a101823b`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-07T08:10:55Z
+### 4. Washington Return Preparer Indicted for Conspiracy and Preparing False Tax Returns
+- key: `e0132a40cd9332f1`
+- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-07T12:00:00Z
+- carried by: U.S. Department of Justice
+- link: https://www.justice.gov/opa/pr/washington-return-preparer-indicted-conspiracy-and-preparing-false-tax-returns
+- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
+- rule score: 11 (tier +3, controversy words +3, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: An indictment was unsealed today in the District of Colorado charging a Washington tax preparer with conspiring to defraud the IRS and preparing false tax returns.
+
+### 5. Bursa Malaysia seeks court order for payment of outstanding Zetrix dividends
+- key: `e4b792ee53a0fe01`
+- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-07T13:20:00Z
 - carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/890668-jail-spm-leakers-and-parents-who-bought-them-kudat-mp
-- photo: https://s.malaysiakini.com/i/bXmbb0atChMKIcfzODYXDkxQosc=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/02/b6f02ac2a0c82bd21600a55786448f66.jpg
+- link: https://www.malaysiakini.com/news/890704-bursa-malaysia-seeks-court-order-for-payment-of-outstanding-zetrix-dividends
+- photo: https://s.malaysiakini.com/i/BUnba4_GlvffIQOy4eOev5dMaeQ=/900x0/filters:strip_exif()/file/attachments/orphans/ZetrixAIasdsdsd_308702.png
 - rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
-- text: PARLIAMENT | 'If we can put them in jail, put them away for a lifetime.'
+- text: Bid arises from firm's failure to pay its final single-tier dividend.
 
-### 5. Edu Ministry to rotate officers handling SPM exam papers every 3-5 years
-- key: `aab53232c71743e5`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-07T05:51:32Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/890648-edu-ministry-to-rotate-officers-handling-spm-exam-papers-every-3-5-years
-- photo: https://s.malaysiakini.com/i/UutyTBo1qieQFJiGlwHKrmoD7B4=/900x0/filters:strip_exif()/file/attachments/orphans/edu12_840918.jpg
-- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
+### 6. Hegseth’s Boat Strike Campaign Has Killed More Than 250 Civilians
+- key: `1d0d54fdb38d6a16`
+- source: The Intercept (investigative), beat Money & Power, published 2026-12-07T17:25:21Z
+- carried by: The Intercept
+- link: https://theintercept.com/2026/12/07/boat-strike-250-deaths/
+- photo: https://theintercept.com/wp-content/uploads/2026/12/Screenshot-2026-12-06-at-8.51.09-PM.jpg?fit=1084%2C564
+- rule score: 10 (tier +3, controversy words +2, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
-- text: PARLIAMENT | This is part of tightening security measures following recent leaks.
+- text: “Everything about these attacks is criminal,” a defense official said. “And one day, Hegseth is going to be forced to answer for it.” The post Hegseth’s Boat Strike Campaign Has Killed More Than 250 Civilians appeared first on The Intercept .
 
-### 6. Death of alleged UP hazing victim Nico Sebastian Roque: What we know
-- key: `07516976c7e2c737`
-- source: Rappler (ground), beat World & Underreported, published 2026-12-07T04:45:37Z
-- carried by: Rappler
-- link: https://www.rappler.com/people/crimes/things-to-know-nico-sebastian-roque-alleged-hazing-death/
-- photo: https://www.rappler.com/tachyon/2026/12/Nico-Basti-Roque.jpg
-- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
+### 7. 31 Foreign Nationals, Including Illegal Aliens, Indicted in $730M ACA Enrollment Fraud Scheme
+- key: `ee05fefa1aa52aa4`
+- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-07T12:00:00Z
+- carried by: U.S. Department of Justice
+- link: https://www.justice.gov/opa/pr/31-foreign-nationals-including-illegal-aliens-indicted-730m-aca-enrollment-fraud-scheme
+- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
+- rule score: 11 (tier +3, controversy words +3, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
-- text: The mother of Nico Sebastian ‘Basti’ Roque says the University of the Philippines Diliman student was ‘sanctioned’ by his fraternity, Upsilon Sigma Phi, days before his death. She calls on Upsilon members to tell the truth.
+- text: Thirty-one foreign nationals from South America were indicted in the Western District of Missouri for their role in a sprawling and complex conspiracy to defraud the federal government, health insurance companies, state insurance regulators, and an online testing company.
 
-### 7. Fuel prices rise on December 8, ending weeks of rollbacks
-- key: `b9b33e6c82284e66`
-- source: Rappler (ground), beat World & Underreported, published 2026-12-07T04:01:03Z
-- carried by: Rappler
-- link: https://www.rappler.com/business/fuel-prices-adjustments-december-8-2026/
-- photo: https://www.rappler.com/tachyon/2026/03/fuel-price-increase-manila-march-17-2026-001-scaled.jpg
-- rule score: 10 (tier +4, hidden words +1, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: Energy Secretary Sharon Garin cites three reasons for the price increase
-
-### 8. Slower growth is a price worth paying to clean up government – BSP chief
-- key: `9624c886b7bbb1f3`
-- source: Rappler (ground), beat World & Underreported, published 2026-12-07T01:10:44Z
-- carried by: Rappler
-- link: https://www.rappler.com/business/bangko-sentral-pilipinas-slow-growth-interest-rate-hike-government-corruption/
-- photo: https://www.rappler.com/tachyon/2023/10/In-this-economy-anemic-investments-PH-October-27-2023.jpg
-- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: The central bank governor sees room for further rate hikes to tame stubborn inflation, even as the fallout from recent corruption scandals weigh on economic growth
-
-### 9. The War Beneath Their Feet: Two years after Assad’s fall, landmines kill civilians and threaten Syria’s recovery
-- key: `c9e73388947840c3`
-- source: ReliefWeb (primary), beat World & Underreported, published 2026-12-07T00:48:14Z
-- carried by: ReliefWeb
-- link: https://reliefweb.int/report/syrian-arab-republic/war-beneath-their-feet-two-years-after-assads-fall-landmines-kill-civilians-and-threaten-syrias-recovery
-- photo: https://reliefweb.int/modules/custom/reliefweb_meta/images/icons/Syrian_AR_SYR.png
-- rule score: 10 (tier +3, controversy words +3, few outlets +2, fresh +1, photo +1)
-- status: Unconfirmed until checked
-- text: Country: Syrian Arab Republic Source: HALO Trust Damascus, 4 December 2026: Two years after the fall of Bashar al-Assad's regime landmines and unexploded ordnance (UXO) continue to kill and maim civilians across Syria, threatening lives and holding back reconstruction and recovery. Following 14 years of conflict, Syria remains one of the most landmine-contaminated countries in the world. Explosive ordnance casualties have risen sharply over the past two years as more than 1.2 million refugees and 1.9 million internally displaced people returned home, often travelling through unfamiliar territory littered with bombs, rockets, missiles and grenades. “Most civilians are unaware of the life-threatening explosives which still lie hidden in rubble, crop fields, homes and school grounds, or strewn along roadsides. Someone - often a child - is killed or injured every six hours by these...
-
-### 10. 2027: Despite court ruling on SDP ticket, Adebayo promises free education, N200 petrol
-- key: `600834eb36b61fdc`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-06T16:25:52Z
-- carried by: Premium Times
-- link: https://www.premiumtimesng.com/news/top-news/930512-2027-despite-court-ruling-on-sdp-ticket-adebayo-promises-free-education-n200-petrol.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2026/10/unnamed-4.jpg
-- rule score: 10 (tier +4, controversy words +2, few outlets +2, fresh +1, photo +1)
-- status: Unconfirmed until checked
-- text: Mr Adebayo made the declaration of his policy promises at an SDP town hall meeting in Jalingo, Taraba State The post 2027: Despite court ruling on SDP ticket, Adebayo promises free education, N200 petrol appeared first on Premium Times Nigeria .
-
-### 11. PDP, stakeholders hail court ruling disarming Ebonyi security outfit
-- key: `bc2397b138673c45`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-05T14:52:48Z
-- carried by: Premium Times
-- link: https://www.premiumtimesng.com/news/more-news/930339-pdp-stakeholders-hail-court-ruling-disarming-ebonyi-security-outfit.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2022/05/Screenshot-502.png
-- rule score: 10 (tier +4, controversy words +3, few outlets +2, photo +1)
-- status: Unconfirmed until checked
-- text: Justice Hilary Oshomah, on Thursday in Abakaliki, issued a perpetual injunction restraining the state government-backed Neighbourhood Security Watch from bearing firearms. The post PDP, stakeholders hail court ruling disarming Ebonyi security outfit appeared first on Premium Times Nigeria .
-
-### 12. MCMC obtains interim injunction against Albert over grossly offensive content
-- key: `e249ab47e35022ce`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-07T13:00:00Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/890706-mcmc-obtains-interim-injunction-against-albert-over-grossly-offensive-content
-- photo: https://s.malaysiakini.com/i/fMLO2e-kQe1s70pkLO9MWqkwyR8=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/03/7720a19454c3238f5bbbc0f222023188.jpg
-- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: Order takes effect from today.
-
-### 13. Exhibition of 1MDB-related artworks draws nearly 1,000 visitors in a week
-- key: `7d5ab4186d8a136b`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-07T12:30:00Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/890701-exhibition-of-1mdb-related-artworks-draws-nearly-1000-visitors-in-a-week
-- photo: https://s.malaysiakini.com/i/Kcciuly5RIj9oL7oJo6EXGe1_Vc=/900x0/filters:strip_exif()/file/attachments/orphans/AzreenMadzlan8_358281.jpg
-- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: 'Every painting carries value and meaning.'
-
-### 14. Proposal to teach 'Thirukkural', Confucianism in schools sparks war of words in Dewan
-- key: `3c8b18f921bdaff6`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-07T12:12:52Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/890693-proposal-to-teach-thirukkural-confucianism-in-schools-sparks-war-of-words-in-dewan
-- photo: https://s.malaysiakini.com/i/6dJ5sf0lU0uCKS1yIdyHu4HlrdI=/900x0/filters:strip_exif()/file/attachments/orphans/New-Big-Picture-03112026-20_762769.jpg
-- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: PARLIAMENT | Rayer explains the teachings have no religious elements, PAS MPs insist otherwise.
-
-### 15. Student groups sceptical of UUCA amendments, insist on full abolishment
-- key: `087b8a5620441e32`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-07T12:00:00Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/890683-student-groups-sceptical-of-uuca-amendments-insist-on-full-abolishment
-- photo: https://s.malaysiakini.com/i/FnTc1peJp7HQSnG5tfauGCeVlOs=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/02/fd64aae04908c08a8657140f80890e60.jpg
-- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: They say changes will not necessarily address the culture of control.
-
-### 16. Preparing to commit illicit sex: Teens sentenced to public whipping
-- key: `46de82f412dc0439`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-07T11:56:17Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/890691-preparing-to-commit-illicit-sex-teens-sentenced-to-public-whipping
-- photo: https://s.malaysiakini.com/i/m2Iu6PC1ze08UhCEX5LryfFCSTM=/900x0/filters:strip_exif()/file/1307/a21a0e2836057f4b10e8c8081bac3ce2.jpeg
-- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: Couple spotted behaving suspiciously in Besut recreational area.
-
-### 17. Sandiganbayan issues hold departure order vs Legarda, Leviste, Cusi
+### 8. Sandiganbayan issues hold departure order vs Legarda, Leviste, Cusi
 - key: `73ffaf595dc9505a`
 - source: Rappler (ground), beat World & Underreported, published 2026-12-07T11:32:55Z
 - carried by: Rappler
@@ -225,67 +135,127 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The hold departure order against Senator Loren Legarda and Batangas 1st District Representative Leandro Leviste, who are currently abroad, will take effect upon their return to the Philippines
 
-### 18. UP forms special investigating committee to probe Basti Roque’s death
-- key: `a5a998eb304ffef8`
-- source: Rappler (ground), beat World & Underreported, published 2026-12-07T10:30:00Z
+### 9. SEC Charges Co-Founders, Former CFO, and Tennessee-Based Whiskey Company Uncle Nearest for Fraudulently Inflating Millions of Dollars of Revenue to Attract Private Investors
+- key: `0d9496c758b29f0e`
+- source: SEC (primary), beat Money & Power, published 2026-12-07T17:09:00Z
+- carried by: SEC
+- link: https://www.sec.gov/newsroom/press-releases/2026-123-sec-charges-co-founders-former-cfo-tennessee-based-whiskey-company-uncle-nearest-fraudulently
+- photo: https://www.sec.gov/files/styles/open_graph/public/images/social-media-card-press-release.png?itok=1Ho6-daG
+- rule score: 11 (tier +3, controversy words +3, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: The Securities and Exchange Commission today charged co-founders Fawn and Keith Weaver, former CFO Michael Senzaki, and Shelbyville, Tennessee-based whiskey company Uncle Nearest for fraudulently raising more than $136 million from investors, many of…
+
+### 10. 2027 Politics Watch: From over 60 pending court cases to 2,363 voter cards found in Lagos
+- key: `e1b5f850d98df765`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-07T09:31:58Z
+- carried by: Premium Times
+- link: https://www.premiumtimesng.com/news/top-news/930670-2027-politics-watch-from-over-60-pending-court-cases-to-2363-voter-cards-found-in-lagos.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2026/12/936665088_2003913690582819_7925143070929448710_n-1-e1796635777258.jpg
+- rule score: 10 (tier +4, controversy words +2, few outlets +2, fresh +1, photo +1)
+- status: Unconfirmed until checked
+- text: INEC says it has received full election funding and completed nine of its 14 timetable milestones, as opposition parties seek visa restrictions over alleged judicial misconduct and presidential candidates outline competing economic policies. The post 2027 Politics Watch: From over 60 pending court cases to 2,363 voter cards found in Lagos appeared first on Premium Times Nigeria .
+
+### 11. FACT CHECK: Supreme Court did not order arrest of Raffy and Jocelyn Tulfo
+- key: `c232aae9e7aea6fc`
+- source: Rappler (ground), beat World & Underreported, published 2026-12-07T08:36:48Z
 - carried by: Rappler
-- link: https://www.rappler.com/philippines/metro-manila/university-forms-special-investigating-committee-nico-sebastian-roque-death/
-- photo: https://www.rappler.com/tachyon/2026/02/UP-Diliman.jpg
+- link: https://www.rappler.com/newsbreak/fact-check/supreme-court-no-order-arrest-raffy-jocelyn-tulfo/
+- photo: https://www.rappler.com/tachyon/2026/12/2023-fact-check-full-post-raffy-jocelyn-tulfo-arrest.jpg
+- rule score: 10 (tier +4, controversy words +2, few outlets +2, fresh +1, photo +1)
+- status: Unconfirmed until checked
+- text: No reports confirm any active arrest warrants against the couple
+
+### 12. The War Beneath Their Feet: Two years after Assad’s fall, landmines kill civilians and threaten Syria’s recovery
+- key: `c9e73388947840c3`
+- source: ReliefWeb (primary), beat World & Underreported, published 2026-12-07T00:48:14Z
+- carried by: ReliefWeb
+- link: https://reliefweb.int/report/syrian-arab-republic/war-beneath-their-feet-two-years-after-assads-fall-landmines-kill-civilians-and-threaten-syrias-recovery
+- photo: https://reliefweb.int/modules/custom/reliefweb_meta/images/icons/Syrian_AR_SYR.png
+- rule score: 10 (tier +3, controversy words +3, few outlets +2, fresh +1, photo +1)
+- status: Unconfirmed until checked
+- text: Country: Syrian Arab Republic Source: HALO Trust Damascus, 4 December 2026: Two years after the fall of Bashar al-Assad's regime landmines and unexploded ordnance (UXO) continue to kill and maim civilians across Syria, threatening lives and holding back reconstruction and recovery. Following 14 years of conflict, Syria remains one of the most landmine-contaminated countries in the world. Explosive ordnance casualties have risen sharply over the past two years as more than 1.2 million refugees and 1.9 million internally displaced people returned home, often travelling through unfamiliar territory littered with bombs, rockets, missiles and grenades. “Most civilians are unaware of the life-threatening explosives which still lie hidden in rubble, crop fields, homes and school grounds, or strewn along roadsides. Someone - often a child - is killed or injured every six hours by these...
+
+### 13. Two High Ranking Members of the United Cartels Charged with Drug Trafficking and Firearms Offenses as Part of Homeland Security Task Force Initiative
+- key: `94d9cf789964dbd7`
+- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-07T12:00:00Z
+- carried by: U.S. Department of Justice
+- link: https://www.justice.gov/opa/pr/two-high-ranking-members-united-cartels-charged-drug-trafficking-and-firearms-offenses-part
+- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
+- rule score: 10 (tier +3, controversy words +2, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: A federal grand jury in the District of Columbia returned a superseding indictment against Alfonso “Poncho” Fernandez Magallon and Alejandro “Aliquin” Valencia Ochoa, both of Los Reyes, Michoacán, Mexico, and high-ranking members of the United Cartels. Mexican authorities previously arrested Fernandez Magallon and he is currently in Mexican custody.
+
+### 14. [Pastilan] Sara Duterte’s testimony and the tale of the cheating husband
+- key: `7adbcd871b1e3ca9`
+- source: Rappler (ground), beat World & Underreported, published 2026-12-07T23:00:00Z
+- carried by: Rappler
+- link: https://www.rappler.com/voices/thought-leaders/pastilan-sara-duterte-testimony-tale-cheating-husband/
+- photo: https://www.youtube.com/embed/SpfzKlDPXGc
+- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Sara is advancing the extraordinary proposition that she is a stranger to her own fortune. The money, apparently, knows her, but she just doesn't know the money.
+
+### 15. 2027: Court nullifies NDC governorship candidate’s ticket
+- key: `2c22e641a1be20b5`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-07T20:54:53Z
+- carried by: Premium Times
+- link: https://www.premiumtimesng.com/news/top-news/930864-2027-court-nullifies-ndc-governorship-candidates-ticket.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2026/05/ndc-logo2.jpeg
 - rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
-- text: The five-person special investigating committee will be based at the University of the Philippines Manila
+- text: The court declared that another aspirant, not the one published by INEC, won the party governorship primary in Abia State. The post 2027: Court nullifies NDC governorship candidate’s ticket appeared first on Premium Times Nigeria .
 
-### 19. [Rappler’s Best] Davao’s infamous mayors
-- key: `ff7706b8939499cb`
-- source: Rappler (ground), beat World & Underreported, published 2026-12-07T10:00:00Z
-- carried by: Rappler
-- link: https://www.rappler.com/voices/newsletters/best-davao-mayors-simultaneous-sara-duterte-impeachment-rodrigo-icc-trial/
-- photo: https://www.rappler.com/tachyon/2026/12/china-coast-guard-water-cannon-devcember-6-2026.jpeg
-- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+### 16. Police train officers on election security management
+- key: `580fea297cf3b454`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-07T20:17:06Z
+- carried by: Premium Times
+- link: https://www.premiumtimesng.com/news/more-news/930861-police-train-officers-on-election-security-management.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2026/12/A-cross-section-of-participants-of-the-training-on-Election-Security-Management-in-Asaba-on-Monday-e1796674505646.jpg
+- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
-- text: The Dutertes are in the dock against the backdrop of a polarized nation that will be electing its new president in less than two years
+- text: “Officers were charged to reject inducements, resist political pressure and enforce the law impartially, irrespective of the status or political affiliation of those involved.” The post Police train officers on election security management appeared first on Premium Times Nigeria .
 
-### 20. Why Sol Iglesias’ testimony matters in Duterte’s ICC trial
-- key: `f632ba5a4ca73fca`
-- source: Rappler (ground), beat World & Underreported, published 2026-12-07T09:48:41Z
-- carried by: Rappler
-- link: https://www.rappler.com/philippines/sol-iglesias-witness-matters-icc-trial-rodrigo-duterte-case/
-- photo: https://www.rappler.com/tachyon/2021/12/duterte-bloody-trail.jpg
-- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+### 17. State Attorneys General Are Looking Into Apple Watch’s Always Listening AI Features
+- key: `4cff330368857899`
+- source: 404 Media (investigative), beat Science & Tech, published 2026-12-07T15:51:01Z
+- carried by: 404 Media
+- link: https://www.404media.co/state-attorneys-general-are-looking-into-apple-watchs-always-listening-ai-features/
+- photo: https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/02-1.jpg
+- rule score: 8 (tier +3, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
-- text: Sol Iglesias, an assistant professor of political science at the University of the Philippines Diliman, takes the witness stand after examining the patterns and factors that shaped Duterte’s war on drugs, including the escalation and de-escalation of killings
+- text: The comments come after 404 Media tested the new Apple Watch features Live Rewind and Siri Recap, which can constantly listen to people around the wearer. In our tests, it captured conversations in a cafe without peoples’ consent.
 
-### 21. No Metro Manila water crisis expected despite Super El Niño – MWSS
-- key: `258bc17bb7cc58f7`
-- source: Rappler (ground), beat World & Underreported, published 2026-12-07T09:01:35Z
-- carried by: Rappler
-- link: https://www.rappler.com/business/no-metro-manila-water-crisis-expected-super-el-nino-mwss/
-- photo: https://www.rappler.com/tachyon/2026/11/PH-PAST-EL-NINOS-NOV-25-2026.jpg
-- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+### 18. We Tested 20 Apps That Claim to Find Hidden Cameras: They Were Confusing, Often Unreliable, and Sometimes Useless
+- key: `09fd727ffca3bd1f`
+- source: EFF (independent), beat Science & Tech, published 2026-12-07T04:25:27Z
+- carried by: EFF
+- link: https://www.eff.org/deeplinks/2026/12/we-tested-20-apps-claim-find-hidden-cameras-they-were-confusing-often-unreliable
+- photo: https://www.eff.org/files/banner_library/hiddensurveillancecameras-appsearch.jpg
+- rule score: 8 (tier +2, controversy words +2, few outlets +2, fresh +1, photo +1)
 - status: Unconfirmed until checked
-- text: 'We don't see any problem next year. We are very confident actually that we will not have any water crisis in Metro Manila,' says Metropolitan Waterworks and Sewerage System Chief Regulator Patrick Ty
+- text: While surveillance is widespread in public spaces , most people expect privacy in their own homes, or in places they stay temporarily. Yet people have reported finding hidden cameras in Airbnbs, disguised as or within smoke detectors , clocks , alarm clocks , cell phone chargers , and even light bulbs. People experiencing intimate partner violence face the threat of these devices being hidden in their homes, giving their abuser access to sensitive conversations, video of other people in the home, or other information they’d like to remain private. Cameras of all sizes are easy to buy and install. As cybersecurity educators, we are regularly contacted by people who are concerned about the potential of recording devices in their home. A seemingly obvious solution to this threat is to use an app to detect the hidden cameras, and we’ve been asked if we recommend the use of these tools. We...
 
-### 22. Ex-Sabah Umno grassroots leader suspected mastermind of drug ring using military assets
-- key: `6ea861b6e10a0284`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-07T08:43:50Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/890674-ex-sabah-umno-grassroots-leader-suspected-mastermind-of-drug-ring-using-military-assets
-- photo: https://s.malaysiakini.com/i/Llv9yeUR84qrUhO6c6UyEYuQirk=/900x0/filters:strip_exif()/file/attachments/orphans/46745645654_474390.jpg
-- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+### 19. Andreas Malm’s Deportation From France Is an All-Out Attack on the Left
+- key: `8692a5e6f2cd9da2`
+- source: The Intercept (investigative), beat Money & Power, published 2026-12-07T18:23:26Z
+- carried by: The Intercept
+- link: https://theintercept.com/2026/12/07/andreas-malm-arrest-deportation-france/
+- photo: https://theintercept.com/wp-content/uploads/2026/12/GettyImages-1422672943-e1796660310199.jpg?fit=2850%2C1425
+- rule score: 8 (tier +3, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
-- text: Police on the hunt for Devid Udin, two others, IGP says.
+- text: The “How to Blow Up a Pipeline” author’s expulsion for supporting Palestine shows the hollowness of Western powers’ posturing as beacons of freedom. The post Andreas Malm’s Deportation From France Is an All-Out Attack on the Left appeared first on The Intercept .
 
-### 23. PM calls for negotiations to preserve Tambun cave monastery
-- key: `ee7323bfa271cbc0`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-07T08:37:40Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/890671-pm-calls-for-negotiations-to-preserve-tambun-cave-monastery
-- photo: https://s.malaysiakini.com/i/S_BBHMsSWZxhCWqsKNr6AGkAnSw=/900x0/filters:strip_exif()/file/attachments/orphans/anwar12_515020.jpg
-- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+### 20. Pennsylvania Woman Pleads Guilty to Defrauding Minnesota Medicaid Housing Services Program
+- key: `dc5057ca14d27508`
+- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-07T12:00:00Z
+- carried by: U.S. Department of Justice
+- link: https://www.justice.gov/opa/pr/pennsylvania-woman-pleads-guilty-defrauding-minnesota-medicaid-housing-services-program
+- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
+- rule score: 9 (tier +3, controversy words +1, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
-- text: Address matter with due consideration for site's historical, heritage value – Anwar.
+- text: A Pennsylvania woman pleaded guilty today to defrauding Minnesota’s Housing Stabilization Services (HSS) program out of more than $1.8 million by submitting fraudulent claims for services that were never provided. This case is part of the ongoing collaboration between the U.S. Attorney’s Office for the District of Minnesota and the Health Care Fraud Strike Force to combat prolific fraud on government programs in Minnesota.
 
-### 24. Why Trump’s “Board of Peace” Is Sending Moroccan Troops to Gaza
+### 21. Why Trump’s “Board of Peace” Is Sending Moroccan Troops to Gaza
 - key: `d33efdd86fd5f8ac`
 - source: The Intercept (investigative), beat Money & Power, published 2026-12-07T11:07:00Z
 - carried by: The Intercept
@@ -295,27 +265,47 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The long U.S. push for Israeli dominance in the Middle East deepened ties with Morocco — so much that Moroccan soldiers are headed to Rafah. The post Why Trump’s “Board of Peace” Is Sending Moroccan Troops to Gaza appeared first on The Intercept .
 
-### 25. Fraud, Politics and the Vilification of Immigrants: What Really Happened in Ohio’s Medicaid System?
+### 22. Colorado Man Convicted of Multiple Child Sexual Abuse Material Offenses, Including Production of SI-Generated Material
+- key: `f2d988a04e4a83ba`
+- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-07T12:00:00Z
+- carried by: U.S. Department of Justice
+- link: https://www.justice.gov/opa/pr/colorado-man-convicted-multiple-child-sexual-abuse-material-offenses-including-production-si
+- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
+- rule score: 9 (tier +3, controversy words +1, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Jon Carl Anderhub, 66, of Golden, Colorado, was convicted by a jury in the District of Colorado of two counts of receipt of child sexual abuse material (CSAM), one count of possession of CSAM, one count of access with intent to view CSAM, one count of production of obscene visual depictions of a minor engaging in sexually explicit conduct, and one count of possession of obscene visual depictions of a minor engaging in sexually explicit conduct.
+
+### 23. Fraud, Politics and the Vilification of Immigrants: What Really Happened in Ohio’s Medicaid System?
 - key: `7739216c6a06e599`
 - source: ProPublica (investigative), beat Money & Power, published 2026-12-07T11:00:00Z
 - carried by: ProPublica
 - link: https://www.propublica.org/article/medicaid-fraud-ohio-somali-home-healthcare
 - photo: https://www.propublica.org/wp-content/uploads/2026/12/ohio_fraud_SQUARE3_maxHeight_3000_maxWidth_3000.jpg?resize=1600,1600
-- rule score: 9 (tier +3, controversy words +1, few outlets +2, fresh +2, photo +1)
+- rule score: 8 (tier +3, controversy words +1, few outlets +2, fresh +1, photo +1)
 - status: Unconfirmed until checked
 - text: The post Fraud, Politics and the Vilification of Immigrants: What Really Happened in Ohio’s Medicaid System? appeared first on ProPublica .
 
-### 26. Inside the Secret Grand Jury Fishing for Info on Fergie Chambers’s Posts About Gaza
-- key: `7557357359c07f46`
-- source: The Intercept (investigative), beat Money & Power, published 2026-12-06T16:55:22Z
-- carried by: The Intercept
-- link: https://theintercept.com/2026/12/06/secret-grand-jury-fergie-chambers-gaza/
-- photo: https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2304447783-e1796395614335.jpg?fit=5638%2C2820
-- rule score: 8 (tier +3, hidden words +1, few outlets +2, fresh +1, photo +1)
+### 24. Apps for Detecting Hidden Cameras Generally Don't Work, EFF Report Finds
+- key: `9835599fd29963eb`
+- source: EFF (independent), beat Science & Tech, published 2026-12-07T20:00:33Z
+- carried by: EFF
+- link: https://www.eff.org/press/releases/apps-detecting-hidden-cameras-generally-dont-work-eff-report-finds
+- photo: https://www.eff.org/files/banner_library/hiddensurveillancecameras-appsearch.jpg
+- rule score: 7 (tier +2, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
-- text: Before the grand jury, a federal prosecutor asked two witnesses about Fergie Chambers’s social media posts and his ties to protests against Israel’s genocide in Gaza. The post Inside the Secret Grand Jury Fishing for Info on Fergie Chambers’s Posts About Gaza appeared first on The Intercept .
+- text: Poor-performing Apps Could Lull Vulnerable People into False Sense of Security SAN FRANCISCO – The top 20 hidden camera detector apps on the market are highly unreliable, potentially creating a dangerous false sense of security for users, a new report by the Electronic Frontier Foundation (EFF) found. “We’re concerned about people experiencing intimate partner violence and other vulnerable individuals facing the threat of spycams in their homes using these apps in an attempt to detect hidden cameras,” EFF Director of Cybersecurity Eva Galperin said. “If the apps fail to detect a camera that is present, and the person assumes there isn’t one in their home, they could find themselves in an even worse situation because the app gives them a false sense of security.” EFF tested 10 Android and 10 IOS apps to determine whether camera detector apps actually work as advertised. EFF found that,...
 
-### 27. This Animal Can Live Longer Than 1,000 Years, Scientists Discover
+### 25. Elsevier journal previously targeted by paper mills has retracted 136 papers this year
+- key: `cc887d1a95274c38`
+- source: Retraction Watch (independent), beat Science & Tech, published 2026-12-07T14:38:24Z
+- carried by: Retraction Watch
+- link: https://retractionwatch.com/2026/12/07/biomedicine-pharmacotherapy-elsevier-journal-paper-mills-retracted-136-papers-this-year/
+- photo: https://retractionwatch.com/wp-content/uploads/2026/12/biomedicine-pharmacotherapy.png
+- rule score: 8 (tier +2, controversy words +1, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Biomedicine and Pharmacotherapy has retracted 136 papers this year — the result of a “comprehensive review” of the journal’s contents by the research integrity team at Elsevier, which publishes the journal. “The review identified concerns with image integrity, authorship changes and citations,” an Elsevier spokesperson said. Of the 136 retractions, 71 notices cited concerns involving … Continue reading Elsevier journal previously targeted by paper mills has retracted 136 papers this year
+
+### 26. This Animal Can Live Longer Than 1,000 Years, Scientists Discover
 - key: `2fba1c892806e000`
 - source: 404 Media (investigative), beat Science & Tech, published 2026-12-06T04:41:24Z
 - carried by: 404 Media
@@ -325,13 +315,23 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: A pair of new studies probe the mysteries of anhydrobiosis, a state of suspended animation that allows tardigrades to endure without water for decades, or perhaps centuries.
 
+### 27. SBB Research Group, LLC; Samuel B. Barnett; Matthew Lawrence Aven
+- key: `4536f320f71cffce`
+- source: SEC litigation releases (primary), beat Courts & Filings, published 2026-12-07T19:25:14Z
+- carried by: SEC litigation releases
+- link: https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26703
+- photo: none
+- rule score: 7 (tier +3, few outlets +2, fresh +2)
+- status: Unconfirmed until checked
+- text: SBB Research Group, LLC; Samuel B. Barnett; Matthew Lawrence Aven
+
 ### 28. “We’ve Gone Backward”: How Pete Hegseth Is Unraveling Efforts to Prevent Military Sexual Assault
 - key: `ab9e435bf1c56af1`
 - source: ProPublica (investigative), beat Money & Power, published 2026-12-07T10:00:00Z
 - carried by: ProPublica
 - link: https://www.propublica.org/article/sexual-violence-military-reforms-pete-hegseth
 - photo: https://www.propublica.org/wp-content/uploads/2026/12/20261204-samilitary.jpg?resize=2000,1333
-- rule score: 8 (tier +3, few outlets +2, fresh +2, photo +1)
+- rule score: 7 (tier +3, few outlets +2, fresh +1, photo +1)
 - status: Unconfirmed until checked
 - text: The post “We’ve Gone Backward”: How Pete Hegseth Is Unraveling Efforts to Prevent Military Sexual Assault appeared first on ProPublica .
 
@@ -341,7 +341,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - carried by: ProPublica
 - link: https://www.propublica.org/getinvolved/sexual-violence-military-callout
 - photo: https://www.propublica.org/wp-content/uploads/2026/12/20261204-samilitary-callout02.jpg?resize=2000,1333
-- rule score: 8 (tier +3, few outlets +2, fresh +2, photo +1)
+- rule score: 7 (tier +3, few outlets +2, fresh +1, photo +1)
 - status: Unconfirmed until checked
 - text: The post Help Us Report on Military Sexual Violence and the Challenges Women in Uniform Face Under Trump appeared first on ProPublica .
 

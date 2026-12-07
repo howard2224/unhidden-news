@@ -1,9 +1,9 @@
 {
-  "shortlist_id": "2026-12-07T13:06Z",
-  "made_at": "2026-12-07T13:06:37Z",
+  "shortlist_id": "2026-12-07T23:03Z",
+  "made_at": "2026-12-07T23:03:45Z",
   "pick_count": 12,
   "how_to_pick": "Read PICKS.md on the main branch. Pick up to pick_count stories, best first, write picks.json on the news-picks branch, add a line to PICKS-LOG.md there, push.",
-  "candidate_count": 171,
+  "candidate_count": 201,
   "candidates": [
     {
       "key": "0868e1178caca0d8",
@@ -18,12 +18,12 @@
       "carried_by": [
         "Malaysiakini"
       ],
-      "rule_score": 12,
+      "rule_score": 11,
       "why_ranked": {
         "tier": 4,
         "controversy words": 3,
         "few outlets": 2,
-        "fresh": 2,
+        "fresh": 1,
         "photo": 1
       },
       "found_by": "feed",
@@ -34,220 +34,25 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "c232aae9e7aea6fc",
-      "title": "FACT CHECK: Supreme Court did not order arrest of Raffy and Jocelyn Tulfo",
-      "text": "No reports confirm any active arrest warrants against the couple",
-      "source": "Rappler",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-07T08:36:48Z",
-      "url": "https://www.rappler.com/newsbreak/fact-check/supreme-court-no-order-arrest-raffy-jocelyn-tulfo/",
-      "image_url": "https://www.rappler.com/tachyon/2026/12/2023-fact-check-full-post-raffy-jocelyn-tulfo-arrest.jpg",
+      "key": "fce003522375d033",
+      "title": "‘War Thunder’ Forum, Famous for Leaking Government Secrets, Is Shutting Down",
+      "text": "The forum for the video game War Thunder is shutting down after more than a decade.",
+      "source": "404 Media",
+      "source_kind": "investigative",
+      "beat": "Science & Tech",
+      "published": "2026-12-07T20:52:13Z",
+      "url": "https://www.404media.co/war-thunder-shutting-down/",
+      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/WarThunder.jpg",
       "carried_by": [
-        "Rappler"
-      ],
-      "rule_score": 11,
-      "why_ranked": {
-        "tier": 4,
-        "controversy words": 2,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "e1b5f850d98df765",
-      "title": "2027 Politics Watch: From over 60 pending court cases to 2,363 voter cards found in Lagos",
-      "text": "INEC says it has received full election funding and completed nine of its 14 timetable milestones, as opposition parties seek visa restrictions over alleged judicial misconduct and presidential candidates outline competing economic policies. The post 2027 Politics Watch: From over 60 pending court cases to 2,363 voter cards found in Lagos appeared first on Premium Times Nigeria .",
-      "source": "Premium Times",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-07T09:31:58Z",
-      "url": "https://www.premiumtimesng.com/news/top-news/930670-2027-politics-watch-from-over-60-pending-court-cases-to-2363-voter-cards-found-in-lagos.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/12/936665088_2003913690582819_7925143070929448710_n-1-e1796635777258.jpg",
-      "carried_by": [
-        "Premium Times"
-      ],
-      "rule_score": 11,
-      "why_ranked": {
-        "tier": 4,
-        "controversy words": 2,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "c9205450a101823b",
-      "title": "Jail SPM leakers and parents who bought them for life: Kudat MP",
-      "text": "PARLIAMENT | 'If we can put them in jail, put them away for a lifetime.'",
-      "source": "Malaysiakini",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-07T08:10:55Z",
-      "url": "https://www.malaysiakini.com/news/890668-jail-spm-leakers-and-parents-who-bought-them-kudat-mp",
-      "image_url": "https://s.malaysiakini.com/i/bXmbb0atChMKIcfzODYXDkxQosc=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/02/b6f02ac2a0c82bd21600a55786448f66.jpg",
-      "carried_by": [
-        "Malaysiakini"
-      ],
-      "rule_score": 10,
-      "why_ranked": {
-        "tier": 4,
-        "controversy words": 1,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "aab53232c71743e5",
-      "title": "Edu Ministry to rotate officers handling SPM exam papers every 3-5 years",
-      "text": "PARLIAMENT | This is part of tightening security measures following recent leaks.",
-      "source": "Malaysiakini",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-07T05:51:32Z",
-      "url": "https://www.malaysiakini.com/news/890648-edu-ministry-to-rotate-officers-handling-spm-exam-papers-every-3-5-years",
-      "image_url": "https://s.malaysiakini.com/i/UutyTBo1qieQFJiGlwHKrmoD7B4=/900x0/filters:strip_exif()/file/attachments/orphans/edu12_840918.jpg",
-      "carried_by": [
-        "Malaysiakini"
-      ],
-      "rule_score": 10,
-      "why_ranked": {
-        "tier": 4,
-        "controversy words": 1,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "07516976c7e2c737",
-      "title": "Death of alleged UP hazing victim Nico Sebastian Roque: What we know",
-      "text": "The mother of Nico Sebastian ‘Basti’ Roque says the University of the Philippines Diliman student was ‘sanctioned’ by his fraternity, Upsilon Sigma Phi, days before his death. She calls on Upsilon members to tell the truth.",
-      "source": "Rappler",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-07T04:45:37Z",
-      "url": "https://www.rappler.com/people/crimes/things-to-know-nico-sebastian-roque-alleged-hazing-death/",
-      "image_url": "https://www.rappler.com/tachyon/2026/12/Nico-Basti-Roque.jpg",
-      "carried_by": [
-        "Rappler"
-      ],
-      "rule_score": 10,
-      "why_ranked": {
-        "tier": 4,
-        "controversy words": 1,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "b9b33e6c82284e66",
-      "title": "Fuel prices rise on December 8, ending weeks of rollbacks",
-      "text": "Energy Secretary Sharon Garin cites three reasons for the price increase",
-      "source": "Rappler",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-07T04:01:03Z",
-      "url": "https://www.rappler.com/business/fuel-prices-adjustments-december-8-2026/",
-      "image_url": "https://www.rappler.com/tachyon/2026/03/fuel-price-increase-manila-march-17-2026-001-scaled.jpg",
-      "carried_by": [
-        "Rappler"
-      ],
-      "rule_score": 10,
-      "why_ranked": {
-        "tier": 4,
-        "hidden words": 1,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "9624c886b7bbb1f3",
-      "title": "Slower growth is a price worth paying to clean up government – BSP chief",
-      "text": "The central bank governor sees room for further rate hikes to tame stubborn inflation, even as the fallout from recent corruption scandals weigh on economic growth",
-      "source": "Rappler",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-07T01:10:44Z",
-      "url": "https://www.rappler.com/business/bangko-sentral-pilipinas-slow-growth-interest-rate-hike-government-corruption/",
-      "image_url": "https://www.rappler.com/tachyon/2023/10/In-this-economy-anemic-investments-PH-October-27-2023.jpg",
-      "carried_by": [
-        "Rappler"
-      ],
-      "rule_score": 10,
-      "why_ranked": {
-        "tier": 4,
-        "controversy words": 1,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "c9e73388947840c3",
-      "title": "The War Beneath Their Feet: Two years after Assad’s fall, landmines kill civilians and threaten Syria’s recovery",
-      "text": "Country: Syrian Arab Republic Source: HALO Trust Damascus, 4 December 2026: Two years after the fall of Bashar al-Assad's regime landmines and unexploded ordnance (UXO) continue to kill and maim civilians across Syria, threatening lives and holding back reconstruction and recovery. Following 14 years of conflict, Syria remains one of the most landmine-contaminated countries in the world. Explosive ordnance casualties have risen sharply over the past two years as more than 1.2 million refugees and 1.9 million internally displaced people returned home, often travelling through unfamiliar territory littered with bombs, rockets, missiles and grenades. “Most civilians are unaware of the life-threatening explosives which still lie hidden in rubble, crop fields, homes and school grounds, or strewn along roadsides. Someone - often a child - is killed or injured every six hours by these...",
-      "source": "ReliefWeb",
-      "source_kind": "primary",
-      "beat": "World & Underreported",
-      "published": "2026-12-07T00:48:14Z",
-      "url": "https://reliefweb.int/report/syrian-arab-republic/war-beneath-their-feet-two-years-after-assads-fall-landmines-kill-civilians-and-threaten-syrias-recovery",
-      "image_url": "https://reliefweb.int/modules/custom/reliefweb_meta/images/icons/Syrian_AR_SYR.png",
-      "carried_by": [
-        "ReliefWeb"
+        "404 Media"
       ],
       "rule_score": 10,
       "why_ranked": {
         "tier": 3,
-        "controversy words": 3,
+        "hidden words": 1,
+        "controversy words": 1,
         "few outlets": 2,
-        "fresh": 1,
+        "fresh": 2,
         "photo": 1
       },
       "found_by": "feed",
@@ -258,77 +63,107 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "600834eb36b61fdc",
-      "title": "2027: Despite court ruling on SDP ticket, Adebayo promises free education, N200 petrol",
-      "text": "Mr Adebayo made the declaration of his policy promises at an SDP town hall meeting in Jalingo, Taraba State The post 2027: Despite court ruling on SDP ticket, Adebayo promises free education, N200 petrol appeared first on Premium Times Nigeria .",
-      "source": "Premium Times",
+      "key": "dfee031c8b38dc24",
+      "title": "SEC Charges Recently Extradited Russian National in $40 Million Fake CD Investment Scheme",
+      "text": "The Securities and Exchange Commission today charged Viacheslav Slabenko, a Russian national who was recently extradited to the United States, for his alleged role in a long-running fraudulent scheme that used websites offering fake certificates of…",
+      "source": "SEC",
+      "source_kind": "primary",
+      "beat": "Money & Power",
+      "published": "2026-12-07T17:58:00Z",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-124-sec-charges-recently-extradited-russian-national-40-million-fake-cd-investment-scheme",
+      "image_url": "https://www.sec.gov/files/styles/open_graph/public/images/social-media-card-press-release.png?itok=1Ho6-daG",
+      "carried_by": [
+        "SEC"
+      ],
+      "rule_score": 11,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 3,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "e0132a40cd9332f1",
+      "title": "Washington Return Preparer Indicted for Conspiracy and Preparing False Tax Returns",
+      "text": "An indictment was unsealed today in the District of Colorado charging a Washington tax preparer with conspiring to defraud the IRS and preparing false tax returns.",
+      "source": "U.S. Department of Justice",
+      "source_kind": "primary",
+      "beat": "Courts & Filings",
+      "published": "2026-12-07T12:00:00Z",
+      "url": "https://www.justice.gov/opa/pr/washington-return-preparer-indicted-conspiracy-and-preparing-false-tax-returns",
+      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
+      "carried_by": [
+        "U.S. Department of Justice"
+      ],
+      "rule_score": 11,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 3,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "e4b792ee53a0fe01",
+      "title": "Bursa Malaysia seeks court order for payment of outstanding Zetrix dividends",
+      "text": "Bid arises from firm's failure to pay its final single-tier dividend.",
+      "source": "Malaysiakini",
       "source_kind": "ground",
       "beat": "World & Underreported",
-      "published": "2026-12-06T16:25:52Z",
-      "url": "https://www.premiumtimesng.com/news/top-news/930512-2027-despite-court-ruling-on-sdp-ticket-adebayo-promises-free-education-n200-petrol.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/10/unnamed-4.jpg",
+      "published": "2026-12-07T13:20:00Z",
+      "url": "https://www.malaysiakini.com/news/890704-bursa-malaysia-seeks-court-order-for-payment-of-outstanding-zetrix-dividends",
+      "image_url": "https://s.malaysiakini.com/i/BUnba4_GlvffIQOy4eOev5dMaeQ=/900x0/filters:strip_exif()/file/attachments/orphans/ZetrixAIasdsdsd_308702.png",
       "carried_by": [
-        "Premium Times"
+        "Malaysiakini"
       ],
       "rule_score": 10,
       "why_ranked": {
         "tier": 4,
+        "controversy words": 1,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "1d0d54fdb38d6a16",
+      "title": "Hegseth’s Boat Strike Campaign Has Killed More Than 250 Civilians",
+      "text": "“Everything about these attacks is criminal,” a defense official said. “And one day, Hegseth is going to be forced to answer for it.” The post Hegseth’s Boat Strike Campaign Has Killed More Than 250 Civilians appeared first on The Intercept .",
+      "source": "The Intercept",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2026-12-07T17:25:21Z",
+      "url": "https://theintercept.com/2026/12/07/boat-strike-250-deaths/",
+      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/Screenshot-2026-12-06-at-8.51.09-PM.jpg?fit=1084%2C564",
+      "carried_by": [
+        "The Intercept"
+      ],
+      "rule_score": 10,
+      "why_ranked": {
+        "tier": 3,
         "controversy words": 2,
         "few outlets": 2,
-        "fresh": 1,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "bc2397b138673c45",
-      "title": "PDP, stakeholders hail court ruling disarming Ebonyi security outfit",
-      "text": "Justice Hilary Oshomah, on Thursday in Abakaliki, issued a perpetual injunction restraining the state government-backed Neighbourhood Security Watch from bearing firearms. The post PDP, stakeholders hail court ruling disarming Ebonyi security outfit appeared first on Premium Times Nigeria .",
-      "source": "Premium Times",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-05T14:52:48Z",
-      "url": "https://www.premiumtimesng.com/news/more-news/930339-pdp-stakeholders-hail-court-ruling-disarming-ebonyi-security-outfit.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2022/05/Screenshot-502.png",
-      "carried_by": [
-        "Premium Times"
-      ],
-      "rule_score": 10,
-      "why_ranked": {
-        "tier": 4,
-        "controversy words": 3,
-        "few outlets": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "e249ab47e35022ce",
-      "title": "MCMC obtains interim injunction against Albert over grossly offensive content",
-      "text": "Order takes effect from today.",
-      "source": "Malaysiakini",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-07T13:00:00Z",
-      "url": "https://www.malaysiakini.com/news/890706-mcmc-obtains-interim-injunction-against-albert-over-grossly-offensive-content",
-      "image_url": "https://s.malaysiakini.com/i/fMLO2e-kQe1s70pkLO9MWqkwyR8=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/03/7720a19454c3238f5bbbc0f222023188.jpg",
-      "carried_by": [
-        "Malaysiakini"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 4,
-        "few outlets": 2,
         "fresh": 2,
         "photo": 1
       },
@@ -340,102 +175,22 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "7d5ab4186d8a136b",
-      "title": "Exhibition of 1MDB-related artworks draws nearly 1,000 visitors in a week",
-      "text": "'Every painting carries value and meaning.'",
-      "source": "Malaysiakini",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-07T12:30:00Z",
-      "url": "https://www.malaysiakini.com/news/890701-exhibition-of-1mdb-related-artworks-draws-nearly-1000-visitors-in-a-week",
-      "image_url": "https://s.malaysiakini.com/i/Kcciuly5RIj9oL7oJo6EXGe1_Vc=/900x0/filters:strip_exif()/file/attachments/orphans/AzreenMadzlan8_358281.jpg",
-      "carried_by": [
-        "Malaysiakini"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 4,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "3c8b18f921bdaff6",
-      "title": "Proposal to teach 'Thirukkural', Confucianism in schools sparks war of words in Dewan",
-      "text": "PARLIAMENT | Rayer explains the teachings have no religious elements, PAS MPs insist otherwise.",
-      "source": "Malaysiakini",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-07T12:12:52Z",
-      "url": "https://www.malaysiakini.com/news/890693-proposal-to-teach-thirukkural-confucianism-in-schools-sparks-war-of-words-in-dewan",
-      "image_url": "https://s.malaysiakini.com/i/6dJ5sf0lU0uCKS1yIdyHu4HlrdI=/900x0/filters:strip_exif()/file/attachments/orphans/New-Big-Picture-03112026-20_762769.jpg",
-      "carried_by": [
-        "Malaysiakini"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 4,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "087b8a5620441e32",
-      "title": "Student groups sceptical of UUCA amendments, insist on full abolishment",
-      "text": "They say changes will not necessarily address the culture of control.",
-      "source": "Malaysiakini",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
+      "key": "ee05fefa1aa52aa4",
+      "title": "31 Foreign Nationals, Including Illegal Aliens, Indicted in $730M ACA Enrollment Fraud Scheme",
+      "text": "Thirty-one foreign nationals from South America were indicted in the Western District of Missouri for their role in a sprawling and complex conspiracy to defraud the federal government, health insurance companies, state insurance regulators, and an online testing company.",
+      "source": "U.S. Department of Justice",
+      "source_kind": "primary",
+      "beat": "Courts & Filings",
       "published": "2026-12-07T12:00:00Z",
-      "url": "https://www.malaysiakini.com/news/890683-student-groups-sceptical-of-uuca-amendments-insist-on-full-abolishment",
-      "image_url": "https://s.malaysiakini.com/i/FnTc1peJp7HQSnG5tfauGCeVlOs=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/02/fd64aae04908c08a8657140f80890e60.jpg",
+      "url": "https://www.justice.gov/opa/pr/31-foreign-nationals-including-illegal-aliens-indicted-730m-aca-enrollment-fraud-scheme",
+      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
       "carried_by": [
-        "Malaysiakini"
+        "U.S. Department of Justice"
       ],
-      "rule_score": 9,
+      "rule_score": 11,
       "why_ranked": {
-        "tier": 4,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "46de82f412dc0439",
-      "title": "Preparing to commit illicit sex: Teens sentenced to public whipping",
-      "text": "Couple spotted behaving suspiciously in Besut recreational area.",
-      "source": "Malaysiakini",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-07T11:56:17Z",
-      "url": "https://www.malaysiakini.com/news/890691-preparing-to-commit-illicit-sex-teens-sentenced-to-public-whipping",
-      "image_url": "https://s.malaysiakini.com/i/m2Iu6PC1ze08UhCEX5LryfFCSTM=/900x0/filters:strip_exif()/file/1307/a21a0e2836057f4b10e8c8081bac3ce2.jpeg",
-      "carried_by": [
-        "Malaysiakini"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 4,
+        "tier": 3,
+        "controversy words": 3,
         "few outlets": 2,
         "fresh": 2,
         "photo": 1
@@ -476,17 +231,184 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "a5a998eb304ffef8",
-      "title": "UP forms special investigating committee to probe Basti Roque’s death",
-      "text": "The five-person special investigating committee will be based at the University of the Philippines Manila",
+      "key": "0d9496c758b29f0e",
+      "title": "SEC Charges Co-Founders, Former CFO, and Tennessee-Based Whiskey Company Uncle Nearest for Fraudulently Inflating Millions of Dollars of Revenue to Attract Private Investors",
+      "text": "The Securities and Exchange Commission today charged co-founders Fawn and Keith Weaver, former CFO Michael Senzaki, and Shelbyville, Tennessee-based whiskey company Uncle Nearest for fraudulently raising more than $136 million from investors, many of…",
+      "source": "SEC",
+      "source_kind": "primary",
+      "beat": "Money & Power",
+      "published": "2026-12-07T17:09:00Z",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-123-sec-charges-co-founders-former-cfo-tennessee-based-whiskey-company-uncle-nearest-fraudulently",
+      "image_url": "https://www.sec.gov/files/styles/open_graph/public/images/social-media-card-press-release.png?itok=1Ho6-daG",
+      "carried_by": [
+        "SEC"
+      ],
+      "rule_score": 11,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 3,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "e1b5f850d98df765",
+      "title": "2027 Politics Watch: From over 60 pending court cases to 2,363 voter cards found in Lagos",
+      "text": "INEC says it has received full election funding and completed nine of its 14 timetable milestones, as opposition parties seek visa restrictions over alleged judicial misconduct and presidential candidates outline competing economic policies. The post 2027 Politics Watch: From over 60 pending court cases to 2,363 voter cards found in Lagos appeared first on Premium Times Nigeria .",
+      "source": "Premium Times",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-07T09:31:58Z",
+      "url": "https://www.premiumtimesng.com/news/top-news/930670-2027-politics-watch-from-over-60-pending-court-cases-to-2363-voter-cards-found-in-lagos.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/12/936665088_2003913690582819_7925143070929448710_n-1-e1796635777258.jpg",
+      "carried_by": [
+        "Premium Times"
+      ],
+      "rule_score": 10,
+      "why_ranked": {
+        "tier": 4,
+        "controversy words": 2,
+        "few outlets": 2,
+        "fresh": 1,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "c232aae9e7aea6fc",
+      "title": "FACT CHECK: Supreme Court did not order arrest of Raffy and Jocelyn Tulfo",
+      "text": "No reports confirm any active arrest warrants against the couple",
       "source": "Rappler",
       "source_kind": "ground",
       "beat": "World & Underreported",
-      "published": "2026-12-07T10:30:00Z",
-      "url": "https://www.rappler.com/philippines/metro-manila/university-forms-special-investigating-committee-nico-sebastian-roque-death/",
-      "image_url": "https://www.rappler.com/tachyon/2026/02/UP-Diliman.jpg",
+      "published": "2026-12-07T08:36:48Z",
+      "url": "https://www.rappler.com/newsbreak/fact-check/supreme-court-no-order-arrest-raffy-jocelyn-tulfo/",
+      "image_url": "https://www.rappler.com/tachyon/2026/12/2023-fact-check-full-post-raffy-jocelyn-tulfo-arrest.jpg",
       "carried_by": [
         "Rappler"
+      ],
+      "rule_score": 10,
+      "why_ranked": {
+        "tier": 4,
+        "controversy words": 2,
+        "few outlets": 2,
+        "fresh": 1,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "c9e73388947840c3",
+      "title": "The War Beneath Their Feet: Two years after Assad’s fall, landmines kill civilians and threaten Syria’s recovery",
+      "text": "Country: Syrian Arab Republic Source: HALO Trust Damascus, 4 December 2026: Two years after the fall of Bashar al-Assad's regime landmines and unexploded ordnance (UXO) continue to kill and maim civilians across Syria, threatening lives and holding back reconstruction and recovery. Following 14 years of conflict, Syria remains one of the most landmine-contaminated countries in the world. Explosive ordnance casualties have risen sharply over the past two years as more than 1.2 million refugees and 1.9 million internally displaced people returned home, often travelling through unfamiliar territory littered with bombs, rockets, missiles and grenades. “Most civilians are unaware of the life-threatening explosives which still lie hidden in rubble, crop fields, homes and school grounds, or strewn along roadsides. Someone - often a child - is killed or injured every six hours by these...",
+      "source": "ReliefWeb",
+      "source_kind": "primary",
+      "beat": "World & Underreported",
+      "published": "2026-12-07T00:48:14Z",
+      "url": "https://reliefweb.int/report/syrian-arab-republic/war-beneath-their-feet-two-years-after-assads-fall-landmines-kill-civilians-and-threaten-syrias-recovery",
+      "image_url": "https://reliefweb.int/modules/custom/reliefweb_meta/images/icons/Syrian_AR_SYR.png",
+      "carried_by": [
+        "ReliefWeb"
+      ],
+      "rule_score": 10,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 3,
+        "few outlets": 2,
+        "fresh": 1,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "94d9cf789964dbd7",
+      "title": "Two High Ranking Members of the United Cartels Charged with Drug Trafficking and Firearms Offenses as Part of Homeland Security Task Force Initiative",
+      "text": "A federal grand jury in the District of Columbia returned a superseding indictment against Alfonso “Poncho” Fernandez Magallon and Alejandro “Aliquin” Valencia Ochoa, both of Los Reyes, Michoacán, Mexico, and high-ranking members of the United Cartels. Mexican authorities previously arrested Fernandez Magallon and he is currently in Mexican custody.",
+      "source": "U.S. Department of Justice",
+      "source_kind": "primary",
+      "beat": "Courts & Filings",
+      "published": "2026-12-07T12:00:00Z",
+      "url": "https://www.justice.gov/opa/pr/two-high-ranking-members-united-cartels-charged-drug-trafficking-and-firearms-offenses-part",
+      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
+      "carried_by": [
+        "U.S. Department of Justice"
+      ],
+      "rule_score": 10,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 2,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "7adbcd871b1e3ca9",
+      "title": "[Pastilan] Sara Duterte’s testimony and the tale of the cheating husband",
+      "text": "Sara is advancing the extraordinary proposition that she is a stranger to her own fortune. The money, apparently, knows her, but she just doesn't know the money.",
+      "source": "Rappler",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-07T23:00:00Z",
+      "url": "https://www.rappler.com/voices/thought-leaders/pastilan-sara-duterte-testimony-tale-cheating-husband/",
+      "image_url": "https://www.youtube.com/embed/SpfzKlDPXGc",
+      "carried_by": [
+        "Rappler"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 4,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "2c22e641a1be20b5",
+      "title": "2027: Court nullifies NDC governorship candidate’s ticket",
+      "text": "The court declared that another aspirant, not the one published by INEC, won the party governorship primary in Abia State. The post 2027: Court nullifies NDC governorship candidate’s ticket appeared first on Premium Times Nigeria .",
+      "source": "Premium Times",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-07T20:54:53Z",
+      "url": "https://www.premiumtimesng.com/news/top-news/930864-2027-court-nullifies-ndc-governorship-candidates-ticket.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/05/ndc-logo2.jpeg",
+      "carried_by": [
+        "Premium Times"
       ],
       "rule_score": 10,
       "why_ranked": {
@@ -504,21 +426,22 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "ff7706b8939499cb",
-      "title": "[Rappler’s Best] Davao’s infamous mayors",
-      "text": "The Dutertes are in the dock against the backdrop of a polarized nation that will be electing its new president in less than two years",
-      "source": "Rappler",
+      "key": "580fea297cf3b454",
+      "title": "Police train officers on election security management",
+      "text": "“Officers were charged to reject inducements, resist political pressure and enforce the law impartially, irrespective of the status or political affiliation of those involved.” The post Police train officers on election security management appeared first on Premium Times Nigeria .",
+      "source": "Premium Times",
       "source_kind": "ground",
       "beat": "World & Underreported",
-      "published": "2026-12-07T10:00:00Z",
-      "url": "https://www.rappler.com/voices/newsletters/best-davao-mayors-simultaneous-sara-duterte-impeachment-rodrigo-icc-trial/",
-      "image_url": "https://www.rappler.com/tachyon/2026/12/china-coast-guard-water-cannon-devcember-6-2026.jpeg",
+      "published": "2026-12-07T20:17:06Z",
+      "url": "https://www.premiumtimesng.com/news/more-news/930861-police-train-officers-on-election-security-management.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/12/A-cross-section-of-participants-of-the-training-on-Election-Security-Management-in-Asaba-on-Monday-e1796674505646.jpg",
       "carried_by": [
-        "Rappler"
+        "Premium Times"
       ],
-      "rule_score": 9,
+      "rule_score": 10,
       "why_ranked": {
         "tier": 4,
+        "controversy words": 1,
         "few outlets": 2,
         "fresh": 2,
         "photo": 1
@@ -531,21 +454,21 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "f632ba5a4ca73fca",
-      "title": "Why Sol Iglesias’ testimony matters in Duterte’s ICC trial",
-      "text": "Sol Iglesias, an assistant professor of political science at the University of the Philippines Diliman, takes the witness stand after examining the patterns and factors that shaped Duterte’s war on drugs, including the escalation and de-escalation of killings",
-      "source": "Rappler",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-07T09:48:41Z",
-      "url": "https://www.rappler.com/philippines/sol-iglesias-witness-matters-icc-trial-rodrigo-duterte-case/",
-      "image_url": "https://www.rappler.com/tachyon/2021/12/duterte-bloody-trail.jpg",
+      "key": "4cff330368857899",
+      "title": "State Attorneys General Are Looking Into Apple Watch’s Always Listening AI Features",
+      "text": "The comments come after 404 Media tested the new Apple Watch features Live Rewind and Siri Recap, which can constantly listen to people around the wearer. In our tests, it captured conversations in a cafe without peoples’ consent.",
+      "source": "404 Media",
+      "source_kind": "investigative",
+      "beat": "Science & Tech",
+      "published": "2026-12-07T15:51:01Z",
+      "url": "https://www.404media.co/state-attorneys-general-are-looking-into-apple-watchs-always-listening-ai-features/",
+      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/02-1.jpg",
       "carried_by": [
-        "Rappler"
+        "404 Media"
       ],
-      "rule_score": 9,
+      "rule_score": 8,
       "why_ranked": {
-        "tier": 4,
+        "tier": 3,
         "few outlets": 2,
         "fresh": 2,
         "photo": 1
@@ -558,21 +481,49 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "258bc17bb7cc58f7",
-      "title": "No Metro Manila water crisis expected despite Super El Niño – MWSS",
-      "text": "'We don't see any problem next year. We are very confident actually that we will not have any water crisis in Metro Manila,' says Metropolitan Waterworks and Sewerage System Chief Regulator Patrick Ty",
-      "source": "Rappler",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-07T09:01:35Z",
-      "url": "https://www.rappler.com/business/no-metro-manila-water-crisis-expected-super-el-nino-mwss/",
-      "image_url": "https://www.rappler.com/tachyon/2026/11/PH-PAST-EL-NINOS-NOV-25-2026.jpg",
+      "key": "09fd727ffca3bd1f",
+      "title": "We Tested 20 Apps That Claim to Find Hidden Cameras: They Were Confusing, Often Unreliable, and Sometimes Useless",
+      "text": "While surveillance is widespread in public spaces , most people expect privacy in their own homes, or in places they stay temporarily. Yet people have reported finding hidden cameras in Airbnbs, disguised as or within smoke detectors , clocks , alarm clocks , cell phone chargers , and even light bulbs. People experiencing intimate partner violence face the threat of these devices being hidden in their homes, giving their abuser access to sensitive conversations, video of other people in the home, or other information they’d like to remain private. Cameras of all sizes are easy to buy and install. As cybersecurity educators, we are regularly contacted by people who are concerned about the potential of recording devices in their home. A seemingly obvious solution to this threat is to use an app to detect the hidden cameras, and we’ve been asked if we recommend the use of these tools. We...",
+      "source": "EFF",
+      "source_kind": "independent",
+      "beat": "Science & Tech",
+      "published": "2026-12-07T04:25:27Z",
+      "url": "https://www.eff.org/deeplinks/2026/12/we-tested-20-apps-claim-find-hidden-cameras-they-were-confusing-often-unreliable",
+      "image_url": "https://www.eff.org/files/banner_library/hiddensurveillancecameras-appsearch.jpg",
       "carried_by": [
-        "Rappler"
+        "EFF"
       ],
-      "rule_score": 9,
+      "rule_score": 8,
       "why_ranked": {
-        "tier": 4,
+        "tier": 2,
+        "controversy words": 2,
+        "few outlets": 2,
+        "fresh": 1,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "8692a5e6f2cd9da2",
+      "title": "Andreas Malm’s Deportation From France Is an All-Out Attack on the Left",
+      "text": "The “How to Blow Up a Pipeline” author’s expulsion for supporting Palestine shows the hollowness of Western powers’ posturing as beacons of freedom. The post Andreas Malm’s Deportation From France Is an All-Out Attack on the Left appeared first on The Intercept .",
+      "source": "The Intercept",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2026-12-07T18:23:26Z",
+      "url": "https://theintercept.com/2026/12/07/andreas-malm-arrest-deportation-france/",
+      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/GettyImages-1422672943-e1796660310199.jpg?fit=2850%2C1425",
+      "carried_by": [
+        "The Intercept"
+      ],
+      "rule_score": 8,
+      "why_ranked": {
+        "tier": 3,
         "few outlets": 2,
         "fresh": 2,
         "photo": 1
@@ -585,48 +536,22 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "6ea861b6e10a0284",
-      "title": "Ex-Sabah Umno grassroots leader suspected mastermind of drug ring using military assets",
-      "text": "Police on the hunt for Devid Udin, two others, IGP says.",
-      "source": "Malaysiakini",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-07T08:43:50Z",
-      "url": "https://www.malaysiakini.com/news/890674-ex-sabah-umno-grassroots-leader-suspected-mastermind-of-drug-ring-using-military-assets",
-      "image_url": "https://s.malaysiakini.com/i/Llv9yeUR84qrUhO6c6UyEYuQirk=/900x0/filters:strip_exif()/file/attachments/orphans/46745645654_474390.jpg",
+      "key": "dc5057ca14d27508",
+      "title": "Pennsylvania Woman Pleads Guilty to Defrauding Minnesota Medicaid Housing Services Program",
+      "text": "A Pennsylvania woman pleaded guilty today to defrauding Minnesota’s Housing Stabilization Services (HSS) program out of more than $1.8 million by submitting fraudulent claims for services that were never provided. This case is part of the ongoing collaboration between the U.S. Attorney’s Office for the District of Minnesota and the Health Care Fraud Strike Force to combat prolific fraud on government programs in Minnesota.",
+      "source": "U.S. Department of Justice",
+      "source_kind": "primary",
+      "beat": "Courts & Filings",
+      "published": "2026-12-07T12:00:00Z",
+      "url": "https://www.justice.gov/opa/pr/pennsylvania-woman-pleads-guilty-defrauding-minnesota-medicaid-housing-services-program",
+      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
       "carried_by": [
-        "Malaysiakini"
+        "U.S. Department of Justice"
       ],
       "rule_score": 9,
       "why_ranked": {
-        "tier": 4,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "ee7323bfa271cbc0",
-      "title": "PM calls for negotiations to preserve Tambun cave monastery",
-      "text": "Address matter with due consideration for site's historical, heritage value – Anwar.",
-      "source": "Malaysiakini",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-07T08:37:40Z",
-      "url": "https://www.malaysiakini.com/news/890671-pm-calls-for-negotiations-to-preserve-tambun-cave-monastery",
-      "image_url": "https://s.malaysiakini.com/i/S_BBHMsSWZxhCWqsKNr6AGkAnSw=/900x0/filters:strip_exif()/file/attachments/orphans/anwar12_515020.jpg",
-      "carried_by": [
-        "Malaysiakini"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 4,
+        "tier": 3,
+        "controversy words": 1,
         "few outlets": 2,
         "fresh": 2,
         "photo": 1
@@ -666,17 +591,17 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "7739216c6a06e599",
-      "title": "Fraud, Politics and the Vilification of Immigrants: What Really Happened in Ohio’s Medicaid System?",
-      "text": "The post Fraud, Politics and the Vilification of Immigrants: What Really Happened in Ohio’s Medicaid System? appeared first on ProPublica .",
-      "source": "ProPublica",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-07T11:00:00Z",
-      "url": "https://www.propublica.org/article/medicaid-fraud-ohio-somali-home-healthcare",
-      "image_url": "https://www.propublica.org/wp-content/uploads/2026/12/ohio_fraud_SQUARE3_maxHeight_3000_maxWidth_3000.jpg?resize=1600,1600",
+      "key": "f2d988a04e4a83ba",
+      "title": "Colorado Man Convicted of Multiple Child Sexual Abuse Material Offenses, Including Production of SI-Generated Material",
+      "text": "Jon Carl Anderhub, 66, of Golden, Colorado, was convicted by a jury in the District of Colorado of two counts of receipt of child sexual abuse material (CSAM), one count of possession of CSAM, one count of access with intent to view CSAM, one count of production of obscene visual depictions of a minor engaging in sexually explicit conduct, and one count of possession of obscene visual depictions of a minor engaging in sexually explicit conduct.",
+      "source": "U.S. Department of Justice",
+      "source_kind": "primary",
+      "beat": "Courts & Filings",
+      "published": "2026-12-07T12:00:00Z",
+      "url": "https://www.justice.gov/opa/pr/colorado-man-convicted-multiple-child-sexual-abuse-material-offenses-including-production-si",
+      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
       "carried_by": [
-        "ProPublica"
+        "U.S. Department of Justice"
       ],
       "rule_score": 9,
       "why_ranked": {
@@ -694,24 +619,79 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "7557357359c07f46",
-      "title": "Inside the Secret Grand Jury Fishing for Info on Fergie Chambers’s Posts About Gaza",
-      "text": "Before the grand jury, a federal prosecutor asked two witnesses about Fergie Chambers’s social media posts and his ties to protests against Israel’s genocide in Gaza. The post Inside the Secret Grand Jury Fishing for Info on Fergie Chambers’s Posts About Gaza appeared first on The Intercept .",
-      "source": "The Intercept",
+      "key": "7739216c6a06e599",
+      "title": "Fraud, Politics and the Vilification of Immigrants: What Really Happened in Ohio’s Medicaid System?",
+      "text": "The post Fraud, Politics and the Vilification of Immigrants: What Really Happened in Ohio’s Medicaid System? appeared first on ProPublica .",
+      "source": "ProPublica",
       "source_kind": "investigative",
       "beat": "Money & Power",
-      "published": "2026-12-06T16:55:22Z",
-      "url": "https://theintercept.com/2026/12/06/secret-grand-jury-fergie-chambers-gaza/",
-      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2304447783-e1796395614335.jpg?fit=5638%2C2820",
+      "published": "2026-12-07T11:00:00Z",
+      "url": "https://www.propublica.org/article/medicaid-fraud-ohio-somali-home-healthcare",
+      "image_url": "https://www.propublica.org/wp-content/uploads/2026/12/ohio_fraud_SQUARE3_maxHeight_3000_maxWidth_3000.jpg?resize=1600,1600",
       "carried_by": [
-        "The Intercept"
+        "ProPublica"
       ],
       "rule_score": 8,
       "why_ranked": {
         "tier": 3,
-        "hidden words": 1,
+        "controversy words": 1,
         "few outlets": 2,
         "fresh": 1,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "9835599fd29963eb",
+      "title": "Apps for Detecting Hidden Cameras Generally Don't Work, EFF Report Finds",
+      "text": "Poor-performing Apps Could Lull Vulnerable People into False Sense of Security SAN FRANCISCO – The top 20 hidden camera detector apps on the market are highly unreliable, potentially creating a dangerous false sense of security for users, a new report by the Electronic Frontier Foundation (EFF) found. “We’re concerned about people experiencing intimate partner violence and other vulnerable individuals facing the threat of spycams in their homes using these apps in an attempt to detect hidden cameras,” EFF Director of Cybersecurity Eva Galperin said. “If the apps fail to detect a camera that is present, and the person assumes there isn’t one in their home, they could find themselves in an even worse situation because the app gives them a false sense of security.” EFF tested 10 Android and 10 IOS apps to determine whether camera detector apps actually work as advertised. EFF found that,...",
+      "source": "EFF",
+      "source_kind": "independent",
+      "beat": "Science & Tech",
+      "published": "2026-12-07T20:00:33Z",
+      "url": "https://www.eff.org/press/releases/apps-detecting-hidden-cameras-generally-dont-work-eff-report-finds",
+      "image_url": "https://www.eff.org/files/banner_library/hiddensurveillancecameras-appsearch.jpg",
+      "carried_by": [
+        "EFF"
+      ],
+      "rule_score": 7,
+      "why_ranked": {
+        "tier": 2,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "cc887d1a95274c38",
+      "title": "Elsevier journal previously targeted by paper mills has retracted 136 papers this year",
+      "text": "Biomedicine and Pharmacotherapy has retracted 136 papers this year — the result of a “comprehensive review” of the journal’s contents by the research integrity team at Elsevier, which publishes the journal. “The review identified concerns with image integrity, authorship changes and citations,” an Elsevier spokesperson said. Of the 136 retractions, 71 notices cited concerns involving … Continue reading Elsevier journal previously targeted by paper mills has retracted 136 papers this year",
+      "source": "Retraction Watch",
+      "source_kind": "independent",
+      "beat": "Science & Tech",
+      "published": "2026-12-07T14:38:24Z",
+      "url": "https://retractionwatch.com/2026/12/07/biomedicine-pharmacotherapy-elsevier-journal-paper-mills-retracted-136-papers-this-year/",
+      "image_url": "https://retractionwatch.com/wp-content/uploads/2026/12/biomedicine-pharmacotherapy.png",
+      "carried_by": [
+        "Retraction Watch"
+      ],
+      "rule_score": 8,
+      "why_ranked": {
+        "tier": 2,
+        "controversy words": 1,
+        "few outlets": 2,
+        "fresh": 2,
         "photo": 1
       },
       "found_by": "feed",
@@ -749,6 +729,32 @@
       "confirmation": "Unconfirmed"
     },
     {
+      "key": "4536f320f71cffce",
+      "title": "SBB Research Group, LLC; Samuel B. Barnett; Matthew Lawrence Aven",
+      "text": "SBB Research Group, LLC; Samuel B. Barnett; Matthew Lawrence Aven",
+      "source": "SEC litigation releases",
+      "source_kind": "primary",
+      "beat": "Courts & Filings",
+      "published": "2026-12-07T19:25:14Z",
+      "url": "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26703",
+      "image_url": null,
+      "carried_by": [
+        "SEC litigation releases"
+      ],
+      "rule_score": 7,
+      "why_ranked": {
+        "tier": 3,
+        "few outlets": 2,
+        "fresh": 2
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
       "key": "ab9e435bf1c56af1",
       "title": "“We’ve Gone Backward”: How Pete Hegseth Is Unraveling Efforts to Prevent Military Sexual Assault",
       "text": "The post “We’ve Gone Backward”: How Pete Hegseth Is Unraveling Efforts to Prevent Military Sexual Assault appeared first on ProPublica .",
@@ -761,11 +767,11 @@
       "carried_by": [
         "ProPublica"
       ],
-      "rule_score": 8,
+      "rule_score": 7,
       "why_ranked": {
         "tier": 3,
         "few outlets": 2,
-        "fresh": 2,
+        "fresh": 1,
         "photo": 1
       },
       "found_by": "feed",
@@ -788,11 +794,11 @@
       "carried_by": [
         "ProPublica"
       ],
-      "rule_score": 8,
+      "rule_score": 7,
       "why_ranked": {
         "tier": 3,
         "few outlets": 2,
-        "fresh": 2,
+        "fresh": 1,
         "photo": 1
       },
       "found_by": "feed",

@@ -6,6 +6,8 @@ script. The Space stays the living desk surface and the source of
 record for every story; this site renders from the desk's story
 output and never edits a story on its own side.
 
+Unhidden News is not a normal news outlet and does not just serve information. We are here to uncover darkness and to bring out the light. We are trying to right the wrongs. Money coverage runs only when it fits within uncovering what is being hidden; bare money information does not run. Boring headlines do not run.
+
 ## One pass, end to end
 
 ### 1. Pull

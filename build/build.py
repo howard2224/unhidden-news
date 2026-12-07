@@ -2871,6 +2871,20 @@ figure.story-img figcaption{margin-top:6px;font-size:12px;color:var(--dim)}
 .signup button{font:inherit;background:var(--ink);color:#fff;border:none;
   padding:9px 20px;cursor:pointer;font-weight:700}
 
+/* Follow block (order GZ-2026-12-07-0039): one standing block
+   on every page above the footer, on the masthead ink ground. */
+.follow{background:var(--ink);color:#fff;margin-top:48px;
+  padding:24px 16px 28px}
+.follow .follow-head{font-family:"Playfair Display",Georgia,serif;
+  font-size:22px;font-weight:800;margin:0 0 14px;color:#fff}
+.follow ul{list-style:none;margin:0;padding:0;display:flex;
+  flex-wrap:wrap;gap:10px 24px}
+.follow li{margin:0}
+.follow a{color:#fff;font-size:16px;font-weight:600;
+  text-decoration:none}
+.follow a:hover{text-decoration:underline;
+  text-decoration-color:var(--accent);text-underline-offset:3px}
+
 /* Footer */
 footer.site{border-top:1px solid var(--border);margin-top:40px;
   padding:16px 0 8px;font-size:12.5px;line-height:1.65;color:var(--dim)}
@@ -3149,11 +3163,59 @@ def signup_form_html():
 </div>"""
 
 
+# The follow block's profile set (order GZ-2026-12-07-0039,
+# 2026-12-07): the Unhidden News profiles of record, each address
+# confirmed by the News desk from a live account read and verified
+# live again in the build run that placed the block (the address
+# answers and the page it lands on carries the profile). A profile
+# joins this list only when both reads stand; a profile that does
+# not verify stays off the page and stands named in the landing
+# report, never linked on a guess. Held off the set in the
+# placing run, each named in that run's report: Threads (no
+# profile stands for the handle yet; its creation is staged
+# behind the Instagram sign-in), Reddit and Rumble (the placing
+# run's live read met the platforms' bot walls and could not
+# carry the profile, so the run's verification test stood
+# unmet). The gated set stands off the page whole on the order:
+# TikTok, LinkedIn, Tumblr, Pinterest, Discord.
+SOCIAL_PROFILES = [
+    ("Facebook", "https://www.facebook.com/unhiddennews"),
+    ("Instagram", "https://www.instagram.com/unhidden_news"),
+    ("X", "https://x.com/unhiddennews"),
+    ("YouTube", "https://www.youtube.com/@UnhiddenNews"),
+    ("Bluesky", "https://bsky.app/profile/unhiddennews.bsky.social"),
+    ("Mastodon", "https://mastodon.social/@unhiddennews"),
+    ("Medium", "https://medium.com/@unhiddennews"),
+    ("Substack", "https://unhiddennews.substack.com"),
+]
+
+
+def follow_html():
+    """The follow block (order GZ-2026-12-07-0039): one standing
+    block rendered from this one place into every page the build
+    renders, standing as its own element above the footer. Each
+    profile is named in plain words with its working link, and
+    the list is the verified set of record (SOCIAL_PROFILES);
+    the census asserts the block's standing on every rendered
+    page and that every link it carries stands in that set."""
+    links = "\n".join(
+        f'<li><a href="{esc(url)}">{esc(name)}</a></li>'
+        for name, url in SOCIAL_PROFILES
+    )
+    return f"""<div class="follow">
+<p class="follow-head">Follow Unhidden News</p>
+<ul>
+{links}
+</ul>
+</div>"""
+
+
 def footer_html(signup_open, last_fetched=""):
     form = signup_form_html() if signup_open else ""
     checked = fetched_label(last_fetched)
     checked_line = f" Last checked {checked}." if checked else ""
     return f"""{form}
+{follow_html()}
 <footer class="site">
 <p><b>Proven</b> means I reached a primary receipt, like a filing, document, ruling or direct record, and you can open it at the source link. <b>Unconfirmed</b> means the claim still rests on someone\u2019s word, and I say whose. The coverage line on each story shows who carried it and who skipped it in the feeds I watch. The biggest stories go first.{checked_line}</p>
 <p class="marks-line">{esc(FOOTER_MARKS_LINE)}</p>
@@ -5711,6 +5773,29 @@ def main():
     for rel, text in all_pages.items():
         if '<link rel="icon" type="image/x-icon" href="/favicon.ico">' not in text:
             failures.append(f"favicon-link-missing:{rel}")
+
+    # The follow block (order GZ-2026-12-07-0039): the block
+    # stands on every rendered page the footer stands on (the
+    # forwarding stubs carry no footer and pass by), and it
+    # carries exactly the verified profile set of record: every
+    # profile in SOCIAL_PROFILES linked in its standing form,
+    # and no link outside the set standing anywhere in the block.
+    follow_urls = {url for _name, url in SOCIAL_PROFILES}
+    for rel, text in all_pages.items():
+        if rel in stub_rels:
+            continue
+        i = text.find('<div class="follow">')
+        j = text.find('<footer class="site">', i)
+        if i < 0 or j < 0:
+            failures.append(f"follow-block-missing:{rel}")
+            continue
+        block = text[i:j]
+        for name, url in SOCIAL_PROFILES:
+            if f'<a href="{esc(url)}">{esc(name)}</a>' not in block:
+                failures.append(f"follow-link-missing:{rel}:{name}")
+        for href in re.findall(r'href="([^"]+)"', block):
+            if href not in follow_urls:
+                failures.append(f"follow-link-outside-set:{rel}:{href}")
 
     # Self-hosted fonts (order GZ-2026-12-07-0012): no rendered
     # page and no byte of the stylesheet names a Google Fonts

@@ -624,6 +624,43 @@ them, each verified serving; on the repo's own git publish
 road they ride the tree whole. The record, the pull, and
 the ledger stand untouched by the step.
 
+The follow block (Will's order, 2026-12-07,
+GZ-2026-12-07-0039: "Put active social profiles on news
+site."): every page the build renders carries one follow
+block, rendered from one standing place in the builder
+(follow_html, riding the footer's road), standing as its
+own element above the footer on the masthead ink ground.
+Each profile in the block is named in plain words with its
+working link. The block carries exactly the verified set
+of record (SOCIAL_PROFILES in build.py): a profile joins
+the set only when its address stands confirmed by the News
+desk from a live account read AND verified live again in
+the build run that places it (the address answers and the
+page it lands on carries the Unhidden News profile). A
+profile that does not verify live in the placing run stays
+off the page and stands named in that run's landing report,
+never linked on a guess; it joins the set in a later run
+whose live read carries it. The placing run (2026-12-07)
+placed eight: Facebook, Instagram, X, YouTube, Bluesky,
+Mastodon, Medium, Substack. Held off the set in that run,
+each named in its report: Threads (no profile stands for
+the handle yet; its creation is staged behind the
+Instagram sign-in, and it joins only when the profile
+stands and the News desk confirms its address on a fresh
+read), Reddit and Rumble (the run's live read met the
+platforms' bot walls and could not carry either profile,
+so the run's verification test stood unmet for both). The
+gated set stands off the page whole on the order: TikTok
+(the ban appeal standing), LinkedIn (starts on Will's
+word), Tumblr, Pinterest, Discord (not created). The
+census asserts the shape whole in every run: the block
+standing on every rendered page the footer stands on (the
+forwarding stubs carry no footer and pass by), every
+profile of the set linked in its standing form, and no
+link outside the set standing anywhere in the block. The
+wider footer band build stands under its own open ruling;
+this block does not pre-empt it.
+
 Story 119's image (note, 2026-12-03): story 119 stands on
 the house card by the standing rule; its record carries no
 image and never has; its source offers no story image, its

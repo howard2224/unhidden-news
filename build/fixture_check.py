@@ -1784,6 +1784,31 @@ def main():
           and B.publish_gate_missing(ac_empty) == ["commentary"],
           failures)
 
+    # Case AD: the follow block (order GZ-2026-12-07-0039,
+    # 2026-12-07). The block renders from the one standing
+    # SOCIAL_PROFILES set through footer_html, carries exactly the
+    # verified profiles, and never carries a held or gated host.
+    ad_footer = B.footer_html(False)
+    check("AD the footer carries the follow block",
+          '<div class="follow">' in ad_footer
+          and "Follow Unhidden News" in ad_footer, failures)
+    check("AD every verified profile stands linked in the block",
+          all('<a href="%s">%s</a>' % (B.esc(url), B.esc(name))
+              in ad_footer
+              for name, url in B.SOCIAL_PROFILES), failures)
+    ad_block = ad_footer.split('<div class="follow">', 1)[1].split(
+        '<footer class="site">', 1)[0]
+    ad_hrefs = re.findall(r'href="([^"]+)"', ad_block)
+    check("AD every link in the block stands in the verified set",
+          bool(ad_hrefs)
+          and all(h in {url for _n, url in B.SOCIAL_PROFILES}
+                  for h in ad_hrefs), failures)
+    check("AD no held or gated host stands in the block",
+          not any(host in ad_block for host in (
+              "threads", "reddit.com", "rumble.com", "tiktok",
+              "linkedin", "tumblr", "pinterest", "discord")),
+          failures)
+
     print(json.dumps({"fixture_failures": failures}))
     return 1 if failures else 0
 

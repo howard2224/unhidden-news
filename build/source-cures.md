@@ -175,6 +175,28 @@ verified on the served measure at this desk on filing. The
 flag cure at the record's own surface remains the root fix
 and stays owed by name.
 
+## Standing entries (job J10, story 201, 2026-12-07)
+
+The Writing gate's J10 filing of 2026-12-07, under order
+GZ-2026-12-07-0034, stands as a meta_description entry for
+one story: 201, President Trump signing the BAAJA law. The
+record carries no description of record, and the summary's
+own text defeated the cut road: the summary names the bill
+as "H.R." with its number, and the cut logic took the period
+in "H.R." for a sentence end, so the live page served the
+stub "President Trump signed H.R." and nothing more. The
+gate's text minds the same trap inside its own lines: no
+abbreviation carrying a period stands anywhere in it, and
+the bill stands under its short name of record, BAAJA, so
+the cut logic finds no false sentence end to take. The text
+was written from the record's summary as the News desk
+supplied it, word for word in substance: the signing and
+its date, the NEPA review streamlining, the strict agency
+deadlines, and the challengers' 150 days to file suit. The
+text stands at 160 served characters, in band, verified on
+the served measure at this desk on filing. The job's
+verdict rides on the served page read back whole.
+
 ## Standing to land through this road
 
 Further batches of the gate's rewrites (the queue behind this

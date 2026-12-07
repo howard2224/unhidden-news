@@ -1,6 +1,6 @@
 # The daily SEO check: Unhidden News
 
-Filed by Guru, Search and SEO Content, on Will's order GZ-2026-12-07-0014 (2026-12-06). Home: pipeline/seo-daily-check.md in the unhidden-news repo, beside the pipeline's own checks. The check runs every morning and reports to the main chat. The per-publish live check (pipeline/check_live.py) proves each new story at its landing; this check proves the whole site, every morning, as it stands. The lane standard it enforces is skills/seo.md as reconciled on 2026-12-06 (completeness governs the description rules).
+Filed by Guru, the SEO desk, on Will's order GZ-2026-12-07-0014 (2026-12-06). Home: pipeline/seo-daily-check.md in the unhidden-news repo, beside the pipeline's own checks. The check runs every morning and reports to the main chat. The per-publish live check (pipeline/check_live.py) proves each new story at its landing; this check proves the whole site, every morning, as it stands. The lane standard it enforces is skills/seo.md as reconciled on 2026-12-06 (completeness governs the description rules).
 
 ## The set
 

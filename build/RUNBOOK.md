@@ -87,8 +87,21 @@ source_url standing, the address the article's sources list
 builds from, the original source first. (3) The date: a date
 the face of the post can show, resolvable from the record
 itself, a placeable published_date or a standing created_at.
-(4) The commentary: Bolt's Take standing non-empty on the
-record. The builder refuses a live publish missing any one of
+(4) The commentary: Bolt's Take standing on the record. One
+standing is not a Take: the refresh road stamps a generated
+commentary onto the stories it adds (the template commentary,
+Will's ruling, 2026-12-06), and a stamped commentary counts
+as no commentary at this leg, exactly as an empty field does.
+The builder names the stamp by its boilerplate markers: the
+closing note that says the take was written from the story's
+coverage picture, the coverage sentence naming the missed
+outlet groups, the beat sentence, and the two mark sentences;
+the closing note alone trips the rule, and otherwise at
+least two of the generated sentences must stand. Every run's
+report names each record in the pull carrying the stamp
+(template_commentary_ids), so the cleaning batches work
+from names, and a story cleaned of the stamp still holds at
+this leg until a real Take stands. The builder refuses a live publish missing any one of
 the four: the article holds, named held for the record in the
 cycle report, and the report names what is missing per held
 record (the publish gate's missing legs, in the report's
@@ -242,6 +255,37 @@ a cured address drops the note on its own. The link itself
 stands exactly as the record carries it. The pass is recorded
 in build/source-link-notes.md.
 
+The record-cure overlay (order GZ-2026-12-07-0012,
+2026-12-06): the Space record offers no action that writes a
+supplied text field onto a standing story, so a supplied
+field lands in build/source-cures.json, an overlay in the
+same class as the two above. One entry per story, keyed by
+the story's id, carrying the field values it cures
+(meta_description, published_date, headline) with the value's
+source named on the entry. The builder consults the overlay
+ahead of the record's own fields for those fields at serve
+time and at census time, so the served text, the text the
+census reads, and the text the census measures stay one
+string: a page serves the description of record whole (the
+overlay's text where one stands, else the record's stored
+meta_description), a supplied date completes a record that
+carries a bare month or no date (a date lands only where a
+source of record states the day; no day is ever guessed), and
+a cured headline stands at every surface the record's
+headline serves (the slug derivation alone keeps the record's
+own headline, because a story's address stands from the first
+slug it receives). The record itself is never edited from
+this desk. The road and its standing entries are recorded in
+build/source-cures.md. The same cure carries two census
+additions: the band is measured on the served string in both
+directions, every under-band standing named in the run's
+report, excused or not; and a wholeness test stands beside
+the band, a served description that does not end a sentence
+failing the census by name, with no standing excused (the
+pool skill's section 5 governs: a description is never cut
+mid-thought; the record-side cure is whole descriptions
+written at band length, landing through this overlay).
+
 The article-link cure (2026-12-03): a story's headline links
 to its article where the article stands and to its story page
 where it does not, on every surface: every card, the front
@@ -325,10 +369,16 @@ from the master: the square crop that centers the bolt on
 its black field (LOGO_CROP_BOX in build.py, stated against
 the verified master), scaled to 512 by 512; a crop and a
 scale only, never a redraw. The favicon at /favicon.ico is
-a genuine multi-size ICO (16, 32, 48) built from the same
-crop, kept at build/favicon-source.ico, hash-pinned in the
-builder, and copied byte for byte to the site root where
-its hash verifies. This supersedes item (3) above in its
+a genuine multi-size ICO (16, 32, 48, 96, 144) built from
+the same crop, kept at build/favicon-source.ico, hash-pinned
+in the builder, and copied byte for byte to the site root
+where its hash verifies. The 96 and 144 entries joined the
+set under order GZ-2026-12-07-0024, after Will's screenshot
+showed Google serving the generic globe for the site: the
+three smaller entries stood at the floor of Google's rule
+that a favicon be a multiple of 48 pixels square, and the
+two larger entries, both multiples of 48, carry the set
+past argument. This supersedes item (3) above in its
 first standing (the ring mark in the logo slot) and the
 2026-12-05 favicon standing (the bolt glyph PNG shipped
 under the .ico name). The ring mark of record still
@@ -338,18 +388,26 @@ The band contract, whole (cure, 2026-12-03): the MOVE 4 band
 binds in its whole form, after the 18:42 cycle stopped on
 story 140. A summary at or under the ceiling stands whole as
 the record carries it. A longer summary trims at a sentence
-end or the last word boundary inside the window. Where one
-word spans the whole window (story 140's shape: its summary
-runs 331 characters and the compound anti-money-laundering
-spans indexes 140 to 160, so no boundary stands inside the
-window and its first sentence ends at 201), the cut stands
-at the last word boundary before the window (139 characters
-for story 140) and runs shorter than the floor, rather than
-cutting the word in two or inventing words to fill the band.
-The census asserts the rule in that whole form: the ceiling
-on every rendered description, and the floor only where a
-boundary stands inside the window (band_boundary_stands in
-the builder). The record and the pull stand untouched by
+end inside the window. Where no sentence end stands inside
+the window, the cut stands at the last sentence end before
+the window and runs shorter than the floor, rather than
+cutting a thought at a word boundary or inventing words to
+fill the band. Where no sentence end stands at or under the
+ceiling at all (story 140's summary shape: its summary runs
+331 characters and the compound anti-money-laundering spans
+indexes 140 to 160, so no boundary stands inside the window
+and its first sentence ends at 201), the summary serves
+whole, over the ceiling, and the run's report names the
+standing per record (meta_descriptions_no_sentence_end_cut);
+story 140 itself stands on its stored description and never
+reaches the trim. The census asserts the rule in that whole
+form: the ceiling on every rendered description, and the
+floor only where a sentence end stands inside the window
+(band_boundary_stands in the builder). (The form before the
+trim conform of 2026-12-06 cut at the last word boundary
+inside or before the window; the conform, under the Search
+desk's pool reconciliation, cuts at sentence ends only, so
+the trim road and the pool skill's rule read as one.) The record and the pull stand untouched by
 the cure, as by every pass on this road.
 
 The description band, served measure (cure, 2026-12-03):
@@ -366,9 +424,10 @@ raw length stood inside the band while its served length
 stood over the ceiling. The cure: the trim chooses its cut
 in served measure, so the ceiling binds the description as
 it stands on the page, absolutely, with no path past it;
-where no boundary stands inside the window in served
-measure, the cut stands at the last boundary before it,
-under the floor, as the band contract above already ruled.
+where no sentence end stands inside the window in served
+measure, the cut runs short from the last sentence end
+before it, under the floor, as the band contract above
+already ruled.
 The census measures the description attribute as it stands
 in each rendered page, and its scope is the whole standing
 set: the story and article censuses run over every standing

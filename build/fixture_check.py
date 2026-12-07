@@ -76,9 +76,13 @@ Cases:
      roading to the front page instead.
   R. metadata and markup (traffic plan MOVE 4, 2026-12-03): a
      long summary's meta description trims into the named band
-     at a sentence end where one stands in the window and at a
-     word boundary else, inventing nothing; a short summary's
-     stands whole; story and article pages carry og:type
+     at a sentence end where one stands in the window, runs
+     short from the last sentence end before the window where
+     none stands, and serves whole where no sentence end
+     stands at or under the ceiling, inventing nothing and
+     cutting no thought (the trim conform, 2026-12-06); a short
+     summary's stands whole; story and article pages carry
+     og:type
      article; the publisher block in both schemas carries its
      url and logo while the schema description stays whole; and
      the feed dates an item whose published_date stands
@@ -175,6 +179,40 @@ Cases:
      independent outlets of record qualifies; and a named id
      that is not picked, and one not in the pull at all, are
      admitted never and named.
+  AA. the record-cure overlay and the served string (order
+     GZ-2026-12-07-0012, 2026-12-06): an overlay description
+     serves whole on the story page's three head slots and
+     measures as the served string; an overlay date completes
+     a bare-month record at the schema's datePublished; an
+     overlay headline stands on the page's title, h1, and
+     schema where the record's headline stood; a record with
+     no overlay entry serves its stored fields unchanged; a
+     hub page carries the front card as its og:image and
+     twitter:image; the census's under-band naming excuses the
+     run-short summary road and excuses no description of
+     record; the wholeness test passes a description ending a
+     sentence and fails one cut mid-thought; and no
+     rendered page or byte of the CSS names a Google Fonts
+     host, the two families standing declared in the CSS from
+     the site's own assets.
+  AB. the trim conform (2026-12-06, under the pool
+     reconciliation, order GZ-2026-12-07-0012): the summary
+     trim cuts at sentence ends only: a sentence end inside
+     the window as served is the cut, the served measure
+     choosing it where the raw measure falls short of the
+     window; where no sentence end stands inside the window
+     the trim runs short from the last sentence end before it;
+     where no sentence end stands at or under the ceiling the
+     summary serves whole, named in the run's report, never
+     cut mid-thought; and a description of record serves
+     uncut, past the ceiling where it stands.
+  AC. the template commentary (Will's ruling, 2026-12-06):
+     the refresh road's stamped commentary counts as no
+     commentary at the publish gate, refused with the
+     commentary leg named; a record with a real Take passes
+     the leg; an empty commentary fails it as before; and a
+     hand-written Take carrying one echoed boilerplate line
+     alone does not trip the match.
 """
 import json
 import re
@@ -714,14 +752,18 @@ def main():
                  "words following on behind it in a row."))
     r_src = B.story_desc(r_long)
     r_meta = B.meta_desc(r_long)
-    check("R long summary trims into the band",
+    check("R long summary runs short at the last sentence end "
+          "before the window",
           len(r_src) > B.META_DESC_MAX
-          and B.META_DESC_MIN <= len(r_meta) <= B.META_DESC_MAX,
-          failures)
-    check("R trim invents nothing and cuts at a boundary",
+          and r_meta == ("First fixture sentence stands here in "
+                         "full. Second fixture sentence also "
+                         "stands in full beside the first one "
+                         "here.")
+          and len(r_meta) < B.META_DESC_MIN
+          and B.description_is_whole(r_meta), failures)
+    check("R trim invents nothing and cuts at a sentence end",
           r_src.startswith(r_meta)
-          and (r_meta.endswith((".", "!", "?"))
-               or r_src[len(r_meta)] == " "), failures)
+          and r_meta.endswith((".", "!", "?")), failures)
     r_sent = record(
         id=9071, slug="9071-fixture-meta-sentence", site_pick=True,
         summary=("A fixture opening clause runs on with plain words "
@@ -738,10 +780,12 @@ def main():
     check("R short summary's meta description stands whole",
           B.meta_desc(r_short) == B.story_desc(r_short), failures)
     # The spanning-word case (the cure of 2026-12-03, story
-    # 140's shape): one long hyphenated compound spans the
-    # whole window, so no boundary stands inside it; the cut
-    # stands at the last word boundary before the window and
-    # runs shorter than the floor, and the floor does not bind.
+    # 140's shape; the trim conform of 2026-12-06): one long
+    # hyphenated compound spans the whole window and no
+    # sentence end stands inside it or before it, so no
+    # sentence-end cut stands at all; the summary serves whole
+    # and the standing is named in the run's report, and the
+    # floor does not bind.
     r_span = record(
         id=9073, slug="9073-fixture-meta-span", site_pick=True,
         summary=("word " * 28
@@ -749,24 +793,28 @@ def main():
                  "and more plain words follow on behind it."))
     r_span_src = B.story_desc(r_span)
     r_span_meta = B.meta_desc(r_span)
-    check("R word spanning the window cuts before it",
+    check("R word spanning the window serves whole, no cut stands",
           len(r_span_src) > B.META_DESC_MAX
           and not B.band_boundary_stands(r_span_src)
-          and len(r_span_meta) < B.META_DESC_MIN
-          and r_span_src.startswith(r_span_meta)
-          and r_span_src[len(r_span_meta)] == " ", failures)
-    check("R spanning-word description keeps the ceiling",
-          len(r_span_meta) <= B.META_DESC_MAX, failures)
-    check("R ordinary long text holds a boundary in the window",
-          B.band_boundary_stands(r_src), failures)
+          and not B.sentence_end_cut_stands(r_span_src)
+          and r_span_meta == r_span_src, failures)
+    check("R spanning-word standing runs over the ceiling, "
+          "named not cut",
+          len(r_span_meta) > B.META_DESC_MAX, failures)
+    check("R ordinary long text holds a sentence end in the "
+          "window",
+          B.band_boundary_stands(B.story_desc(r_sent))
+          and not B.band_boundary_stands(r_src), failures)
     # The served-measure case (the cure of 2026-12-03, on the
-    # Search desk's full SEO pass): apostrophes inside the kept
-    # prefix expand as served (each one reads &#x27;, five
-    # characters), so a trim that lands inside the band in raw
-    # characters stands over the ceiling on the page. The trim
-    # now chooses its cut in served measure: the served form
-    # lands inside the band, the kept prefix still carries its
-    # apostrophes, and the cut still stands at a boundary.
+    # Search desk's full SEO pass; the trim conform of
+    # 2026-12-06): apostrophes expand as served (each one reads
+    # &#x27;, six characters), so a cut's measure is the served
+    # form. This summary is one long sentence: no sentence end
+    # stands at or under the ceiling, so no cut stands and the
+    # summary serves whole, over the ceiling, named in the
+    # run's report rather than cut mid-thought. (Case AB holds
+    # the served-measure cut: a sentence end that stands inside
+    # the window only as served.)
     r_esc = record(
         id=9075, slug="9075-fixture-meta-served", site_pick=True,
         summary=("The town's council took up the river's future "
@@ -776,24 +824,19 @@ def main():
                  "in the evening session."))
     r_esc_src = B.story_desc(r_esc)
     r_esc_meta = B.meta_desc(r_esc)
-    check("R served form of an apostrophe summary fits the band",
+    check("R one-sentence apostrophe summary serves whole, "
+          "no cut stands",
           len(B.esc(r_esc_src)) > B.META_DESC_MAX
           and "'" in r_esc_meta
-          and len(B.esc(r_esc_meta)) > len(r_esc_meta)
-          and B.META_DESC_MIN <= len(B.esc(r_esc_meta))
-          <= B.META_DESC_MAX, failures)
-    check("R served-measure trim cuts at a boundary, invents nothing",
-          r_esc_src.startswith(r_esc_meta)
-          and r_esc_src[len(r_esc_meta)] == " "
-          and B.band_boundary_stands(r_esc_src), failures)
+          and r_esc_meta == r_esc_src
+          and not B.sentence_end_cut_stands(r_esc_src), failures)
     r_esc_page = B.render_story(r_esc, [r_esc], SETTINGS, NOW)
     r_esc_attr = re.search(
         r'<meta name="description" content="(.*?)">',
         r_esc_page, re.S)
-    check("R story page's served description measures in band",
+    check("R story page's served description is the whole summary",
           r_esc_attr is not None
-          and B.META_DESC_MIN <= len(r_esc_attr.group(1))
-          <= B.META_DESC_MAX, failures)
+          and r_esc_attr.group(1) == B.esc(r_esc_src), failures)
     r_page = B.render_story(r_long, [r_long], SETTINGS, NOW)
     check("R story page meta description is the trimmed form",
           f'<meta name="description" content="{B.esc(r_meta)}">'
@@ -1392,7 +1435,8 @@ def main():
     check("Z qualifying record publishes through the fast road",
           z_info["fast"] == {"named_id": 9701, "admitted": True,
                              "already_standing": False,
-                             "refused": None}
+                             "refused": None,
+                             "template_commentary": False}
           and z_info["admitted_story_ids"] == [9701]
           and z_entries["9701"]["story_published"] == z_today
           and z_entries["9701"]["story_basis"] == B.FAST_BASIS
@@ -1454,6 +1498,291 @@ def main():
           z_info_n["fast"]["refused"]["reason"] == "not picked"
           and z_info_x["fast"]["refused"]["reason"]
           == "not in the pull", failures)
+
+    # Case AA: the record-cure overlay and the served string
+    # (order GZ-2026-12-07-0012, 2026-12-06).
+    aa_desc = ("A supplied description stands whole on the page, "
+               "written at band length for this fixture story.")
+    aa_rec = record(id=9710, slug="9710-fixture-cure",
+                    site_pick=True, image_url=img,
+                    image_credit="Wire Photographer",
+                    image_alt="A flooded street in the town center",
+                    published_date="2026-11",
+                    headline="Record headline stands here",
+                    meta_description="A stored text that the "
+                    "overlay supersedes.")
+    saved_cures = B._CURES
+    B._CURES = {"9710": {
+        "meta_description": aa_desc,
+        "published_date": "2026-11-17",
+        "headline": "Cured headline stands here",
+        "source": "Fixture entry."}}
+    try:
+        check("AA overlay description is the served description",
+              B.meta_desc(aa_rec) == aa_desc, failures)
+        check("AA overlay date completes the bare month",
+              B.pub_value(aa_rec) == "2026-11-17", failures)
+        check("AA overlay headline is the served headline",
+              B.headline_of(aa_rec) == "Cured headline stands here",
+              failures)
+        aa_page = B.render_story(aa_rec, [aa_rec], SETTINGS, NOW)
+        check("AA story page head carries the overlay description whole",
+              f'<meta name="description" content="{B.esc(aa_desc)}">'
+              in aa_page
+              and f'<meta property="og:description" '
+              f'content="{B.esc(aa_desc)}">' in aa_page
+              and f'<meta name="twitter:description" '
+              f'content="{B.esc(aa_desc)}">' in aa_page, failures)
+        check("AA story page schema carries the completed date",
+              schema_of(aa_page).get("datePublished") == "2026-11-17",
+              failures)
+        check("AA story page carries the cured headline standing",
+              "<h1>Cured headline stands here</h1>" in aa_page
+              and "<title>Cured headline stands here \u00b7 "
+              "Unhidden News</title>" in aa_page
+              and schema_of(aa_page).get("headline")
+              == "Cured headline stands here", failures)
+        check("AA record headline stands nowhere on the story page",
+              "Record headline stands here" not in aa_page, failures)
+    finally:
+        B._CURES = saved_cures
+    check("AA no overlay entry serves the stored fields unchanged",
+          B.meta_desc(aa_rec)
+          == "A stored text that the overlay supersedes."
+          and B.pub_value(aa_rec) == "2026-11"
+          and B.headline_of(aa_rec) == "Record headline stands here",
+          failures)
+
+    # AA: the hub share image, on all three hub forms.
+    aa_h1 = record(id=9711, slug="9711-fixture-hub", site_pick=True)
+    aa_hubs = (
+        ("hub", B.render_hub("Science & Tech", [aa_h1], [aa_h1],
+                             SETTINGS, NOW)),
+        ("good-news", B.render_good_news([aa_h1], [aa_h1],
+                                         SETTINGS, NOW)),
+        ("blindspots", B.render_blindspots([aa_h1], [aa_h1],
+                                           SETTINGS, NOW)),
+    )
+    for aa_name, aa_hub_page in aa_hubs:
+        check(f"AA {aa_name} page carries the front card as its "
+              "share image",
+              f'<meta property="og:image" '
+              f'content="{B.FRONT_CARD_URL}">' in aa_hub_page
+              and f'<meta name="twitter:image" '
+              f'content="{B.FRONT_CARD_URL}">' in aa_hub_page,
+              failures)
+
+    # AA: the under-band naming, in its standings.
+    aa_span = record(
+        id=9712, slug="9712-fixture-span", site_pick=True,
+        summary=("word " * 28
+                 + "anti-money-laundering-oversight-committee "
+                 "and more plain words follow on behind it."))
+    aa_span_len = len(B.esc(B.meta_desc(aa_span)))
+    check("AA spanning-word summary serves whole and takes no "
+          "under-band entry",
+          B.meta_desc(aa_span) == B.story_desc(aa_span)
+          and aa_span_len > B.META_DESC_MAX
+          and B.under_band_entry(aa_span, aa_span_len) is None
+          and not B.sentence_end_cut_stands(
+              B.story_desc(aa_span)), failures)
+    aa_stored = record(id=9713, slug="9713-fixture-stored-short",
+                       site_pick=True,
+                       meta_description="A short stored text.")
+    aa_stored_entry = B.under_band_entry(
+        aa_stored, len(B.esc(B.meta_desc(aa_stored))))
+    check("AA description of record under the floor is named "
+          "and unexcused",
+          aa_stored_entry is not None
+          and aa_stored_entry["excused"] is False, failures)
+    aa_long = record(
+        id=9714, slug="9714-fixture-long", site_pick=True,
+        summary=("First fixture sentence stands here in full. "
+                 "Second fixture sentence also stands in full beside "
+                 "the first one here. Third fixture sentence carries "
+                 "the summary well past the band with more plain "
+                 "words following on behind it in a row."))
+    check("AA summary road under the floor with a sentence "
+          "end in the window stands unexcused",
+          B.under_band_entry(r_sent, 139)["excused"] is False,
+          failures)
+    check("AA run-short summary road standing is named under "
+          "the band and excused",
+          B.under_band_entry(
+              aa_long, len(B.esc(B.meta_desc(aa_long))))
+          == {"id": 9714, "served_length": 114,
+              "excused": True}, failures)
+    check("AA in-band description takes no under-band entry",
+          B.under_band_entry(
+              r_sent, len(B.esc(B.meta_desc(r_sent)))) is None,
+          failures)
+
+    # AA: the wholeness test's two shapes.
+    check("AA a description ending a sentence is whole",
+          B.description_is_whole(B.meta_desc(r_sent)) is True,
+          failures)
+    check("AA a description cut mid-thought is not whole",
+          B.description_is_whole(
+              "First fixture sentence stands here in full. "
+              "Second fixture sentence also stands") is False,
+          failures)
+
+    # AA: the self-hosted fonts, in the CSS and on the page.
+    check("AA no Google Fonts host stands in the CSS or a "
+          "rendered page",
+          "fonts.googleapis.com" not in B.CSS
+          and "fonts.gstatic.com" not in B.CSS
+          and "fonts.googleapis.com" not in aa_page
+          and "fonts.gstatic.com" not in aa_page, failures)
+    check("AA the CSS declares both families from the site's "
+          "own assets",
+          "@font-face" in B.CSS
+          and "font-family:'Playfair Display'" in B.CSS
+          and "font-family:'Inter'" in B.CSS
+          and "url(/assets/fonts/inter-latin.woff2)" in B.CSS
+          and "url(/assets/fonts/playfair-display-latin.woff2)"
+          in B.CSS, failures)
+
+    # Case AB: the trim conform (2026-12-06, under the pool
+    # reconciliation, order GZ-2026-12-07-0012): the summary
+    # trim cuts at sentence ends only.
+    ab_win = record(
+        id=9720, slug="9720-fixture-trim-window", site_pick=True,
+        summary=("The mayor's office released the audit on "
+                 "Monday, and the council's members read the "
+                 "findings in silence for a long while. The audit "
+                 "names contracts. More reaction followed from "
+                 "the unions and the chamber before the day was "
+                 "out across the city."))
+    check("AB sentence end inside the window as served is the "
+          "cut",
+          B.meta_desc(ab_win) == (
+              "The mayor's office released the audit on Monday, "
+              "and the council's members read the findings in "
+              "silence for a long while. The audit names "
+              "contracts.")
+          and len(B.esc(B.meta_desc(ab_win))) == 158
+          and len(B.meta_desc(ab_win)) < B.META_DESC_MIN
+          and B.description_is_whole(B.meta_desc(ab_win)),
+          failures)
+    ab_short = record(
+        id=9721, slug="9721-fixture-trim-short", site_pick=True,
+        summary=("The ferry stopped running in November. Since "
+                 "then the island schoolchildren have ridden the "
+                 "early bus around the bay road through the marsh "
+                 "towns and over the causeway in the dark every "
+                 "single school morning without missing a day of "
+                 "classes at all this winter"))
+    check("AB no sentence end inside the window runs short "
+          "from the last one before it",
+          B.meta_desc(ab_short)
+          == "The ferry stopped running in November."
+          and len(B.esc(B.meta_desc(ab_short))) < B.META_DESC_MIN
+          and B.description_is_whole(B.meta_desc(ab_short)),
+          failures)
+    ab_nosent = record(
+        id=9722, slug="9722-fixture-trim-nosent", site_pick=True,
+        summary=("Crews worked through the night to clear the "
+                 "pass while the snow kept falling over the ridge "
+                 "and the plows ran in pairs down the valley road "
+                 "toward the town and the river beyond the mill"))
+    check("AB summary with no sentence end serves whole, "
+          "named not cut",
+          B.meta_desc(ab_nosent) == B.story_desc(ab_nosent)
+          and len(B.esc(B.meta_desc(ab_nosent))) > B.META_DESC_MAX
+          and not B.sentence_end_cut_stands(
+              B.story_desc(ab_nosent)), failures)
+    ab_rec = record(
+        id=9723, slug="9723-fixture-trim-record", site_pick=True,
+        summary="A short fixture summary.",
+        meta_description=("A stored description of record that "
+                          "runs well past the band with plain "
+                          "words following on behind it in a row "
+                          "until it stands far beyond the ceiling "
+                          "set for the band today."))
+    check("AB description of record serves uncut past the "
+          "ceiling",
+          B.meta_desc(ab_rec) == (
+              "A stored description of record that runs well "
+              "past the band with plain words following on "
+              "behind it in a row until it stands far beyond "
+              "the ceiling set for the band today.")
+          and len(B.esc(B.meta_desc(ab_rec))) > B.META_DESC_MAX,
+          failures)
+
+    # Case AC: the template commentary (Will's ruling,
+    # 2026-12-06): the refresh road's stamp counts as no
+    # commentary at the gate. The stamped text below is built
+    # from the template's own sentences, as they stand on the
+    # pulled records.
+    ac_template = (
+        "Start with what the story itself shows \u2014 The court "
+        "filed the order on Monday. It reached this page through "
+        "a local record in the Western group, while Asian "
+        "outlets, Russian state outlets, Middle Eastern & "
+        "Turkish outlets, African outlets, Latin American "
+        "outlets, Global South outlets, Witness / firsthand "
+        "sources, Outlet write-ups had not picked it up in our "
+        "feed. Funny how that works on the Courts & Filings "
+        "beat: a story can be real, documented, and still "
+        "invisible to most readers because it lives in one lane. "
+        "It carries a Proven mark from the earlier feed \u2014 the "
+        "receipt is at the source link, which is more than most "
+        "headlines offer. (This take was written from the "
+        "story's coverage picture; stories added on refresh "
+        "carry a take written from the full check.)")
+    ac_kwargs = dict(site_pick=True, picked_date="2026-12-04",
+                     image_url=img,
+                     image_credit="Wire Photographer",
+                     image_alt="A fixture photograph for the "
+                               "template record")
+    ac_stamped = record(id=9730, slug="9730-fixture-ac-stamped",
+                        commentary=ac_template, **ac_kwargs)
+    check("AC template commentary is named as template",
+          B.template_commentary(ac_stamped)
+          and not B.commentary_stands(ac_stamped), failures)
+    check("AC template record is refused with the commentary "
+          "leg named",
+          B.publish_gate_missing(ac_stamped) == ["commentary"]
+          and not B.record_complete_for_article(ac_stamped),
+          failures)
+    ac_note_only = record(
+        id=9731, slug="9731-fixture-ac-note-only",
+        commentary=("A real take on the filings. (This take was "
+                    "written from the story's coverage picture; "
+                    "stories added on refresh carry a take written "
+                    "from the full check.)"), **ac_kwargs)
+    check("AC the closing note alone trips the match",
+          B.template_commentary(ac_note_only)
+          and B.publish_gate_missing(ac_note_only)
+          == ["commentary"], failures)
+    ac_real = record(id=9732, slug="9732-fixture-ac-real",
+                     commentary=("The receipts line up and the "
+                                 "money trail is the story; who "
+                                 "answers for it is the open "
+                                 "question."), **ac_kwargs)
+    check("AC a real Take passes the commentary leg whole",
+          not B.template_commentary(ac_real)
+          and B.commentary_stands(ac_real)
+          and B.publish_gate_missing(ac_real) == [], failures)
+    ac_echo = record(
+        id=9733, slug="9733-fixture-ac-echo",
+        commentary=("The filing matters because the money is "
+                    "public. Funny how that works on the Courts "
+                    "& Filings beat: a story can be real, "
+                    "documented, and still invisible to most "
+                    "readers because it lives in one lane."),
+        **ac_kwargs)
+    check("AC one echoed boilerplate line alone does not trip "
+          "the match",
+          not B.template_commentary(ac_echo)
+          and B.publish_gate_missing(ac_echo) == [], failures)
+    ac_empty = record(id=9734, slug="9734-fixture-ac-empty",
+                      commentary="", **ac_kwargs)
+    check("AC an empty commentary fails the leg as before",
+          not B.template_commentary(ac_empty)
+          and B.publish_gate_missing(ac_empty) == ["commentary"],
+          failures)
 
     print(json.dumps({"fixture_failures": failures}))
     return 1 if failures else 0

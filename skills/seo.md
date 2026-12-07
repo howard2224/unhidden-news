@@ -8,8 +8,9 @@ Use this skill on every story page and every article page. The Analyst carries t
 
 - Every story and article description stands between 150 and 160 characters, measured on the escaped form as served on the page. The served form is what counts: escaping turns an apostrophe, an ampersand, or a quote into more characters, and the measure follows the served text, not the raw text.
 - The ceiling binds every story and article description, with no path past it.
-- The floor binds only where a word boundary or a sentence boundary stands inside the window. Where no boundary stands inside the window, the cut stands at the last boundary before the window and the description runs shorter than the floor, rather than cutting a word in two.
-- Cut at a sentence end inside the window where one stands, else at the last word boundary inside it. Invent no words and reword nothing: the description is the record's own summary, cut only.
+- The floor binds only where a sentence end stands inside the window. Where no sentence end stands inside the window, the description runs short from the last sentence end before the window, shorter than the floor, rather than cutting a thought at a word boundary or cutting a word in two.
+- Where no description of record stands, cut the summary at a sentence end inside the window where one stands. Invent no words and reword nothing: the cut is the record's own summary, cut only at sentence ends.
+- A description of record written whole at band length supersedes the cut entirely and is served whole.
 - A summary already inside the band stands whole.
 - The schema description carries the summary whole, even where the page's meta description is cut to the band.
 

@@ -156,15 +156,18 @@ FAVICON_SOURCE = _first_existing(
     BRAND_DIR / "T1-icon-site-transparent-v1.png")
 FAVICON_SHA256 = (
     "9646d79d55fe3ee1deddd22114581696852fb69752683d9e45074a3c1f096c4d")
-# The news favicon: a genuine multi-size ICO (16, 32, 48) built
-# from the logo of record below, kept in the repo and verified
-# by its hash the same way as every mark the build ships; the
-# build copies the verified file to /favicon.ico in the site
-# package. The 2026-12-05 standing (Will's gold bolt glyph as a
+# The news favicon: a genuine multi-size ICO (16, 32, 48, 96,
+# 144) built from the logo of record below, kept in the repo and
+# verified by its hash the same way as every mark the build
+# ships; the build copies the verified file to /favicon.ico in
+# the site package. The 96 and 144 entries joined the set under
+# order GZ-2026-12-07-0024 (Will: "No favicon on Google"), so
+# the set carries sizes past the floor of Google's multiple-of-
+# 48 rule. The 2026-12-05 standing (Will's gold bolt glyph as a
 # PNG shipped under the .ico name) stands as history.
 NEWS_FAVICON_SOURCE = BUILD_DIR / "favicon-source.ico"
 NEWS_FAVICON_SHA256 = (
-    "a329b8436db86b2a4b1d4e5336e982ab17fa4c4a4c7838bda5ac489d5d205030")
+    "c2692eaa32010ea2210767701da0b5ca4c1d9539a806296b2c0bcb6ca88fe6df")
 # The logo of record (Will's order, 2026-12-06,
 # GZ-2026-12-06-0070): the image Will uploaded himself, a gold
 # lightning bolt on a black field, filed in the repo at
@@ -201,6 +204,21 @@ OVERLAY_PATH = BUILD_DIR / "source-images.json"
 # source_url exactly. The pass is recorded in
 # build/source-link-notes.md.
 LINK_NOTES_PATH = BUILD_DIR / "source-link-notes.json"
+# The record cures (order GZ-2026-12-07-0012, 2026-12-06): the
+# Space record offers no action that writes a supplied text
+# field onto a standing story, so a supplied field lands in
+# build/source-cures.json instead, an overlay in the same
+# family as the two above: pipeline state the build consults,
+# never a record edit, and the record itself is never edited
+# from this desk. One entry per story, keyed by the story's
+# id, carrying the field values it cures (meta_description,
+# published_date, headline) with the value's source named on
+# the entry. The builder consults the overlay ahead of the
+# record's own fields for those fields at serve time and at census
+# time, so the served, the stored for census, and the
+# measured stay one string. The road and its standing entries
+# are recorded in build/source-cures.md.
+CURES_PATH = BUILD_DIR / "source-cures.json"
 CARDS_REL = "assets/cards"
 # Image resizing (Will's ruling, 2026-12-06: "The images always
 # need resizing."): every photograph placed on the site is
@@ -473,6 +491,70 @@ def admission_order(arts):
     return iowa + rest
 
 
+# --------------------------------------- template commentary
+# THE TEMPLATE COMMENTARY (Will's ruling, 2026-12-06, routed by
+# the News Anchor desk): the refresh road stamps a generated
+# commentary onto stories it adds, boilerplate wearing a Take's
+# clothes. Its sentences are mechanical, and they are the match:
+# a commentary is template commentary where it carries the
+# closing note that confesses the stamp (the take written from
+# the story's coverage picture), or where it carries at least
+# two of the four generated sentences (the coverage sentence
+# naming the missed outlet groups, the beat sentence, the
+# Proven mark sentence, the Unconfirmed mark sentence). The
+# match reads on those boilerplate markers only, never on
+# length or tone: a hand-written Take carries none of them, and
+# one echoed line alone never trips the rule. Template
+# commentary counts as NO commentary everywhere commentary is
+# judged (see publish_gate_missing), and every run's census
+# names each standing record carrying it, so the cleaning
+# batches work from names; a story cleaned of the template
+# still reads unpickable until a real Take stands, because an
+# empty commentary field fails the same leg.
+
+TEMPLATE_COMMENTARY_NOTE = (
+    "(This take was written from the story's coverage picture; "
+    "stories added on refresh carry a take written from the "
+    "full check.)")
+TEMPLATE_COVERAGE_RE = re.compile(
+    r"It reached this page through an? .* had not picked it up "
+    r"in our feed\.", re.S)
+TEMPLATE_BEAT_RE = re.compile(
+    r"Funny how that works on the .* beat: a story can be real, "
+    r"documented, and still invisible to most readers because "
+    r"it lives in one lane\.", re.S)
+TEMPLATE_MARK_SENTENCES = (
+    "It carries a Proven mark from the earlier feed",
+    "It is still Unconfirmed, so read it as a lead to check, "
+    "not a settled fact",
+)
+
+
+def template_commentary(art):
+    """True where the record's commentary is the refresh road's
+    stamped template, under the match rule named above."""
+    text = str(art.get("commentary") or "")
+    if TEMPLATE_COMMENTARY_NOTE in text:
+        return True
+    hits = 0
+    if TEMPLATE_COVERAGE_RE.search(text):
+        hits += 1
+    if TEMPLATE_BEAT_RE.search(text):
+        hits += 1
+    for sentence in TEMPLATE_MARK_SENTENCES:
+        if sentence in text:
+            hits += 1
+    return hits >= 2
+
+
+def commentary_stands(art):
+    """Bolt's Take standing on the record: a non-empty commentary
+    that is not the refresh road's template. Template commentary
+    and an empty field fail alike."""
+    text = str(art.get("commentary") or "").strip()
+    return bool(text) and not template_commentary(art)
+
+
 def publish_gate_missing(art):
     """THE PUBLISH GATE (Will's order, 2026-12-06, GZ-2026-12-06-0038):
     no article goes live until four things stand on the record, and
@@ -491,10 +573,14 @@ def publish_gate_missing(art):
                   in time, or created_at standing (the reader_date
                   cascade's roads, minus the ledger leg, which is the
                   build's own output, not the record's).
-      commentary: Bolt's Take standing non-empty. This leg binds
-                  every record at article admission, Space records
-                  included (it supersedes the pipeline-only scoping
-                  first briefed for this order).
+      commentary: Bolt's Take standing on the record (see
+                  commentary_stands): non-empty, and not the
+                  refresh road's stamped template, which counts
+                  as no commentary under Will's ruling of
+                  2026-12-06. This leg binds every record at
+                  article admission, Space records included (it
+                  supersedes the pipeline-only scoping first
+                  briefed for this order).
 
     Beside the four legs, the standing article-standard fields (the
     summary, the coverage picture, and the check note) are named in
@@ -518,7 +604,7 @@ def publish_gate_missing(art):
     if parse_dt(pub_value(art)) is None \
             and parse_dt(art.get("created_at")) is None:
         missing.append("date")
-    if not str(art.get("commentary") or "").strip():
+    if not commentary_stands(art):
         missing.append("commentary")
     return missing
 
@@ -748,6 +834,13 @@ def run_admissions(picked, ledger, build_now, bench=None):
         str(a["id"]): publish_gate_missing(a)
         for a in picked if a["id"] in held_for_record
     }
+    # The held cause, named where it is the template (Will's
+    # ruling, 2026-12-06): a held story whose commentary leg
+    # fails on the refresh road's stamp reads as held for
+    # template commentary, not as a Take gone missing.
+    held_template = sorted(
+        a["id"] for a in picked
+        if a["id"] in held_for_record and template_commentary(a))
     info = {
         "day": today,
         "stretch": stretch,
@@ -759,6 +852,7 @@ def run_admissions(picked, ledger, build_now, bench=None):
         "articles_landed_ids": articles_landed,
         "articles_held_for_record": held_for_record,
         "articles_held_missing": held_missing,
+        "articles_held_template_commentary": held_template,
         "articles_held_for_cadence": held_for_cadence,
         "day_story_admissions": admitted_today(),
         "day_article_landings": sum(
@@ -885,6 +979,10 @@ def run_catch_up(picked, ledger, build_now, named_ids, all_ids=None,
             str(a["id"]): publish_gate_missing(a)
             for a in picked if a["id"] in held_for_record
         },
+        "articles_held_template_commentary": sorted(
+            a["id"] for a in picked
+            if a["id"] in held_for_record
+            and template_commentary(a)),
         "articles_held_for_cadence": [],
         "day_story_admissions": sum(
             1 for e in entries.values()
@@ -1092,6 +1190,8 @@ def run_fast(picked, ledger, build_now, named_id, all_ids=None,
             "admitted": bool(admitted_ids),
             "already_standing": already_standing,
             "refused": refused,
+            "template_commentary": bool(
+                art is not None and template_commentary(art)),
         },
     }
     if bench is not None:
@@ -1181,10 +1281,12 @@ def day_set_from_ledger(standing, ledger, today):
 # ---------------------------------------------------------------- dates
 
 def pub_value(art):
-    """The story's publish value of record: published_date where the
-    record carries one, else created_at, which stands as the record's
-    own date for every story."""
-    return art.get("published_date") or art.get("created_at") or ""
+    """The story's publish value of record: the publish date as
+    the build serves it (published_date_of: the record-cure
+    overlay's supplied date where one stands, else the record's
+    own published_date), else created_at, which stands as the
+    record's own date for every story."""
+    return published_date_of(art) or art.get("created_at") or ""
 
 
 def mod_value(art):
@@ -1350,10 +1452,11 @@ def esc(text):
 def story_desc(art):
     """Wording item 2 (2026-12-03): a story's schema description
     carries the story's own summary whole, and this helper is the
-    source text every description slot reads from. No sentence is
+    source text the schema slot reads from. No sentence is
     invented or reworded here. The words are the record's own,
-    whole. (The head's meta slots read the trimmed form, meta_desc
-    below, under traffic plan MOVE 4.)"""
+    whole. (The head's meta slots read meta_desc below: the
+    description of record where one stands, else this summary
+    trimmed under traffic plan MOVE 4.)"""
     return " ".join(str(art.get("summary") or "").split())
 
 
@@ -1383,92 +1486,210 @@ def _served_lens(text):
     return lens
 
 
+def stored_meta_desc(art):
+    """The story's description of record, where one stands: the
+    record-cure overlay's meta_description where an entry
+    carries one (cured_meta_description), else the record's own
+    stored meta_description, whole either way, whitespace
+    normalized as the summary road normalizes. An empty string
+    where no description of record stands, and the summary road
+    below is the description's source for that story."""
+    cured = cured_meta_description(art)
+    if cured:
+        return cured
+    return " ".join(str(art.get("meta_description") or "").split())
+
+
 def meta_desc(art):
-    """The head description for a story or article page: the
-    record's own summary (story_desc), trimmed in the builder to
-    the MOVE 4 band where it runs longer. The band is measured
-    on the SERVED form, the escaped text that stands in the
-    page's head: esc turns an apostrophe into five characters
-    (&#x27;), an ampersand into five (&amp;), and a quote into
-    six (&quot;), so a trim that lands inside the band in raw
-    characters can stand over the ceiling as served. The first
-    trim measured the raw text, and the Search desk's full SEO
-    pass of 2026-12-03 read eight standing article descriptions
-    over the ceiling on the live site (182, 44, 147 at 165;
-    152, 89 at 163; 148, 98 at 162; 144 at 164), every one of
-    them carrying apostrophes its raw measure never counted.
-    The trim invents no words and rewords nothing: where a
+    """The head description for a story or article page (the
+    meta description, og:description, and twitter:description,
+    which share one value in head_html). The description of
+    record serves first and serves whole (stored_meta_desc:
+    the record-cure overlay's text where one stands, else the
+    record's own stored meta_description); the summary cut at
+    render is not the description's source where a text of
+    record stands (the cure of 2026-12-06, order
+    GZ-2026-12-07-0012: the pages served the summary cut while
+    the record's conform pass measured the stored texts, two
+    different strings under two measures, and the defect lived
+    in the one that served). The census measures the string
+    this function serves, for the band in both directions and
+    for wholeness, so served, stored, and measured are one
+    string.
+
+    Where no description of record stands, the standing trim
+    road serves: the record's own summary (story_desc), trimmed
+    in the builder to the MOVE 4 band where it runs longer. The
+    band is measured on the SERVED form, the escaped text that
+    stands in the page's head: esc turns an apostrophe into
+    five characters (&#x27;), an ampersand into five (&amp;),
+    and a quote into six (&quot;), so a trim that lands inside
+    the band in raw characters can stand over the ceiling as
+    served. The first trim measured the raw text, and the
+    Search desk's full SEO pass of 2026-12-03 read eight
+    standing article descriptions over the ceiling on the live
+    site (182, 44, 147 at 165; 152, 89 at 163; 148, 98 at 162;
+    144 at 164), every one of them carrying apostrophes its raw
+    measure never counted. The trim invents no words and
+    rewords nothing, and it cuts at sentence ends only (the
+    trim conform, 2026-12-06, under the Search desk's pool
+    reconciliation, order GZ-2026-12-07-0012: the pool skill's
+    section 5 governs, a description is never cut mid-thought,
+    and its section 1 as conformed reads the same rule, so the
+    trim road and the pool's rule read as one): where a
     sentence ends inside the window the description ends at
-    that sentence; else it ends at the last word boundary
-    inside the window; a summary whose served form already
-    fits the band stands whole. Where one word spans the whole
-    window (a long hyphenated compound, story 140's shape,
-    found by the 18:42 cycle on 2026-12-03), no boundary stands
-    inside the window, and the cut stands at the last word
-    boundary before it, so the description runs shorter than
-    the band's floor rather than cutting the word in two or
-    inventing words to fill the band: the ceiling binds every
-    description, and the floor binds only where a boundary
-    stands inside the window (band_boundary_stands below), and
-    the census asserts the rule in that whole form, measuring
-    the description attribute as it stands in the rendered
-    page. The schema description is a different slot and
-    carries the summary whole, as it always has. The record
+    the last such sentence end; where no sentence ends inside
+    the window, the description runs short from the last
+    sentence end before the window, shorter than the band's
+    floor, rather than cutting a thought at a word boundary or
+    cutting a word in two (the shape story 140's summary first
+    forced, found by the 18:42 cycle on 2026-12-03, where one
+    word spans the window: the ceiling binds every
+    description, and the floor binds only where a sentence end
+    stands inside the window, band_boundary_stands below);
+    where no sentence end stands at or under the ceiling at
+    all, the summary serves whole, over the ceiling, and the
+    run's report names the standing per record
+    (meta_descriptions_no_sentence_end_cut), so no thought is
+    cut silently and no words are invented to fill the band. A
+    summary whose served form already fits the band stands
+    whole. The census asserts the rule in that whole form,
+    measuring the description attribute as it stands in the
+    rendered page. The schema description is a different slot
+    and carries the summary whole, as it always has. The record
     stands untouched."""
+    stored = stored_meta_desc(art)
+    if stored:
+        return stored
     text = story_desc(art)
     lens = _served_lens(text)
     if lens[-1] <= META_DESC_MAX:
         return text
-    # A sentence end inside the window, in served measure: the
-    # scan keeps the last (longest) such end as the cut.
+    # Sentence ends only (the trim conform, 2026-12-06): the
+    # scan keeps the last sentence end whose served length
+    # lands inside the window as the cut, and the last sentence
+    # end before the window beside it.
     best = None
+    short = None
     for i, ch in enumerate(text):
         if ch in ".!?" and (i + 1 == len(text) or text[i + 1] == " "):
             if META_DESC_MIN <= lens[i + 1] <= META_DESC_MAX:
                 best = i + 1
+            elif lens[i + 1] < META_DESC_MIN:
+                short = i + 1
     if best is not None:
         return text[:best]
-    # The last word boundary inside the window, in served
-    # measure.
-    for j in range(len(text) - 1, -1, -1):
-        if text[j] == " " and META_DESC_MIN <= lens[j] <= META_DESC_MAX:
-            return text[:j]
-    # No boundary inside the window in served measure (one word
-    # spans it): the last word boundary whose served length
-    # stays under the ceiling, so the description runs shorter
-    # than the floor rather than cutting the word in two.
-    for j in range(len(text) - 1, -1, -1):
-        if text[j] == " " and lens[j] <= META_DESC_MAX:
-            return text[:j]
-    # No word boundary under the ceiling at all (one word runs
-    # from the start past it): the longest prefix whose served
-    # length stays under the ceiling.
-    k = 0
-    while k < len(text) and lens[k + 1] <= META_DESC_MAX:
-        k += 1
-    return text[:k]
+    # No sentence end inside the window: the cut stands at the
+    # last sentence end before the window, so the description
+    # runs short rather than cutting a thought at a word
+    # boundary or cutting a word in two.
+    if short is not None:
+        return text[:short]
+    # No sentence end at or under the ceiling at all: the
+    # summary serves whole, over the ceiling, and the run's
+    # report names the standing per record
+    # (meta_descriptions_no_sentence_end_cut), so no thought
+    # is cut silently.
+    return text
 
 
 def band_boundary_stands(text):
-    """Whether a cut inside the MOVE 4 window stands in a text
-    whose served form runs longer than the band: a sentence end
-    or a word boundary whose served prefix length lands inside
-    the window. Where neither stands, one word spans the whole
-    window in served measure and no trim can land inside the
-    band without cutting that word in two, so the band's floor
-    does not bind there (the cure of 2026-12-03, on story 140's
-    standing; the served measure is the same day's cure on the
-    Search desk's full SEO pass)."""
+    """Whether a sentence end stands inside the MOVE 4 window
+    in a text whose served form runs longer than the band: a
+    sentence end whose served prefix length lands inside the
+    window. Where none stands, no trim can land inside the
+    band without cutting a thought, so the band's floor does
+    not bind there (the cure of 2026-12-03, on story 140's
+    standing, first read on word boundaries as well; the trim
+    conform of 2026-12-06 under the pool reconciliation reads
+    the boundary as a sentence end only, the same cut the trim
+    itself makes; the served measure is the 2026-12-03 cure on
+    the Search desk's full SEO pass)."""
     lens = _served_lens(text)
     if lens[-1] <= META_DESC_MAX:
         return False
-    for i, ch in enumerate(text):
-        if ch in ".!?" and text[i + 1:i + 2] == " ":
-            if META_DESC_MIN <= lens[i + 1] <= META_DESC_MAX:
-                return True
     return any(
-        text[j] == " " and META_DESC_MIN <= lens[j] <= META_DESC_MAX
-        for j in range(len(text)))
+        ch in ".!?" and text[i + 1:i + 2] == " "
+        and META_DESC_MIN <= lens[i + 1] <= META_DESC_MAX
+        for i, ch in enumerate(text))
+
+
+def sentence_end_cut_stands(text):
+    """Whether any sentence-end cut stands in a text at or
+    under the ceiling: a sentence end whose served prefix
+    length stays at or under META_DESC_MAX, inside the window
+    or before it. Where none stands, the trim road has no
+    conforming cut (the trim conform, 2026-12-06): the summary
+    serves whole, and the run's report names the standing per
+    record (meta_descriptions_no_sentence_end_cut) rather than
+    the builder cutting a thought in silence."""
+    lens = _served_lens(text)
+    return any(
+        ch in ".!?" and (i + 1 == len(text) or text[i + 1] == " ")
+        and lens[i + 1] <= META_DESC_MAX
+        for i, ch in enumerate(text))
+
+
+def under_band_entry(art, desc_len):
+    """The census's naming entry for one description standing
+    under the band's floor at desc_len served characters, or
+    None where the description stands at or over the floor
+    (order GZ-2026-12-07-0012, 2026-12-06). The entry names the
+    story, the served length, and whether the standing stands
+    excused, so every run's census report names both directions
+    of the band instead of passing the under direction in
+    silence. A description of record (stored_meta_desc) stands
+    unexcused under the floor: the text is the record's own,
+    measured as served, and its cure stands at the record's
+    desk. A description on the summary road stands excused
+    exactly where the band contract excuses it: the summary
+    road could not land inside the band, its served form
+    running no longer than the ceiling or no sentence end
+    standing inside the window, so the builder invents nothing
+    and cuts no thought to fill the band. Where an under-band
+    standing stands unexcused, the census fails on it by name,
+    as it does on an over-band length."""
+    if desc_len >= META_DESC_MIN:
+        return None
+    if stored_meta_desc(art):
+        excused = False
+    else:
+        excused = not (
+            len(esc(story_desc(art))) > META_DESC_MAX
+            and band_boundary_stands(story_desc(art)))
+    return {"id": art["id"], "served_length": desc_len,
+            "excused": excused}
+
+
+def description_is_whole(text):
+    """Whether a description's text ends a sentence: its last
+    character, past any closing quote or bracket the text
+    carries, is a sentence end (. ! ?). The wholeness test
+    (order GZ-2026-12-07-0012, 2026-12-06; the pool skill's
+    section 5 governs: a description is never cut mid-thought):
+    a description whose served text does not end a sentence
+    fails the census by name, the same way an out-of-band
+    length does. The record-side cure (whole descriptions
+    written at band length, landing as descriptions of record)
+    stands at the News desk; this test is the net, not the
+    cure, and no standing under it stands excused."""
+    t = str(text or "").rstrip()
+    closers = ('"', "'", "\u201d", "\u2019", ")")
+    while t and t[-1] in closers:
+        t = t[:-1].rstrip()
+    return t.endswith((".", "!", "?"))
+
+
+def description_in_band(art):
+    """Whether the story's served description stands in the
+    band under the band's whole rule, as the census measures
+    it: the ceiling binds every description, and the floor
+    binds except where under_band_entry excuses the standing."""
+    served = len(esc(meta_desc(art)))
+    if served > META_DESC_MAX:
+        return False
+    entry = under_band_entry(art, served)
+    return entry is None or entry["excused"]
 
 
 def lane_label(art):
@@ -1553,7 +1774,7 @@ def image_alt(art):
     alt = str(art.get("image_alt") or "").strip()
     if alt:
         return alt
-    return f"Image accompanying the story: {art.get('headline') or ''}"
+    return f"Image accompanying the story: {headline_of(art) or ''}"
 
 
 def image_credit(art):
@@ -1657,6 +1878,98 @@ def link_note_for(art):
     return str(entry.get("link_note") or "").strip()
 
 
+_CURES = None
+
+
+def load_cures():
+    """Record cures (build/source-cures.json): supplied field
+    values for standing stories, one entry per story, each
+    entry carrying the fields it cures (meta_description,
+    published_date, and headline in this form) with the
+    value's source named on the entry. The Space record
+    offers no action that
+    writes a supplied field onto a standing story, so the
+    supplied field lands here instead: pipeline state in the
+    overlay family's class, read fresh on first use in a run,
+    never written by the build, and the record itself is
+    never edited from this desk."""
+    global _CURES
+    if _CURES is None:
+        _CURES = {}
+        if CURES_PATH.exists():
+            try:
+                doc = json.loads(CURES_PATH.read_text(encoding="utf-8"))
+                if isinstance(doc, dict):
+                    _CURES = doc
+            except ValueError:
+                _CURES = {}
+    return _CURES
+
+
+def cure_entry(art):
+    """The story's record-cure entry, where one stands: the
+    entry dict from build/source-cures.json, or None."""
+    entry = load_cures().get(str(art.get("id")))
+    return entry if isinstance(entry, dict) else None
+
+
+def cured_meta_description(art):
+    """The overlay's meta_description for the story, where an
+    entry stands carrying a non-empty one; else an empty
+    string, and the record's own stored text stands."""
+    entry = cure_entry(art)
+    if entry is None:
+        return ""
+    return " ".join(str(entry.get("meta_description") or "").split())
+
+
+def cured_headline(art):
+    """The overlay's cured headline for the story, where an
+    entry stands carrying a non-empty one; else an empty
+    string, and the record's own headline stands."""
+    entry = cure_entry(art)
+    if entry is None:
+        return ""
+    return " ".join(str(entry.get("headline") or "").split())
+
+
+def headline_of(art):
+    """The story's headline as the build serves and measures
+    it: the record-cure overlay's cured headline where one
+    stands (the Writing gate's ruling and the News desk's
+    agreement, landed as entries in build/source-cures.json),
+    else the record's own headline. Every surface the record's
+    headline serves reads through here (the page titles and
+    h1s, the cards and lists, the schema, the share ways, the
+    feed and the news sitemap, the card image's drawn headline
+    and the headline-derived alt texts), and the census reads
+    the served headline through here as it reads the served
+    description. The one read that does not: the slug
+    derivation, which keeps the record's own headline, because
+    a story's address stands from the first slug it receives
+    even if the headline is cured afterward."""
+    cured = cured_headline(art)
+    if cured:
+        return cured
+    return str(art.get("headline") or "")
+
+
+def published_date_of(art):
+    """The story's publish date as the build serves and
+    measures it: the record-cure overlay's published_date
+    where an entry stands carrying a whole date (a full
+    year-month-day), else the record's own published_date
+    exactly as it stands. A date lands in the overlay only
+    where a source of record states the day; no day is ever
+    guessed here."""
+    entry = cure_entry(art)
+    if entry is not None:
+        value = str(entry.get("published_date") or "").strip()
+        if re.fullmatch(r"\d{4}-\d{2}-\d{2}", value):
+            return value
+    return art.get("published_date")
+
+
 def card_rel(art):
     return f"{CARDS_REL}/card-{art.get('id')}.png"
 
@@ -1730,7 +2043,7 @@ def effective_alt(art):
         alt = str(entry.get("image_alt") or "").strip()
         return alt or image_alt(art)
     return ("Unhidden News card carrying the headline: "
-            f"{art.get('headline') or ''}")
+            f"{headline_of(art) or ''}")
 
 
 def renders_image(art):
@@ -2095,7 +2408,7 @@ def generate_story_card(art, dest):
     _centered(draw, 208, "UNHIDDEN NEWS", wordmark, CARD_WHITE)
     draw.rectangle([CARD_W / 2 - 60, 282, CARD_W / 2 + 60, 287],
                    fill=CARD_GOLD)
-    headline = str(art.get("headline") or "")
+    headline = str(headline_of(art) or "")
     size = 58
     while size > 30:
         font = _font(FONT_PLAYFAIR, FONT_PLAYFAIR_BOLD, size, 700)
@@ -2117,7 +2430,93 @@ def generate_story_card(art, dest):
 
 # ---------------------------------------------------------------- assets
 
-CSS = """:root{
+CSS = """/* Self-hosted fonts: Playfair Display and Inter, served from
+   the site's own assets (the self-hosting cure, order
+   GZ-2026-12-07-0012). The declarations match the standing
+   request the page heads carried before the cure, family for
+   family, weight for weight, subset for subset, with the
+   files standing under assets/fonts in the package. */
+/* cyrillic-ext */
+@font-face{font-family:'Inter';font-style:normal;font-weight:400;font-display:swap;src:url(/assets/fonts/inter-cyrillic-ext.woff2) format('woff2');unicode-range:U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F}
+/* cyrillic */
+@font-face{font-family:'Inter';font-style:normal;font-weight:400;font-display:swap;src:url(/assets/fonts/inter-cyrillic.woff2) format('woff2');unicode-range:U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116}
+/* greek-ext */
+@font-face{font-family:'Inter';font-style:normal;font-weight:400;font-display:swap;src:url(/assets/fonts/inter-greek-ext.woff2) format('woff2');unicode-range:U+1F00-1FFF}
+/* greek */
+@font-face{font-family:'Inter';font-style:normal;font-weight:400;font-display:swap;src:url(/assets/fonts/inter-greek.woff2) format('woff2');unicode-range:U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF}
+/* vietnamese */
+@font-face{font-family:'Inter';font-style:normal;font-weight:400;font-display:swap;src:url(/assets/fonts/inter-vietnamese.woff2) format('woff2');unicode-range:U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB}
+/* latin-ext */
+@font-face{font-family:'Inter';font-style:normal;font-weight:400;font-display:swap;src:url(/assets/fonts/inter-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+/* latin */
+@font-face{font-family:'Inter';font-style:normal;font-weight:400;font-display:swap;src:url(/assets/fonts/inter-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+/* cyrillic-ext */
+@font-face{font-family:'Inter';font-style:normal;font-weight:500;font-display:swap;src:url(/assets/fonts/inter-cyrillic-ext.woff2) format('woff2');unicode-range:U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F}
+/* cyrillic */
+@font-face{font-family:'Inter';font-style:normal;font-weight:500;font-display:swap;src:url(/assets/fonts/inter-cyrillic.woff2) format('woff2');unicode-range:U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116}
+/* greek-ext */
+@font-face{font-family:'Inter';font-style:normal;font-weight:500;font-display:swap;src:url(/assets/fonts/inter-greek-ext.woff2) format('woff2');unicode-range:U+1F00-1FFF}
+/* greek */
+@font-face{font-family:'Inter';font-style:normal;font-weight:500;font-display:swap;src:url(/assets/fonts/inter-greek.woff2) format('woff2');unicode-range:U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF}
+/* vietnamese */
+@font-face{font-family:'Inter';font-style:normal;font-weight:500;font-display:swap;src:url(/assets/fonts/inter-vietnamese.woff2) format('woff2');unicode-range:U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB}
+/* latin-ext */
+@font-face{font-family:'Inter';font-style:normal;font-weight:500;font-display:swap;src:url(/assets/fonts/inter-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+/* latin */
+@font-face{font-family:'Inter';font-style:normal;font-weight:500;font-display:swap;src:url(/assets/fonts/inter-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+/* cyrillic-ext */
+@font-face{font-family:'Inter';font-style:normal;font-weight:600;font-display:swap;src:url(/assets/fonts/inter-cyrillic-ext.woff2) format('woff2');unicode-range:U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F}
+/* cyrillic */
+@font-face{font-family:'Inter';font-style:normal;font-weight:600;font-display:swap;src:url(/assets/fonts/inter-cyrillic.woff2) format('woff2');unicode-range:U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116}
+/* greek-ext */
+@font-face{font-family:'Inter';font-style:normal;font-weight:600;font-display:swap;src:url(/assets/fonts/inter-greek-ext.woff2) format('woff2');unicode-range:U+1F00-1FFF}
+/* greek */
+@font-face{font-family:'Inter';font-style:normal;font-weight:600;font-display:swap;src:url(/assets/fonts/inter-greek.woff2) format('woff2');unicode-range:U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF}
+/* vietnamese */
+@font-face{font-family:'Inter';font-style:normal;font-weight:600;font-display:swap;src:url(/assets/fonts/inter-vietnamese.woff2) format('woff2');unicode-range:U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB}
+/* latin-ext */
+@font-face{font-family:'Inter';font-style:normal;font-weight:600;font-display:swap;src:url(/assets/fonts/inter-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+/* latin */
+@font-face{font-family:'Inter';font-style:normal;font-weight:600;font-display:swap;src:url(/assets/fonts/inter-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+/* cyrillic-ext */
+@font-face{font-family:'Inter';font-style:normal;font-weight:700;font-display:swap;src:url(/assets/fonts/inter-cyrillic-ext.woff2) format('woff2');unicode-range:U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F}
+/* cyrillic */
+@font-face{font-family:'Inter';font-style:normal;font-weight:700;font-display:swap;src:url(/assets/fonts/inter-cyrillic.woff2) format('woff2');unicode-range:U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116}
+/* greek-ext */
+@font-face{font-family:'Inter';font-style:normal;font-weight:700;font-display:swap;src:url(/assets/fonts/inter-greek-ext.woff2) format('woff2');unicode-range:U+1F00-1FFF}
+/* greek */
+@font-face{font-family:'Inter';font-style:normal;font-weight:700;font-display:swap;src:url(/assets/fonts/inter-greek.woff2) format('woff2');unicode-range:U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF}
+/* vietnamese */
+@font-face{font-family:'Inter';font-style:normal;font-weight:700;font-display:swap;src:url(/assets/fonts/inter-vietnamese.woff2) format('woff2');unicode-range:U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB}
+/* latin-ext */
+@font-face{font-family:'Inter';font-style:normal;font-weight:700;font-display:swap;src:url(/assets/fonts/inter-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+/* latin */
+@font-face{font-family:'Inter';font-style:normal;font-weight:700;font-display:swap;src:url(/assets/fonts/inter-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+/* cyrillic */
+@font-face{font-family:'Playfair Display';font-style:normal;font-weight:700;font-display:swap;src:url(/assets/fonts/playfair-display-cyrillic.woff2) format('woff2');unicode-range:U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116}
+/* vietnamese */
+@font-face{font-family:'Playfair Display';font-style:normal;font-weight:700;font-display:swap;src:url(/assets/fonts/playfair-display-vietnamese.woff2) format('woff2');unicode-range:U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB}
+/* latin-ext */
+@font-face{font-family:'Playfair Display';font-style:normal;font-weight:700;font-display:swap;src:url(/assets/fonts/playfair-display-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+/* latin */
+@font-face{font-family:'Playfair Display';font-style:normal;font-weight:700;font-display:swap;src:url(/assets/fonts/playfair-display-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+/* cyrillic */
+@font-face{font-family:'Playfair Display';font-style:normal;font-weight:800;font-display:swap;src:url(/assets/fonts/playfair-display-cyrillic.woff2) format('woff2');unicode-range:U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116}
+/* vietnamese */
+@font-face{font-family:'Playfair Display';font-style:normal;font-weight:800;font-display:swap;src:url(/assets/fonts/playfair-display-vietnamese.woff2) format('woff2');unicode-range:U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB}
+/* latin-ext */
+@font-face{font-family:'Playfair Display';font-style:normal;font-weight:800;font-display:swap;src:url(/assets/fonts/playfair-display-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+/* latin */
+@font-face{font-family:'Playfair Display';font-style:normal;font-weight:800;font-display:swap;src:url(/assets/fonts/playfair-display-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+/* cyrillic */
+@font-face{font-family:'Playfair Display';font-style:normal;font-weight:900;font-display:swap;src:url(/assets/fonts/playfair-display-cyrillic.woff2) format('woff2');unicode-range:U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116}
+/* vietnamese */
+@font-face{font-family:'Playfair Display';font-style:normal;font-weight:900;font-display:swap;src:url(/assets/fonts/playfair-display-vietnamese.woff2) format('woff2');unicode-range:U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB}
+/* latin-ext */
+@font-face{font-family:'Playfair Display';font-style:normal;font-weight:900;font-display:swap;src:url(/assets/fonts/playfair-display-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+/* latin */
+@font-face{font-family:'Playfair Display';font-style:normal;font-weight:900;font-display:swap;src:url(/assets/fonts/playfair-display-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+:root{
   color-scheme:light dark;
   --bg:#ffffff; --surface:#ffffff; --band:#f7f7f4; --text:#121212;
   --body:#242424; --dim:#6b6b66; --border:#e4e4de; --accent:#a87c14;
@@ -2615,12 +3014,16 @@ OUTLET_SVG = (
     '<rect x="1.2" y="1.2" width="15.6" height="21.6" rx="3"/>'
     '<path d="M6 6.5v3M12 6.5v3M6 14.5v3M12 14.5v3"/></svg>'
 )
-FONT_LINKS = (
-    '<link rel="preconnect" href="https://fonts.googleapis.com">\n'
-    '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n'
-    '<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800;900'
-    '&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">'
-)
+# The font links stood here until the self-hosting cure (order
+# GZ-2026-12-07-0012, 2026-12-06): every head carried a
+# preconnect and a stylesheet link to the Google Fonts hosts.
+# The heads carry no font references now; the two families
+# (Playfair Display 700, 800, 900 and Inter 400, 500, 600, 700,
+# the standing request's own weights) are declared at the top
+# of the CSS above and served from the site's own assets, and
+# the census asserts no rendered page and no byte of the
+# stylesheet names a Google Fonts host, and that every font
+# file the declarations name stands in the package.
 
 # Wording item 3 (2026-12-03): the marks explanation, passed at the
 # Writing desk's gate and placed word for word, no word moved, no
@@ -2661,7 +3064,6 @@ def head_html(title, description, canonical, extra="", image_url="",
 <meta name="twitter:description" content="{esc(description)}">
 <link rel="alternate" type="application/rss+xml" title="Unhidden News" href="/feed.xml">
 <link rel="icon" type="image/x-icon" href="/favicon.ico">
-{FONT_LINKS}
 <link rel="stylesheet" href="/assets/style.css">
 {extra}</head>"""
 
@@ -2959,7 +3361,7 @@ def share_html(art):
     beside them as a reader's tool, named as the extra it is. Plain
     links only: no platform scripts, no trackers, no widgets."""
     url = article_url(art)
-    headline = str(art.get("headline") or "")
+    headline = str(headline_of(art) or "")
     enc_url = quote(url, safe="")
     enc_text = quote(headline, safe="")
     x = f"https://twitter.com/intent/tweet?url={enc_url}&text={enc_text}"
@@ -3019,7 +3421,7 @@ def card_html(art, house_idx, good_news=False, headline_href=None,
         blocks = [
             story_image_html(art, loading=image_loading),
             head,
-            f'<{tag}><a href="{href}">{esc(art.get("headline"))}</a></{tag}>',
+            f'<{tag}><a href="{href}">{esc(headline_of(art))}</a></{tag}>',
             f'<p class="sum open">{esc(art.get("summary"))}</p>',
             meta_line(art),
         ]
@@ -3029,7 +3431,7 @@ def card_html(art, house_idx, good_news=False, headline_href=None,
         blocks = [
             story_image_html(art, loading=image_loading),
             kicker_row(art.get("beat"), art),
-            f'<h3><a href="{href}">{esc(art.get("headline"))}</a></h3>',
+            f'<h3><a href="{href}">{esc(headline_of(art))}</a></h3>',
             f'<p class="sum clamp3">{esc(art.get("summary"))}</p>',
             meta_line(art),
         ]
@@ -3176,12 +3578,12 @@ def render_index(articles, settings, build_now, day_arts=None,
     regular = [a for a in fall
                if not a.get("is_blindspot") and a["id"] not in day_ids]
     gn_all = [a for a in articles if a.get("beat") == GOOD_NEWS]
-    gn = [a for a in gn_all if a.get("published_date") and a.get("country")
+    gn = [a for a in gn_all if published_date_of(a) and a.get("country")
           and a.get("country") != "World"]
     house_idx = {a["id"]: i for i, a in enumerate(articles)}
 
     rail_items = "\n".join(
-        f'<li><a href="{headline_href_for(a, article_ids)}">{esc(a.get("headline"))}</a>'
+        f'<li><a href="{headline_href_for(a, article_ids)}">{esc(headline_of(a))}</a>'
         f'<p class="r-meta">{chip_html(a.get("mark"))}'
         f'<span>Importance {esc(a.get("importance"))}/10 \u00b7 {esc(lane_label(a))}</span></p></li>'
         for a in rail
@@ -3213,7 +3615,7 @@ def render_index(articles, settings, build_now, day_arts=None,
         story_image_html(lead, "lead"),
         kicker_row(f"{lead.get('beat')} \u00b7 Lead story", lead,
                    f'<span class="imp">Importance {esc(lead.get("importance"))}/10</span>' + date_span(lead)),
-        f'<h2><a href="{lead_href}">{esc(lead.get("headline"))}</a></h2>',
+        f'<h2><a href="{lead_href}">{esc(headline_of(lead))}</a></h2>',
         f'<p class="lead-sum clamp3 measure66">{esc(lead.get("summary"))}</p>',
         meta_line(lead),
     ])
@@ -3365,12 +3767,12 @@ def render_story(art, articles, settings, build_now, article_ids=None):
         # story page links to it in words that say what it is.
         article_link = (
             f'<p class="pagelink"><a href="{article_href(art)}">'
-            f"Read the full article: {esc(art.get('headline'))}</a></p>"
+            f"Read the full article: {esc(headline_of(art))}</a></p>"
         )
     schema = {
         "@context": "https://schema.org",
         "@type": "NewsArticle",
-        "headline": art.get("headline") or "",
+        "headline": headline_of(art) or "",
         "description": story_desc(art),
         "datePublished": pub_value(art),
         "dateModified": mod_value(art),
@@ -3412,7 +3814,7 @@ def render_story(art, articles, settings, build_now, article_ids=None):
             + section_head(art.get("beat"), "More in this beat")
             + f'<div class="grid">{cards}</div></section>'
         )
-    title = f"{art.get('headline')} \u00b7 Unhidden News"
+    title = f"{headline_of(art)} \u00b7 Unhidden News"
     return f"""<!DOCTYPE html>
 <html lang="en">
 {head_html(title, meta_desc(art), story_url(art), extra, img, og_type="article")}
@@ -3424,7 +3826,7 @@ def render_story(art, articles, settings, build_now, article_ids=None):
 <article class="story-article">
 {story_image_html(art, "lead")}
 {kicker_row(f"{art.get('beat')} \u00b7 Story page", art, f'<span class="imp">Importance {esc(art.get("importance"))}/10</span>' + date_span(art))}
-<h1>{esc(art.get('headline'))}</h1>
+<h1>{esc(headline_of(art))}</h1>
 <p class="sum measure66">{esc(art.get('summary'))}</p>
 <div class="stack-xs">{meta_line(art)}</div>
 <div class="stack" style="max-width:576px">{coverage_html(art, True)}</div>
@@ -3463,13 +3865,13 @@ def render_story_stub(art):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{esc(art.get('headline'))} \u00b7 Unhidden News</title>
+<title>{esc(headline_of(art))} \u00b7 Unhidden News</title>
 <link rel="icon" type="image/x-icon" href="/favicon.ico">
 <link rel="canonical" href="{article_url(art)}">
 <meta http-equiv="refresh" content="0; url={article_href(art)}">
 </head>
 <body>
-<p>This story moved. Here\u2019s where it lives now: <a href="{article_href(art)}">{esc(art.get('headline'))}</a></p>
+<p>This story moved. Here\u2019s where it lives now: <a href="{article_href(art)}">{esc(headline_of(art))}</a></p>
 </body>
 </html>
 """
@@ -3499,7 +3901,7 @@ def render_article(art, articles, article_ids, settings, build_now):
     schema = {
         "@context": "https://schema.org",
         "@type": "NewsArticle",
-        "headline": art.get("headline") or "",
+        "headline": headline_of(art) or "",
         "description": story_desc(art),
         "datePublished": pub_value(art),
         "dateModified": mod_value(art),
@@ -3537,7 +3939,7 @@ def render_article(art, articles, article_ids, settings, build_now):
         kind = "Related article" if rel["id"] in article_ids else "Related story"
         weave_items.append(
             f'<li><span class="w-kind">{kind}</span>'
-            f'<a href="{href}">{esc(rel.get("headline"))}</a></li>'
+            f'<a href="{href}">{esc(headline_of(rel))}</a></li>'
         )
     weave = (
         '<section class="weave" aria-label="More to read">'
@@ -3545,7 +3947,7 @@ def render_article(art, articles, article_ids, settings, build_now):
         + "".join(weave_items)
         + "</ul></section>"
     )
-    title = f"{art.get('headline')} \u00b7 Unhidden News"
+    title = f"{headline_of(art)} \u00b7 Unhidden News"
     return f"""<!DOCTYPE html>
 <html lang="en">
 {head_html(title, meta_desc(art), article_url(art), extra, img, og_type="article")}
@@ -3557,7 +3959,7 @@ def render_article(art, articles, article_ids, settings, build_now):
 <article class="story-article">
 {story_image_html(art, "lead")}
 {kicker_row(f"{art.get('beat')} \u00b7 Article", art, f'<span class="imp">Importance {esc(art.get("importance"))}/10</span>' + date_span(art))}
-<h1>{esc(art.get('headline'))}</h1>
+<h1>{esc(headline_of(art))}</h1>
 <h2 class="sub">The story</h2>
 <p class="sum measure66">{esc(art.get('summary'))}</p>
 <div class="stack-xs">{meta_line(art)}</div>
@@ -3590,7 +3992,7 @@ def hub_articles_html(beat, articles, article_ids):
         return ""
     items = "\n".join(
         f'<li><span class="w-kind">Article</span>'
-        f'<a href="{article_href(a)}">{esc(a.get("headline"))}</a></li>'
+        f'<a href="{article_href(a)}">{esc(headline_of(a))}</a></li>'
         for a in held
     )
     return (
@@ -3621,7 +4023,7 @@ def render_hub(beat, articles, all_articles, settings, build_now,
     )
     return f"""<!DOCTYPE html>
 <html lang="en">
-{head_html(title, desc, beat_url(beat))}
+{head_html(title, desc, beat_url(beat), "", FRONT_CARD_URL)}
 <body>
 {masthead_html(beat, total, blindspots, build_now, standing_beats(all_articles))}
 <main class="wrap">
@@ -3653,7 +4055,7 @@ def render_good_news(gn_all, all_articles, settings, build_now,
     total = len(gn_all)
     blindspots = sum(1 for a in gn_all if a.get("is_blindspot"))
     last_fetched = max((a.get("fetched_at") or "" for a in all_articles), default="")
-    gn = [a for a in gn_all if a.get("published_date") and a.get("country")
+    gn = [a for a in gn_all if published_date_of(a) and a.get("country")
           and a.get("country") != "World"]
     house_idx = {a["id"]: i for i, a in enumerate(all_articles)}
     countries = sorted({a.get("country") for a in gn if a.get("country")})
@@ -3669,7 +4071,7 @@ def render_good_news(gn_all, all_articles, settings, build_now,
         lead_html = f"""<article class="gn-lead">
 {story_image_html(lead, "lead")}
 {kicker_row(f"{lead.get('country') or 'World'} \u00b7 Top good news", lead, extra)}
-<h2><a href="{headline_href_for(lead, article_ids)}">{esc(lead.get('headline'))}</a></h2>
+<h2><a href="{headline_href_for(lead, article_ids)}">{esc(headline_of(lead))}</a></h2>
 <p class="sum" style="margin:12px 0 0;max-width:768px;font-size:17px;line-height:27px;color:var(--body)">{esc(lead.get('summary'))}</p>
 <div class="stack-xs">{meta_line(lead)}</div>
 <div class="stack" style="max-width:672px">{take_html(lead, "lead")}</div>
@@ -3687,7 +4089,7 @@ def render_good_news(gn_all, all_articles, settings, build_now,
     )
     return f"""<!DOCTYPE html>
 <html lang="en">
-{head_html(title, desc, beat_url(GOOD_NEWS))}
+{head_html(title, desc, beat_url(GOOD_NEWS), "", FRONT_CARD_URL)}
 <body>
 {masthead_html(GOOD_NEWS, total, blindspots, build_now, standing_beats(all_articles))}
 <main class="wrap">
@@ -3740,7 +4142,7 @@ def render_blindspots(blind_arts, all_articles, settings, build_now,
     )
     return f"""<!DOCTYPE html>
 <html lang="en">
-{head_html(title, desc, BASE_URL + "/blindspots/")}
+{head_html(title, desc, BASE_URL + "/blindspots/", "", FRONT_CARD_URL)}
 <body>
 {masthead_html("Blindspots", total, total, build_now, standing_beats(all_articles))}
 <main class="wrap">
@@ -3874,7 +4276,7 @@ def render_feed(articles, article_ids=None, ledger_dates=None):
         canon = canonical_url_for(art, article_ids)
         items.append(
             "<item>"
-            f"<title>{esc(art.get('headline'))}</title>"
+            f"<title>{esc(headline_of(art))}</title>"
             f"<link>{canon}</link>"
             f'<guid isPermaLink="true">{canon}</guid>'
             + (f"<pubDate>{pub}</pubDate>" if pub else "")
@@ -3947,7 +4349,7 @@ def render_sitemaps(articles, beats_with_counts, build_now,
             "<news:language>en</news:language>"
             "</news:publication>"
             f"<news:publication_date>{iso_full(pub_value(art))}</news:publication_date>"
-            f"<news:title>{esc(art.get('headline'))}</news:title>"
+            f"<news:title>{esc(headline_of(art))}</news:title>"
             "</news:news></url>"
         )
         news_count += 1
@@ -4261,6 +4663,13 @@ def main():
 
     # ------------------------------------------------------------ census
     failures = []
+    # The description namings (order GZ-2026-12-07-0012): every
+    # under-band standing the census meets, named for the run's
+    # report whether excused or not, and every story whose
+    # served description does not end a sentence, named by its
+    # failures above and counted in the report.
+    under_band_named = {}
+    descriptions_not_whole = set()
     index_text = (SITE_DIR / "index.html").read_text(encoding="utf-8")
     # The index's own census scope, matching the Space's front page:
     # the lead, the fall, and the Good News band's first four carry
@@ -4269,7 +4678,7 @@ def main():
     # Good News page, where the hub check below covers them.
     _main = [a for a in articles if a.get("beat") != GOOD_NEWS]
     _gn_band = [a for a in articles if a.get("beat") == GOOD_NEWS
-                and a.get("published_date") and a.get("country")
+                and published_date_of(a) and a.get("country")
                 and a.get("country") != "World"][:4]
     # The index's card scope, mirroring render_index's own
     # partition: the lead, the Today section's cards, the Blind
@@ -4322,7 +4731,7 @@ def main():
                     f'content="0; url={article_href(art)}">') not in text:
                 failures.append(f'{art["id"]}:stub-refresh')
             if (f'<a href="{article_href(art)}">'
-                    f'{esc(art.get("headline"))}</a>') not in text:
+                    f'{esc(headline_of(art))}</a>') not in text:
                 failures.append(f'{art["id"]}:stub-line-link')
             if "NewsArticle" in text:
                 failures.append(f'{art["id"]}:stub-schema-present')
@@ -4377,7 +4786,7 @@ def main():
                 failures.append(f'{art["id"]}:reader-date-not-on-index')
         gn_card_stands = (
             art.get("beat") != GOOD_NEWS
-            or (art.get("published_date") and art.get("country")
+            or (published_date_of(art) and art.get("country")
                 and art.get("country") != "World"))
         if gn_card_stands and hub_path.exists() \
                 and rdate_bit not in hub_path.read_text(encoding="utf-8"):
@@ -4402,22 +4811,43 @@ def main():
         # live site.) The band's whole rule: the ceiling
         # (META_DESC_MAX) binds every description, and the floor
         # (META_DESC_MIN) binds only where the record's summary
-        # runs longer than the band AND a boundary stands inside
-        # the window; where one word spans the window the cut
-        # stands before it, shorter than the floor (the cure of
-        # 2026-12-03). The schema description below still
-        # carries the summary whole.
+        # runs longer than the band AND a sentence end stands
+        # inside the window; where none stands the cut runs
+        # short from the last sentence end before the window,
+        # shorter than the floor (the cure of 2026-12-03,
+        # conformed to sentence ends only by the trim conform of
+        # 2026-12-06). The schema description below still
+        # carries the summary whole. (The cure of 2026-12-06,
+        # order GZ-2026-12-07-0012, widened the measure: the
+        # string measured here is the string the page serves,
+        # which is the description of record where one stands,
+        # not the summary cut; the floor's excuse now stands as
+        # under_band_entry states it, and the wholeness test
+        # stands beside the band below.)
         whole = esc(meta_desc(art))
         if f'<meta name="description" content="{whole}">' not in text:
             failures.append(f'{art["id"]}:meta-description')
         desc_m = re.search(
             r'<meta name="description" content="(.*?)">', text, re.S)
         desc_len = len(desc_m.group(1)) if desc_m else 0
+        # The band in both directions on the served string (the
+        # cure of 2026-12-06, order GZ-2026-12-07-0012): the
+        # ceiling binds every served description; an under-band
+        # standing is named in the run's report either way
+        # (under_band_entry), and fails here where it stands
+        # unexcused. The wholeness test stands beside it: a
+        # served description that does not end a sentence fails
+        # by name, with no standing excused.
+        band_entry = under_band_entry(art, desc_len)
+        if band_entry is not None:
+            under_band_named[art["id"]] = band_entry
         if desc_m is None or desc_len > META_DESC_MAX or (
-                len(esc(story_desc(art))) > META_DESC_MAX
-                and band_boundary_stands(story_desc(art))
-                and desc_len < META_DESC_MIN):
+                band_entry is not None and not band_entry["excused"]):
             failures.append(f'{art["id"]}:meta-description-band')
+        if desc_m is not None and not description_is_whole(
+                html.unescape(desc_m.group(1))):
+            failures.append(f'{art["id"]}:meta-description-not-whole')
+            descriptions_not_whole.add(art["id"])
         # The visible date on the story page (cure,
         # 2026-12-04): the story's date stands on its face
         # twice over -- in the kicker row at the headline and
@@ -4446,7 +4876,7 @@ def main():
         else:
             try:
                 schema = json.loads(m.group(1))
-                if schema.get("headline") != art.get("headline"):
+                if schema.get("headline") != headline_of(art):
                     failures.append(f'{art["id"]}:schema-headline')
                 # MOVE 4 (2026-12-03): the publisher block
                 # carries its url and its logo, superseding the
@@ -4722,20 +5152,29 @@ def main():
         whole = esc(meta_desc(art))
         if f'<meta name="description" content="{whole}">' not in atext:
             failures.append(f'{art["id"]}:article-meta-description')
-        # The band's whole rule, as on the story census above:
-        # the ceiling binds every description, and the floor
-        # binds only where a boundary stands inside the window,
-        # both measured on the description attribute as it
-        # stands in this page, the served (escaped) form, over
-        # the whole standing set in every run.
+        # The band's whole rule, as on the story census above,
+        # in its cured form (2026-12-06): the ceiling binds
+        # every served description; an under-band standing is
+        # named in the run's report either way and fails where
+        # it stands unexcused; and the wholeness test stands
+        # beside the band, a served description that does not
+        # end a sentence failing by name. Both measured on the
+        # description attribute as it stands in this page, the
+        # served (escaped) form, over the whole standing set in
+        # every run.
         desc_m = re.search(
             r'<meta name="description" content="(.*?)">', atext, re.S)
         desc_len = len(desc_m.group(1)) if desc_m else 0
+        band_entry = under_band_entry(art, desc_len)
+        if band_entry is not None:
+            under_band_named[art["id"]] = band_entry
         if desc_m is None or desc_len > META_DESC_MAX or (
-                len(esc(story_desc(art))) > META_DESC_MAX
-                and band_boundary_stands(story_desc(art))
-                and desc_len < META_DESC_MIN):
+                band_entry is not None and not band_entry["excused"]):
             failures.append(f'{art["id"]}:article-meta-description-band')
+        if desc_m is not None and not description_is_whole(
+                html.unescape(desc_m.group(1))):
+            failures.append(f'{art["id"]}:article-meta-description-not-whole')
+            descriptions_not_whole.add(art["id"])
         # The visible date on the article page (cure,
         # 2026-12-04): as on the story census, the date stands
         # in the kicker row at the headline and as the
@@ -4760,7 +5199,7 @@ def main():
             if not msrc or msrc.group(1) != esc(art.get("source_url")):
                 failures.append(f'{art["id"]}:article-source-not-first')
         enc_url = quote(canon, safe="")
-        enc_head = quote(str(art.get("headline") or ""), safe="")
+        enc_head = quote(str(headline_of(art) or ""), safe="")
         # The share addresses stand in the served bytes in their
         # attribute-escaped form (the & of a second parameter reads
         # &amp; in the markup and resolves to & when followed), so
@@ -4768,8 +5207,8 @@ def main():
         share_frags = {
             "x": f"https://twitter.com/intent/tweet?url={enc_url}&amp;text={enc_head}",
             "facebook": f"https://www.facebook.com/sharer/sharer.php?u={enc_url}",
-            "whatsapp": f"https://wa.me/?text={quote(str(art.get('headline') or '') + ' ' + canon, safe='')}",
-            "email": f"mailto:?subject={enc_head}&amp;body={quote(str(art.get('headline') or '') + chr(10) + canon, safe='')}",
+            "whatsapp": f"https://wa.me/?text={quote(str(headline_of(art) or '') + ' ' + canon, safe='')}",
+            "email": f"mailto:?subject={enc_head}&amp;body={quote(str(headline_of(art) or '') + chr(10) + canon, safe='')}",
         }
         for sname, frag in share_frags.items():
             if frag not in atext:
@@ -4783,7 +5222,7 @@ def main():
         else:
             try:
                 aschema = json.loads(m.group(1))
-                if aschema.get("headline") != art.get("headline"):
+                if aschema.get("headline") != headline_of(art):
                     failures.append(f'{art["id"]}:article-schema-headline')
                 if (aschema.get("mainEntityOfPage") or {}).get("@id") != canon:
                     failures.append(f'{art["id"]}:article-schema-main-entity')
@@ -4866,7 +5305,7 @@ def main():
             elif hm.group(1) != headline_href_for(cart, article_ids):
                 failures.append(
                     f'{cart["id"]}:card-headline-href:{rel}:{hm.group(1)}')
-    by_headline = {esc(a.get("headline")): a for a in articles}
+    by_headline = {esc(headline_of(a)): a for a in articles}
     for m in re.finditer(
             r'<li><a href="([^"]+)">([^<]+)</a><p class="r-meta">',
             index_text):
@@ -4881,7 +5320,7 @@ def main():
     if gn_lead_m:
         gn_candidates = [
             a for a in articles
-            if a.get("beat") == GOOD_NEWS and a.get("published_date")
+            if a.get("beat") == GOOD_NEWS and published_date_of(a)
             and a.get("country") and a.get("country") != "World"]
         if gn_candidates:
             gn_lead = gn_candidates[0]
@@ -5228,12 +5667,25 @@ def main():
             failures.append(f"hub-h1-count:{beat}")
         if beat != GOOD_NEWS and f"<h1>{esc(beat)}</h1>" not in text:
             failures.append(f"hub-h1-name:{beat}")
+        # The hub share image (order GZ-2026-12-07-0012): every
+        # hub page carries a share image, the front card serving
+        # until a hub carries its own, in the same two tags the
+        # article pages carry; the front card file itself stands
+        # asserted with the front page's checks above.
+        if f'<meta property="og:image" content="{FRONT_CARD_URL}">' not in text:
+            failures.append(f"hub-og-image:{beat}")
+        if f'<meta name="twitter:image" content="{FRONT_CARD_URL}">' not in text:
+            failures.append(f"hub-twitter-image:{beat}")
     if blind_arts:
         btext = all_pages.get("blindspots/index.html", "")
         if _stats_of(btext) != _want_stats(len(blind_arts), len(blind_arts)):
             failures.append("masthead-count:Blindspots")
         if btext.count("<h1") != 1 or "<h1>Blindspots</h1>" not in btext:
             failures.append("hub-h1:Blindspots")
+        if f'<meta property="og:image" content="{FRONT_CARD_URL}">' not in btext:
+            failures.append("hub-og-image:Blindspots")
+        if f'<meta name="twitter:image" content="{FRONT_CARD_URL}">' not in btext:
+            failures.append("hub-twitter-image:Blindspots")
     # Homepage h1 (Supervisor re-audit, 2026-12-03): the homepage
     # carries exactly one h1, the masthead's wordmark in its
     # standing form.
@@ -5259,6 +5711,23 @@ def main():
     for rel, text in all_pages.items():
         if '<link rel="icon" type="image/x-icon" href="/favicon.ico">' not in text:
             failures.append(f"favicon-link-missing:{rel}")
+
+    # Self-hosted fonts (order GZ-2026-12-07-0012): no rendered
+    # page and no byte of the stylesheet names a Google Fonts
+    # host, and every font file the stylesheet's declarations
+    # name stands in the package as a real woff2.
+    for rel, text in all_pages.items():
+        if "fonts.googleapis.com" in text or "fonts.gstatic.com" in text:
+            failures.append(f"google-fonts-reference:{rel}")
+    if "fonts.googleapis.com" in css_text or "fonts.gstatic.com" in css_text:
+        failures.append("google-fonts-reference:style.css")
+    for fname in sorted(set(re.findall(
+            r"url\(/assets/fonts/([A-Za-z0-9._-]+)\)", css_text))):
+        fpath = SITE_DIR / "assets" / "fonts" / fname
+        if not fpath.exists():
+            failures.append(f"font-file-missing:{fname}")
+        elif fpath.read_bytes()[:4] != b"wOF2":
+            failures.append(f"font-file-not-woff2:{fname}")
 
     # Signup gate census, scoped to the form's own markup and its
     # confirmation page, where the interim copy ceiling binds.
@@ -5337,19 +5806,61 @@ def main():
         "link_integrity_checked": link_integrity_checked,
         "descriptions_whole": len(articles),
         "descriptions_truncated_under_old_cut": desc_truncated_before,
-        # MOVE 4: the head meta descriptions, against the band's
-        # whole rule (the ceiling on every description; the
-        # floor only where a boundary stands inside the window),
-        # measured on the served (escaped) form, as the census
-        # measures the attributes in the pages.
-        "meta_descriptions_trimmed": sum(
-            1 for a in articles if meta_desc(a) != story_desc(a)),
-        "meta_descriptions_in_band": sum(
+        # MOVE 4 as cured (2026-12-06, order GZ-2026-12-07-0012):
+        # the head meta descriptions, measured on the string the
+        # pages serve, which is the description of record where
+        # one stands. The counts name the roads: how many served
+        # descriptions stand equal to a text of record, how many
+        # of those came through the record-cure overlay, and the
+        # stories carrying no description of record, named by id
+        # (the summary road serves those, and the report names
+        # the standing per record rather than inventing a text).
+        "meta_descriptions_from_record": sum(
             1 for a in articles
-            if len(esc(meta_desc(a))) <= META_DESC_MAX
-            and (len(esc(story_desc(a))) <= META_DESC_MAX
-                 or not band_boundary_stands(story_desc(a))
-                 or len(esc(meta_desc(a))) >= META_DESC_MIN)),
+            if stored_meta_desc(a) and meta_desc(a) == stored_meta_desc(a)),
+        "meta_descriptions_from_overlay": sum(
+            1 for a in articles if cured_meta_description(a)),
+        "meta_descriptions_without_record": sorted(
+            a["id"] for a in articles if not stored_meta_desc(a)),
+        "meta_descriptions_trimmed": sum(
+            1 for a in articles
+            if not stored_meta_desc(a) and meta_desc(a) != story_desc(a)),
+        # The band in both directions on the served string: in
+        # band under the band's whole rule, and every under-band
+        # standing named with its served length and its excuse
+        # or lack of one, excused or not.
+        "meta_descriptions_in_band": sum(
+            1 for a in articles if description_in_band(a)),
+        "meta_descriptions_under_band": [
+            under_band_named[k] for k in sorted(under_band_named)],
+        # The trim conform's naming (2026-12-06): the stories
+        # standing on the summary road whose summaries carry no
+        # sentence end at or under the ceiling, so no
+        # sentence-end cut stands and the summary serves whole,
+        # over the ceiling, named per record rather than cut
+        # mid-thought in silence.
+        "meta_descriptions_no_sentence_end_cut": sorted(
+            a["id"] for a in articles
+            if not stored_meta_desc(a)
+            and len(esc(story_desc(a))) > META_DESC_MAX
+            and not sentence_end_cut_stands(story_desc(a))),
+        # The wholeness test: the standing stories whose served
+        # description does not end a sentence, named by id; no
+        # standing under the test stands excused.
+        "descriptions_not_whole": sorted(descriptions_not_whole),
+        "descriptions_not_whole_count": len(descriptions_not_whole),
+        # The template commentary census (Will's ruling,
+        # 2026-12-06): every record in the pull carrying the
+        # refresh road's stamped commentary, named by id, so
+        # the cleaning batches work from names. The naming
+        # covers the whole pull, picked or not, because the
+        # stamp stands on the record wherever the record
+        # stands; the gate treatment above is what keeps a
+        # named story unpickable until a real Take stands.
+        "template_commentary_ids": sorted(
+            a["id"] for a in articles_all if template_commentary(a)),
+        "template_commentary_count": sum(
+            1 for a in articles_all if template_commentary(a)),
         # The visible date (cure, 2026-12-04): the standing
         # stories carrying their reader date on the resolved
         # basis, as the census asserts it page by page.

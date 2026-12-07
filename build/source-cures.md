@@ -1,0 +1,124 @@
+# Record cures, 2026-12-06: supplied fields for standing stories
+
+Under order GZ-2026-12-07-0012 (the Unhidden News site SEO
+optimization), the Search desk's live audit and the News desk's
+mechanism finding named one defect under three faces: the pages
+serve each story's summary cut at a word boundary, not the
+record's stored meta_description, so descriptions end
+mid-sentence while the record's own conform pass finds the
+stored texts in band; and four stories carry no whole publish
+date on their records, so the schema serves a bare month or
+nothing where the story's source of record states a day.
+
+## The road
+
+The Space record offers no action that writes a supplied text
+field onto a standing story. A supplied field therefore lands
+in build/source-cures.json, an overlay in the same family as
+build/source-images.json and build/source-link-notes.json:
+pipeline state the build consults, never a record edit, and
+the record itself is never edited from this desk. One entry
+per story, keyed by the story's id. An entry carries the field
+values it cures (meta_description, published_date, headline)
+and a source line naming where the values came from. The builder
+consults the overlay ahead of the record's own fields for
+meta_description, published_date, and headline at serve time
+and at census time, so the served text, the text the census
+reads, and the text the census measures stay one string. (The
+one read that does not consult the overlay: the slug
+derivation, which keeps the record's own headline, because a
+story's address stands from the first slug it receives even if
+the headline is cured afterward.) A story with
+no entry serves its record's own fields unchanged. A date
+lands only where a source of record states the day; no day is
+ever guessed.
+
+## Standing entries (the dates, 2026-12-06)
+
+- 137 (Live Nation stock sales): published_date 2026-11-17.
+  The record carries the bare month "2026-11". Source: the
+  story's source page (www.ticketnews.com), which carries the
+  published stamp 2026-11-17T13:00:56+00:00; the day supplied
+  by the News desk from that page.
+- 89 (the Lancet retraction): published_date 2026-11-21. The
+  record carries no published_date. Source: The Lancet
+  retraction notice, as carried in the record's verification.
+- 119 (Veterans Guardian): published_date 2026-11-23. The
+  record carries no published_date. Source: the source
+  article's own published stamp at veteranservices.com. The
+  basis is the source article's publication day; the ruling
+  itself issued November 10, 2026.
+- 122 (Amazon overcharge claim): published_date 2026-11-28.
+  The record carries no published_date. Source: the source
+  article's own published stamp at ppc.land.
+
+## Standing entries (the descriptions and headlines, 2026-12-06)
+
+The Writing gate's passed rewrites for the day's picks stand
+as meta_description entries, word for word as the gate's
+filings carry them: stories 211, 212, 213, 216, 217, 221, 223,
+and 227 from the gate's picks-batch filing of 2026-12-06;
+stories 214 and 215 from the gate's earlier passed filing of
+the same day, carried as that batch's rewrites in the
+picks-batch filing; and story 44, whose entry's road stands
+in the next paragraph. Stories 219 and 224 stand whole and untouched, no
+entries, as the gate ruled. Story 140 stands whole as held
+(153 characters, one complete sentence): no cure and no entry
+by the gate's verdict; the serve-the-stored-text cure carries
+it.
+
+Three of the batch's entries stand at trimmed forms. The
+first filed forms of stories 211, 216, and 44 served over
+the ceiling on the escaped measure (161, 162, and 162 served
+characters), the gate's counts having run on the raw text;
+the Writing gate trimmed the three and the Search and SEO
+desk verified them on the served measure (156, 159, and 159
+served, in band), and the entries carry the trimmed forms,
+each entry's source naming that verification. Story 44's
+road ran in two steps: the gate's one-word cure under its
+verdict of 2026-12-06 first restored the possessive in "Mary
+Peltola's win" the record's stored text dropped, and the
+trim then dropped the word "on" before November 19.
+
+Three cured headlines stand as headline entries, each under
+the Writing gate's ruling and the News desk's agreement of
+2026-12-06: story 211 (the SPM exam named), story 213 (the
+Institute's own name standing), and story 212 (Barkin Ladi
+named first). The builder serves a cured headline at every
+surface the record's headline serves, and the census reads
+the served headline as it reads the served description.
+
+## Standing entries (batch 2 descriptions and one headline, 2026-12-06)
+
+The Writing gate's batch 2 filing of 2026-12-06 stands as
+meta_description entries for 24 stories, word for word as
+the filing carries them, each verified on the served measure
+in band before it was filed: stories 89, 98, 133, 142, 144,
+147, 152, 154, 164, 174, and 182 from the filing's first set,
+and stories 47, 93, 135, 137, 155, 171, 172, 173, 178, 179,
+180, 186, and 189 from its second set. Each entry's source
+names that filing, passed whole and verified at the Search
+and SEO desk on the served measure. Stories 89 and 137
+already carried date entries in this file; their entries now
+carry the batch 2 description beside the date, each source
+line naming both standings.
+
+One more cured headline stands as a headline entry, under
+the Writing gate's ruling and the News desk's agreement of
+2026-12-06: story 142, "Dawn Richard Lawsuit Against Sean
+Combs: Ruling", an insertion only, every standing word of
+"Dawn Richard Lawsuit Ruling" kept in its order.
+
+The batch's two repo-side stories took their passed texts in
+their records instead of the overlay, the record itself being
+their road: stories 100008 and 100006, whose stored
+meta_description fields in build/input/repo-picks.json now
+carry the Writing gate's batch 1 texts of 2026-12-06, word
+for word.
+
+## Standing to land through this road
+
+Further batches of the gate's rewrites (the queue behind this
+batch) land as entries in build/source-cures.json the same
+way, each with its source named on the entry. Until an entry
+stands, the record's own stored text serves.

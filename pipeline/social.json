@@ -2,7 +2,7 @@
   "plan_source": "Will's ruled sets, 2026-12-06: daily posting set (Facebook, Instagram, X, LinkedIn, TikTok, Threads, Substack) and presence set (Bluesky, Mastodon, Reddit, Pinterest, Medium, Rumble, Discord, Tumblr); Meta first under order GZ-2026-12-06-0075. Facebook and Threads enabled (ready: posting today through the house connector lanes). Instagram present and disabled: gated at Will's handle call, created inside his own Accounts Center when the gate clears. X, LinkedIn, TikTok and Substack disabled until each account and posting route stands verified. Presence set disabled: no daily lane. Telegram disabled: outside both ruled sets, starts only on Will's word.",
   "drop_after_hours": 24,
   "platforms": {
-    "facebook": {"enabled": true, "max_chars": 600, "link_in_text": false, "image": false,
+    "facebook": {"enabled": true, "max_chars": 600, "link_in_text": false, "image": true,
                  "include_summary": true, "hashtags": [], "unconfirmed_label": "Unconfirmed: ", "proven_label": "",
                  "post_unconfirmed": true, "min_importance": 0, "max_per_run": 3,
                  "first_post_delay_minutes": 0, "spacing_minutes": 45},

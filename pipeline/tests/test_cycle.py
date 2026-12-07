@@ -78,6 +78,24 @@ class TestFastRoad(Sandbox):
     def test_picked_find_is_not_a_candidate(self):
         self.assertEqual(cycle.fast_candidates([find(status="picked")], RULES), [])
 
+    def test_entered_importance_alone_names_a_candidate(self):
+        # The union (Bolt's ruling on the independence build's named
+        # differences, 2026-12-06): a find the desk entered at importance 8
+        # or above stands in the scan even where its rules score runs
+        # below the score line.
+        low = find(tier="primary", sidelined=None, image_url=None,
+                   published="2026-12-04T00:00:00Z", importance=9)
+        cands = cycle.fast_candidates([low], RULES)
+        self.assertEqual(len(cands), 1)
+        self.assertLess(cands[0]["score"], cycle.FAST_MIN_SCORE)
+        self.assertEqual(cands[0]["importance"], 9)
+        self.assertIn("entered importance", cands[0]["basis"])
+
+    def test_low_score_and_low_importance_is_not_a_candidate(self):
+        low = find(tier="primary", sidelined=None, image_url=None,
+                   published="2026-12-04T00:00:00Z", importance=5)
+        self.assertEqual(cycle.fast_candidates([low], RULES), [])
+
 
 class TestPickStep(Sandbox):
     def test_no_batch_fails_loudly_and_names_the_programs(self):

@@ -27,9 +27,10 @@ shape of record:
              in silence (PLAN.md job P5 is the failure this cures).
   fastcheck  names every fast-road candidate standing in the current finds:
              an independent source (witness or local by type, or the
-             independent tier) whose rules score stands at the trigger line,
-             with the chain it runs, so the hand-off in scouts/README.md
-             section 6 never waits unseen.
+             independent tier) standing at the candidate line, a rules
+             score at the trigger line or an entered importance at the
+             trigger line, with the chain it runs, so the hand-off in
+             scouts/README.md section 6 never waits unseen.
   report     the cycle report in the shape of record, built from the run's
              own state files: picks admitted by id and by road, the bench
              count, every publish gate refusal named by leg and by story,
@@ -52,13 +53,18 @@ import common as C  # noqa: E402
 import pick as P  # noqa: E402
 import social as S  # noqa: E402
 
-# The fast road's trigger line in the rules' own score terms. The desk enters
-# importance at the pick; a find carries no importance yet, so the cycle
-# names as candidates the independent finds whose rules score stands at 8 or
-# above, the same number the trigger carries in PICKS.md and build/RUNBOOK.md
-# for the importance scale. The desk's entered importance stays the trigger
-# of record; this scan keeps a candidate from waiting unseen.
+# The fast road's candidate line (Bolt's ruling on the independence build's
+# named differences, 2026-12-06): the scan names the UNION, an independent
+# find whose rules score stands at 8 or above OR whose entered importance
+# stands at 8 or above, the same number the trigger carries in PICKS.md and
+# build/RUNBOOK.md for the importance scale, so a find the desk entered at
+# importance 8 or above never waits outside the scan because its score ran
+# lower. The scan names candidates only and publishes nothing on its own
+# standing; qualification stays the trigger of record in build/build.py's
+# fast_qualification (entered importance at 8 or above and an independent
+# source), judged at entry.
 FAST_MIN_SCORE = 8
+FAST_MIN_IMPORTANCE = 8
 
 PICK_PROGRAMS = (
     "the News program (programs/news; Bolt's Take per skills/take.md)",
@@ -73,7 +79,10 @@ def is_independent(find):
 
 
 def fast_candidates(finds=None, rules=None, now=None):
-    """Fast-road candidates in the standing finds, best first."""
+    """Fast-road candidates in the standing finds, best first. The candidate
+    set is the union of the two lines (the rules score line and the entered
+    importance line); each entry carries both numbers and the basis it
+    stands on."""
     rules = rules if rules is not None else C.load_json(C.ROOT / "pipeline" / "rules.json", {})
     finds = finds if finds is not None else C.load_finds()
     now = now or C.now()
@@ -82,8 +91,20 @@ def fast_candidates(finds=None, rules=None, now=None):
         if f.get("status") != "new" or not is_independent(f):
             continue
         score = P.score(f, finds, rules, now)
-        if score >= FAST_MIN_SCORE:
+        try:
+            importance = int(f.get("importance") or 0)
+        except (TypeError, ValueError):
+            importance = 0
+        by_score = score >= FAST_MIN_SCORE
+        by_importance = importance >= FAST_MIN_IMPORTANCE
+        if by_score or by_importance:
+            basis = []
+            if by_score:
+                basis.append("rules score at the line")
+            if by_importance:
+                basis.append("entered importance at the line")
             out.append({"key": f["key"], "title": f.get("title", ""), "score": score,
+                        "importance": importance, "basis": " and ".join(basis),
                         "source_name": f.get("source_name", ""),
                         "parts": P.score_parts(f, finds, rules, now),
                         "source_type": f.get("source_type", ""), "tier": f.get("tier", "")})
@@ -98,7 +119,8 @@ def fastcheck(now=None):
         return 0
     for c in cands:
         print(f"FAST ROAD CANDIDATE: {c['title'][:110]} ({c['source_name']}; "
-              f"{c['source_type'] or c['tier']}; rules score {c['score']})")
+              f"{c['source_type'] or c['tier']}; rules score {c['score']}; "
+              f"entered importance {c['importance'] or 'none entered'}; {c['basis']})")
         print("FAST ROAD: hand the find to the desk at once (scouts/README.md section 6); "
               "the chain runs whole: verification, the image under the image law, Bolt's Take "
               "at entry, the record complete, the publish gate, publish (build/build.py --fast ID); "
@@ -257,7 +279,7 @@ def report(now=None):
     if cands:
         for c in cands:
             out.append(f"FAST ROAD CANDIDATE: {c['title'][:110]} ({c['source_name']}; "
-                       f"rules score {c['score']}); the chain stands named in the fastcheck step")
+                       f"rules score {c['score']}; {c['basis']}); the chain stands named in the fastcheck step")
     else:
         out.append("FAST ROAD: no candidate at the trigger line in the current finds")
     out.append(f"DAY COUNT: {published_today} of 12 published today (the all-basis count "

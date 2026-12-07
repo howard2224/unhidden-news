@@ -59,6 +59,23 @@ def story_image(art):
     return art.get("image_url") or None
 
 
+def story_credit(art):
+    """The photograph's credit line, standing in the post's typed text on
+    every platform, the preview road and the uploading adapters alike
+    (Bolt's ruling on the independence build's named differences,
+    2026-12-06): the credit stands with the photograph the way the post
+    shape rule sets it. The credit of record is the record's image_credit;
+    where that field does not stand, the line is derived the way the pick
+    derives it at entry (pick.py: "Photo: " plus the source name). An
+    empty return means no credit can be named, and a post whose photograph
+    carries no credit line stands gated and named in queue_new."""
+    credit = C.plain(art.get("image_credit", "")).strip()
+    if credit:
+        return credit
+    name = C.plain(art.get("source_name", "")).strip()
+    return f"Photo: {name}" if name else ""
+
+
 def fit(text, limit):
     text = " ".join((text or "").split())
     if len(text) <= limit:
@@ -72,6 +89,8 @@ def build_text(art, url, rules):
     Take leads the post and stands whole, never trimmed. The story's
     description (its summary, in plain words) rides in the room the platform's
     limit leaves and takes any forced cut, tightened around the Take. The
+    photograph's credit line rides in the text on every platform that
+    carries the photograph, so the credit stands with the photograph. The
     article link stands alongside, never a bare link, and the platform's
     hashtags close the post. Nothing is invented: every word comes from the
     record's commentary and summary, plus the plan's fixed labels.
@@ -93,8 +112,10 @@ def build_text(art, url, rules):
     if not take:
         return None
     head = label + take
-    fixed = len(head) + link_cost + len(tags)
-    fixed += 2 * ((1 if rules.get("link_in_text", True) else 0) + (1 if tags else 0))
+    credit = story_credit(art) if rules.get("image", True) else ""
+    fixed = len(head) + link_cost + len(tags) + len(credit)
+    fixed += 2 * ((1 if rules.get("link_in_text", True) else 0) + (1 if tags else 0)
+                  + (1 if credit else 0))
     if fixed > limit:
         return None
     lines = [head]
@@ -103,6 +124,8 @@ def build_text(art, url, rules):
         summary = fit(C.plain(art.get("summary", "")).replace("—", ", "), max(0, limit - fixed - 2))
     if summary:
         lines.append(summary)
+    if credit:
+        lines.append(credit)
     if rules.get("link_in_text", True):
         lines.append(url)
     if tags:
@@ -162,6 +185,8 @@ def queue_new(now, plan=None):
                         else "Bolt's Take cannot stand whole inside the platform's limit")
             elif rules.get("image", True) and not image:
                 gate = "the image gate: the story's own photograph does not stand on the record"
+            elif rules.get("image", True) and not story_credit(art):
+                gate = "the credit gate: the photograph carries no credit line to stand in the post's text"
             item = {"id": f"{name}-{art['id']}", "platform": name, "story_id": art["id"],
                     "text": text or "", "url": url, "image": image,
                     "due": C.iso(start + gap * n),

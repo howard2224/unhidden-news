@@ -312,7 +312,8 @@ class TestSocial(Sandbox):
                                             "commentary": "The receipts say the fees were buried in the fine print. "
                                                           "Who benefited? The lender, until the fine landed.",
                                             "mark": "Unconfirmed", "importance": 7,
-                                            "image_url": "https://example.org/lender.jpg"}]})
+                                            "image_url": "https://example.org/lender.jpg",
+                                            "image_credit": "Photo: City Wire"}]})
         self.plan = {"platforms": {"bluesky": {"enabled": True, "max_chars": 300, "link_counts_as": 60,
                                                "spacing_minutes": 30, "max_per_run": 4}}}
 
@@ -360,6 +361,32 @@ class TestSocial(Sandbox):
         gated = [q for q in social.load_queue() if q.get("status") == "gated"]
         self.assertEqual(len(gated), 1)
         self.assertIn("image gate", gated[0]["note"])
+
+    def test_post_text_carries_the_photographs_credit_line(self):
+        # Bolt's ruling on the independence build's named differences
+        # (2026-12-06): the photograph's credit line stands in the post's
+        # typed text on every platform, so the credit stands with the
+        # photograph.
+        C.save_json(C.LEDGER, {"stories": {"5": {}}})
+        social.queue_new(NOW, self.plan)
+        C.save_json(C.LEDGER, {"stories": {"5": {}, "100001": {}}})
+        added = social.queue_new(NOW, self.plan)
+        self.assertEqual(len(added), 1)
+        self.assertIn("Photo: City Wire", added[0]["text"])
+
+    def test_post_without_a_credit_line_is_gated_and_named(self):
+        C.save_json(C.PICKS, {"articles": [{"id": 100001, "headline": "Lender fined",
+                                            "summary": "A regulator fined a lender.",
+                                            "commentary": "The receipts say the fees were buried.",
+                                            "mark": "Unconfirmed", "importance": 7,
+                                            "image_url": "https://example.org/lender.jpg"}]})
+        C.save_json(C.LEDGER, {"stories": {"5": {}}})
+        self.assertEqual(social.queue_new(NOW, self.plan), [])
+        C.save_json(C.LEDGER, {"stories": {"5": {}, "100001": {}}})
+        self.assertEqual(social.queue_new(NOW, self.plan), [])
+        gated = [q for q in social.load_queue() if q.get("status") == "gated"]
+        self.assertEqual(len(gated), 1)
+        self.assertIn("credit gate", gated[0]["note"])
 
     def test_no_secrets_is_off_not_a_failure(self):
         C.save_json(C.LEDGER, {"stories": {}})

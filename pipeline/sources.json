@@ -243,5 +243,123 @@
       "enabled": false,
       "off_because": "refuses the timer's requests (HTTP 403 on 2026-12-06)"
     }
+  ],
+  "_instagram_about": "Instagram accounts the scouts pull from too (Will's ruling, 2026-12-06, relayed by the News Anchor desk: \"have the scout pull from these sources too\"). The timer reads feeds only, so these accounts stand outside \"feeds\": the investigator scouts pull them by hand and bring what they find in as finds, the same road as any other lead. Tiers in this section stand in the ruling's own words: witness, local, independent, primary, outlet. Against the feeds' tiers, local here is the feeds' ground tier (reporting from where it happened); independent and primary are the feeds' own tier names; witness and outlet are tier words the feeds do not carry, standing in the repo's vocabulary as source labels. Entry rule and weighing, binding on every account in this set: every source's material enters as leads for verification, never as receipts; witness documentation weighed as eyewitness, advocacy claims weighed as advocacy, aggregator leads traced to the primary receipt before any pick.",
+  "instagram": [
+    {
+      "handle": "@mnicewatch",
+      "tier": "witness",
+      "source_type": "witness"
+    },
+    {
+      "handle": "@50501movement",
+      "tier": "witness",
+      "source_type": "witness"
+    },
+    {
+      "handle": "@startribune",
+      "tier": "local",
+      "source_type": "local"
+    },
+    {
+      "handle": "@thescenenm",
+      "tier": "local",
+      "source_type": "local"
+    },
+    {
+      "handle": "@livingminneapolissuburbs",
+      "tier": "local",
+      "source_type": "local"
+    },
+    {
+      "handle": "@communalpress",
+      "tier": "local",
+      "source_type": "local"
+    },
+    {
+      "handle": "@mintpress",
+      "tier": "independent",
+      "source_type": "outlet"
+    },
+    {
+      "handle": "@atlas.news3",
+      "tier": "independent",
+      "source_type": "outlet"
+    },
+    {
+      "handle": "@international_alerts",
+      "tier": "independent",
+      "source_type": "outlet"
+    },
+    {
+      "handle": "@realnewsnobullshit",
+      "tier": "independent",
+      "source_type": "outlet"
+    },
+    {
+      "handle": "@its_news_allday",
+      "tier": "independent",
+      "source_type": "outlet"
+    },
+    {
+      "handle": "@the4ckinnews",
+      "tier": "independent",
+      "source_type": "outlet"
+    },
+    {
+      "handle": "@goodnews_movement",
+      "tier": "independent",
+      "source_type": "outlet"
+    },
+    {
+      "handle": "@goodgoodgoodco",
+      "tier": "independent",
+      "source_type": "outlet"
+    },
+    {
+      "handle": "@science__pulse",
+      "tier": "independent",
+      "source_type": "outlet"
+    },
+    {
+      "handle": "@uncover.ai",
+      "tier": "independent",
+      "source_type": "outlet"
+    },
+    {
+      "handle": "@blackhistoryunlocked",
+      "tier": "independent",
+      "source_type": "outlet"
+    },
+    {
+      "handle": "@him",
+      "tier": "independent",
+      "source_type": "outlet"
+    },
+    {
+      "handle": "@manipulated_history",
+      "tier": "independent",
+      "source_type": "outlet"
+    },
+    {
+      "handle": "@nasa",
+      "tier": "primary",
+      "source_type": "outlet"
+    },
+    {
+      "handle": "@nasajpl",
+      "tier": "primary",
+      "source_type": "outlet"
+    },
+    {
+      "handle": "@cnn",
+      "tier": "outlet",
+      "source_type": "outlet"
+    },
+    {
+      "handle": "@msnownews",
+      "tier": "outlet",
+      "source_type": "outlet"
+    }
   ]
 }

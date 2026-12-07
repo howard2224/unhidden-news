@@ -334,6 +334,15 @@
       "story_published": "2026-12-04",
       "story_stretch": "daytime"
     },
+    "196": {
+      "article_basis": "admitted by named catch-up, riding with its story",
+      "article_published": "2026-12-07",
+      "pick_day": "2026-12-07",
+      "pick_day_basis": "record picked_date",
+      "story_basis": "admitted by named catch-up",
+      "story_published": "2026-12-07",
+      "story_stretch": null
+    },
     "201": {
       "article_basis": "admitted by cycle, riding with its story",
       "article_published": "2026-12-05",

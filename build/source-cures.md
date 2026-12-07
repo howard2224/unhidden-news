@@ -242,6 +242,26 @@ filed under the hand operation of order GZ-2026-12-07-0040
 for the cycle's rerun, and the run's verdict rides on the
 served page read back whole.
 
+## Standing entry (story 196, 2026-12-07)
+
+The Writing gate's filing of 2026-12-07
+(news-story-196-description-gate-thoth-2026-12-07.md)
+stands as one entry, carrying a meta_description only.
+Story 196, the Indigenous rangers restoring Australian
+desert country by cultural burning, stands hand-picked by
+the Anchor desk under Will's good-news direction, its
+photograph set on the record at that desk (the Simpson
+Desert satellite image from the Mongabay coverage,
+credited to the MODIS Land Rapid Response Team, NASA GSF,
+via Wikimedia Commons, the representative road named).
+The gate text was written whole from the record's summary
+as the News desk supplied it, the summary's hedges
+standing (about on the ranger count, roughly on the
+hectares), and passed at the gate on the served measure:
+157 served, in band. The entry stands filed under the
+hand operation of order GZ-2026-12-07-0040, and the run's
+verdict rides on the served page read back whole.
+
 ## Standing to land through this road
 
 Further batches of the gate's rewrites (the queue behind this

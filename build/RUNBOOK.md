@@ -661,6 +661,22 @@ link outside the set standing anywhere in the block. The
 wider footer band build stands under its own open ruling;
 this block does not pre-empt it.
 
+The profile post shape (Will's ruling, 2026-12-07,
+~09:28 CT: on Will's personal profile, no story posts
+twice.): the profile share of the Page post, the shape
+of order GZ-2026-12-06-0056, stands superseded whole.
+Each story carries two Facebook pieces: the Page post,
+and one direct post on Will's personal profile. The
+direct profile post carries both links in its typed
+text, the Page post's link and the article's link on
+the news site, alongside the standing post shape (the
+story's own photograph with its credit in the text,
+Bolt's Take whole and leading, the description beside
+it). No share of the Page post stands on the profile
+in any turn from the ruling forward; story 262's share
+stood stopped in the pass the ruling landed. Shares
+landed before the ruling stand as they landed.
+
 Story 119's image (note, 2026-12-03): story 119 stands on
 the house card by the standing rule; its record carries no
 image and never has; its source offers no story image, its

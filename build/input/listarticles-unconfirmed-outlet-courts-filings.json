@@ -60,6 +60,34 @@
       {
         "aim_attention": false,
         "beat": "Courts & Filings",
+        "commentary": "A justice department asking to end its own challenge once the election is decided is a quiet admission that certification should move on without it. What is left unpicked-up is the original timing — a suit filed before voting to stop a result if one side lost, now filed away where few other lanes are looking.",
+        "country": "United States",
+        "covered_by": "paral.news",
+        "created_at": "2026-12-07T15:17:02.600Z",
+        "fetched_at": "2026-12-07T15:17:02.600Z",
+        "headline": "Justice Department Moves to Drop Its Lawsuit Against Mary Peltola's Alaska Senate Win",
+        "id": 270,
+        "image_alt": "Image accompanying the story: Justice Department Moves to Drop Its Lawsuit Against Mary Peltola's Alaska Senate Win",
+        "image_credit": null,
+        "image_url": "https://paral.news/covers/2026-11-21/doj-drops-alaska-senate-certification-suit.png",
+        "importance": 9,
+        "is_blindspot": true,
+        "mark": "Unconfirmed",
+        "meta_description": null,
+        "missed_groups": "Western outlets, Asian outlets, Russian state outlets, Local newsrooms, Witness sources",
+        "picked_date": null,
+        "published_date": "2026-11-21",
+        "region_group": "Independent / Alt",
+        "site_pick": false,
+        "source_name": "paral.news",
+        "source_type": "outlet",
+        "source_url": "https://paral.news/a/en/2026-11-21/doj-drops-alaska-senate-certification-suit.html",
+        "summary": "Federal lawyers have asked an appeals court to end a civil case begun in October that sought to prevent certification of Alaska's Senate result if Republican Dan Sullivan lost. The request came after Democrat Mary Peltola won, with the department saying the case no longer had a purpose.",
+        "verification_note": "Could not be checked — the snippet reports an appeals court filing to dismiss the case but does not provide the filing or a docket record itself."
+      },
+      {
+        "aim_attention": false,
+        "beat": "Courts & Filings",
         "commentary": "This matters because a Tennessee judge has dismissed an estate case whose allegations included threats and staff resignations. The outcome is only in this outlet lane, leaving local court reporting and other regions to leave it unpicked-up.",
         "country": "United States",
         "covered_by": "country.iheart.com",
@@ -702,8 +730,8 @@
         "verification_note": "Could not be checked — only a Law360 report cited through one outlet, with no court filing reached in the snippet."
       }
     ],
-    "last_fetched_at": "2026-12-07T14:17:28.888Z",
-    "total": 25
+    "last_fetched_at": "2026-12-07T18:16:23.254Z",
+    "total": 26
   },
   "ok": true
 }

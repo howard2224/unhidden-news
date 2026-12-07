@@ -222,6 +222,26 @@ filed them. The pair publishes through the hand run beside
 story 260, and the run's verdict rides on the served pages
 read back whole.
 
+## Standing entry (story 277, 2026-12-07)
+
+The Writing gate's filing of 2026-12-07
+(news-story-277-description-gate-thoth-2026-12-07.md)
+stands as one entry, carrying a meta_description only.
+Story 277, President Tinubu's direction to the security
+agencies to investigate the Barkin Ladi killings in
+Plateau, carries no stored description on its record, and
+the record's summary stands outside the band as the build
+serves it, so the 12:42 CT cycle failed on census
+277:meta-description-band and landed nothing. The gate
+text was written from the record's summary as the News
+desk supplied it, the record's three facts standing whole
+(the direction to investigate, more personnel sent to the
+area, and no arrests announced), and passed at the gate on
+the served measure: 158 served, in band. The entry stands
+filed under the hand operation of order GZ-2026-12-07-0040
+for the cycle's rerun, and the run's verdict rides on the
+served page read back whole.
+
 ## Standing to land through this road
 
 Further batches of the gate's rewrites (the queue behind this

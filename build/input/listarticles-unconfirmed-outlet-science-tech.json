@@ -144,6 +144,34 @@
       {
         "aim_attention": false,
         "beat": "Science & Tech",
+        "commentary": "A result reportedly outshining the headline claim in an AI-written maths paper matters because the fine print may be the actual story. The peer-review gap and the secondhand quoting are sitting right there, apparently too unglamorous for the louder AI feeds to slow down for.",
+        "country": "World",
+        "covered_by": "bleen.au",
+        "created_at": "2026-12-07T17:16:39.824Z",
+        "fetched_at": "2026-12-07T17:16:39.824Z",
+        "headline": "New Scientist reports researchers found a bigger result hidden in OpenAI's AI-written matrix paper",
+        "id": 272,
+        "image_alt": "Image accompanying the story: New Scientist reports researchers found a bigger result hidden in OpenAI's AI-written matrix paper",
+        "image_credit": null,
+        "image_url": "https://bleen.au/articles/img/r0dE0AwHW4BF",
+        "importance": 5,
+        "is_blindspot": true,
+        "mark": "Unconfirmed",
+        "meta_description": null,
+        "missed_groups": "Asian outlets, Russian state outlets, African outlets, Local newsrooms, Witness sources",
+        "picked_date": null,
+        "published_date": null,
+        "region_group": "Western",
+        "site_pick": false,
+        "source_name": "bleen.au",
+        "source_type": "outlet",
+        "source_url": "https://bleen.au/articles/new-scientist-reports-researchers-found-a-bigger-result-hidd-35430",
+        "summary": "An OpenAI preprint on mathematics, written by AI, is said by researchers quoted in New Scientist to contain a finding they rate above its stated aim. The work has not been described as peer reviewed, so those assessments remain untested by that process.",
+        "verification_note": "Could not be checked — the snippet relies on researchers quoted by New Scientist about an OpenAI preprint and states that no peer review was indicated, with no primary document reached."
+      },
+      {
+        "aim_attention": false,
+        "beat": "Science & Tech",
         "commentary": "A company can endorse outside scrutiny in principle while withholding the unredacted report in practice, and that gap is the whole story. Parliament asked for the receipts and got a polite no, which apparently is not catchy enough for the wider feeds to notice.",
         "country": "United Kingdom",
         "covered_by": "www.yeandel.co.uk",
@@ -898,8 +926,8 @@
         "verification_note": "Could not be checked to the standard: only a social post linking to a PBS report was reached, and no original document was reached."
       }
     ],
-    "last_fetched_at": "2026-12-07T14:17:28.888Z",
-    "total": 32
+    "last_fetched_at": "2026-12-07T18:16:23.254Z",
+    "total": 33
   },
   "ok": true
 }

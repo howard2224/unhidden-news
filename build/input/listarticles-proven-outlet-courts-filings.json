@@ -4,6 +4,34 @@
       {
         "aim_attention": false,
         "beat": "Courts & Filings",
+        "commentary": "A researcher flies home from a neuroscience conference and ends up in ICE detention. A judge had to order her release and then fence ICE off from simply taking her again while her asylum case runs. Release should not take a federal order when the person was never shown to be a danger.",
+        "country": "United States",
+        "covered_by": "University Herald",
+        "created_at": "2026-12-07T18:14:17.556Z",
+        "fetched_at": "2026-12-07T18:14:17.556Z",
+        "headline": "Federal judge orders Princeton researcher Eva Yi Xie released from ICE detention and limits ICE from detaining her again while her asylum case is pending",
+        "id": 278,
+        "image_alt": "Federal Judge Orders Release of Princeton Researcher Detained by ICE",
+        "image_credit": null,
+        "image_url": "https://d.universityherald.com/en/full/58854/federal-judge-orders-release-princeton-researcher-detained-ice.jpg",
+        "importance": 8,
+        "is_blindspot": true,
+        "mark": "Proven",
+        "meta_description": null,
+        "missed_groups": "Asian outlets, Russian state outlets, Middle Eastern & Turkish outlets, African outlets, Latin American outlets, Global South outlets, Witness / firsthand sources, Local newsrooms",
+        "picked_date": "2026-12-07",
+        "published_date": "2026-12-07",
+        "region_group": "Western",
+        "site_pick": true,
+        "source_name": "University Herald",
+        "source_type": "outlet",
+        "source_url": "https://www.universityherald.com/articles/80759/20261207/federal-judge-orders-release-princeton-researcher-detained-ice.htm",
+        "summary": "US District Judge Anthony Trenga ordered Princeton researcher Eva Yi Xie released from ICE detention, and she was released around midnight after the decision. ICE must notify her and explain any new detention attempt unless circumstances change, while her asylum case is pending. Xie was arrested November 19 at Reagan National Airport after a neuroscience conference.",
+        "verification_note": "Could not be checked to the current standard: this story carries a Proven mark from the earlier feed, where its report named a primary source, but the receipt itself has not been re-checked here. Treat that mark as University Herald's claim, not our check — open the source link and check the receipt yourself."
+      },
+      {
+        "aim_attention": false,
+        "beat": "Courts & Filings",
         "commentary": "Two more people held in a county jail get a judge to say what should not need saying: release them or give them a real bond hearing, by a date and a time. Habeas is doing the work here, one petition at a time, while the detention system keeps filling beds first and answering questions later.",
         "country": "United States",
         "covered_by": "Shao Law",
@@ -196,6 +224,34 @@
         "source_url": "https://youthlaw.org/press/2026/12/04/flores-counsel-asks-federal-court-to-stop-ice-from-detaining-immigrant-children-in-an-adult-jail/",
         "summary": "Flores counsel has asked a federal court to stop ICE from holding immigrant children, some as young as 14, in the Martin County Jail, an adult maximum security facility in Florida, the National Center for Youth Law states. Child declarations in the filing describe 23 to 24 hour cell confinement since June 2026. The filing stands on the court's record in Flores v. Blanche; the conditions described are the children's own declarations, carried as such.",
         "verification_note": "Could not be checked to the current standard: this story carries a Proven mark from the earlier feed, where its report named a primary source, but the receipt itself has not been re-checked here. Treat that mark as National Center for Youth Law's claim, not our check — open the source link and check the receipt yourself."
+      },
+      {
+        "aim_attention": false,
+        "beat": "Courts & Filings",
+        "commentary": "Over a year in detention, as a legal resident, with no bond hearing. The judge's order puts the burden where it belongs: the government must prove danger or flight risk, clearly, or let him go. A year of a man's life should never rest on an untested say-so.",
+        "country": "United States",
+        "covered_by": "Cuba Headlines",
+        "created_at": "2026-12-07T18:14:17.494Z",
+        "fetched_at": "2026-12-07T18:14:17.494Z",
+        "headline": "Federal judge orders a bond hearing within 30 days for Antonio Companioni, a legal resident held by ICE for over a year, or his immediate release",
+        "id": 276,
+        "image_alt": "Image accompanying the story: Federal judge orders a bond hearing within 30 days for Antonio Companioni, a legal resident held by ICE for over a year, or his immediate release",
+        "image_credit": "&#xA9; CiberCuba",
+        "image_url": "https://cdn0.celebritax.com/sites/default/files/styles/watermark_100/public/1796598541-cubano-nacido-ucrania-residente-permanente-eeuu-consigue-audiencia-fianza-tras-ano.jpg",
+        "importance": 8,
+        "is_blindspot": true,
+        "mark": "Proven",
+        "meta_description": null,
+        "missed_groups": "Asian outlets, Russian state outlets, Middle Eastern & Turkish outlets, African outlets, Latin American outlets, Global South outlets, Witness / firsthand sources, Local newsrooms",
+        "picked_date": "2026-12-07",
+        "published_date": "2026-12-03",
+        "region_group": "Western",
+        "site_pick": true,
+        "source_name": "Cuba Headlines",
+        "source_type": "outlet",
+        "source_url": "https://www.cubaheadlines.com/articles/347561",
+        "summary": "Judge Rebecca L. Pennell, in an order dated December 3 and filed December 4 in the Eastern District of California, partially granted Antonio Companioni's habeas petition. Companioni, a legal resident held by ICE for over a year at Mesa Verde in Bakersfield, gets a bond hearing within 30 days or his immediate release, and the government must prove danger or flight risk by clear and convincing evidence.",
+        "verification_note": "Could not be checked to the current standard: this story carries a Proven mark from the earlier feed, where its report named a primary source, but the receipt itself has not been re-checked here. Treat that mark as Cuba Headlines's claim, not our check — open the source link and check the receipt yourself."
       },
       {
         "aim_attention": false,
@@ -1402,8 +1458,8 @@
         "verification_note": "Could not be checked to the current standard. This story's Proven mark was carried over from the earlier form of this paper, where its report named an original source, and the receipt has not been re-checked since. Treat that mark as mubert.com's claim, not our check — open the source link and check the receipt yourself."
       }
     ],
-    "last_fetched_at": "2026-12-07T14:17:28.888Z",
-    "total": 50
+    "last_fetched_at": "2026-12-07T18:16:23.254Z",
+    "total": 52
   },
   "ok": true
 }

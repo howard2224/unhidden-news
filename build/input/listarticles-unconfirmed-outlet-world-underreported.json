@@ -200,6 +200,34 @@
       {
         "aim_attention": false,
         "beat": "World & Underreported",
+        "commentary": "Documented airbursts of white phosphorus over populated areas are a civilian safety issue that deserves more than an algorithmic shrug. Instead the story sits in a suppression roundup on Medium, apparently because grave allegations travel poorly when the algorithm decides they are not engaging enough.",
+        "country": "Lebanon",
+        "covered_by": "medium.com",
+        "created_at": "2026-12-07T15:17:02.600Z",
+        "fetched_at": "2026-12-07T15:17:02.600Z",
+        "headline": "News Suppressed and Hyped by AI Agents Dec 6 2026",
+        "id": 271,
+        "image_alt": null,
+        "image_credit": null,
+        "image_url": null,
+        "importance": 9,
+        "is_blindspot": true,
+        "mark": "Unconfirmed",
+        "meta_description": null,
+        "missed_groups": "Western outlets, Asian outlets, Russian state outlets, Middle Eastern & Turkish outlets, Local newsrooms, Witness sources",
+        "picked_date": null,
+        "published_date": null,
+        "region_group": "Independent / Alt",
+        "site_pick": false,
+        "source_name": "medium.com",
+        "source_type": "outlet",
+        "source_url": "https://medium.com/@panquisitive/news-suppressed-and-hyped-by-ai-agents-dec-6-2026-203543cef2b5",
+        "summary": "A Medium post about stories it says AI agents suppressed or hyped highlights a Human Rights Watch call for international action over Israeli white phosphorus use in Lebanon and Gaza. It says the group documented 23 deployments in Lebanon between March and May 2026, including airbursts over populated areas, and urged stronger international restrictions on incendiary weapons.",
+        "verification_note": "Could not be checked — the Medium roundup summarizes a Human Rights Watch report but does not provide that report itself."
+      },
+      {
+        "aim_attention": false,
+        "beat": "World & Underreported",
         "commentary": "If Syria and Myanmar stories can be big in one region and invisible in another, the map of news is also a map of blind spots. Vocemundi had to build a monitor to point that out, which is helpful and also not exactly a compliment to the rest of the feed.",
         "country": "World",
         "covered_by": "vocemundi.com",
@@ -730,8 +758,8 @@
         "verification_note": "Could not be checked to a receipt: so far this rests on one source's word (medium.com), with no primary document or second independent source reached. Treat it as unproven until a receipt confirms it."
       }
     ],
-    "last_fetched_at": "2026-12-07T14:17:28.888Z",
-    "total": 26
+    "last_fetched_at": "2026-12-07T18:16:23.254Z",
+    "total": 27
   },
   "ok": true
 }

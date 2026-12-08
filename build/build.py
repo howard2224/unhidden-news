@@ -372,10 +372,14 @@ def load_settings():
     if SETTINGS_PATH.exists():
         try:
             doc = json.loads(SETTINGS_PATH.read_text(encoding="utf-8"))
-            return {"SIGNUP_OPEN": bool(doc.get("SIGNUP_OPEN", False))}
-        except (ValueError, AttributeError):
+            return {
+                "SIGNUP_OPEN": bool(doc.get("SIGNUP_OPEN", False)),
+                "EXCLUDED_IDS": {
+                    int(i) for i in doc.get("EXCLUDED_IDS", [])},
+            }
+        except (ValueError, AttributeError, TypeError):
             pass
-    return {"SIGNUP_OPEN": False}
+    return {"SIGNUP_OPEN": False, "EXCLUDED_IDS": set()}
 
 
 def load_articles():
@@ -4493,6 +4497,18 @@ def main():
     if not articles_all:
         print(f"FAIL: no articles loaded ({source})")
         return 1
+    # The standing exclusion (Will's order GZ-2026-12-08-0003, story
+    # 263 deleted permanently, scope "everywhere"): an id named in
+    # the settings file's EXCLUDED_IDS leaves the dataset at its
+    # edge, before slugs, the bench, the pick filter, and every
+    # admission road, so no render, cycle, catch-up, or fast run
+    # ever serves or re-lists the story again. The pull slices and
+    # the ledger keep their history untouched; only the site's
+    # dataset narrows.
+    if settings["EXCLUDED_IDS"]:
+        articles_all = [
+            a for a in articles_all
+            if a["id"] not in settings["EXCLUDED_IDS"]]
     # Slugs stand assigned over the whole record first, so the
     # registry keeps every id's slug whole and an unpicked story
     # keeps its URL for the cycle that picks it. The picked-set

@@ -11,8 +11,8 @@
         "fetched_at": "2026-12-08T12:13:57.091Z",
         "headline": "Cracked wall collapses on a displaced family tent in Gaza City, killing a Palestinian woman and injuring four others",
         "id": 300,
-        "image_alt": "Collapse of Cracked Wall Kills Palestinian Woman in Gaza as Hamad Hospital Suspends Services",
-        "image_credit": null,
+        "image_alt": "A woman and a child carrying bags walk past a mound of rubble from collapsed buildings in Gaza City",
+        "image_credit": "Dearborn.org",
         "image_url": "https://images.dearborn.org/gallery/2026/12/7/6dzObvq3Teu93VLqGMXnyiJHXq1uAtPf4Q2QZMYP@lg.webp",
         "importance": 9,
         "is_blindspot": true,
@@ -476,38 +476,10 @@
         "source_url": "https://massarbitration.co/news/patrick-clancy-lawsuit-dismissal-denied",
         "summary": "Norfolk Superior Court Judge Michael Doolin, in a five-page decision stamped November 19, 2026, denied the motion by Lindsay Clancy's psychiatrist, psychiatric nurse practitioner and their employers to dismiss Patrick Clancy's wrongful-death suit over the January 2023 deaths of the couple's three children. The ruling rejects, at the pleading stage, the providers' argument that Massachusetts' duty-to-warn statute shields them.",
         "verification_note": "Could not be checked to the current standard. This story's Proven mark was carried over from the earlier form of this paper, where its report named an original source, and the receipt has not been re-checked since. Treat that mark as massarbitration.co's claim, not our check — open the source link and check the receipt yourself."
-      },
-      {
-        "aim_attention": false,
-        "beat": "Money & Power",
-        "commentary": "Start with what the story itself shows — The SEC filed a civil complaint on August 10, 2026, against Netcapital and five affiliated individuals, alleging the company improperly recognized about $13.9 million in revenue from consulting agreements described as sham transactions, some supported by forged documents. It reached this page through a local record in the Western group, while Asian outlets, Russian state outlets, Middle Eastern & Turkish outlets, African outlets, Latin American outlets, Global South outlets, Witness / firsthand sources, Outlet write-ups had not picked it up in our feed. Funny how that works on the Money & Power beat: a story can be real, documented, and still invisible to most readers because it lives in one lane. It carries a Proven mark from the earlier feed — the receipt is at the source link, which is more than most headlines offer. (This take was written from the story's coverage picture; stories added on refresh carry a take written from the full check.)",
-        "country": "",
-        "covered_by": "www.fugaziresearch.com",
-        "created_at": "2026-11-23T13:18:44.387Z",
-        "fetched_at": "2026-11-23T13:18:44.387Z",
-        "headline": "NCPL: Phantom Revenue, Sham Transactions & SEC Claim of Fraudulent Scheme",
-        "id": 3,
-        "image_alt": null,
-        "image_credit": null,
-        "image_url": null,
-        "importance": 5,
-        "is_blindspot": true,
-        "mark": "Proven",
-        "meta_description": null,
-        "missed_groups": "Asian outlets, Russian state outlets, Middle Eastern & Turkish outlets, African outlets, Latin American outlets, Global South outlets, Witness / firsthand sources, Outlet write-ups",
-        "picked_date": null,
-        "published_date": null,
-        "region_group": "Western",
-        "site_pick": false,
-        "source_name": "www.fugaziresearch.com",
-        "source_type": "local",
-        "source_url": "https://www.fugaziresearch.com/p/ncpl-phantom-revenue-sham-transactions",
-        "summary": "The SEC filed a civil complaint on August 10, 2026, against Netcapital and five affiliated individuals, alleging the company improperly recognized about $13.9 million in revenue from consulting agreements described as sham transactions, some supported by forged documents.",
-        "verification_note": "Could not be checked to the current standard. This story's Proven mark was carried over from the earlier form of this paper, where its report named an original source, and the receipt has not been re-checked since. Treat that mark as www.fugaziresearch.com's claim, not our check — open the source link and check the receipt yourself."
       }
     ],
-    "last_fetched_at": "2026-12-08T12:16:17.351Z",
-    "total": 18
+    "last_fetched_at": "2026-12-08T16:16:35.590Z",
+    "total": 17
   },
   "ok": true
 }

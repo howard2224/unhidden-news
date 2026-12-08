@@ -487,9 +487,9 @@
         "fetched_at": "2026-12-08T11:16:28.065Z",
         "headline": "On the Heels of Bayer/Monsanto Win in Supreme Court, Settlement Shortchanges Cancer Victims",
         "id": 299,
-        "image_alt": null,
-        "image_credit": null,
-        "image_url": null,
+        "image_alt": "A Roundup sprayer and a bottle of Roundup weed killer concentrate standing on grass",
+        "image_credit": "Bloomberg",
+        "image_url": "https://www.claimsjournal.com/app/uploads/2026/04/Bayer-AG-Roundup-bottles_Bloomberg-scaled.jpg",
         "importance": 9,
         "is_blindspot": true,
         "mark": "Proven",
@@ -644,6 +644,34 @@
         "source_url": "http://www.indiekings.com/2026/11/nvidias-290-million-settlement-filing.html",
         "summary": "A $290 million cash agreement in the NVIDIA investor securities case was filed on 24 November 2026, but it has not received judicial approval. Plaintiffs have sought preliminary approval without opposition, with a hearing scheduled for 4 February 2027.",
         "verification_note": "Checked against the court filing in In re NVIDIA Corporation Securities Litigation, Case No. 4:18-cv-07669-HSG, filed on 24 November 2026."
+      },
+      {
+        "aim_attention": false,
+        "beat": "Courts & Filings",
+        "commentary": "A court saying consent still matters in a fertility clinic in 1982 is not a technicality, it is the whole case. The wider feeds have apparently left a Wisconsin ruling on medical deception to a law firm's own page, which is a neat trick for making accountability look niche.",
+        "country": "United States",
+        "covered_by": "dermerlawfirm.com",
+        "created_at": "2026-12-08T14:16:37.145Z",
+        "fetched_at": "2026-12-08T14:16:37.145Z",
+        "headline": "Wisconsin Fertility Fraud Lawsuit Moves Forward",
+        "id": 304,
+        "image_alt": "Image accompanying the story: Wisconsin Fertility Fraud Lawsuit Moves Forward",
+        "image_credit": null,
+        "image_url": "https://dermerlawfirm.com/wp-content/uploads/2026/12/wisconsin-fertility-fraud-lawsuit-consultation.jpg",
+        "importance": 8,
+        "is_blindspot": true,
+        "mark": "Proven",
+        "meta_description": null,
+        "missed_groups": "Asian outlets, Russian state outlets, Local newsrooms, Witness sources",
+        "picked_date": null,
+        "published_date": null,
+        "region_group": "Western",
+        "site_pick": false,
+        "source_name": "dermerlawfirm.com",
+        "source_type": "outlet",
+        "source_url": "https://dermerlawfirm.com/resources/wisconsin-fertility-fraud-lawsuit-ruling-dettmann/",
+        "summary": "A Milwaukee County judge on 24 November 2026 allowed battery and misrepresentation claims to proceed against retired Whitefish Bay obstetrician Frederick G Dettmann, who is accused in filings of using his own sperm in a 1982 insemination after saying the donor was an anonymous medical student. The judge dismissed three negligence-based claims and removed the patient's adult son as a plaintiff.",
+        "verification_note": "Checked against the Milwaukee County ruling by Judge Jonathan Richards on 24 November 2026 and the court filings described in the snippet."
       },
       {
         "aim_attention": false,
@@ -1570,8 +1598,8 @@
         "verification_note": "Could not be checked to the current standard. This story's Proven mark was carried over from the earlier form of this paper, where its report named an original source, and the receipt has not been re-checked since. Treat that mark as mubert.com's claim, not our check — open the source link and check the receipt yourself."
       }
     ],
-    "last_fetched_at": "2026-12-08T12:16:17.351Z",
-    "total": 56
+    "last_fetched_at": "2026-12-08T16:16:35.590Z",
+    "total": 57
   },
   "ok": true
 }

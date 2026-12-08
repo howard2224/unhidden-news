@@ -1,16 +1,14 @@
-News pipeline: scout run at 2026-12-08T03:28:43Z
+News pipeline: scout run at 2026-12-08T03:31:50Z
 == gate: primer (roster and house rules)
-GATE PRIMER: FAIL (no gate credential (GZ_GATE_CREDENTIAL or GZ_GATE_CREDENTIAL_FILE)); the last saved gate/primer.md stands
-FAIL: gate: primer (roster and house rules) exited 1
+GATE PRIMER: OK (2212 words, fetched 2026-12-08T03:31:50Z); saved as gate/primer.md
 == gate: file this run as an order
-GATE ORDER: UNREACHABLE (no gate credential (GZ_GATE_CREDENTIAL or GZ_GATE_CREDENTIAL_FILE)); publishing and social posting are closed for this run
-FAIL: gate: file this run as an order exited 1
+GATE ORDER: ROUTED GZ-2026-12-08-0016 (ledger line 143, row sha256 8a2fae2398075d1f); programs: Narada: repurpose, Thoth: humanize, intake_any_order; the gate asks for the OK before: send_or_post
 == scouts
-SCOUT: read 22 of 23 feeds, saved 4 new finds
+SCOUT: read 22 of 23 feeds, saved 0 new finds
 INVESTIGATORS: 0 scout files, 0 good finds, 0 bad lines, 0 new
 SCOUT feed error: HumAngle: HTTPError: HTTP Error 429: Too Many Requests
 == shortlist (rules only, top 30)
-SHORTLIST: 30 of 213 new finds ranked by rules (shortlist 2026-12-08T03:28Z)
+SHORTLIST: 30 of 213 new finds ranked by rules (shortlist 2026-12-08T03:31Z)
 == fast-road scan
 FAST ROAD CANDIDATE: 3 held over SPM papers leak to be charged in Ipoh Sessions Court tomorrow (Malaysiakini; local; rules score 11; entered importance none entered; rules score at the line)
 FAST ROAD: hand the find to the desk at once (scouts/README.md section 6); the chain runs whole: verification, the image under the image law, Bolt's Take at entry, the record complete, the publish gate, publish (build/build.py --fast ID); it counts against the day's twelve on the all-basis count
@@ -53,8 +51,6 @@ FAST ROAD: hand the find to the desk at once (scouts/README.md section 6); the c
 FAST ROAD CANDIDATE: [Pastilan] Sara Duterte’s testimony and the tale of the cheating husband (Rappler; local; rules score 9; entered importance none entered; rules score at the line)
 FAST ROAD: hand the find to the desk at once (scouts/README.md section 6); the chain runs whole: verification, the image under the image law, Bolt's Take at entry, the record complete, the publish gate, publish (build/build.py --fast ID); it counts against the day's twelve on the all-basis count
 FAST ROAD CANDIDATE: ‘Like a faucet’: ICC witness says DDS, drug war violence under ‘central control’ (Rappler; local; rules score 9; entered importance none entered; rules score at the line)
-FAST ROAD: hand the find to the desk at once (scouts/README.md section 6); the chain runs whole: verification, the image under the image law, Bolt's Take at entry, the record complete, the publish gate, publish (build/build.py --fast ID); it counts against the day's twelve on the all-basis count
-FAST ROAD CANDIDATE: Loke to return to work after Agong's decree (Malaysiakini; local; rules score 9; entered importance none entered; rules score at the line)
 FAST ROAD: hand the find to the desk at once (scouts/README.md section 6); the chain runs whole: verification, the image under the image law, Bolt's Take at entry, the record complete, the publish gate, publish (build/build.py --fast ID); it counts against the day's twelve on the all-basis count
 FAST ROAD CANDIDATE: Bursa Malaysia seeks court order for payment of outstanding Zetrix dividends (Malaysiakini; local; rules score 9; entered importance none entered; rules score at the line)
 FAST ROAD: hand the find to the desk at once (scouts/README.md section 6); the chain runs whole: verification, the image under the image law, Bolt's Take at entry, the record complete, the publish gate, publish (build/build.py --fast ID); it counts against the day's twelve on the all-basis count
@@ -156,6 +152,8 @@ FAST ROAD CANDIDATE: Tinubu greets Oyakhilome on birthday (Premium Times; local;
 FAST ROAD: hand the find to the desk at once (scouts/README.md section 6); the chain runs whole: verification, the image under the image law, Bolt's Take at entry, the record complete, the publish gate, publish (build/build.py --fast ID); it counts against the day's twelve on the all-basis count
 FAST ROAD CANDIDATE: Ododo presents Kogi’s 2027 budget to lawmakers (Premium Times; local; rules score 8; entered importance none entered; rules score at the line)
 FAST ROAD: hand the find to the desk at once (scouts/README.md section 6); the chain runs whole: verification, the image under the image law, Bolt's Take at entry, the record complete, the publish gate, publish (build/build.py --fast ID); it counts against the day's twelve on the all-basis count
+FAST ROAD CANDIDATE: Loke to return to work after Agong's decree (Malaysiakini; local; rules score 8; entered importance none entered; rules score at the line)
+FAST ROAD: hand the find to the desk at once (scouts/README.md section 6); the chain runs whole: verification, the image under the image law, Bolt's Take at entry, the record complete, the publish gate, publish (build/build.py --fast ID); it counts against the day's twelve on the all-basis count
 FAST ROAD CANDIDATE: MIPP stays in PN, seeks fair share of election seats (Malaysiakini; local; rules score 8; entered importance none entered; rules score at the line)
 FAST ROAD: hand the find to the desk at once (scouts/README.md section 6); the chain runs whole: verification, the image under the image law, Bolt's Take at entry, the record complete, the publish gate, publish (build/build.py --fast ID); it counts against the day's twelve on the all-basis count
 FAST ROAD CANDIDATE: We Tested 20 Apps That Claim to Find Hidden Cameras: They Were Confusing, Often Unreliable, and Sometimes Usel (EFF; outlet; rules score 8; entered importance none entered; rules score at the line)
@@ -167,9 +165,9 @@ FAST ROAD: hand the find to the desk at once (scouts/README.md section 6); the c
 FAST ROAD CANDIDATE: [New Rx] The story of Dr. Norman San Agustin and the Filipinos we ask to come home (Rappler; local; rules score 8; entered importance none entered; rules score at the line)
 FAST ROAD: hand the find to the desk at once (scouts/README.md section 6); the chain runs whole: verification, the image under the image law, Bolt's Take at entry, the record complete, the publish gate, publish (build/build.py --fast ID); it counts against the day's twelve on the all-basis count
 == gate: allow publish
-GATE PUBLISH: CLOSED (the gate order stands UNREACHABLE: no gate credential (GZ_GATE_CREDENTIAL or GZ_GATE_CREDENTIAL_FILE))
-FAIL: gate: allow publish exited 1
-the gate has not allowed publishing this run: no picks entered, nothing built or pushed
+GATE PUBLISH: ALLOWED (order GZ-2026-12-08-0016 ROUTED, gate ledger line 143, row sha256 8a2fae2398075d1f)
+== picks (enter a new batch from the news-picks branch)
+PICKS: no new picks batch (batch 2026-12-06T16:00Z-b was already entered)
 == cycle report
 CYCLE REPORT (order GZ-2026-12-07-0001: the repo runs its own clock)
 PICKS ADMITTED THIS RUN: none (no new picks batch (batch 2026-12-06T16:00Z-b was already entered))
@@ -196,7 +194,6 @@ FAST ROAD CANDIDATE: UP forms special investigating committee to probe Basti Roq
 FAST ROAD CANDIDATE: Polio: Katsina missed one in five secure settlements in November campaign – Official data (Premium Times; rules score 9; rules score at the line); the chain stands named in the fastcheck step
 FAST ROAD CANDIDATE: [Pastilan] Sara Duterte’s testimony and the tale of the cheating husband (Rappler; rules score 9; rules score at the line); the chain stands named in the fastcheck step
 FAST ROAD CANDIDATE: ‘Like a faucet’: ICC witness says DDS, drug war violence under ‘central control’ (Rappler; rules score 9; rules score at the line); the chain stands named in the fastcheck step
-FAST ROAD CANDIDATE: Loke to return to work after Agong's decree (Malaysiakini; rules score 9; rules score at the line); the chain stands named in the fastcheck step
 FAST ROAD CANDIDATE: Bursa Malaysia seeks court order for payment of outstanding Zetrix dividends (Malaysiakini; rules score 9; rules score at the line); the chain stands named in the fastcheck step
 FAST ROAD CANDIDATE: [Ask the Tax Whiz] Stop taxing our patience: Audit the powerful (Rappler; rules score 9; rules score at the line); the chain stands named in the fastcheck step
 FAST ROAD CANDIDATE: Duterte defense challenges ICC witness’ research on Davao ‘patterns of violence’ (Rappler; rules score 9; rules score at the line); the chain stands named in the fastcheck step
@@ -247,6 +244,7 @@ FAST ROAD CANDIDATE: Why FG keeps borrowing despite increased revenues – Finan
 FAST ROAD CANDIDATE: Planned Moses Bliss collaboration cut short as crash kills nine Agape Band members (Premium Times; rules score 8; rules score at the line); the chain stands named in the fastcheck step
 FAST ROAD CANDIDATE: Tinubu greets Oyakhilome on birthday (Premium Times; rules score 8; rules score at the line); the chain stands named in the fastcheck step
 FAST ROAD CANDIDATE: Ododo presents Kogi’s 2027 budget to lawmakers (Premium Times; rules score 8; rules score at the line); the chain stands named in the fastcheck step
+FAST ROAD CANDIDATE: Loke to return to work after Agong's decree (Malaysiakini; rules score 8; rules score at the line); the chain stands named in the fastcheck step
 FAST ROAD CANDIDATE: MIPP stays in PN, seeks fair share of election seats (Malaysiakini; rules score 8; rules score at the line); the chain stands named in the fastcheck step
 FAST ROAD CANDIDATE: We Tested 20 Apps That Claim to Find Hidden Cameras: They Were Confusing, Often Unreliable, and Sometimes Usel (EFF; rules score 8; rules score at the line); the chain stands named in the fastcheck step
 FAST ROAD CANDIDATE: Britain’s sweeping social media ban for under-16s to begin in May 2027 (Rappler; rules score 8; rules score at the line); the chain stands named in the fastcheck step
@@ -277,5 +275,5 @@ ENGAGEMENT WATCH (required every turn):
   ENGAGEMENT Threads: the watch stands NOT RUN in the record for today; named as a miss in this report
 FAILURES THIS RUN: none named
 == gate: record the run under its order (gate/runs.jsonl)
-GATE RECORD: FAIL under order none (UNREACHABLE); appended to gate/runs.jsonl
-RESULT: FAIL
+GATE RECORD: PASS under order GZ-2026-12-08-0016 (ROUTED); appended to gate/runs.jsonl
+RESULT: PASS

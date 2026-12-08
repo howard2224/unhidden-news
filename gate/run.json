@@ -23,5 +23,12 @@
   ],
   "client_ok": [
     "send_or_post"
-  ]
+  ],
+  "gated_steps": {
+    "publish": {
+      "allowed": true,
+      "reason": "order GZ-2026-12-08-0048 ROUTED, gate ledger line 175, row sha256 952f94d531e55d85",
+      "at": "2026-12-08T07:35:14Z"
+    }
+  }
 }

@@ -1,0 +1,50 @@
+{
+  "checked_at": "2026-12-08T15:50:44Z",
+  "legs": [
+    {
+      "leg": "facebook",
+      "enabled": true,
+      "ok": false,
+      "blocker": "BLOCKER: facebook — missing repo secret(s): FACEBOOK_PAGE_TOKEN. Action for Will: add the repo secret(s) FACEBOOK_PAGE_TOKEN in GitHub, Settings, Secrets, Actions.",
+      "problems": [
+        "missing repo secret(s): FACEBOOK_PAGE_TOKEN"
+      ]
+    },
+    {
+      "leg": "threads",
+      "enabled": true,
+      "ok": false,
+      "blocker": "BLOCKER: threads — no poster for threads is built in the repo. Action for Will: approve building a Threads poster in the repo, or rule that Threads posts only through the house connector lane.",
+      "problems": [
+        "no poster for threads is built in the repo"
+      ]
+    },
+    {
+      "leg": "instagram",
+      "enabled": true,
+      "ok": false,
+      "blocker": "BLOCKER: instagram — missing repo secret(s): FACEBOOK_PAGE_TOKEN. Action for Will: add the repo secret(s) FACEBOOK_PAGE_TOKEN in GitHub, Settings, Secrets, Actions.",
+      "problems": [
+        "missing repo secret(s): FACEBOOK_PAGE_TOKEN"
+      ]
+    },
+    {
+      "leg": "x",
+      "enabled": true,
+      "ok": true,
+      "blocker": null,
+      "problems": []
+    }
+  ],
+  "blockers": [
+    "BLOCKER: facebook — missing repo secret(s): FACEBOOK_PAGE_TOKEN. Action for Will: add the repo secret(s) FACEBOOK_PAGE_TOKEN in GitHub, Settings, Secrets, Actions.",
+    "BLOCKER: threads — no poster for threads is built in the repo. Action for Will: approve building a Threads poster in the repo, or rule that Threads posts only through the house connector lane.",
+    "BLOCKER: instagram — missing repo secret(s): FACEBOOK_PAGE_TOKEN. Action for Will: add the repo secret(s) FACEBOOK_PAGE_TOKEN in GitHub, Settings, Secrets, Actions."
+  ],
+  "posted_before": {
+    "facebook": 0,
+    "threads": 0,
+    "instagram": 0,
+    "x": 0
+  }
+}

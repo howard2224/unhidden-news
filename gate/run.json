@@ -1,15 +1,15 @@
 {
-  "run_id": "scout-20261208T152516Z-2726",
-  "mode": "scout",
-  "opened_at": "2026-12-08T15:25:17Z",
+  "run_id": "social-20261208T155044Z-2453",
+  "mode": "social",
+  "opened_at": "2026-12-08T15:50:44Z",
   "gate": "https://gate-production-4fa89cef.up.railway.app/mcp",
   "status": "UNREACHABLE",
   "reason": "no gate credential (GZ_GATE_CREDENTIAL or GZ_GATE_CREDENTIAL_FILE)",
   "gated_steps": {
-    "publish": {
+    "social": {
       "allowed": false,
       "reason": "the gate order stands UNREACHABLE: no gate credential (GZ_GATE_CREDENTIAL or GZ_GATE_CREDENTIAL_FILE)",
-      "at": "2026-12-08T15:25:32Z"
+      "at": "2026-12-08T15:50:44Z"
     }
   }
 }

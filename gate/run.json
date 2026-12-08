@@ -1,34 +1,15 @@
 {
-  "run_id": "scout-20261208T033150Z-664467",
-  "mode": "scout",
-  "opened_at": "2026-12-08T03:31:50Z",
+  "run_id": "social-20261208T034452Z-2440",
+  "mode": "social",
+  "opened_at": "2026-12-08T03:44:53Z",
   "gate": "https://gate-production-4fa89cef.up.railway.app/mcp",
-  "status": "ROUTED",
-  "order_id": "GZ-2026-12-08-0016",
-  "route_line": 143,
-  "row_sha256": "8a2fae2398075d1fceb5937d93d2811ede9c2f4855ce57615b193f1dc1f71dff",
-  "sender": "Kali",
-  "client": "kali",
-  "held_question": null,
-  "stopped": false,
-  "programs": [
-    "Narada: repurpose",
-    "Thoth: humanize",
-    "intake_any_order"
-  ],
-  "skills": [
-    "intake_any_order",
-    "narada_repurposing_pipeline",
-    "intake_any_order"
-  ],
-  "client_ok": [
-    "send_or_post"
-  ],
+  "status": "UNREACHABLE",
+  "reason": "no gate credential (GZ_GATE_CREDENTIAL or GZ_GATE_CREDENTIAL_FILE)",
   "gated_steps": {
-    "publish": {
-      "allowed": true,
-      "reason": "order GZ-2026-12-08-0016 ROUTED, gate ledger line 143, row sha256 8a2fae2398075d1f",
-      "at": "2026-12-08T03:32:03Z"
+    "social": {
+      "allowed": false,
+      "reason": "the gate order stands UNREACHABLE: no gate credential (GZ_GATE_CREDENTIAL or GZ_GATE_CREDENTIAL_FILE)",
+      "at": "2026-12-08T03:44:53Z"
     }
   }
 }

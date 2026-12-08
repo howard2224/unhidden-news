@@ -9,6 +9,7 @@
     "only the juiciest: the biggest, most consequential, most hidden stories, the ones with the most leads to pull, and breaking news that is backed on the ground (Will, 2026-11-22)",
     "the distraction test: a loud breaking story with nothing on the ground under it, timed against a quieter and bigger one, fails; pick the quieter one",
     "routine stories, minor updates with nothing new, and stories carried everywhere already do not make it",
+    "a hard floor, not a preference: a story with no real hidden or controversial sign is refused by the pipeline even when an AI picks it, so a quiet day publishes fewer than 12 (Will, 2026-12-07; hidden_floor below)",
     "picking only our best stories from our scouts (Will, 2026-12-03)",
     "Proven only where the body that acted published it; everything else stands Unconfirmed and says what is missing"
   ],
@@ -158,6 +159,11 @@
       "3": 0
     },
     "carried_everywhere": -2
+  },
+  "hidden_floor": {
+    "_about": "The hard bar against filler. A pick is published only if its find carries at least min_sign_points of real hidden or controversial signs: a scout's sidelined proof (4, +1 for a strong sign), hidden words (up to 3), controversy words (up to 3), less the routine penalty (pipeline/pick.py floor_check). Tier, freshness, a photo and 'few outlets' do not count, since nearly every feed item is carried by one outlet. A pick below the bar is skipped with a logged reason and does not use up the day's cap, so fewer than 12 a day is fine. A scout find with evidence passes on its own (4). Will, 2026-12-07: 'if only 6 happens that are worth it.. how do we stop the scouts from picking filler?' To loosen it lower min_sign_points; set 0 to turn it off.",
+    "min_sign_points": 2,
+    "exempt_beats": ["Good News"]
   },
   "tier_weight": {
     "ground": 4,

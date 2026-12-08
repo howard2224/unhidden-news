@@ -53,6 +53,15 @@ publishes it.
    Order matters: the publish run takes its share of the day from the top of your list (the daily
    cap is 12 stories, shared 2 overnight, then 4, 3 and 3), and the rest wait for a later batch.
    Fewer than 12 is fine if fewer are worth publishing.
+   **The hidden-sign floor is a hard rule, not advice** (Will, 2026-12-07: "if only 6 happens that are
+   worth it.. how do we stop the scouts from picking filler?"). Each candidate in `shortlist.md` shows a
+   "hidden-sign floor" line. A story must carry at least `hidden_floor.min_sign_points` (now 2, set in
+   `pipeline/rules.json`) points of real hidden or controversial signs: a scout's sidelined proof (4, one
+   such find passes alone), hidden words, controversy words, less the routine penalty. Tier, freshness, a
+   photo and "few outlets" do not count. A candidate marked BELOW THE FLOOR is routine news: leave it out.
+   If you pick it anyway, `pick.py apply` skips it with a logged reason (`below_floor` in `last-run.json`)
+   and it does not use up the day's cap, so it is not published. The Good News beat is exempt. Picking
+   only 3 stories, or none, on a quiet day is the correct answer, never pad the list.
 3. **Look at each pick's photo** (`image_url`). Set `image_fits` true only for a real photograph
    that fits the story. A candidate whose photograph cannot be verified standing is not picked:
    it waits until the photograph stands (the image gate, in the rules below). The site's branded

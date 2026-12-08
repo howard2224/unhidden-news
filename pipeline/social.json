@@ -4,7 +4,7 @@
   "platforms": {
     "facebook": {"enabled": true, "max_chars": 600, "link_in_text": false, "image": true,
                  "include_summary": true, "hashtags": [], "unconfirmed_label": "Unconfirmed: ", "proven_label": "",
-                 "post_unconfirmed": true, "min_importance": 0, "max_per_run": 2,
+                 "post_unconfirmed": true, "min_importance": 0, "max_per_run": 1,
                  "first_post_delay_minutes": 0, "spacing_minutes": 45},
     "threads": {"enabled": true, "max_chars": 500, "link_in_text": true, "link_counts_as": 500, "image": true,
                 "include_summary": true, "hashtags": [], "unconfirmed_label": "Unconfirmed: ", "proven_label": "",

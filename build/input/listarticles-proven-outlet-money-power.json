@@ -284,6 +284,34 @@
       {
         "aim_attention": false,
         "beat": "Money & Power",
+        "commentary": "Real money can move through a private offering without a public announcement, which is exactly why the filing trail matters more than the fanfare. Wider outlets have left this SEC record to a niche deals site, as if financing only becomes news once somebody cuts a ribbon.",
+        "country": "United States",
+        "covered_by": "vcbeast.com",
+        "created_at": "2026-12-08T00:16:31.670Z",
+        "fetched_at": "2026-12-08T00:16:31.670Z",
+        "headline": "All Power Labs Form D: $13.6M sold, Nov 2026",
+        "id": 286,
+        "image_alt": null,
+        "image_credit": null,
+        "image_url": null,
+        "importance": 3,
+        "is_blindspot": true,
+        "mark": "Proven",
+        "meta_description": null,
+        "missed_groups": "Western outlets, Asian outlets, Russian state outlets, Local newsrooms, Witness sources",
+        "picked_date": null,
+        "published_date": null,
+        "region_group": "Independent / Alt",
+        "site_pick": false,
+        "source_name": "vcbeast.com",
+        "source_type": "outlet",
+        "source_url": "https://vcbeast.com/deals/all-power-labs-form-d-2026-11-18",
+        "summary": "Berkeley-based All Power Labs reported selling about $13.6 million in equity in a private offering, with nine investors participating and a first sale on November 18, 2026. The information comes from a Form D filed with the SEC on December 4, 2026, under Rule 506(b).",
+        "verification_note": "Checked against the SEC Form D filed on December 4, 2026, for All Power Labs."
+      },
+      {
+        "aim_attention": false,
+        "beat": "Money & Power",
         "commentary": "Losing a quarter of your value in a day tends to focus the mind, especially when the SEC is the one doing the focusing. A $4 billion problem described as twice net worth is somehow still waiting for the wider business press to treat it as more than a ticker curiosity.",
         "country": "United States",
         "covered_by": "www.ainvest.com",
@@ -982,8 +1010,8 @@
         "verification_note": "Could not be checked to the current standard. This story's Proven mark was carried over from the earlier form of this paper, where its report named an original source, and the receipt has not been re-checked since. Treat that mark as startups.ftmq.com's claim, not our check — open the source link and check the receipt yourself."
       }
     ],
-    "last_fetched_at": "2026-12-07T21:16:33.083Z",
-    "total": 35
+    "last_fetched_at": "2026-12-08T00:16:31.670Z",
+    "total": 36
   },
   "ok": true
 }

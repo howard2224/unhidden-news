@@ -4,6 +4,34 @@
       {
         "aim_attention": false,
         "beat": "Science & Tech",
+        "commentary": "A watch that writes down what the people near you said, whether they agreed or not, is not a note-taking feature. That is a recording of strangers, summarized and kept. New Hampshire is right to ask questions, and Apple should have to answer them in public, not in a private call.",
+        "country": "United States",
+        "covered_by": "404 Media via Gizmodo",
+        "created_at": "2026-12-08T00:14:42.929Z",
+        "fetched_at": "2026-12-08T00:14:42.929Z",
+        "headline": "New Hampshire justice officials are reviewing Apple Watch tools that transcribe and summarize nearby talk people did not agree to share",
+        "id": 284,
+        "image_alt": null,
+        "image_credit": null,
+        "image_url": null,
+        "importance": 7,
+        "is_blindspot": true,
+        "mark": "Proven",
+        "meta_description": null,
+        "missed_groups": "Asian outlets, Russian state outlets, Middle Eastern & Turkish outlets, African outlets, Latin American outlets, Global South outlets, Witness / firsthand sources, Local newsrooms",
+        "picked_date": null,
+        "published_date": "2026-12-07",
+        "region_group": "Western",
+        "site_pick": false,
+        "source_name": "404 Media via Gizmodo",
+        "source_type": "outlet",
+        "source_url": "https://gizmodo.com/?p=2000849753",
+        "summary": "404 Media's hands-on test of Live Rewind and Siri Recap showed Apple Watch tools transcribing and summarizing nearby talk people did not agree to share. The New Hampshire Department of Justice Data Privacy Unit confirmed on December 7 that it is reviewing the tools and has contacted Apple.",
+        "verification_note": "Could not be checked to the current standard: this story carries a Proven mark from the earlier feed, where its report named a primary source, but the receipt itself has not been re-checked here. Treat that mark as 404 Media via Gizmodo's claim, not our check — open the source link and check the receipt yourself."
+      },
+      {
+        "aim_attention": false,
+        "beat": "Science & Tech",
         "commentary": "The people who sign off on everyone else's controls could not hold their own membership file. To the body's credit, the confirmation came from the body itself, which is more than most breached institutions manage. The sale price riding beside it is a claim with no receipt, and it stays labelled one. What does an audit mean, the year the auditors are the breach?",
         "country": "Hong Kong",
         "covered_by": "DataBreaches.Net",
@@ -674,8 +702,8 @@
         "verification_note": "Could not be checked to the current standard. This story's Proven mark was carried over from the earlier form of this paper, where its report named an original source, and the receipt has not been re-checked since. Treat that mark as www.thailandmedical.news's claim, not our check — open the source link and check the receipt yourself."
       }
     ],
-    "last_fetched_at": "2026-12-07T21:16:33.083Z",
-    "total": 24
+    "last_fetched_at": "2026-12-08T00:16:31.670Z",
+    "total": 25
   },
   "ok": true
 }

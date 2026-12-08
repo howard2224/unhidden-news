@@ -368,6 +368,34 @@
       {
         "aim_attention": false,
         "beat": "Courts & Filings",
+        "commentary": "Two hundred complaints. Twenty-nine investigations. One finding of fault. Those are the department's own numbers, cited by senators asking for an inspector general to look. A complaint system that almost never finds anything is not protecting students. The system is protecting itself, and the count proves it.",
+        "country": "United States",
+        "covered_by": "ProPublica data via Senator Kaine office",
+        "created_at": "2026-12-08T00:14:29.748Z",
+        "fetched_at": "2026-12-08T00:14:29.748Z",
+        "headline": "Education Department got more than 200 complaints about schools handling sexual violence and opened investigations in only 29, finding fault once",
+        "id": 283,
+        "image_alt": null,
+        "image_credit": null,
+        "image_url": null,
+        "importance": 9,
+        "is_blindspot": true,
+        "mark": "Proven",
+        "meta_description": null,
+        "missed_groups": "Asian outlets, Russian state outlets, Middle Eastern & Turkish outlets, African outlets, Latin American outlets, Global South outlets, Witness / firsthand sources, Local newsrooms",
+        "picked_date": "2026-12-08",
+        "published_date": "2026-12-01",
+        "region_group": "Western",
+        "site_pick": true,
+        "source_name": "ProPublica data via Senator Kaine office",
+        "source_type": "outlet",
+        "source_url": "https://www.kaine.senate.gov/press-releases/kaine-colleagues-demand-investigation-into-education-departments-failure-to-enforce-title-ix-protect-student-survivors",
+        "summary": "ProPublica data cited in a December 1 Senate letter on internal Office for Civil Rights records since January 2025: the Education Department received more than 200 complaints about schools handling sexual violence, opened investigations in only 29, and found fault once.",
+        "verification_note": "Could not be checked to the current standard: this story carries a Proven mark from the earlier feed, where its report named a primary source, but the receipt itself has not been re-checked here. Treat that mark as ProPublica data via Senator Kaine office's claim, not our check — open the source link and check the receipt yourself."
+      },
+      {
+        "aim_attention": false,
+        "beat": "Courts & Filings",
         "commentary": "A dismissal on standing does not end the fight over Midway Blitz, it just tells Illinois and Chicago to come back with a narrower argument by February 1. What is missing elsewhere is any urgency about that deadline, as if a procedural ruling were the same as the enforcement question disappearing.",
         "country": "United States",
         "covered_by": "immigration-analytics.com",
@@ -1458,8 +1486,8 @@
         "verification_note": "Could not be checked to the current standard. This story's Proven mark was carried over from the earlier form of this paper, where its report named an original source, and the receipt has not been re-checked since. Treat that mark as mubert.com's claim, not our check — open the source link and check the receipt yourself."
       }
     ],
-    "last_fetched_at": "2026-12-07T21:16:33.083Z",
-    "total": 52
+    "last_fetched_at": "2026-12-08T00:16:31.670Z",
+    "total": 53
   },
   "ok": true
 }

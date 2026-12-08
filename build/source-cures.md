@@ -262,6 +262,26 @@ hectares), and passed at the gate on the served measure:
 hand operation of order GZ-2026-12-07-0040, and the run's
 verdict rides on the served page read back whole.
 
+## Standing entry (story 283, 2026-12-07)
+
+The Writing gate's filing of 2026-12-07
+(news-story-283-description-gate-thoth-2026-12-07.md)
+stands as one entry, carrying a meta_description only.
+Story 283, the Education Department's handling of
+complaints about schools and sexual violence, carries no
+stored description on its record, and the record's summary
+stands outside the band as the build serves it, so the
+18:42 CT cycle failed on census 283:meta-description-band
+and landed nothing. The gate text was written whole from
+the record's summary as the News desk supplied it, the
+record's three figures standing whole (more than 200
+complaints, investigations opened in only 29, fault found
+once), with the summary's hedge on the first, and passed
+at the gate on the served measure: 154 served, in band.
+The entry stands filed under the hand operation of order
+GZ-2026-12-07-0040 for the cycle's rerun, and the run's
+verdict rides on the served page read back whole.
+
 ## Standing to land through this road
 
 Further batches of the gate's rewrites (the queue behind this

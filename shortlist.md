@@ -126,9 +126,9 @@ Each command prints exactly what to do next. A command run out of order refuses.
 
 ---
 
-# Unhidden News shortlist 2026-12-08T07:35Z
+# Unhidden News shortlist 2026-12-08T13:36Z
 
-Made 2026-12-08T07:35:10Z by the rules in `pipeline/rules.json` (no AI). 30 of 236 new finds. Full instructions: `PICKS.md` on the `main` branch.
+Made 2026-12-08T13:36:30Z by the rules in `pipeline/rules.json` (no AI). 30 of 252 new finds. Full instructions: `PICKS.md` on the `main` branch.
 
 ## Your job: pick up to 12 stories, best first
 
@@ -186,7 +186,40 @@ The hidden-sign floor (hard rule): a story must carry at least 2 points of real 
 
 ## Candidates (rule rank order, most hidden first)
 
-### 1. ICC states adopt resolution to mitigate or delay US sanctions
+### 1. Pornhub Fought to Keep Its Records Secret. What Else Are Courts Hiding Under Seal?
+- key: `890c8924e8e1edb0`
+- source: The Intercept (investigative), beat Money & Power, published 2026-12-08T11:10:00Z
+- carried by: The Intercept
+- link: https://theintercept.com/2026/12/08/pornhub-sealed-court-records-lawsuit/
+- photo: https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2258284364-e1796680440569.jpg?fit=5257%2C2628
+- rule score: 11 (tier +3, hidden words +1, controversy words +2, few outlets +2, fresh +2, photo +1)
+- hidden-sign floor: passes: 3 sign points, floor 2
+- status: Unconfirmed until checked
+- text: A judge ruled journalists could report on sealed court records. But the documents should never have been sealed in the first place. The post Pornhub Fought to Keep Its Records Secret. What Else Are Courts Hiding Under Seal? appeared first on The Intercept .
+
+### 2. PAL faces P2-M fine over 6-hour delay in deplaning
+- key: `b0756f47cd3b7c6e`
+- source: Rappler (ground), beat World & Underreported, published 2026-12-08T09:29:26Z
+- carried by: Rappler
+- link: https://www.rappler.com/business/philippine-airlines-fine-deplane-delay/
+- photo: https://www.rappler.com/tachyon/2026/12/naia-philippine-airlines-plane-runway-closed-1.jpg
+- rule score: 11 (tier +4, controversy words +2, few outlets +2, fresh +2, photo +1)
+- hidden-sign floor: passes: 2 sign points, floor 2
+- status: Unconfirmed until checked
+- text: (1st UPDATE) Based on CAB's findings, plane passengers were confined for six hours and two minutes, more than the three-hour limit
+
+### 3. Malacca’s appointed assemblyperson law on hold pending lawsuit
+- key: `5b6235de81695868`
+- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-08T07:33:21Z
+- carried by: Malaysiakini
+- link: https://www.malaysiakini.com/news/890755-malaccas-appointed-assemblyperson-law-on-hold-pending-lawsuit
+- photo: https://i.malaysiakini.com/1334/1e3dec5f356d77c04ae97a59597ea2d1.jpeg
+- rule score: 11 (tier +4, controversy words +2, few outlets +2, fresh +2, photo +1)
+- hidden-sign floor: passes: 2 sign points, floor 2
+- status: Unconfirmed until checked
+- text: No assemblyperson shall be appointed until the court case is resolved.
+
+### 4. ICC states adopt resolution to mitigate or delay US sanctions
 - key: `24fcd8f05035580d`
 - source: Rappler (ground), beat World & Underreported, published 2026-12-08T07:17:33Z
 - carried by: Rappler
@@ -197,49 +230,16 @@ The hidden-sign floor (hard rule): a story must carry at least 2 points of real 
 - status: Unconfirmed until checked
 - text: The ICC says it would create a contact group of member states to engage non-member states 'with immediate priority given to engagement on lifting measures which are threatening the functioning of the court'
 
-### 2. ICIJ successfully defends source confidentiality in court battle over investigation into Pornhub
-- key: `382bacd2b3f57aa9`
-- source: ICIJ (investigative), beat Money & Power, published 2026-12-08T00:03:29Z
-- carried by: ICIJ
-- link: https://www.icij.org/news/2026/12/icij-successfully-defends-source-confidentiality-in-court-battle-over-investigation-into-pornhub/
-- photo: https://media.icij.org/uploads/2026/12/3840px-Hugo_L_Black_US_Courthouse_Birmingham_AL_Northeast_view_20160714_1-e1796687922950.jpg
-- rule score: 10 (tier +3, controversy words +2, few outlets +2, fresh +2, photo +1)
-- hidden-sign floor: passes: 2 sign points, floor 2
-- status: Unconfirmed until checked
-- text: Pornhub's parent company, Aylo, sought a court order that would have muzzled ICIJ's reporting and forced it to reveal the source of confidential records.
-
-### 3. ‘War Thunder’ Forum, Famous for Leaking Government Secrets, Is Shutting Down
-- key: `fce003522375d033`
-- source: 404 Media (investigative), beat Science & Tech, published 2026-12-07T20:52:13Z
-- carried by: 404 Media
-- link: https://www.404media.co/war-thunder-shutting-down/
-- photo: https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/WarThunder.jpg
-- rule score: 10 (tier +3, hidden words +1, controversy words +1, few outlets +2, fresh +2, photo +1)
-- hidden-sign floor: passes: 2 sign points, floor 2
-- status: Unconfirmed until checked
-- text: The forum for the video game War Thunder is shutting down after more than a decade.
-
-### 4. Washington Return Preparer Indicted for Conspiracy and Preparing False Tax Returns
-- key: `e0132a40cd9332f1`
-- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-07T12:00:00Z
-- carried by: U.S. Department of Justice
-- link: https://www.justice.gov/opa/pr/washington-return-preparer-indicted-conspiracy-and-preparing-false-tax-returns
-- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
-- rule score: 10 (tier +3, controversy words +3, few outlets +2, fresh +1, photo +1)
+### 5. SEC Charges 26 Individuals and 8 Foreign and U.S.-based Entities in Ongoing Cross-Border Effort to Protect American Investors and Markets
+- key: `b75bee7d6af1ec1f`
+- source: SEC (primary), beat Money & Power, published 2026-12-08T12:10:05Z
+- carried by: SEC
+- link: https://www.sec.gov/newsroom/press-releases/2026-125-sec-charges-26-individuals-8-foreign-us-based-entities-ongoing-cross-border-effort-protect-american
+- photo: https://www.sec.gov/files/styles/open_graph/public/images/social-media-card-press-release.png?itok=1Ho6-daG
+- rule score: 11 (tier +3, controversy words +3, few outlets +2, fresh +2, photo +1)
 - hidden-sign floor: passes: 3 sign points, floor 2
 - status: Unconfirmed until checked
-- text: An indictment was unsealed today in the District of Colorado charging a Washington tax preparer with conspiring to defraud the IRS and preparing false tax returns.
-
-### 5. Poor contracts, weak oversight among five recurring govt failings – PAC
-- key: `804bd160ef80ac4c`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-08T06:30:19Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/890747-poor-contracts-weak-oversight-among-five-recurring-govt-failings-pac
-- photo: https://s.malaysiakini.com/i/eWgHmQoYN5MApSpgQy7s7Bi8h2Q=/900x0/filters:strip_exif()/file/attachments/orphans/57567567567_683879.jpg
-- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
-- hidden-sign floor: BELOW THE FLOOR, do not pick: only 1 hidden or controversial sign points, the floor is 2: routine news, not published
-- status: Unconfirmed until checked
-- text: Mas Ermieyati says issues will undermine fiscal stability and investor confidence.
+- text: The Securities and Exchange Commission today announced charges against 26 individuals and 8 entities as part of a series of enforcement actions combatting cross-border fraud and other misconduct affecting U.S. investors and markets and leading to…
 
 ### 6. SEC Charges Recently Extradited Russian National in $40 Million Fake CD Investment Scheme
 - key: `dfee031c8b38dc24`
@@ -252,29 +252,7 @@ The hidden-sign floor (hard rule): a story must carry at least 2 points of real 
 - status: Unconfirmed until checked
 - text: The Securities and Exchange Commission today charged Viacheslav Slabenko, a Russian national who was recently extradited to the United States, for his alleged role in a long-running fraudulent scheme that used websites offering fake certificates of…
 
-### 7. 31 Foreign Nationals, Including Illegal Aliens, Indicted in $730M ACA Enrollment Fraud Scheme
-- key: `ee05fefa1aa52aa4`
-- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-07T12:00:00Z
-- carried by: U.S. Department of Justice
-- link: https://www.justice.gov/opa/pr/31-foreign-nationals-including-illegal-aliens-indicted-730m-aca-enrollment-fraud-scheme
-- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
-- rule score: 10 (tier +3, controversy words +3, few outlets +2, fresh +1, photo +1)
-- hidden-sign floor: passes: 3 sign points, floor 2
-- status: Unconfirmed until checked
-- text: Thirty-one foreign nationals from South America were indicted in the Western District of Missouri for their role in a sprawling and complex conspiracy to defraud the federal government, health insurance companies, state insurance regulators, and an online testing company.
-
-### 8. Court bars permanent release of Shamsul's passport, but he can have it back for now
-- key: `d2a14037a98e28ee`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-08T05:51:02Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/890744-court-bars-permanent-release-of-shamsuls-passport-but-he-can-have-it-back-for-now
-- photo: https://s.malaysiakini.com/i/gV71Rfx2Vo2LWk-iVZ--ymxEiRc=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/1e5f84c3e474469ae988e0d1e70cc7fd.jpg
-- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
-- hidden-sign floor: BELOW THE FLOOR, do not pick: only 1 hidden or controversial sign points, the floor is 2: routine news, not published
-- status: Unconfirmed until checked
-- text: PM's former aide applied to retrieve his passport for work trips abroad.
-
-### 9. SEC Charges Co-Founders, Former CFO, and Tennessee-Based Whiskey Company Uncle Nearest for Fraudulently Inflating Millions of Dollars of Revenue to Attract Private Investors
+### 7. SEC Charges Co-Founders, Former CFO, and Tennessee-Based Whiskey Company Uncle Nearest for Fraudulently Inflating Millions of Dollars of Revenue to Attract Private Investors
 - key: `0d9496c758b29f0e`
 - source: SEC (primary), beat Money & Power, published 2026-12-07T17:09:00Z
 - carried by: SEC
@@ -285,73 +263,62 @@ The hidden-sign floor (hard rule): a story must carry at least 2 points of real 
 - status: Unconfirmed until checked
 - text: The Securities and Exchange Commission today charged co-founders Fawn and Keith Weaver, former CFO Michael Senzaki, and Shelbyville, Tennessee-based whiskey company Uncle Nearest for fraudulently raising more than $136 million from investors, many of…
 
-### 10. DFA goes on the defensive amid calls for Lazaro’s replacement
-- key: `427cb70b84ca6fee`
-- source: Rappler (ground), beat World & Underreported, published 2026-12-08T05:26:38Z
+### 8. KL church removes Virgin Mary statue after glass enclosure damaged
+- key: `085c58232d277fc7`
+- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-08T12:36:20Z
+- carried by: Malaysiakini
+- link: https://www.malaysiakini.com/news/890788-kl-church-removes-virgin-mary-statue-after-glass-enclosure-damaged
+- photo: https://s.malaysiakini.com/i/ueF_pdNfD7Ea4wGw8OrWncZaPNU=/900x0/filters:strip_exif()/file/attachments/orphans/6734534534_311768.jpg
+- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
+- hidden-sign floor: BELOW THE FLOOR, do not pick: only 1 hidden or controversial sign points, the floor is 2: routine news, not published
+- status: Unconfirmed until checked
+- text: The Church of Our Lady of Fatima in Brickfields lodges a police report to facilitate investigations.
+
+### 9. FACT CHECK: ICC judge clip linking Ressa to Bonoan, Espinosa killing is AI-generated
+- key: `0ce1f979176dea3c`
+- source: Rappler (ground), beat World & Underreported, published 2026-12-08T11:31:00Z
 - carried by: Rappler
-- link: https://www.rappler.com/newsbreak/inside-track/department-foreign-affairs-defensive/
-- photo: https://www.rappler.com/tachyon/2025/05/newsbreak-inside-track.jpeg
-- rule score: 10 (tier +4, hidden words +1, few outlets +2, fresh +2, photo +1)
-- hidden-sign floor: BELOW THE FLOOR, do not pick: only 1 hidden or controversial sign points, the floor is 2: routine news, not published
-- status: Unconfirmed until checked
-- text: Malacañang defends the foreign secretary from calls for her replacement. But confusion over seeming misalignment in the Philippines' approach and rhetoric toward China persist.
-
-### 11. Life cut short: 13-year-old among suspects charged with murder over NY subway beating of Chinese immigrant
-- key: `1604a4c8ca085c4e`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-08T04:42:16Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/890732-life-cut-short-13-year-old-among-suspects-charged-with-murder-over-ny-subway-beating-of-chinese-immigrant
-- photo: https://s.malaysiakini.com/i/SfyFz2-O5AoxO9N9P_Rc6DPk4hM=/900x0/filters:strip_exif()/file/attachments/orphans/LiangJieCai1_587630.jpg
+- link: https://www.rappler.com/newsbreak/fact-check/icc-judge-ai-generated-clip-maria-ressa-manuel-bonoan-kerwin-espinosa-killing/
+- photo: https://www.rappler.com/tachyon/2026/12/icc-false-quote.jpg
 - rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
 - hidden-sign floor: BELOW THE FLOOR, do not pick: only 1 hidden or controversial sign points, the floor is 2: routine news, not published
 - status: Unconfirmed until checked
-- text: The victim died from his wounds 9 days after the brutal crime.
+- text: The ICC Public Information clarified that the viral online video is a deepfake and does not depict an actual exchange in Duterte’s trial
 
-### 12. Betrayal of national trust: Academic draws parallel between SPM leak and 1MDB
-- key: `fdba4573a7a1df4c`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-07T23:00:00Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/890712-academic-draws-1mdb-parallel-asks-if-spm-leak-culprits-will-get-fundraiser-or-house-arrest
-- photo: https://s.malaysiakini.com/i/RoKQMaCRokkWEEObBzT8B9dY__E=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/04/6dccec7af884c921bf3f18910c7d1a81.jpg
-- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
-- hidden-sign floor: BELOW THE FLOOR, do not pick: only 1 hidden or controversial sign points, the floor is 2: routine news, not published
-- status: Unconfirmed until checked
-- text: Tajuddin opines both episodes point to a common malaise.
-
-### 13. 2027: Court nullifies NDC governorship candidate’s ticket
-- key: `2c22e641a1be20b5`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-07T20:54:53Z
+### 10. 2027 Politics Watch: Look-alike result sheets, a bus for zero opposition votes, a ticket reversed
+- key: `b19455b6aa79a02f`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-08T09:44:58Z
 - carried by: Premium Times
-- link: https://www.premiumtimesng.com/news/top-news/930864-2027-court-nullifies-ndc-governorship-candidates-ticket.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2026/05/ndc-logo2.jpeg
-- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
-- hidden-sign floor: BELOW THE FLOOR, do not pick: only 1 hidden or controversial sign points, the floor is 2: routine news, not published
-- status: Unconfirmed until checked
-- text: The court declared that another aspirant, not the one published by INEC, won the party governorship primary in Abia State. The post 2027: Court nullifies NDC governorship candidate’s ticket appeared first on Premium Times Nigeria .
-
-### 14. Police train officers on election security management
-- key: `580fea297cf3b454`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-07T20:17:06Z
-- carried by: Premium Times
-- link: https://www.premiumtimesng.com/news/more-news/930861-police-train-officers-on-election-security-management.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2026/12/A-cross-section-of-participants-of-the-training-on-Election-Security-Management-in-Asaba-on-Monday-e1796674505646.jpg
-- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
-- hidden-sign floor: BELOW THE FLOOR, do not pick: only 1 hidden or controversial sign points, the floor is 2: routine news, not published
-- status: Unconfirmed until checked
-- text: “Officers were charged to reject inducements, resist political pressure and enforce the law impartially, irrespective of the status or political affiliation of those involved.” The post Police train officers on election security management appeared first on Premium Times Nigeria .
-
-### 15. 2027 Politics Watch: From over 60 pending court cases to 2,363 voter cards found in Lagos
-- key: `e1b5f850d98df765`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-07T09:31:58Z
-- carried by: Premium Times
-- link: https://www.premiumtimesng.com/news/top-news/930670-2027-politics-watch-from-over-60-pending-court-cases-to-2363-voter-cards-found-in-lagos.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2026/12/936665088_2003913690582819_7925143070929448710_n-1-e1796635777258.jpg
-- rule score: 10 (tier +4, controversy words +2, few outlets +2, fresh +1, photo +1)
+- link: https://www.premiumtimesng.com/news/top-news/930923-2027-politics-watch-look-alike-result-sheets-a-bus-for-zero-opposition-votes-a-ticket-reversed.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2026/10/HFkioHkXIAAYLhT.jpg
+- rule score: 11 (tier +4, controversy words +2, few outlets +2, fresh +2, photo +1)
 - hidden-sign floor: passes: 2 sign points, floor 2
 - status: Unconfirmed until checked
-- text: INEC says it has received full election funding and completed nine of its 14 timetable milestones, as opposition parties seek visa restrictions over alleged judicial misconduct and presidential candidates outline competing economic policies. The post 2027 Politics Watch: From over 60 pending court cases to 2,363 voter cards found in Lagos appeared first on Premium Times Nigeria .
+- text: INEC has requested documents over suspicious similarities between two mock election result sheets in Imo. In Edo, Governor Monday Okpebholo has offered a community a bus conditional on election results, while separate court judgements affect NDC nominations in Abia and Anambra. The post 2027 Politics Watch: Look-alike result sheets, a bus for zero opposition votes, a ticket reversed appeared first on Premium Times Nigeria .
 
-### 16. EFF to Supreme Court: Apple Can’t Evade Court Orders Meant to Protect Competition
+### 11. Federal Court postpones hearing on Na’imah’s MACC Act challenge
+- key: `d22eb0aa0d2cff5f`
+- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-08T08:35:01Z
+- carried by: Malaysiakini
+- link: https://www.malaysiakini.com/news/890761-federal-court-postpones-hearing-on-naimahs-macc-act-challenge
+- photo: https://s.malaysiakini.com/i/k8tv74OMsshXXlGfJyRas4274Uo=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2024/09/17758cd2ef04da59603cf70dcca59ea3.jpg
+- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
+- hidden-sign floor: BELOW THE FLOOR, do not pick: only 1 hidden or controversial sign points, the floor is 2: routine news, not published
+- status: Unconfirmed until checked
+- text: Lead lawyer falls ill, delaying proceedings over provisions she says infringe protections against self-incrimination and right to a fair trial.
+
+### 12. Poor contracts, weak oversight among five recurring govt failings – PAC
+- key: `804bd160ef80ac4c`
+- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-08T06:30:19Z
+- carried by: Malaysiakini
+- link: https://www.malaysiakini.com/news/890747-poor-contracts-weak-oversight-among-five-recurring-govt-failings-pac
+- photo: https://s.malaysiakini.com/i/eWgHmQoYN5MApSpgQy7s7Bi8h2Q=/900x0/filters:strip_exif()/file/attachments/orphans/57567567567_683879.jpg
+- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
+- hidden-sign floor: BELOW THE FLOOR, do not pick: only 1 hidden or controversial sign points, the floor is 2: routine news, not published
+- status: Unconfirmed until checked
+- text: Mas Ermieyati says issues will undermine fiscal stability and investor confidence.
+
+### 13. EFF to Supreme Court: Apple Can’t Evade Court Orders Meant to Protect Competition
 - key: `eaafbc5de73e157b`
 - source: EFF (independent), beat Science & Tech, published 2026-12-08T02:58:45Z
 - carried by: EFF
@@ -362,18 +329,73 @@ The hidden-sign floor (hard rule): a story must carry at least 2 points of real 
 - status: Unconfirmed until checked
 - text: When you buy a phone, even an iPhone, you should be able to learn about cheaper ways to purchase digital content, including subscriptions, premium app features, ebooks, and games. But for years, Apple has banned app developers from telling users about alternative payment options that could avoid the massive commissions Apple charges for the use of its own payment system. Even after a federal court ordered Apple to stop restricting developers from informing consumers about lower-cost alternatives to Apple’s in-app payment system, Apple imposed new fees and onerous design rules on links to those external payment methods, making them all but impossible for developers to use. Then, Apple asked the Supreme Court to approve its end-run around the trial court’s order. That’s why EFF, along with Public Knowledge and with help from attorney Margaret MacLean and her colleagues at the Lowey...
 
-### 17. Two High Ranking Members of the United Cartels Charged with Drug Trafficking and Firearms Offenses as Part of Homeland Security Task Force Initiative
-- key: `94d9cf789964dbd7`
+### 14. Washington Return Preparer Indicted for Conspiracy and Preparing False Tax Returns
+- key: `e0132a40cd9332f1`
 - source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-07T12:00:00Z
 - carried by: U.S. Department of Justice
-- link: https://www.justice.gov/opa/pr/two-high-ranking-members-united-cartels-charged-drug-trafficking-and-firearms-offenses-part
+- link: https://www.justice.gov/opa/pr/washington-return-preparer-indicted-conspiracy-and-preparing-false-tax-returns
 - photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
+- rule score: 9 (tier +3, controversy words +3, few outlets +2, photo +1)
+- hidden-sign floor: passes: 3 sign points, floor 2
+- status: Unconfirmed until checked
+- text: An indictment was unsealed today in the District of Colorado charging a Washington tax preparer with conspiring to defraud the IRS and preparing false tax returns.
+
+### 15. ‘War Thunder’ Forum, Famous for Leaking Government Secrets, Is Shutting Down
+- key: `fce003522375d033`
+- source: 404 Media (investigative), beat Science & Tech, published 2026-12-07T20:52:13Z
+- carried by: 404 Media
+- link: https://www.404media.co/war-thunder-shutting-down/
+- photo: https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/WarThunder.jpg
+- rule score: 9 (tier +3, hidden words +1, controversy words +1, few outlets +2, fresh +1, photo +1)
+- hidden-sign floor: passes: 2 sign points, floor 2
+- status: Unconfirmed until checked
+- text: The forum for the video game War Thunder is shutting down after more than a decade.
+
+### 16. 31 Foreign Nationals, Including Illegal Aliens, Indicted in $730M ACA Enrollment Fraud Scheme
+- key: `ee05fefa1aa52aa4`
+- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-07T12:00:00Z
+- carried by: U.S. Department of Justice
+- link: https://www.justice.gov/opa/pr/31-foreign-nationals-including-illegal-aliens-indicted-730m-aca-enrollment-fraud-scheme
+- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
+- rule score: 9 (tier +3, controversy words +3, few outlets +2, photo +1)
+- hidden-sign floor: passes: 3 sign points, floor 2
+- status: Unconfirmed until checked
+- text: Thirty-one foreign nationals from South America were indicted in the Western District of Missouri for their role in a sprawling and complex conspiracy to defraud the federal government, health insurance companies, state insurance regulators, and an online testing company.
+
+### 17. Spanish Jury Finds Man Guilty of Killing Police Informant
+- key: `4630608ad5def9e4`
+- source: OCCRP (investigative), beat Money & Power, published 2026-12-08T12:00:00Z
+- carried by: OCCRP
+- link: https://www.occrp.org/en/news/spanish-jury-finds-man-guilty-of-killing-police-informant
+- photo: https://www.occrp.org/processed/containers/assets/news/malaga-court.jpg/58550fef6d8298dfd1ba56848d1cc281/malaga-court.jpg
+- rule score: 9 (tier +3, controversy words +1, few outlets +2, fresh +2, photo +1)
+- hidden-sign floor: BELOW THE FLOOR, do not pick: only 1 hidden or controversial sign points, the floor is 2: routine news, not published
+- status: Unconfirmed until checked
+- text: A German national of Turkish origin faces a possible life sentence for the murder of a Serbian man who worked as a German police informant. His lawyer says the jury failed to establish whether his client was present when the victim was killed.
+
+### 18. Sanctioned Zimbabwean Tycoon’s Wife Bought 22 Dubai Apartments Months Before the US Sanctioned Her Too
+- key: `783d972cf937bad1`
+- source: OCCRP (investigative), beat Money & Power, published 2026-12-08T09:24:00Z
+- carried by: OCCRP
+- link: https://www.occrp.org/en/news/sanctioned-zimbabwean-tycoons-wife-bought-22-dubai-apartments-months-before-the-us-sanctioned-her-too
+- photo: https://www.occrp.org/processed/containers/assets/images/stories/CCWatch/daily/dubai-view.jpg/00721c2dce5063647fb1c7ee26791cc9/dubai-view.jpg
+- rule score: 9 (tier +3, controversy words +1, few outlets +2, fresh +2, photo +1)
+- hidden-sign floor: BELOW THE FLOOR, do not pick: only 1 hidden or controversial sign points, the floor is 2: routine news, not published
+- status: Unconfirmed until checked
+- text: Sandra Mpunga bought 22 Dubai rental apartments months before being sanctioned in 2022 by the U.S. due to her marriage to Kudakwashe Tagwirei, a well-connected Zimbabwean businessman. Tagwirei, who is also sanctioned, was recently appointed Zimbabwe’s investment minister.
+
+### 19. ICIJ successfully defends source confidentiality in court battle over investigation into Pornhub
+- key: `382bacd2b3f57aa9`
+- source: ICIJ (investigative), beat Money & Power, published 2026-12-08T00:03:29Z
+- carried by: ICIJ
+- link: https://www.icij.org/news/2026/12/icij-successfully-defends-source-confidentiality-in-court-battle-over-investigation-into-pornhub/
+- photo: https://media.icij.org/uploads/2026/12/3840px-Hugo_L_Black_US_Courthouse_Birmingham_AL_Northeast_view_20160714_1-e1796687922950.jpg
 - rule score: 9 (tier +3, controversy words +2, few outlets +2, fresh +1, photo +1)
 - hidden-sign floor: passes: 2 sign points, floor 2
 - status: Unconfirmed until checked
-- text: A federal grand jury in the District of Columbia returned a superseding indictment against Alfonso “Poncho” Fernandez Magallon and Alejandro “Aliquin” Valencia Ochoa, both of Los Reyes, Michoacán, Mexico, and high-ranking members of the United Cartels. Mexican authorities previously arrested Fernandez Magallon and he is currently in Mexican custody.
+- text: Pornhub's parent company, Aylo, sought a court order that would have muzzled ICIJ's reporting and forced it to reveal the source of confidential records.
 
-### 18. Hegseth’s Boat Strike Campaign Has Killed More Than 250 Civilians
+### 20. Hegseth’s Boat Strike Campaign Has Killed More Than 250 Civilians
 - key: `1d0d54fdb38d6a16`
 - source: The Intercept (investigative), beat Money & Power, published 2026-12-07T17:25:21Z
 - carried by: The Intercept
@@ -384,49 +406,27 @@ The hidden-sign floor (hard rule): a story must carry at least 2 points of real 
 - status: Unconfirmed until checked
 - text: “Everything about these attacks is criminal,” a defense official said. “And one day, Hegseth is going to be forced to answer for it.” The post Hegseth’s Boat Strike Campaign Has Killed More Than 250 Civilians appeared first on The Intercept .
 
-### 19. Pennsylvania Woman Pleads Guilty to Defrauding Minnesota Medicaid Housing Services Program
-- key: `dc5057ca14d27508`
-- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-07T12:00:00Z
-- carried by: U.S. Department of Justice
-- link: https://www.justice.gov/opa/pr/pennsylvania-woman-pleads-guilty-defrauding-minnesota-medicaid-housing-services-program
-- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
-- rule score: 8 (tier +3, controversy words +1, few outlets +2, fresh +1, photo +1)
-- hidden-sign floor: BELOW THE FLOOR, do not pick: only 1 hidden or controversial sign points, the floor is 2: routine news, not published
-- status: Unconfirmed until checked
-- text: A Pennsylvania woman pleaded guilty today to defrauding Minnesota’s Housing Stabilization Services (HSS) program out of more than $1.8 million by submitting fraudulent claims for services that were never provided. This case is part of the ongoing collaboration between the U.S. Attorney’s Office for the District of Minnesota and the Health Care Fraud Strike Force to combat prolific fraud on government programs in Minnesota.
-
-### 20. Fraud, Politics and the Vilification of Immigrants: What Really Happened in Ohio’s Medicaid System?
-- key: `7739216c6a06e599`
-- source: ProPublica (investigative), beat Money & Power, published 2026-12-07T11:00:00Z
-- carried by: ProPublica
-- link: https://www.propublica.org/article/medicaid-fraud-ohio-somali-home-healthcare
-- photo: https://www.propublica.org/wp-content/uploads/2026/12/ohio_fraud_SQUARE3_maxHeight_3000_maxWidth_3000.jpg?resize=1600,1600
-- rule score: 8 (tier +3, controversy words +1, few outlets +2, fresh +1, photo +1)
-- hidden-sign floor: BELOW THE FLOOR, do not pick: only 1 hidden or controversial sign points, the floor is 2: routine news, not published
-- status: Unconfirmed until checked
-- text: The post Fraud, Politics and the Vilification of Immigrants: What Really Happened in Ohio’s Medicaid System? appeared first on ProPublica .
-
-### 21. Colorado Man Convicted of Multiple Child Sexual Abuse Material Offenses, Including Production of SI-Generated Material
-- key: `f2d988a04e4a83ba`
-- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-07T12:00:00Z
-- carried by: U.S. Department of Justice
-- link: https://www.justice.gov/opa/pr/colorado-man-convicted-multiple-child-sexual-abuse-material-offenses-including-production-si
-- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
-- rule score: 8 (tier +3, controversy words +1, few outlets +2, fresh +1, photo +1)
-- hidden-sign floor: BELOW THE FLOOR, do not pick: only 1 hidden or controversial sign points, the floor is 2: routine news, not published
-- status: Unconfirmed until checked
-- text: Jon Carl Anderhub, 66, of Golden, Colorado, was convicted by a jury in the District of Colorado of two counts of receipt of child sexual abuse material (CSAM), one count of possession of CSAM, one count of access with intent to view CSAM, one count of production of obscene visual depictions of a minor engaging in sexually explicit conduct, and one count of possession of obscene visual depictions of a minor engaging in sexually explicit conduct.
-
-### 22. Apps for Detecting Hidden Cameras Generally Don't Work, EFF Report Finds
-- key: `9835599fd29963eb`
-- source: EFF (independent), beat Science & Tech, published 2026-12-07T20:00:33Z
-- carried by: EFF
-- link: https://www.eff.org/press/releases/apps-detecting-hidden-cameras-generally-dont-work-eff-report-finds
-- photo: https://www.eff.org/files/banner_library/hiddensurveillancecameras-appsearch.jpg
-- rule score: 7 (tier +2, few outlets +2, fresh +2, photo +1)
+### 21. Americans Don’t Think Sentient AI Should Have Rights, Increasingly Hate It
+- key: `a6709bf8be88bc2c`
+- source: 404 Media (investigative), beat Science & Tech, published 2026-12-08T13:31:38Z
+- carried by: 404 Media
+- link: https://www.404media.co/americans-dont-think-sentient-ai-should-have-rights-increasingly-hate-it/
+- photo: https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/photo-1750096319146-6310519b5af2.jpeg
+- rule score: 8 (tier +3, few outlets +2, fresh +2, photo +1)
 - hidden-sign floor: BELOW THE FLOOR, do not pick: only 0 hidden or controversial sign points, the floor is 2: routine news, not published
 - status: Unconfirmed until checked
-- text: Poor-performing Apps Could Lull Vulnerable People into False Sense of Security SAN FRANCISCO – The top 20 hidden camera detector apps on the market are highly unreliable, potentially creating a dangerous false sense of security for users, a new report by the Electronic Frontier Foundation (EFF) found. “We’re concerned about people experiencing intimate partner violence and other vulnerable individuals facing the threat of spycams in their homes using these apps in an attempt to detect hidden cameras,” EFF Director of Cybersecurity Eva Galperin said. “If the apps fail to detect a camera that is present, and the person assumes there isn’t one in their home, they could find themselves in an even worse situation because the app gives them a false sense of security.” EFF tested 10 Android and 10 IOS apps to determine whether camera detector apps actually work as advertised. EFF found that,...
+- text: The more people interact with AI, the more they dislike it and fear for the future.
+
+### 22. Two High Ranking Members of the United Cartels Charged with Drug Trafficking and Firearms Offenses as Part of Homeland Security Task Force Initiative
+- key: `94d9cf789964dbd7`
+- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-07T12:00:00Z
+- carried by: U.S. Department of Justice
+- link: https://www.justice.gov/opa/pr/two-high-ranking-members-united-cartels-charged-drug-trafficking-and-firearms-offenses-part
+- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
+- rule score: 8 (tier +3, controversy words +2, few outlets +2, photo +1)
+- hidden-sign floor: passes: 2 sign points, floor 2
+- status: Unconfirmed until checked
+- text: A federal grand jury in the District of Columbia returned a superseding indictment against Alfonso “Poncho” Fernandez Magallon and Alejandro “Aliquin” Valencia Ochoa, both of Los Reyes, Michoacán, Mexico, and high-ranking members of the United Cartels. Mexican authorities previously arrested Fernandez Magallon and he is currently in Mexican custody.
 
 ### 23. State Attorneys General Are Looking Into Apple Watch’s Always Listening AI Features
 - key: `4cff330368857899`
@@ -439,7 +439,18 @@ The hidden-sign floor (hard rule): a story must carry at least 2 points of real 
 - status: Unconfirmed until checked
 - text: The comments come after 404 Media tested the new Apple Watch features Live Rewind and Siri Recap, which can constantly listen to people around the wearer. In our tests, it captured conversations in a cafe without peoples’ consent.
 
-### 24. Elsevier journal previously targeted by paper mills has retracted 136 papers this year
+### 24. Pennsylvania Woman Pleads Guilty to Defrauding Minnesota Medicaid Housing Services Program
+- key: `dc5057ca14d27508`
+- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-07T12:00:00Z
+- carried by: U.S. Department of Justice
+- link: https://www.justice.gov/opa/pr/pennsylvania-woman-pleads-guilty-defrauding-minnesota-medicaid-housing-services-program
+- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
+- rule score: 7 (tier +3, controversy words +1, few outlets +2, photo +1)
+- hidden-sign floor: BELOW THE FLOOR, do not pick: only 1 hidden or controversial sign points, the floor is 2: routine news, not published
+- status: Unconfirmed until checked
+- text: A Pennsylvania woman pleaded guilty today to defrauding Minnesota’s Housing Stabilization Services (HSS) program out of more than $1.8 million by submitting fraudulent claims for services that were never provided. This case is part of the ongoing collaboration between the U.S. Attorney’s Office for the District of Minnesota and the Health Care Fraud Strike Force to combat prolific fraud on government programs in Minnesota.
+
+### 25. Elsevier journal previously targeted by paper mills has retracted 136 papers this year
 - key: `cc887d1a95274c38`
 - source: Retraction Watch (independent), beat Science & Tech, published 2026-12-07T14:38:24Z
 - carried by: Retraction Watch
@@ -450,18 +461,18 @@ The hidden-sign floor (hard rule): a story must carry at least 2 points of real 
 - status: Unconfirmed until checked
 - text: Biomedicine and Pharmacotherapy has retracted 136 papers this year — the result of a “comprehensive review” of the journal’s contents by the research integrity team at Elsevier, which publishes the journal. “The review identified concerns with image integrity, authorship changes and citations,” an Elsevier spokesperson said. Of the 136 retractions, 71 notices cited concerns involving … Continue reading Elsevier journal previously targeted by paper mills has retracted 136 papers this year
 
-### 25. Andreas Malm’s Deportation From France Is an All-Out Attack on the Left
-- key: `8692a5e6f2cd9da2`
-- source: The Intercept (investigative), beat Money & Power, published 2026-12-07T18:23:26Z
-- carried by: The Intercept
-- link: https://theintercept.com/2026/12/07/andreas-malm-arrest-deportation-france/
-- photo: https://theintercept.com/wp-content/uploads/2026/12/GettyImages-1422672943-e1796660310199.jpg?fit=2850%2C1425
-- rule score: 7 (tier +3, few outlets +2, fresh +1, photo +1)
-- hidden-sign floor: BELOW THE FLOOR, do not pick: only 0 hidden or controversial sign points, the floor is 2: routine news, not published
+### 26. Colorado Man Convicted of Multiple Child Sexual Abuse Material Offenses, Including Production of SI-Generated Material
+- key: `f2d988a04e4a83ba`
+- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-07T12:00:00Z
+- carried by: U.S. Department of Justice
+- link: https://www.justice.gov/opa/pr/colorado-man-convicted-multiple-child-sexual-abuse-material-offenses-including-production-si
+- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
+- rule score: 7 (tier +3, controversy words +1, few outlets +2, photo +1)
+- hidden-sign floor: BELOW THE FLOOR, do not pick: only 1 hidden or controversial sign points, the floor is 2: routine news, not published
 - status: Unconfirmed until checked
-- text: The “How to Blow Up a Pipeline” author’s expulsion for supporting Palestine shows the hollowness of Western powers’ posturing as beacons of freedom. The post Andreas Malm’s Deportation From France Is an All-Out Attack on the Left appeared first on The Intercept .
+- text: Jon Carl Anderhub, 66, of Golden, Colorado, was convicted by a jury in the District of Colorado of two counts of receipt of child sexual abuse material (CSAM), one count of possession of CSAM, one count of access with intent to view CSAM, one count of production of obscene visual depictions of a minor engaging in sexually explicit conduct, and one count of possession of obscene visual depictions of a minor engaging in sexually explicit conduct.
 
-### 26. We Tested 20 Apps That Claim to Find Hidden Cameras: They Were Confusing, Often Unreliable, and Sometimes Useless
+### 27. We Tested 20 Apps That Claim to Find Hidden Cameras: They Were Confusing, Often Unreliable, and Sometimes Useless
 - key: `09fd727ffca3bd1f`
 - source: EFF (independent), beat Science & Tech, published 2026-12-07T04:25:27Z
 - carried by: EFF
@@ -472,40 +483,7 @@ The hidden-sign floor (hard rule): a story must carry at least 2 points of real 
 - status: Unconfirmed until checked
 - text: While surveillance is widespread in public spaces , most people expect privacy in their own homes, or in places they stay temporarily. Yet people have reported finding hidden cameras in Airbnbs, disguised as or within smoke detectors , clocks , alarm clocks , cell phone chargers , and even light bulbs. People experiencing intimate partner violence face the threat of these devices being hidden in their homes, giving their abuser access to sensitive conversations, video of other people in the home, or other information they’d like to remain private. Cameras of all sizes are easy to buy and install. As cybersecurity educators, we are regularly contacted by people who are concerned about the potential of recording devices in their home. A seemingly obvious solution to this threat is to use an app to detect the hidden cameras, and we’ve been asked if we recommend the use of these tools. We...
 
-### 27. Why Trump’s “Board of Peace” Is Sending Moroccan Troops to Gaza
-- key: `d33efdd86fd5f8ac`
-- source: The Intercept (investigative), beat Money & Power, published 2026-12-07T11:07:00Z
-- carried by: The Intercept
-- link: https://theintercept.com/2026/12/07/trump-board-peace-gaza-israel-morocco/
-- photo: https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2307428068-e1796421211967.jpg?fit=3000%2C1500
-- rule score: 7 (tier +3, few outlets +2, fresh +1, photo +1)
-- hidden-sign floor: BELOW THE FLOOR, do not pick: only 0 hidden or controversial sign points, the floor is 2: routine news, not published
-- status: Unconfirmed until checked
-- text: The long U.S. push for Israeli dominance in the Middle East deepened ties with Morocco — so much that Moroccan soldiers are headed to Rafah. The post Why Trump’s “Board of Peace” Is Sending Moroccan Troops to Gaza appeared first on The Intercept .
-
-### 28. “We’ve Gone Backward”: How Pete Hegseth Is Unraveling Efforts to Prevent Military Sexual Assault
-- key: `ab9e435bf1c56af1`
-- source: ProPublica (investigative), beat Money & Power, published 2026-12-07T10:00:00Z
-- carried by: ProPublica
-- link: https://www.propublica.org/article/sexual-violence-military-reforms-pete-hegseth
-- photo: https://www.propublica.org/wp-content/uploads/2026/12/20261204-samilitary.jpg?resize=2000,1333
-- rule score: 7 (tier +3, few outlets +2, fresh +1, photo +1)
-- hidden-sign floor: BELOW THE FLOOR, do not pick: only 0 hidden or controversial sign points, the floor is 2: routine news, not published
-- status: Unconfirmed until checked
-- text: The post “We’ve Gone Backward”: How Pete Hegseth Is Unraveling Efforts to Prevent Military Sexual Assault appeared first on ProPublica .
-
-### 29. Help Us Report on Military Sexual Violence and the Challenges Women in Uniform Face Under Trump
-- key: `a162713174ba0f1e`
-- source: ProPublica (investigative), beat Money & Power, published 2026-12-07T09:55:00Z
-- carried by: ProPublica
-- link: https://www.propublica.org/getinvolved/sexual-violence-military-callout
-- photo: https://www.propublica.org/wp-content/uploads/2026/12/20261204-samilitary-callout02.jpg?resize=2000,1333
-- rule score: 7 (tier +3, few outlets +2, fresh +1, photo +1)
-- hidden-sign floor: BELOW THE FLOOR, do not pick: only 0 hidden or controversial sign points, the floor is 2: routine news, not published
-- status: Unconfirmed until checked
-- text: The post Help Us Report on Military Sexual Violence and the Challenges Women in Uniform Face Under Trump appeared first on ProPublica .
-
-### 30. SBB Research Group, LLC; Samuel B. Barnett; Matthew Lawrence Aven
+### 28. SBB Research Group, LLC; Samuel B. Barnett; Matthew Lawrence Aven
 - key: `4536f320f71cffce`
 - source: SEC litigation releases (primary), beat Courts & Filings, published 2026-12-07T19:25:14Z
 - carried by: SEC litigation releases
@@ -515,4 +493,26 @@ The hidden-sign floor (hard rule): a story must carry at least 2 points of real 
 - hidden-sign floor: BELOW THE FLOOR, do not pick: only 0 hidden or controversial sign points, the floor is 2: routine news, not published
 - status: Unconfirmed until checked
 - text: SBB Research Group, LLC; Samuel B. Barnett; Matthew Lawrence Aven
+
+### 29. Apps for Detecting Hidden Cameras Generally Don't Work, EFF Report Finds
+- key: `9835599fd29963eb`
+- source: EFF (independent), beat Science & Tech, published 2026-12-07T20:00:33Z
+- carried by: EFF
+- link: https://www.eff.org/press/releases/apps-detecting-hidden-cameras-generally-dont-work-eff-report-finds
+- photo: https://www.eff.org/files/banner_library/hiddensurveillancecameras-appsearch.jpg
+- rule score: 6 (tier +2, few outlets +2, fresh +1, photo +1)
+- hidden-sign floor: BELOW THE FLOOR, do not pick: only 0 hidden or controversial sign points, the floor is 2: routine news, not published
+- status: Unconfirmed until checked
+- text: Poor-performing Apps Could Lull Vulnerable People into False Sense of Security SAN FRANCISCO – The top 20 hidden camera detector apps on the market are highly unreliable, potentially creating a dangerous false sense of security for users, a new report by the Electronic Frontier Foundation (EFF) found. “We’re concerned about people experiencing intimate partner violence and other vulnerable individuals facing the threat of spycams in their homes using these apps in an attempt to detect hidden cameras,” EFF Director of Cybersecurity Eva Galperin said. “If the apps fail to detect a camera that is present, and the person assumes there isn’t one in their home, they could find themselves in an even worse situation because the app gives them a false sense of security.” EFF tested 10 Android and 10 IOS apps to determine whether camera detector apps actually work as advertised. EFF found that,...
+
+### 30. U.S. senators, rep ask Federal Trade Commission to investigate journal publishers
+- key: `93e03b5bfa193f5e`
+- source: Retraction Watch (independent), beat Science & Tech, published 2026-12-07T19:34:10Z
+- carried by: Retraction Watch
+- link: https://retractionwatch.com/2026/12/07/congress-grassley-fitzgerald-lee-ftc-doj-investigate-journal-publishers/
+- photo: https://retractionwatch.com/wp-content/uploads/2026/12/grassley-letter-dec-2026.png
+- rule score: 6 (tier +2, few outlets +2, fresh +1, photo +1)
+- hidden-sign floor: BELOW THE FLOOR, do not pick: only 0 hidden or controversial sign points, the floor is 2: routine news, not published
+- status: Unconfirmed until checked
+- text: Three Congressional leaders have asked the Federal Trade Commission and Department of Justice to investigate whether the commercial practices of academic publishers “undermine competition and the integrity of research.” In a Dec. 1 letter, Sen. Charles Grassley (R-Iowa), Rep. Scott Fitzgerald (R- Wisc.) and Sen. Mike Lee (R- Utah) questioned if publishers hold too much … Continue reading U.S. senators, rep ask Federal Trade Commission to investigate journal publishers
 

@@ -1,10 +1,113 @@
 {
-  "shortlist_id": "2026-12-08T07:35Z",
-  "made_at": "2026-12-08T07:35:10Z",
+  "shortlist_id": "2026-12-08T13:36Z",
+  "made_at": "2026-12-08T13:36:30Z",
   "pick_count": 12,
   "how_to_pick": "Read PICKS.md on the main branch. Pick up to pick_count stories, best first, write picks.json on the news-picks branch, add a line to PICKS-LOG.md there, push.",
-  "candidate_count": 236,
+  "candidate_count": 252,
   "candidates": [
+    {
+      "key": "890c8924e8e1edb0",
+      "title": "Pornhub Fought to Keep Its Records Secret. What Else Are Courts Hiding Under Seal?",
+      "text": "A judge ruled journalists could report on sealed court records. But the documents should never have been sealed in the first place. The post Pornhub Fought to Keep Its Records Secret. What Else Are Courts Hiding Under Seal? appeared first on The Intercept .",
+      "source": "The Intercept",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2026-12-08T11:10:00Z",
+      "url": "https://theintercept.com/2026/12/08/pornhub-sealed-court-records-lawsuit/",
+      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2258284364-e1796680440569.jpg?fit=5257%2C2628",
+      "carried_by": [
+        "The Intercept"
+      ],
+      "rule_score": 11,
+      "why_ranked": {
+        "tier": 3,
+        "hidden words": 1,
+        "controversy words": 2,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "floor": {
+        "passes": true,
+        "sign_points": 3,
+        "minimum": 2,
+        "reason": "3 sign points, floor 2"
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "b0756f47cd3b7c6e",
+      "title": "PAL faces P2-M fine over 6-hour delay in deplaning",
+      "text": "(1st UPDATE) Based on CAB's findings, plane passengers were confined for six hours and two minutes, more than the three-hour limit",
+      "source": "Rappler",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-08T09:29:26Z",
+      "url": "https://www.rappler.com/business/philippine-airlines-fine-deplane-delay/",
+      "image_url": "https://www.rappler.com/tachyon/2026/12/naia-philippine-airlines-plane-runway-closed-1.jpg",
+      "carried_by": [
+        "Rappler"
+      ],
+      "rule_score": 11,
+      "why_ranked": {
+        "tier": 4,
+        "controversy words": 2,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "floor": {
+        "passes": true,
+        "sign_points": 2,
+        "minimum": 2,
+        "reason": "2 sign points, floor 2"
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "5b6235de81695868",
+      "title": "Malacca’s appointed assemblyperson law on hold pending lawsuit",
+      "text": "No assemblyperson shall be appointed until the court case is resolved.",
+      "source": "Malaysiakini",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-08T07:33:21Z",
+      "url": "https://www.malaysiakini.com/news/890755-malaccas-appointed-assemblyperson-law-on-hold-pending-lawsuit",
+      "image_url": "https://i.malaysiakini.com/1334/1e3dec5f356d77c04ae97a59597ea2d1.jpeg",
+      "carried_by": [
+        "Malaysiakini"
+      ],
+      "rule_score": 11,
+      "why_ranked": {
+        "tier": 4,
+        "controversy words": 2,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "floor": {
+        "passes": true,
+        "sign_points": 2,
+        "minimum": 2,
+        "reason": "2 sign points, floor 2"
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
     {
       "key": "24fcd8f05035580d",
       "title": "ICC states adopt resolution to mitigate or delay US sanctions",
@@ -40,93 +143,24 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "382bacd2b3f57aa9",
-      "title": "ICIJ successfully defends source confidentiality in court battle over investigation into Pornhub",
-      "text": "Pornhub's parent company, Aylo, sought a court order that would have muzzled ICIJ's reporting and forced it to reveal the source of confidential records.",
-      "source": "ICIJ",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-08T00:03:29Z",
-      "url": "https://www.icij.org/news/2026/12/icij-successfully-defends-source-confidentiality-in-court-battle-over-investigation-into-pornhub/",
-      "image_url": "https://media.icij.org/uploads/2026/12/3840px-Hugo_L_Black_US_Courthouse_Birmingham_AL_Northeast_view_20160714_1-e1796687922950.jpg",
-      "carried_by": [
-        "ICIJ"
-      ],
-      "rule_score": 10,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 2,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "floor": {
-        "passes": true,
-        "sign_points": 2,
-        "minimum": 2,
-        "reason": "2 sign points, floor 2"
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "fce003522375d033",
-      "title": "‘War Thunder’ Forum, Famous for Leaking Government Secrets, Is Shutting Down",
-      "text": "The forum for the video game War Thunder is shutting down after more than a decade.",
-      "source": "404 Media",
-      "source_kind": "investigative",
-      "beat": "Science & Tech",
-      "published": "2026-12-07T20:52:13Z",
-      "url": "https://www.404media.co/war-thunder-shutting-down/",
-      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/WarThunder.jpg",
-      "carried_by": [
-        "404 Media"
-      ],
-      "rule_score": 10,
-      "why_ranked": {
-        "tier": 3,
-        "hidden words": 1,
-        "controversy words": 1,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "floor": {
-        "passes": true,
-        "sign_points": 2,
-        "minimum": 2,
-        "reason": "2 sign points, floor 2"
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "e0132a40cd9332f1",
-      "title": "Washington Return Preparer Indicted for Conspiracy and Preparing False Tax Returns",
-      "text": "An indictment was unsealed today in the District of Colorado charging a Washington tax preparer with conspiring to defraud the IRS and preparing false tax returns.",
-      "source": "U.S. Department of Justice",
+      "key": "b75bee7d6af1ec1f",
+      "title": "SEC Charges 26 Individuals and 8 Foreign and U.S.-based Entities in Ongoing Cross-Border Effort to Protect American Investors and Markets",
+      "text": "The Securities and Exchange Commission today announced charges against 26 individuals and 8 entities as part of a series of enforcement actions combatting cross-border fraud and other misconduct affecting U.S. investors and markets and leading to…",
+      "source": "SEC",
       "source_kind": "primary",
-      "beat": "Courts & Filings",
-      "published": "2026-12-07T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/washington-return-preparer-indicted-conspiracy-and-preparing-false-tax-returns",
-      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
+      "beat": "Money & Power",
+      "published": "2026-12-08T12:10:05Z",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-125-sec-charges-26-individuals-8-foreign-us-based-entities-ongoing-cross-border-effort-protect-american",
+      "image_url": "https://www.sec.gov/files/styles/open_graph/public/images/social-media-card-press-release.png?itok=1Ho6-daG",
       "carried_by": [
-        "U.S. Department of Justice"
+        "SEC"
       ],
-      "rule_score": 10,
+      "rule_score": 11,
       "why_ranked": {
         "tier": 3,
         "controversy words": 3,
         "few outlets": 2,
-        "fresh": 1,
+        "fresh": 2,
         "photo": 1
       },
       "floor": {
@@ -134,40 +168,6 @@
         "sign_points": 3,
         "minimum": 2,
         "reason": "3 sign points, floor 2"
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "804bd160ef80ac4c",
-      "title": "Poor contracts, weak oversight among five recurring govt failings – PAC",
-      "text": "Mas Ermieyati says issues will undermine fiscal stability and investor confidence.",
-      "source": "Malaysiakini",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-08T06:30:19Z",
-      "url": "https://www.malaysiakini.com/news/890747-poor-contracts-weak-oversight-among-five-recurring-govt-failings-pac",
-      "image_url": "https://s.malaysiakini.com/i/eWgHmQoYN5MApSpgQy7s7Bi8h2Q=/900x0/filters:strip_exif()/file/attachments/orphans/57567567567_683879.jpg",
-      "carried_by": [
-        "Malaysiakini"
-      ],
-      "rule_score": 10,
-      "why_ranked": {
-        "tier": 4,
-        "controversy words": 1,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "floor": {
-        "passes": false,
-        "sign_points": 1,
-        "minimum": 2,
-        "reason": "only 1 hidden or controversial sign points, the floor is 2: routine news, not published"
       },
       "found_by": "feed",
       "scout": null,
@@ -211,74 +211,6 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "ee05fefa1aa52aa4",
-      "title": "31 Foreign Nationals, Including Illegal Aliens, Indicted in $730M ACA Enrollment Fraud Scheme",
-      "text": "Thirty-one foreign nationals from South America were indicted in the Western District of Missouri for their role in a sprawling and complex conspiracy to defraud the federal government, health insurance companies, state insurance regulators, and an online testing company.",
-      "source": "U.S. Department of Justice",
-      "source_kind": "primary",
-      "beat": "Courts & Filings",
-      "published": "2026-12-07T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/31-foreign-nationals-including-illegal-aliens-indicted-730m-aca-enrollment-fraud-scheme",
-      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
-      "carried_by": [
-        "U.S. Department of Justice"
-      ],
-      "rule_score": 10,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 3,
-        "few outlets": 2,
-        "fresh": 1,
-        "photo": 1
-      },
-      "floor": {
-        "passes": true,
-        "sign_points": 3,
-        "minimum": 2,
-        "reason": "3 sign points, floor 2"
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "d2a14037a98e28ee",
-      "title": "Court bars permanent release of Shamsul's passport, but he can have it back for now",
-      "text": "PM's former aide applied to retrieve his passport for work trips abroad.",
-      "source": "Malaysiakini",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-08T05:51:02Z",
-      "url": "https://www.malaysiakini.com/news/890744-court-bars-permanent-release-of-shamsuls-passport-but-he-can-have-it-back-for-now",
-      "image_url": "https://s.malaysiakini.com/i/gV71Rfx2Vo2LWk-iVZ--ymxEiRc=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/1e5f84c3e474469ae988e0d1e70cc7fd.jpg",
-      "carried_by": [
-        "Malaysiakini"
-      ],
-      "rule_score": 10,
-      "why_ranked": {
-        "tier": 4,
-        "controversy words": 1,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "floor": {
-        "passes": false,
-        "sign_points": 1,
-        "minimum": 2,
-        "reason": "only 1 hidden or controversial sign points, the floor is 2: routine news, not published"
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
       "key": "0d9496c758b29f0e",
       "title": "SEC Charges Co-Founders, Former CFO, and Tennessee-Based Whiskey Company Uncle Nearest for Fraudulently Inflating Millions of Dollars of Revenue to Attract Private Investors",
       "text": "The Securities and Exchange Commission today charged co-founders Fawn and Keith Weaver, former CFO Michael Senzaki, and Shelbyville, Tennessee-based whiskey company Uncle Nearest for fraudulently raising more than $136 million from investors, many of…",
@@ -313,55 +245,55 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "427cb70b84ca6fee",
-      "title": "DFA goes on the defensive amid calls for Lazaro’s replacement",
-      "text": "Malacañang defends the foreign secretary from calls for her replacement. But confusion over seeming misalignment in the Philippines' approach and rhetoric toward China persist.",
+      "key": "085c58232d277fc7",
+      "title": "KL church removes Virgin Mary statue after glass enclosure damaged",
+      "text": "The Church of Our Lady of Fatima in Brickfields lodges a police report to facilitate investigations.",
+      "source": "Malaysiakini",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-08T12:36:20Z",
+      "url": "https://www.malaysiakini.com/news/890788-kl-church-removes-virgin-mary-statue-after-glass-enclosure-damaged",
+      "image_url": "https://s.malaysiakini.com/i/ueF_pdNfD7Ea4wGw8OrWncZaPNU=/900x0/filters:strip_exif()/file/attachments/orphans/6734534534_311768.jpg",
+      "carried_by": [
+        "Malaysiakini"
+      ],
+      "rule_score": 10,
+      "why_ranked": {
+        "tier": 4,
+        "controversy words": 1,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "floor": {
+        "passes": false,
+        "sign_points": 1,
+        "minimum": 2,
+        "reason": "only 1 hidden or controversial sign points, the floor is 2: routine news, not published"
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "0ce1f979176dea3c",
+      "title": "FACT CHECK: ICC judge clip linking Ressa to Bonoan, Espinosa killing is AI-generated",
+      "text": "The ICC Public Information clarified that the viral online video is a deepfake and does not depict an actual exchange in Duterte’s trial",
       "source": "Rappler",
       "source_kind": "ground",
       "beat": "World & Underreported",
-      "published": "2026-12-08T05:26:38Z",
-      "url": "https://www.rappler.com/newsbreak/inside-track/department-foreign-affairs-defensive/",
-      "image_url": "https://www.rappler.com/tachyon/2025/05/newsbreak-inside-track.jpeg",
+      "published": "2026-12-08T11:31:00Z",
+      "url": "https://www.rappler.com/newsbreak/fact-check/icc-judge-ai-generated-clip-maria-ressa-manuel-bonoan-kerwin-espinosa-killing/",
+      "image_url": "https://www.rappler.com/tachyon/2026/12/icc-false-quote.jpg",
       "carried_by": [
         "Rappler"
       ],
       "rule_score": 10,
       "why_ranked": {
         "tier": 4,
-        "hidden words": 1,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "floor": {
-        "passes": false,
-        "sign_points": 1,
-        "minimum": 2,
-        "reason": "only 1 hidden or controversial sign points, the floor is 2: routine news, not published"
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "1604a4c8ca085c4e",
-      "title": "Life cut short: 13-year-old among suspects charged with murder over NY subway beating of Chinese immigrant",
-      "text": "The victim died from his wounds 9 days after the brutal crime.",
-      "source": "Malaysiakini",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-08T04:42:16Z",
-      "url": "https://www.malaysiakini.com/news/890732-life-cut-short-13-year-old-among-suspects-charged-with-murder-over-ny-subway-beating-of-chinese-immigrant",
-      "image_url": "https://s.malaysiakini.com/i/SfyFz2-O5AoxO9N9P_Rc6DPk4hM=/900x0/filters:strip_exif()/file/attachments/orphans/LiangJieCai1_587630.jpg",
-      "carried_by": [
-        "Malaysiakini"
-      ],
-      "rule_score": 10,
-      "why_ranked": {
-        "tier": 4,
         "controversy words": 1,
         "few outlets": 2,
         "fresh": 2,
@@ -381,126 +313,24 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "fdba4573a7a1df4c",
-      "title": "Betrayal of national trust: Academic draws parallel between SPM leak and 1MDB",
-      "text": "Tajuddin opines both episodes point to a common malaise.",
-      "source": "Malaysiakini",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-07T23:00:00Z",
-      "url": "https://www.malaysiakini.com/news/890712-academic-draws-1mdb-parallel-asks-if-spm-leak-culprits-will-get-fundraiser-or-house-arrest",
-      "image_url": "https://s.malaysiakini.com/i/RoKQMaCRokkWEEObBzT8B9dY__E=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/04/6dccec7af884c921bf3f18910c7d1a81.jpg",
-      "carried_by": [
-        "Malaysiakini"
-      ],
-      "rule_score": 10,
-      "why_ranked": {
-        "tier": 4,
-        "controversy words": 1,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "floor": {
-        "passes": false,
-        "sign_points": 1,
-        "minimum": 2,
-        "reason": "only 1 hidden or controversial sign points, the floor is 2: routine news, not published"
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "2c22e641a1be20b5",
-      "title": "2027: Court nullifies NDC governorship candidate’s ticket",
-      "text": "The court declared that another aspirant, not the one published by INEC, won the party governorship primary in Abia State. The post 2027: Court nullifies NDC governorship candidate’s ticket appeared first on Premium Times Nigeria .",
+      "key": "b19455b6aa79a02f",
+      "title": "2027 Politics Watch: Look-alike result sheets, a bus for zero opposition votes, a ticket reversed",
+      "text": "INEC has requested documents over suspicious similarities between two mock election result sheets in Imo. In Edo, Governor Monday Okpebholo has offered a community a bus conditional on election results, while separate court judgements affect NDC nominations in Abia and Anambra. The post 2027 Politics Watch: Look-alike result sheets, a bus for zero opposition votes, a ticket reversed appeared first on Premium Times Nigeria .",
       "source": "Premium Times",
       "source_kind": "ground",
       "beat": "World & Underreported",
-      "published": "2026-12-07T20:54:53Z",
-      "url": "https://www.premiumtimesng.com/news/top-news/930864-2027-court-nullifies-ndc-governorship-candidates-ticket.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/05/ndc-logo2.jpeg",
+      "published": "2026-12-08T09:44:58Z",
+      "url": "https://www.premiumtimesng.com/news/top-news/930923-2027-politics-watch-look-alike-result-sheets-a-bus-for-zero-opposition-votes-a-ticket-reversed.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/10/HFkioHkXIAAYLhT.jpg",
       "carried_by": [
         "Premium Times"
       ],
-      "rule_score": 10,
-      "why_ranked": {
-        "tier": 4,
-        "controversy words": 1,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "floor": {
-        "passes": false,
-        "sign_points": 1,
-        "minimum": 2,
-        "reason": "only 1 hidden or controversial sign points, the floor is 2: routine news, not published"
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "580fea297cf3b454",
-      "title": "Police train officers on election security management",
-      "text": "“Officers were charged to reject inducements, resist political pressure and enforce the law impartially, irrespective of the status or political affiliation of those involved.” The post Police train officers on election security management appeared first on Premium Times Nigeria .",
-      "source": "Premium Times",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-07T20:17:06Z",
-      "url": "https://www.premiumtimesng.com/news/more-news/930861-police-train-officers-on-election-security-management.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/12/A-cross-section-of-participants-of-the-training-on-Election-Security-Management-in-Asaba-on-Monday-e1796674505646.jpg",
-      "carried_by": [
-        "Premium Times"
-      ],
-      "rule_score": 10,
-      "why_ranked": {
-        "tier": 4,
-        "controversy words": 1,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "floor": {
-        "passes": false,
-        "sign_points": 1,
-        "minimum": 2,
-        "reason": "only 1 hidden or controversial sign points, the floor is 2: routine news, not published"
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "e1b5f850d98df765",
-      "title": "2027 Politics Watch: From over 60 pending court cases to 2,363 voter cards found in Lagos",
-      "text": "INEC says it has received full election funding and completed nine of its 14 timetable milestones, as opposition parties seek visa restrictions over alleged judicial misconduct and presidential candidates outline competing economic policies. The post 2027 Politics Watch: From over 60 pending court cases to 2,363 voter cards found in Lagos appeared first on Premium Times Nigeria .",
-      "source": "Premium Times",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-07T09:31:58Z",
-      "url": "https://www.premiumtimesng.com/news/top-news/930670-2027-politics-watch-from-over-60-pending-court-cases-to-2363-voter-cards-found-in-lagos.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/12/936665088_2003913690582819_7925143070929448710_n-1-e1796635777258.jpg",
-      "carried_by": [
-        "Premium Times"
-      ],
-      "rule_score": 10,
+      "rule_score": 11,
       "why_ranked": {
         "tier": 4,
         "controversy words": 2,
         "few outlets": 2,
-        "fresh": 1,
+        "fresh": 2,
         "photo": 1
       },
       "floor": {
@@ -508,6 +338,74 @@
         "sign_points": 2,
         "minimum": 2,
         "reason": "2 sign points, floor 2"
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "d22eb0aa0d2cff5f",
+      "title": "Federal Court postpones hearing on Na’imah’s MACC Act challenge",
+      "text": "Lead lawyer falls ill, delaying proceedings over provisions she says infringe protections against self-incrimination and right to a fair trial.",
+      "source": "Malaysiakini",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-08T08:35:01Z",
+      "url": "https://www.malaysiakini.com/news/890761-federal-court-postpones-hearing-on-naimahs-macc-act-challenge",
+      "image_url": "https://s.malaysiakini.com/i/k8tv74OMsshXXlGfJyRas4274Uo=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2024/09/17758cd2ef04da59603cf70dcca59ea3.jpg",
+      "carried_by": [
+        "Malaysiakini"
+      ],
+      "rule_score": 10,
+      "why_ranked": {
+        "tier": 4,
+        "controversy words": 1,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "floor": {
+        "passes": false,
+        "sign_points": 1,
+        "minimum": 2,
+        "reason": "only 1 hidden or controversial sign points, the floor is 2: routine news, not published"
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "804bd160ef80ac4c",
+      "title": "Poor contracts, weak oversight among five recurring govt failings – PAC",
+      "text": "Mas Ermieyati says issues will undermine fiscal stability and investor confidence.",
+      "source": "Malaysiakini",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-08T06:30:19Z",
+      "url": "https://www.malaysiakini.com/news/890747-poor-contracts-weak-oversight-among-five-recurring-govt-failings-pac",
+      "image_url": "https://s.malaysiakini.com/i/eWgHmQoYN5MApSpgQy7s7Bi8h2Q=/900x0/filters:strip_exif()/file/attachments/orphans/57567567567_683879.jpg",
+      "carried_by": [
+        "Malaysiakini"
+      ],
+      "rule_score": 10,
+      "why_ranked": {
+        "tier": 4,
+        "controversy words": 1,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "floor": {
+        "passes": false,
+        "sign_points": 1,
+        "minimum": 2,
+        "reason": "only 1 hidden or controversial sign points, the floor is 2: routine news, not published"
       },
       "found_by": "feed",
       "scout": null,
@@ -551,17 +449,186 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "94d9cf789964dbd7",
-      "title": "Two High Ranking Members of the United Cartels Charged with Drug Trafficking and Firearms Offenses as Part of Homeland Security Task Force Initiative",
-      "text": "A federal grand jury in the District of Columbia returned a superseding indictment against Alfonso “Poncho” Fernandez Magallon and Alejandro “Aliquin” Valencia Ochoa, both of Los Reyes, Michoacán, Mexico, and high-ranking members of the United Cartels. Mexican authorities previously arrested Fernandez Magallon and he is currently in Mexican custody.",
+      "key": "e0132a40cd9332f1",
+      "title": "Washington Return Preparer Indicted for Conspiracy and Preparing False Tax Returns",
+      "text": "An indictment was unsealed today in the District of Colorado charging a Washington tax preparer with conspiring to defraud the IRS and preparing false tax returns.",
       "source": "U.S. Department of Justice",
       "source_kind": "primary",
       "beat": "Courts & Filings",
       "published": "2026-12-07T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/two-high-ranking-members-united-cartels-charged-drug-trafficking-and-firearms-offenses-part",
+      "url": "https://www.justice.gov/opa/pr/washington-return-preparer-indicted-conspiracy-and-preparing-false-tax-returns",
       "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
       "carried_by": [
         "U.S. Department of Justice"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 3,
+        "few outlets": 2,
+        "photo": 1
+      },
+      "floor": {
+        "passes": true,
+        "sign_points": 3,
+        "minimum": 2,
+        "reason": "3 sign points, floor 2"
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "fce003522375d033",
+      "title": "‘War Thunder’ Forum, Famous for Leaking Government Secrets, Is Shutting Down",
+      "text": "The forum for the video game War Thunder is shutting down after more than a decade.",
+      "source": "404 Media",
+      "source_kind": "investigative",
+      "beat": "Science & Tech",
+      "published": "2026-12-07T20:52:13Z",
+      "url": "https://www.404media.co/war-thunder-shutting-down/",
+      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/WarThunder.jpg",
+      "carried_by": [
+        "404 Media"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 3,
+        "hidden words": 1,
+        "controversy words": 1,
+        "few outlets": 2,
+        "fresh": 1,
+        "photo": 1
+      },
+      "floor": {
+        "passes": true,
+        "sign_points": 2,
+        "minimum": 2,
+        "reason": "2 sign points, floor 2"
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "ee05fefa1aa52aa4",
+      "title": "31 Foreign Nationals, Including Illegal Aliens, Indicted in $730M ACA Enrollment Fraud Scheme",
+      "text": "Thirty-one foreign nationals from South America were indicted in the Western District of Missouri for their role in a sprawling and complex conspiracy to defraud the federal government, health insurance companies, state insurance regulators, and an online testing company.",
+      "source": "U.S. Department of Justice",
+      "source_kind": "primary",
+      "beat": "Courts & Filings",
+      "published": "2026-12-07T12:00:00Z",
+      "url": "https://www.justice.gov/opa/pr/31-foreign-nationals-including-illegal-aliens-indicted-730m-aca-enrollment-fraud-scheme",
+      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
+      "carried_by": [
+        "U.S. Department of Justice"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 3,
+        "few outlets": 2,
+        "photo": 1
+      },
+      "floor": {
+        "passes": true,
+        "sign_points": 3,
+        "minimum": 2,
+        "reason": "3 sign points, floor 2"
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "4630608ad5def9e4",
+      "title": "Spanish Jury Finds Man Guilty of Killing Police Informant",
+      "text": "A German national of Turkish origin faces a possible life sentence for the murder of a Serbian man who worked as a German police informant. His lawyer says the jury failed to establish whether his client was present when the victim was killed.",
+      "source": "OCCRP",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2026-12-08T12:00:00Z",
+      "url": "https://www.occrp.org/en/news/spanish-jury-finds-man-guilty-of-killing-police-informant",
+      "image_url": "https://www.occrp.org/processed/containers/assets/news/malaga-court.jpg/58550fef6d8298dfd1ba56848d1cc281/malaga-court.jpg",
+      "carried_by": [
+        "OCCRP"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 1,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "floor": {
+        "passes": false,
+        "sign_points": 1,
+        "minimum": 2,
+        "reason": "only 1 hidden or controversial sign points, the floor is 2: routine news, not published"
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "783d972cf937bad1",
+      "title": "Sanctioned Zimbabwean Tycoon’s Wife Bought 22 Dubai Apartments Months Before the US Sanctioned Her Too",
+      "text": "Sandra Mpunga bought 22 Dubai rental apartments months before being sanctioned in 2022 by the U.S. due to her marriage to Kudakwashe Tagwirei, a well-connected Zimbabwean businessman. Tagwirei, who is also sanctioned, was recently appointed Zimbabwe’s investment minister.",
+      "source": "OCCRP",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2026-12-08T09:24:00Z",
+      "url": "https://www.occrp.org/en/news/sanctioned-zimbabwean-tycoons-wife-bought-22-dubai-apartments-months-before-the-us-sanctioned-her-too",
+      "image_url": "https://www.occrp.org/processed/containers/assets/images/stories/CCWatch/daily/dubai-view.jpg/00721c2dce5063647fb1c7ee26791cc9/dubai-view.jpg",
+      "carried_by": [
+        "OCCRP"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 1,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "floor": {
+        "passes": false,
+        "sign_points": 1,
+        "minimum": 2,
+        "reason": "only 1 hidden or controversial sign points, the floor is 2: routine news, not published"
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "382bacd2b3f57aa9",
+      "title": "ICIJ successfully defends source confidentiality in court battle over investigation into Pornhub",
+      "text": "Pornhub's parent company, Aylo, sought a court order that would have muzzled ICIJ's reporting and forced it to reveal the source of confidential records.",
+      "source": "ICIJ",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2026-12-08T00:03:29Z",
+      "url": "https://www.icij.org/news/2026/12/icij-successfully-defends-source-confidentiality-in-court-battle-over-investigation-into-pornhub/",
+      "image_url": "https://media.icij.org/uploads/2026/12/3840px-Hugo_L_Black_US_Courthouse_Birmingham_AL_Northeast_view_20160714_1-e1796687922950.jpg",
+      "carried_by": [
+        "ICIJ"
       ],
       "rule_score": 9,
       "why_ranked": {
@@ -619,123 +686,21 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "dc5057ca14d27508",
-      "title": "Pennsylvania Woman Pleads Guilty to Defrauding Minnesota Medicaid Housing Services Program",
-      "text": "A Pennsylvania woman pleaded guilty today to defrauding Minnesota’s Housing Stabilization Services (HSS) program out of more than $1.8 million by submitting fraudulent claims for services that were never provided. This case is part of the ongoing collaboration between the U.S. Attorney’s Office for the District of Minnesota and the Health Care Fraud Strike Force to combat prolific fraud on government programs in Minnesota.",
-      "source": "U.S. Department of Justice",
-      "source_kind": "primary",
-      "beat": "Courts & Filings",
-      "published": "2026-12-07T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/pennsylvania-woman-pleads-guilty-defrauding-minnesota-medicaid-housing-services-program",
-      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
-      "carried_by": [
-        "U.S. Department of Justice"
-      ],
-      "rule_score": 8,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 1,
-        "few outlets": 2,
-        "fresh": 1,
-        "photo": 1
-      },
-      "floor": {
-        "passes": false,
-        "sign_points": 1,
-        "minimum": 2,
-        "reason": "only 1 hidden or controversial sign points, the floor is 2: routine news, not published"
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "7739216c6a06e599",
-      "title": "Fraud, Politics and the Vilification of Immigrants: What Really Happened in Ohio’s Medicaid System?",
-      "text": "The post Fraud, Politics and the Vilification of Immigrants: What Really Happened in Ohio’s Medicaid System? appeared first on ProPublica .",
-      "source": "ProPublica",
+      "key": "a6709bf8be88bc2c",
+      "title": "Americans Don’t Think Sentient AI Should Have Rights, Increasingly Hate It",
+      "text": "The more people interact with AI, the more they dislike it and fear for the future.",
+      "source": "404 Media",
       "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-07T11:00:00Z",
-      "url": "https://www.propublica.org/article/medicaid-fraud-ohio-somali-home-healthcare",
-      "image_url": "https://www.propublica.org/wp-content/uploads/2026/12/ohio_fraud_SQUARE3_maxHeight_3000_maxWidth_3000.jpg?resize=1600,1600",
-      "carried_by": [
-        "ProPublica"
-      ],
-      "rule_score": 8,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 1,
-        "few outlets": 2,
-        "fresh": 1,
-        "photo": 1
-      },
-      "floor": {
-        "passes": false,
-        "sign_points": 1,
-        "minimum": 2,
-        "reason": "only 1 hidden or controversial sign points, the floor is 2: routine news, not published"
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "f2d988a04e4a83ba",
-      "title": "Colorado Man Convicted of Multiple Child Sexual Abuse Material Offenses, Including Production of SI-Generated Material",
-      "text": "Jon Carl Anderhub, 66, of Golden, Colorado, was convicted by a jury in the District of Colorado of two counts of receipt of child sexual abuse material (CSAM), one count of possession of CSAM, one count of access with intent to view CSAM, one count of production of obscene visual depictions of a minor engaging in sexually explicit conduct, and one count of possession of obscene visual depictions of a minor engaging in sexually explicit conduct.",
-      "source": "U.S. Department of Justice",
-      "source_kind": "primary",
-      "beat": "Courts & Filings",
-      "published": "2026-12-07T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/colorado-man-convicted-multiple-child-sexual-abuse-material-offenses-including-production-si",
-      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
-      "carried_by": [
-        "U.S. Department of Justice"
-      ],
-      "rule_score": 8,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 1,
-        "few outlets": 2,
-        "fresh": 1,
-        "photo": 1
-      },
-      "floor": {
-        "passes": false,
-        "sign_points": 1,
-        "minimum": 2,
-        "reason": "only 1 hidden or controversial sign points, the floor is 2: routine news, not published"
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "9835599fd29963eb",
-      "title": "Apps for Detecting Hidden Cameras Generally Don't Work, EFF Report Finds",
-      "text": "Poor-performing Apps Could Lull Vulnerable People into False Sense of Security SAN FRANCISCO – The top 20 hidden camera detector apps on the market are highly unreliable, potentially creating a dangerous false sense of security for users, a new report by the Electronic Frontier Foundation (EFF) found. “We’re concerned about people experiencing intimate partner violence and other vulnerable individuals facing the threat of spycams in their homes using these apps in an attempt to detect hidden cameras,” EFF Director of Cybersecurity Eva Galperin said. “If the apps fail to detect a camera that is present, and the person assumes there isn’t one in their home, they could find themselves in an even worse situation because the app gives them a false sense of security.” EFF tested 10 Android and 10 IOS apps to determine whether camera detector apps actually work as advertised. EFF found that,...",
-      "source": "EFF",
-      "source_kind": "independent",
       "beat": "Science & Tech",
-      "published": "2026-12-07T20:00:33Z",
-      "url": "https://www.eff.org/press/releases/apps-detecting-hidden-cameras-generally-dont-work-eff-report-finds",
-      "image_url": "https://www.eff.org/files/banner_library/hiddensurveillancecameras-appsearch.jpg",
+      "published": "2026-12-08T13:31:38Z",
+      "url": "https://www.404media.co/americans-dont-think-sentient-ai-should-have-rights-increasingly-hate-it/",
+      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/photo-1750096319146-6310519b5af2.jpeg",
       "carried_by": [
-        "EFF"
+        "404 Media"
       ],
-      "rule_score": 7,
+      "rule_score": 8,
       "why_ranked": {
-        "tier": 2,
+        "tier": 3,
         "few outlets": 2,
         "fresh": 2,
         "photo": 1
@@ -745,6 +710,39 @@
         "sign_points": 0,
         "minimum": 2,
         "reason": "only 0 hidden or controversial sign points, the floor is 2: routine news, not published"
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "94d9cf789964dbd7",
+      "title": "Two High Ranking Members of the United Cartels Charged with Drug Trafficking and Firearms Offenses as Part of Homeland Security Task Force Initiative",
+      "text": "A federal grand jury in the District of Columbia returned a superseding indictment against Alfonso “Poncho” Fernandez Magallon and Alejandro “Aliquin” Valencia Ochoa, both of Los Reyes, Michoacán, Mexico, and high-ranking members of the United Cartels. Mexican authorities previously arrested Fernandez Magallon and he is currently in Mexican custody.",
+      "source": "U.S. Department of Justice",
+      "source_kind": "primary",
+      "beat": "Courts & Filings",
+      "published": "2026-12-07T12:00:00Z",
+      "url": "https://www.justice.gov/opa/pr/two-high-ranking-members-united-cartels-charged-drug-trafficking-and-firearms-offenses-part",
+      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
+      "carried_by": [
+        "U.S. Department of Justice"
+      ],
+      "rule_score": 8,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 2,
+        "few outlets": 2,
+        "photo": 1
+      },
+      "floor": {
+        "passes": true,
+        "sign_points": 2,
+        "minimum": 2,
+        "reason": "2 sign points, floor 2"
       },
       "found_by": "feed",
       "scout": null,
@@ -778,6 +776,39 @@
         "sign_points": 0,
         "minimum": 2,
         "reason": "only 0 hidden or controversial sign points, the floor is 2: routine news, not published"
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "dc5057ca14d27508",
+      "title": "Pennsylvania Woman Pleads Guilty to Defrauding Minnesota Medicaid Housing Services Program",
+      "text": "A Pennsylvania woman pleaded guilty today to defrauding Minnesota’s Housing Stabilization Services (HSS) program out of more than $1.8 million by submitting fraudulent claims for services that were never provided. This case is part of the ongoing collaboration between the U.S. Attorney’s Office for the District of Minnesota and the Health Care Fraud Strike Force to combat prolific fraud on government programs in Minnesota.",
+      "source": "U.S. Department of Justice",
+      "source_kind": "primary",
+      "beat": "Courts & Filings",
+      "published": "2026-12-07T12:00:00Z",
+      "url": "https://www.justice.gov/opa/pr/pennsylvania-woman-pleads-guilty-defrauding-minnesota-medicaid-housing-services-program",
+      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
+      "carried_by": [
+        "U.S. Department of Justice"
+      ],
+      "rule_score": 7,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 1,
+        "few outlets": 2,
+        "photo": 1
+      },
+      "floor": {
+        "passes": false,
+        "sign_points": 1,
+        "minimum": 2,
+        "reason": "only 1 hidden or controversial sign points, the floor is 2: routine news, not published"
       },
       "found_by": "feed",
       "scout": null,
@@ -821,30 +852,30 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "8692a5e6f2cd9da2",
-      "title": "Andreas Malm’s Deportation From France Is an All-Out Attack on the Left",
-      "text": "The “How to Blow Up a Pipeline” author’s expulsion for supporting Palestine shows the hollowness of Western powers’ posturing as beacons of freedom. The post Andreas Malm’s Deportation From France Is an All-Out Attack on the Left appeared first on The Intercept .",
-      "source": "The Intercept",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-07T18:23:26Z",
-      "url": "https://theintercept.com/2026/12/07/andreas-malm-arrest-deportation-france/",
-      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/GettyImages-1422672943-e1796660310199.jpg?fit=2850%2C1425",
+      "key": "f2d988a04e4a83ba",
+      "title": "Colorado Man Convicted of Multiple Child Sexual Abuse Material Offenses, Including Production of SI-Generated Material",
+      "text": "Jon Carl Anderhub, 66, of Golden, Colorado, was convicted by a jury in the District of Colorado of two counts of receipt of child sexual abuse material (CSAM), one count of possession of CSAM, one count of access with intent to view CSAM, one count of production of obscene visual depictions of a minor engaging in sexually explicit conduct, and one count of possession of obscene visual depictions of a minor engaging in sexually explicit conduct.",
+      "source": "U.S. Department of Justice",
+      "source_kind": "primary",
+      "beat": "Courts & Filings",
+      "published": "2026-12-07T12:00:00Z",
+      "url": "https://www.justice.gov/opa/pr/colorado-man-convicted-multiple-child-sexual-abuse-material-offenses-including-production-si",
+      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
       "carried_by": [
-        "The Intercept"
+        "U.S. Department of Justice"
       ],
       "rule_score": 7,
       "why_ranked": {
         "tier": 3,
+        "controversy words": 1,
         "few outlets": 2,
-        "fresh": 1,
         "photo": 1
       },
       "floor": {
         "passes": false,
-        "sign_points": 0,
+        "sign_points": 1,
         "minimum": 2,
-        "reason": "only 0 hidden or controversial sign points, the floor is 2: routine news, not published"
+        "reason": "only 1 hidden or controversial sign points, the floor is 2: routine news, not published"
       },
       "found_by": "feed",
       "scout": null,
@@ -887,105 +918,6 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "d33efdd86fd5f8ac",
-      "title": "Why Trump’s “Board of Peace” Is Sending Moroccan Troops to Gaza",
-      "text": "The long U.S. push for Israeli dominance in the Middle East deepened ties with Morocco — so much that Moroccan soldiers are headed to Rafah. The post Why Trump’s “Board of Peace” Is Sending Moroccan Troops to Gaza appeared first on The Intercept .",
-      "source": "The Intercept",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-07T11:07:00Z",
-      "url": "https://theintercept.com/2026/12/07/trump-board-peace-gaza-israel-morocco/",
-      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2307428068-e1796421211967.jpg?fit=3000%2C1500",
-      "carried_by": [
-        "The Intercept"
-      ],
-      "rule_score": 7,
-      "why_ranked": {
-        "tier": 3,
-        "few outlets": 2,
-        "fresh": 1,
-        "photo": 1
-      },
-      "floor": {
-        "passes": false,
-        "sign_points": 0,
-        "minimum": 2,
-        "reason": "only 0 hidden or controversial sign points, the floor is 2: routine news, not published"
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "ab9e435bf1c56af1",
-      "title": "“We’ve Gone Backward”: How Pete Hegseth Is Unraveling Efforts to Prevent Military Sexual Assault",
-      "text": "The post “We’ve Gone Backward”: How Pete Hegseth Is Unraveling Efforts to Prevent Military Sexual Assault appeared first on ProPublica .",
-      "source": "ProPublica",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-07T10:00:00Z",
-      "url": "https://www.propublica.org/article/sexual-violence-military-reforms-pete-hegseth",
-      "image_url": "https://www.propublica.org/wp-content/uploads/2026/12/20261204-samilitary.jpg?resize=2000,1333",
-      "carried_by": [
-        "ProPublica"
-      ],
-      "rule_score": 7,
-      "why_ranked": {
-        "tier": 3,
-        "few outlets": 2,
-        "fresh": 1,
-        "photo": 1
-      },
-      "floor": {
-        "passes": false,
-        "sign_points": 0,
-        "minimum": 2,
-        "reason": "only 0 hidden or controversial sign points, the floor is 2: routine news, not published"
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "a162713174ba0f1e",
-      "title": "Help Us Report on Military Sexual Violence and the Challenges Women in Uniform Face Under Trump",
-      "text": "The post Help Us Report on Military Sexual Violence and the Challenges Women in Uniform Face Under Trump appeared first on ProPublica .",
-      "source": "ProPublica",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-07T09:55:00Z",
-      "url": "https://www.propublica.org/getinvolved/sexual-violence-military-callout",
-      "image_url": "https://www.propublica.org/wp-content/uploads/2026/12/20261204-samilitary-callout02.jpg?resize=2000,1333",
-      "carried_by": [
-        "ProPublica"
-      ],
-      "rule_score": 7,
-      "why_ranked": {
-        "tier": 3,
-        "few outlets": 2,
-        "fresh": 1,
-        "photo": 1
-      },
-      "floor": {
-        "passes": false,
-        "sign_points": 0,
-        "minimum": 2,
-        "reason": "only 0 hidden or controversial sign points, the floor is 2: routine news, not published"
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
       "key": "4536f320f71cffce",
       "title": "SBB Research Group, LLC; Samuel B. Barnett; Matthew Lawrence Aven",
       "text": "SBB Research Group, LLC; Samuel B. Barnett; Matthew Lawrence Aven",
@@ -1003,6 +935,72 @@
         "tier": 3,
         "few outlets": 2,
         "fresh": 1
+      },
+      "floor": {
+        "passes": false,
+        "sign_points": 0,
+        "minimum": 2,
+        "reason": "only 0 hidden or controversial sign points, the floor is 2: routine news, not published"
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "9835599fd29963eb",
+      "title": "Apps for Detecting Hidden Cameras Generally Don't Work, EFF Report Finds",
+      "text": "Poor-performing Apps Could Lull Vulnerable People into False Sense of Security SAN FRANCISCO – The top 20 hidden camera detector apps on the market are highly unreliable, potentially creating a dangerous false sense of security for users, a new report by the Electronic Frontier Foundation (EFF) found. “We’re concerned about people experiencing intimate partner violence and other vulnerable individuals facing the threat of spycams in their homes using these apps in an attempt to detect hidden cameras,” EFF Director of Cybersecurity Eva Galperin said. “If the apps fail to detect a camera that is present, and the person assumes there isn’t one in their home, they could find themselves in an even worse situation because the app gives them a false sense of security.” EFF tested 10 Android and 10 IOS apps to determine whether camera detector apps actually work as advertised. EFF found that,...",
+      "source": "EFF",
+      "source_kind": "independent",
+      "beat": "Science & Tech",
+      "published": "2026-12-07T20:00:33Z",
+      "url": "https://www.eff.org/press/releases/apps-detecting-hidden-cameras-generally-dont-work-eff-report-finds",
+      "image_url": "https://www.eff.org/files/banner_library/hiddensurveillancecameras-appsearch.jpg",
+      "carried_by": [
+        "EFF"
+      ],
+      "rule_score": 6,
+      "why_ranked": {
+        "tier": 2,
+        "few outlets": 2,
+        "fresh": 1,
+        "photo": 1
+      },
+      "floor": {
+        "passes": false,
+        "sign_points": 0,
+        "minimum": 2,
+        "reason": "only 0 hidden or controversial sign points, the floor is 2: routine news, not published"
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "93e03b5bfa193f5e",
+      "title": "U.S. senators, rep ask Federal Trade Commission to investigate journal publishers",
+      "text": "Three Congressional leaders have asked the Federal Trade Commission and Department of Justice to investigate whether the commercial practices of academic publishers “undermine competition and the integrity of research.” In a Dec. 1 letter, Sen. Charles Grassley (R-Iowa), Rep. Scott Fitzgerald (R- Wisc.) and Sen. Mike Lee (R- Utah) questioned if publishers hold too much … Continue reading U.S. senators, rep ask Federal Trade Commission to investigate journal publishers",
+      "source": "Retraction Watch",
+      "source_kind": "independent",
+      "beat": "Science & Tech",
+      "published": "2026-12-07T19:34:10Z",
+      "url": "https://retractionwatch.com/2026/12/07/congress-grassley-fitzgerald-lee-ftc-doj-investigate-journal-publishers/",
+      "image_url": "https://retractionwatch.com/wp-content/uploads/2026/12/grassley-letter-dec-2026.png",
+      "carried_by": [
+        "Retraction Watch"
+      ],
+      "rule_score": 6,
+      "why_ranked": {
+        "tier": 2,
+        "few outlets": 2,
+        "fresh": 1,
+        "photo": 1
       },
       "floor": {
         "passes": false,

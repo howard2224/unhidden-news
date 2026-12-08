@@ -1,14 +1,18 @@
 {
   "schema": "unhidden-news-handoff/1",
   "read_first": "AGENTS.md",
-  "updated_at": "2026-12-07T23:03:52Z",
-  "updated_at_central": "2026-12-07 5:03 PM CT",
+  "updated_at": "2026-12-08T03:00:00Z",
+  "updated_at_central": "2026-12-07 9:00 PM CT",
   "last_run": {
-    "mode": "pick",
-    "at": "2026-12-07T23:03:35Z",
-    "at_central": "2026-12-07 5:03 PM CT",
-    "result": "PASS",
-    "failures": []
+    "mode": "publish",
+    "at": "2026-12-08T02:59:46Z",
+    "at_central": "2026-12-07 8:59 PM CT",
+    "result": "FAIL",
+    "failures": [
+      "gate: primer (roster and house rules) exited 1",
+      "gate: file this run as an order exited 1",
+      "gate: allow publish exited 1"
+    ]
   },
   "pick": {
     "newest_batch_on_news_picks": "2026-12-06T16:00Z-b",
@@ -18,22 +22,27 @@
     "last_applied_at_central": "2026-12-06 9:57 AM CT",
     "batch_waiting_to_be_entered": false,
     "overdue": true,
-    "next_pick_slot": "2026-12-08T00:50:00Z",
-    "next_publish_slot": "2026-12-08T01:20:00Z"
+    "next_pick_slot": "2026-12-08T06:50:00Z",
+    "next_publish_slot": "2026-12-08T07:20:00Z"
   },
   "site": {
-    "published_today": 12,
+    "published_today": 13,
     "daily_cap": 12
   },
   "investigator_runs_logged": 0,
   "engagement_watch_today": "NOT RUN",
   "next": [
     {
-      "what": "The pick is overdue: no new picks batch since the last one was entered 31.1 hours ago. Do the pick now, as PICKS.md says: read the shortlist, choose up to 12, write each headline, summary and Take, push picks.json to news-picks.",
+      "what": "The pick is overdue: no new picks batch since the last one was entered 35.0 hours ago. Do the pick now, as PICKS.md says: read the shortlist, choose up to 12, write each headline, summary and Take, push picks.json to news-picks.",
       "command": "git fetch origin news-picks pipeline-state && git show origin/pipeline-state:shortlist.md"
     }
   ],
   "blocked": [
+    {
+      "what": "The last publish run ended RESULT: FAIL: gate: primer (roster and house rules) exited 1; gate: file this run as an order exited 1; gate: allow publish exited 1",
+      "owner": "any AI: follow RUNBOOK.md, 'When a step fails'",
+      "kind": "operational"
+    },
     {
       "what": "No investigator scout run is logged on scout-finds (RUNS-LOG.md is empty). PLAN.md job SC2, the routine that starts them, is open.",
       "owner": "any AI can run them by hand now, by scouts/README.md",
@@ -42,6 +51,11 @@
     {
       "what": "The engagement watch has no record for today, so every cycle report names it NOT RUN.",
       "owner": "any AI with a signed-in read of the profile, the Page and Threads: python3 pipeline/handoff.py record-engagement ...",
+      "kind": "operational"
+    },
+    {
+      "what": "The last run's Gate Zero order did not stand ROUTED (UNREACHABLE: no gate credential (GZ_GATE_CREDENTIAL or GZ_GATE_CREDENTIAL_FILE)), so publishing and social posting were closed for that run.",
+      "owner": "Kali, the sole runner (gate client kali): run pipeline/run.sh with her gate credential; see AGENTS.md, 'Gate Zero'",
       "kind": "operational"
     },
     {
@@ -70,7 +84,7 @@
       "platform": "facebook",
       "enabled_in_social_json": true,
       "repo_road": "OFF",
-      "repo_road_reason": "waiting for repo secrets: FACEBOOK_PAGE_ID, FACEBOOK_PAGE_TOKEN",
+      "repo_road_reason": "waiting for repo secrets: FACEBOOK_PAGE_TOKEN",
       "schedule_state": "riding",
       "adapter_in_repo": true
     },
@@ -197,12 +211,18 @@
   ],
   "gate": {
     "runner_client": "kali",
-    "last_order_id": "GZ-2026-12-07-0003",
-    "last_order_status": "ROUTED",
-    "last_order_client": "kali",
-    "last_order_route_line": 126,
-    "last_order_opened_at": "2026-12-07T23:03:36Z",
-    "gated_steps": {},
+    "last_order_id": null,
+    "last_order_status": "UNREACHABLE",
+    "last_order_client": null,
+    "last_order_route_line": null,
+    "last_order_opened_at": "2026-12-08T02:59:46Z",
+    "gated_steps": {
+      "publish": {
+        "allowed": false,
+        "reason": "the gate order stands UNREACHABLE: no gate credential (GZ_GATE_CREDENTIAL or GZ_GATE_CREDENTIAL_FILE)",
+        "at": "2026-12-08T02:59:59Z"
+      }
+    },
     "primer": "gate/primer.md on pipeline-state",
     "primer_fetched_at": "2026-12-07T23:03:36Z"
   },

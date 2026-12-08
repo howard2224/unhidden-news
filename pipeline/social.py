@@ -295,6 +295,24 @@ def post_facebook(item, env):
     return out.get("id", "")
 
 
+def post_instagram(item, env):
+    """Instagram feed post through the Graph API: needs a photo; the account is found from the Facebook Page."""
+    if not item.get("image"):
+        raise ValueError("instagram needs a photo")
+    tok = env["FACEBOOK_PAGE_TOKEN"]
+    page = _http(f"https://graph.facebook.com/v21.0/{env['FACEBOOK_PAGE_ID']}?" + urllib.parse.urlencode(
+        {"fields": "instagram_business_account", "access_token": tok}))
+    ig = (page.get("instagram_business_account") or {}).get("id")
+    if not ig:
+        raise ValueError("no Instagram account linked to the Facebook Page")
+    form = {"Content-Type": "application/x-www-form-urlencoded"}
+    made = _http(f"https://graph.facebook.com/v21.0/{ig}/media", urllib.parse.urlencode(
+        {"image_url": item["image"], "caption": item["text"], "access_token": tok}).encode(), form)
+    out = _http(f"https://graph.facebook.com/v21.0/{ig}/media_publish", urllib.parse.urlencode(
+        {"creation_id": made["id"], "access_token": tok}).encode(), form)
+    return out.get("id", "")
+
+
 def _oauth1_header(method, url, env):
     params = {"oauth_consumer_key": env["X_API_KEY"], "oauth_nonce": uuid.uuid4().hex,
               "oauth_signature_method": "HMAC-SHA1", "oauth_timestamp": str(int(time.time())),
@@ -317,6 +335,7 @@ ADAPTERS = {
     "mastodon": (post_mastodon, ["MASTODON_URL", "MASTODON_TOKEN"]),
     "telegram": (post_telegram, ["TELEGRAM_BOT_TOKEN", "TELEGRAM_CHAT_ID"]),
     "facebook": (post_facebook, ["FACEBOOK_PAGE_ID", "FACEBOOK_PAGE_TOKEN"]),
+    "instagram": (post_instagram, ["FACEBOOK_PAGE_ID", "FACEBOOK_PAGE_TOKEN"]),
     "x": (post_x, ["X_API_KEY", "X_API_SECRET", "X_ACCESS_TOKEN", "X_ACCESS_SECRET"]),
 }
 

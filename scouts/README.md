@@ -42,8 +42,8 @@ A routine set in the main chat can start a run at these times. Any AI can also r
 
 ## 3. How to run one scout: clone yourself ten times
 
-1. Read the scout's profile in `scouts/profiles/<id>.md`, then read `scouts/SKILLS.md`.
-2. Start 10 clones, one per lane in the profile. Give each clone the profile, `scouts/SKILLS.md`, this file and its one lane. Each clone takes a different angle (SKILLS.md, S12), so no two clones search the same way.
+1. Build the scout prompt: `python3 pipeline/scout_prompt.py <id>`. It pulls Bolt's story hunt (`skills/bolt_story_hunt/SKILL.md`, Will's order GZ-2026-12-08-0005) in whole at its head, then this guide, `scouts/SKILLS.md` and the scout's profile. Read it; run the hunt.
+2. Start 10 clones, one per lane in the profile. Give each clone the scout prompt from step 1 and its one lane. Each clone takes a different angle (SKILLS.md, S12), so no two clones search the same way.
 3. If you cannot clone, run the 10 lanes yourself one after another, in order, and write "ran lanes in order, no clones" in the profile's Field notes.
 4. Lanes 1 to 9 hand their finds to lane 10, the checker. The checker drops anything that fails section 7, runs the hand-off check (section 6) and writes `finds/<id>.jsonl`.
 5. To run all ten scouts, do this for each scout. Run Pattern last, because it reads what the others found.
@@ -82,6 +82,8 @@ One JSON object per line in `finds/<scout-id>.jsonl`. Required fields: `url`, `t
   - `PATTERN`: a connection you drew. It must also carry `"pattern": {"dots": [...], "connection": "...", "missing": "..."}`, with two or more dots, each a sourced item.
 
 Every find enters the shortlist as Unconfirmed. The code sets that; you cannot change it.
+
+Hunt finds (from Bolt's story hunt, `skills/bolt_story_hunt/SKILL.md`) use this same format and this same branch. The hourly scout run merges them into the same shortlist pool as any other scout find; there is no separate road. A find may carry only the fields shown above plus `tier`, `source_type`, `published`, `image_url` and `pattern`; any other field is rejected as unknown (`pipeline/investigators.py`).
 
 ## 6. Hand-off: check, then push
 

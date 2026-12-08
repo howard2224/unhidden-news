@@ -1,15 +1,27 @@
 {
-  "run_id": "scout-20261208T032843Z-2439",
+  "run_id": "scout-20261208T033150Z-664467",
   "mode": "scout",
-  "opened_at": "2026-12-08T03:28:43Z",
+  "opened_at": "2026-12-08T03:31:50Z",
   "gate": "https://gate-production-4fa89cef.up.railway.app/mcp",
-  "status": "UNREACHABLE",
-  "reason": "no gate credential (GZ_GATE_CREDENTIAL or GZ_GATE_CREDENTIAL_FILE)",
-  "gated_steps": {
-    "publish": {
-      "allowed": false,
-      "reason": "the gate order stands UNREACHABLE: no gate credential (GZ_GATE_CREDENTIAL or GZ_GATE_CREDENTIAL_FILE)",
-      "at": "2026-12-08T03:28:54Z"
-    }
-  }
+  "status": "ROUTED",
+  "order_id": "GZ-2026-12-08-0016",
+  "route_line": 143,
+  "row_sha256": "8a2fae2398075d1fceb5937d93d2811ede9c2f4855ce57615b193f1dc1f71dff",
+  "sender": "Kali",
+  "client": "kali",
+  "held_question": null,
+  "stopped": false,
+  "programs": [
+    "Narada: repurpose",
+    "Thoth: humanize",
+    "intake_any_order"
+  ],
+  "skills": [
+    "intake_any_order",
+    "narada_repurposing_pipeline",
+    "intake_any_order"
+  ],
+  "client_ok": [
+    "send_or_post"
+  ]
 }

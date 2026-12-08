@@ -1,6 +1,6 @@
-# Unhidden News shortlist 2026-12-08T03:28Z
+# Unhidden News shortlist 2026-12-08T03:31Z
 
-Made 2026-12-08T03:28:49Z by the rules in `pipeline/rules.json` (no AI). 30 of 213 new finds. Full instructions: `PICKS.md` on the `main` branch.
+Made 2026-12-08T03:31:59Z by the rules in `pipeline/rules.json` (no AI). 30 of 213 new finds. Full instructions: `PICKS.md` on the `main` branch.
 
 ## Your job: pick up to 12 stories, best first
 

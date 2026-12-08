@@ -1,6 +1,6 @@
 {
-  "shortlist_id": "2026-12-08T03:28Z",
-  "made_at": "2026-12-08T03:28:49Z",
+  "shortlist_id": "2026-12-08T03:31Z",
+  "made_at": "2026-12-08T03:31:59Z",
   "pick_count": 12,
   "how_to_pick": "Read PICKS.md on the main branch. Pick up to pick_count stories, best first, write picks.json on the news-picks branch, add a line to PICKS-LOG.md there, push.",
   "candidate_count": 213,

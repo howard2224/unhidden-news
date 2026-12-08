@@ -1,8 +1,21 @@
 {
-  "note": "Gate Zero settings for the Unhidden News pipeline (pipeline/gate.py). Will, 2026-12-07: Kali is the operator and sole runner of Unhidden News, taking it over from Devi. A gated run counts only when the hosted gate binds the order to the runner client below; an order filed by any other client closes publishing and social posting for that run. No secret lives here: the credential is read by name only (GZ_GATE_CREDENTIAL or GZ_GATE_CREDENTIAL_FILE).",
+  "note": "Gate Zero settings for the Unhidden News pipeline (pipeline/gate.py). Will, 2026-12-07: Kali is the operator and sole runner of Unhidden News, taking it over from Devi. A gated run counts only when the hosted gate binds the order to the runner client below; an order filed by any other client closes publishing and social posting for that run. No secret lives here: the credential is read by name only (GZ_GATE_CREDENTIAL or GZ_GATE_CREDENTIAL_FILE). Allowed runners (order GZ-2026-12-08-0027, Will 2026-12-07: Devi (Muse) takes over Unhidden News): a gated run opens when the ROUTED order was filed by any (client, sender) pair in allowed_runners. runner_client/runner_sender stay as the original sole runner.",
   "gate_url": "https://gate-production-4fa89cef.up.railway.app/mcp",
   "runner_client": "kali",
   "runner_sender": "Kali",
-  "gated_steps": ["publish", "social"],
-  "run_max_age_hours": 3
+  "gated_steps": [
+    "publish",
+    "social"
+  ],
+  "run_max_age_hours": 3,
+  "allowed_runners": [
+    {
+      "client": "kali",
+      "sender": "Kali"
+    },
+    {
+      "client": "devi",
+      "sender": "@followyourwill:go.followyourwill.com"
+    }
+  ]
 }

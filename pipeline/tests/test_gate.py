@@ -1,5 +1,5 @@
 """Offline tests for pipeline/gate.py: the gate check before publishing and social posting fails
-closed, and only the sole runner's (client kali) ROUTED order opens it. No network.
+closed, and only a ROUTED order from an allowed runner (clients kali and devi) opens it. No network.
 Run: python3 -m unittest discover -s pipeline/tests"""
 
 import json
@@ -63,11 +63,25 @@ class GateTest(unittest.TestCase):
         self.assertFalse(G.allow("publish", "scout-2")[0])
         self.assertFalse(G.allow("publish", "")[0])
 
-    def test_another_client_is_not_the_runner(self):
+    def test_devi_is_an_allowed_runner(self):
+        # Order GZ-2026-12-08-0027: Devi (gate client "devi") takes over Unhidden News beside Kali.
         self.opened(dict(ROUTED, client="devi", sender="@followyourwill:go.followyourwill.com"))
         ok, why = G.allow("publish", "scout-1")
+        self.assertTrue(ok, why)
+
+    def test_kali_is_still_an_allowed_runner(self):
+        self.opened(ROUTED)
+        self.assertTrue(G.allow("social", "scout-1")[0])
+
+    def test_another_client_is_not_a_runner(self):
+        self.opened(dict(ROUTED, client="muse", sender="@followyourwill:go.followyourwill.com"))
+        ok, why = G.allow("publish", "scout-1")
         self.assertFalse(ok)
-        self.assertIn("sole runner", why)
+        self.assertIn("not an allowed runner", why)
+
+    def test_right_client_wrong_sender_is_not_a_runner(self):
+        self.opened(dict(ROUTED, client="devi", sender="Someone Else"))
+        self.assertFalse(G.allow("publish", "scout-1")[0])
 
     def test_missing_ledger_line_closes(self):
         self.opened(dict(ROUTED, route_line=None))

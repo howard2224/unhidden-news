@@ -50,6 +50,19 @@ DEFAULT_CRED_FILE = "/home/box/.secrets/gz_gate_client_kali"
 # Will, 2026-12-07: Kali is the operator and sole runner of Unhidden News (taking it over from Devi).
 RUNNER_CLIENT = CONFIG.get("runner_client") or "kali"
 RUNNER_SENDER = CONFIG.get("runner_sender") or "Kali"
+
+
+def allowed_runners(config=None):
+    """The (client, sender) pairs whose ROUTED order may open publishing or social posting.
+    From "allowed_runners" in pipeline/gate.json (order GZ-2026-12-08-0027: Devi, gate client
+    "devi", added beside Kali). Without that list, only the runner_client/runner_sender pair."""
+    config = CONFIG if config is None else config
+    pairs = [(r.get("client"), r.get("sender")) for r in (config.get("allowed_runners") or [])
+             if isinstance(r, dict) and r.get("client") and r.get("sender")]
+    return pairs or [(RUNNER_CLIENT, RUNNER_SENDER)]
+
+
+ALLOWED_RUNNERS = allowed_runners()
 GATED_STEPS = tuple(CONFIG.get("gated_steps") or ("publish", "social"))
 RUN_MAX_AGE = timedelta(hours=float(CONFIG.get("run_max_age_hours") or 3))  # an older answer covers no step
 MODE_WORDS = {
@@ -143,7 +156,8 @@ def iso(dt):
 
 def order_words(mode, run_id):
     return (f"REAL WORK (production, not a test): the Unhidden News pipeline {mode} run {run_id}, "
-            f"run by Kali (gate client {RUNNER_CLIENT}), the operator and sole runner of Unhidden News, "
+            f"under the allowed runners {', '.join('gate client ' + c for c, _ in ALLOWED_RUNNERS)} "
+            f"(pipeline/gate.json), "
             f"for Will. This run will {MODE_WORDS.get(mode, mode)}. Publishing and social "
             "posting wait for this order to stand ROUTED in the gate ledger.")
 
@@ -191,9 +205,10 @@ def allow(step, run_id, at=None):
     if rec.get("status") != "ROUTED":
         why = rec.get("reason") or rec.get("held_question") or ""
         return False, f"the gate order stands {rec.get('status')}" + (f": {why}" if why else "")
-    if rec.get("client") != RUNNER_CLIENT or rec.get("sender") != RUNNER_SENDER:
-        return False, (f"the order was filed by client {rec.get('client')!r}, not the sole runner "
-                       f"{RUNNER_CLIENT!r} (pipeline/gate.json)")
+    if (rec.get("client"), rec.get("sender")) not in ALLOWED_RUNNERS:
+        allowed = ", ".join(f"{c!r} (sender {s!r})" for c, s in ALLOWED_RUNNERS)
+        return False, (f"the order was filed by client {rec.get('client')!r} (sender "
+                       f"{rec.get('sender')!r}), not an allowed runner: {allowed} (pipeline/gate.json)")
     if not (rec.get("order_id") and rec.get("route_line") and rec.get("row_sha256")):
         return False, "the gate answer carries no ledger line or row hash"
     opened = datetime.fromisoformat(rec["opened_at"].replace("Z", "+00:00"))

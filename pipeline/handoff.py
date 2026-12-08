@@ -183,7 +183,7 @@ def preflight(env=None, fetch=True):
             lines.append(f"SOCIAL {name}: SKIP ({why}); not a failure")
     lines.append("PREFLIGHT: PASS" if ok else "PREFLIGHT: FAIL")
     import gate as G  # the Gate Zero run path (AGENTS.md, section 4a)
-    lines.append("OK: Gate Zero runner is client " + G.RUNNER_CLIENT + " (pipeline/gate.json)"
+    lines.append("OK: Gate Zero allowed runners: " + ", ".join(c for c, _ in G.ALLOWED_RUNNERS) + " (pipeline/gate.json)"
                  if G.credential(env) else
                  "WARN: no Gate Zero credential (GZ_GATE_CREDENTIAL or GZ_GATE_CREDENTIAL_FILE); "
                  "runs here will close publishing and social posting (fail closed)")

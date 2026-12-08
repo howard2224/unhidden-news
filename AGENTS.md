@@ -272,7 +272,7 @@ not read by any code here.
 ## 12. Where everything is
 
 - [BOLT.md](BOLT.md): the profile of record, mission, marks, image law, the pick rules.
-- [RUNBOOK.md](RUNBOOK.md): the pipeline in depth, how to run a step by hand, when a step fails,
+- [RUNBOOK.md](RUNBOOK.md): **start with its "Operator guide for Devi"** (daily health check, the pick and floor, pace, the gate and runners, troubleshooting). Then the pipeline in depth, how to run a step by hand, when a step fails,
   and the Instagram lane's adopted strategy set (the first-hour rules, section 7).
 - [PICKS.md](PICKS.md): the pick, step by step, and the `picks.json` format.
 - [PLAN.md](PLAN.md): jobs, owners, open decisions for Will (D1 platforms, D2 Muse's schedules, D3 videos).

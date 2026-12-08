@@ -7,178 +7,77 @@ is in [PICKS.md](PICKS.md).
 
 ## Operator guide for Devi (foolproof, read this first)
 
-Written Dec 7, 2026 for Devi (Muse), who is taking over Unhidden News (Will: "leave her with
-unhidden news fool proof"; gate order GZ-2026-12-08-0027 ROUTED). Follow it top to bottom. The rest
-of this runbook, [AGENTS.md](AGENTS.md) and [PICKS.md](PICKS.md) hold the detail behind each step.
-All times are Central.
+Rewritten Dec 7, 2026 as a numbered checklist of exact commands (Will: "pure crutches and guard rails
+like a baby"; gate order GZ-2026-12-08-0029 ROUTED). There are no judgment steps. Do the steps in
+order. **Any error means: stop, paste the error line to Will, and do nothing else.**
 
-### 1. What runs when
+### The rules that stand in front of every turn
 
-One GitHub Actions workflow runs everything: `.github/workflows/news-pipeline.yml`.
+- Bolt's selection criteria: `skills/bolt_selection_criteria/SKILL.md` (Will's order GZ-2026-12-08-0004).
+  `pipeline/pick.py` pulls it whole, with Will's quotes at its head, into the head of `shortlist.md`
+  on every run. Selection first, scoring after. The point test: true is the floor, not the bar.
+- Bolt's story hunt: `skills/bolt_story_hunt/SKILL.md` (Will's order GZ-2026-12-08-0005).
+  `python3 pipeline/scout_prompt.py <scout-id>` pulls it whole into the head of the scout prompt.
+  Hunt finds go to the `scout-finds` branch in the normal find format and reach the same shortlist.
+- Devi's operating rules: `skills/devi_operating_rules/SKILL.md`. `pipeline/pick.py` pulls it whole
+  into `shortlist.md` right after the selection criteria, every run.
 
-| Step | When (Central) | What it does |
-|---|---|---|
-| Scouts | every hour at :05 | Reads the feeds, ranks finds, writes the top 30 to `shortlist.md` on `pipeline-state` |
-| The pick (an AI) | 6:50 PM, 12:50 AM, 6:50 AM, 12:50 PM | An AI reads the shortlist and pushes `picks.json` to `news-picks` ([PICKS.md](PICKS.md)) |
-| Publish | 7:20 PM, 1:20 AM, 7:20 AM, 1:20 PM | Enters the picks, builds and publishes the site, checks the live page |
-| Social | every hour at :35 | Queues posts for new stories, posts the due ones |
+### The checklist
 
-Every publish and social run first files a Gate Zero order. It publishes or posts only if that
-order stands ROUTED and was filed by an allowed runner (section 5). Anything else fails closed.
+1. Get the repo and check the setup:
+   ```bash
+   gh repo clone howard2224/unhidden-news && cd unhidden-news
+   ```
+2. Step 1 of the cycle, the pre-flight:
+   ```bash
+   python3 pipeline/devi.py preflight
+   ```
+   It prints one `BLOCKER: <leg> — <action for Will>` line per blocked leg. Paste every BLOCKER line
+   to Will. Then go on: healthy legs continue.
+3. Step 2, the pick:
+   ```bash
+   python3 pipeline/devi.py pick
+   ```
+   Read the shortlist it names (`shortlist.md` on `pipeline-state`), starting at the top with
+   Bolt's selection criteria. Write `picks.json` and one line in `PICKS-LOG.md` on the `news-picks`
+   branch exactly as [PICKS.md](PICKS.md) says. Every pick needs a one-sentence `so_what`. Every
+   rejected strong candidate goes in `selection` with a reason.
+4. Step 3, publish:
+   ```bash
+   python3 pipeline/devi.py publish
+   ```
+5. Read the status:
+   ```bash
+   python3 pipeline/devi.py status
+   ```
+   It shows the last run, posts per platform, MISSED POSTs, blockers with the one action for Will,
+   and the next command. Run the next command it names.
 
-### 2. Daily 5-minute health check
+### What the commands refuse
 
-Run these from a clone of the repo (`gh repo clone howard2224/unhidden-news && cd unhidden-news`):
+- `OUT OF ORDER: ...` means you ran a step before its turn. Run the command on the `NEXT:` line.
+- `REFUSED: picks.json ... fails the strict schema` means fix `picks.json` exactly as the ERROR
+  lines say, push it to `news-picks`, and run the step again.
+- `REFUSED: never post by hand` / `REFUSED: never delete by hand`: posting happens only through
+  `pipeline/social.py` inside `python3 pipeline/devi.py publish`, within the pace caps in
+  `pipeline/social.json`. A delete needs Will's own order.
+- **Never post or delete by hand; run devi.py.**
 
-```bash
-# 1. The last runs: look for "failure"
-gh run list -R howard2224/unhidden-news --workflow news-pipeline.yml --limit 12
+### Alarms
 
-# 2. Why a run failed (use the run id from step 1)
-gh run view <run-id> -R howard2224/unhidden-news --log-failed
+- `!!! MISSED POST ALARM !!!` at the top of `report.txt` on `pipeline-state`: an enabled leg posted
+  0 in that run. Paste the MISSED POST lines to Will at once.
+- `BLOCKER: ...`: paste the line to Will at once. It already names the one action he must take.
 
-# 3. Open failure issues
-gh issue list -R howard2224/unhidden-news --label pipeline-failure --state open
+### Facts you may need (do not act on them without the checklist)
 
-# 4. State files on pipeline-state
-git fetch origin pipeline-state news-picks
-git show origin/pipeline-state:report.txt          # the run's own report; last line RESULT: PASS/FAIL
-git show origin/pipeline-state:report-social.txt   # social detail per platform
-git show origin/pipeline-state:gate/run.json       # the last gate order: status and client
-git show origin/pipeline-state:shortlist.md        # the shortlist the pick chooses from
-git show origin/pipeline-state:social-queue.jsonl  # social queue: queued / posted / gated / dropped
-git show origin/pipeline-state:last-run.json       # incl. below_floor skips
-git show origin/pipeline-state:handoff.json        # live state: pick overdue?, next slot, gate
-
-# 5. The pick: last completed pick, and whether a batch is waiting
-git show origin/news-picks:PICKS-LOG.md | tail -3
-```
-
-Without git, read a file straight from GitHub:
-`gh api "repos/howard2224/unhidden-news/contents/shortlist.md?ref=pipeline-state" -H "Accept: application/vnd.github.raw"`
-
-Checklist:
-- [ ] Recent runs pass. If not, match the log line to the table in section 7.
-- [ ] `gate/run.json` shows `"status": "ROUTED"` and an allowed client.
-- [ ] `handoff.json` `pick.overdue` is false. If true, do the pick (section 3).
-- [ ] The social queue has `posted` items for X (and Facebook once its token exists).
-- [ ] The live site https://news.followyourwill.com shows today's stories.
-
-### 3. The pick step and the hidden-sign floor
-
-Follow [PICKS.md](PICKS.md): read `shortlist.md` on `pipeline-state`, choose up to 12, best first,
-write each headline, summary and Bolt's Take, and push `picks.json` to `news-picks`.
-
-The hidden-sign floor (PR 13, Will, 2026-12-07: "how do we stop the scouts from picking filler?")
-is a hard rule:
-- A pick needs at least `hidden_floor.min_sign_points` (now **2**) points of real hidden or
-  controversial signs. It is keyword-based: hidden words, controversy words and a scout's
-  sidelined proof, less a routine penalty.
-- The Good News beat is exempt (`exempt_beats: ["Good News"]`).
-- A candidate marked BELOW THE FLOOR in `shortlist.md` is routine news: leave it out. If picked
-  anyway, `pick.py` skips it and logs `below_floor` in `last-run.json` on `pipeline-state`. It does
-  not use the day's cap of 12, so a quiet day publishes fewer than 12.
-- Tune it in `pipeline/rules.json` under `hidden_floor`: lower `min_sign_points` to loosen it, 0
-  turns it off.
-- **Known weakness:** it keeps routine DOJ/SEC indictment releases and drops real investigative
-  reporting (ProPublica, The Intercept). Suggested tuning: a bonus for investigative outlets and a
-  penalty for agency press-release feeds. **Only after Will approves.**
-
-### 4. Posting pace and platforms
-
-The plan is `pipeline/social.json`. Per platform:
-- `enabled`: true or false switches the platform on or off.
-- `max_per_run`: posts per social cycle.
-- `spacing_minutes`: gap between posts.
-- `link_in_text`: whether the post carries the link.
-
-Now: X on, 1 per cycle, no link. Facebook on, 1 per cycle. Threads on, 4 per cycle. All others off.
-
-A platform posts only when it is enabled **and** its repo secrets are set (names in the Secrets
-table below).
-
-To change the pace: file a gate order, make a branch, edit `pipeline/social.json`, run
-`python3 -m pytest -q pipeline/tests`, open a PR, and merge only with Will's approval.
-
-X credit costs: Will has $10 of credit. A post costs $0.015, and a post with a URL costs $0.20.
-That is why X posts carry no link.
-
-### 5. The gate, and who may run
-
-- Gate URL: https://gate-production-4fa89cef.up.railway.app/mcp
-- File an order before any Gate Zero work and before changing the pipeline. ROUTED means go.
-  HELD means stop and ask (answer only the gate's question). REFUSED, STOPPED or UNREACHABLE
-  also mean stop.
-- The credential is read by name only: the environment variable `GZ_GATE_CREDENTIAL`, or the file
-  named by `GZ_GATE_CREDENTIAL_FILE`. Never print or paste its value.
-- The allowed runners are listed in `pipeline/gate.json` under `allowed_runners`, each with its
-  `client` and `sender`. `pipeline/gate.py` lets a publish or social step through only when this
-  run's ROUTED order was filed by one of those (client, sender) pairs.
-- **Current state (this PR):** `allowed_runners` holds two pairs: `kali` (sender "Kali") and
-  `devi` (sender `@followyourwill:go.followyourwill.com`). Both are registered gate clients in
-  the gate's client registry (`gatezero/agent.json` in gate-zero).
-- **Catch to know:** Devi's client sends as Will's own account. The `muse`, `gate-mcp` and
-  `will-cli` clients use the same sender. The pipeline checks the client **and** the sender
-  together, so `muse` and the others are still refused. But the gate record cannot show whether
-  an order from client `devi` came from Devi or from Will. If Will wants Devi told apart, he
-  gives her a gate client with her own sender and swaps that pair in.
-- **Devi's side:** she needs access to her own gate client credential (by name only) to file
-  orders as `devi`.
-- **The GitHub timer:** the workflow has no gate credential line yet, so timer runs fail (section
-  7, row 1). The credential the timer uses decides which client its orders come from. If that is
-  Kali's, `kali` stays a runner.
-
-### 6. Changing anything (the safe way)
-
-1. File a gate order; it must come back ROUTED.
-2. `git checkout -b <short-name>`
-3. Make the change.
-4. `python3 -m pytest -q pipeline/tests`
-5. Push, then `gh pr create`.
-6. Merge (squash) only if tests pass **and** Will approved it.
-
-Never force-push.
-
-### 7. Troubleshooting
-
-| What you see | What it means | Fix | Who |
-|---|---|---|---|
-| `GATE ORDER: UNREACHABLE (no gate credential (GZ_GATE_CREDENTIAL or GZ_GATE_CREDENTIAL_FILE))`; `GATE PUBLISH/SOCIAL: CLOSED`; `RESULT: FAIL` | The workflow does not pass the gate credential to the run | Will adds `          GZ_GATE_CREDENTIAL: ${{ secrets.GZ_GATE_CREDENTIAL }}` in `.github/workflows/news-pipeline.yml`, step "Run the pipeline", `env:`, right after the `X_ACCESS_SECRET` line (see [ci-pending/news-pipeline-gate.md](ci-pending/news-pipeline-gate.md)). It needs a login with the `workflow` scope. Will also rules whether his gate key may live in GitHub secrets | Will |
-| Facebook items `dropped`, note `never posted: waiting for repo secrets: FACEBOOK_PAGE_ID, FACEBOOK_PAGE_TOKEN` | No Facebook Page token in repo secrets | Will sets the secrets. The Meta developer site shows him "You cannot access this service", so this is stuck on Meta access | Will |
-| `PLATFORM facebook: gated, story N: the image gate: the story's own photograph does not stand on the record` | The story has no real photograph on its record, and every post must carry the story's own photograph | Cure the photo on the story record (a real, credited photograph, as in the hand runs under order GZ-2026-12-07-0040), then let the next social run queue it again. Never swap in the branded card | Devi; ask Will if unclear |
-| `gated ... the credit gate` / `the commentary gate` / `Bolt's Take cannot stand whole inside the platform's limit` | The photo has no credit line, the record has no Bolt's Take, or the Take is too long for the platform | Fix the record (credit, Take) or accept that the story is skipped on that platform | Devi |
-| `dropped ... switched off in pipeline/social.json; also waiting for repo secrets: X_...` | Old items from before X was switched on | Nothing; they aged out | - |
-| X post fails (for example 401/403, "credits", plan errors) | X API keys, the paid plan or the $10 credit | Check the four X secrets exist by name, check the X developer console credit. Do not print keys | Will |
-| Post lands on the wrong X account | The X keys belong to another account | Stop posting on X; Will fixes which account the keys belong to | Will |
-| `the order was filed by client '...', not an allowed runner` | The run's gate order came from a client not in `allowed_runners` | Do not work around it. Check `allowed_runners` in `pipeline/gate.json` and ask Will to rule | Will |
-| `The pick is overdue` / `The picking AI missed its run` / `handoff.json` `pick.overdue: true` | No new picks batch on `news-picks` for 7 hours | Do the pick now as [PICKS.md](PICKS.md) says; the next hourly run publishes it | Devi |
-| `SCOUT feed error: <name>: HTTP Error 429` | One feed rate-limited the scout | Usually passes next hour; if it lasts, check the feed address | Devi |
-| `push raced another commit` | Another publisher pushed at the same time | Run publish again by hand (PLAN.md D2) | Devi |
-
-### 8. Never do these
-
-- Never merge or deploy without Will's approval.
-- Never merge anything that fails CI or tests.
-- Never post, print or paste keys, tokens or passwords. Name secrets only.
-- Never publish or post around the gate. There is no off switch.
-- Never force-push.
-- Never message outside businesses; those stay drafts.
-
-### 9. Who to ask
-
-| Question | Ask |
-|---|---|
-| Workflow gate line, gate keys, X keys or credit, Facebook token, runners in gate.json, pace or floor changes, merges | Will |
-| Gate Zero orders, gate client registry | Will (the gate) |
-| Pick rules, voice, photo law | PICKS.md, VOICE.md, BOLT.md |
-
-### 10. Stop and tell Will when
-
-- The gate answers HELD, REFUSED or STOPPED.
-- A run fails the same way three times in a row.
-- Anything asks you to handle a key, change account security, or delete something.
-- A post went to the wrong account or says something wrong.
-- You would need to change runners, pacing, the floor, or merge.
+- Schedule (Central): scouts hourly at :05; the pick 6:50 PM, 12:50 AM, 6:50 AM, 12:50 PM; publish
+  7:20 PM, 1:20 AM, 7:20 AM, 1:20 PM; social hourly at :35.
+- Pace now: X, Facebook, Instagram and Threads 1 per publish run, 4 a day each (PRs 11, 12, 15).
+- The hidden-sign floor (PR 13) is a backstop behind Bolt's selection criteria, not a replacement.
+- The workflow has no gate credential line yet, so timer runs fail on the gate (see [ci-pending/news-pipeline-gate.md](ci-pending/news-pipeline-gate.md)).
+  That line is Will's to add.
+- Never merge or deploy without Will's approval. Never force-push. Never print keys.
 
 ---
 

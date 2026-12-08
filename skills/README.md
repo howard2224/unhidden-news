@@ -15,6 +15,10 @@ This folder is the Unhidden News desk's shared skill home. It holds the desk's s
 - [talos_map_the_work_as_it_runs.md](talos_map_the_work_as_it_runs.md): the map the work as it runs skill. Drawing a verified map of how work really flows: setting the scope, the normal and side paths, work time kept apart from wait time, and freezing the baseline.
 - [talos_score_the_work_prove_the_return.md](talos_score_the_work_prove_the_return.md): the score the work and prove the return skill. Listing and scoring recurring tasks for automation and proving the return: honest return math, baselines, pilots, stop rules, and re-measurement.
 
+- [bolt_selection_criteria/SKILL.md](bolt_selection_criteria/SKILL.md): Bolt's selection criteria (Will's order GZ-2026-12-08-0004). Whether a story is a story: the point test first, true is the floor and never the bar. `pipeline/pick.py` pulls it whole into the head of `shortlist.md` on every run.
+- [bolt_story_hunt/SKILL.md](bolt_story_hunt/SKILL.md): Bolt's story hunt (Will's order GZ-2026-12-08-0005). The journalist-activist skillset for finding stories on Will's criteria. `pipeline/scout_prompt.py` pulls it whole into the head of the scout prompt.
+- [devi_operating_rules/SKILL.md](devi_operating_rules/SKILL.md): Devi's operating rules (Will, 2026-12-07: guard rails). True is the floor, not the bar; blockers that need Will go to him at once in one line; a missed post is an alarm; answer the exact question first. Pulled whole into `shortlist.md` next to the selection criteria.
+
 ## Standing rule
 
 The Analyst carries the SEO skill ([seo.md](seo.md)) when writing every article. The SEO rules are part of the writing, not a pass added after it.

@@ -130,3 +130,7 @@ Every clone reads this before its lane. Hand in the strongest of these first, an
 - **Not wanted**: routine announcements, minor updates with nothing new, stories carried everywhere already, celebrity, gossip, opinion and sponsored posts.
 - **Every find stays Unconfirmed** until checked, with its sources (Will, 2026-11-18). Controversial never means unproven claims dressed up: no source, no find.
 - **A real photo**: put the source page's own photograph in `image_url` when it has one, so the story can carry a credited photo (Will, 2026-12-05).
+
+## S17. Bolt's story hunt (Will's order GZ-2026-12-08-0005)
+
+The hunt skill stands whole in `skills/bolt_story_hunt/SKILL.md`. Do not work from a summary of it. Build the scout prompt with `python3 pipeline/scout_prompt.py <scout-id>`, which puts the hunt skill whole at the head of the prompt, and run the hunt as it says. Every find it brings back uses the find format in `scouts/README.md` section 5 and reaches the same shortlist pool, where it faces bolt_selection_criteria (`skills/bolt_selection_criteria/SKILL.md`) at the head of `shortlist.md`.

@@ -360,6 +360,48 @@ def make_shortlist(now=None, fetcher=C.fetch):
     return 0, doc
 
 
+# ------------------------------------------------- Bolt's skills, pulled in whole
+
+REPO = Path(__file__).resolve().parent.parent
+SELECTION_SKILL = REPO / "skills" / "bolt_selection_criteria" / "SKILL.md"
+DEVI_RULES_SKILL = REPO / "skills" / "devi_operating_rules" / "SKILL.md"
+SKILL_BEGIN = "<!-- BEGIN {name}: pulled in whole and unchanged from {path} by pipeline/pick.py -->"
+SKILL_END = "<!-- END {name} -->"
+
+
+def skill_text(path):
+    """The full text of a skill file, byte for byte. A missing skill fails loudly: the pick must
+    never run without Will's criteria in front of it."""
+    path = Path(path)
+    if not path.is_file():
+        raise FileNotFoundError(f"skill file missing: {path.relative_to(REPO) if REPO in path.parents else path}")
+    return path.read_text(encoding="utf-8")
+
+
+def skill_block(name, path):
+    text = skill_text(path)
+    rel = Path(path).resolve().relative_to(REPO).as_posix()
+    return [SKILL_BEGIN.format(name=name, path=rel), "", text.rstrip("\n"), "",
+            SKILL_END.format(name=name), ""]
+
+
+def criteria_head():
+    """The head of every shortlist: bolt_selection_criteria whole, then Devi's operating rules whole,
+    both above the existing rules (Will, 2026-12-07: orders GZ-2026-12-08-0004 and the guard rails)."""
+    return [
+        "# Read these first: Will's selection criteria and Devi's operating rules",
+        "",
+        "Selection comes first, scoring after. Judge every candidate below against bolt_selection_criteria "
+        "before ranking it. The point test: true is the floor, never the bar. The hidden-sign floor further "
+        "down is only a backstop behind these criteria.",
+        "",
+        *skill_block("bolt_selection_criteria", SELECTION_SKILL),
+        *skill_block("devi_operating_rules", DEVI_RULES_SKILL),
+        "---",
+        "",
+    ]
+
+
 def floor_lines(rules):
     floor = rules.get("hidden_floor") or {}
     if int(floor.get("min_sign_points", 0)) <= 0:
@@ -373,8 +415,10 @@ def floor_lines(rules):
 
 
 def shortlist_md(doc, rules):
-    """The same shortlist as a page any AI can read and act on cold, with the judging rules."""
+    """The same shortlist as a page any AI can read and act on cold, with the judging rules.
+    Its head is bolt_selection_criteria and Devi's operating rules, pulled in whole every run."""
     lines = [
+        *criteria_head(),
         f"# Unhidden News shortlist {doc['shortlist_id']}",
         "",
         f"Made {doc['made_at']} by the rules in `pipeline/rules.json` (no AI). {len(doc['candidates'])} of "
@@ -449,6 +493,94 @@ def shortlist_md(doc, rules):
     return "\n".join(lines) + "\n"
 
 
+# ------------------------------------------------- strict picks.json schema
+
+BATCH_FIELDS = {"batch_id", "picked_at", "picked_by", "shortlist_id", "picks", "passed_over", "selection"}
+PICK_FIELDS_ALLOWED = set(PICK_FIELDS) | {"bolts_take", "so_what"}
+SELECTION_FIELDS = {"key", "title", "verdict", "reason"}
+FAILED_SELECTION = "failed selection"
+_SENTENCE_END = re.compile(r"[.!?]+(?=\s|$)")
+
+
+def one_sentence(text):
+    """True when text is non-empty and holds exactly one sentence."""
+    t = str(text or "").strip()
+    if not t:
+        return False
+    ends = _SENTENCE_END.findall(t)
+    return len(ends) <= 1
+
+
+def schema_errors(batch, rules=None):
+    """Strict check of a picks.json batch (Will, 2026-12-07: guard rails, zero free-form decisions).
+    Returns a list of plain errors; empty means the batch may go on to the other checks."""
+    errors = []
+    if not isinstance(batch, dict):
+        return ["picks.json is not a JSON object"]
+    unknown = sorted(set(batch) - BATCH_FIELDS)
+    if unknown:
+        errors.append(f"picks.json has unknown field(s): {', '.join(unknown)}; allowed: {', '.join(sorted(BATCH_FIELDS))}")
+    picks = batch.get("picks")
+    if not isinstance(picks, list):
+        errors.append("picks.json has no picks list")
+        picks = []
+    if len(picks) > PICK_COUNT:
+        errors.append(f"picks.json has {len(picks)} picks, over the pace of {PICK_COUNT} per batch; cut it to {PICK_COUNT} or fewer")
+    picked_keys = set()
+    for i, p in enumerate(picks, 1):
+        if not isinstance(p, dict):
+            errors.append(f"pick {i} is not an object")
+            continue
+        picked_keys.add(p.get("key"))
+        extra = sorted(set(p) - PICK_FIELDS_ALLOWED)
+        if extra:
+            errors.append(f"pick {i} has unknown field(s): {', '.join(extra)}")
+        if "beat" in p and p["beat"] not in BEATS:
+            errors.append(f"pick {i}: beat {p['beat']!r} is not one of the five beats ({', '.join(BEATS)})")
+        so_what = p.get("so_what")
+        if not str(so_what or "").strip():
+            errors.append(f"pick {i} ({p.get('key')}) lacks so_what: answer 'so what, and who does it change "
+                          "things for?' in one sentence, or it is not a story")
+        elif not one_sentence(so_what):
+            errors.append(f"pick {i} ({p.get('key')}): so_what must be one sentence, it has more")
+    if "selection" not in batch:
+        errors.append("picks.json lacks selection: list every rejected strong candidate you considered as "
+                      '{"key": ..., "verdict": "failed selection", "reason": ...}, or [] if there was none')
+    else:
+        sel = batch.get("selection")
+        if not isinstance(sel, list):
+            errors.append("selection must be a list of notes")
+            sel = []
+        for j, note in enumerate(sel, 1):
+            if not isinstance(note, dict):
+                errors.append(f"selection note {j} is not an object")
+                continue
+            extra = sorted(set(note) - SELECTION_FIELDS)
+            if extra:
+                errors.append(f"selection note {j} has unknown field(s): {', '.join(extra)}")
+            if not str(note.get("key") or "").strip():
+                errors.append(f"selection note {j} lacks the candidate's key")
+            if not str(note.get("reason") or "").strip():
+                errors.append(f"selection note {j} ({note.get('key')}) lacks a selection reason: say why it "
+                              "failed selection, in plain words")
+            verdict = str(note.get("verdict") or FAILED_SELECTION).strip().lower()
+            if verdict == FAILED_SELECTION and note.get("key") in picked_keys:
+                errors.append(f"selection note {j}: {note.get('key')} is picked and also marked failed selection; "
+                              "a story that failed selection is never picked")
+    return errors
+
+
+def selection_notes(batch):
+    """The selection notes of a batch, normalized for last-run.json and the run report."""
+    out = []
+    for note in (batch.get("selection") or []) if isinstance(batch, dict) else []:
+        if isinstance(note, dict):
+            out.append({"key": note.get("key"), "title": note.get("title", ""),
+                        "verdict": str(note.get("verdict") or FAILED_SELECTION),
+                        "reason": note.get("reason", "")})
+    return out
+
+
 # ---------------------------------------------------------------- the picks
 
 def _when(text):
@@ -516,10 +648,23 @@ def apply_picks(now=None, require=False):
         print(f"PICKS: {note}")
         return 0, report
     finds = C.load_finds()
-    picks, problems = check_batch(batch, finds)
     picked_by = str(batch.get("picked_by") or "an AI")[:60]
+    schema = schema_errors(batch, rules)
+    if schema:
+        report.update({"batch_id": batch_id, "picked_by": picked_by, "picked_at": batch.get("picked_at"),
+                       "schema_errors": schema, "selection": selection_notes(batch),
+                       "error": f"picks batch {batch_id} rejected by the picks.json schema: " + " | ".join(schema)
+                                + "; nothing was entered and the batch stays open for a corrected picks.json"})
+        C.save_json(C.LAST_RUN, report)
+        print(f"FAIL: {report['error']}")
+        return 1, report
+    picks, problems = check_batch(batch, finds)
     report.update({"batch_id": batch_id, "picked_by": picked_by, "picked_at": batch.get("picked_at"),
-                   "in_batch": len(batch.get("picks") or []), "usable": len(picks), "problems": problems})
+                   "in_batch": len(batch.get("picks") or []), "usable": len(picks), "problems": problems,
+                   "selection": selection_notes(batch)})
+    for note in report["selection"]:
+        print(f"PICKS selection: {note['verdict']}: {note['key']}"
+              + (f" ({note['title']})" if note.get("title") else "") + f": {note['reason']}")
     for msg in problems:
         print(f"PICKS note: {msg}")
     # The hidden-sign floor: a pick with no real hidden or controversial sign is skipped here, so it
@@ -616,6 +761,23 @@ def apply_picks(now=None, require=False):
     for r in new_records:
         print(f"  {r['id']} [{r['mark']}{', photo' if r['image_url'] else ', card'}] {r['headline']}")
     return 0, report
+
+
+KEEP_IN_LAST_RUN = ("blockers", "missed_posts")   # written by pipeline/preflight.py; never dropped here
+_save_json_plain = C.save_json
+
+
+def _save_last_run_keeping_alarms(path, doc):
+    if Path(path) == C.LAST_RUN and isinstance(doc, dict):
+        old = C.load_json(C.LAST_RUN, {})
+        if isinstance(old, dict):
+            for k in KEEP_IN_LAST_RUN:
+                if k in old and k not in doc:
+                    doc[k] = old[k]
+    return _save_json_plain(path, doc)
+
+
+C.save_json = _save_last_run_keeping_alarms
 
 
 if __name__ == "__main__":

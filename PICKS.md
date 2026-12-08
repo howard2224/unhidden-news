@@ -44,7 +44,15 @@ publishes it.
    - Public raw links (no sign-in): `https://raw.githubusercontent.com/howard2224/unhidden-news/pipeline-state/shortlist.md`
      and `.../pipeline-state/shortlist.json`.
    - Or with git: `git fetch origin pipeline-state && git show origin/pipeline-state:shortlist.md`.
-2. **Choose up to 12, best first.** Judge them by the rules printed at the top of `shortlist.md`.
+2. **Choose up to 12, best first.** **First, judge every candidate against Bolt's selection criteria**
+   (`skills/bolt_selection_criteria/SKILL.md`, Will's order GZ-2026-12-08-0004). `pipeline/pick.py`
+   pulls that skill whole, with Will's quotes at its head, into the head of `shortlist.md` on every
+   run, with Devi's operating rules (`skills/devi_operating_rules/SKILL.md`) right after it. The order
+   stands: selection first, scoring after. The point test comes first: true is the floor, not the
+   bar. Ask of every candidate, and answer in one sentence: so what, and who does it change things
+   for? A candidate that fails selection is never picked on its score. Write it in the `selection`
+   list of `picks.json` as a "failed selection" note with the reason, so the pick report names it.
+   Then judge the candidates that passed by the rules printed below them in `shortlist.md`.
    The most controversial and hidden stories go first (Will, 2026-12-06): scout finds with
    sidelined proof, stories few outlets carried, dropped stories, records nobody covered, and what
    the big outlets left out. The shortlist is already ranked that way and shows why each story
@@ -61,7 +69,8 @@ publishes it.
    photo and "few outlets" do not count. A candidate marked BELOW THE FLOOR is routine news: leave it out.
    If you pick it anyway, `pick.py apply` skips it with a logged reason (`below_floor` in `last-run.json`)
    and it does not use up the day's cap, so it is not published. The Good News beat is exempt. Picking
-   only 3 stories, or none, on a quiet day is the correct answer, never pad the list.
+   only 3 stories, or none, on a quiet day is the correct answer, never pad the list. The floor is a
+   backstop behind Bolt's selection criteria, never a replacement for them.
 3. **Look at each pick's photo** (`image_url`). Set `image_fits` true only for a real photograph
    that fits the story. A candidate whose photograph cannot be verified standing is not picked:
    it waits until the photograph stands (the image gate, in the rules below). The site's branded
@@ -107,10 +116,19 @@ If the push is refused because the branch moved, run `git pull --rebase origin n
       "why": "one short line on why it made the cut",
       "bolts_take": "older name for the same Take field; the pipeline reads it as the take where take itself is absent",
       "image_fits": true,
-      "image_note": "what the photo shows, or why it was refused"
+      "image_note": "what the photo shows, or why it was refused",
+      "so_what": "one sentence answering: so what, and who does it change things for?"
     }
   ],
-  "passed_over": "one line on what kind of candidates you left out and why"
+  "passed_over": "one line on what kind of candidates you left out and why",
+  "selection": [
+    {
+      "key": "the key of a strong candidate you considered and rejected on selection",
+      "title": "its title (optional)",
+      "verdict": "failed selection",
+      "reason": "why it failed Will's selection criteria, in plain words"
+    }
+  ]
 }
 ```
 
@@ -127,6 +145,18 @@ If the push is refused because the branch moved, run `git pull --rebase origin n
   for the same field and is not counted separately). A pick whose key is not on the shortlist, is
   already picked, or names another beat is skipped and listed in the run report.
 - No em dashes; the pipeline turns any it finds into commas.
+- **Strict schema (Will, 2026-12-07: guard rails).** `pipeline/pick.py apply` checks `picks.json`
+  before anything else and rejects the whole batch, failing the run with a plain error, when:
+  - the batch or a pick has a field not shown in the format above;
+  - a pick has no `so_what`, or `so_what` is more than one sentence;
+  - `selection` is missing (write `[]` if no strong candidate failed selection), or a `selection`
+    note has no `reason`;
+  - a pick's beat is not one of the five beats;
+  - the batch has more than 12 picks (the pace);
+  - a key is both picked and marked "failed selection".
+  A rejected batch is not marked entered: fix `picks.json` and push it again. The `selection` notes
+  are saved in `last-run.json` on `pipeline-state` and printed in the run report as
+  `PICKS selection: failed selection: ...`.
 
 ## How to check it worked
 

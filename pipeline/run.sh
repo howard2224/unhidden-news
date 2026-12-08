@@ -75,6 +75,12 @@ push_state() { # push_state MESSAGE: commit the state folder and push the pipeli
    for i in 1 2 3; do git push -q origin HEAD:refs/heads/pipeline-state && exit 0; sleep $((i * 10)); done; exit 1)
 }
 
+# Social pre-flight (Will, 2026-12-07): the first step of every publish and social run. It names each
+# blocked leg in one BLOCKER line and never stops the run: healthy legs go on.
+if [ "$MODE" = "publish" ] || [ "$MODE" = "social" ]; then
+  step "social pre-flight (blockers per leg)" python3 pipeline/preflight.py check || log "note: the social pre-flight could not run"
+fi
+
 log "News pipeline: $MODE run at $(date -u +%Y-%m-%dT%H:%M:%SZ)"
 
 # Gate Zero (Will's order, 2026-12-07): every run is a REAL WORK order on the gate. The primer (roster,
@@ -163,6 +169,15 @@ fi
 step "gate: record the run under its order (gate/runs.jsonl)" python3 pipeline/gate.py close --mode "$MODE" --status "$status" \
   || log "note: the gate record was not written this run"
 [ "$status" = 0 ] && log "RESULT: PASS" || log "RESULT: FAIL"
+# Missed-post alarm (Will, 2026-12-07): an enabled leg that posted 0 is a MISSED POST, put at the TOP
+# of the run report, never a footnote.
+if [ "$MODE" = "publish" ] || [ "$MODE" = "social" ]; then
+  step "missed-post alarm" python3 pipeline/preflight.py missed || true
+  BANNER="$(python3 pipeline/preflight.py banner 2>/dev/null || true)"
+  if [ -n "$BANNER" ]; then
+    { echo "$BANNER"; echo; cat "$REPORT_TMP"; } > "$REPORT_TMP.top" && mv "$REPORT_TMP.top" "$REPORT_TMP"
+  fi
+fi
 cp "$REPORT_TMP" "$STATE_DIR/report.txt"
 cp "$REPORT_TMP" "$STATE_DIR/report-$MODE.txt"
 # The machine-readable handoff for the next AI (AGENTS.md): last run, what's next, what's blocked.

@@ -83,8 +83,10 @@ class TestPick(Sandbox):
                  "beat": "Money & Power", "importance": 8, "why": "primary", "image_fits": True,
                  "image_note": "photo of the lender"}
         pick_.update(extra)
+        pick_.setdefault("so_what", "Borrowers paid hidden fees for years, and the fine shows lenders who hide charges get caught.")
         C.save_json(C.PICKS_FILE, {"batch_id": batch_id, "picked_at": "2026-12-06T00:50:00Z",
-                                   "picked_by": "test AI", "shortlist_id": "x", "picks": [pick_], "passed_over": ""})
+                                   "picked_by": "test AI", "shortlist_id": "x", "picks": [pick_], "passed_over": "",
+                                   "selection": []})
 
     def _entered(self):
         doc = C.load_json(C.PICKS, {"articles": []})
@@ -151,7 +153,7 @@ class TestPick(Sandbox):
         self._batch(f["key"], batch_id="b2", beat="Sports")
         code, report = pick.apply_picks(now=NOW)
         self.assertEqual(code, 1)
-        self.assertTrue(any("five beats" in p for p in report["problems"]))
+        self.assertTrue(any("five beats" in p for p in report["schema_errors"]))
 
     def test_batch_without_a_take_is_refused_by_the_commentary_gate(self):
         f = self._find()
@@ -265,8 +267,9 @@ class TestHiddenFloor(TestPick):
         C.save_finds([good, routine])
         mk = lambda key, head: {"key": key, "headline": head, "summary": "A regulator fined a lender.",
                                 "take": self.TAKE, "beat": "Money & Power", "importance": 8, "why": "x",
-                                "image_fits": True, "image_note": "photo"}
-        C.save_json(C.PICKS_FILE, {"batch_id": "b-floor", "picked_at": "2026-12-06T00:50:00Z", "picked_by": "test AI",
+                                "image_fits": True, "image_note": "photo",
+                                "so_what": "Borrowers paid hidden fees, and the fine tells other lenders it gets caught."}
+        C.save_json(C.PICKS_FILE, {"batch_id": "b-floor", "selection": [], "picked_at": "2026-12-06T00:50:00Z", "picked_by": "test AI",
                                    "shortlist_id": "x", "passed_over": "",
                                    "picks": [mk(routine["key"], "Routine news first"), mk(good["key"], "Real one second")]})
         # exactly one slot this run: the routine pick is first in the list but must not eat it

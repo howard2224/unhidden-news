@@ -14,7 +14,7 @@
                   "include_summary": true, "hashtags": [], "unconfirmed_label": "Unconfirmed: ", "proven_label": "",
                   "post_unconfirmed": true, "min_importance": 0, "max_per_run": 3,
                   "first_post_delay_minutes": 0, "spacing_minutes": 45},
-    "x": {"enabled": false, "max_chars": 280, "link_in_text": true, "link_counts_as": 23, "image": true,
+    "x": {"enabled": true, "max_chars": 280, "link_in_text": true, "link_counts_as": 23, "image": true,
           "include_summary": true, "hashtags": [], "unconfirmed_label": "Unconfirmed: ", "proven_label": "",
           "post_unconfirmed": true, "min_importance": 0, "max_per_run": 4,
           "first_post_delay_minutes": 0, "spacing_minutes": 30},

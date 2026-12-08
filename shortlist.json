@@ -1,10 +1,38 @@
 {
-  "shortlist_id": "2026-12-07T23:03Z",
-  "made_at": "2026-12-07T23:03:45Z",
+  "shortlist_id": "2026-12-08T02:59Z",
+  "made_at": "2026-12-08T02:59:56Z",
   "pick_count": 12,
   "how_to_pick": "Read PICKS.md on the main branch. Pick up to pick_count stories, best first, write picks.json on the news-picks branch, add a line to PICKS-LOG.md there, push.",
-  "candidate_count": 201,
+  "candidate_count": 209,
   "candidates": [
+    {
+      "key": "dfee031c8b38dc24",
+      "title": "SEC Charges Recently Extradited Russian National in $40 Million Fake CD Investment Scheme",
+      "text": "The Securities and Exchange Commission today charged Viacheslav Slabenko, a Russian national who was recently extradited to the United States, for his alleged role in a long-running fraudulent scheme that used websites offering fake certificates of…",
+      "source": "SEC",
+      "source_kind": "primary",
+      "beat": "Money & Power",
+      "published": "2026-12-07T17:58:00Z",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-124-sec-charges-recently-extradited-russian-national-40-million-fake-cd-investment-scheme",
+      "image_url": "https://www.sec.gov/files/styles/open_graph/public/images/social-media-card-press-release.png?itok=1Ho6-daG",
+      "carried_by": [
+        "SEC"
+      ],
+      "rule_score": 11,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 3,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
     {
       "key": "0868e1178caca0d8",
       "title": "Three teachers face 24 charges over SPM leak, court denies bail",
@@ -24,6 +52,34 @@
         "controversy words": 3,
         "few outlets": 2,
         "fresh": 1,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "0d9496c758b29f0e",
+      "title": "SEC Charges Co-Founders, Former CFO, and Tennessee-Based Whiskey Company Uncle Nearest for Fraudulently Inflating Millions of Dollars of Revenue to Attract Private Investors",
+      "text": "The Securities and Exchange Commission today charged co-founders Fawn and Keith Weaver, former CFO Michael Senzaki, and Shelbyville, Tennessee-based whiskey company Uncle Nearest for fraudulently raising more than $136 million from investors, many of…",
+      "source": "SEC",
+      "source_kind": "primary",
+      "beat": "Money & Power",
+      "published": "2026-12-07T17:09:00Z",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-123-sec-charges-co-founders-former-cfo-tennessee-based-whiskey-company-uncle-nearest-fraudulently",
+      "image_url": "https://www.sec.gov/files/styles/open_graph/public/images/social-media-card-press-release.png?itok=1Ho6-daG",
+      "carried_by": [
+        "SEC"
+      ],
+      "rule_score": 11,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 3,
+        "few outlets": 2,
+        "fresh": 2,
         "photo": 1
       },
       "found_by": "feed",
@@ -63,34 +119,6 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "dfee031c8b38dc24",
-      "title": "SEC Charges Recently Extradited Russian National in $40 Million Fake CD Investment Scheme",
-      "text": "The Securities and Exchange Commission today charged Viacheslav Slabenko, a Russian national who was recently extradited to the United States, for his alleged role in a long-running fraudulent scheme that used websites offering fake certificates of…",
-      "source": "SEC",
-      "source_kind": "primary",
-      "beat": "Money & Power",
-      "published": "2026-12-07T17:58:00Z",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-124-sec-charges-recently-extradited-russian-national-40-million-fake-cd-investment-scheme",
-      "image_url": "https://www.sec.gov/files/styles/open_graph/public/images/social-media-card-press-release.png?itok=1Ho6-daG",
-      "carried_by": [
-        "SEC"
-      ],
-      "rule_score": 11,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 3,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
       "key": "e0132a40cd9332f1",
       "title": "Washington Return Preparer Indicted for Conspiracy and Preparing False Tax Returns",
       "text": "An indictment was unsealed today in the District of Colorado charging a Washington tax preparer with conspiring to defraud the IRS and preparing false tax returns.",
@@ -103,10 +131,38 @@
       "carried_by": [
         "U.S. Department of Justice"
       ],
-      "rule_score": 11,
+      "rule_score": 10,
       "why_ranked": {
         "tier": 3,
         "controversy words": 3,
+        "few outlets": 2,
+        "fresh": 1,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "fdba4573a7a1df4c",
+      "title": "Betrayal of national trust: Academic draws parallel between SPM leak and 1MDB",
+      "text": "Tajuddin opines both episodes point to a common malaise.",
+      "source": "Malaysiakini",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-07T23:00:00Z",
+      "url": "https://www.malaysiakini.com/news/890712-academic-draws-1mdb-parallel-asks-if-spm-leak-culprits-will-get-fundraiser-or-house-arrest",
+      "image_url": "https://s.malaysiakini.com/i/RoKQMaCRokkWEEObBzT8B9dY__E=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/04/6dccec7af884c921bf3f18910c7d1a81.jpg",
+      "carried_by": [
+        "Malaysiakini"
+      ],
+      "rule_score": 10,
+      "why_ranked": {
+        "tier": 4,
+        "controversy words": 1,
         "few outlets": 2,
         "fresh": 2,
         "photo": 1
@@ -119,24 +175,24 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "e4b792ee53a0fe01",
-      "title": "Bursa Malaysia seeks court order for payment of outstanding Zetrix dividends",
-      "text": "Bid arises from firm's failure to pay its final single-tier dividend.",
-      "source": "Malaysiakini",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-07T13:20:00Z",
-      "url": "https://www.malaysiakini.com/news/890704-bursa-malaysia-seeks-court-order-for-payment-of-outstanding-zetrix-dividends",
-      "image_url": "https://s.malaysiakini.com/i/BUnba4_GlvffIQOy4eOev5dMaeQ=/900x0/filters:strip_exif()/file/attachments/orphans/ZetrixAIasdsdsd_308702.png",
+      "key": "ee05fefa1aa52aa4",
+      "title": "31 Foreign Nationals, Including Illegal Aliens, Indicted in $730M ACA Enrollment Fraud Scheme",
+      "text": "Thirty-one foreign nationals from South America were indicted in the Western District of Missouri for their role in a sprawling and complex conspiracy to defraud the federal government, health insurance companies, state insurance regulators, and an online testing company.",
+      "source": "U.S. Department of Justice",
+      "source_kind": "primary",
+      "beat": "Courts & Filings",
+      "published": "2026-12-07T12:00:00Z",
+      "url": "https://www.justice.gov/opa/pr/31-foreign-nationals-including-illegal-aliens-indicted-730m-aca-enrollment-fraud-scheme",
+      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
       "carried_by": [
-        "Malaysiakini"
+        "U.S. Department of Justice"
       ],
       "rule_score": 10,
       "why_ranked": {
-        "tier": 4,
-        "controversy words": 1,
+        "tier": 3,
+        "controversy words": 3,
         "few outlets": 2,
-        "fresh": 2,
+        "fresh": 1,
         "photo": 1
       },
       "found_by": "feed",
@@ -163,229 +219,6 @@
       "why_ranked": {
         "tier": 3,
         "controversy words": 2,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "ee05fefa1aa52aa4",
-      "title": "31 Foreign Nationals, Including Illegal Aliens, Indicted in $730M ACA Enrollment Fraud Scheme",
-      "text": "Thirty-one foreign nationals from South America were indicted in the Western District of Missouri for their role in a sprawling and complex conspiracy to defraud the federal government, health insurance companies, state insurance regulators, and an online testing company.",
-      "source": "U.S. Department of Justice",
-      "source_kind": "primary",
-      "beat": "Courts & Filings",
-      "published": "2026-12-07T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/31-foreign-nationals-including-illegal-aliens-indicted-730m-aca-enrollment-fraud-scheme",
-      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
-      "carried_by": [
-        "U.S. Department of Justice"
-      ],
-      "rule_score": 11,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 3,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "73ffaf595dc9505a",
-      "title": "Sandiganbayan issues hold departure order vs Legarda, Leviste, Cusi",
-      "text": "The hold departure order against Senator Loren Legarda and Batangas 1st District Representative Leandro Leviste, who are currently abroad, will take effect upon their return to the Philippines",
-      "source": "Rappler",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-07T11:32:55Z",
-      "url": "https://www.rappler.com/philippines/sandiganbayan-hold-departure-order-loren-legarda-leandro-leviste-alfonso-cusi/",
-      "image_url": "https://www.rappler.com/tachyon/2026/11/LEGARDA-LEVISTE-SOLAR-EMPIRE-NOV-27-2026.jpg",
-      "carried_by": [
-        "Rappler"
-      ],
-      "rule_score": 10,
-      "why_ranked": {
-        "tier": 4,
-        "controversy words": 1,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "0d9496c758b29f0e",
-      "title": "SEC Charges Co-Founders, Former CFO, and Tennessee-Based Whiskey Company Uncle Nearest for Fraudulently Inflating Millions of Dollars of Revenue to Attract Private Investors",
-      "text": "The Securities and Exchange Commission today charged co-founders Fawn and Keith Weaver, former CFO Michael Senzaki, and Shelbyville, Tennessee-based whiskey company Uncle Nearest for fraudulently raising more than $136 million from investors, many of…",
-      "source": "SEC",
-      "source_kind": "primary",
-      "beat": "Money & Power",
-      "published": "2026-12-07T17:09:00Z",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-123-sec-charges-co-founders-former-cfo-tennessee-based-whiskey-company-uncle-nearest-fraudulently",
-      "image_url": "https://www.sec.gov/files/styles/open_graph/public/images/social-media-card-press-release.png?itok=1Ho6-daG",
-      "carried_by": [
-        "SEC"
-      ],
-      "rule_score": 11,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 3,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "e1b5f850d98df765",
-      "title": "2027 Politics Watch: From over 60 pending court cases to 2,363 voter cards found in Lagos",
-      "text": "INEC says it has received full election funding and completed nine of its 14 timetable milestones, as opposition parties seek visa restrictions over alleged judicial misconduct and presidential candidates outline competing economic policies. The post 2027 Politics Watch: From over 60 pending court cases to 2,363 voter cards found in Lagos appeared first on Premium Times Nigeria .",
-      "source": "Premium Times",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-07T09:31:58Z",
-      "url": "https://www.premiumtimesng.com/news/top-news/930670-2027-politics-watch-from-over-60-pending-court-cases-to-2363-voter-cards-found-in-lagos.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/12/936665088_2003913690582819_7925143070929448710_n-1-e1796635777258.jpg",
-      "carried_by": [
-        "Premium Times"
-      ],
-      "rule_score": 10,
-      "why_ranked": {
-        "tier": 4,
-        "controversy words": 2,
-        "few outlets": 2,
-        "fresh": 1,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "c232aae9e7aea6fc",
-      "title": "FACT CHECK: Supreme Court did not order arrest of Raffy and Jocelyn Tulfo",
-      "text": "No reports confirm any active arrest warrants against the couple",
-      "source": "Rappler",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-07T08:36:48Z",
-      "url": "https://www.rappler.com/newsbreak/fact-check/supreme-court-no-order-arrest-raffy-jocelyn-tulfo/",
-      "image_url": "https://www.rappler.com/tachyon/2026/12/2023-fact-check-full-post-raffy-jocelyn-tulfo-arrest.jpg",
-      "carried_by": [
-        "Rappler"
-      ],
-      "rule_score": 10,
-      "why_ranked": {
-        "tier": 4,
-        "controversy words": 2,
-        "few outlets": 2,
-        "fresh": 1,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "c9e73388947840c3",
-      "title": "The War Beneath Their Feet: Two years after Assad’s fall, landmines kill civilians and threaten Syria’s recovery",
-      "text": "Country: Syrian Arab Republic Source: HALO Trust Damascus, 4 December 2026: Two years after the fall of Bashar al-Assad's regime landmines and unexploded ordnance (UXO) continue to kill and maim civilians across Syria, threatening lives and holding back reconstruction and recovery. Following 14 years of conflict, Syria remains one of the most landmine-contaminated countries in the world. Explosive ordnance casualties have risen sharply over the past two years as more than 1.2 million refugees and 1.9 million internally displaced people returned home, often travelling through unfamiliar territory littered with bombs, rockets, missiles and grenades. “Most civilians are unaware of the life-threatening explosives which still lie hidden in rubble, crop fields, homes and school grounds, or strewn along roadsides. Someone - often a child - is killed or injured every six hours by these...",
-      "source": "ReliefWeb",
-      "source_kind": "primary",
-      "beat": "World & Underreported",
-      "published": "2026-12-07T00:48:14Z",
-      "url": "https://reliefweb.int/report/syrian-arab-republic/war-beneath-their-feet-two-years-after-assads-fall-landmines-kill-civilians-and-threaten-syrias-recovery",
-      "image_url": "https://reliefweb.int/modules/custom/reliefweb_meta/images/icons/Syrian_AR_SYR.png",
-      "carried_by": [
-        "ReliefWeb"
-      ],
-      "rule_score": 10,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 3,
-        "few outlets": 2,
-        "fresh": 1,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "94d9cf789964dbd7",
-      "title": "Two High Ranking Members of the United Cartels Charged with Drug Trafficking and Firearms Offenses as Part of Homeland Security Task Force Initiative",
-      "text": "A federal grand jury in the District of Columbia returned a superseding indictment against Alfonso “Poncho” Fernandez Magallon and Alejandro “Aliquin” Valencia Ochoa, both of Los Reyes, Michoacán, Mexico, and high-ranking members of the United Cartels. Mexican authorities previously arrested Fernandez Magallon and he is currently in Mexican custody.",
-      "source": "U.S. Department of Justice",
-      "source_kind": "primary",
-      "beat": "Courts & Filings",
-      "published": "2026-12-07T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/two-high-ranking-members-united-cartels-charged-drug-trafficking-and-firearms-offenses-part",
-      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
-      "carried_by": [
-        "U.S. Department of Justice"
-      ],
-      "rule_score": 10,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 2,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "7adbcd871b1e3ca9",
-      "title": "[Pastilan] Sara Duterte’s testimony and the tale of the cheating husband",
-      "text": "Sara is advancing the extraordinary proposition that she is a stranger to her own fortune. The money, apparently, knows her, but she just doesn't know the money.",
-      "source": "Rappler",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-07T23:00:00Z",
-      "url": "https://www.rappler.com/voices/thought-leaders/pastilan-sara-duterte-testimony-tale-cheating-husband/",
-      "image_url": "https://www.youtube.com/embed/SpfzKlDPXGc",
-      "carried_by": [
-        "Rappler"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 4,
         "few outlets": 2,
         "fresh": 2,
         "photo": 1
@@ -454,6 +287,200 @@
       "confirmation": "Unconfirmed"
     },
     {
+      "key": "e1b5f850d98df765",
+      "title": "2027 Politics Watch: From over 60 pending court cases to 2,363 voter cards found in Lagos",
+      "text": "INEC says it has received full election funding and completed nine of its 14 timetable milestones, as opposition parties seek visa restrictions over alleged judicial misconduct and presidential candidates outline competing economic policies. The post 2027 Politics Watch: From over 60 pending court cases to 2,363 voter cards found in Lagos appeared first on Premium Times Nigeria .",
+      "source": "Premium Times",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-07T09:31:58Z",
+      "url": "https://www.premiumtimesng.com/news/top-news/930670-2027-politics-watch-from-over-60-pending-court-cases-to-2363-voter-cards-found-in-lagos.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/12/936665088_2003913690582819_7925143070929448710_n-1-e1796635777258.jpg",
+      "carried_by": [
+        "Premium Times"
+      ],
+      "rule_score": 10,
+      "why_ranked": {
+        "tier": 4,
+        "controversy words": 2,
+        "few outlets": 2,
+        "fresh": 1,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "c232aae9e7aea6fc",
+      "title": "FACT CHECK: Supreme Court did not order arrest of Raffy and Jocelyn Tulfo",
+      "text": "No reports confirm any active arrest warrants against the couple",
+      "source": "Rappler",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-07T08:36:48Z",
+      "url": "https://www.rappler.com/newsbreak/fact-check/supreme-court-no-order-arrest-raffy-jocelyn-tulfo/",
+      "image_url": "https://www.rappler.com/tachyon/2026/12/2023-fact-check-full-post-raffy-jocelyn-tulfo-arrest.jpg",
+      "carried_by": [
+        "Rappler"
+      ],
+      "rule_score": 10,
+      "why_ranked": {
+        "tier": 4,
+        "controversy words": 2,
+        "few outlets": 2,
+        "fresh": 1,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "eaafbc5de73e157b",
+      "title": "EFF to Supreme Court: Apple Can’t Evade Court Orders Meant to Protect Competition",
+      "text": "When you buy a phone, even an iPhone, you should be able to learn about cheaper ways to purchase digital content, including subscriptions, premium app features, ebooks, and games. But for years, Apple has banned app developers from telling users about alternative payment options that could avoid the massive commissions Apple charges for the use of its own payment system. Even after a federal court ordered Apple to stop restricting developers from informing consumers about lower-cost alternatives to Apple’s in-app payment system, Apple imposed new fees and onerous design rules on links to those external payment methods, making them all but impossible for developers to use. Then, Apple asked the Supreme Court to approve its end-run around the trial court’s order. That’s why EFF, along with Public Knowledge and with help from attorney Margaret MacLean and her colleagues at the Lowey...",
+      "source": "EFF",
+      "source_kind": "independent",
+      "beat": "Science & Tech",
+      "published": "2026-12-08T02:58:45Z",
+      "url": "https://www.eff.org/deeplinks/2026/12/eff-supreme-court-apple-cant-evade-court-orders-meant-protect-competition",
+      "image_url": "https://www.eff.org/files/banner_library/apple-worm.png",
+      "carried_by": [
+        "EFF"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 2,
+        "controversy words": 2,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "94d9cf789964dbd7",
+      "title": "Two High Ranking Members of the United Cartels Charged with Drug Trafficking and Firearms Offenses as Part of Homeland Security Task Force Initiative",
+      "text": "A federal grand jury in the District of Columbia returned a superseding indictment against Alfonso “Poncho” Fernandez Magallon and Alejandro “Aliquin” Valencia Ochoa, both of Los Reyes, Michoacán, Mexico, and high-ranking members of the United Cartels. Mexican authorities previously arrested Fernandez Magallon and he is currently in Mexican custody.",
+      "source": "U.S. Department of Justice",
+      "source_kind": "primary",
+      "beat": "Courts & Filings",
+      "published": "2026-12-07T12:00:00Z",
+      "url": "https://www.justice.gov/opa/pr/two-high-ranking-members-united-cartels-charged-drug-trafficking-and-firearms-offenses-part",
+      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
+      "carried_by": [
+        "U.S. Department of Justice"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 2,
+        "few outlets": 2,
+        "fresh": 1,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "382bacd2b3f57aa9",
+      "title": "ICIJ successfully defends source confidentiality in court battle over investigation into Pornhub",
+      "text": "Pornhub's parent company, Aylo, sought a court order that would have muzzled ICIJ's reporting and forced it to reveal the source of confidential records.",
+      "source": "ICIJ",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2026-12-08T00:03:29Z",
+      "url": "https://www.icij.org/news/2026/12/icij-successfully-defends-source-confidentiality-in-court-battle-over-investigation-into-pornhub/",
+      "image_url": "https://media.icij.org/uploads/2026/12/3840px-Hugo_L_Black_US_Courthouse_Birmingham_AL_Northeast_view_20160714_1-e1796687922950.jpg",
+      "carried_by": [
+        "ICIJ"
+      ],
+      "rule_score": 10,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 2,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "44eb10bfcc253f98",
+      "title": "[Ask the Tax Whiz] Stop taxing our patience: Audit the powerful",
+      "text": "Collect better before taxing more. Govern better before demanding greater sacrifices.",
+      "source": "Rappler",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-08T02:25:02Z",
+      "url": "https://www.rappler.com/business/ask-the-tax-whiz-stop-taxing-patience-audit-powerful-respect-filipino-taxpayer/",
+      "image_url": "https://www.youtube.com/embed/rq9tuYWPQfU",
+      "carried_by": [
+        "Rappler"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 4,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "88390d1217cdad57",
+      "title": "Saifuddin says no extra manpower needed for Najib's house arrest, but keeps mum on costs",
+      "text": "Home minister says Prison Department is using existing personnel to enforce house arrest.",
+      "source": "Malaysiakini",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-08T02:03:21Z",
+      "url": "https://www.malaysiakini.com/news/890720-saifuddin-says-no-extra-manpower-needed-for-najibs-house-arrest-but-keeps-mum-on-costs",
+      "image_url": "https://s.malaysiakini.com/i/Tb6aI1RcpqT15RtMFncOapwHew8=/900x0/filters:strip_exif()/file/attachments/orphans/SaifuddinNasutionIsmaildfds_146292.png",
+      "carried_by": [
+        "Malaysiakini"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 4,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
       "key": "4cff330368857899",
       "title": "State Attorneys General Are Looking Into Apple Watch’s Always Listening AI Features",
       "text": "The comments come after 404 Media tested the new Apple Watch features Live Rewind and Siri Recap, which can constantly listen to people around the wearer. In our tests, it captured conversations in a cafe without peoples’ consent.",
@@ -509,33 +536,6 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "8692a5e6f2cd9da2",
-      "title": "Andreas Malm’s Deportation From France Is an All-Out Attack on the Left",
-      "text": "The “How to Blow Up a Pipeline” author’s expulsion for supporting Palestine shows the hollowness of Western powers’ posturing as beacons of freedom. The post Andreas Malm’s Deportation From France Is an All-Out Attack on the Left appeared first on The Intercept .",
-      "source": "The Intercept",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-07T18:23:26Z",
-      "url": "https://theintercept.com/2026/12/07/andreas-malm-arrest-deportation-france/",
-      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/GettyImages-1422672943-e1796660310199.jpg?fit=2850%2C1425",
-      "carried_by": [
-        "The Intercept"
-      ],
-      "rule_score": 8,
-      "why_ranked": {
-        "tier": 3,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
       "key": "dc5057ca14d27508",
       "title": "Pennsylvania Woman Pleads Guilty to Defrauding Minnesota Medicaid Housing Services Program",
       "text": "A Pennsylvania woman pleaded guilty today to defrauding Minnesota’s Housing Stabilization Services (HSS) program out of more than $1.8 million by submitting fraudulent claims for services that were never provided. This case is part of the ongoing collaboration between the U.S. Attorney’s Office for the District of Minnesota and the Health Care Fraud Strike Force to combat prolific fraud on government programs in Minnesota.",
@@ -548,12 +548,12 @@
       "carried_by": [
         "U.S. Department of Justice"
       ],
-      "rule_score": 9,
+      "rule_score": 8,
       "why_ranked": {
         "tier": 3,
         "controversy words": 1,
         "few outlets": 2,
-        "fresh": 2,
+        "fresh": 1,
         "photo": 1
       },
       "found_by": "feed",
@@ -564,15 +564,15 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "d33efdd86fd5f8ac",
-      "title": "Why Trump’s “Board of Peace” Is Sending Moroccan Troops to Gaza",
-      "text": "The long U.S. push for Israeli dominance in the Middle East deepened ties with Morocco — so much that Moroccan soldiers are headed to Rafah. The post Why Trump’s “Board of Peace” Is Sending Moroccan Troops to Gaza appeared first on The Intercept .",
+      "key": "8692a5e6f2cd9da2",
+      "title": "Andreas Malm’s Deportation From France Is an All-Out Attack on the Left",
+      "text": "The “How to Blow Up a Pipeline” author’s expulsion for supporting Palestine shows the hollowness of Western powers’ posturing as beacons of freedom. The post Andreas Malm’s Deportation From France Is an All-Out Attack on the Left appeared first on The Intercept .",
       "source": "The Intercept",
       "source_kind": "investigative",
       "beat": "Money & Power",
-      "published": "2026-12-07T11:07:00Z",
-      "url": "https://theintercept.com/2026/12/07/trump-board-peace-gaza-israel-morocco/",
-      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2307428068-e1796421211967.jpg?fit=3000%2C1500",
+      "published": "2026-12-07T18:23:26Z",
+      "url": "https://theintercept.com/2026/12/07/andreas-malm-arrest-deportation-france/",
+      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/GettyImages-1422672943-e1796660310199.jpg?fit=2850%2C1425",
       "carried_by": [
         "The Intercept"
       ],
@@ -603,12 +603,12 @@
       "carried_by": [
         "U.S. Department of Justice"
       ],
-      "rule_score": 9,
+      "rule_score": 8,
       "why_ranked": {
         "tier": 3,
         "controversy words": 1,
         "few outlets": 2,
-        "fresh": 2,
+        "fresh": 1,
         "photo": 1
       },
       "found_by": "feed",
@@ -686,12 +686,65 @@
       "carried_by": [
         "Retraction Watch"
       ],
-      "rule_score": 8,
+      "rule_score": 7,
       "why_ranked": {
         "tier": 2,
         "controversy words": 1,
         "few outlets": 2,
-        "fresh": 2,
+        "fresh": 1,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "4536f320f71cffce",
+      "title": "SBB Research Group, LLC; Samuel B. Barnett; Matthew Lawrence Aven",
+      "text": "SBB Research Group, LLC; Samuel B. Barnett; Matthew Lawrence Aven",
+      "source": "SEC litigation releases",
+      "source_kind": "primary",
+      "beat": "Courts & Filings",
+      "published": "2026-12-07T19:25:14Z",
+      "url": "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26703",
+      "image_url": null,
+      "carried_by": [
+        "SEC litigation releases"
+      ],
+      "rule_score": 7,
+      "why_ranked": {
+        "tier": 3,
+        "few outlets": 2,
+        "fresh": 2
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "d33efdd86fd5f8ac",
+      "title": "Why Trump’s “Board of Peace” Is Sending Moroccan Troops to Gaza",
+      "text": "The long U.S. push for Israeli dominance in the Middle East deepened ties with Morocco — so much that Moroccan soldiers are headed to Rafah. The post Why Trump’s “Board of Peace” Is Sending Moroccan Troops to Gaza appeared first on The Intercept .",
+      "source": "The Intercept",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2026-12-07T11:07:00Z",
+      "url": "https://theintercept.com/2026/12/07/trump-board-peace-gaza-israel-morocco/",
+      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2307428068-e1796421211967.jpg?fit=3000%2C1500",
+      "carried_by": [
+        "The Intercept"
+      ],
+      "rule_score": 7,
+      "why_ranked": {
+        "tier": 3,
+        "few outlets": 2,
+        "fresh": 1,
         "photo": 1
       },
       "found_by": "feed",
@@ -720,32 +773,6 @@
         "controversy words": 1,
         "few outlets": 2,
         "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "4536f320f71cffce",
-      "title": "SBB Research Group, LLC; Samuel B. Barnett; Matthew Lawrence Aven",
-      "text": "SBB Research Group, LLC; Samuel B. Barnett; Matthew Lawrence Aven",
-      "source": "SEC litigation releases",
-      "source_kind": "primary",
-      "beat": "Courts & Filings",
-      "published": "2026-12-07T19:25:14Z",
-      "url": "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26703",
-      "image_url": null,
-      "carried_by": [
-        "SEC litigation releases"
-      ],
-      "rule_score": 7,
-      "why_ranked": {
-        "tier": 3,
-        "few outlets": 2,
-        "fresh": 2
       },
       "found_by": "feed",
       "scout": null,
@@ -799,32 +826,6 @@
         "tier": 3,
         "few outlets": 2,
         "fresh": 1,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "517cae5fa534e9b4",
-      "title": "Donate to ICIJ",
-      "text": "Support our journalism.",
-      "source": "ICIJ",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": null,
-      "url": "https://www.icij.org/donate/",
-      "image_url": "https://media.icij.org/uploads/2023/12/Give.jpg",
-      "carried_by": [
-        "ICIJ"
-      ],
-      "rule_score": 6,
-      "why_ranked": {
-        "tier": 3,
-        "few outlets": 2,
         "photo": 1
       },
       "found_by": "feed",

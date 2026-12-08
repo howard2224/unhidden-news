@@ -1,6 +1,6 @@
-# Unhidden News shortlist 2026-12-08T02:59Z
+# Unhidden News shortlist 2026-12-08T03:28Z
 
-Made 2026-12-08T02:59:56Z by the rules in `pipeline/rules.json` (no AI). 30 of 209 new finds. Full instructions: `PICKS.md` on the `main` branch.
+Made 2026-12-08T03:28:49Z by the rules in `pipeline/rules.json` (no AI). 30 of 213 new finds. Full instructions: `PICKS.md` on the `main` branch.
 
 ## Your job: pick up to 12 stories, best first
 
@@ -125,15 +125,15 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Thirty-one foreign nationals from South America were indicted in the Western District of Missouri for their role in a sprawling and complex conspiracy to defraud the federal government, health insurance companies, state insurance regulators, and an online testing company.
 
-### 8. Hegseth’s Boat Strike Campaign Has Killed More Than 250 Civilians
-- key: `1d0d54fdb38d6a16`
-- source: The Intercept (investigative), beat Money & Power, published 2026-12-07T17:25:21Z
-- carried by: The Intercept
-- link: https://theintercept.com/2026/12/07/boat-strike-250-deaths/
-- photo: https://theintercept.com/wp-content/uploads/2026/12/Screenshot-2026-12-06-at-8.51.09-PM.jpg?fit=1084%2C564
+### 8. ICIJ successfully defends source confidentiality in court battle over investigation into Pornhub
+- key: `382bacd2b3f57aa9`
+- source: ICIJ (investigative), beat Money & Power, published 2026-12-08T00:03:29Z
+- carried by: ICIJ
+- link: https://www.icij.org/news/2026/12/icij-successfully-defends-source-confidentiality-in-court-battle-over-investigation-into-pornhub/
+- photo: https://media.icij.org/uploads/2026/12/3840px-Hugo_L_Black_US_Courthouse_Birmingham_AL_Northeast_view_20160714_1-e1796687922950.jpg
 - rule score: 10 (tier +3, controversy words +2, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
-- text: “Everything about these attacks is criminal,” a defense official said. “And one day, Hegseth is going to be forced to answer for it.” The post Hegseth’s Boat Strike Campaign Has Killed More Than 250 Civilians appeared first on The Intercept .
+- text: Pornhub's parent company, Aylo, sought a court order that would have muzzled ICIJ's reporting and forced it to reveal the source of confidential records.
 
 ### 9. 2027: Court nullifies NDC governorship candidate’s ticket
 - key: `2c22e641a1be20b5`
@@ -145,7 +145,17 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The court declared that another aspirant, not the one published by INEC, won the party governorship primary in Abia State. The post 2027: Court nullifies NDC governorship candidate’s ticket appeared first on Premium Times Nigeria .
 
-### 10. Police train officers on election security management
+### 10. Hegseth’s Boat Strike Campaign Has Killed More Than 250 Civilians
+- key: `1d0d54fdb38d6a16`
+- source: The Intercept (investigative), beat Money & Power, published 2026-12-07T17:25:21Z
+- carried by: The Intercept
+- link: https://theintercept.com/2026/12/07/boat-strike-250-deaths/
+- photo: https://theintercept.com/wp-content/uploads/2026/12/Screenshot-2026-12-06-at-8.51.09-PM.jpg?fit=1084%2C564
+- rule score: 10 (tier +3, controversy words +2, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: “Everything about these attacks is criminal,” a defense official said. “And one day, Hegseth is going to be forced to answer for it.” The post Hegseth’s Boat Strike Campaign Has Killed More Than 250 Civilians appeared first on The Intercept .
+
+### 11. Police train officers on election security management
 - key: `580fea297cf3b454`
 - source: Premium Times (ground), beat World & Underreported, published 2026-12-07T20:17:06Z
 - carried by: Premium Times
@@ -155,7 +165,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: “Officers were charged to reject inducements, resist political pressure and enforce the law impartially, irrespective of the status or political affiliation of those involved.” The post Police train officers on election security management appeared first on Premium Times Nigeria .
 
-### 11. 2027 Politics Watch: From over 60 pending court cases to 2,363 voter cards found in Lagos
+### 12. 2027 Politics Watch: From over 60 pending court cases to 2,363 voter cards found in Lagos
 - key: `e1b5f850d98df765`
 - source: Premium Times (ground), beat World & Underreported, published 2026-12-07T09:31:58Z
 - carried by: Premium Times
@@ -165,7 +175,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: INEC says it has received full election funding and completed nine of its 14 timetable milestones, as opposition parties seek visa restrictions over alleged judicial misconduct and presidential candidates outline competing economic policies. The post 2027 Politics Watch: From over 60 pending court cases to 2,363 voter cards found in Lagos appeared first on Premium Times Nigeria .
 
-### 12. FACT CHECK: Supreme Court did not order arrest of Raffy and Jocelyn Tulfo
+### 13. FACT CHECK: Supreme Court did not order arrest of Raffy and Jocelyn Tulfo
 - key: `c232aae9e7aea6fc`
 - source: Rappler (ground), beat World & Underreported, published 2026-12-07T08:36:48Z
 - carried by: Rappler
@@ -175,7 +185,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: No reports confirm any active arrest warrants against the couple
 
-### 13. EFF to Supreme Court: Apple Can’t Evade Court Orders Meant to Protect Competition
+### 14. EFF to Supreme Court: Apple Can’t Evade Court Orders Meant to Protect Competition
 - key: `eaafbc5de73e157b`
 - source: EFF (independent), beat Science & Tech, published 2026-12-08T02:58:45Z
 - carried by: EFF
@@ -185,7 +195,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: When you buy a phone, even an iPhone, you should be able to learn about cheaper ways to purchase digital content, including subscriptions, premium app features, ebooks, and games. But for years, Apple has banned app developers from telling users about alternative payment options that could avoid the massive commissions Apple charges for the use of its own payment system. Even after a federal court ordered Apple to stop restricting developers from informing consumers about lower-cost alternatives to Apple’s in-app payment system, Apple imposed new fees and onerous design rules on links to those external payment methods, making them all but impossible for developers to use. Then, Apple asked the Supreme Court to approve its end-run around the trial court’s order. That’s why EFF, along with Public Knowledge and with help from attorney Margaret MacLean and her colleagues at the Lowey...
 
-### 14. Two High Ranking Members of the United Cartels Charged with Drug Trafficking and Firearms Offenses as Part of Homeland Security Task Force Initiative
+### 15. Two High Ranking Members of the United Cartels Charged with Drug Trafficking and Firearms Offenses as Part of Homeland Security Task Force Initiative
 - key: `94d9cf789964dbd7`
 - source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-07T12:00:00Z
 - carried by: U.S. Department of Justice
@@ -195,17 +205,17 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: A federal grand jury in the District of Columbia returned a superseding indictment against Alfonso “Poncho” Fernandez Magallon and Alejandro “Aliquin” Valencia Ochoa, both of Los Reyes, Michoacán, Mexico, and high-ranking members of the United Cartels. Mexican authorities previously arrested Fernandez Magallon and he is currently in Mexican custody.
 
-### 15. ICIJ successfully defends source confidentiality in court battle over investigation into Pornhub
-- key: `382bacd2b3f57aa9`
-- source: ICIJ (investigative), beat Money & Power, published 2026-12-08T00:03:29Z
-- carried by: ICIJ
-- link: https://www.icij.org/news/2026/12/icij-successfully-defends-source-confidentiality-in-court-battle-over-investigation-into-pornhub/
-- photo: https://media.icij.org/uploads/2026/12/3840px-Hugo_L_Black_US_Courthouse_Birmingham_AL_Northeast_view_20160714_1-e1796687922950.jpg
-- rule score: 10 (tier +3, controversy words +2, few outlets +2, fresh +2, photo +1)
+### 16. Mother of Nico Sebastian Roque to fight for justice until the end
+- key: `4afc0a7eae33a234`
+- source: Rappler (ground), beat World & Underreported, published 2026-12-08T03:13:51Z
+- carried by: Rappler
+- link: https://www.rappler.com/people/crimes/nico-sebastian-roque-mother-fight-for-justice/
+- photo: https://www.youtube.com/embed/n8_UYB04krw
+- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
-- text: Pornhub's parent company, Aylo, sought a court order that would have muzzled ICIJ's reporting and forced it to reveal the source of confidential records.
+- text: Nico Sebastian 'Basti' Roque was a very happy kid and a lovable son who had high aspirations in life, his mother Lilian tells Rappler
 
-### 16. [Ask the Tax Whiz] Stop taxing our patience: Audit the powerful
+### 17. [Ask the Tax Whiz] Stop taxing our patience: Audit the powerful
 - key: `44eb10bfcc253f98`
 - source: Rappler (ground), beat World & Underreported, published 2026-12-08T02:25:02Z
 - carried by: Rappler
@@ -214,16 +224,6 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
 - text: Collect better before taxing more. Govern better before demanding greater sacrifices.
-
-### 17. Saifuddin says no extra manpower needed for Najib's house arrest, but keeps mum on costs
-- key: `88390d1217cdad57`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-08T02:03:21Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/890720-saifuddin-says-no-extra-manpower-needed-for-najibs-house-arrest-but-keeps-mum-on-costs
-- photo: https://s.malaysiakini.com/i/Tb6aI1RcpqT15RtMFncOapwHew8=/900x0/filters:strip_exif()/file/attachments/orphans/SaifuddinNasutionIsmaildfds_146292.png
-- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: Home minister says Prison Department is using existing personnel to enforce house arrest.
 
 ### 18. State Attorneys General Are Looking Into Apple Watch’s Always Listening AI Features
 - key: `4cff330368857899`

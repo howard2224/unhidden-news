@@ -1,9 +1,9 @@
 {
-  "shortlist_id": "2026-12-08T02:59Z",
-  "made_at": "2026-12-08T02:59:56Z",
+  "shortlist_id": "2026-12-08T03:28Z",
+  "made_at": "2026-12-08T03:28:49Z",
   "pick_count": 12,
   "how_to_pick": "Read PICKS.md on the main branch. Pick up to pick_count stories, best first, write picks.json on the news-picks branch, add a line to PICKS-LOG.md there, push.",
-  "candidate_count": 209,
+  "candidate_count": 213,
   "candidates": [
     {
       "key": "dfee031c8b38dc24",
@@ -203,17 +203,17 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "1d0d54fdb38d6a16",
-      "title": "Hegseth’s Boat Strike Campaign Has Killed More Than 250 Civilians",
-      "text": "“Everything about these attacks is criminal,” a defense official said. “And one day, Hegseth is going to be forced to answer for it.” The post Hegseth’s Boat Strike Campaign Has Killed More Than 250 Civilians appeared first on The Intercept .",
-      "source": "The Intercept",
+      "key": "382bacd2b3f57aa9",
+      "title": "ICIJ successfully defends source confidentiality in court battle over investigation into Pornhub",
+      "text": "Pornhub's parent company, Aylo, sought a court order that would have muzzled ICIJ's reporting and forced it to reveal the source of confidential records.",
+      "source": "ICIJ",
       "source_kind": "investigative",
       "beat": "Money & Power",
-      "published": "2026-12-07T17:25:21Z",
-      "url": "https://theintercept.com/2026/12/07/boat-strike-250-deaths/",
-      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/Screenshot-2026-12-06-at-8.51.09-PM.jpg?fit=1084%2C564",
+      "published": "2026-12-08T00:03:29Z",
+      "url": "https://www.icij.org/news/2026/12/icij-successfully-defends-source-confidentiality-in-court-battle-over-investigation-into-pornhub/",
+      "image_url": "https://media.icij.org/uploads/2026/12/3840px-Hugo_L_Black_US_Courthouse_Birmingham_AL_Northeast_view_20160714_1-e1796687922950.jpg",
       "carried_by": [
-        "The Intercept"
+        "ICIJ"
       ],
       "rule_score": 10,
       "why_ranked": {
@@ -247,6 +247,34 @@
       "why_ranked": {
         "tier": 4,
         "controversy words": 1,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "1d0d54fdb38d6a16",
+      "title": "Hegseth’s Boat Strike Campaign Has Killed More Than 250 Civilians",
+      "text": "“Everything about these attacks is criminal,” a defense official said. “And one day, Hegseth is going to be forced to answer for it.” The post Hegseth’s Boat Strike Campaign Has Killed More Than 250 Civilians appeared first on The Intercept .",
+      "source": "The Intercept",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2026-12-07T17:25:21Z",
+      "url": "https://theintercept.com/2026/12/07/boat-strike-250-deaths/",
+      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/Screenshot-2026-12-06-at-8.51.09-PM.jpg?fit=1084%2C564",
+      "carried_by": [
+        "The Intercept"
+      ],
+      "rule_score": 10,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 2,
         "few outlets": 2,
         "fresh": 2,
         "photo": 1
@@ -399,22 +427,21 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "382bacd2b3f57aa9",
-      "title": "ICIJ successfully defends source confidentiality in court battle over investigation into Pornhub",
-      "text": "Pornhub's parent company, Aylo, sought a court order that would have muzzled ICIJ's reporting and forced it to reveal the source of confidential records.",
-      "source": "ICIJ",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-08T00:03:29Z",
-      "url": "https://www.icij.org/news/2026/12/icij-successfully-defends-source-confidentiality-in-court-battle-over-investigation-into-pornhub/",
-      "image_url": "https://media.icij.org/uploads/2026/12/3840px-Hugo_L_Black_US_Courthouse_Birmingham_AL_Northeast_view_20160714_1-e1796687922950.jpg",
+      "key": "4afc0a7eae33a234",
+      "title": "Mother of Nico Sebastian Roque to fight for justice until the end",
+      "text": "Nico Sebastian 'Basti' Roque was a very happy kid and a lovable son who had high aspirations in life, his mother Lilian tells Rappler",
+      "source": "Rappler",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-08T03:13:51Z",
+      "url": "https://www.rappler.com/people/crimes/nico-sebastian-roque-mother-fight-for-justice/",
+      "image_url": "https://www.youtube.com/embed/n8_UYB04krw",
       "carried_by": [
-        "ICIJ"
+        "Rappler"
       ],
-      "rule_score": 10,
+      "rule_score": 9,
       "why_ranked": {
-        "tier": 3,
-        "controversy words": 2,
+        "tier": 4,
         "few outlets": 2,
         "fresh": 2,
         "photo": 1
@@ -438,33 +465,6 @@
       "image_url": "https://www.youtube.com/embed/rq9tuYWPQfU",
       "carried_by": [
         "Rappler"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 4,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "88390d1217cdad57",
-      "title": "Saifuddin says no extra manpower needed for Najib's house arrest, but keeps mum on costs",
-      "text": "Home minister says Prison Department is using existing personnel to enforce house arrest.",
-      "source": "Malaysiakini",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-08T02:03:21Z",
-      "url": "https://www.malaysiakini.com/news/890720-saifuddin-says-no-extra-manpower-needed-for-najibs-house-arrest-but-keeps-mum-on-costs",
-      "image_url": "https://s.malaysiakini.com/i/Tb6aI1RcpqT15RtMFncOapwHew8=/900x0/filters:strip_exif()/file/attachments/orphans/SaifuddinNasutionIsmaildfds_146292.png",
-      "carried_by": [
-        "Malaysiakini"
       ],
       "rule_score": 9,
       "why_ranked": {

@@ -1,58 +1,36 @@
 {
-  "shortlist_id": "2026-12-08T03:31Z",
-  "made_at": "2026-12-08T03:31:59Z",
+  "shortlist_id": "2026-12-08T07:35Z",
+  "made_at": "2026-12-08T07:35:10Z",
   "pick_count": 12,
   "how_to_pick": "Read PICKS.md on the main branch. Pick up to pick_count stories, best first, write picks.json on the news-picks branch, add a line to PICKS-LOG.md there, push.",
-  "candidate_count": 213,
+  "candidate_count": 236,
   "candidates": [
     {
-      "key": "dfee031c8b38dc24",
-      "title": "SEC Charges Recently Extradited Russian National in $40 Million Fake CD Investment Scheme",
-      "text": "The Securities and Exchange Commission today charged Viacheslav Slabenko, a Russian national who was recently extradited to the United States, for his alleged role in a long-running fraudulent scheme that used websites offering fake certificates of…",
-      "source": "SEC",
-      "source_kind": "primary",
-      "beat": "Money & Power",
-      "published": "2026-12-07T17:58:00Z",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-124-sec-charges-recently-extradited-russian-national-40-million-fake-cd-investment-scheme",
-      "image_url": "https://www.sec.gov/files/styles/open_graph/public/images/social-media-card-press-release.png?itok=1Ho6-daG",
-      "carried_by": [
-        "SEC"
-      ],
-      "rule_score": 11,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 3,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "0868e1178caca0d8",
-      "title": "Three teachers face 24 charges over SPM leak, court denies bail",
-      "text": "Judge says the highly extraordinary nature of the case warrants bail denial.",
-      "source": "Malaysiakini",
+      "key": "24fcd8f05035580d",
+      "title": "ICC states adopt resolution to mitigate or delay US sanctions",
+      "text": "The ICC says it would create a contact group of member states to engage non-member states 'with immediate priority given to engagement on lifting measures which are threatening the functioning of the court'",
+      "source": "Rappler",
       "source_kind": "ground",
       "beat": "World & Underreported",
-      "published": "2026-12-07T05:25:40Z",
-      "url": "https://www.malaysiakini.com/news/890646-three-teachers-face-24-charges-over-spm-leak-court-denies-bail",
-      "image_url": "https://s.malaysiakini.com/i/i6VPiKFciKeNMgxu41SJ8bwLyd0=/900x0/filters:strip_exif()/file/attachments/orphans/3individuals1_374533.jpg",
+      "published": "2026-12-08T07:17:33Z",
+      "url": "https://www.rappler.com/world/europe/icc-states-resolution-mitigate-delay-us-sanctions/",
+      "image_url": "https://www.rappler.com/tachyon/2026/09/rodrigo-duterte-icc-status-conference-september-16-2026-002-scaled.jpg",
       "carried_by": [
-        "Malaysiakini"
+        "Rappler"
       ],
       "rule_score": 11,
       "why_ranked": {
         "tier": 4,
-        "controversy words": 3,
+        "controversy words": 2,
         "few outlets": 2,
-        "fresh": 1,
+        "fresh": 2,
         "photo": 1
+      },
+      "floor": {
+        "passes": true,
+        "sign_points": 2,
+        "minimum": 2,
+        "reason": "2 sign points, floor 2"
       },
       "found_by": "feed",
       "scout": null,
@@ -62,25 +40,31 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "0d9496c758b29f0e",
-      "title": "SEC Charges Co-Founders, Former CFO, and Tennessee-Based Whiskey Company Uncle Nearest for Fraudulently Inflating Millions of Dollars of Revenue to Attract Private Investors",
-      "text": "The Securities and Exchange Commission today charged co-founders Fawn and Keith Weaver, former CFO Michael Senzaki, and Shelbyville, Tennessee-based whiskey company Uncle Nearest for fraudulently raising more than $136 million from investors, many of…",
-      "source": "SEC",
-      "source_kind": "primary",
+      "key": "382bacd2b3f57aa9",
+      "title": "ICIJ successfully defends source confidentiality in court battle over investigation into Pornhub",
+      "text": "Pornhub's parent company, Aylo, sought a court order that would have muzzled ICIJ's reporting and forced it to reveal the source of confidential records.",
+      "source": "ICIJ",
+      "source_kind": "investigative",
       "beat": "Money & Power",
-      "published": "2026-12-07T17:09:00Z",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-123-sec-charges-co-founders-former-cfo-tennessee-based-whiskey-company-uncle-nearest-fraudulently",
-      "image_url": "https://www.sec.gov/files/styles/open_graph/public/images/social-media-card-press-release.png?itok=1Ho6-daG",
+      "published": "2026-12-08T00:03:29Z",
+      "url": "https://www.icij.org/news/2026/12/icij-successfully-defends-source-confidentiality-in-court-battle-over-investigation-into-pornhub/",
+      "image_url": "https://media.icij.org/uploads/2026/12/3840px-Hugo_L_Black_US_Courthouse_Birmingham_AL_Northeast_view_20160714_1-e1796687922950.jpg",
       "carried_by": [
-        "SEC"
+        "ICIJ"
       ],
-      "rule_score": 11,
+      "rule_score": 10,
       "why_ranked": {
         "tier": 3,
-        "controversy words": 3,
+        "controversy words": 2,
         "few outlets": 2,
         "fresh": 2,
         "photo": 1
+      },
+      "floor": {
+        "passes": true,
+        "sign_points": 2,
+        "minimum": 2,
+        "reason": "2 sign points, floor 2"
       },
       "found_by": "feed",
       "scout": null,
@@ -111,6 +95,12 @@
         "fresh": 2,
         "photo": 1
       },
+      "floor": {
+        "passes": true,
+        "sign_points": 2,
+        "minimum": 2,
+        "reason": "2 sign points, floor 2"
+      },
       "found_by": "feed",
       "scout": null,
       "sidelined": null,
@@ -139,6 +129,12 @@
         "fresh": 1,
         "photo": 1
       },
+      "floor": {
+        "passes": true,
+        "sign_points": 3,
+        "minimum": 2,
+        "reason": "3 sign points, floor 2"
+      },
       "found_by": "feed",
       "scout": null,
       "sidelined": null,
@@ -147,15 +143,15 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "fdba4573a7a1df4c",
-      "title": "Betrayal of national trust: Academic draws parallel between SPM leak and 1MDB",
-      "text": "Tajuddin opines both episodes point to a common malaise.",
+      "key": "804bd160ef80ac4c",
+      "title": "Poor contracts, weak oversight among five recurring govt failings – PAC",
+      "text": "Mas Ermieyati says issues will undermine fiscal stability and investor confidence.",
       "source": "Malaysiakini",
       "source_kind": "ground",
       "beat": "World & Underreported",
-      "published": "2026-12-07T23:00:00Z",
-      "url": "https://www.malaysiakini.com/news/890712-academic-draws-1mdb-parallel-asks-if-spm-leak-culprits-will-get-fundraiser-or-house-arrest",
-      "image_url": "https://s.malaysiakini.com/i/RoKQMaCRokkWEEObBzT8B9dY__E=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/04/6dccec7af884c921bf3f18910c7d1a81.jpg",
+      "published": "2026-12-08T06:30:19Z",
+      "url": "https://www.malaysiakini.com/news/890747-poor-contracts-weak-oversight-among-five-recurring-govt-failings-pac",
+      "image_url": "https://s.malaysiakini.com/i/eWgHmQoYN5MApSpgQy7s7Bi8h2Q=/900x0/filters:strip_exif()/file/attachments/orphans/57567567567_683879.jpg",
       "carried_by": [
         "Malaysiakini"
       ],
@@ -166,6 +162,46 @@
         "few outlets": 2,
         "fresh": 2,
         "photo": 1
+      },
+      "floor": {
+        "passes": false,
+        "sign_points": 1,
+        "minimum": 2,
+        "reason": "only 1 hidden or controversial sign points, the floor is 2: routine news, not published"
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "dfee031c8b38dc24",
+      "title": "SEC Charges Recently Extradited Russian National in $40 Million Fake CD Investment Scheme",
+      "text": "The Securities and Exchange Commission today charged Viacheslav Slabenko, a Russian national who was recently extradited to the United States, for his alleged role in a long-running fraudulent scheme that used websites offering fake certificates of…",
+      "source": "SEC",
+      "source_kind": "primary",
+      "beat": "Money & Power",
+      "published": "2026-12-07T17:58:00Z",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-124-sec-charges-recently-extradited-russian-national-40-million-fake-cd-investment-scheme",
+      "image_url": "https://www.sec.gov/files/styles/open_graph/public/images/social-media-card-press-release.png?itok=1Ho6-daG",
+      "carried_by": [
+        "SEC"
+      ],
+      "rule_score": 10,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 3,
+        "few outlets": 2,
+        "fresh": 1,
+        "photo": 1
+      },
+      "floor": {
+        "passes": true,
+        "sign_points": 3,
+        "minimum": 2,
+        "reason": "3 sign points, floor 2"
       },
       "found_by": "feed",
       "scout": null,
@@ -195,6 +231,12 @@
         "fresh": 1,
         "photo": 1
       },
+      "floor": {
+        "passes": true,
+        "sign_points": 3,
+        "minimum": 2,
+        "reason": "3 sign points, floor 2"
+      },
       "found_by": "feed",
       "scout": null,
       "sidelined": null,
@@ -203,25 +245,167 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "382bacd2b3f57aa9",
-      "title": "ICIJ successfully defends source confidentiality in court battle over investigation into Pornhub",
-      "text": "Pornhub's parent company, Aylo, sought a court order that would have muzzled ICIJ's reporting and forced it to reveal the source of confidential records.",
-      "source": "ICIJ",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-08T00:03:29Z",
-      "url": "https://www.icij.org/news/2026/12/icij-successfully-defends-source-confidentiality-in-court-battle-over-investigation-into-pornhub/",
-      "image_url": "https://media.icij.org/uploads/2026/12/3840px-Hugo_L_Black_US_Courthouse_Birmingham_AL_Northeast_view_20160714_1-e1796687922950.jpg",
+      "key": "d2a14037a98e28ee",
+      "title": "Court bars permanent release of Shamsul's passport, but he can have it back for now",
+      "text": "PM's former aide applied to retrieve his passport for work trips abroad.",
+      "source": "Malaysiakini",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-08T05:51:02Z",
+      "url": "https://www.malaysiakini.com/news/890744-court-bars-permanent-release-of-shamsuls-passport-but-he-can-have-it-back-for-now",
+      "image_url": "https://s.malaysiakini.com/i/gV71Rfx2Vo2LWk-iVZ--ymxEiRc=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/1e5f84c3e474469ae988e0d1e70cc7fd.jpg",
       "carried_by": [
-        "ICIJ"
+        "Malaysiakini"
+      ],
+      "rule_score": 10,
+      "why_ranked": {
+        "tier": 4,
+        "controversy words": 1,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "floor": {
+        "passes": false,
+        "sign_points": 1,
+        "minimum": 2,
+        "reason": "only 1 hidden or controversial sign points, the floor is 2: routine news, not published"
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "0d9496c758b29f0e",
+      "title": "SEC Charges Co-Founders, Former CFO, and Tennessee-Based Whiskey Company Uncle Nearest for Fraudulently Inflating Millions of Dollars of Revenue to Attract Private Investors",
+      "text": "The Securities and Exchange Commission today charged co-founders Fawn and Keith Weaver, former CFO Michael Senzaki, and Shelbyville, Tennessee-based whiskey company Uncle Nearest for fraudulently raising more than $136 million from investors, many of…",
+      "source": "SEC",
+      "source_kind": "primary",
+      "beat": "Money & Power",
+      "published": "2026-12-07T17:09:00Z",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-123-sec-charges-co-founders-former-cfo-tennessee-based-whiskey-company-uncle-nearest-fraudulently",
+      "image_url": "https://www.sec.gov/files/styles/open_graph/public/images/social-media-card-press-release.png?itok=1Ho6-daG",
+      "carried_by": [
+        "SEC"
       ],
       "rule_score": 10,
       "why_ranked": {
         "tier": 3,
-        "controversy words": 2,
+        "controversy words": 3,
+        "few outlets": 2,
+        "fresh": 1,
+        "photo": 1
+      },
+      "floor": {
+        "passes": true,
+        "sign_points": 3,
+        "minimum": 2,
+        "reason": "3 sign points, floor 2"
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "427cb70b84ca6fee",
+      "title": "DFA goes on the defensive amid calls for Lazaro’s replacement",
+      "text": "Malacañang defends the foreign secretary from calls for her replacement. But confusion over seeming misalignment in the Philippines' approach and rhetoric toward China persist.",
+      "source": "Rappler",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-08T05:26:38Z",
+      "url": "https://www.rappler.com/newsbreak/inside-track/department-foreign-affairs-defensive/",
+      "image_url": "https://www.rappler.com/tachyon/2025/05/newsbreak-inside-track.jpeg",
+      "carried_by": [
+        "Rappler"
+      ],
+      "rule_score": 10,
+      "why_ranked": {
+        "tier": 4,
+        "hidden words": 1,
         "few outlets": 2,
         "fresh": 2,
         "photo": 1
+      },
+      "floor": {
+        "passes": false,
+        "sign_points": 1,
+        "minimum": 2,
+        "reason": "only 1 hidden or controversial sign points, the floor is 2: routine news, not published"
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "1604a4c8ca085c4e",
+      "title": "Life cut short: 13-year-old among suspects charged with murder over NY subway beating of Chinese immigrant",
+      "text": "The victim died from his wounds 9 days after the brutal crime.",
+      "source": "Malaysiakini",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-08T04:42:16Z",
+      "url": "https://www.malaysiakini.com/news/890732-life-cut-short-13-year-old-among-suspects-charged-with-murder-over-ny-subway-beating-of-chinese-immigrant",
+      "image_url": "https://s.malaysiakini.com/i/SfyFz2-O5AoxO9N9P_Rc6DPk4hM=/900x0/filters:strip_exif()/file/attachments/orphans/LiangJieCai1_587630.jpg",
+      "carried_by": [
+        "Malaysiakini"
+      ],
+      "rule_score": 10,
+      "why_ranked": {
+        "tier": 4,
+        "controversy words": 1,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "floor": {
+        "passes": false,
+        "sign_points": 1,
+        "minimum": 2,
+        "reason": "only 1 hidden or controversial sign points, the floor is 2: routine news, not published"
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "fdba4573a7a1df4c",
+      "title": "Betrayal of national trust: Academic draws parallel between SPM leak and 1MDB",
+      "text": "Tajuddin opines both episodes point to a common malaise.",
+      "source": "Malaysiakini",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-07T23:00:00Z",
+      "url": "https://www.malaysiakini.com/news/890712-academic-draws-1mdb-parallel-asks-if-spm-leak-culprits-will-get-fundraiser-or-house-arrest",
+      "image_url": "https://s.malaysiakini.com/i/RoKQMaCRokkWEEObBzT8B9dY__E=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/04/6dccec7af884c921bf3f18910c7d1a81.jpg",
+      "carried_by": [
+        "Malaysiakini"
+      ],
+      "rule_score": 10,
+      "why_ranked": {
+        "tier": 4,
+        "controversy words": 1,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "floor": {
+        "passes": false,
+        "sign_points": 1,
+        "minimum": 2,
+        "reason": "only 1 hidden or controversial sign points, the floor is 2: routine news, not published"
       },
       "found_by": "feed",
       "scout": null,
@@ -251,33 +435,11 @@
         "fresh": 2,
         "photo": 1
       },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "1d0d54fdb38d6a16",
-      "title": "Hegseth’s Boat Strike Campaign Has Killed More Than 250 Civilians",
-      "text": "“Everything about these attacks is criminal,” a defense official said. “And one day, Hegseth is going to be forced to answer for it.” The post Hegseth’s Boat Strike Campaign Has Killed More Than 250 Civilians appeared first on The Intercept .",
-      "source": "The Intercept",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-07T17:25:21Z",
-      "url": "https://theintercept.com/2026/12/07/boat-strike-250-deaths/",
-      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/Screenshot-2026-12-06-at-8.51.09-PM.jpg?fit=1084%2C564",
-      "carried_by": [
-        "The Intercept"
-      ],
-      "rule_score": 10,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 2,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
+      "floor": {
+        "passes": false,
+        "sign_points": 1,
+        "minimum": 2,
+        "reason": "only 1 hidden or controversial sign points, the floor is 2: routine news, not published"
       },
       "found_by": "feed",
       "scout": null,
@@ -307,6 +469,12 @@
         "fresh": 2,
         "photo": 1
       },
+      "floor": {
+        "passes": false,
+        "sign_points": 1,
+        "minimum": 2,
+        "reason": "only 1 hidden or controversial sign points, the floor is 2: routine news, not published"
+      },
       "found_by": "feed",
       "scout": null,
       "sidelined": null,
@@ -335,33 +503,11 @@
         "fresh": 1,
         "photo": 1
       },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "c232aae9e7aea6fc",
-      "title": "FACT CHECK: Supreme Court did not order arrest of Raffy and Jocelyn Tulfo",
-      "text": "No reports confirm any active arrest warrants against the couple",
-      "source": "Rappler",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-07T08:36:48Z",
-      "url": "https://www.rappler.com/newsbreak/fact-check/supreme-court-no-order-arrest-raffy-jocelyn-tulfo/",
-      "image_url": "https://www.rappler.com/tachyon/2026/12/2023-fact-check-full-post-raffy-jocelyn-tulfo-arrest.jpg",
-      "carried_by": [
-        "Rappler"
-      ],
-      "rule_score": 10,
-      "why_ranked": {
-        "tier": 4,
-        "controversy words": 2,
-        "few outlets": 2,
-        "fresh": 1,
-        "photo": 1
+      "floor": {
+        "passes": true,
+        "sign_points": 2,
+        "minimum": 2,
+        "reason": "2 sign points, floor 2"
       },
       "found_by": "feed",
       "scout": null,
@@ -391,6 +537,12 @@
         "fresh": 2,
         "photo": 1
       },
+      "floor": {
+        "passes": true,
+        "sign_points": 2,
+        "minimum": 2,
+        "reason": "2 sign points, floor 2"
+      },
       "found_by": "feed",
       "scout": null,
       "sidelined": null,
@@ -419,32 +571,11 @@
         "fresh": 1,
         "photo": 1
       },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "4afc0a7eae33a234",
-      "title": "Mother of Nico Sebastian Roque to fight for justice until the end",
-      "text": "Nico Sebastian 'Basti' Roque was a very happy kid and a lovable son who had high aspirations in life, his mother Lilian tells Rappler",
-      "source": "Rappler",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-08T03:13:51Z",
-      "url": "https://www.rappler.com/people/crimes/nico-sebastian-roque-mother-fight-for-justice/",
-      "image_url": "https://www.youtube.com/embed/n8_UYB04krw",
-      "carried_by": [
-        "Rappler"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 4,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
+      "floor": {
+        "passes": true,
+        "sign_points": 2,
+        "minimum": 2,
+        "reason": "2 sign points, floor 2"
       },
       "found_by": "feed",
       "scout": null,
@@ -454,79 +585,31 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "44eb10bfcc253f98",
-      "title": "[Ask the Tax Whiz] Stop taxing our patience: Audit the powerful",
-      "text": "Collect better before taxing more. Govern better before demanding greater sacrifices.",
-      "source": "Rappler",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-08T02:25:02Z",
-      "url": "https://www.rappler.com/business/ask-the-tax-whiz-stop-taxing-patience-audit-powerful-respect-filipino-taxpayer/",
-      "image_url": "https://www.youtube.com/embed/rq9tuYWPQfU",
-      "carried_by": [
-        "Rappler"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 4,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "4cff330368857899",
-      "title": "State Attorneys General Are Looking Into Apple Watch’s Always Listening AI Features",
-      "text": "The comments come after 404 Media tested the new Apple Watch features Live Rewind and Siri Recap, which can constantly listen to people around the wearer. In our tests, it captured conversations in a cafe without peoples’ consent.",
-      "source": "404 Media",
+      "key": "1d0d54fdb38d6a16",
+      "title": "Hegseth’s Boat Strike Campaign Has Killed More Than 250 Civilians",
+      "text": "“Everything about these attacks is criminal,” a defense official said. “And one day, Hegseth is going to be forced to answer for it.” The post Hegseth’s Boat Strike Campaign Has Killed More Than 250 Civilians appeared first on The Intercept .",
+      "source": "The Intercept",
       "source_kind": "investigative",
-      "beat": "Science & Tech",
-      "published": "2026-12-07T15:51:01Z",
-      "url": "https://www.404media.co/state-attorneys-general-are-looking-into-apple-watchs-always-listening-ai-features/",
-      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/02-1.jpg",
+      "beat": "Money & Power",
+      "published": "2026-12-07T17:25:21Z",
+      "url": "https://theintercept.com/2026/12/07/boat-strike-250-deaths/",
+      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/Screenshot-2026-12-06-at-8.51.09-PM.jpg?fit=1084%2C564",
       "carried_by": [
-        "404 Media"
+        "The Intercept"
       ],
-      "rule_score": 8,
+      "rule_score": 9,
       "why_ranked": {
         "tier": 3,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "09fd727ffca3bd1f",
-      "title": "We Tested 20 Apps That Claim to Find Hidden Cameras: They Were Confusing, Often Unreliable, and Sometimes Useless",
-      "text": "While surveillance is widespread in public spaces , most people expect privacy in their own homes, or in places they stay temporarily. Yet people have reported finding hidden cameras in Airbnbs, disguised as or within smoke detectors , clocks , alarm clocks , cell phone chargers , and even light bulbs. People experiencing intimate partner violence face the threat of these devices being hidden in their homes, giving their abuser access to sensitive conversations, video of other people in the home, or other information they’d like to remain private. Cameras of all sizes are easy to buy and install. As cybersecurity educators, we are regularly contacted by people who are concerned about the potential of recording devices in their home. A seemingly obvious solution to this threat is to use an app to detect the hidden cameras, and we’ve been asked if we recommend the use of these tools. We...",
-      "source": "EFF",
-      "source_kind": "independent",
-      "beat": "Science & Tech",
-      "published": "2026-12-07T04:25:27Z",
-      "url": "https://www.eff.org/deeplinks/2026/12/we-tested-20-apps-claim-find-hidden-cameras-they-were-confusing-often-unreliable",
-      "image_url": "https://www.eff.org/files/banner_library/hiddensurveillancecameras-appsearch.jpg",
-      "carried_by": [
-        "EFF"
-      ],
-      "rule_score": 8,
-      "why_ranked": {
-        "tier": 2,
         "controversy words": 2,
         "few outlets": 2,
         "fresh": 1,
         "photo": 1
+      },
+      "floor": {
+        "passes": true,
+        "sign_points": 2,
+        "minimum": 2,
+        "reason": "2 sign points, floor 2"
       },
       "found_by": "feed",
       "scout": null,
@@ -556,60 +639,11 @@
         "fresh": 1,
         "photo": 1
       },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "8692a5e6f2cd9da2",
-      "title": "Andreas Malm’s Deportation From France Is an All-Out Attack on the Left",
-      "text": "The “How to Blow Up a Pipeline” author’s expulsion for supporting Palestine shows the hollowness of Western powers’ posturing as beacons of freedom. The post Andreas Malm’s Deportation From France Is an All-Out Attack on the Left appeared first on The Intercept .",
-      "source": "The Intercept",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-07T18:23:26Z",
-      "url": "https://theintercept.com/2026/12/07/andreas-malm-arrest-deportation-france/",
-      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/GettyImages-1422672943-e1796660310199.jpg?fit=2850%2C1425",
-      "carried_by": [
-        "The Intercept"
-      ],
-      "rule_score": 8,
-      "why_ranked": {
-        "tier": 3,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "f2d988a04e4a83ba",
-      "title": "Colorado Man Convicted of Multiple Child Sexual Abuse Material Offenses, Including Production of SI-Generated Material",
-      "text": "Jon Carl Anderhub, 66, of Golden, Colorado, was convicted by a jury in the District of Colorado of two counts of receipt of child sexual abuse material (CSAM), one count of possession of CSAM, one count of access with intent to view CSAM, one count of production of obscene visual depictions of a minor engaging in sexually explicit conduct, and one count of possession of obscene visual depictions of a minor engaging in sexually explicit conduct.",
-      "source": "U.S. Department of Justice",
-      "source_kind": "primary",
-      "beat": "Courts & Filings",
-      "published": "2026-12-07T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/colorado-man-convicted-multiple-child-sexual-abuse-material-offenses-including-production-si",
-      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
-      "carried_by": [
-        "U.S. Department of Justice"
-      ],
-      "rule_score": 8,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 1,
-        "few outlets": 2,
-        "fresh": 1,
-        "photo": 1
+      "floor": {
+        "passes": false,
+        "sign_points": 1,
+        "minimum": 2,
+        "reason": "only 1 hidden or controversial sign points, the floor is 2: routine news, not published"
       },
       "found_by": "feed",
       "scout": null,
@@ -639,6 +673,46 @@
         "fresh": 1,
         "photo": 1
       },
+      "floor": {
+        "passes": false,
+        "sign_points": 1,
+        "minimum": 2,
+        "reason": "only 1 hidden or controversial sign points, the floor is 2: routine news, not published"
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "f2d988a04e4a83ba",
+      "title": "Colorado Man Convicted of Multiple Child Sexual Abuse Material Offenses, Including Production of SI-Generated Material",
+      "text": "Jon Carl Anderhub, 66, of Golden, Colorado, was convicted by a jury in the District of Colorado of two counts of receipt of child sexual abuse material (CSAM), one count of possession of CSAM, one count of access with intent to view CSAM, one count of production of obscene visual depictions of a minor engaging in sexually explicit conduct, and one count of possession of obscene visual depictions of a minor engaging in sexually explicit conduct.",
+      "source": "U.S. Department of Justice",
+      "source_kind": "primary",
+      "beat": "Courts & Filings",
+      "published": "2026-12-07T12:00:00Z",
+      "url": "https://www.justice.gov/opa/pr/colorado-man-convicted-multiple-child-sexual-abuse-material-offenses-including-production-si",
+      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
+      "carried_by": [
+        "U.S. Department of Justice"
+      ],
+      "rule_score": 8,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 1,
+        "few outlets": 2,
+        "fresh": 1,
+        "photo": 1
+      },
+      "floor": {
+        "passes": false,
+        "sign_points": 1,
+        "minimum": 2,
+        "reason": "only 1 hidden or controversial sign points, the floor is 2: routine news, not published"
+      },
       "found_by": "feed",
       "scout": null,
       "sidelined": null,
@@ -665,6 +739,45 @@
         "few outlets": 2,
         "fresh": 2,
         "photo": 1
+      },
+      "floor": {
+        "passes": false,
+        "sign_points": 0,
+        "minimum": 2,
+        "reason": "only 0 hidden or controversial sign points, the floor is 2: routine news, not published"
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "4cff330368857899",
+      "title": "State Attorneys General Are Looking Into Apple Watch’s Always Listening AI Features",
+      "text": "The comments come after 404 Media tested the new Apple Watch features Live Rewind and Siri Recap, which can constantly listen to people around the wearer. In our tests, it captured conversations in a cafe without peoples’ consent.",
+      "source": "404 Media",
+      "source_kind": "investigative",
+      "beat": "Science & Tech",
+      "published": "2026-12-07T15:51:01Z",
+      "url": "https://www.404media.co/state-attorneys-general-are-looking-into-apple-watchs-always-listening-ai-features/",
+      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/02-1.jpg",
+      "carried_by": [
+        "404 Media"
+      ],
+      "rule_score": 7,
+      "why_ranked": {
+        "tier": 3,
+        "few outlets": 2,
+        "fresh": 1,
+        "photo": 1
+      },
+      "floor": {
+        "passes": false,
+        "sign_points": 0,
+        "minimum": 2,
+        "reason": "only 0 hidden or controversial sign points, the floor is 2: routine news, not published"
       },
       "found_by": "feed",
       "scout": null,
@@ -694,6 +807,12 @@
         "fresh": 1,
         "photo": 1
       },
+      "floor": {
+        "passes": false,
+        "sign_points": 1,
+        "minimum": 2,
+        "reason": "only 1 hidden or controversial sign points, the floor is 2: routine news, not published"
+      },
       "found_by": "feed",
       "scout": null,
       "sidelined": null,
@@ -702,23 +821,63 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "4536f320f71cffce",
-      "title": "SBB Research Group, LLC; Samuel B. Barnett; Matthew Lawrence Aven",
-      "text": "SBB Research Group, LLC; Samuel B. Barnett; Matthew Lawrence Aven",
-      "source": "SEC litigation releases",
-      "source_kind": "primary",
-      "beat": "Courts & Filings",
-      "published": "2026-12-07T19:25:14Z",
-      "url": "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26703",
-      "image_url": null,
+      "key": "8692a5e6f2cd9da2",
+      "title": "Andreas Malm’s Deportation From France Is an All-Out Attack on the Left",
+      "text": "The “How to Blow Up a Pipeline” author’s expulsion for supporting Palestine shows the hollowness of Western powers’ posturing as beacons of freedom. The post Andreas Malm’s Deportation From France Is an All-Out Attack on the Left appeared first on The Intercept .",
+      "source": "The Intercept",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2026-12-07T18:23:26Z",
+      "url": "https://theintercept.com/2026/12/07/andreas-malm-arrest-deportation-france/",
+      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/GettyImages-1422672943-e1796660310199.jpg?fit=2850%2C1425",
       "carried_by": [
-        "SEC litigation releases"
+        "The Intercept"
       ],
       "rule_score": 7,
       "why_ranked": {
         "tier": 3,
         "few outlets": 2,
-        "fresh": 2
+        "fresh": 1,
+        "photo": 1
+      },
+      "floor": {
+        "passes": false,
+        "sign_points": 0,
+        "minimum": 2,
+        "reason": "only 0 hidden or controversial sign points, the floor is 2: routine news, not published"
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "09fd727ffca3bd1f",
+      "title": "We Tested 20 Apps That Claim to Find Hidden Cameras: They Were Confusing, Often Unreliable, and Sometimes Useless",
+      "text": "While surveillance is widespread in public spaces , most people expect privacy in their own homes, or in places they stay temporarily. Yet people have reported finding hidden cameras in Airbnbs, disguised as or within smoke detectors , clocks , alarm clocks , cell phone chargers , and even light bulbs. People experiencing intimate partner violence face the threat of these devices being hidden in their homes, giving their abuser access to sensitive conversations, video of other people in the home, or other information they’d like to remain private. Cameras of all sizes are easy to buy and install. As cybersecurity educators, we are regularly contacted by people who are concerned about the potential of recording devices in their home. A seemingly obvious solution to this threat is to use an app to detect the hidden cameras, and we’ve been asked if we recommend the use of these tools. We...",
+      "source": "EFF",
+      "source_kind": "independent",
+      "beat": "Science & Tech",
+      "published": "2026-12-07T04:25:27Z",
+      "url": "https://www.eff.org/deeplinks/2026/12/we-tested-20-apps-claim-find-hidden-cameras-they-were-confusing-often-unreliable",
+      "image_url": "https://www.eff.org/files/banner_library/hiddensurveillancecameras-appsearch.jpg",
+      "carried_by": [
+        "EFF"
+      ],
+      "rule_score": 7,
+      "why_ranked": {
+        "tier": 2,
+        "controversy words": 2,
+        "few outlets": 2,
+        "photo": 1
+      },
+      "floor": {
+        "passes": true,
+        "sign_points": 2,
+        "minimum": 2,
+        "reason": "2 sign points, floor 2"
       },
       "found_by": "feed",
       "scout": null,
@@ -747,32 +906,11 @@
         "fresh": 1,
         "photo": 1
       },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "2fba1c892806e000",
-      "title": "This Animal Can Live Longer Than 1,000 Years, Scientists Discover",
-      "text": "A pair of new studies probe the mysteries of anhydrobiosis, a state of suspended animation that allows tardigrades to endure without water for decades, or perhaps centuries.",
-      "source": "404 Media",
-      "source_kind": "investigative",
-      "beat": "Science & Tech",
-      "published": "2026-12-06T04:41:24Z",
-      "url": "https://www.404media.co/this-animal-can-live-longer-than-1-000-years-scientists-discover/",
-      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/data-src-image-dc490000-39e5-4fb6-894b-43350902a308-1.jpeg",
-      "carried_by": [
-        "404 Media"
-      ],
-      "rule_score": 7,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 1,
-        "few outlets": 2,
-        "photo": 1
+      "floor": {
+        "passes": false,
+        "sign_points": 0,
+        "minimum": 2,
+        "reason": "only 0 hidden or controversial sign points, the floor is 2: routine news, not published"
       },
       "found_by": "feed",
       "scout": null,
@@ -801,6 +939,12 @@
         "fresh": 1,
         "photo": 1
       },
+      "floor": {
+        "passes": false,
+        "sign_points": 0,
+        "minimum": 2,
+        "reason": "only 0 hidden or controversial sign points, the floor is 2: routine news, not published"
+      },
       "found_by": "feed",
       "scout": null,
       "sidelined": null,
@@ -827,6 +971,44 @@
         "few outlets": 2,
         "fresh": 1,
         "photo": 1
+      },
+      "floor": {
+        "passes": false,
+        "sign_points": 0,
+        "minimum": 2,
+        "reason": "only 0 hidden or controversial sign points, the floor is 2: routine news, not published"
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "4536f320f71cffce",
+      "title": "SBB Research Group, LLC; Samuel B. Barnett; Matthew Lawrence Aven",
+      "text": "SBB Research Group, LLC; Samuel B. Barnett; Matthew Lawrence Aven",
+      "source": "SEC litigation releases",
+      "source_kind": "primary",
+      "beat": "Courts & Filings",
+      "published": "2026-12-07T19:25:14Z",
+      "url": "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26703",
+      "image_url": null,
+      "carried_by": [
+        "SEC litigation releases"
+      ],
+      "rule_score": 6,
+      "why_ranked": {
+        "tier": 3,
+        "few outlets": 2,
+        "fresh": 1
+      },
+      "floor": {
+        "passes": false,
+        "sign_points": 0,
+        "minimum": 2,
+        "reason": "only 0 hidden or controversial sign points, the floor is 2: routine news, not published"
       },
       "found_by": "feed",
       "scout": null,

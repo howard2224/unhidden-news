@@ -13,6 +13,8 @@ Two steps, both run by pipeline/run.sh:
       Reads picks.json from the news-picks branch, where an AI wrote up to 12 picks from
       the shortlist (how: PICKS.md). If that batch is new, enters this run's share of it
       (best first, inside the daily cap) in build/input/repo-picks.json for the publish.
+      A pick with no real hidden or controversial sign (rules.json hidden_floor) is skipped with
+      a logged reason and never counts toward the day's cap.
       With --require (the six-hour publish runs) it fails loudly when no batch has come
       in for more than 7 hours, so a missed pick never passes silently.
 
@@ -105,6 +107,37 @@ def score_parts(find, finds, rules, now):
     if find.get("image_url"):
         parts["photo"] = 1
     return {k: v for k, v in parts.items() if v}
+
+
+# The hidden-sign floor (Will, 2026-12-07: "if only 6 happens that are worth it.. how do we stop the
+# scouts from picking filler?"). The ranking above only orders stories; this is the hard bar.
+# SIGN_PARTS are the score parts that are a real hidden or controversial sign. "few outlets" is
+# left out on purpose: almost every feed item is carried by one outlet, so it proves nothing.
+SIGN_PARTS = ("sidelined", "hidden words", "controversy words", "routine")
+
+
+def sign_points(parts):
+    """Points from real hidden or controversial signs only: a scout's sidelined proof, hidden
+    words and controversy words, less the routine-announcement penalty. Tier, freshness, a photo
+    and how few outlets carried a story never count."""
+    return sum(v for k, v in parts.items() if k in SIGN_PARTS)
+
+
+def floor_check(find, finds, rules, now):
+    """The floor for one find: (passes, points, minimum, reason). With no hidden_floor in
+    rules.json the floor is off. A beat listed in exempt_beats (Good News) is not held to it,
+    judged by the find's own beat, never the picker's."""
+    floor = rules.get("hidden_floor") or {}
+    minimum = int(floor.get("min_sign_points", 0))
+    points = sign_points(score_parts(find, finds, rules, now))
+    if minimum <= 0:
+        return True, points, minimum, "floor off"
+    if find.get("beat") in (floor.get("exempt_beats") or []):
+        return True, points, minimum, f"{find.get('beat')} beat is exempt from the floor"
+    if points >= minimum:
+        return True, points, minimum, f"{points} sign points, floor {minimum}"
+    return False, points, minimum, (f"only {points} hidden or controversial sign points, the floor is "
+                                    f"{minimum}: routine news, not published")
 
 
 def coverage(find, finds):
@@ -312,6 +345,8 @@ def make_shortlist(now=None, fetcher=C.fetch):
             "url": f["url"], "image_url": f.get("image_url"), "carried_by": f.get("coverage", [f["source_name"]]),
             "rule_score": score(f, finds, rules, now),
             "why_ranked": score_parts(f, finds, rules, now),
+            "floor": dict(zip(("passes", "sign_points", "minimum", "reason"),
+                              floor_check(f, finds, rules, now))),
             "found_by": f.get("found_by", "feed"), "scout": f.get("scout"),
             "sidelined": f.get("sidelined"), "fact_label": f.get("fact_label"),
             "sources": f.get("sources") or [], "confirmation": "Unconfirmed"} for f in short],
@@ -323,6 +358,18 @@ def make_shortlist(now=None, fetcher=C.fetch):
     C.save_finds(finds)
     print(f"SHORTLIST: {len(short)} of {len(cands)} new finds ranked by rules (shortlist {doc['shortlist_id']})")
     return 0, doc
+
+
+def floor_lines(rules):
+    floor = rules.get("hidden_floor") or {}
+    if int(floor.get("min_sign_points", 0)) <= 0:
+        return []
+    return [f"The hidden-sign floor (hard rule): a story must carry at least {floor['min_sign_points']} points of "
+            "real hidden or controversial signs (a scout's sidelined proof, hidden words, controversy words, less "
+            "the routine penalty) or the pipeline refuses to publish it, even if you pick it. Tier, freshness, a "
+            "photo and few outlets do not count. Candidates marked BELOW THE FLOOR are routine: do not pick them. "
+            "Fewer than 12 picks, or none, is the right answer on a quiet day. Exempt beats: "
+            + (", ".join(floor.get("exempt_beats") or []) or "none") + "."]
 
 
 def shortlist_md(doc, rules):
@@ -376,6 +423,8 @@ def shortlist_md(doc, rules):
         "carried everywhere sink. Each candidate shows why it ranked. Every story stays Unconfirmed until "
         "checked.",
         "",
+        *floor_lines(rules),
+        "",
         "## Candidates (rule rank order, most hidden first)",
         "",
     ]
@@ -388,6 +437,8 @@ def shortlist_md(doc, rules):
             f"- link: {c['url']}",
             f"- photo: {c['image_url'] or 'none'}",
             f"- rule score: {c['rule_score']} ({', '.join(f'{k} {v:+d}' for k, v in c.get('why_ranked', {}).items())})",
+            *([f"- hidden-sign floor: {'passes' if c['floor']['passes'] else 'BELOW THE FLOOR, do not pick'}: "
+               f"{c['floor']['reason']}"] if c.get("floor") else []),
             *([f"- found by: {c['scout']} scout (investigator), {c.get('fact_label') or 'no label'}"] if c.get("scout") else []),
             *([f"- sidelined: {c['sidelined'].get('sign')}: {c['sidelined'].get('evidence')}"] if c.get("sidelined") else []),
             *[f"- source: {x.get('url')} shows {x.get('shows')}" for x in (c.get("sources") or [])[:4]],
@@ -471,10 +522,31 @@ def apply_picks(now=None, require=False):
                    "in_batch": len(batch.get("picks") or []), "usable": len(picks), "problems": problems})
     for msg in problems:
         print(f"PICKS note: {msg}")
+    # The hidden-sign floor: a pick with no real hidden or controversial sign is skipped here, so it
+    # never counts toward the day's cap (Will, 2026-12-07).
+    by_find = {f["key"]: f for f in finds}
+    kept, below = [], []
+    for p in picks:
+        ok, points, minimum, why = floor_check(by_find[p["key"]], finds, rules, now)
+        if ok:
+            kept.append(p)
+        else:
+            below.append({"key": p["key"], "headline": p["headline"], "sign_points": points,
+                          "minimum": minimum, "reason": why})
+            print(f"PICKS floor: skipped {p['key']} ({p['headline']}): {why}")
+    picks = kept
+    report.update({"below_floor": below, "usable": len(picks)})
     n, published_today, cap = allowance(now, rules, ledger)
     report.update({"allowed": n, "published_today": published_today, "daily_cap": cap})
     state["last_applied_batch"] = batch_id
     state["last_applied_at"] = C.iso(now)
+    if not picks and below:
+        report["note"] = (f"every pick in batch {batch_id} was below the hidden-sign floor; entered nothing "
+                          f"(a quiet day is fine)")
+        C.save_json(C.STATE_FILE, state)
+        C.save_json(C.LAST_RUN, report)
+        print(f"PICKS: {report['note']}")
+        return 0, report
     if not picks:
         report["error"] = f"picks batch {batch_id} had no usable picks"
         C.save_json(C.STATE_FILE, state)

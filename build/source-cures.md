@@ -404,6 +404,49 @@ The entry stands filed under the hand operation of order
 GZ-2026-12-07-0040 for the completion run, and the run's
 verdict rides on the served page read back whole.
 
+## Standing entries (stories 285 and 281, 2026-12-08)
+
+The Writing gate's filing of 2026-12-08
+(news-stories-285-281-descriptions-gate-thoth-2026-12-08.md)
+stands as two entries, each carrying a meta_description
+only. Story 285, the Galapagos air base upgrade, carries a
+record summary that stands outside the band as the build
+serves it, so the gate text was written whole from the
+record's summary as the News desk supplied it, the
+documents, the upgrade, the pause, and the reason for it
+all standing, with the record's hedge on the atrocities
+(reported), and passed at the gate on the served measure:
+150 served, in band. Story 281, the Balkh names check,
+carries a record summary that stands outside the band as
+the build serves it, so the gate text was written whole
+from the record's summary as the News desk supplied it,
+both outlets' standings standing as the record sets them
+(no evidence of an official ban on one side, the verbal
+instruction reports stood by on the other), and passed at
+the gate on the served measure: 159 served, in band. Both
+entries stand filed under the hand operation of order
+GZ-2026-12-07-0040 for the completion run, and the run's
+verdict rides on the served pages read back whole.
+
+## Standing entry (story 287, 2026-12-08)
+
+The Writing gate's filing of 2026-12-08
+(news-story-287-description-gate-thoth-2026-12-08.md)
+stands as one entry, carrying a meta_description only.
+Story 287, the federal court filings against Fawn and
+Keith Weaver, carries a record summary that stands
+outside the band as the build serves it, so the gate
+text was written whole from the record's summary as the
+News desk supplied it, the claims standing framed as
+the filings' allegations throughout (the fabricated
+tens of millions in sales, the loans mislabelled as
+revenue, and the reported revenue nearly tripled),
+never as settled fact, and passed at the gate on the
+served measure: 155 served, in band. The entry stands
+filed under the hand operation of order
+GZ-2026-12-07-0040 for the rerun, and the run's verdict
+rides on the served page read back whole.
+
 ## Standing to land through this road
 
 Further batches of the gate's rewrites (the queue behind this

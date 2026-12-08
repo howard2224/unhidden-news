@@ -1568,38 +1568,10 @@
         "source_url": "https://www.aimusicpreneur.com/ai-music-news/kanye-west-ai-vocals-lawsuit-john-doe-anonymity-ruling-november-2026/",
         "summary": "A Los Angeles Superior Court judge allowed the producer suing Ye over AI vocals to keep his identity out of public filings while proceeding as John Doe. He alleges he made at least 13 custom AI voice models and more than 400 vocals from his own voice for Vultures 2 and Bully without pay or credit, and seeks at least $110,000 for seven released tracks.",
         "verification_note": "Checked against the Los Angeles Superior Court ruling granted by Judge Kristin Escalante on November 18, 2026."
-      },
-      {
-        "aim_attention": false,
-        "beat": "Courts & Filings",
-        "commentary": "Start with what the story itself shows — On November 19, 2026, Judge John Walter cut well over 200 pre-1978 songs from the Wixen Meta lawsuit but let the remaining infringement, defamation and trade libel claims proceed. It reached this page through an independent outlet in the Russian state group, while Western outlets, Asian outlets, Middle Eastern & Turkish outlets, African outlets, Latin American outlets, Global South outlets, Witness / firsthand sources, Local newsrooms had not picked it up in our feed. Funny how that works on the Courts & Filings beat: a story can be real, documented, and still invisible to most readers because it lives in one lane. It carries a Proven mark from the earlier feed — the receipt is at the source link, which is more than most headlines offer. (This take was written from the story's coverage picture; stories added on refresh carry a take written from the full check.)",
-        "country": "",
-        "covered_by": "mubert.com",
-        "created_at": "2026-11-23T13:18:44.387Z",
-        "fetched_at": "2026-11-23T13:18:44.387Z",
-        "headline": "Wixen Meta Lawsuit Ruling: What Changed (Nov 2026)",
-        "id": 7,
-        "image_alt": null,
-        "image_credit": null,
-        "image_url": null,
-        "importance": 5,
-        "is_blindspot": true,
-        "mark": "Proven",
-        "meta_description": null,
-        "missed_groups": "Western outlets, Asian outlets, Middle Eastern & Turkish outlets, African outlets, Latin American outlets, Global South outlets, Witness / firsthand sources, Local newsrooms",
-        "picked_date": null,
-        "published_date": null,
-        "region_group": "Russian state",
-        "site_pick": false,
-        "source_name": "mubert.com",
-        "source_type": "outlet",
-        "source_url": "https://mubert.com/blog/wixen-meta-lawsuit-ruling-infringement-defamation",
-        "summary": "On November 19, 2026, Judge John Walter cut well over 200 pre-1978 songs from the Wixen Meta lawsuit but let the remaining infringement, defamation and trade libel claims proceed. Digital Music News reports he cut the pre-1978 works from Wixen Music Publishing's second amended complaint.",
-        "verification_note": "Could not be checked to the current standard. This story's Proven mark was carried over from the earlier form of this paper, where its report named an original source, and the receipt has not been re-checked since. Treat that mark as mubert.com's claim, not our check — open the source link and check the receipt yourself."
       }
     ],
-    "last_fetched_at": "2026-12-08T16:16:35.590Z",
-    "total": 57
+    "last_fetched_at": "2026-12-08T20:16:18.376Z",
+    "total": 56
   },
   "ok": true
 }

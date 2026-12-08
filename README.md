@@ -6,6 +6,8 @@
 
 **Running the company? Start with [RUNBOOK.md](RUNBOOK.md); the plan and who owns what is [PLAN.md](PLAN.md).**
 
+**New operator (Devi): start with [RUNBOOK.md, "Operator guide for Devi"](RUNBOOK.md#operator-guide-for-devi-foolproof-read-this-first).**
+
 **Running the investigator scouts? Start with [scouts/README.md](scouts/README.md).**
 
 The public Unhidden News site, served at https://news.followyourwill.com

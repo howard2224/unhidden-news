@@ -1,14 +1,16 @@
-News pipeline: scout run at 2026-12-08T13:36:21Z
+News pipeline: scout run at 2026-12-08T15:25:16Z
 == gate: primer (roster and house rules)
-GATE PRIMER: OK (2212 words, fetched 2026-12-08T13:36:21Z); saved as gate/primer.md
+GATE PRIMER: FAIL (no gate credential (GZ_GATE_CREDENTIAL or GZ_GATE_CREDENTIAL_FILE)); the last saved gate/primer.md stands
+FAIL: gate: primer (roster and house rules) exited 1
 == gate: file this run as an order
-GATE ORDER: ROUTED GZ-2026-12-08-0049 (ledger line 176, row sha256 f2f760b54ebf1bbe); programs: Narada: repurpose, Thoth: humanize, intake_any_order; the gate asks for the OK before: send_or_post
+GATE ORDER: UNREACHABLE (no gate credential (GZ_GATE_CREDENTIAL or GZ_GATE_CREDENTIAL_FILE)); publishing and social posting are closed for this run
+FAIL: gate: file this run as an order exited 1
 == scouts
-SCOUT: read 22 of 23 feeds, saved 48 new finds
+SCOUT: read 22 of 23 feeds, saved 30 new finds
 INVESTIGATORS: 0 scout files, 0 good finds, 0 bad lines, 0 new
 SCOUT feed error: HumAngle: HTTPError: HTTP Error 429: Too Many Requests
 == shortlist (rules only, top 30)
-SHORTLIST: 30 of 252 new finds ranked by rules (shortlist 2026-12-08T13:36Z)
+SHORTLIST: 30 of 276 new finds ranked by rules (shortlist 2026-12-08T15:25Z)
 == fast-road scan
 FAST ROAD CANDIDATE: 3 held over SPM papers leak to be charged in Ipoh Sessions Court tomorrow (Malaysiakini; local; rules score 11; entered importance none entered; rules score at the line)
 FAST ROAD: hand the find to the desk at once (scouts/README.md section 6); the chain runs whole: verification, the image under the image law, Bolt's Take at entry, the record complete, the publish gate, publish (build/build.py --fast ID); it counts against the day's twelve on the all-basis count
@@ -19,6 +21,8 @@ FAST ROAD: hand the find to the desk at once (scouts/README.md section 6); the c
 FAST ROAD CANDIDATE: PAL faces P2-M fine over 6-hour delay in deplaning (Rappler; local; rules score 11; entered importance none entered; rules score at the line)
 FAST ROAD: hand the find to the desk at once (scouts/README.md section 6); the chain runs whole: verification, the image under the image law, Bolt's Take at entry, the record complete, the publish gate, publish (build/build.py --fast ID); it counts against the day's twelve on the all-basis count
 FAST ROAD CANDIDATE: Malacca’s appointed assemblyperson law on hold pending lawsuit (Malaysiakini; local; rules score 11; entered importance none entered; rules score at the line)
+FAST ROAD: hand the find to the desk at once (scouts/README.md section 6); the chain runs whole: verification, the image under the image law, Bolt's Take at entry, the record complete, the publish gate, publish (build/build.py --fast ID); it counts against the day's twelve on the all-basis count
+FAST ROAD CANDIDATE: Court grants FIJ journalists Soyombo, Ojukwu bail as police withdraw objection following AGF’s intervention (Premium Times; local; rules score 11; entered importance none entered; rules score at the line)
 FAST ROAD: hand the find to the desk at once (scouts/README.md section 6); the chain runs whole: verification, the image under the image law, Bolt's Take at entry, the record complete, the publish gate, publish (build/build.py --fast ID); it counts against the day's twelve on the all-basis count
 FAST ROAD CANDIDATE: PDP, stakeholders hail court ruling disarming Ebonyi security outfit (Premium Times; local; rules score 10; entered importance none entered; rules score at the line)
 FAST ROAD: hand the find to the desk at once (scouts/README.md section 6); the chain runs whole: verification, the image under the image law, Bolt's Take at entry, the record complete, the publish gate, publish (build/build.py --fast ID); it counts against the day's twelve on the all-basis count
@@ -54,15 +58,7 @@ FAST ROAD CANDIDATE: 2027: Court nullifies NDC governorship candidate’s ticket
 FAST ROAD: hand the find to the desk at once (scouts/README.md section 6); the chain runs whole: verification, the image under the image law, Bolt's Take at entry, the record complete, the publish gate, publish (build/build.py --fast ID); it counts against the day's twelve on the all-basis count
 FAST ROAD CANDIDATE: Police train officers on election security management (Premium Times; local; rules score 9; entered importance none entered; rules score at the line)
 FAST ROAD: hand the find to the desk at once (scouts/README.md section 6); the chain runs whole: verification, the image under the image law, Bolt's Take at entry, the record complete, the publish gate, publish (build/build.py --fast ID); it counts against the day's twelve on the all-basis count
-FAST ROAD CANDIDATE: [Ask the Tax Whiz] Stop taxing our patience: Audit the powerful (Rappler; local; rules score 9; entered importance none entered; rules score at the line)
-FAST ROAD: hand the find to the desk at once (scouts/README.md section 6); the chain runs whole: verification, the image under the image law, Bolt's Take at entry, the record complete, the publish gate, publish (build/build.py --fast ID); it counts against the day's twelve on the all-basis count
-FAST ROAD CANDIDATE: Saifuddin says no extra manpower needed for Najib's house arrest, but keeps mum on costs (Malaysiakini; local; rules score 9; entered importance none entered; rules score at the line)
-FAST ROAD: hand the find to the desk at once (scouts/README.md section 6); the chain runs whole: verification, the image under the image law, Bolt's Take at entry, the record complete, the publish gate, publish (build/build.py --fast ID); it counts against the day's twelve on the all-basis count
 FAST ROAD CANDIDATE: Betrayal of national trust: Academic draws parallel between SPM leak and 1MDB (Malaysiakini; local; rules score 9; entered importance none entered; rules score at the line)
-FAST ROAD: hand the find to the desk at once (scouts/README.md section 6); the chain runs whole: verification, the image under the image law, Bolt's Take at entry, the record complete, the publish gate, publish (build/build.py --fast ID); it counts against the day's twelve on the all-basis count
-FAST ROAD CANDIDATE: EFF to Supreme Court: Apple Can’t Evade Court Orders Meant to Protect Competition (EFF; outlet; rules score 9; entered importance none entered; rules score at the line)
-FAST ROAD: hand the find to the desk at once (scouts/README.md section 6); the chain runs whole: verification, the image under the image law, Bolt's Take at entry, the record complete, the publish gate, publish (build/build.py --fast ID); it counts against the day's twelve on the all-basis count
-FAST ROAD CANDIDATE: Mother of Nico Sebastian Roque to fight for justice until the end (Rappler; local; rules score 9; entered importance none entered; rules score at the line)
 FAST ROAD: hand the find to the desk at once (scouts/README.md section 6); the chain runs whole: verification, the image under the image law, Bolt's Take at entry, the record complete, the publish gate, publish (build/build.py --fast ID); it counts against the day's twelve on the all-basis count
 FAST ROAD CANDIDATE: Can Ramon Ang snag the Consunjis’ prized Semirara? (Rappler; local; rules score 9; entered importance none entered; rules score at the line)
 FAST ROAD: hand the find to the desk at once (scouts/README.md section 6); the chain runs whole: verification, the image under the image law, Bolt's Take at entry, the record complete, the publish gate, publish (build/build.py --fast ID); it counts against the day's twelve on the all-basis count
@@ -99,6 +95,10 @@ FAST ROAD: hand the find to the desk at once (scouts/README.md section 6); the c
 FAST ROAD CANDIDATE: Pua: Why must taxpayers cough up RM200m to save Syed Mokhtar's Pos Malaysia? (Malaysiakini; local; rules score 9; entered importance none entered; rules score at the line)
 FAST ROAD: hand the find to the desk at once (scouts/README.md section 6); the chain runs whole: verification, the image under the image law, Bolt's Take at entry, the record complete, the publish gate, publish (build/build.py --fast ID); it counts against the day's twelve on the all-basis count
 FAST ROAD CANDIDATE: AG-PP separation bill stalls again as Parliament sitting ends for the year (Malaysiakini; local; rules score 9; entered importance none entered; rules score at the line)
+FAST ROAD: hand the find to the desk at once (scouts/README.md section 6); the chain runs whole: verification, the image under the image law, Bolt's Take at entry, the record complete, the publish gate, publish (build/build.py --fast ID); it counts against the day's twelve on the all-basis count
+FAST ROAD CANDIDATE: Atiku asks judge to withdraw from Tinubu eligibility suit, hearing adjourned till after presidential election (Premium Times; local; rules score 9; entered importance none entered; rules score at the line)
+FAST ROAD: hand the find to the desk at once (scouts/README.md section 6); the chain runs whole: verification, the image under the image law, Bolt's Take at entry, the record complete, the publish gate, publish (build/build.py --fast ID); it counts against the day's twelve on the all-basis count
+FAST ROAD CANDIDATE: ‘Pieta’ photojournalist Raffy Lerma testifies in Duterte’s ICC case (Rappler; local; rules score 9; entered importance none entered; rules score at the line)
 FAST ROAD: hand the find to the desk at once (scouts/README.md section 6); the chain runs whole: verification, the image under the image law, Bolt's Take at entry, the record complete, the publish gate, publish (build/build.py --fast ID); it counts against the day's twelve on the all-basis count
 FAST ROAD CANDIDATE: LIVE UPDATES: Rodrigo Duterte on trial at the ICC (Rappler; local; rules score 8; entered importance none entered; rules score at the line)
 FAST ROAD: hand the find to the desk at once (scouts/README.md section 6); the chain runs whole: verification, the image under the image law, Bolt's Take at entry, the record complete, the publish gate, publish (build/build.py --fast ID); it counts against the day's twelve on the all-basis count
@@ -150,19 +150,19 @@ FAST ROAD CANDIDATE: ‘Like a faucet’: ICC witness says DDS, drug war violenc
 FAST ROAD: hand the find to the desk at once (scouts/README.md section 6); the chain runs whole: verification, the image under the image law, Bolt's Take at entry, the record complete, the publish gate, publish (build/build.py --fast ID); it counts against the day's twelve on the all-basis count
 FAST ROAD CANDIDATE: Loke to return to work after Agong's decree (Malaysiakini; local; rules score 8; entered importance none entered; rules score at the line)
 FAST ROAD: hand the find to the desk at once (scouts/README.md section 6); the chain runs whole: verification, the image under the image law, Bolt's Take at entry, the record complete, the publish gate, publish (build/build.py --fast ID); it counts against the day's twelve on the all-basis count
-FAST ROAD CANDIDATE: MIPP stays in PN, seeks fair share of election seats (Malaysiakini; local; rules score 8; entered importance none entered; rules score at the line)
-FAST ROAD: hand the find to the desk at once (scouts/README.md section 6); the chain runs whole: verification, the image under the image law, Bolt's Take at entry, the record complete, the publish gate, publish (build/build.py --fast ID); it counts against the day's twelve on the all-basis count
 FAST ROAD CANDIDATE: Bursa Malaysia seeks court order for payment of outstanding Zetrix dividends (Malaysiakini; local; rules score 8; entered importance none entered; rules score at the line)
 FAST ROAD: hand the find to the desk at once (scouts/README.md section 6); the chain runs whole: verification, the image under the image law, Bolt's Take at entry, the record complete, the publish gate, publish (build/build.py --fast ID); it counts against the day's twelve on the all-basis count
-FAST ROAD CANDIDATE: Britain’s sweeping social media ban for under-16s to begin in May 2027 (Rappler; local; rules score 8; entered importance none entered; rules score at the line)
-FAST ROAD: hand the find to the desk at once (scouts/README.md section 6); the chain runs whole: verification, the image under the image law, Bolt's Take at entry, the record complete, the publish gate, publish (build/build.py --fast ID); it counts against the day's twelve on the all-basis count
-FAST ROAD CANDIDATE: AFP’s modernization: Hindered by debt payments, financial backlogs (Rappler; local; rules score 8; entered importance none entered; rules score at the line)
+FAST ROAD CANDIDATE: [Ask the Tax Whiz] Stop taxing our patience: Audit the powerful (Rappler; local; rules score 8; entered importance none entered; rules score at the line)
 FAST ROAD: hand the find to the desk at once (scouts/README.md section 6); the chain runs whole: verification, the image under the image law, Bolt's Take at entry, the record complete, the publish gate, publish (build/build.py --fast ID); it counts against the day's twelve on the all-basis count
 FAST ROAD CANDIDATE: Duterte defense challenges ICC witness’ research on Davao ‘patterns of violence’ (Rappler; local; rules score 8; entered importance none entered; rules score at the line)
 FAST ROAD: hand the find to the desk at once (scouts/README.md section 6); the chain runs whole: verification, the image under the image law, Bolt's Take at entry, the record complete, the publish gate, publish (build/build.py --fast ID); it counts against the day's twelve on the all-basis count
+FAST ROAD CANDIDATE: Saifuddin says no extra manpower needed for Najib's house arrest, but keeps mum on costs (Malaysiakini; local; rules score 8; entered importance none entered; rules score at the line)
+FAST ROAD: hand the find to the desk at once (scouts/README.md section 6); the chain runs whole: verification, the image under the image law, Bolt's Take at entry, the record complete, the publish gate, publish (build/build.py --fast ID); it counts against the day's twelve on the all-basis count
 FAST ROAD CANDIDATE: Malaysia's civic space remains 'obstructed' for ninth year despite reform pledges (Malaysiakini; local; rules score 8; entered importance none entered; rules score at the line)
 FAST ROAD: hand the find to the desk at once (scouts/README.md section 6); the chain runs whole: verification, the image under the image law, Bolt's Take at entry, the record complete, the publish gate, publish (build/build.py --fast ID); it counts against the day's twelve on the all-basis count
-FAST ROAD CANDIDATE: [New Rx] The story of Dr. Norman San Agustin and the Filipinos we ask to come home (Rappler; local; rules score 8; entered importance none entered; rules score at the line)
+FAST ROAD CANDIDATE: EFF to Supreme Court: Apple Can’t Evade Court Orders Meant to Protect Competition (EFF; outlet; rules score 8; entered importance none entered; rules score at the line)
+FAST ROAD: hand the find to the desk at once (scouts/README.md section 6); the chain runs whole: verification, the image under the image law, Bolt's Take at entry, the record complete, the publish gate, publish (build/build.py --fast ID); it counts against the day's twelve on the all-basis count
+FAST ROAD CANDIDATE: Mother of Nico Sebastian Roque to fight for justice until the end (Rappler; local; rules score 8; entered importance none entered; rules score at the line)
 FAST ROAD: hand the find to the desk at once (scouts/README.md section 6); the chain runs whole: verification, the image under the image law, Bolt's Take at entry, the record complete, the publish gate, publish (build/build.py --fast ID); it counts against the day's twelve on the all-basis count
 FAST ROAD CANDIDATE: NHRC warns against mususe of state police for political purposes (Premium Times; local; rules score 8; entered importance none entered; rules score at the line)
 FAST ROAD: hand the find to the desk at once (scouts/README.md section 6); the chain runs whole: verification, the image under the image law, Bolt's Take at entry, the record complete, the publish gate, publish (build/build.py --fast ID); it counts against the day's twelve on the all-basis count
@@ -202,10 +202,20 @@ FAST ROAD CANDIDATE: Google Chrome races towards next-gen security amid Anthropi
 FAST ROAD: hand the find to the desk at once (scouts/README.md section 6); the chain runs whole: verification, the image under the image law, Bolt's Take at entry, the record complete, the publish gate, publish (build/build.py --fast ID); it counts against the day's twelve on the all-basis count
 FAST ROAD CANDIDATE: Still waiting for Apple Pay? More banks still set to join, Visa says (Rappler; local; rules score 8; entered importance none entered; rules score at the line)
 FAST ROAD: hand the find to the desk at once (scouts/README.md section 6); the chain runs whole: verification, the image under the image law, Bolt's Take at entry, the record complete, the publish gate, publish (build/build.py --fast ID); it counts against the day's twelve on the all-basis count
+FAST ROAD CANDIDATE: When President Jonathan confessed, By Sam Akpe (Premium Times; local; rules score 8; entered importance none entered; rules score at the line)
+FAST ROAD: hand the find to the desk at once (scouts/README.md section 6); the chain runs whole: verification, the image under the image law, Bolt's Take at entry, the record complete, the publish gate, publish (build/build.py --fast ID); it counts against the day's twelve on the all-basis count
+FAST ROAD CANDIDATE: December breakthrough for foreign spouses in Nigeria, By Reuben Abati (Premium Times; local; rules score 8; entered importance none entered; rules score at the line)
+FAST ROAD: hand the find to the desk at once (scouts/README.md section 6); the chain runs whole: verification, the image under the image law, Bolt's Take at entry, the record complete, the publish gate, publish (build/build.py --fast ID); it counts against the day's twelve on the all-basis count
+FAST ROAD CANDIDATE: Abiodun urges traditional rulers to back Adeola, says Ogun needs dev’t continuity (Premium Times; local; rules score 8; entered importance none entered; rules score at the line)
+FAST ROAD: hand the find to the desk at once (scouts/README.md section 6); the chain runs whole: verification, the image under the image law, Bolt's Take at entry, the record complete, the publish gate, publish (build/build.py --fast ID); it counts against the day's twelve on the all-basis count
+FAST ROAD CANDIDATE: 2027: Emir of Birnin Gwari endorses Tinubu, Uba Sani for re-election (Premium Times; local; rules score 8; entered importance none entered; rules score at the line)
+FAST ROAD: hand the find to the desk at once (scouts/README.md section 6); the chain runs whole: verification, the image under the image law, Bolt's Take at entry, the record complete, the publish gate, publish (build/build.py --fast ID); it counts against the day's twelve on the all-basis count
+FAST ROAD CANDIDATE: FACT-CHECK: Were Nigerian players denied visas to the Call of Duty World Championship? (Premium Times; local; rules score 8; entered importance none entered; rules score at the line)
+FAST ROAD: hand the find to the desk at once (scouts/README.md section 6); the chain runs whole: verification, the image under the image law, Bolt's Take at entry, the record complete, the publish gate, publish (build/build.py --fast ID); it counts against the day's twelve on the all-basis count
 == gate: allow publish
-GATE PUBLISH: ALLOWED (order GZ-2026-12-08-0049 ROUTED, gate ledger line 176, row sha256 f2f760b54ebf1bbe)
-== picks (enter a new batch from the news-picks branch)
-PICKS: no new picks batch (batch 2026-12-06T16:00Z-b was already entered)
+GATE PUBLISH: CLOSED (the gate order stands UNREACHABLE: no gate credential (GZ_GATE_CREDENTIAL or GZ_GATE_CREDENTIAL_FILE))
+FAIL: gate: allow publish exited 1
+the gate has not allowed publishing this run: no picks entered, nothing built or pushed
 == cycle report
 CYCLE REPORT (order GZ-2026-12-07-0001: the repo runs its own clock)
 PICKS ADMITTED THIS RUN: none (no new picks batch (batch 2026-12-06T16:00Z-b was already entered))
@@ -216,6 +226,7 @@ FAST ROAD CANDIDATE: ICC states adopt resolution to mitigate or delay US sanctio
 FAST ROAD CANDIDATE: 2027 Politics Watch: Look-alike result sheets, a bus for zero opposition votes, a ticket reversed (Premium Times; rules score 11; rules score at the line); the chain stands named in the fastcheck step
 FAST ROAD CANDIDATE: PAL faces P2-M fine over 6-hour delay in deplaning (Rappler; rules score 11; rules score at the line); the chain stands named in the fastcheck step
 FAST ROAD CANDIDATE: Malacca’s appointed assemblyperson law on hold pending lawsuit (Malaysiakini; rules score 11; rules score at the line); the chain stands named in the fastcheck step
+FAST ROAD CANDIDATE: Court grants FIJ journalists Soyombo, Ojukwu bail as police withdraw objection following AGF’s intervention (Premium Times; rules score 11; rules score at the line); the chain stands named in the fastcheck step
 FAST ROAD CANDIDATE: PDP, stakeholders hail court ruling disarming Ebonyi security outfit (Premium Times; rules score 10; rules score at the line); the chain stands named in the fastcheck step
 FAST ROAD CANDIDATE: Three teachers face 24 charges over SPM leak, court denies bail (Malaysiakini; rules score 10; rules score at the line); the chain stands named in the fastcheck step
 FAST ROAD CANDIDATE: DFA goes on the defensive amid calls for Lazaro’s replacement (Rappler; rules score 10; rules score at the line); the chain stands named in the fastcheck step
@@ -233,11 +244,7 @@ FAST ROAD CANDIDATE: FACT CHECK: Supreme Court did not order arrest of Raffy and
 FAST ROAD CANDIDATE: 2027 Politics Watch: From over 60 pending court cases to 2,363 voter cards found in Lagos (Premium Times; rules score 9; rules score at the line); the chain stands named in the fastcheck step
 FAST ROAD CANDIDATE: 2027: Court nullifies NDC governorship candidate’s ticket (Premium Times; rules score 9; rules score at the line); the chain stands named in the fastcheck step
 FAST ROAD CANDIDATE: Police train officers on election security management (Premium Times; rules score 9; rules score at the line); the chain stands named in the fastcheck step
-FAST ROAD CANDIDATE: [Ask the Tax Whiz] Stop taxing our patience: Audit the powerful (Rappler; rules score 9; rules score at the line); the chain stands named in the fastcheck step
-FAST ROAD CANDIDATE: Saifuddin says no extra manpower needed for Najib's house arrest, but keeps mum on costs (Malaysiakini; rules score 9; rules score at the line); the chain stands named in the fastcheck step
 FAST ROAD CANDIDATE: Betrayal of national trust: Academic draws parallel between SPM leak and 1MDB (Malaysiakini; rules score 9; rules score at the line); the chain stands named in the fastcheck step
-FAST ROAD CANDIDATE: EFF to Supreme Court: Apple Can’t Evade Court Orders Meant to Protect Competition (EFF; rules score 9; rules score at the line); the chain stands named in the fastcheck step
-FAST ROAD CANDIDATE: Mother of Nico Sebastian Roque to fight for justice until the end (Rappler; rules score 9; rules score at the line); the chain stands named in the fastcheck step
 FAST ROAD CANDIDATE: Can Ramon Ang snag the Consunjis’ prized Semirara? (Rappler; rules score 9; rules score at the line); the chain stands named in the fastcheck step
 FAST ROAD CANDIDATE: FACT CHECK: No verdict yet on VP Sara impeachment (Rappler; rules score 9; rules score at the line); the chain stands named in the fastcheck step
 FAST ROAD CANDIDATE: [Vantage Point] Hotel101 sells out Niseko. How much cash actually checks in? (Rappler; rules score 9; rules score at the line); the chain stands named in the fastcheck step
@@ -256,6 +263,8 @@ FAST ROAD CANDIDATE: New BCDA chief pushes industrialization to break PH depende
 FAST ROAD CANDIDATE: Police arrest 143 suspected gang members under Sosma, highest in three years (Malaysiakini; rules score 9; rules score at the line); the chain stands named in the fastcheck step
 FAST ROAD CANDIDATE: Pua: Why must taxpayers cough up RM200m to save Syed Mokhtar's Pos Malaysia? (Malaysiakini; rules score 9; rules score at the line); the chain stands named in the fastcheck step
 FAST ROAD CANDIDATE: AG-PP separation bill stalls again as Parliament sitting ends for the year (Malaysiakini; rules score 9; rules score at the line); the chain stands named in the fastcheck step
+FAST ROAD CANDIDATE: Atiku asks judge to withdraw from Tinubu eligibility suit, hearing adjourned till after presidential election (Premium Times; rules score 9; rules score at the line); the chain stands named in the fastcheck step
+FAST ROAD CANDIDATE: ‘Pieta’ photojournalist Raffy Lerma testifies in Duterte’s ICC case (Rappler; rules score 9; rules score at the line); the chain stands named in the fastcheck step
 FAST ROAD CANDIDATE: LIVE UPDATES: Rodrigo Duterte on trial at the ICC (Rappler; rules score 8; rules score at the line); the chain stands named in the fastcheck step
 FAST ROAD CANDIDATE: M'sian embassy denies collecting bio-medical fees from Nepali workers (Malaysiakini; rules score 8; rules score at the line); the chain stands named in the fastcheck step
 FAST ROAD CANDIDATE: Case against Pasir Puteh MP for allegedly insulting prophet's companions postponed (Malaysiakini; rules score 8; rules score at the line); the chain stands named in the fastcheck step
@@ -281,13 +290,13 @@ FAST ROAD CANDIDATE: Polio: Katsina missed one in five secure settlements in Nov
 FAST ROAD CANDIDATE: [Pastilan] Sara Duterte’s testimony and the tale of the cheating husband (Rappler; rules score 8; rules score at the line); the chain stands named in the fastcheck step
 FAST ROAD CANDIDATE: ‘Like a faucet’: ICC witness says DDS, drug war violence under ‘central control’ (Rappler; rules score 8; rules score at the line); the chain stands named in the fastcheck step
 FAST ROAD CANDIDATE: Loke to return to work after Agong's decree (Malaysiakini; rules score 8; rules score at the line); the chain stands named in the fastcheck step
-FAST ROAD CANDIDATE: MIPP stays in PN, seeks fair share of election seats (Malaysiakini; rules score 8; rules score at the line); the chain stands named in the fastcheck step
 FAST ROAD CANDIDATE: Bursa Malaysia seeks court order for payment of outstanding Zetrix dividends (Malaysiakini; rules score 8; rules score at the line); the chain stands named in the fastcheck step
-FAST ROAD CANDIDATE: Britain’s sweeping social media ban for under-16s to begin in May 2027 (Rappler; rules score 8; rules score at the line); the chain stands named in the fastcheck step
-FAST ROAD CANDIDATE: AFP’s modernization: Hindered by debt payments, financial backlogs (Rappler; rules score 8; rules score at the line); the chain stands named in the fastcheck step
+FAST ROAD CANDIDATE: [Ask the Tax Whiz] Stop taxing our patience: Audit the powerful (Rappler; rules score 8; rules score at the line); the chain stands named in the fastcheck step
 FAST ROAD CANDIDATE: Duterte defense challenges ICC witness’ research on Davao ‘patterns of violence’ (Rappler; rules score 8; rules score at the line); the chain stands named in the fastcheck step
+FAST ROAD CANDIDATE: Saifuddin says no extra manpower needed for Najib's house arrest, but keeps mum on costs (Malaysiakini; rules score 8; rules score at the line); the chain stands named in the fastcheck step
 FAST ROAD CANDIDATE: Malaysia's civic space remains 'obstructed' for ninth year despite reform pledges (Malaysiakini; rules score 8; rules score at the line); the chain stands named in the fastcheck step
-FAST ROAD CANDIDATE: [New Rx] The story of Dr. Norman San Agustin and the Filipinos we ask to come home (Rappler; rules score 8; rules score at the line); the chain stands named in the fastcheck step
+FAST ROAD CANDIDATE: EFF to Supreme Court: Apple Can’t Evade Court Orders Meant to Protect Competition (EFF; rules score 8; rules score at the line); the chain stands named in the fastcheck step
+FAST ROAD CANDIDATE: Mother of Nico Sebastian Roque to fight for justice until the end (Rappler; rules score 8; rules score at the line); the chain stands named in the fastcheck step
 FAST ROAD CANDIDATE: NHRC warns against mususe of state police for political purposes (Premium Times; rules score 8; rules score at the line); the chain stands named in the fastcheck step
 FAST ROAD CANDIDATE: Kukah laments Nigerians’ helplessness as killings persist (Premium Times; rules score 8; rules score at the line); the chain stands named in the fastcheck step
 FAST ROAD CANDIDATE: Skip immigration interview? Who are eligible to use e-gates at NAIA (Rappler; rules score 8; rules score at the line); the chain stands named in the fastcheck step
@@ -307,6 +316,11 @@ FAST ROAD CANDIDATE: 2027: I won’t allow Ashiru to contest Kaduna governorship
 FAST ROAD CANDIDATE: Ocasio-Cortez says she will run for US Senate in 2028 (Rappler; rules score 8; rules score at the line); the chain stands named in the fastcheck step
 FAST ROAD CANDIDATE: Google Chrome races towards next-gen security amid Anthropic’s findings (Rappler; rules score 8; rules score at the line); the chain stands named in the fastcheck step
 FAST ROAD CANDIDATE: Still waiting for Apple Pay? More banks still set to join, Visa says (Rappler; rules score 8; rules score at the line); the chain stands named in the fastcheck step
+FAST ROAD CANDIDATE: When President Jonathan confessed, By Sam Akpe (Premium Times; rules score 8; rules score at the line); the chain stands named in the fastcheck step
+FAST ROAD CANDIDATE: December breakthrough for foreign spouses in Nigeria, By Reuben Abati (Premium Times; rules score 8; rules score at the line); the chain stands named in the fastcheck step
+FAST ROAD CANDIDATE: Abiodun urges traditional rulers to back Adeola, says Ogun needs dev’t continuity (Premium Times; rules score 8; rules score at the line); the chain stands named in the fastcheck step
+FAST ROAD CANDIDATE: 2027: Emir of Birnin Gwari endorses Tinubu, Uba Sani for re-election (Premium Times; rules score 8; rules score at the line); the chain stands named in the fastcheck step
+FAST ROAD CANDIDATE: FACT-CHECK: Were Nigerian players denied visas to the Call of Duty World Championship? (Premium Times; rules score 8; rules score at the line); the chain stands named in the fastcheck step
 DAY COUNT: 6 of 12 published today (the all-basis count from the publish ledger)
 PLATFORM CHECK (one per platform, Meta first):
   PLATFORM facebook: gated, story 247: the image gate: the story's own photograph does not stand on the record
@@ -340,5 +354,5 @@ ENGAGEMENT WATCH (required every turn):
   ENGAGEMENT Threads: the watch stands NOT RUN in the record for today; named as a miss in this report
 FAILURES THIS RUN: none named
 == gate: record the run under its order (gate/runs.jsonl)
-GATE RECORD: PASS under order GZ-2026-12-08-0049 (ROUTED); appended to gate/runs.jsonl
-RESULT: PASS
+GATE RECORD: FAIL under order none (UNREACHABLE); appended to gate/runs.jsonl
+RESULT: FAIL

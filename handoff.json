@@ -1,14 +1,18 @@
 {
   "schema": "unhidden-news-handoff/1",
   "read_first": "AGENTS.md",
-  "updated_at": "2026-12-08T13:36:38Z",
-  "updated_at_central": "2026-12-08 7:36 AM CT",
+  "updated_at": "2026-12-08T15:25:33Z",
+  "updated_at_central": "2026-12-08 9:25 AM CT",
   "last_run": {
     "mode": "scout",
-    "at": "2026-12-08T13:36:21Z",
-    "at_central": "2026-12-08 7:36 AM CT",
-    "result": "PASS",
-    "failures": []
+    "at": "2026-12-08T15:25:16Z",
+    "at_central": "2026-12-08 9:25 AM CT",
+    "result": "FAIL",
+    "failures": [
+      "gate: primer (roster and house rules) exited 1",
+      "gate: file this run as an order exited 1",
+      "gate: allow publish exited 1"
+    ]
   },
   "pick": {
     "newest_batch_on_news_picks": "2026-12-06T16:00Z-b",
@@ -29,11 +33,16 @@
   "engagement_watch_today": "NOT RUN",
   "next": [
     {
-      "what": "The pick is overdue: no new picks batch since the last one was entered 45.7 hours ago. Do the pick now, as PICKS.md says: read the shortlist, choose up to 12, write each headline, summary and Take, push picks.json to news-picks.",
+      "what": "The pick is overdue: no new picks batch since the last one was entered 47.5 hours ago. Do the pick now, as PICKS.md says: read the shortlist, choose up to 12, write each headline, summary and Take, push picks.json to news-picks.",
       "command": "git fetch origin news-picks pipeline-state && git show origin/pipeline-state:shortlist.md"
     }
   ],
   "blocked": [
+    {
+      "what": "The last scout run ended RESULT: FAIL: gate: primer (roster and house rules) exited 1; gate: file this run as an order exited 1; gate: allow publish exited 1",
+      "owner": "any AI: follow RUNBOOK.md, 'When a step fails'",
+      "kind": "operational"
+    },
     {
       "what": "No investigator scout run is logged on scout-finds (RUNS-LOG.md is empty). PLAN.md job SC2, the routine that starts them, is open.",
       "owner": "any AI can run them by hand now, by scouts/README.md",
@@ -45,7 +54,12 @@
       "kind": "operational"
     },
     {
-      "what": "Social lanes that do not post from the repo road: facebook, threads, instagram, x, linkedin, tiktok, substack, bluesky, mastodon, reddit, pinterest, medium, rumble, discord, tumblr, telegram. Switched on in social.json: facebook, threads, instagram, x. Facebook and Threads ride through the house connector lanes, outside this repo.",
+      "what": "The last run's Gate Zero order did not stand ROUTED (UNREACHABLE: no gate credential (GZ_GATE_CREDENTIAL or GZ_GATE_CREDENTIAL_FILE)), so publishing and social posting were closed for that run.",
+      "owner": "Kali, the sole runner (gate client kali): run pipeline/run.sh with her gate credential; see AGENTS.md, 'Gate Zero'",
+      "kind": "operational"
+    },
+    {
+      "what": "Social lanes that do not post from the repo road: facebook, threads, instagram, linkedin, tiktok, substack, bluesky, mastodon, reddit, pinterest, medium, rumble, discord, tumblr, telegram. Switched on in social.json: facebook, threads, instagram, x. Facebook and Threads ride through the house connector lanes, outside this repo.",
       "owner": "Will: which platforms, and their secrets (names in RUNBOOK.md, 'Secrets')",
       "kind": "will_decision"
     },
@@ -70,7 +84,7 @@
       "platform": "facebook",
       "enabled_in_social_json": true,
       "repo_road": "OFF",
-      "repo_road_reason": "waiting for repo secrets: FACEBOOK_PAGE_ID, FACEBOOK_PAGE_TOKEN",
+      "repo_road_reason": "waiting for repo secrets: FACEBOOK_PAGE_TOKEN",
       "schedule_state": "riding",
       "adapter_in_repo": true
     },
@@ -86,15 +100,15 @@
       "platform": "instagram",
       "enabled_in_social_json": true,
       "repo_road": "OFF",
-      "repo_road_reason": "waiting for repo secrets: FACEBOOK_PAGE_ID, FACEBOOK_PAGE_TOKEN",
+      "repo_road_reason": "waiting for repo secrets: FACEBOOK_PAGE_TOKEN",
       "schedule_state": "gated",
       "adapter_in_repo": true
     },
     {
       "platform": "x",
       "enabled_in_social_json": true,
-      "repo_road": "OFF",
-      "repo_road_reason": "waiting for repo secrets: X_API_KEY, X_API_SECRET, X_ACCESS_TOKEN, X_ACCESS_SECRET",
+      "repo_road": "ON",
+      "repo_road_reason": "",
       "schedule_state": "standing-but-not-yet-riding",
       "adapter_in_repo": true
     },
@@ -197,16 +211,16 @@
   ],
   "gate": {
     "runner_client": "kali",
-    "last_order_id": "GZ-2026-12-08-0049",
-    "last_order_status": "ROUTED",
-    "last_order_client": "kali",
-    "last_order_route_line": 176,
-    "last_order_opened_at": "2026-12-08T13:36:21Z",
+    "last_order_id": null,
+    "last_order_status": "UNREACHABLE",
+    "last_order_client": null,
+    "last_order_route_line": null,
+    "last_order_opened_at": "2026-12-08T15:25:17Z",
     "gated_steps": {
       "publish": {
-        "allowed": true,
-        "reason": "order GZ-2026-12-08-0049 ROUTED, gate ledger line 176, row sha256 f2f760b54ebf1bbe",
-        "at": "2026-12-08T13:36:37Z"
+        "allowed": false,
+        "reason": "the gate order stands UNREACHABLE: no gate credential (GZ_GATE_CREDENTIAL or GZ_GATE_CREDENTIAL_FILE)",
+        "at": "2026-12-08T15:25:32Z"
       }
     },
     "primer": "gate/primer.md on pipeline-state",

@@ -1,10 +1,78 @@
 {
-  "shortlist_id": "2026-12-08T13:36Z",
-  "made_at": "2026-12-08T13:36:30Z",
+  "shortlist_id": "2026-12-08T15:25Z",
+  "made_at": "2026-12-08T15:25:27Z",
   "pick_count": 12,
   "how_to_pick": "Read PICKS.md on the main branch. Pick up to pick_count stories, best first, write picks.json on the news-picks branch, add a line to PICKS-LOG.md there, push.",
-  "candidate_count": 252,
+  "candidate_count": 276,
   "candidates": [
+    {
+      "key": "b75bee7d6af1ec1f",
+      "title": "SEC Charges 26 Individuals and 8 Foreign and U.S.-based Entities in Ongoing Cross-Border Effort to Protect American Investors and Markets",
+      "text": "The Securities and Exchange Commission today announced charges against 26 individuals and 8 entities as part of a series of enforcement actions combatting cross-border fraud and other misconduct affecting U.S. investors and markets and leading to…",
+      "source": "SEC",
+      "source_kind": "primary",
+      "beat": "Money & Power",
+      "published": "2026-12-08T12:10:05Z",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-125-sec-charges-26-individuals-8-foreign-us-based-entities-ongoing-cross-border-effort-protect-american",
+      "image_url": "https://www.sec.gov/files/styles/open_graph/public/images/social-media-card-press-release.png?itok=1Ho6-daG",
+      "carried_by": [
+        "SEC"
+      ],
+      "rule_score": 11,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 3,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "floor": {
+        "passes": true,
+        "sign_points": 3,
+        "minimum": 2,
+        "reason": "3 sign points, floor 2"
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "b19455b6aa79a02f",
+      "title": "2027 Politics Watch: Look-alike result sheets, a bus for zero opposition votes, a ticket reversed",
+      "text": "INEC has requested documents over suspicious similarities between two mock election result sheets in Imo. In Edo, Governor Monday Okpebholo has offered a community a bus conditional on election results, while separate court judgements affect NDC nominations in Abia and Anambra. The post 2027 Politics Watch: Look-alike result sheets, a bus for zero opposition votes, a ticket reversed appeared first on Premium Times Nigeria .",
+      "source": "Premium Times",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-08T09:44:58Z",
+      "url": "https://www.premiumtimesng.com/news/top-news/930923-2027-politics-watch-look-alike-result-sheets-a-bus-for-zero-opposition-votes-a-ticket-reversed.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/10/HFkioHkXIAAYLhT.jpg",
+      "carried_by": [
+        "Premium Times"
+      ],
+      "rule_score": 11,
+      "why_ranked": {
+        "tier": 4,
+        "controversy words": 2,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "floor": {
+        "passes": true,
+        "sign_points": 2,
+        "minimum": 2,
+        "reason": "2 sign points, floor 2"
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
     {
       "key": "890c8924e8e1edb0",
       "title": "Pornhub Fought to Keep Its Records Secret. What Else Are Courts Hiding Under Seal?",
@@ -143,31 +211,31 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "b75bee7d6af1ec1f",
-      "title": "SEC Charges 26 Individuals and 8 Foreign and U.S.-based Entities in Ongoing Cross-Border Effort to Protect American Investors and Markets",
-      "text": "The Securities and Exchange Commission today announced charges against 26 individuals and 8 entities as part of a series of enforcement actions combatting cross-border fraud and other misconduct affecting U.S. investors and markets and leading to…",
-      "source": "SEC",
-      "source_kind": "primary",
-      "beat": "Money & Power",
-      "published": "2026-12-08T12:10:05Z",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-125-sec-charges-26-individuals-8-foreign-us-based-entities-ongoing-cross-border-effort-protect-american",
-      "image_url": "https://www.sec.gov/files/styles/open_graph/public/images/social-media-card-press-release.png?itok=1Ho6-daG",
+      "key": "f2d3fedc851a13c9",
+      "title": "Pour one out for the jobless AI agents",
+      "text": "The AI agents who can't get paid; an infamous forum for classified secrets shuts down; and RIP to a legend.",
+      "source": "404 Media",
+      "source_kind": "investigative",
+      "beat": "Science & Tech",
+      "published": "2026-12-08T15:08:50Z",
+      "url": "https://www.404media.co/pour-one-out-for-the-jobless-ai-agents/",
+      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/jesse-chan-wrk89j0Cm1E-unsplash.jpg",
       "carried_by": [
-        "SEC"
+        "404 Media"
       ],
-      "rule_score": 11,
+      "rule_score": 10,
       "why_ranked": {
         "tier": 3,
-        "controversy words": 3,
+        "hidden words": 2,
         "few outlets": 2,
         "fresh": 2,
         "photo": 1
       },
       "floor": {
         "passes": true,
-        "sign_points": 3,
+        "sign_points": 2,
         "minimum": 2,
-        "reason": "3 sign points, floor 2"
+        "reason": "2 sign points, floor 2"
       },
       "found_by": "feed",
       "scout": null,
@@ -245,6 +313,40 @@
       "confirmation": "Unconfirmed"
     },
     {
+      "key": "155d81bb9467624c",
+      "title": "Court grants FIJ journalists Soyombo, Ojukwu bail as police withdraw objection following AGF’s intervention",
+      "text": "The judge gave the two men 48 hours to meet the bail conditions or be sent back to Kuje correctional centre in Abuja. The post Court grants FIJ journalists Soyombo, Ojukwu bail as police withdraw objection following AGF’s intervention appeared first on Premium Times Nigeria .",
+      "source": "Premium Times",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-08T14:19:26Z",
+      "url": "https://www.premiumtimesng.com/news/headlines/930988-court-grants-fij-journalists-soyombo-ojukwu-bail-as-police-withdraw-objection-following-agfs-intervention.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/12/1002769259.jpg",
+      "carried_by": [
+        "Premium Times"
+      ],
+      "rule_score": 11,
+      "why_ranked": {
+        "tier": 4,
+        "controversy words": 2,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "floor": {
+        "passes": true,
+        "sign_points": 2,
+        "minimum": 2,
+        "reason": "2 sign points, floor 2"
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
       "key": "085c58232d277fc7",
       "title": "KL church removes Virgin Mary statue after glass enclosure damaged",
       "text": "The Church of Our Lady of Fatima in Brickfields lodges a police report to facilitate investigations.",
@@ -313,40 +415,6 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "b19455b6aa79a02f",
-      "title": "2027 Politics Watch: Look-alike result sheets, a bus for zero opposition votes, a ticket reversed",
-      "text": "INEC has requested documents over suspicious similarities between two mock election result sheets in Imo. In Edo, Governor Monday Okpebholo has offered a community a bus conditional on election results, while separate court judgements affect NDC nominations in Abia and Anambra. The post 2027 Politics Watch: Look-alike result sheets, a bus for zero opposition votes, a ticket reversed appeared first on Premium Times Nigeria .",
-      "source": "Premium Times",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-08T09:44:58Z",
-      "url": "https://www.premiumtimesng.com/news/top-news/930923-2027-politics-watch-look-alike-result-sheets-a-bus-for-zero-opposition-votes-a-ticket-reversed.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/10/HFkioHkXIAAYLhT.jpg",
-      "carried_by": [
-        "Premium Times"
-      ],
-      "rule_score": 11,
-      "why_ranked": {
-        "tier": 4,
-        "controversy words": 2,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "floor": {
-        "passes": true,
-        "sign_points": 2,
-        "minimum": 2,
-        "reason": "2 sign points, floor 2"
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
       "key": "d22eb0aa0d2cff5f",
       "title": "Federal Court postpones hearing on Na’imah’s MACC Act challenge",
       "text": "Lead lawyer falls ill, delaying proceedings over provisions she says infringe protections against self-incrimination and right to a fair trial.",
@@ -372,74 +440,6 @@
         "sign_points": 1,
         "minimum": 2,
         "reason": "only 1 hidden or controversial sign points, the floor is 2: routine news, not published"
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "804bd160ef80ac4c",
-      "title": "Poor contracts, weak oversight among five recurring govt failings – PAC",
-      "text": "Mas Ermieyati says issues will undermine fiscal stability and investor confidence.",
-      "source": "Malaysiakini",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-08T06:30:19Z",
-      "url": "https://www.malaysiakini.com/news/890747-poor-contracts-weak-oversight-among-five-recurring-govt-failings-pac",
-      "image_url": "https://s.malaysiakini.com/i/eWgHmQoYN5MApSpgQy7s7Bi8h2Q=/900x0/filters:strip_exif()/file/attachments/orphans/57567567567_683879.jpg",
-      "carried_by": [
-        "Malaysiakini"
-      ],
-      "rule_score": 10,
-      "why_ranked": {
-        "tier": 4,
-        "controversy words": 1,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "floor": {
-        "passes": false,
-        "sign_points": 1,
-        "minimum": 2,
-        "reason": "only 1 hidden or controversial sign points, the floor is 2: routine news, not published"
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "eaafbc5de73e157b",
-      "title": "EFF to Supreme Court: Apple Can’t Evade Court Orders Meant to Protect Competition",
-      "text": "When you buy a phone, even an iPhone, you should be able to learn about cheaper ways to purchase digital content, including subscriptions, premium app features, ebooks, and games. But for years, Apple has banned app developers from telling users about alternative payment options that could avoid the massive commissions Apple charges for the use of its own payment system. Even after a federal court ordered Apple to stop restricting developers from informing consumers about lower-cost alternatives to Apple’s in-app payment system, Apple imposed new fees and onerous design rules on links to those external payment methods, making them all but impossible for developers to use. Then, Apple asked the Supreme Court to approve its end-run around the trial court’s order. That’s why EFF, along with Public Knowledge and with help from attorney Margaret MacLean and her colleagues at the Lowey...",
-      "source": "EFF",
-      "source_kind": "independent",
-      "beat": "Science & Tech",
-      "published": "2026-12-08T02:58:45Z",
-      "url": "https://www.eff.org/deeplinks/2026/12/eff-supreme-court-apple-cant-evade-court-orders-meant-protect-competition",
-      "image_url": "https://www.eff.org/files/banner_library/apple-worm.png",
-      "carried_by": [
-        "EFF"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 2,
-        "controversy words": 2,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "floor": {
-        "passes": true,
-        "sign_points": 2,
-        "minimum": 2,
-        "reason": "2 sign points, floor 2"
       },
       "found_by": "feed",
       "scout": null,
@@ -686,15 +686,15 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "a6709bf8be88bc2c",
-      "title": "Americans Don’t Think Sentient AI Should Have Rights, Increasingly Hate It",
-      "text": "The more people interact with AI, the more they dislike it and fear for the future.",
+      "key": "f4296927ce8f11e1",
+      "title": "'We Fought to Be There:' SlutWalk Miami Canceled After Police Hostility",
+      "text": "A park ranger called police on organizers, who were in the park to promote the decriminalization of sex work, almost immediately after they arrived.",
       "source": "404 Media",
       "source_kind": "investigative",
       "beat": "Science & Tech",
-      "published": "2026-12-08T13:31:38Z",
-      "url": "https://www.404media.co/americans-dont-think-sentient-ai-should-have-rights-increasingly-hate-it/",
-      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/photo-1750096319146-6310519b5af2.jpeg",
+      "published": "2026-12-08T14:58:26Z",
+      "url": "https://www.404media.co/slutwalk-miami-canceled/",
+      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/20261205---101032AM.jpg",
       "carried_by": [
         "404 Media"
       ],
@@ -752,6 +752,202 @@
       "confirmation": "Unconfirmed"
     },
     {
+      "key": "9ee38e247cbced62",
+      "title": "Viral AI Agents Are Obsessed With Explaining How Bad They Are at Making Money",
+      "text": "Viral iLands agents are now pitching articles about how no one wants to give them any money. Things got weird.",
+      "source": "404 Media",
+      "source_kind": "investigative",
+      "beat": "Science & Tech",
+      "published": "2026-12-08T14:06:38Z",
+      "url": "https://www.404media.co/viral-ai-agents-obsessed-with-explaining-how-bad-they-are-at-making-money/",
+      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/11/IMG_0914.jpg",
+      "carried_by": [
+        "404 Media"
+      ],
+      "rule_score": 8,
+      "why_ranked": {
+        "tier": 3,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "floor": {
+        "passes": false,
+        "sign_points": 0,
+        "minimum": 2,
+        "reason": "only 0 hidden or controversial sign points, the floor is 2: routine news, not published"
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "a6709bf8be88bc2c",
+      "title": "Americans Don’t Think Sentient AI Should Have Rights, Increasingly Hate It",
+      "text": "The more people interact with AI, the more they dislike it and fear for the future.",
+      "source": "404 Media",
+      "source_kind": "investigative",
+      "beat": "Science & Tech",
+      "published": "2026-12-08T13:31:38Z",
+      "url": "https://www.404media.co/americans-dont-think-sentient-ai-should-have-rights-increasingly-hate-it/",
+      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/photo-1750096319146-6310519b5af2.jpeg",
+      "carried_by": [
+        "404 Media"
+      ],
+      "rule_score": 8,
+      "why_ranked": {
+        "tier": 3,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "floor": {
+        "passes": false,
+        "sign_points": 0,
+        "minimum": 2,
+        "reason": "only 0 hidden or controversial sign points, the floor is 2: routine news, not published"
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "eaafbc5de73e157b",
+      "title": "EFF to Supreme Court: Apple Can’t Evade Court Orders Meant to Protect Competition",
+      "text": "When you buy a phone, even an iPhone, you should be able to learn about cheaper ways to purchase digital content, including subscriptions, premium app features, ebooks, and games. But for years, Apple has banned app developers from telling users about alternative payment options that could avoid the massive commissions Apple charges for the use of its own payment system. Even after a federal court ordered Apple to stop restricting developers from informing consumers about lower-cost alternatives to Apple’s in-app payment system, Apple imposed new fees and onerous design rules on links to those external payment methods, making them all but impossible for developers to use. Then, Apple asked the Supreme Court to approve its end-run around the trial court’s order. That’s why EFF, along with Public Knowledge and with help from attorney Margaret MacLean and her colleagues at the Lowey...",
+      "source": "EFF",
+      "source_kind": "independent",
+      "beat": "Science & Tech",
+      "published": "2026-12-08T02:58:45Z",
+      "url": "https://www.eff.org/deeplinks/2026/12/eff-supreme-court-apple-cant-evade-court-orders-meant-protect-competition",
+      "image_url": "https://www.eff.org/files/banner_library/apple-worm.png",
+      "carried_by": [
+        "EFF"
+      ],
+      "rule_score": 8,
+      "why_ranked": {
+        "tier": 2,
+        "controversy words": 2,
+        "few outlets": 2,
+        "fresh": 1,
+        "photo": 1
+      },
+      "floor": {
+        "passes": true,
+        "sign_points": 2,
+        "minimum": 2,
+        "reason": "2 sign points, floor 2"
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "c3554dd59f7e7490",
+      "title": "Sangrix Inc. f/k/a Bit Origin Ltd and Lucas Wang",
+      "text": "Sangrix Inc. f/k/a Bit Origin Ltd and Lucas Wang",
+      "source": "SEC litigation releases",
+      "source_kind": "primary",
+      "beat": "Courts & Filings",
+      "published": "2026-12-08T13:13:10Z",
+      "url": "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26711",
+      "image_url": null,
+      "carried_by": [
+        "SEC litigation releases"
+      ],
+      "rule_score": 7,
+      "why_ranked": {
+        "tier": 3,
+        "few outlets": 2,
+        "fresh": 2
+      },
+      "floor": {
+        "passes": false,
+        "sign_points": 0,
+        "minimum": 2,
+        "reason": "only 0 hidden or controversial sign points, the floor is 2: routine news, not published"
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "1b61085ff94aba0d",
+      "title": "Man Cheung Miu; Mi Zhang; Shi Chen; Yijun Ding; Fulong He; Qinying Hu; Tsz Ying Kung; Chun Lau; Qing Liu; Dongmei Liu; Yuhan Liu; Hau Sze Mo; Huangyihui Shi; Alfred Lut Yiu Wong; Hu Xiaoyuan; Tsang Yung; Yusi Zheng",
+      "text": "Man Cheung Miu; Mi Zhang; Shi Chen; Yijun Ding; Fulong He; Qinying Hu; Tsz Ying Kung; Chun Lau; Qing Liu; Dongmei Liu; Yuhan Liu; Hau Sze Mo; Huangyihui Shi; Alfred Lut Yiu Wong; Hu Xiaoyuan; Tsang Yung; Yusi Zheng",
+      "source": "SEC litigation releases",
+      "source_kind": "primary",
+      "beat": "Courts & Filings",
+      "published": "2026-12-08T13:03:01Z",
+      "url": "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26710",
+      "image_url": null,
+      "carried_by": [
+        "SEC litigation releases"
+      ],
+      "rule_score": 7,
+      "why_ranked": {
+        "tier": 3,
+        "few outlets": 2,
+        "fresh": 2
+      },
+      "floor": {
+        "passes": false,
+        "sign_points": 0,
+        "minimum": 2,
+        "reason": "only 0 hidden or controversial sign points, the floor is 2: routine news, not published"
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "a9cc6c5e34538b7d",
+      "title": "Ostin Technology Group Co., Ltd.; Lai Kui Sen",
+      "text": "Ostin Technology Group Co., Ltd.; Lai Kui Sen",
+      "source": "SEC litigation releases",
+      "source_kind": "primary",
+      "beat": "Courts & Filings",
+      "published": "2026-12-08T12:56:55Z",
+      "url": "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26709",
+      "image_url": null,
+      "carried_by": [
+        "SEC litigation releases"
+      ],
+      "rule_score": 7,
+      "why_ranked": {
+        "tier": 3,
+        "few outlets": 2,
+        "fresh": 2
+      },
+      "floor": {
+        "passes": false,
+        "sign_points": 0,
+        "minimum": 2,
+        "reason": "only 0 hidden or controversial sign points, the floor is 2: routine news, not published"
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
       "key": "4cff330368857899",
       "title": "State Attorneys General Are Looking Into Apple Watch’s Always Listening AI Features",
       "text": "The comments come after 404 Media tested the new Apple Watch features Live Rewind and Siri Recap, which can constantly listen to people around the wearer. In our tests, it captured conversations in a cafe without peoples’ consent.",
@@ -785,222 +981,23 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "dc5057ca14d27508",
-      "title": "Pennsylvania Woman Pleads Guilty to Defrauding Minnesota Medicaid Housing Services Program",
-      "text": "A Pennsylvania woman pleaded guilty today to defrauding Minnesota’s Housing Stabilization Services (HSS) program out of more than $1.8 million by submitting fraudulent claims for services that were never provided. This case is part of the ongoing collaboration between the U.S. Attorney’s Office for the District of Minnesota and the Health Care Fraud Strike Force to combat prolific fraud on government programs in Minnesota.",
-      "source": "U.S. Department of Justice",
-      "source_kind": "primary",
-      "beat": "Courts & Filings",
-      "published": "2026-12-07T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/pennsylvania-woman-pleads-guilty-defrauding-minnesota-medicaid-housing-services-program",
-      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
-      "carried_by": [
-        "U.S. Department of Justice"
-      ],
-      "rule_score": 7,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 1,
-        "few outlets": 2,
-        "photo": 1
-      },
-      "floor": {
-        "passes": false,
-        "sign_points": 1,
-        "minimum": 2,
-        "reason": "only 1 hidden or controversial sign points, the floor is 2: routine news, not published"
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "cc887d1a95274c38",
-      "title": "Elsevier journal previously targeted by paper mills has retracted 136 papers this year",
-      "text": "Biomedicine and Pharmacotherapy has retracted 136 papers this year — the result of a “comprehensive review” of the journal’s contents by the research integrity team at Elsevier, which publishes the journal. “The review identified concerns with image integrity, authorship changes and citations,” an Elsevier spokesperson said. Of the 136 retractions, 71 notices cited concerns involving … Continue reading Elsevier journal previously targeted by paper mills has retracted 136 papers this year",
-      "source": "Retraction Watch",
-      "source_kind": "independent",
-      "beat": "Science & Tech",
-      "published": "2026-12-07T14:38:24Z",
-      "url": "https://retractionwatch.com/2026/12/07/biomedicine-pharmacotherapy-elsevier-journal-paper-mills-retracted-136-papers-this-year/",
-      "image_url": "https://retractionwatch.com/wp-content/uploads/2026/12/biomedicine-pharmacotherapy.png",
-      "carried_by": [
-        "Retraction Watch"
-      ],
-      "rule_score": 7,
-      "why_ranked": {
-        "tier": 2,
-        "controversy words": 1,
-        "few outlets": 2,
-        "fresh": 1,
-        "photo": 1
-      },
-      "floor": {
-        "passes": false,
-        "sign_points": 1,
-        "minimum": 2,
-        "reason": "only 1 hidden or controversial sign points, the floor is 2: routine news, not published"
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "f2d988a04e4a83ba",
-      "title": "Colorado Man Convicted of Multiple Child Sexual Abuse Material Offenses, Including Production of SI-Generated Material",
-      "text": "Jon Carl Anderhub, 66, of Golden, Colorado, was convicted by a jury in the District of Colorado of two counts of receipt of child sexual abuse material (CSAM), one count of possession of CSAM, one count of access with intent to view CSAM, one count of production of obscene visual depictions of a minor engaging in sexually explicit conduct, and one count of possession of obscene visual depictions of a minor engaging in sexually explicit conduct.",
-      "source": "U.S. Department of Justice",
-      "source_kind": "primary",
-      "beat": "Courts & Filings",
-      "published": "2026-12-07T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/colorado-man-convicted-multiple-child-sexual-abuse-material-offenses-including-production-si",
-      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
-      "carried_by": [
-        "U.S. Department of Justice"
-      ],
-      "rule_score": 7,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 1,
-        "few outlets": 2,
-        "photo": 1
-      },
-      "floor": {
-        "passes": false,
-        "sign_points": 1,
-        "minimum": 2,
-        "reason": "only 1 hidden or controversial sign points, the floor is 2: routine news, not published"
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "09fd727ffca3bd1f",
-      "title": "We Tested 20 Apps That Claim to Find Hidden Cameras: They Were Confusing, Often Unreliable, and Sometimes Useless",
-      "text": "While surveillance is widespread in public spaces , most people expect privacy in their own homes, or in places they stay temporarily. Yet people have reported finding hidden cameras in Airbnbs, disguised as or within smoke detectors , clocks , alarm clocks , cell phone chargers , and even light bulbs. People experiencing intimate partner violence face the threat of these devices being hidden in their homes, giving their abuser access to sensitive conversations, video of other people in the home, or other information they’d like to remain private. Cameras of all sizes are easy to buy and install. As cybersecurity educators, we are regularly contacted by people who are concerned about the potential of recording devices in their home. A seemingly obvious solution to this threat is to use an app to detect the hidden cameras, and we’ve been asked if we recommend the use of these tools. We...",
-      "source": "EFF",
-      "source_kind": "independent",
-      "beat": "Science & Tech",
-      "published": "2026-12-07T04:25:27Z",
-      "url": "https://www.eff.org/deeplinks/2026/12/we-tested-20-apps-claim-find-hidden-cameras-they-were-confusing-often-unreliable",
-      "image_url": "https://www.eff.org/files/banner_library/hiddensurveillancecameras-appsearch.jpg",
-      "carried_by": [
-        "EFF"
-      ],
-      "rule_score": 7,
-      "why_ranked": {
-        "tier": 2,
-        "controversy words": 2,
-        "few outlets": 2,
-        "photo": 1
-      },
-      "floor": {
-        "passes": true,
-        "sign_points": 2,
-        "minimum": 2,
-        "reason": "2 sign points, floor 2"
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "4536f320f71cffce",
-      "title": "SBB Research Group, LLC; Samuel B. Barnett; Matthew Lawrence Aven",
-      "text": "SBB Research Group, LLC; Samuel B. Barnett; Matthew Lawrence Aven",
+      "key": "858f1b68be978762",
+      "title": "WealthInfra Inc.",
+      "text": "WealthInfra Inc.",
       "source": "SEC litigation releases",
       "source_kind": "primary",
       "beat": "Courts & Filings",
-      "published": "2026-12-07T19:25:14Z",
-      "url": "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26703",
+      "published": "2026-12-08T12:47:39Z",
+      "url": "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26707",
       "image_url": null,
       "carried_by": [
         "SEC litigation releases"
       ],
-      "rule_score": 6,
+      "rule_score": 7,
       "why_ranked": {
         "tier": 3,
         "few outlets": 2,
-        "fresh": 1
-      },
-      "floor": {
-        "passes": false,
-        "sign_points": 0,
-        "minimum": 2,
-        "reason": "only 0 hidden or controversial sign points, the floor is 2: routine news, not published"
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "9835599fd29963eb",
-      "title": "Apps for Detecting Hidden Cameras Generally Don't Work, EFF Report Finds",
-      "text": "Poor-performing Apps Could Lull Vulnerable People into False Sense of Security SAN FRANCISCO – The top 20 hidden camera detector apps on the market are highly unreliable, potentially creating a dangerous false sense of security for users, a new report by the Electronic Frontier Foundation (EFF) found. “We’re concerned about people experiencing intimate partner violence and other vulnerable individuals facing the threat of spycams in their homes using these apps in an attempt to detect hidden cameras,” EFF Director of Cybersecurity Eva Galperin said. “If the apps fail to detect a camera that is present, and the person assumes there isn’t one in their home, they could find themselves in an even worse situation because the app gives them a false sense of security.” EFF tested 10 Android and 10 IOS apps to determine whether camera detector apps actually work as advertised. EFF found that,...",
-      "source": "EFF",
-      "source_kind": "independent",
-      "beat": "Science & Tech",
-      "published": "2026-12-07T20:00:33Z",
-      "url": "https://www.eff.org/press/releases/apps-detecting-hidden-cameras-generally-dont-work-eff-report-finds",
-      "image_url": "https://www.eff.org/files/banner_library/hiddensurveillancecameras-appsearch.jpg",
-      "carried_by": [
-        "EFF"
-      ],
-      "rule_score": 6,
-      "why_ranked": {
-        "tier": 2,
-        "few outlets": 2,
-        "fresh": 1,
-        "photo": 1
-      },
-      "floor": {
-        "passes": false,
-        "sign_points": 0,
-        "minimum": 2,
-        "reason": "only 0 hidden or controversial sign points, the floor is 2: routine news, not published"
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "93e03b5bfa193f5e",
-      "title": "U.S. senators, rep ask Federal Trade Commission to investigate journal publishers",
-      "text": "Three Congressional leaders have asked the Federal Trade Commission and Department of Justice to investigate whether the commercial practices of academic publishers “undermine competition and the integrity of research.” In a Dec. 1 letter, Sen. Charles Grassley (R-Iowa), Rep. Scott Fitzgerald (R- Wisc.) and Sen. Mike Lee (R- Utah) questioned if publishers hold too much … Continue reading U.S. senators, rep ask Federal Trade Commission to investigate journal publishers",
-      "source": "Retraction Watch",
-      "source_kind": "independent",
-      "beat": "Science & Tech",
-      "published": "2026-12-07T19:34:10Z",
-      "url": "https://retractionwatch.com/2026/12/07/congress-grassley-fitzgerald-lee-ftc-doj-investigate-journal-publishers/",
-      "image_url": "https://retractionwatch.com/wp-content/uploads/2026/12/grassley-letter-dec-2026.png",
-      "carried_by": [
-        "Retraction Watch"
-      ],
-      "rule_score": 6,
-      "why_ranked": {
-        "tier": 2,
-        "few outlets": 2,
-        "fresh": 1,
-        "photo": 1
+        "fresh": 2
       },
       "floor": {
         "passes": false,

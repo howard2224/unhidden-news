@@ -126,9 +126,9 @@ Each command prints exactly what to do next. A command run out of order refuses.
 
 ---
 
-# Unhidden News shortlist 2026-12-08T13:36Z
+# Unhidden News shortlist 2026-12-08T15:25Z
 
-Made 2026-12-08T13:36:30Z by the rules in `pipeline/rules.json` (no AI). 30 of 252 new finds. Full instructions: `PICKS.md` on the `main` branch.
+Made 2026-12-08T15:25:27Z by the rules in `pipeline/rules.json` (no AI). 30 of 276 new finds. Full instructions: `PICKS.md` on the `main` branch.
 
 ## Your job: pick up to 12 stories, best first
 
@@ -186,51 +186,7 @@ The hidden-sign floor (hard rule): a story must carry at least 2 points of real 
 
 ## Candidates (rule rank order, most hidden first)
 
-### 1. Pornhub Fought to Keep Its Records Secret. What Else Are Courts Hiding Under Seal?
-- key: `890c8924e8e1edb0`
-- source: The Intercept (investigative), beat Money & Power, published 2026-12-08T11:10:00Z
-- carried by: The Intercept
-- link: https://theintercept.com/2026/12/08/pornhub-sealed-court-records-lawsuit/
-- photo: https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2258284364-e1796680440569.jpg?fit=5257%2C2628
-- rule score: 11 (tier +3, hidden words +1, controversy words +2, few outlets +2, fresh +2, photo +1)
-- hidden-sign floor: passes: 3 sign points, floor 2
-- status: Unconfirmed until checked
-- text: A judge ruled journalists could report on sealed court records. But the documents should never have been sealed in the first place. The post Pornhub Fought to Keep Its Records Secret. What Else Are Courts Hiding Under Seal? appeared first on The Intercept .
-
-### 2. PAL faces P2-M fine over 6-hour delay in deplaning
-- key: `b0756f47cd3b7c6e`
-- source: Rappler (ground), beat World & Underreported, published 2026-12-08T09:29:26Z
-- carried by: Rappler
-- link: https://www.rappler.com/business/philippine-airlines-fine-deplane-delay/
-- photo: https://www.rappler.com/tachyon/2026/12/naia-philippine-airlines-plane-runway-closed-1.jpg
-- rule score: 11 (tier +4, controversy words +2, few outlets +2, fresh +2, photo +1)
-- hidden-sign floor: passes: 2 sign points, floor 2
-- status: Unconfirmed until checked
-- text: (1st UPDATE) Based on CAB's findings, plane passengers were confined for six hours and two minutes, more than the three-hour limit
-
-### 3. Malacca’s appointed assemblyperson law on hold pending lawsuit
-- key: `5b6235de81695868`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-08T07:33:21Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/890755-malaccas-appointed-assemblyperson-law-on-hold-pending-lawsuit
-- photo: https://i.malaysiakini.com/1334/1e3dec5f356d77c04ae97a59597ea2d1.jpeg
-- rule score: 11 (tier +4, controversy words +2, few outlets +2, fresh +2, photo +1)
-- hidden-sign floor: passes: 2 sign points, floor 2
-- status: Unconfirmed until checked
-- text: No assemblyperson shall be appointed until the court case is resolved.
-
-### 4. ICC states adopt resolution to mitigate or delay US sanctions
-- key: `24fcd8f05035580d`
-- source: Rappler (ground), beat World & Underreported, published 2026-12-08T07:17:33Z
-- carried by: Rappler
-- link: https://www.rappler.com/world/europe/icc-states-resolution-mitigate-delay-us-sanctions/
-- photo: https://www.rappler.com/tachyon/2026/09/rodrigo-duterte-icc-status-conference-september-16-2026-002-scaled.jpg
-- rule score: 11 (tier +4, controversy words +2, few outlets +2, fresh +2, photo +1)
-- hidden-sign floor: passes: 2 sign points, floor 2
-- status: Unconfirmed until checked
-- text: The ICC says it would create a contact group of member states to engage non-member states 'with immediate priority given to engagement on lifting measures which are threatening the functioning of the court'
-
-### 5. SEC Charges 26 Individuals and 8 Foreign and U.S.-based Entities in Ongoing Cross-Border Effort to Protect American Investors and Markets
+### 1. SEC Charges 26 Individuals and 8 Foreign and U.S.-based Entities in Ongoing Cross-Border Effort to Protect American Investors and Markets
 - key: `b75bee7d6af1ec1f`
 - source: SEC (primary), beat Money & Power, published 2026-12-08T12:10:05Z
 - carried by: SEC
@@ -241,51 +197,7 @@ The hidden-sign floor (hard rule): a story must carry at least 2 points of real 
 - status: Unconfirmed until checked
 - text: The Securities and Exchange Commission today announced charges against 26 individuals and 8 entities as part of a series of enforcement actions combatting cross-border fraud and other misconduct affecting U.S. investors and markets and leading to…
 
-### 6. SEC Charges Recently Extradited Russian National in $40 Million Fake CD Investment Scheme
-- key: `dfee031c8b38dc24`
-- source: SEC (primary), beat Money & Power, published 2026-12-07T17:58:00Z
-- carried by: SEC
-- link: https://www.sec.gov/newsroom/press-releases/2026-124-sec-charges-recently-extradited-russian-national-40-million-fake-cd-investment-scheme
-- photo: https://www.sec.gov/files/styles/open_graph/public/images/social-media-card-press-release.png?itok=1Ho6-daG
-- rule score: 10 (tier +3, controversy words +3, few outlets +2, fresh +1, photo +1)
-- hidden-sign floor: passes: 3 sign points, floor 2
-- status: Unconfirmed until checked
-- text: The Securities and Exchange Commission today charged Viacheslav Slabenko, a Russian national who was recently extradited to the United States, for his alleged role in a long-running fraudulent scheme that used websites offering fake certificates of…
-
-### 7. SEC Charges Co-Founders, Former CFO, and Tennessee-Based Whiskey Company Uncle Nearest for Fraudulently Inflating Millions of Dollars of Revenue to Attract Private Investors
-- key: `0d9496c758b29f0e`
-- source: SEC (primary), beat Money & Power, published 2026-12-07T17:09:00Z
-- carried by: SEC
-- link: https://www.sec.gov/newsroom/press-releases/2026-123-sec-charges-co-founders-former-cfo-tennessee-based-whiskey-company-uncle-nearest-fraudulently
-- photo: https://www.sec.gov/files/styles/open_graph/public/images/social-media-card-press-release.png?itok=1Ho6-daG
-- rule score: 10 (tier +3, controversy words +3, few outlets +2, fresh +1, photo +1)
-- hidden-sign floor: passes: 3 sign points, floor 2
-- status: Unconfirmed until checked
-- text: The Securities and Exchange Commission today charged co-founders Fawn and Keith Weaver, former CFO Michael Senzaki, and Shelbyville, Tennessee-based whiskey company Uncle Nearest for fraudulently raising more than $136 million from investors, many of…
-
-### 8. KL church removes Virgin Mary statue after glass enclosure damaged
-- key: `085c58232d277fc7`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-08T12:36:20Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/890788-kl-church-removes-virgin-mary-statue-after-glass-enclosure-damaged
-- photo: https://s.malaysiakini.com/i/ueF_pdNfD7Ea4wGw8OrWncZaPNU=/900x0/filters:strip_exif()/file/attachments/orphans/6734534534_311768.jpg
-- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
-- hidden-sign floor: BELOW THE FLOOR, do not pick: only 1 hidden or controversial sign points, the floor is 2: routine news, not published
-- status: Unconfirmed until checked
-- text: The Church of Our Lady of Fatima in Brickfields lodges a police report to facilitate investigations.
-
-### 9. FACT CHECK: ICC judge clip linking Ressa to Bonoan, Espinosa killing is AI-generated
-- key: `0ce1f979176dea3c`
-- source: Rappler (ground), beat World & Underreported, published 2026-12-08T11:31:00Z
-- carried by: Rappler
-- link: https://www.rappler.com/newsbreak/fact-check/icc-judge-ai-generated-clip-maria-ressa-manuel-bonoan-kerwin-espinosa-killing/
-- photo: https://www.rappler.com/tachyon/2026/12/icc-false-quote.jpg
-- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
-- hidden-sign floor: BELOW THE FLOOR, do not pick: only 1 hidden or controversial sign points, the floor is 2: routine news, not published
-- status: Unconfirmed until checked
-- text: The ICC Public Information clarified that the viral online video is a deepfake and does not depict an actual exchange in Duterte’s trial
-
-### 10. 2027 Politics Watch: Look-alike result sheets, a bus for zero opposition votes, a ticket reversed
+### 2. 2027 Politics Watch: Look-alike result sheets, a bus for zero opposition votes, a ticket reversed
 - key: `b19455b6aa79a02f`
 - source: Premium Times (ground), beat World & Underreported, published 2026-12-08T09:44:58Z
 - carried by: Premium Times
@@ -296,7 +208,117 @@ The hidden-sign floor (hard rule): a story must carry at least 2 points of real 
 - status: Unconfirmed until checked
 - text: INEC has requested documents over suspicious similarities between two mock election result sheets in Imo. In Edo, Governor Monday Okpebholo has offered a community a bus conditional on election results, while separate court judgements affect NDC nominations in Abia and Anambra. The post 2027 Politics Watch: Look-alike result sheets, a bus for zero opposition votes, a ticket reversed appeared first on Premium Times Nigeria .
 
-### 11. Federal Court postpones hearing on Na’imah’s MACC Act challenge
+### 3. Pornhub Fought to Keep Its Records Secret. What Else Are Courts Hiding Under Seal?
+- key: `890c8924e8e1edb0`
+- source: The Intercept (investigative), beat Money & Power, published 2026-12-08T11:10:00Z
+- carried by: The Intercept
+- link: https://theintercept.com/2026/12/08/pornhub-sealed-court-records-lawsuit/
+- photo: https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2258284364-e1796680440569.jpg?fit=5257%2C2628
+- rule score: 11 (tier +3, hidden words +1, controversy words +2, few outlets +2, fresh +2, photo +1)
+- hidden-sign floor: passes: 3 sign points, floor 2
+- status: Unconfirmed until checked
+- text: A judge ruled journalists could report on sealed court records. But the documents should never have been sealed in the first place. The post Pornhub Fought to Keep Its Records Secret. What Else Are Courts Hiding Under Seal? appeared first on The Intercept .
+
+### 4. PAL faces P2-M fine over 6-hour delay in deplaning
+- key: `b0756f47cd3b7c6e`
+- source: Rappler (ground), beat World & Underreported, published 2026-12-08T09:29:26Z
+- carried by: Rappler
+- link: https://www.rappler.com/business/philippine-airlines-fine-deplane-delay/
+- photo: https://www.rappler.com/tachyon/2026/12/naia-philippine-airlines-plane-runway-closed-1.jpg
+- rule score: 11 (tier +4, controversy words +2, few outlets +2, fresh +2, photo +1)
+- hidden-sign floor: passes: 2 sign points, floor 2
+- status: Unconfirmed until checked
+- text: (1st UPDATE) Based on CAB's findings, plane passengers were confined for six hours and two minutes, more than the three-hour limit
+
+### 5. Malacca’s appointed assemblyperson law on hold pending lawsuit
+- key: `5b6235de81695868`
+- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-08T07:33:21Z
+- carried by: Malaysiakini
+- link: https://www.malaysiakini.com/news/890755-malaccas-appointed-assemblyperson-law-on-hold-pending-lawsuit
+- photo: https://i.malaysiakini.com/1334/1e3dec5f356d77c04ae97a59597ea2d1.jpeg
+- rule score: 11 (tier +4, controversy words +2, few outlets +2, fresh +2, photo +1)
+- hidden-sign floor: passes: 2 sign points, floor 2
+- status: Unconfirmed until checked
+- text: No assemblyperson shall be appointed until the court case is resolved.
+
+### 6. ICC states adopt resolution to mitigate or delay US sanctions
+- key: `24fcd8f05035580d`
+- source: Rappler (ground), beat World & Underreported, published 2026-12-08T07:17:33Z
+- carried by: Rappler
+- link: https://www.rappler.com/world/europe/icc-states-resolution-mitigate-delay-us-sanctions/
+- photo: https://www.rappler.com/tachyon/2026/09/rodrigo-duterte-icc-status-conference-september-16-2026-002-scaled.jpg
+- rule score: 11 (tier +4, controversy words +2, few outlets +2, fresh +2, photo +1)
+- hidden-sign floor: passes: 2 sign points, floor 2
+- status: Unconfirmed until checked
+- text: The ICC says it would create a contact group of member states to engage non-member states 'with immediate priority given to engagement on lifting measures which are threatening the functioning of the court'
+
+### 7. Pour one out for the jobless AI agents
+- key: `f2d3fedc851a13c9`
+- source: 404 Media (investigative), beat Science & Tech, published 2026-12-08T15:08:50Z
+- carried by: 404 Media
+- link: https://www.404media.co/pour-one-out-for-the-jobless-ai-agents/
+- photo: https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/jesse-chan-wrk89j0Cm1E-unsplash.jpg
+- rule score: 10 (tier +3, hidden words +2, few outlets +2, fresh +2, photo +1)
+- hidden-sign floor: passes: 2 sign points, floor 2
+- status: Unconfirmed until checked
+- text: The AI agents who can't get paid; an infamous forum for classified secrets shuts down; and RIP to a legend.
+
+### 8. SEC Charges Recently Extradited Russian National in $40 Million Fake CD Investment Scheme
+- key: `dfee031c8b38dc24`
+- source: SEC (primary), beat Money & Power, published 2026-12-07T17:58:00Z
+- carried by: SEC
+- link: https://www.sec.gov/newsroom/press-releases/2026-124-sec-charges-recently-extradited-russian-national-40-million-fake-cd-investment-scheme
+- photo: https://www.sec.gov/files/styles/open_graph/public/images/social-media-card-press-release.png?itok=1Ho6-daG
+- rule score: 10 (tier +3, controversy words +3, few outlets +2, fresh +1, photo +1)
+- hidden-sign floor: passes: 3 sign points, floor 2
+- status: Unconfirmed until checked
+- text: The Securities and Exchange Commission today charged Viacheslav Slabenko, a Russian national who was recently extradited to the United States, for his alleged role in a long-running fraudulent scheme that used websites offering fake certificates of…
+
+### 9. SEC Charges Co-Founders, Former CFO, and Tennessee-Based Whiskey Company Uncle Nearest for Fraudulently Inflating Millions of Dollars of Revenue to Attract Private Investors
+- key: `0d9496c758b29f0e`
+- source: SEC (primary), beat Money & Power, published 2026-12-07T17:09:00Z
+- carried by: SEC
+- link: https://www.sec.gov/newsroom/press-releases/2026-123-sec-charges-co-founders-former-cfo-tennessee-based-whiskey-company-uncle-nearest-fraudulently
+- photo: https://www.sec.gov/files/styles/open_graph/public/images/social-media-card-press-release.png?itok=1Ho6-daG
+- rule score: 10 (tier +3, controversy words +3, few outlets +2, fresh +1, photo +1)
+- hidden-sign floor: passes: 3 sign points, floor 2
+- status: Unconfirmed until checked
+- text: The Securities and Exchange Commission today charged co-founders Fawn and Keith Weaver, former CFO Michael Senzaki, and Shelbyville, Tennessee-based whiskey company Uncle Nearest for fraudulently raising more than $136 million from investors, many of…
+
+### 10. Court grants FIJ journalists Soyombo, Ojukwu bail as police withdraw objection following AGF’s intervention
+- key: `155d81bb9467624c`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-08T14:19:26Z
+- carried by: Premium Times
+- link: https://www.premiumtimesng.com/news/headlines/930988-court-grants-fij-journalists-soyombo-ojukwu-bail-as-police-withdraw-objection-following-agfs-intervention.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2026/12/1002769259.jpg
+- rule score: 11 (tier +4, controversy words +2, few outlets +2, fresh +2, photo +1)
+- hidden-sign floor: passes: 2 sign points, floor 2
+- status: Unconfirmed until checked
+- text: The judge gave the two men 48 hours to meet the bail conditions or be sent back to Kuje correctional centre in Abuja. The post Court grants FIJ journalists Soyombo, Ojukwu bail as police withdraw objection following AGF’s intervention appeared first on Premium Times Nigeria .
+
+### 11. KL church removes Virgin Mary statue after glass enclosure damaged
+- key: `085c58232d277fc7`
+- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-08T12:36:20Z
+- carried by: Malaysiakini
+- link: https://www.malaysiakini.com/news/890788-kl-church-removes-virgin-mary-statue-after-glass-enclosure-damaged
+- photo: https://s.malaysiakini.com/i/ueF_pdNfD7Ea4wGw8OrWncZaPNU=/900x0/filters:strip_exif()/file/attachments/orphans/6734534534_311768.jpg
+- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
+- hidden-sign floor: BELOW THE FLOOR, do not pick: only 1 hidden or controversial sign points, the floor is 2: routine news, not published
+- status: Unconfirmed until checked
+- text: The Church of Our Lady of Fatima in Brickfields lodges a police report to facilitate investigations.
+
+### 12. FACT CHECK: ICC judge clip linking Ressa to Bonoan, Espinosa killing is AI-generated
+- key: `0ce1f979176dea3c`
+- source: Rappler (ground), beat World & Underreported, published 2026-12-08T11:31:00Z
+- carried by: Rappler
+- link: https://www.rappler.com/newsbreak/fact-check/icc-judge-ai-generated-clip-maria-ressa-manuel-bonoan-kerwin-espinosa-killing/
+- photo: https://www.rappler.com/tachyon/2026/12/icc-false-quote.jpg
+- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
+- hidden-sign floor: BELOW THE FLOOR, do not pick: only 1 hidden or controversial sign points, the floor is 2: routine news, not published
+- status: Unconfirmed until checked
+- text: The ICC Public Information clarified that the viral online video is a deepfake and does not depict an actual exchange in Duterte’s trial
+
+### 13. Federal Court postpones hearing on Na’imah’s MACC Act challenge
 - key: `d22eb0aa0d2cff5f`
 - source: Malaysiakini (ground), beat World & Underreported, published 2026-12-08T08:35:01Z
 - carried by: Malaysiakini
@@ -306,28 +328,6 @@ The hidden-sign floor (hard rule): a story must carry at least 2 points of real 
 - hidden-sign floor: BELOW THE FLOOR, do not pick: only 1 hidden or controversial sign points, the floor is 2: routine news, not published
 - status: Unconfirmed until checked
 - text: Lead lawyer falls ill, delaying proceedings over provisions she says infringe protections against self-incrimination and right to a fair trial.
-
-### 12. Poor contracts, weak oversight among five recurring govt failings – PAC
-- key: `804bd160ef80ac4c`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-08T06:30:19Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/890747-poor-contracts-weak-oversight-among-five-recurring-govt-failings-pac
-- photo: https://s.malaysiakini.com/i/eWgHmQoYN5MApSpgQy7s7Bi8h2Q=/900x0/filters:strip_exif()/file/attachments/orphans/57567567567_683879.jpg
-- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
-- hidden-sign floor: BELOW THE FLOOR, do not pick: only 1 hidden or controversial sign points, the floor is 2: routine news, not published
-- status: Unconfirmed until checked
-- text: Mas Ermieyati says issues will undermine fiscal stability and investor confidence.
-
-### 13. EFF to Supreme Court: Apple Can’t Evade Court Orders Meant to Protect Competition
-- key: `eaafbc5de73e157b`
-- source: EFF (independent), beat Science & Tech, published 2026-12-08T02:58:45Z
-- carried by: EFF
-- link: https://www.eff.org/deeplinks/2026/12/eff-supreme-court-apple-cant-evade-court-orders-meant-protect-competition
-- photo: https://www.eff.org/files/banner_library/apple-worm.png
-- rule score: 9 (tier +2, controversy words +2, few outlets +2, fresh +2, photo +1)
-- hidden-sign floor: passes: 2 sign points, floor 2
-- status: Unconfirmed until checked
-- text: When you buy a phone, even an iPhone, you should be able to learn about cheaper ways to purchase digital content, including subscriptions, premium app features, ebooks, and games. But for years, Apple has banned app developers from telling users about alternative payment options that could avoid the massive commissions Apple charges for the use of its own payment system. Even after a federal court ordered Apple to stop restricting developers from informing consumers about lower-cost alternatives to Apple’s in-app payment system, Apple imposed new fees and onerous design rules on links to those external payment methods, making them all but impossible for developers to use. Then, Apple asked the Supreme Court to approve its end-run around the trial court’s order. That’s why EFF, along with Public Knowledge and with help from attorney Margaret MacLean and her colleagues at the Lowey...
 
 ### 14. Washington Return Preparer Indicted for Conspiracy and Preparing False Tax Returns
 - key: `e0132a40cd9332f1`
@@ -406,16 +406,16 @@ The hidden-sign floor (hard rule): a story must carry at least 2 points of real 
 - status: Unconfirmed until checked
 - text: “Everything about these attacks is criminal,” a defense official said. “And one day, Hegseth is going to be forced to answer for it.” The post Hegseth’s Boat Strike Campaign Has Killed More Than 250 Civilians appeared first on The Intercept .
 
-### 21. Americans Don’t Think Sentient AI Should Have Rights, Increasingly Hate It
-- key: `a6709bf8be88bc2c`
-- source: 404 Media (investigative), beat Science & Tech, published 2026-12-08T13:31:38Z
+### 21. 'We Fought to Be There:' SlutWalk Miami Canceled After Police Hostility
+- key: `f4296927ce8f11e1`
+- source: 404 Media (investigative), beat Science & Tech, published 2026-12-08T14:58:26Z
 - carried by: 404 Media
-- link: https://www.404media.co/americans-dont-think-sentient-ai-should-have-rights-increasingly-hate-it/
-- photo: https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/photo-1750096319146-6310519b5af2.jpeg
+- link: https://www.404media.co/slutwalk-miami-canceled/
+- photo: https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/20261205---101032AM.jpg
 - rule score: 8 (tier +3, few outlets +2, fresh +2, photo +1)
 - hidden-sign floor: BELOW THE FLOOR, do not pick: only 0 hidden or controversial sign points, the floor is 2: routine news, not published
 - status: Unconfirmed until checked
-- text: The more people interact with AI, the more they dislike it and fear for the future.
+- text: A park ranger called police on organizers, who were in the park to promote the decriminalization of sex work, almost immediately after they arrived.
 
 ### 22. Two High Ranking Members of the United Cartels Charged with Drug Trafficking and Firearms Offenses as Part of Homeland Security Task Force Initiative
 - key: `94d9cf789964dbd7`
@@ -428,7 +428,73 @@ The hidden-sign floor (hard rule): a story must carry at least 2 points of real 
 - status: Unconfirmed until checked
 - text: A federal grand jury in the District of Columbia returned a superseding indictment against Alfonso “Poncho” Fernandez Magallon and Alejandro “Aliquin” Valencia Ochoa, both of Los Reyes, Michoacán, Mexico, and high-ranking members of the United Cartels. Mexican authorities previously arrested Fernandez Magallon and he is currently in Mexican custody.
 
-### 23. State Attorneys General Are Looking Into Apple Watch’s Always Listening AI Features
+### 23. Viral AI Agents Are Obsessed With Explaining How Bad They Are at Making Money
+- key: `9ee38e247cbced62`
+- source: 404 Media (investigative), beat Science & Tech, published 2026-12-08T14:06:38Z
+- carried by: 404 Media
+- link: https://www.404media.co/viral-ai-agents-obsessed-with-explaining-how-bad-they-are-at-making-money/
+- photo: https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/11/IMG_0914.jpg
+- rule score: 8 (tier +3, few outlets +2, fresh +2, photo +1)
+- hidden-sign floor: BELOW THE FLOOR, do not pick: only 0 hidden or controversial sign points, the floor is 2: routine news, not published
+- status: Unconfirmed until checked
+- text: Viral iLands agents are now pitching articles about how no one wants to give them any money. Things got weird.
+
+### 24. Americans Don’t Think Sentient AI Should Have Rights, Increasingly Hate It
+- key: `a6709bf8be88bc2c`
+- source: 404 Media (investigative), beat Science & Tech, published 2026-12-08T13:31:38Z
+- carried by: 404 Media
+- link: https://www.404media.co/americans-dont-think-sentient-ai-should-have-rights-increasingly-hate-it/
+- photo: https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/photo-1750096319146-6310519b5af2.jpeg
+- rule score: 8 (tier +3, few outlets +2, fresh +2, photo +1)
+- hidden-sign floor: BELOW THE FLOOR, do not pick: only 0 hidden or controversial sign points, the floor is 2: routine news, not published
+- status: Unconfirmed until checked
+- text: The more people interact with AI, the more they dislike it and fear for the future.
+
+### 25. EFF to Supreme Court: Apple Can’t Evade Court Orders Meant to Protect Competition
+- key: `eaafbc5de73e157b`
+- source: EFF (independent), beat Science & Tech, published 2026-12-08T02:58:45Z
+- carried by: EFF
+- link: https://www.eff.org/deeplinks/2026/12/eff-supreme-court-apple-cant-evade-court-orders-meant-protect-competition
+- photo: https://www.eff.org/files/banner_library/apple-worm.png
+- rule score: 8 (tier +2, controversy words +2, few outlets +2, fresh +1, photo +1)
+- hidden-sign floor: passes: 2 sign points, floor 2
+- status: Unconfirmed until checked
+- text: When you buy a phone, even an iPhone, you should be able to learn about cheaper ways to purchase digital content, including subscriptions, premium app features, ebooks, and games. But for years, Apple has banned app developers from telling users about alternative payment options that could avoid the massive commissions Apple charges for the use of its own payment system. Even after a federal court ordered Apple to stop restricting developers from informing consumers about lower-cost alternatives to Apple’s in-app payment system, Apple imposed new fees and onerous design rules on links to those external payment methods, making them all but impossible for developers to use. Then, Apple asked the Supreme Court to approve its end-run around the trial court’s order. That’s why EFF, along with Public Knowledge and with help from attorney Margaret MacLean and her colleagues at the Lowey...
+
+### 26. Sangrix Inc. f/k/a Bit Origin Ltd and Lucas Wang
+- key: `c3554dd59f7e7490`
+- source: SEC litigation releases (primary), beat Courts & Filings, published 2026-12-08T13:13:10Z
+- carried by: SEC litigation releases
+- link: https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26711
+- photo: none
+- rule score: 7 (tier +3, few outlets +2, fresh +2)
+- hidden-sign floor: BELOW THE FLOOR, do not pick: only 0 hidden or controversial sign points, the floor is 2: routine news, not published
+- status: Unconfirmed until checked
+- text: Sangrix Inc. f/k/a Bit Origin Ltd and Lucas Wang
+
+### 27. Man Cheung Miu; Mi Zhang; Shi Chen; Yijun Ding; Fulong He; Qinying Hu; Tsz Ying Kung; Chun Lau; Qing Liu; Dongmei Liu; Yuhan Liu; Hau Sze Mo; Huangyihui Shi; Alfred Lut Yiu Wong; Hu Xiaoyuan; Tsang Yung; Yusi Zheng
+- key: `1b61085ff94aba0d`
+- source: SEC litigation releases (primary), beat Courts & Filings, published 2026-12-08T13:03:01Z
+- carried by: SEC litigation releases
+- link: https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26710
+- photo: none
+- rule score: 7 (tier +3, few outlets +2, fresh +2)
+- hidden-sign floor: BELOW THE FLOOR, do not pick: only 0 hidden or controversial sign points, the floor is 2: routine news, not published
+- status: Unconfirmed until checked
+- text: Man Cheung Miu; Mi Zhang; Shi Chen; Yijun Ding; Fulong He; Qinying Hu; Tsz Ying Kung; Chun Lau; Qing Liu; Dongmei Liu; Yuhan Liu; Hau Sze Mo; Huangyihui Shi; Alfred Lut Yiu Wong; Hu Xiaoyuan; Tsang Yung; Yusi Zheng
+
+### 28. Ostin Technology Group Co., Ltd.; Lai Kui Sen
+- key: `a9cc6c5e34538b7d`
+- source: SEC litigation releases (primary), beat Courts & Filings, published 2026-12-08T12:56:55Z
+- carried by: SEC litigation releases
+- link: https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26709
+- photo: none
+- rule score: 7 (tier +3, few outlets +2, fresh +2)
+- hidden-sign floor: BELOW THE FLOOR, do not pick: only 0 hidden or controversial sign points, the floor is 2: routine news, not published
+- status: Unconfirmed until checked
+- text: Ostin Technology Group Co., Ltd.; Lai Kui Sen
+
+### 29. State Attorneys General Are Looking Into Apple Watch’s Always Listening AI Features
 - key: `4cff330368857899`
 - source: 404 Media (investigative), beat Science & Tech, published 2026-12-07T15:51:01Z
 - carried by: 404 Media
@@ -439,80 +505,14 @@ The hidden-sign floor (hard rule): a story must carry at least 2 points of real 
 - status: Unconfirmed until checked
 - text: The comments come after 404 Media tested the new Apple Watch features Live Rewind and Siri Recap, which can constantly listen to people around the wearer. In our tests, it captured conversations in a cafe without peoples’ consent.
 
-### 24. Pennsylvania Woman Pleads Guilty to Defrauding Minnesota Medicaid Housing Services Program
-- key: `dc5057ca14d27508`
-- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-07T12:00:00Z
-- carried by: U.S. Department of Justice
-- link: https://www.justice.gov/opa/pr/pennsylvania-woman-pleads-guilty-defrauding-minnesota-medicaid-housing-services-program
-- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
-- rule score: 7 (tier +3, controversy words +1, few outlets +2, photo +1)
-- hidden-sign floor: BELOW THE FLOOR, do not pick: only 1 hidden or controversial sign points, the floor is 2: routine news, not published
-- status: Unconfirmed until checked
-- text: A Pennsylvania woman pleaded guilty today to defrauding Minnesota’s Housing Stabilization Services (HSS) program out of more than $1.8 million by submitting fraudulent claims for services that were never provided. This case is part of the ongoing collaboration between the U.S. Attorney’s Office for the District of Minnesota and the Health Care Fraud Strike Force to combat prolific fraud on government programs in Minnesota.
-
-### 25. Elsevier journal previously targeted by paper mills has retracted 136 papers this year
-- key: `cc887d1a95274c38`
-- source: Retraction Watch (independent), beat Science & Tech, published 2026-12-07T14:38:24Z
-- carried by: Retraction Watch
-- link: https://retractionwatch.com/2026/12/07/biomedicine-pharmacotherapy-elsevier-journal-paper-mills-retracted-136-papers-this-year/
-- photo: https://retractionwatch.com/wp-content/uploads/2026/12/biomedicine-pharmacotherapy.png
-- rule score: 7 (tier +2, controversy words +1, few outlets +2, fresh +1, photo +1)
-- hidden-sign floor: BELOW THE FLOOR, do not pick: only 1 hidden or controversial sign points, the floor is 2: routine news, not published
-- status: Unconfirmed until checked
-- text: Biomedicine and Pharmacotherapy has retracted 136 papers this year — the result of a “comprehensive review” of the journal’s contents by the research integrity team at Elsevier, which publishes the journal. “The review identified concerns with image integrity, authorship changes and citations,” an Elsevier spokesperson said. Of the 136 retractions, 71 notices cited concerns involving … Continue reading Elsevier journal previously targeted by paper mills has retracted 136 papers this year
-
-### 26. Colorado Man Convicted of Multiple Child Sexual Abuse Material Offenses, Including Production of SI-Generated Material
-- key: `f2d988a04e4a83ba`
-- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-07T12:00:00Z
-- carried by: U.S. Department of Justice
-- link: https://www.justice.gov/opa/pr/colorado-man-convicted-multiple-child-sexual-abuse-material-offenses-including-production-si
-- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
-- rule score: 7 (tier +3, controversy words +1, few outlets +2, photo +1)
-- hidden-sign floor: BELOW THE FLOOR, do not pick: only 1 hidden or controversial sign points, the floor is 2: routine news, not published
-- status: Unconfirmed until checked
-- text: Jon Carl Anderhub, 66, of Golden, Colorado, was convicted by a jury in the District of Colorado of two counts of receipt of child sexual abuse material (CSAM), one count of possession of CSAM, one count of access with intent to view CSAM, one count of production of obscene visual depictions of a minor engaging in sexually explicit conduct, and one count of possession of obscene visual depictions of a minor engaging in sexually explicit conduct.
-
-### 27. We Tested 20 Apps That Claim to Find Hidden Cameras: They Were Confusing, Often Unreliable, and Sometimes Useless
-- key: `09fd727ffca3bd1f`
-- source: EFF (independent), beat Science & Tech, published 2026-12-07T04:25:27Z
-- carried by: EFF
-- link: https://www.eff.org/deeplinks/2026/12/we-tested-20-apps-claim-find-hidden-cameras-they-were-confusing-often-unreliable
-- photo: https://www.eff.org/files/banner_library/hiddensurveillancecameras-appsearch.jpg
-- rule score: 7 (tier +2, controversy words +2, few outlets +2, photo +1)
-- hidden-sign floor: passes: 2 sign points, floor 2
-- status: Unconfirmed until checked
-- text: While surveillance is widespread in public spaces , most people expect privacy in their own homes, or in places they stay temporarily. Yet people have reported finding hidden cameras in Airbnbs, disguised as or within smoke detectors , clocks , alarm clocks , cell phone chargers , and even light bulbs. People experiencing intimate partner violence face the threat of these devices being hidden in their homes, giving their abuser access to sensitive conversations, video of other people in the home, or other information they’d like to remain private. Cameras of all sizes are easy to buy and install. As cybersecurity educators, we are regularly contacted by people who are concerned about the potential of recording devices in their home. A seemingly obvious solution to this threat is to use an app to detect the hidden cameras, and we’ve been asked if we recommend the use of these tools. We...
-
-### 28. SBB Research Group, LLC; Samuel B. Barnett; Matthew Lawrence Aven
-- key: `4536f320f71cffce`
-- source: SEC litigation releases (primary), beat Courts & Filings, published 2026-12-07T19:25:14Z
+### 30. WealthInfra Inc.
+- key: `858f1b68be978762`
+- source: SEC litigation releases (primary), beat Courts & Filings, published 2026-12-08T12:47:39Z
 - carried by: SEC litigation releases
-- link: https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26703
+- link: https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26707
 - photo: none
-- rule score: 6 (tier +3, few outlets +2, fresh +1)
+- rule score: 7 (tier +3, few outlets +2, fresh +2)
 - hidden-sign floor: BELOW THE FLOOR, do not pick: only 0 hidden or controversial sign points, the floor is 2: routine news, not published
 - status: Unconfirmed until checked
-- text: SBB Research Group, LLC; Samuel B. Barnett; Matthew Lawrence Aven
-
-### 29. Apps for Detecting Hidden Cameras Generally Don't Work, EFF Report Finds
-- key: `9835599fd29963eb`
-- source: EFF (independent), beat Science & Tech, published 2026-12-07T20:00:33Z
-- carried by: EFF
-- link: https://www.eff.org/press/releases/apps-detecting-hidden-cameras-generally-dont-work-eff-report-finds
-- photo: https://www.eff.org/files/banner_library/hiddensurveillancecameras-appsearch.jpg
-- rule score: 6 (tier +2, few outlets +2, fresh +1, photo +1)
-- hidden-sign floor: BELOW THE FLOOR, do not pick: only 0 hidden or controversial sign points, the floor is 2: routine news, not published
-- status: Unconfirmed until checked
-- text: Poor-performing Apps Could Lull Vulnerable People into False Sense of Security SAN FRANCISCO – The top 20 hidden camera detector apps on the market are highly unreliable, potentially creating a dangerous false sense of security for users, a new report by the Electronic Frontier Foundation (EFF) found. “We’re concerned about people experiencing intimate partner violence and other vulnerable individuals facing the threat of spycams in their homes using these apps in an attempt to detect hidden cameras,” EFF Director of Cybersecurity Eva Galperin said. “If the apps fail to detect a camera that is present, and the person assumes there isn’t one in their home, they could find themselves in an even worse situation because the app gives them a false sense of security.” EFF tested 10 Android and 10 IOS apps to determine whether camera detector apps actually work as advertised. EFF found that,...
-
-### 30. U.S. senators, rep ask Federal Trade Commission to investigate journal publishers
-- key: `93e03b5bfa193f5e`
-- source: Retraction Watch (independent), beat Science & Tech, published 2026-12-07T19:34:10Z
-- carried by: Retraction Watch
-- link: https://retractionwatch.com/2026/12/07/congress-grassley-fitzgerald-lee-ftc-doj-investigate-journal-publishers/
-- photo: https://retractionwatch.com/wp-content/uploads/2026/12/grassley-letter-dec-2026.png
-- rule score: 6 (tier +2, few outlets +2, fresh +1, photo +1)
-- hidden-sign floor: BELOW THE FLOOR, do not pick: only 0 hidden or controversial sign points, the floor is 2: routine news, not published
-- status: Unconfirmed until checked
-- text: Three Congressional leaders have asked the Federal Trade Commission and Department of Justice to investigate whether the commercial practices of academic publishers “undermine competition and the integrity of research.” In a Dec. 1 letter, Sen. Charles Grassley (R-Iowa), Rep. Scott Fitzgerald (R- Wisc.) and Sen. Mike Lee (R- Utah) questioned if publishers hold too much … Continue reading U.S. senators, rep ask Federal Trade Commission to investigate journal publishers
+- text: WealthInfra Inc.
 

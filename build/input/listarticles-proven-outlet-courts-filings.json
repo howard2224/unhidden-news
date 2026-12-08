@@ -4,6 +4,34 @@
       {
         "aim_attention": false,
         "beat": "Courts & Filings",
+        "commentary": "A company under investigation tried to use a court to pull the name of the person who talked. The judge closed that road. Sources talk to reporters because a promise stands behind them, and every time a court honors that promise, the next person with documents in a drawer can believe it too. This ruling protects far more than one investigation.",
+        "country": "",
+        "covered_by": "ICIJ",
+        "created_at": "2026-12-08T12:14:07.560Z",
+        "fetched_at": "2026-12-08T12:14:07.560Z",
+        "headline": "Judge closes the inquiry into ICIJ source behind the Pornhub records story, so ICIJ does not have to name the source",
+        "id": 303,
+        "image_alt": "ICIJ successfully defends source confidentiality in court battle over investigation into Pornhub",
+        "image_credit": null,
+        "image_url": "https://media.icij.org/uploads/2026/12/3840px-Hugo_L_Black_US_Courthouse_Birmingham_AL_Northeast_view_20160714_1-e1796687922950.jpg",
+        "importance": 8,
+        "is_blindspot": true,
+        "mark": "Proven",
+        "meta_description": null,
+        "missed_groups": "Asian outlets, Russian state outlets, Middle Eastern & Turkish outlets, African outlets, Latin American outlets, Global South outlets, Witness / firsthand sources, Local newsrooms",
+        "picked_date": null,
+        "published_date": "2026-12-07",
+        "region_group": "Western",
+        "site_pick": false,
+        "source_name": "ICIJ",
+        "source_type": "outlet",
+        "source_url": "https://www.icij.org/news/2026/12/icij-successfully-defends-source-confidentiality-in-court-battle-over-investigation-into-pornhub/",
+        "summary": "Judge Annemarie Axon discharged the show cause order on December 7, ending Aylo's bid to force ICIJ to disclose the source behind its Pornhub records investigation. ICIJ said it would protect victim identities.",
+        "verification_note": "Could not be checked to the current standard: this story carries a Proven mark from the earlier feed, where its report named a primary source, but the receipt itself has not been re-checked here. Treat that mark as ICIJ's claim, not our check — open the source link and check the receipt yourself."
+      },
+      {
+        "aim_attention": false,
+        "beat": "Courts & Filings",
         "commentary": "Six months held, and a judge says the detention crossed the due process line, so a hearing comes in 14 days or he walks. The order settles one man's wait at Otero County; nothing in it shortens the wait for anyone else still inside.",
         "country": "",
         "covered_by": "Cuba Headlines",
@@ -448,6 +476,34 @@
         "source_url": "https://immigration-analytics.com/2026/12/01/midway-blitz-lawsuit-dismissed-standing/",
         "summary": "A federal judge in Chicago dismissed Illinois and Chicago's challenge to Operation Midway Blitz for lack of standing. The state and city have until February 1 to try again with a narrower complaint seeking an injunction against federal immigration enforcement.",
         "verification_note": "Checked against the November 30 ruling by District Judge Sara Ellis of the Northern District of Illinois named in the report."
+      },
+      {
+        "aim_attention": false,
+        "beat": "Courts & Filings",
+        "commentary": "A multi-billion-dollar settlement that ends almost all present and future claims sounds less like closure and more like a bulk discount on accountability. The coverage gap leaves the missing warning at the centre of the case in the fine print, which is a remarkably small label to overlook for such a large cheque.",
+        "country": "United States",
+        "covered_by": "beyondpesticides.org",
+        "created_at": "2026-12-08T11:16:28.065Z",
+        "fetched_at": "2026-12-08T11:16:28.065Z",
+        "headline": "On the Heels of Bayer/Monsanto Win in Supreme Court, Settlement Shortchanges Cancer Victims",
+        "id": 299,
+        "image_alt": null,
+        "image_credit": null,
+        "image_url": null,
+        "importance": 9,
+        "is_blindspot": true,
+        "mark": "Proven",
+        "meta_description": null,
+        "missed_groups": "Western outlets, Asian outlets, Local newsrooms",
+        "picked_date": "2026-12-08",
+        "published_date": "2026-12",
+        "region_group": "Independent / Alt",
+        "site_pick": true,
+        "source_name": "beyondpesticides.org",
+        "source_type": "outlet",
+        "source_url": "https://beyondpesticides.org/dailynewsblog/2026/12/on-the-heels-of-bayer-monsanto-win-in-supreme-court-settlement-shortchanges-cancer-victims/",
+        "summary": "On 20 November 2026 a St Louis court gave final approval to a Bayer and Monsanto class settlement worth up to 7.25 billion dollars in the Randall King case. The agreement resolves almost all present and future American claims from Roundup users who say they were not told glyphosate might cause cancer.",
+        "verification_note": "Checked against the Missouri state court final approval on 20 November 2026 in the Randall King case named in the snippet."
       },
       {
         "aim_attention": false,
@@ -1514,8 +1570,8 @@
         "verification_note": "Could not be checked to the current standard. This story's Proven mark was carried over from the earlier form of this paper, where its report named an original source, and the receipt has not been re-checked since. Treat that mark as mubert.com's claim, not our check — open the source link and check the receipt yourself."
       }
     ],
-    "last_fetched_at": "2026-12-08T06:16:20.525Z",
-    "total": 54
+    "last_fetched_at": "2026-12-08T12:16:17.351Z",
+    "total": 56
   },
   "ok": true
 }

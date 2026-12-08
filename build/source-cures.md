@@ -322,6 +322,67 @@ stands filed under the hand operation of order
 GZ-2026-12-07-0040 for the cycle's rerun, and the run's
 verdict rides on the served page read back whole.
 
+## Standing entry (story 302, 2026-12-08)
+
+The Writing gate's filing of 2026-12-08
+(news-stories-302-300-295-descriptions-gate-thoth-2026-12-08.md)
+stands as one entry, carrying a meta_description only.
+Story 302, the Commerce Department paying Vulcan Elements
+35 million dollars in full against its own spending rule,
+carries a record summary that stands outside the band as
+the build serves it, so the 06:42 cycle failed on census
+302:meta-description-band and landed nothing. The gate
+text was written whole from the record's summary as the
+News desk supplied it, the Trump Jr. link and all three
+figures standing whole (about 42 million spent against a
+50 million dollar rule, 35 million paid in full), the
+summary's hedge standing on the spending, and passed at
+the gate on the served measure: 157 served, in band. The
+entry stands filed under the hand operation of order
+GZ-2026-12-07-0040 for the cycle's rerun, and the run's
+verdict rides on the served page read back whole.
+
+## Standing entry (story 300, 2026-12-08)
+
+The Writing gate's filing of 2026-12-08
+(news-stories-302-300-295-descriptions-gate-thoth-2026-12-08.md)
+stands as one entry, carrying a meta_description only.
+Story 300, the cracked wall that collapsed on a displaced
+family's tent in Gaza City, carries a record summary that
+stands outside the band as the build serves it, so the
+06:42 cycle failed on census 300:meta-description-band
+and landed nothing. The gate text was written whole from
+the record's summary as the News desk supplied it, both
+of the record's facts standing whole (the collapse and
+its toll, and Hamad Hospital's suspension of outpatient
+care after its generator failed), and passed at the gate
+on the served measure: 156 served, in band. The entry
+stands filed under the hand operation of order
+GZ-2026-12-07-0040 for the cycle's rerun, and the run's
+verdict rides on the served page read back whole.
+
+## Standing entry (story 295, 2026-12-08)
+
+The Writing gate's filing of 2026-12-08
+(news-stories-302-300-295-descriptions-gate-thoth-2026-12-08.md)
+stands as one entry, carrying a meta_description only.
+Story 295, ProPublica and The New Yorker tracing how Ohio
+Medicaid home care fraud claims became a weapon in
+immigration politics, carries a record summary that stands
+outside the band as the build serves it, so the 06:42
+cycle failed on census 295:article-meta-description-band
+and landed nothing. The gate text was written whole from
+the record's summary as the News desk supplied it, the
+spending share and the population share standing side by
+side as the record sets them (38 percent of the spending,
+about 10 percent of the population), the co-publication
+named, the summary's hedge standing on the population
+share, and passed at the gate on the served measure: 160
+served, in band. The entry stands filed under the hand
+operation of order GZ-2026-12-07-0040 for the cycle's
+rerun, and the run's verdict rides on the served page read
+back whole.
+
 ## Standing to land through this road
 
 Further batches of the gate's rewrites (the queue behind this

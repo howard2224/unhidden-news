@@ -3,6 +3,34 @@
     "articles": [
       {
         "aim_attention": false,
+        "beat": "World & Underreported",
+        "commentary": "First the rain took the tents. Now the buildings left standing are falling on the families sheltering beside them. A cracked wall, a tent, a woman dead and four people hurt, and in the same stretch a hospital loses its generator and closes its doors to outpatients. This is what a place looks like when nothing around a family is safe anymore, not the ground, not the walls, not the hospital.",
+        "country": "",
+        "covered_by": "Dearborn.org",
+        "created_at": "2026-12-08T12:13:57.091Z",
+        "fetched_at": "2026-12-08T12:13:57.091Z",
+        "headline": "Cracked wall collapses on a displaced family tent in Gaza City, killing a Palestinian woman and injuring four others",
+        "id": 300,
+        "image_alt": "Collapse of Cracked Wall Kills Palestinian Woman in Gaza as Hamad Hospital Suspends Services",
+        "image_credit": null,
+        "image_url": "https://images.dearborn.org/gallery/2026/12/7/6dzObvq3Teu93VLqGMXnyiJHXq1uAtPf4Q2QZMYP@lg.webp",
+        "importance": 9,
+        "is_blindspot": true,
+        "mark": "Proven",
+        "meta_description": null,
+        "missed_groups": "Asian outlets, Russian state outlets, Middle Eastern & Turkish outlets, African outlets, Latin American outlets, Global South outlets, Witness / firsthand sources, Outlet write-ups",
+        "picked_date": "2026-12-08",
+        "published_date": "2026-12-07",
+        "region_group": "Western",
+        "site_pick": true,
+        "source_name": "Dearborn.org",
+        "source_type": "local",
+        "source_url": "https://dearborn.org/preview/collapse-of-cracked-wall-kills-palestinian-woman-in-gaza-as-hamad-hospital-suspends-services-91287",
+        "summary": "A cracked wall collapsed on a displaced family tent in Gaza City, killing a Palestinian woman and injuring four others, on top of the tent flooding already reported. Hamad Hospital also suspended outpatient services after its main generator failed.",
+        "verification_note": "Could not be checked to the current standard: this story carries a Proven mark from the earlier feed, where its report named a primary source, but the receipt itself has not been re-checked here. Treat that mark as Dearborn.org's claim, not our check — open the source link and check the receipt yourself."
+      },
+      {
+        "aim_attention": false,
         "beat": "Money & Power",
         "commentary": "A valuation built on invented sales and loans dressed as revenue is not creative accounting, it is a warning label for everyone who bought the story. The wider feeds have mostly left this to a local paper, as if a billion-dollar pitch aimed at specific investors becomes small once a court file says it out loud.",
         "country": "United States",
@@ -478,8 +506,8 @@
         "verification_note": "Could not be checked to the current standard. This story's Proven mark was carried over from the earlier form of this paper, where its report named an original source, and the receipt has not been re-checked since. Treat that mark as www.fugaziresearch.com's claim, not our check — open the source link and check the receipt yourself."
       }
     ],
-    "last_fetched_at": "2026-12-08T06:16:20.525Z",
-    "total": 17
+    "last_fetched_at": "2026-12-08T12:16:17.351Z",
+    "total": 18
   },
   "ok": true
 }

@@ -1,0 +1,272 @@
+{
+  "data_source": "build/input pull slices",
+  "render_only": false,
+  "record_total": 308,
+  "picked": 74,
+  "picked_in_pull": 75,
+  "articles": 69,
+  "bench": {
+    "bench_at_start": 5,
+    "bench_at_start_ids": [
+      302,
+      300,
+      299,
+      295,
+      282
+    ],
+    "pool_unpicked": 233,
+    "pool_unpicked_pictured": 64,
+    "day_admissions": 2,
+    "day_allowance": 12,
+    "bench_empty": false,
+    "day_complete": false
+  },
+  "cycle": {
+    "day": "2026-12-08",
+    "stretch": "daytime",
+    "first_day": false,
+    "share": 4,
+    "share_basis": "daytime stretch: even share of the stretch's remaining allowance over the stretch's remaining cycles",
+    "admitted_story_ids": [
+      302,
+      300,
+      299,
+      295
+    ],
+    "held_story_ids": [
+      282
+    ],
+    "articles_landed_ids": [
+      295
+    ],
+    "articles_held_for_record": [
+      302,
+      300,
+      299,
+      278,
+      274
+    ],
+    "articles_held_missing": {
+      "302": [
+        "image"
+      ],
+      "300": [
+        "image"
+      ],
+      "299": [
+        "image"
+      ],
+      "278": [
+        "image"
+      ],
+      "274": [
+        "image"
+      ]
+    },
+    "articles_held_template_commentary": [],
+    "articles_held_for_cadence": [],
+    "day_story_admissions": 6,
+    "day_article_landings": 3,
+    "bench": {
+      "bench_at_start": 5,
+      "bench_at_start_ids": [
+        302,
+        300,
+        299,
+        295,
+        282
+      ],
+      "pool_unpicked": 233,
+      "pool_unpicked_pictured": 64,
+      "day_admissions": 2,
+      "day_allowance": 12,
+      "bench_empty": false,
+      "day_complete": false
+    }
+  },
+  "front_page_day": {
+    "standing": 6,
+    "picked_today": 6
+  },
+  "weave": {
+    "pages": 81,
+    "orphans": 0,
+    "dead_ends": 0,
+    "unreachable": 0,
+    "max_depth": 1
+  },
+  "unpicked": 233,
+  "stories": 74,
+  "proven": 51,
+  "unconfirmed": 23,
+  "story_pages": 74,
+  "hubs": {
+    "Courts & Filings": 28,
+    "Good News": 4,
+    "Money & Power": 12,
+    "Science & Tech": 12,
+    "World & Underreported": 18
+  },
+  "sitemap_entries": 81,
+  "news_sitemap_entries": 7,
+  "feed_items": 30,
+  "registry_size": 311,
+  "signup_open": false,
+  "images_rendering": 74,
+  "images_without": 0,
+  "images_by_road": {
+    "record": 60,
+    "overlay": 4,
+    "card": 10
+  },
+  "images_suppressed_no_credit": [],
+  "images_resized": 63,
+  "resize_fallbacks": {
+    "174": "source bytes are not an image this build can decode"
+  },
+  "link_integrity_checked": 2139,
+  "descriptions_whole": 74,
+  "descriptions_truncated_under_old_cut": 2,
+  "meta_descriptions_from_record": 52,
+  "meta_descriptions_from_overlay": 48,
+  "meta_descriptions_without_record": [
+    81,
+    83,
+    119,
+    121,
+    122,
+    138,
+    145,
+    163,
+    187,
+    219,
+    224,
+    260,
+    274,
+    276,
+    278,
+    299,
+    100001,
+    100002,
+    100003,
+    100004,
+    100005,
+    100007
+  ],
+  "meta_descriptions_trimmed": 22,
+  "meta_descriptions_in_band": 74,
+  "meta_descriptions_under_band": [
+    {
+      "id": 81,
+      "served_length": 133,
+      "excused": true
+    },
+    {
+      "id": 83,
+      "served_length": 97,
+      "excused": true
+    },
+    {
+      "id": 121,
+      "served_length": 144,
+      "excused": true
+    },
+    {
+      "id": 122,
+      "served_length": 115,
+      "excused": true
+    },
+    {
+      "id": 145,
+      "served_length": 120,
+      "excused": true
+    },
+    {
+      "id": 260,
+      "served_length": 94,
+      "excused": true
+    },
+    {
+      "id": 274,
+      "served_length": 127,
+      "excused": true
+    },
+    {
+      "id": 276,
+      "served_length": 16,
+      "excused": true
+    },
+    {
+      "id": 100001,
+      "served_length": 117,
+      "excused": true
+    },
+    {
+      "id": 100002,
+      "served_length": 91,
+      "excused": true
+    },
+    {
+      "id": 100004,
+      "served_length": 138,
+      "excused": true
+    },
+    {
+      "id": 100005,
+      "served_length": 98,
+      "excused": true
+    },
+    {
+      "id": 100007,
+      "served_length": 76,
+      "excused": true
+    }
+  ],
+  "meta_descriptions_no_sentence_end_cut": [],
+  "descriptions_not_whole": [],
+  "descriptions_not_whole_count": 0,
+  "template_commentary_ids": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    219,
+    220,
+    221,
+    223,
+    224,
+    225,
+    226,
+    227,
+    228,
+    230,
+    231,
+    232,
+    233,
+    234,
+    237,
+    239,
+    240,
+    249,
+    250,
+    251,
+    252,
+    253,
+    254
+  ],
+  "template_commentary_count": 38,
+  "reader_dates_standing": 74,
+  "census_failures": []
+}
+OK: build complete, census clean

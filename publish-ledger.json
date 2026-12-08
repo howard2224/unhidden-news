@@ -604,6 +604,42 @@
       "story_published": "2026-12-08",
       "story_stretch": "overnight"
     },
+    "295": {
+      "article_basis": "admitted by cycle, riding with its story",
+      "article_published": "2026-12-08",
+      "pick_day": "2026-12-08",
+      "pick_day_basis": "record picked_date",
+      "story_basis": "admitted by cycle",
+      "story_published": "2026-12-08",
+      "story_stretch": "daytime"
+    },
+    "299": {
+      "article_basis": null,
+      "article_published": null,
+      "pick_day": "2026-12-08",
+      "pick_day_basis": "record picked_date",
+      "story_basis": "admitted by cycle",
+      "story_published": "2026-12-08",
+      "story_stretch": "daytime"
+    },
+    "300": {
+      "article_basis": null,
+      "article_published": null,
+      "pick_day": "2026-12-08",
+      "pick_day_basis": "record picked_date",
+      "story_basis": "admitted by cycle",
+      "story_published": "2026-12-08",
+      "story_stretch": "daytime"
+    },
+    "302": {
+      "article_basis": null,
+      "article_published": null,
+      "pick_day": "2026-12-08",
+      "pick_day_basis": "record picked_date",
+      "story_basis": "admitted by cycle",
+      "story_published": "2026-12-08",
+      "story_stretch": "daytime"
+    },
     "44": {
       "article_basis": "admitted by cycle, riding with its story",
       "article_published": "2026-12-03",

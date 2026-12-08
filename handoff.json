@@ -1,12 +1,12 @@
 {
   "schema": "unhidden-news-handoff/1",
   "read_first": "AGENTS.md",
-  "updated_at": "2026-12-08T03:00:00Z",
-  "updated_at_central": "2026-12-07 9:00 PM CT",
+  "updated_at": "2026-12-08T03:28:55Z",
+  "updated_at_central": "2026-12-07 9:28 PM CT",
   "last_run": {
-    "mode": "publish",
-    "at": "2026-12-08T02:59:46Z",
-    "at_central": "2026-12-07 8:59 PM CT",
+    "mode": "scout",
+    "at": "2026-12-08T03:28:43Z",
+    "at_central": "2026-12-07 9:28 PM CT",
     "result": "FAIL",
     "failures": [
       "gate: primer (roster and house rules) exited 1",
@@ -33,13 +33,13 @@
   "engagement_watch_today": "NOT RUN",
   "next": [
     {
-      "what": "The pick is overdue: no new picks batch since the last one was entered 35.0 hours ago. Do the pick now, as PICKS.md says: read the shortlist, choose up to 12, write each headline, summary and Take, push picks.json to news-picks.",
+      "what": "The pick is overdue: no new picks batch since the last one was entered 35.5 hours ago. Do the pick now, as PICKS.md says: read the shortlist, choose up to 12, write each headline, summary and Take, push picks.json to news-picks.",
       "command": "git fetch origin news-picks pipeline-state && git show origin/pipeline-state:shortlist.md"
     }
   ],
   "blocked": [
     {
-      "what": "The last publish run ended RESULT: FAIL: gate: primer (roster and house rules) exited 1; gate: file this run as an order exited 1; gate: allow publish exited 1",
+      "what": "The last scout run ended RESULT: FAIL: gate: primer (roster and house rules) exited 1; gate: file this run as an order exited 1; gate: allow publish exited 1",
       "owner": "any AI: follow RUNBOOK.md, 'When a step fails'",
       "kind": "operational"
     },
@@ -215,12 +215,12 @@
     "last_order_status": "UNREACHABLE",
     "last_order_client": null,
     "last_order_route_line": null,
-    "last_order_opened_at": "2026-12-08T02:59:46Z",
+    "last_order_opened_at": "2026-12-08T03:28:43Z",
     "gated_steps": {
       "publish": {
         "allowed": false,
         "reason": "the gate order stands UNREACHABLE: no gate credential (GZ_GATE_CREDENTIAL or GZ_GATE_CREDENTIAL_FILE)",
-        "at": "2026-12-08T02:59:59Z"
+        "at": "2026-12-08T03:28:54Z"
       }
     },
     "primer": "gate/primer.md on pipeline-state",

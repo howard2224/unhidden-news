@@ -141,7 +141,7 @@ story fires its platform posts on its fast publish, off cycle.
 | Facebook | switched on in `social.json`; riding | waits for `FACEBOOK_PAGE_TOKEN`; the plan says the lane posts through the house connector |
 | Threads | switched on in `social.json`; riding | no adapter; house connector lane |
 | Instagram | gated on Will's handle call | no adapter |
-| X | account @unhiddennews stands; needs a verified posting route | switched off; needs the X secrets and a paid API plan |
+| X | account @unhiddennews stands; needs a verified posting route | switched on in `social.json` (order GZ-2026-12-08-0020); the four X secrets are set; posts only when the gate allows the run and a story's Take fits 280 characters |
 | LinkedIn, TikTok, Substack | gated (Will's word, the ban appeal, a signed-in session) | no adapter |
 | Bluesky, Mastodon, Reddit, Pinterest, Medium, Rumble, Discord, Tumblr | presence only, no daily lane | switched off (Bluesky, Mastodon) or no adapter |
 | Telegram | outside both ruled sets; starts only on Will's word | switched off |

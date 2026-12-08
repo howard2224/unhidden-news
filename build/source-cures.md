@@ -282,6 +282,46 @@ The entry stands filed under the hand operation of order
 GZ-2026-12-07-0040 for the cycle's rerun, and the run's
 verdict rides on the served page read back whole.
 
+## Standing entry (story 294, 2026-12-08)
+
+The Writing gate's filing of 2026-12-08
+(news-stories-294-293-descriptions-gate-thoth-2026-12-08.md)
+stands as one entry, carrying a meta_description only.
+Story 294, the count of Trump second-term pardons filed
+through the normal Justice Department process, carries a
+record summary that stands outside the band as the build
+serves it, so the overnight cycle failed on census
+294:meta-description-band and landed nothing. The gate
+text was written whole from the record's summary as the
+News desk supplied it, the headline's fact standing whole
+(only 10 of about 1,600 pardoned people filed a petition),
+the source named as the record names it (ProPublica), and
+the summary's hedge standing on the count, and passed at
+the gate on the served measure: 150 served, in band. The
+entry stands filed under the hand operation of order
+GZ-2026-12-07-0040 for the cycle's rerun, and the run's
+verdict rides on the served page read back whole.
+
+## Standing entry (story 293, 2026-12-08)
+
+The Writing gate's filing of 2026-12-08
+(news-stories-294-293-descriptions-gate-thoth-2026-12-08.md)
+stands as one entry, carrying a meta_description only.
+Story 293, the Gaza tents flooded or damaged by three
+storms since November 7, carries a record summary that
+stands outside the band as the build serves it, so the
+overnight cycle failed on census 293:meta-description-band
+and landed nothing. The gate text was written whole from
+the record's summary as the News desk supplied it, the
+counter named as the record names it (the Gaza Government
+Media Office), both figures standing whole (103,630 tents,
+more than 220,000 displaced people), and the summary's
+hedge standing on the people count, and passed at the gate
+on the served measure: 152 served, in band. The entry
+stands filed under the hand operation of order
+GZ-2026-12-07-0040 for the cycle's rerun, and the run's
+verdict rides on the served page read back whole.
+
 ## Standing to land through this road
 
 Further batches of the gate's rewrites (the queue behind this

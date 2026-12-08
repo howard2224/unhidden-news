@@ -144,6 +144,34 @@
       {
         "aim_attention": false,
         "beat": "Science & Tech",
+        "commentary": "Papers about future quantum attacks arriving late because a private chat leaked is a neat reminder that secrecy is hard even for security researchers. The story stayed in a specialist lane, leaving everyone else to discover lattice risk whenever it becomes an emergency.",
+        "country": "World",
+        "covered_by": "cryptobriefing.com",
+        "created_at": "2026-12-08T03:16:41.720Z",
+        "fetched_at": "2026-12-08T03:16:41.720Z",
+        "headline": "Anthropic delays lattice cryptography papers as leaked rumors outrun the research",
+        "id": 289,
+        "image_alt": "Image accompanying the story: Anthropic delays lattice cryptography papers as leaked rumors outrun the research",
+        "image_credit": "Anthropic official brand assets (anthropic.com)",
+        "image_url": "https://static.cryptobriefing.com/wp-content/uploads/2026/12/02133406/library-anthropic-delays-lattice-cryptography-papers-as-leaked-r.jpg",
+        "importance": 5,
+        "is_blindspot": true,
+        "mark": "Unconfirmed",
+        "meta_description": null,
+        "missed_groups": "Western national outlets, Asian outlets, Local newsrooms, Russian state outlets",
+        "picked_date": null,
+        "published_date": null,
+        "region_group": "Western",
+        "site_pick": false,
+        "source_name": "cryptobriefing.com",
+        "source_type": "outlet",
+        "source_url": "https://cryptobriefing.com/anthropic-delays-lattice-cryptography-papers/",
+        "summary": "Anthropic released four theoretical papers on quantum attacks against structured lattices on GitHub on 30 November 2026, five days later than planned. The delay followed the online spread of rumors from draft discussions shared on 16 November with a cryptography review group.",
+        "verification_note": "Could not be checked — only one source, with no named primary document reached for the leak or the delay."
+      },
+      {
+        "aim_attention": false,
+        "beat": "Science & Tech",
         "commentary": "A dry-looking theory result matters because it sets a boundary on what duplicate-checking systems can promise as data grows. It is being left to a specialist analysis site while bigger tech feeds chase product launches, which is apparently where hard limits go to be ignored.",
         "country": "World",
         "covered_by": "www.jetsonsage.com",
@@ -954,8 +982,8 @@
         "verification_note": "Could not be checked to the standard: only a social post linking to a PBS report was reached, and no original document was reached."
       }
     ],
-    "last_fetched_at": "2026-12-08T00:16:31.670Z",
-    "total": 34
+    "last_fetched_at": "2026-12-08T06:16:20.525Z",
+    "total": 35
   },
   "ok": true
 }

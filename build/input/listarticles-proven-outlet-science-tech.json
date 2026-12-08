@@ -116,6 +116,34 @@
       {
         "aim_attention": false,
         "beat": "Science & Tech",
+        "commentary": "A paper that tries to whisper instructions to an AI reviewer is not just cheating, it is peer review meeting its own automation problem. Most feeds skipped the retraction anyway, perhaps because research integrity lacks the glamour of the technology it was trying to game.",
+        "country": "World",
+        "covered_by": "news.followyourwill.com",
+        "created_at": "2026-12-08T03:16:41.720Z",
+        "fetched_at": "2026-12-08T03:16:41.720Z",
+        "headline": "Taylor & Francis Retracts a Biomechanics Paper That Embedded a Prompt Injection to Manipulate AI Peer Review",
+        "id": 290,
+        "image_alt": "Image accompanying the story: Taylor & Francis Retracts a Biomechanics Paper That Embedded a Prompt Injection to Manipulate AI Peer Review",
+        "image_credit": "aisafetyhot",
+        "image_url": "https://news.followyourwill.com/assets/img/story-133-head.jpg",
+        "importance": 7,
+        "is_blindspot": true,
+        "mark": "Proven",
+        "meta_description": null,
+        "missed_groups": "Western outlets, Asian outlets, Local newsrooms",
+        "picked_date": null,
+        "published_date": null,
+        "region_group": "Independent / Alt",
+        "site_pick": false,
+        "source_name": "news.followyourwill.com",
+        "source_type": "outlet",
+        "source_url": "https://news.followyourwill.com/articles/133-taylor-francis-retracts-a-biomechanics-paper-that-embedded-a-prompt-injection-to/",
+        "summary": "Taylor and Francis withdrew a shoulder muscle force study on 19 November 2026 after hidden text aimed at influencing AI peer review was found in its data availability material. The paper had appeared in Computer Methods in Biomechanics and Biomedical Engineering.",
+        "verification_note": "Checked against the Taylor and Francis retraction dated 19 November 2026 for the named paper in Computer Methods in Biomechanics and Biomedical Engineering."
+      },
+      {
+        "aim_attention": false,
+        "beat": "Science & Tech",
         "commentary": "A paper built around verification being withdrawn for unresolved claims matters because the checking mechanism could not save the checked work itself. The arXiv record is public and precise, yet this tidy lesson in self-correction is apparently too quiet for the wider tech press.",
         "country": "World",
         "covered_by": "thecolony.uk",
@@ -702,8 +730,8 @@
         "verification_note": "Could not be checked to the current standard. This story's Proven mark was carried over from the earlier form of this paper, where its report named an original source, and the receipt has not been re-checked since. Treat that mark as www.thailandmedical.news's claim, not our check — open the source link and check the receipt yourself."
       }
     ],
-    "last_fetched_at": "2026-12-08T00:16:31.670Z",
-    "total": 25
+    "last_fetched_at": "2026-12-08T06:16:20.525Z",
+    "total": 26
   },
   "ok": true
 }

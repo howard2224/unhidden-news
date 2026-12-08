@@ -383,6 +383,27 @@ operation of order GZ-2026-12-07-0040 for the cycle's
 rerun, and the run's verdict rides on the served page read
 back whole.
 
+## Standing entry (story 282, 2026-12-08)
+
+The Writing gate's filing of 2026-12-08
+(news-story-282-description-gate-thoth-2026-12-08.md)
+stands as one entry, carrying a meta_description only.
+Story 282, the Pentagon under Pete Hegseth cutting the
+military sexual assault prevention team, carries a record
+summary that stands outside the band as the build serves
+it, with no sentence-end cut standing in the window, so
+the urgent fix run held the story on the description leg
+alone and its article did not complete. The gate text was
+written whole from the record's summary as the News desk
+supplied it, both of the record's facts standing whole
+(the cut to the prevention team, with the summary's hedge
+standing on the cut at more than 40 percent, and the
+ended plan to hire 2,500 prevention workers), and passed
+at the gate on the served measure: 156 served, in band.
+The entry stands filed under the hand operation of order
+GZ-2026-12-07-0040 for the completion run, and the run's
+verdict rides on the served page read back whole.
+
 ## Standing to land through this road
 
 Further batches of the gate's rewrites (the queue behind this

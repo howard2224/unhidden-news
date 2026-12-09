@@ -1991,6 +1991,26 @@ def summary_of(art):
     return " ".join(str(art.get("summary") or "").split())
 
 
+STANDING_LINE_AT_HEAD = "I'm Bolt, the Unhidden News anchor."
+
+
+def commentary_of(art):
+    """The story's commentary as the build serves it: the
+    record's own commentary, with the anchor's standing line
+    stripped where the line stands as the commentary's exact
+    leading sentence (Will's ruling, 2026-12-09: the standing
+    line comes out whole; records entered carrying the line
+    at the head of the stored commentary serve without it).
+    The strip applies to the exact line at the head only;
+    any other text stands untouched, and the record itself
+    is never edited. Every surface the commentary serves
+    reads through here."""
+    text = str(art.get("commentary") or "")
+    if text.startswith(STANDING_LINE_AT_HEAD):
+        text = text[len(STANDING_LINE_AT_HEAD):].lstrip()
+    return text
+
+
 def published_date_of(art):
     """The story's publish date as the build serves and
     measures it: the record-cure overlay's published_date
@@ -3377,35 +3397,32 @@ def coverage_html(art, measure=False):
     )
 
 
-TAKE_STANDING_LINE = "I'm Bolt, the Unhidden News anchor."
-
-
 def take_html(art, variant="feed", article=False):
     if not art.get("commentary"):
         return ""
-    # The standing line (Will's order through the Writing desk,
-    # 2026-12-09): on article pages only, the Take opens with the
-    # anchor's standing line as its own line, ahead of the Take's
-    # own text. The line is the builder's standing frame, rendered
-    # the same on every article page; the record's commentary text
-    # is never edited. Every other surface that renders a Take
-    # (story pages, cards, the Good News lead) keeps its form.
-    intro = (
-        f'<p class="tk-intro">{TAKE_STANDING_LINE}</p>'
-        if article else ""
-    )
+    # The section heading and the standing line (Will's rulings,
+    # 2026-12-09): on article pages the section stands renamed
+    # "Commentary" until videos can put Bolt on screen as a
+    # character, and the anchor's standing line renders nowhere
+    # at the head of the commentary; the morning's standing-line
+    # order stands superseded whole. Every other surface that
+    # renders a Take (story pages, cards, the Good News lead)
+    # keeps the "Bolt's Take" heading and its form. The served
+    # commentary reads through commentary_of, which strips the
+    # standing line where a record carries the line at the head
+    # of its stored commentary; the record is never edited.
+    kicker = "Commentary" if article else "Bolt\u2019s Take"
     if variant == "lead":
         return (
             '<div class="take-lead">'
-            f'<p class="tk-kicker">{BOLT_SVG_SMALL} Bolt\u2019s Take</p>'
-            f'{intro}'
-            f'<p class="tk-body">{esc(art.get("commentary"))}</p>'
+            f'<p class="tk-kicker">{BOLT_SVG_SMALL} {kicker}</p>'
+            f'<p class="tk-body">{esc(commentary_of(art))}</p>'
             '<p class="tk-sig">Bolt \u00b7 Gate Zero Agent</p></div>'
         )
     return (
         '<div class="take-feed">'
-        f'<p class="tk-kicker">{BOLT_SVG_SMALL} Bolt\u2019s Take</p>'
-        f'<p class="tk-body">{esc(art.get("commentary"))}</p>'
+        f'<p class="tk-kicker">{BOLT_SVG_SMALL} {kicker}</p>'
+        f'<p class="tk-body">{esc(commentary_of(art))}</p>'
         '<p class="tk-sig">Bolt \u00b7 Gate Zero Agent</p></div>'
     )
 

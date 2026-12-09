@@ -3411,7 +3411,7 @@ def take_html(art, variant="feed", article=False):
     # commentary reads through commentary_of, which strips the
     # standing line where a record carries the line at the head
     # of its stored commentary; the record is never edited.
-    kicker = "Commentary" if article else "Bolt\u2019s Take"
+    kicker = "Commentary"
     if variant == "lead":
         return (
             '<div class="take-lead">'

@@ -41,6 +41,15 @@ The fix, in four parts, as one machinery set:
   slot carrying a turn record and no landing marks stands returned as a
   miss, naming the slot and the surfaces standing in no landed state.
 
+  The slot table (pipeline/slot-schedule.json, the News desk's table of
+  2026-12-08) names the day's slots by their Central times and the story
+  count each slot carries. The table takes effect from its own effective
+  line: a slot standing at or after that line must stand in the table,
+  and the slot's own post count in the catch-up computation is the
+  table's carry count for that slot. A slot before the line runs on the
+  standing shape, the frozen set's own count. A slot time the table does
+  not name, at or after the line, stands refused.
+
 Stdlib only. The starter's clock wiring (a cron or timer calling
 start_turn at each slot) is not part of this machinery and stands as a
 later step.
@@ -48,7 +57,7 @@ later step.
 from __future__ import annotations
 
 import json
-from datetime import timedelta
+from datetime import datetime, timedelta
 from pathlib import Path
 
 import catchup
@@ -56,6 +65,7 @@ import common as C
 
 PIPE = Path(__file__).resolve().parent
 SURFACES_FILE = PIPE / "surfaces.json"
+SCHEDULE_FILE = PIPE / "slot-schedule.json"
 LEG_REGISTRY_FILE = PIPE / "leg-registry.json"
 TURN_LEDGER = C.STATE / "turn-ledger.jsonl"
 TURN_BRIEFS = C.STATE / "turn-briefs.jsonl"
@@ -117,6 +127,63 @@ def load_leg_registry(path=None):
     return doc.get("legs") or []
 
 
+def load_slot_table(path=None):
+    """The slot table as data, from pipeline/slot-schedule.json: the
+    day's slots by their Central times, the story count each slot
+    carries, and the table's effective line. The starter reads a slot's
+    carry count from this table and from nowhere else."""
+    doc = C.load_json(path or SCHEDULE_FILE, {})
+    slots = doc.get("slots") or []
+    if not slots:
+        raise TurnRefused(
+            "the slot table stands empty: the table of record names no "
+            "slots, so no slot can take its carry count from it")
+    return doc
+
+
+def _slot_entry(table, slot):
+    """The table entry standing for one slot, matched on the slot's
+    Central time, or None when the table names no such time."""
+    if slot.tzinfo:
+        local = slot.astimezone(C.CT)
+    else:
+        local = slot.replace(tzinfo=C.CT)
+    text = local.strftime("%H:%M")
+    for entry in table.get("slots") or []:
+        if entry.get("time") == text:
+            return entry
+    return None
+
+
+def _table_carry(table, slot):
+    """The carry count the table gives one slot, or None when the table
+    does not govern the slot. The table governs a slot standing at or
+    after the table's effective line; a governed slot the table does
+    not name stands refused. A slot before the line, and a slot handed
+    in as plain text, run on the standing shape and return None."""
+    if not isinstance(slot, datetime):
+        return None
+    aware = slot if slot.tzinfo else slot.replace(tzinfo=C.CT)
+    effective_text = table.get("effective_from")
+    if effective_text:
+        try:
+            effective = datetime.fromisoformat(effective_text)
+        except ValueError:
+            effective = None
+        if effective is not None and aware < effective:
+            return None
+    entry = _slot_entry(table, slot)
+    if entry is None:
+        named = ", ".join(entry.get("time", "")
+                          for entry in table.get("slots") or [])
+        raise TurnRefused(
+            f"the slot {_slot_text(slot)} stands in no slot of the "
+            f"table of record: the table names {named} Central, and a "
+            f"slot the table does not name cannot open a turn on the "
+            f"table's clock")
+    return int(entry["stories"])
+
+
 def standing_data():
     """The pipeline's own standing data, read once at slot start: the
     story ids standing due (this run's picks) and the story ids standing
@@ -131,11 +198,16 @@ def standing_data():
     return {"due_story_ids": due, "backlog_story_ids": backlog}
 
 
-def compute_posting_set(story_set, backlog_ids, proposed=None):
+def compute_posting_set(story_set, backlog_ids, proposed=None,
+                        slot_posts=None):
     """Part 2: the turn's posting set, computed in code from the frozen
     story set and the backlog. The set is the slot's own posts plus
     exactly one extra drawn from the backlog when a backlog stands, and
-    the slot's own posts alone when none stands. A proposed set stands
+    the slot's own posts alone when none stands. The slot's own post
+    count in the catch-up computation is slot_posts when a count stands
+    handed in (the slot table's carry count for the slot), and the
+    frozen set's own length when none stands handed in, the standing
+    shape. A proposed set stands
     checked through catchup.check_turn, the one place the allowance rule
     lives: a proposed set larger than the allowance raises
     catchup.CatchupRefused. Returns the posting record, carrying the
@@ -143,11 +215,13 @@ def compute_posting_set(story_set, backlog_ids, proposed=None):
     last) and the catch-up check's own record."""
     frozen = list(story_set)
     backlog = list(backlog_ids)
+    if slot_posts is None:
+        slot_posts = len(frozen)
     wanted = list(proposed) if proposed is not None else None
     proposed_count = len(wanted) if wanted is not None else None
     if wanted is None:
-        proposed_count = len(frozen) + (1 if backlog else 0)
-    check = catchup.check_turn(slot_posts=len(frozen),
+        proposed_count = slot_posts + (1 if backlog else 0)
+    check = catchup.check_turn(slot_posts=slot_posts,
                                backlog=len(backlog),
                                proposed=proposed_count)
     if wanted is None:
@@ -217,12 +291,15 @@ def find_turn(ledger_path, slot):
 
 
 def start_turn(slot, standing, ledger_path=None, briefs_path=None,
-               surfaces_path=None, legs_path=None):
+               surfaces_path=None, legs_path=None, schedule_path=None):
     """Part 1: the slot starter. Opens the turn record for one slot and
     writes the turn brief in the same pass. The story set freezes here:
     the ids are copied out of the standing data handed in, and the turn
-    never reads the standing data again. Returns the turn record as
-    filed."""
+    never reads the standing data again. The slot's carry count stands
+    read from the slot table: a slot the table governs but does not
+    name stands refused, and a governed slot's carry count stands as
+    the slot's own post count in the catch-up computation. Returns the
+    turn record as filed."""
     if not isinstance(standing, dict) \
             or "due_story_ids" not in standing \
             or "backlog_story_ids" not in standing:
@@ -235,7 +312,8 @@ def start_turn(slot, standing, ledger_path=None, briefs_path=None,
     backlog_ids = [int(i) for i in standing["backlog_story_ids"]]
     surface_set = load_surface_set(surfaces_path)
     legs = load_leg_registry(legs_path)
-    posting = compute_posting_set(frozen, backlog_ids)
+    carry = _table_carry(load_slot_table(schedule_path), slot)
+    posting = compute_posting_set(frozen, backlog_ids, slot_posts=carry)
     surfaces = _surface_rows(surface_set, legs)
     slot_text = _slot_text(slot)
     brief = {"kind": "turn_brief",
@@ -260,6 +338,9 @@ def start_turn(slot, standing, ledger_path=None, briefs_path=None,
               "catchup": posting["check"],
               "surfaces": surfaces,
               "brief": brief}
+    if carry is not None:
+        brief["slot_carry"] = carry
+        record["slot_carry"] = carry
     _append_line(ledger_path or TURN_LEDGER, record)
     _append_line(briefs_path or TURN_BRIEFS, brief)
     return record

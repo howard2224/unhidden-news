@@ -215,5 +215,59 @@ class TestClocksApart(unittest.TestCase):
             self.assertEqual(record["posting_set"], [301, 302, 290])
 
 
+class TestSlotTable(TurnCase):
+    def test_the_table_loads_with_the_four_slots_and_counts_as_filed(self):
+        table = S.load_slot_table()
+        self.assertEqual(table["timezone"], "America/Chicago")
+        got = [(entry["time"], entry["stories"])
+               for entry in table["slots"]]
+        self.assertEqual(got, [("06:45", 3), ("11:45", 2),
+                               ("16:45", 2), ("18:45", 5)])
+        self.assertEqual(sum(entry["stories"] for entry in table["slots"]),
+                         12)
+        self.assertEqual(table["effective_from"],
+                         "2026-12-09T06:45:00-06:00")
+
+    def test_a_turn_for_the_1845_slot_carries_an_allowance_built_on_five(
+            self):
+        slot = datetime(2026, 12, 9, 18, 45, tzinfo=CT)
+        standing = {"due_story_ids": [401, 402, 403, 404, 405],
+                    "backlog_story_ids": []}
+        record = S.start_turn(slot, standing, ledger_path=self.ledger,
+                              briefs_path=self.briefs)
+        self.assertEqual(record["slot_carry"], 5)
+        self.assertEqual(record["catchup"]["slot_posts"], 5)
+        self.assertEqual(record["catchup"]["allowance"], 5)
+        self.assertEqual(record["posting_set"], [401, 402, 403, 404, 405])
+        self.assertEqual(record["brief"]["slot_carry"], 5)
+
+    def test_the_1845_slot_with_a_backlog_clears_exactly_one_extra(self):
+        slot = datetime(2026, 12, 9, 18, 45, tzinfo=CT)
+        standing = {"due_story_ids": [401, 402, 403, 404, 405],
+                    "backlog_story_ids": [390, 391]}
+        record = S.start_turn(slot, standing, ledger_path=self.ledger,
+                              briefs_path=self.briefs)
+        self.assertEqual(record["catchup"]["slot_posts"], 5)
+        self.assertEqual(record["catchup"]["allowance"], 6)
+        self.assertEqual(record["brief"]["catchup_set"], [390])
+        self.assertEqual(record["posting_set"],
+                         [401, 402, 403, 404, 405, 390])
+
+    def test_an_unknown_slot_time_stands_refused(self):
+        slot = datetime(2026, 12, 9, 12, 0, tzinfo=CT)
+        with self.assertRaises(S.TurnRefused) as cm:
+            S.start_turn(slot, STANDING, ledger_path=self.ledger,
+                         briefs_path=self.briefs)
+        self.assertIn("12:00", str(cm.exception))
+        # nothing stands filed for a refused slot
+        self.assertEqual(S.read_turns(self.ledger), [])
+
+    def test_a_slot_before_the_effective_line_runs_on_the_standing_shape(
+            self):
+        record = self.open_turn()
+        self.assertNotIn("slot_carry", record)
+        self.assertEqual(record["catchup"]["slot_posts"], 2)
+
+
 if __name__ == "__main__":
     unittest.main()

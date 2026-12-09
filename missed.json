@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-09T02:04:23Z",
+  "checked_at": "2026-12-09T12:50:07Z",
   "missed_posts": [
     "MISSED POST: facebook posted 0 in this run; cause: BLOCKER: facebook — missing repo secret(s): FACEBOOK_PAGE_TOKEN. Action for Will: add the repo secret(s) FACEBOOK_PAGE_TOKEN in GitHub, Settings, Secrets, Actions.",
     "MISSED POST: threads posted 0 in this run; cause: BLOCKER: threads — no poster for threads is built in the repo. Action for Will: approve building a Threads poster in the repo, or rule that Threads posts only through the house connector lane.",

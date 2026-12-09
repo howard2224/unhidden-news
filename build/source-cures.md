@@ -554,6 +554,40 @@ entries stand filed under the hand operation of order
 GZ-2026-12-07-0040 for the rerun, and the run's verdict
 rides on the served pages read back whole.
 
+## Standing entry (stories 343, 342, and 323, 2026-12-09)
+
+The Writing gate's filing of 2026-12-09
+(news-stories-343-342-323-descriptions-gate-thoth-2026-12-09.md)
+stands as three entries, each carrying a meta_description
+only. Story 343, the Oklahoma oil wells mapped by
+ProPublica and The Frontier, carries a record summary
+that stands outside the band as the build serves it, so
+the gate text was written whole from the record's
+summary as the News desk supplied it, the mapped count
+and the six wells under Kiefer High School standing,
+with the record's hedge on the count (more than 30,000),
+and passed at the gate on the served measure: 152
+served, in band. Story 342, the killings at the Halawa
+tent camp in Jabalia, carries a record summary that
+stands outside the band as the build serves it, so the
+gate text was written whole from the record's summary
+as the News desk supplied it (the two killed standing,
+one an eight year old girl, and the same day's flooding
+of the tent encampments across Gaza), and passed at the
+gate on the served measure: 154 served, in band. Story
+323, the Plateau attack toll, carries a record summary
+that stands outside the band as the build serves it, so
+the gate text was written whole from the record's
+summary as the News desk supplied it (the latest count
+standing: 106, with 3 still missing, up from 98 buried
+and 11 missing), the text naming the story's
+Unconfirmed standing outright (no official police toll
+has confirmed it), and passed at the gate on the served
+measure: 151 served, in band. All three entries stand
+filed under the hand operation of order
+GZ-2026-12-07-0040 for the rerun, and the run's verdict
+rides on the served pages read back whole.
+
 ## Standing to land through this road
 
 Further batches of the gate's rewrites (the queue behind this

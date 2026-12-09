@@ -1,1 +1,65 @@
-{"data":{"articles":[{"aim_attention":false,"beat":"Courts & Filings","commentary":"A player can enroll, practice and still be kept off the floor, which shows how much power an eligibility rulebook holds over a season. The wider fight over those rules is being left as a local bench story while the NCAA, which wrote them, gets the quieter coverage.","country":"United States","covered_by":"www.minnesotasportsfan.com","created_at":"2026-11-25T11:16:32.682Z","fetched_at":"2026-11-25T11:16:32.682Z","headline":"Gopher MBB Star Joins New Lawsuit Against NCAA","id":70,"image_alt":null,"image_credit":null,"image_url":null,"importance":3,"is_blindspot":true,"mark":"Unconfirmed","meta_description":"Cade Tyson, last season's leading scorer, is enrolled and practicing with Minnesota but remains ineligible under new NCAA rules. A federal case he joined","missed_groups":"Asian outlets, Russian state outlets, Middle Eastern & Turkish outlets, African outlets, Latin American outlets, Witness sources, Local newsrooms","picked_date":null,"published_date":null,"region_group":"Western","site_pick":false,"source_name":"www.minnesotasportsfan.com","source_type":"outlet","source_url":"https://www.minnesotasportsfan.com/gophers-basketball/cade-tyson-new-lawsuit-ncaa-indiana/?utm_source=sportsnaut.com&utm_medium=network_widget&utm_campaign=around_the_network","summary":"Cade Tyson, last season's leading scorer, is enrolled and practicing with Minnesota but remains ineligible under new NCAA rules. A federal case he joined in July lost its nationwide injunction when the Tenth Circuit acted on November 6, leaving his status unresolved.","verification_note":"Could not be checked — the snippet mentions a Tenth Circuit decision on November 6 but reaches no primary filing or ruling a reader can open."},{"aim_attention":false,"beat":"Money & Power","commentary":"Getting the holding count right matters, because 485,629 and 36,001 are not exactly a rounding error. The correction is tucked into an aggregator's filing page with little wider pickup, which is a neat way for a big mistake to get a very quiet fix.","country":"United States","covered_by":"www.insidermonkey.com","created_at":"2026-11-26T03:17:40.901Z","fetched_at":"2026-11-26T03:17:40.901Z","headline":"Filing Details - Insider Monkey","id":85,"image_alt":null,"image_credit":null,"image_url":null,"importance":4,"is_blindspot":true,"mark":"Unconfirmed","meta_description":null,"missed_groups":"Asian outlets, Russian state outlets, African outlets, Local newsrooms, Witness sources","picked_date":null,"published_date":null,"region_group":"Western","site_pick":false,"source_name":"www.insidermonkey.com","source_type":"outlet","source_url":"https://www.insidermonkey.com/insider-trading/filing/7586665","summary":"A filing summary corrects an earlier Form 4 that put post-transaction holdings at 485,629 ordinary shares instead of 36,001. The note explains that the larger figure came from options listed in another table and that the sale price was a weighted average across multiple trades.","verification_note":"Could not be checked to the standard: only an Insider Monkey filing page was reached, and no primary SEC document was reached."}],"last_fetched_at":"2026-12-09T18:17:07.768Z","total":2},"ok":true}
+{
+ "data": {
+  "articles": [
+   {
+    "aim_attention": false,
+    "beat": "Courts & Filings",
+    "commentary": "A player can enroll, practice and still be kept off the floor, which shows how much power an eligibility rulebook holds over a season. The wider fight over those rules is being left as a local bench story while the NCAA, which wrote them, gets the quieter coverage.",
+    "country": "United States",
+    "covered_by": "www.minnesotasportsfan.com",
+    "created_at": "2026-11-25T11:16:32.682Z",
+    "fetched_at": "2026-11-25T11:16:32.682Z",
+    "headline": "Gopher MBB Star Joins New Lawsuit Against NCAA",
+    "id": 70,
+    "image_alt": null,
+    "image_credit": null,
+    "image_url": null,
+    "importance": 3,
+    "is_blindspot": true,
+    "mark": "Unconfirmed",
+    "meta_description": "Cade Tyson, last season's leading scorer, is enrolled and practicing with Minnesota but remains ineligible under new NCAA rules. A federal case he joined",
+    "missed_groups": "Asian outlets, Russian state outlets, Middle Eastern & Turkish outlets, African outlets, Latin American outlets, Witness sources, Local newsrooms",
+    "picked_date": null,
+    "published_date": null,
+    "region_group": "Western",
+    "site_pick": false,
+    "source_name": "www.minnesotasportsfan.com",
+    "source_type": "outlet",
+    "source_url": "https://www.minnesotasportsfan.com/gophers-basketball/cade-tyson-new-lawsuit-ncaa-indiana/?utm_source=sportsnaut.com&utm_medium=network_widget&utm_campaign=around_the_network",
+    "summary": "Cade Tyson, last season's leading scorer, is enrolled and practicing with Minnesota but remains ineligible under new NCAA rules. A federal case he joined in July lost its nationwide injunction when the Tenth Circuit acted on November 6, leaving his status unresolved.",
+    "verification_note": "Could not be checked — the snippet mentions a Tenth Circuit decision on November 6 but reaches no primary filing or ruling a reader can open."
+   },
+   {
+    "aim_attention": false,
+    "beat": "Money & Power",
+    "commentary": "Getting the holding count right matters, because 485,629 and 36,001 are not exactly a rounding error. The correction is tucked into an aggregator's filing page with little wider pickup, which is a neat way for a big mistake to get a very quiet fix.",
+    "country": "United States",
+    "covered_by": "www.insidermonkey.com",
+    "created_at": "2026-11-26T03:17:40.901Z",
+    "fetched_at": "2026-11-26T03:17:40.901Z",
+    "headline": "Filing Details - Insider Monkey",
+    "id": 85,
+    "image_alt": null,
+    "image_credit": null,
+    "image_url": null,
+    "importance": 4,
+    "is_blindspot": true,
+    "mark": "Unconfirmed",
+    "meta_description": null,
+    "missed_groups": "Western outlets, Asian outlets, Russian state outlets, African outlets, Local newsrooms, Witness sources",
+    "picked_date": null,
+    "published_date": null,
+    "region_group": "Western",
+    "site_pick": false,
+    "source_name": "www.insidermonkey.com",
+    "source_type": "outlet",
+    "source_url": "https://www.insidermonkey.com/insider-trading/filing/7586665",
+    "summary": "A filing summary corrects an earlier Form 4 that put post-transaction holdings at 485,629 ordinary shares instead of 36,001. The note explains that the larger figure came from options listed in another table and that the sale price was a weighted average across multiple trades.",
+    "verification_note": "Could not be checked to the standard: only an Insider Monkey filing page was reached, and no primary SEC document was reached."
+   }
+  ],
+  "last_fetched_at": "2026-12-09T18:17:07.768Z",
+  "total": 2
+ },
+ "ok": true
+}

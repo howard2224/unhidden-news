@@ -1,44 +1,10 @@
 {
-  "shortlist_id": "2026-12-09T12:49Z",
-  "made_at": "2026-12-09T12:49:56Z",
+  "shortlist_id": "2026-12-09T14:43Z",
+  "made_at": "2026-12-09T14:43:13Z",
   "pick_count": 12,
   "how_to_pick": "Read PICKS.md on the main branch. Pick up to pick_count stories, best first, write picks.json on the news-picks branch, add a line to PICKS-LOG.md there, push.",
-  "candidate_count": 290,
+  "candidate_count": 285,
   "candidates": [
-    {
-      "key": "d8196435c9081ad8",
-      "title": "AI agents could become new entry points for cyberattacks – report",
-      "text": "AI agents are set to shake up business operations by 2027, but cybersecurity firm Fortinet warns of emerging threats as attackers target these systems, exploiting their access to sensitive information and expanding the insider threat landscape",
-      "source": "Rappler",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-09T11:43:26Z",
-      "url": "https://www.rappler.com/technology/ai-agents-new-entry-points-cyberattacks/",
-      "image_url": "https://www.rappler.com/tachyon/2026/12/google-encryption-reuters-dec-8-scaled.jpg",
-      "carried_by": [
-        "Rappler"
-      ],
-      "rule_score": 10,
-      "why_ranked": {
-        "tier": 4,
-        "controversy words": 1,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "floor": {
-        "passes": false,
-        "sign_points": 1,
-        "minimum": 2,
-        "reason": "only 1 hidden or controversial sign points, the floor is 2: routine news, not published"
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
     {
       "key": "7eba362635052c32",
       "title": "SC rejects Sara Duterte petition on impeachment voting threshold",
@@ -74,15 +40,15 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "fd5309a935bd0b6f",
-      "title": "Court grants Mukhriz interim stay on RM5m tax notice",
-      "text": "Application allowed conditionally, no order on costs.",
+      "key": "4210c79cf88331d3",
+      "title": "Shah Alam councillors rock the boat over flood woes, MB says give mayor space",
+      "text": "There have been calls for mayor to be replaced over flood management issues.",
       "source": "Malaysiakini",
       "source_kind": "ground",
       "beat": "World & Underreported",
-      "published": "2026-12-09T07:10:00Z",
-      "url": "https://www.malaysiakini.com/news/916139-court-grants-mukhriz-interim-stay-on-rm5m-tax-notice",
-      "image_url": "https://s.malaysiakini.com/i/yYDrBMA7X4VRNdfLowzU6qDaOZs=/900x0/filters:strip_exif()/file/attachments/orphans/image10_598107.jpeg",
+      "published": "2026-12-09T13:04:16Z",
+      "url": "https://www.malaysiakini.com/news/916182-shah-alam-councillors-rock-the-boat-over-flood-woes-mb-says-give-mayor-space",
+      "image_url": "https://s.malaysiakini.com/i/usn-IhwIAZk9YOFqr9mZwqAUJac=/900x0/filters:strip_exif()/file/attachments/orphans/AmirudinShari22_348088.png",
       "carried_by": [
         "Malaysiakini"
       ],
@@ -108,15 +74,15 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "1409f9e4291ae3bc",
-      "title": "Maria Ressa rings Nasdaq bell, puts spotlight on online violence vs women",
-      "text": "Ressa calls on tech firms and investors to be held accountable for online abuse as she highlights the disproportionate violence faced by women",
+      "key": "d8196435c9081ad8",
+      "title": "AI agents could become new entry points for cyberattacks – report",
+      "text": "AI agents are set to shake up business operations by 2027, but cybersecurity firm Fortinet warns of emerging threats as attackers target these systems, exploiting their access to sensitive information and expanding the insider threat landscape",
       "source": "Rappler",
       "source_kind": "ground",
       "beat": "World & Underreported",
-      "published": "2026-12-09T01:36:56Z",
-      "url": "https://www.rappler.com/technology/maria-ressa-rings-nasdaq-bell-spotlight-online-violence-against-women/",
-      "image_url": "https://www.rappler.com/i.ytimg.com/vi/x97nzKAb5jQ/hqdefault.jpg",
+      "published": "2026-12-09T11:43:26Z",
+      "url": "https://www.rappler.com/technology/ai-agents-new-entry-points-cyberattacks/",
+      "image_url": "https://www.rappler.com/tachyon/2026/12/google-encryption-reuters-dec-8-scaled.jpg",
       "carried_by": [
         "Rappler"
       ],
@@ -142,15 +108,15 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "118b4b9ee76aa01e",
-      "title": "Army arrests 7 Filipinos, seizes firearms off Lahad Datu",
-      "text": "Detained group handed over to police for further investigation.",
+      "key": "fd5309a935bd0b6f",
+      "title": "Court grants Mukhriz interim stay on RM5m tax notice",
+      "text": "Application allowed conditionally, no order on costs.",
       "source": "Malaysiakini",
       "source_kind": "ground",
       "beat": "World & Underreported",
-      "published": "2026-12-09T00:52:52Z",
-      "url": "https://www.malaysiakini.com/news/916105-army-arrests-7-filipinos-seizes-firearms-off-lahad-datu",
-      "image_url": "https://s.malaysiakini.com/i/9CM2BmNSpiFi1edb4f1LV1SjmeM=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/05/b5003a639916b9ae1bce3c5cb3853085.jpg",
+      "published": "2026-12-09T07:10:00Z",
+      "url": "https://www.malaysiakini.com/news/916139-court-grants-mukhriz-interim-stay-on-rm5m-tax-notice",
+      "image_url": "https://s.malaysiakini.com/i/yYDrBMA7X4VRNdfLowzU6qDaOZs=/900x0/filters:strip_exif()/file/attachments/orphans/image10_598107.jpeg",
       "carried_by": [
         "Malaysiakini"
       ],
@@ -244,31 +210,31 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "155d81bb9467624c",
-      "title": "Court grants FIJ journalists Soyombo, Ojukwu bail as police withdraw objection following AGF’s intervention",
-      "text": "The judge gave the two men 48 hours to meet the bail conditions or be sent back to Kuje correctional centre in Abuja. The post Court grants FIJ journalists Soyombo, Ojukwu bail as police withdraw objection following AGF’s intervention appeared first on Premium Times Nigeria .",
-      "source": "Premium Times",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-08T14:19:26Z",
-      "url": "https://www.premiumtimesng.com/news/headlines/930988-court-grants-fij-journalists-soyombo-ojukwu-bail-as-police-withdraw-objection-following-agfs-intervention.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/12/1002769259.jpg",
+      "key": "e6bf87fea224fcc3",
+      "title": "UK Recovers More Assets Allegedly Linked to $2.3 Billion Singapore Money Laundering Case",
+      "text": "Bank accounts and three London properties \"deemed to represent the proceeds of crime\" are latest assets U.K. has recovered in connection to Singapore's largest ever money laundering case.",
+      "source": "OCCRP",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2026-12-09T13:15:00Z",
+      "url": "https://www.occrp.org/en/news/uk-recovers-assets-singapore-money-laundering-case",
+      "image_url": "https://www.occrp.org/processed/containers/assets/news/uk-tower-canary-wharf-view.jpg/613201f5c61c32bb69cf3353e10e4c38/uk-tower-canary-wharf-view.jpg",
       "carried_by": [
-        "Premium Times"
+        "OCCRP"
       ],
-      "rule_score": 10,
+      "rule_score": 9,
       "why_ranked": {
-        "tier": 4,
-        "controversy words": 2,
+        "tier": 3,
+        "controversy words": 1,
         "few outlets": 2,
-        "fresh": 1,
+        "fresh": 2,
         "photo": 1
       },
       "floor": {
-        "passes": true,
-        "sign_points": 2,
+        "passes": false,
+        "sign_points": 1,
         "minimum": 2,
-        "reason": "2 sign points, floor 2"
+        "reason": "only 1 hidden or controversial sign points, the floor is 2: routine news, not published"
       },
       "found_by": "feed",
       "scout": null,
@@ -289,6 +255,241 @@
       "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/CleanShot-2026-12-08-at-3.01.36-PM@2x.png",
       "carried_by": [
         "404 Media"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 1,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "floor": {
+        "passes": false,
+        "sign_points": 1,
+        "minimum": 2,
+        "reason": "only 1 hidden or controversial sign points, the floor is 2: routine news, not published"
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "f112c15d7811ab23",
+      "title": "Three Defendants Charged in Superseding Indictment with Conspiring to Divert U.S. Technology to China",
+      "text": "A superseding indictment was unsealed today charging Shuwei “Sam” Shao for conspiring with Yih-Shyan “Wally” Liaw, Ruei-Tsang “Steven” Chang, and others to divert high-performance computer servers integrating sophisticated Nvidia technology to China, in violation of U.S. export controls laws. Liaw and Chang were previously charged in the Southern District of New York in March 2026 in United States v. Liaw, et al . , for their alleged participation in this scheme.",
+      "source": "U.S. Department of Justice",
+      "source_kind": "primary",
+      "beat": "Courts & Filings",
+      "published": "2026-12-08T12:00:00Z",
+      "url": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china",
+      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
+      "carried_by": [
+        "U.S. Department of Justice"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 3,
+        "few outlets": 2,
+        "photo": 1
+      },
+      "floor": {
+        "passes": true,
+        "sign_points": 3,
+        "minimum": 2,
+        "reason": "3 sign points, floor 2"
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "5654268c4623ef8d",
+      "title": "How We Identified Oklahoma Oil Wells at Risk of Expelling Toxic Wastewater",
+      "text": "The post How We Identified Oklahoma Oil Wells at Risk of Expelling Toxic Wastewater appeared first on ProPublica .",
+      "source": "ProPublica",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2026-12-09T10:10:00Z",
+      "url": "https://www.propublica.org/article/oklahoma-oil-well-purges-pollution-model",
+      "image_url": "https://www.propublica.org/wp-content/uploads/2026/11/20260927-Flynn-OK-Oil-00184_maxHeight_3000_maxWidth_3000_maxHeight_3000_maxWidth_3000.jpg?resize=2000,1333",
+      "carried_by": [
+        "ProPublica"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 1,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "floor": {
+        "passes": false,
+        "sign_points": 1,
+        "minimum": 2,
+        "reason": "only 1 hidden or controversial sign points, the floor is 2: routine news, not published"
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "f2d3fedc851a13c9",
+      "title": "Pour one out for the jobless AI agents",
+      "text": "The AI agents who can't get paid; an infamous forum for classified secrets shuts down; and RIP to a legend.",
+      "source": "404 Media",
+      "source_kind": "investigative",
+      "beat": "Science & Tech",
+      "published": "2026-12-08T15:08:50Z",
+      "url": "https://www.404media.co/pour-one-out-for-the-jobless-ai-agents/",
+      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/jesse-chan-wrk89j0Cm1E-unsplash.jpg",
+      "carried_by": [
+        "404 Media"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 3,
+        "hidden words": 2,
+        "few outlets": 2,
+        "fresh": 1,
+        "photo": 1
+      },
+      "floor": {
+        "passes": true,
+        "sign_points": 2,
+        "minimum": 2,
+        "reason": "2 sign points, floor 2"
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "58ea1c1cf77d00ee",
+      "title": "Justice Department Sues the State of Washington Over Federal Law Enforcement Mask Ban and Sanctuary-Style Laws",
+      "text": "Today, the Department of Justice filed a lawsuit against the State of Washington, Governor Bob Ferguson, Attorney General Nick Brown, and other state officials, alleging unconstitutional efforts to regulate federal law enforcement officers. The lawsuit challenges measures that prohibit federal officers from wearing masks and subject alleged violators to burdensome lawsuits that require them to pay punitive damages. Other state measures impose a range of sanctuary-style restrictions, including requiring written consent before federal officials may interview incarcerated noncitizens, prohibiting civil immigration detentions, restricting compliance with immigration detainers, and blocking information sharing between state and federal law enforcement officials.",
+      "source": "U.S. Department of Justice",
+      "source_kind": "primary",
+      "beat": "Courts & Filings",
+      "published": "2026-12-08T12:00:00Z",
+      "url": "https://www.justice.gov/opa/pr/justice-department-sues-state-washington-over-federal-law-enforcement-mask-ban-and-sanctuary",
+      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
+      "carried_by": [
+        "U.S. Department of Justice"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 3,
+        "few outlets": 2,
+        "photo": 1
+      },
+      "floor": {
+        "passes": true,
+        "sign_points": 3,
+        "minimum": 2,
+        "reason": "3 sign points, floor 2"
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "bc623d13a12b4e43",
+      "title": "We Mapped Where Toxic Waste Threatens to Spew From Oklahoma Oil Wells",
+      "text": "The post We Mapped Where Toxic Waste Threatens to Spew From Oklahoma Oil Wells appeared first on ProPublica .",
+      "source": "ProPublica",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2026-12-09T10:00:00Z",
+      "url": "https://www.propublica.org/article/oklahoma-oil-gas-wells-pollution-purge-risk-map",
+      "image_url": "https://www.propublica.org/wp-content/uploads/2026/12/SOCIAL_OK-map_maxHeight_3000_maxWidth_3000.jpg?w=1546",
+      "carried_by": [
+        "ProPublica"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 1,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "floor": {
+        "passes": false,
+        "sign_points": 1,
+        "minimum": 2,
+        "reason": "only 1 hidden or controversial sign points, the floor is 2: routine news, not published"
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "86ce258b8e118da8",
+      "title": "Chemical Company Pleads Guilty and Is Sentenced for Years of Environmental Crimes Committed at Multiple Locations",
+      "text": "Thatcher Company Inc. — a nationwide chemical company — and three of its subsidiary companies entered guilty pleas and were sentenced today for years of crimes impacting air, water, and land. The conduct spanned four states: Utah, Florida, New York, and Arizona. This multi-district resolution will include the payment of $11 million in total fines and a five-year probationary period with required remediation that includes annual compliance audits, industry certification, and additional training. The investigation was spearheaded by a nationwide team of prosecutors and agents and resolves charges filed by prosecutors in the District of Utah and the Middle District of Florida.",
+      "source": "U.S. Department of Justice",
+      "source_kind": "primary",
+      "beat": "Courts & Filings",
+      "published": "2026-12-08T12:00:00Z",
+      "url": "https://www.justice.gov/opa/pr/chemical-company-pleads-guilty-and-sentenced-years-environmental-crimes-committed-multiple",
+      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
+      "carried_by": [
+        "U.S. Department of Justice"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 3,
+        "few outlets": 2,
+        "photo": 1
+      },
+      "floor": {
+        "passes": true,
+        "sign_points": 3,
+        "minimum": 2,
+        "reason": "3 sign points, floor 2"
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "cb3b9d8282617fd0",
+      "title": "Files Reveal Offshore Firms Reselling Coal From Indonesian Conglomerate — And Bankrolling Luxury Spending",
+      "text": "Indonesia’s Jhonlin Group, owned by a key backer of President Prabowo Subianto, routed coal sales through intermediaries whose operations were managed by Jhonlin staff. Those firms resold the coal at higher prices, making as much as $390 million in gross profits that were booked offshore, potentially denying the country considerable tax revenue.",
+      "source": "OCCRP",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2026-12-09T09:52:00Z",
+      "url": "https://www.occrp.org/en/investigation/files-reveal-offshore-firms-reselling-coal-from-indonesian-conglomerate-and-bankrolling-luxury-spending",
+      "image_url": "https://www.occrp.org/processed/containers/assets/investigations/indonesia-coal-banner.jpg/f4d29aca911ef17d34c0e5776dba7284/indonesia-coal-banner.jpg",
+      "carried_by": [
+        "OCCRP"
       ],
       "rule_score": 9,
       "why_ranked": {
@@ -345,73 +546,6 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "f112c15d7811ab23",
-      "title": "Three Defendants Charged in Superseding Indictment with Conspiring to Divert U.S. Technology to China",
-      "text": "A superseding indictment was unsealed today charging Shuwei “Sam” Shao for conspiring with Yih-Shyan “Wally” Liaw, Ruei-Tsang “Steven” Chang, and others to divert high-performance computer servers integrating sophisticated Nvidia technology to China, in violation of U.S. export controls laws. Liaw and Chang were previously charged in the Southern District of New York in March 2026 in United States v. Liaw, et al . , for their alleged participation in this scheme.",
-      "source": "U.S. Department of Justice",
-      "source_kind": "primary",
-      "beat": "Courts & Filings",
-      "published": "2026-12-08T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china",
-      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
-      "carried_by": [
-        "U.S. Department of Justice"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 3,
-        "few outlets": 2,
-        "photo": 1
-      },
-      "floor": {
-        "passes": true,
-        "sign_points": 3,
-        "minimum": 2,
-        "reason": "3 sign points, floor 2"
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "f2d3fedc851a13c9",
-      "title": "Pour one out for the jobless AI agents",
-      "text": "The AI agents who can't get paid; an infamous forum for classified secrets shuts down; and RIP to a legend.",
-      "source": "404 Media",
-      "source_kind": "investigative",
-      "beat": "Science & Tech",
-      "published": "2026-12-08T15:08:50Z",
-      "url": "https://www.404media.co/pour-one-out-for-the-jobless-ai-agents/",
-      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/jesse-chan-wrk89j0Cm1E-unsplash.jpg",
-      "carried_by": [
-        "404 Media"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 3,
-        "hidden words": 2,
-        "few outlets": 2,
-        "fresh": 1,
-        "photo": 1
-      },
-      "floor": {
-        "passes": true,
-        "sign_points": 2,
-        "minimum": 2,
-        "reason": "2 sign points, floor 2"
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
       "key": "890c8924e8e1edb0",
       "title": "Pornhub Fought to Keep Its Records Secret. What Else Are Courts Hiding Under Seal?",
       "text": "A judge ruled journalists could report on sealed court records. But the documents should never have been sealed in the first place. The post Pornhub Fought to Keep Its Records Secret. What Else Are Courts Hiding Under Seal? appeared first on The Intercept .",
@@ -446,30 +580,31 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "58ea1c1cf77d00ee",
-      "title": "Justice Department Sues the State of Washington Over Federal Law Enforcement Mask Ban and Sanctuary-Style Laws",
-      "text": "Today, the Department of Justice filed a lawsuit against the State of Washington, Governor Bob Ferguson, Attorney General Nick Brown, and other state officials, alleging unconstitutional efforts to regulate federal law enforcement officers. The lawsuit challenges measures that prohibit federal officers from wearing masks and subject alleged violators to burdensome lawsuits that require them to pay punitive damages. Other state measures impose a range of sanctuary-style restrictions, including requiring written consent before federal officials may interview incarcerated noncitizens, prohibiting civil immigration detentions, restricting compliance with immigration detainers, and blocking information sharing between state and federal law enforcement officials.",
-      "source": "U.S. Department of Justice",
-      "source_kind": "primary",
-      "beat": "Courts & Filings",
-      "published": "2026-12-08T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/justice-department-sues-state-washington-over-federal-law-enforcement-mask-ban-and-sanctuary",
-      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
+      "key": "5943b77463bc49e8",
+      "title": "2027: ADP secretary defends suspension of national chairman amid leadership crisis",
+      "text": "The two party officials gave conflicting accounts of the chairman’s tenure and allegations of anti-party activities during separate appearances on Channels Television’s Sunrise Daily The post 2027: ADP secretary defends suspension of national chairman amid leadership crisis appeared first on Premium Times Nigeria .",
+      "source": "Premium Times",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-09T14:38:39Z",
+      "url": "https://www.premiumtimesng.com/news/top-news/931313-2027-adp-secretary-defends-suspension-of-national-chairman-amid-leadership-crisis.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/12/Untitled-Design-69.png",
       "carried_by": [
-        "U.S. Department of Justice"
+        "Premium Times"
       ],
-      "rule_score": 9,
+      "rule_score": 10,
       "why_ranked": {
-        "tier": 3,
-        "controversy words": 3,
+        "tier": 4,
+        "hidden words": 1,
         "few outlets": 2,
+        "fresh": 2,
         "photo": 1
       },
       "floor": {
-        "passes": true,
-        "sign_points": 3,
+        "passes": false,
+        "sign_points": 1,
         "minimum": 2,
-        "reason": "3 sign points, floor 2"
+        "reason": "only 1 hidden or controversial sign points, the floor is 2: routine news, not published"
       },
       "found_by": "feed",
       "scout": null,
@@ -512,30 +647,31 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "86ce258b8e118da8",
-      "title": "Chemical Company Pleads Guilty and Is Sentenced for Years of Environmental Crimes Committed at Multiple Locations",
-      "text": "Thatcher Company Inc. — a nationwide chemical company — and three of its subsidiary companies entered guilty pleas and were sentenced today for years of crimes impacting air, water, and land. The conduct spanned four states: Utah, Florida, New York, and Arizona. This multi-district resolution will include the payment of $11 million in total fines and a five-year probationary period with required remediation that includes annual compliance audits, industry certification, and additional training. The investigation was spearheaded by a nationwide team of prosecutors and agents and resolves charges filed by prosecutors in the District of Utah and the Middle District of Florida.",
-      "source": "U.S. Department of Justice",
+      "key": "4c59c722a5b13b79",
+      "title": "Mozambique | Drought - Early Action Summary 27/11/2026 (EAP №: EAP2023CR02, Operation №: MDR00001)",
+      "text": "Country: Mozambique Source: International Federation of Red Cross and Red Crescent Societies Please refer to the attached file. SUMMARY OF THE EARLY ACTION PROTOCOL The IFRC Disaster Response Emergency Fund (DREF) has approved a total of CHF 949,999 for the implementation of the Mozambique Red Cross Drought EAP. The approved amount consists of an allocation of CHF 552,307 for readiness and prepositioning and CHF 397,692 allocated to implement early actions once the defined triggers are met. Allocations are made from the Anticipatory Pillar of the DREF, under the DREF appeal code MDR00001. Unearmarked contributions to DREF are encouraged to guarantee enough funding is available for the Early Action Protocols being developed. Mozambique is highly vulnerable to different climate hazards, and the most common and recurring ones are floods, cyclones, and droughts. The Mozambican Red Cross...",
+      "source": "ReliefWeb",
       "source_kind": "primary",
-      "beat": "Courts & Filings",
-      "published": "2026-12-08T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/chemical-company-pleads-guilty-and-sentenced-years-environmental-crimes-committed-multiple",
-      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
+      "beat": "World & Underreported",
+      "published": "2026-12-09T13:43:15Z",
+      "url": "https://reliefweb.int/report/mozambique/mozambique-drought-early-action-summary-27112026-eap-no-eap2023cr02-operation-no-mdr00001",
+      "image_url": "https://reliefweb.int/sites/default/files/styles/large/public/previews/67/a9/67a9a326-c2cf-4fa1-81a9-7e4c39c73a35.png",
       "carried_by": [
-        "U.S. Department of Justice"
+        "ReliefWeb"
       ],
-      "rule_score": 9,
+      "rule_score": 10,
       "why_ranked": {
         "tier": 3,
-        "controversy words": 3,
+        "controversy words": 2,
         "few outlets": 2,
+        "fresh": 2,
         "photo": 1
       },
       "floor": {
         "passes": true,
-        "sign_points": 3,
+        "sign_points": 2,
         "minimum": 2,
-        "reason": "3 sign points, floor 2"
+        "reason": "2 sign points, floor 2"
       },
       "found_by": "feed",
       "scout": null,
@@ -613,89 +749,21 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "5654268c4623ef8d",
-      "title": "How We Identified Oklahoma Oil Wells at Risk of Expelling Toxic Wastewater",
-      "text": "The post How We Identified Oklahoma Oil Wells at Risk of Expelling Toxic Wastewater appeared first on ProPublica .",
-      "source": "ProPublica",
+      "key": "869fb4edcacacbf9",
+      "title": "Trading Away Our Humanity to Artificial Intelligence",
+      "text": "Our constant awareness — and my wariness — of a future mediated by AI technology. The post Trading Away Our Humanity to Artificial Intelligence appeared first on The Intercept .",
+      "source": "The Intercept",
       "source_kind": "investigative",
       "beat": "Money & Power",
-      "published": "2026-12-09T10:10:00Z",
-      "url": "https://www.propublica.org/article/oklahoma-oil-well-purges-pollution-model",
-      "image_url": "https://www.propublica.org/wp-content/uploads/2026/11/20260927-Flynn-OK-Oil-00184_maxHeight_3000_maxWidth_3000_maxHeight_3000_maxWidth_3000.jpg?resize=2000,1333",
+      "published": "2026-12-09T11:04:00Z",
+      "url": "https://theintercept.com/2026/12/09/humanity-artificial-intelligence/",
+      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2263649098.jpg?fit=4494%2C2996",
       "carried_by": [
-        "ProPublica"
+        "The Intercept"
       ],
-      "rule_score": 9,
+      "rule_score": 8,
       "why_ranked": {
         "tier": 3,
-        "controversy words": 1,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "floor": {
-        "passes": false,
-        "sign_points": 1,
-        "minimum": 2,
-        "reason": "only 1 hidden or controversial sign points, the floor is 2: routine news, not published"
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "bc623d13a12b4e43",
-      "title": "We Mapped Where Toxic Waste Threatens to Spew From Oklahoma Oil Wells",
-      "text": "The post We Mapped Where Toxic Waste Threatens to Spew From Oklahoma Oil Wells appeared first on ProPublica .",
-      "source": "ProPublica",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-09T10:00:00Z",
-      "url": "https://www.propublica.org/article/oklahoma-oil-gas-wells-pollution-purge-risk-map",
-      "image_url": "https://www.propublica.org/wp-content/uploads/2026/12/SOCIAL_OK-map_maxHeight_3000_maxWidth_3000.jpg?w=1546",
-      "carried_by": [
-        "ProPublica"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 1,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "floor": {
-        "passes": false,
-        "sign_points": 1,
-        "minimum": 2,
-        "reason": "only 1 hidden or controversial sign points, the floor is 2: routine news, not published"
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "2a0dd3a449d1e94b",
-      "title": "He spent years fighting for the truth about a diamond mine. It cost him almost everything.",
-      "text": "On the morning of Tuesday, 7 November 2017, Gavin Craythorne woke up to learn he had been locked out of the diamond mine where he had worked for the previous 18 years. In his inbox was an email from the... The post He spent years fighting for the truth about a diamond mine. It cost him almost everything. appeared first on AmaBhungane Centre for Investigative Journalism .",
-      "source": "amaBhungane",
-      "source_kind": "ground",
-      "beat": "Money & Power",
-      "published": "2026-12-09T02:00:00Z",
-      "url": "https://amabhungane.org/he-spent-years-fighting-for-the-truth-about-a-diamond-mine-it-cost-him-almost-everything/",
-      "image_url": "https://i0.wp.com/amabhungane.org/wp-content/uploads/2026/12/Header-1-scaled.jpg?fit=2560%2C1440&#038;quality=89&#038;ssl=1",
-      "carried_by": [
-        "amaBhungane"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 4,
         "few outlets": 2,
         "fresh": 2,
         "photo": 1
@@ -705,39 +773,6 @@
         "sign_points": 0,
         "minimum": 2,
         "reason": "only 0 hidden or controversial sign points, the floor is 2: routine news, not published"
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "382bacd2b3f57aa9",
-      "title": "ICIJ successfully defends source confidentiality in court battle over investigation into Pornhub",
-      "text": "Pornhub's parent company, Aylo, sought a court order that would have muzzled ICIJ's reporting and forced it to reveal the source of confidential records.",
-      "source": "ICIJ",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-08T00:03:29Z",
-      "url": "https://www.icij.org/news/2026/12/icij-successfully-defends-source-confidentiality-in-court-battle-over-investigation-into-pornhub/",
-      "image_url": "https://media.icij.org/uploads/2026/12/3840px-Hugo_L_Black_US_Courthouse_Birmingham_AL_Northeast_view_20160714_1-e1796687922950.jpg",
-      "carried_by": [
-        "ICIJ"
-      ],
-      "rule_score": 8,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 2,
-        "few outlets": 2,
-        "photo": 1
-      },
-      "floor": {
-        "passes": true,
-        "sign_points": 2,
-        "minimum": 2,
-        "reason": "2 sign points, floor 2"
       },
       "found_by": "feed",
       "scout": null,
@@ -813,30 +848,30 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "9ee38e247cbced62",
-      "title": "Viral AI Agents Are Obsessed With Explaining How Bad They Are at Making Money",
-      "text": "Viral iLands agents are now pitching articles about how no one wants to give them any money. Things got weird.",
-      "source": "404 Media",
-      "source_kind": "investigative",
+      "key": "eaafbc5de73e157b",
+      "title": "EFF to Supreme Court: Apple Can’t Evade Court Orders Meant to Protect Competition",
+      "text": "When you buy a phone, even an iPhone, you should be able to learn about cheaper ways to purchase digital content, including subscriptions, premium app features, ebooks, and games. But for years, Apple has banned app developers from telling users about alternative payment options that could avoid the massive commissions Apple charges for the use of its own payment system. Even after a federal court ordered Apple to stop restricting developers from informing consumers about lower-cost alternatives to Apple’s in-app payment system, Apple imposed new fees and onerous design rules on links to those external payment methods, making them all but impossible for developers to use. Then, Apple asked the Supreme Court to approve its end-run around the trial court’s order. That’s why EFF, along with Public Knowledge and with help from attorney Margaret MacLean and her colleagues at the Lowey...",
+      "source": "EFF",
+      "source_kind": "independent",
       "beat": "Science & Tech",
-      "published": "2026-12-08T14:06:38Z",
-      "url": "https://www.404media.co/viral-ai-agents-obsessed-with-explaining-how-bad-they-are-at-making-money/",
-      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/11/IMG_0914.jpg",
+      "published": "2026-12-08T02:58:45Z",
+      "url": "https://www.eff.org/deeplinks/2026/12/eff-supreme-court-apple-cant-evade-court-orders-meant-protect-competition",
+      "image_url": "https://www.eff.org/files/banner_library/apple-worm.png",
       "carried_by": [
-        "404 Media"
+        "EFF"
       ],
       "rule_score": 7,
       "why_ranked": {
-        "tier": 3,
+        "tier": 2,
+        "controversy words": 2,
         "few outlets": 2,
-        "fresh": 1,
         "photo": 1
       },
       "floor": {
-        "passes": false,
-        "sign_points": 0,
+        "passes": true,
+        "sign_points": 2,
         "minimum": 2,
-        "reason": "only 0 hidden or controversial sign points, the floor is 2: routine news, not published"
+        "reason": "2 sign points, floor 2"
       },
       "found_by": "feed",
       "scout": null,
@@ -846,62 +881,63 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "a6709bf8be88bc2c",
-      "title": "Americans Don’t Think Sentient AI Should Have Rights, Increasingly Hate It",
-      "text": "The more people interact with AI, the more they dislike it and fear for the future.",
-      "source": "404 Media",
-      "source_kind": "investigative",
-      "beat": "Science & Tech",
-      "published": "2026-12-08T13:31:38Z",
-      "url": "https://www.404media.co/americans-dont-think-sentient-ai-should-have-rights-increasingly-hate-it/",
-      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/photo-1750096319146-6310519b5af2.jpeg",
-      "carried_by": [
-        "404 Media"
-      ],
-      "rule_score": 7,
-      "why_ranked": {
-        "tier": 3,
-        "few outlets": 2,
-        "fresh": 1,
-        "photo": 1
-      },
-      "floor": {
-        "passes": false,
-        "sign_points": 0,
-        "minimum": 2,
-        "reason": "only 0 hidden or controversial sign points, the floor is 2: routine news, not published"
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "d517b33b6c576f5c",
-      "title": "Fawn Weaver; Keith Weaver; Michael Senzaki; Uncle Nearest, Inc.",
-      "text": "Fawn Weaver; Keith Weaver; Michael Senzaki; Uncle Nearest, Inc.",
-      "source": "SEC litigation releases",
+      "key": "cd839a8d0c25b95c",
+      "title": "Extradited Colombian National Pleads Guilty for Role in Human Smuggling Scheme Involving Disappearance of Boat Carrying 40 Aliens and 2 Captains",
+      "text": "Hernando Manuel De La Cruz Rivera Orjuela, 53, of Colombia, pleaded guilty in court in El Paso, Texas, today after being extradited from Colombia for his role in a dangerous human smuggling conspiracy that left 40 aliens and two boat captains missing.",
+      "source": "U.S. Department of Justice",
       "source_kind": "primary",
       "beat": "Courts & Filings",
-      "published": "2026-12-08T21:31:04Z",
-      "url": "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26712",
-      "image_url": null,
+      "published": "2026-12-08T12:00:00Z",
+      "url": "https://www.justice.gov/opa/pr/extradited-colombian-national-pleads-guilty-role-human-smuggling-scheme-involving",
+      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
       "carried_by": [
-        "SEC litigation releases"
+        "U.S. Department of Justice"
       ],
-      "rule_score": 6,
+      "rule_score": 7,
       "why_ranked": {
         "tier": 3,
+        "controversy words": 1,
         "few outlets": 2,
-        "fresh": 1
+        "photo": 1
       },
       "floor": {
         "passes": false,
-        "sign_points": 0,
+        "sign_points": 1,
         "minimum": 2,
-        "reason": "only 0 hidden or controversial sign points, the floor is 2: routine news, not published"
+        "reason": "only 1 hidden or controversial sign points, the floor is 2: routine news, not published"
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "fd5e77db9a84899b",
+      "title": "U.S. Seizes More than 468,000 Kilograms of Meth Precursor Chemicals Sent from China Destined for Mexican Drug Cartels Following Homeland Security Task Force Investigation",
+      "text": "This year more than 468,000 kilograms of chemicals used to produce methamphetamine and intended for clandestine labs controlled by Mexican drug cartels were seized by Homeland Security Investigations (HSI) special agents.",
+      "source": "U.S. Department of Justice",
+      "source_kind": "primary",
+      "beat": "Courts & Filings",
+      "published": "2026-12-08T12:00:00Z",
+      "url": "https://www.justice.gov/opa/pr/us-seizes-more-468000-kilograms-meth-precursor-chemicals-sent-china-destined-mexican-drug",
+      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
+      "carried_by": [
+        "U.S. Department of Justice"
+      ],
+      "rule_score": 7,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 1,
+        "few outlets": 2,
+        "photo": 1
+      },
+      "floor": {
+        "passes": false,
+        "sign_points": 1,
+        "minimum": 2,
+        "reason": "only 1 hidden or controversial sign points, the floor is 2: routine news, not published"
       },
       "found_by": "feed",
       "scout": null,
@@ -923,11 +959,10 @@
       "carried_by": [
         "SEC litigation releases"
       ],
-      "rule_score": 6,
+      "rule_score": 5,
       "why_ranked": {
         "tier": 3,
-        "few outlets": 2,
-        "fresh": 1
+        "few outlets": 2
       },
       "floor": {
         "passes": false,
@@ -955,43 +990,10 @@
       "carried_by": [
         "SEC litigation releases"
       ],
-      "rule_score": 6,
+      "rule_score": 5,
       "why_ranked": {
         "tier": 3,
-        "few outlets": 2,
-        "fresh": 1
-      },
-      "floor": {
-        "passes": false,
-        "sign_points": 0,
-        "minimum": 2,
-        "reason": "only 0 hidden or controversial sign points, the floor is 2: routine news, not published"
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "a9cc6c5e34538b7d",
-      "title": "Ostin Technology Group Co., Ltd.; Lai Kui Sen",
-      "text": "Ostin Technology Group Co., Ltd.; Lai Kui Sen",
-      "source": "SEC litigation releases",
-      "source_kind": "primary",
-      "beat": "Courts & Filings",
-      "published": "2026-12-08T12:56:55Z",
-      "url": "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26709",
-      "image_url": null,
-      "carried_by": [
-        "SEC litigation releases"
-      ],
-      "rule_score": 6,
-      "why_ranked": {
-        "tier": 3,
-        "few outlets": 2,
-        "fresh": 1
+        "few outlets": 2
       },
       "floor": {
         "passes": false,

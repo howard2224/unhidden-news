@@ -1,1 +1,35 @@
-{"data": {"articles": [{"aim_attention": false, "beat": "Good News", "commentary": "Cutting malaria infection odds by up to 70% before the rainy season could mean healthier communities in The Gambia and Burkina Faso, which is a serious win. The big feeds will likely bury it anyway, because apparently good news does not trend, which says more about the feeds than the news.", "country": "The Gambia", "covered_by": "medicalxpress.com", "created_at": "2026-12-05T17:17:01.033Z", "fetched_at": "2026-12-05T17:17:01.033Z", "headline": "Seasonal mass vaccination with R21 malaria vaccine effective in reducing malaria infection", "id": 207, "image_alt": "Image accompanying the story: Seasonal mass vaccination with R21 malaria vaccine effective in reducing malaria infection", "image_credit": "Jimmy Chan from Pexels", "image_url": "https://scx2.b-cdn.net/gfx/news/hires/2026/malaria.jpg", "importance": 9, "is_blindspot": true, "mark": "Proven", "meta_description": null, "missed_groups": "African outlets, Asian outlets, Russian state outlets, Local newsrooms", "picked_date": "2026-12-07", "published_date": "2026-11", "region_group": "Western", "site_pick": true, "source_name": "medicalxpress.com", "source_type": "outlet", "source_url": "https://medicalxpress.com/news/2026-11-seasonal-mass-vaccination-r21-malaria.html", "summary": "A study in The Gambia and Burkina Faso found that giving the R21 vaccine to whole communities before the rainy season, alongside existing malaria controls, could cut the odds of infection by up to 70%.", "verification_note": "Checked against the study published in The Lancet cited in the report."}], "total": 1}}
+{
+  "data": {
+    "articles": [
+      {
+        "aim_attention": false,
+        "beat": "Good News",
+        "commentary": "Cutting malaria infection odds by up to 70% before the rainy season could mean healthier communities in The Gambia and Burkina Faso, which is a serious win. The big feeds will likely bury it anyway, because apparently good news does not trend, which says more about the feeds than the news.",
+        "country": "The Gambia",
+        "covered_by": "medicalxpress.com",
+        "created_at": "2026-12-05T17:17:01.033Z",
+        "fetched_at": "2026-12-05T17:17:01.033Z",
+        "headline": "Seasonal mass vaccination with R21 malaria vaccine effective in reducing malaria infection",
+        "id": 207,
+        "image_alt": "Image accompanying the story: Seasonal mass vaccination with R21 malaria vaccine effective in reducing malaria infection",
+        "image_credit": "Jimmy Chan from Pexels",
+        "image_url": "https://scx2.b-cdn.net/gfx/news/hires/2026/malaria.jpg",
+        "importance": 9,
+        "is_blindspot": true,
+        "mark": "Proven",
+        "meta_description": null,
+        "missed_groups": "African outlets, Asian outlets, Russian state outlets, Local newsrooms",
+        "picked_date": "2026-12-07",
+        "published_date": "2026-11",
+        "region_group": "Western",
+        "site_pick": true,
+        "source_name": "medicalxpress.com",
+        "source_type": "outlet",
+        "source_url": "https://medicalxpress.com/news/2026-11-seasonal-mass-vaccination-r21-malaria.html",
+        "summary": "A study in The Gambia and Burkina Faso found that giving the R21 vaccine to whole communities before the rainy season, alongside existing malaria controls, could cut the odds of infection by up to 70%.",
+        "verification_note": "Checked against the study published in The Lancet cited in the report."
+      }
+    ],
+    "total": 1
+  }
+}

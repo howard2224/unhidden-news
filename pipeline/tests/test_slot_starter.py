@@ -269,5 +269,68 @@ class TestSlotTable(TurnCase):
         self.assertEqual(record["catchup"]["slot_posts"], 2)
 
 
+class TestStandingData(unittest.TestCase):
+    """The starter's standing data read: the due set is the day's
+    entered picks (the last-run report's ids where that report stands,
+    plus the pull records the desk marked picked for today that stand
+    entered in the ledger with today as their pick day), and the
+    backlog is the pending read outside the due set."""
+
+    NOW = datetime(2026, 12, 9, 6, 45, tzinfo=CT)
+
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(self.tmp.cleanup)
+        root = Path(self.tmp.name)
+        self.input_dir = root / "build" / "input"
+        self.input_dir.mkdir(parents=True)
+        self.ledger = root / "publish-ledger.json"
+        self.last_run = root / "state" / "last-run.json"
+        self.last_run.parent.mkdir(parents=True)
+        saved = {k: getattr(S.C, k)
+                 for k in ("INPUT_DIR", "LEDGER", "LAST_RUN")}
+        self.addCleanup(lambda: [setattr(S.C, k, v)
+                                 for k, v in saved.items()])
+        S.C.INPUT_DIR, S.C.LEDGER, S.C.LAST_RUN = (
+            self.input_dir, self.ledger, self.last_run)
+
+    def write_input(self, name, doc):
+        (self.input_dir / name).write_text(json.dumps(doc),
+                                           encoding="utf-8")
+
+    def test_due_reads_the_days_entered_picks_from_the_pull(self):
+        self.write_input("a.json", {"data": {"articles": [
+            {"id": 11, "site_pick": True, "picked_date": "2026-12-09"},
+            {"id": 12, "site_pick": True, "picked_date": "2026-12-09"},
+            {"id": 13, "site_pick": True, "picked_date": "2026-12-08"},
+        ]}})
+        self.write_input("b.json", {"articles": [
+            {"id": 14, "site_pick": True, "picked_date": "2026-12-07"},
+            {"id": 15, "site_pick": False, "picked_date": "2026-12-09"},
+            {"id": 16, "site_pick": True, "picked_date": None},
+        ]})
+        self.ledger.write_text(json.dumps({"stories": {
+            "11": {"pick_day": "2026-12-09"},
+            "13": {"pick_day": "2026-12-08",
+                   "story_published": "2026-12-08"},
+        }}), encoding="utf-8")
+        self.last_run.write_text(json.dumps({"picked_ids": [21]}),
+                                 encoding="utf-8")
+        standing = S.standing_data(now=self.NOW)
+        # the last-run leg first, then the entered pick of the day;
+        # story 12 stands marked for today but entered nowhere, so the
+        # mark alone does not make the due set
+        self.assertEqual(standing["due_story_ids"], [21, 11])
+        # the backlog: marked within the window, never entered in the
+        # ledger, and not due (12 marked today, 14 marked on the 7th;
+        # 13 stands in the ledger, so 13 is no backlog)
+        self.assertEqual(standing["backlog_story_ids"], [12, 14])
+
+    def test_an_empty_record_reads_as_an_empty_standing(self):
+        standing = S.standing_data(now=self.NOW)
+        self.assertEqual(standing["due_story_ids"], [])
+        self.assertEqual(standing["backlog_story_ids"], [])
+
+
 if __name__ == "__main__":
     unittest.main()

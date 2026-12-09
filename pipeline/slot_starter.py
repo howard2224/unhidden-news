@@ -184,17 +184,26 @@ def _table_carry(table, slot):
     return int(entry["stories"])
 
 
-def standing_data():
+def standing_data(now=None):
     """The pipeline's own standing data, read once at slot start: the
-    story ids standing due (this run's picks) and the story ids standing
-    in the backlog (earlier picks that never reached the publish ledger,
-    the shape pending.py already reads). The starter takes this dict, or
+    story ids standing due (the day's entered picks) and the story ids
+    standing in the backlog (earlier picks that never reached the
+    publish ledger, the shape pending.py already reads). The due set
+    stands on two legs, both read at slot start: the last-run report's
+    picked ids, where that report stands, and the day's entered picks
+    as pending.py reads them from the story record and the publish
+    ledger (the pull records the desk marked picked for today, entered
+    with today as their pick day). The starter takes this dict, or
     any dict of the same shape, so tests drive the starter without a live
     clock or live files."""
+    now = now or C.now()
     due = [int(i) for i in
            C.load_json(C.LAST_RUN, {}).get("picked_ids") or []]
     import pending
-    backlog = [i for i in pending.pending() if i not in due]
+    for sid in pending.entered_picks(now):
+        if sid not in due:
+            due.append(sid)
+    backlog = [i for i in pending.pending(now) if i not in due]
     return {"due_story_ids": due, "backlog_story_ids": backlog}
 
 

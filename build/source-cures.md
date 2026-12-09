@@ -508,6 +508,25 @@ the hand operation of order GZ-2026-12-07-0040 for the
 rerun, and the run's verdict rides on the served pages
 read back whole.
 
+## Standing entry (story 341, 2026-12-09)
+
+The Writing gate's filing of 2026-12-09
+(news-story-341-description-gate-thoth-2026-12-09.md)
+stands as one entry, carrying a meta_description only.
+Story 341, the first seven images from the Nancy Grace
+Roman Space Telescope, carries a record summary that
+stands outside the band as the build serves it, so the
+gate text was written whole from the record's summary
+as the News desk supplied it (the December 7 release,
+the telescope's full name, and the Milky Way mosaic of
+10 billion pixels and 300 million stars standing as the
+record carries them), the story standing as Will's
+direct pick, and passed at the gate on the served
+measure: 157 served, in band. The entry stands filed
+under the hand operation of order GZ-2026-12-07-0040
+for the rerun, and the run's verdict rides on the
+served page read back whole.
+
 ## Standing to land through this road
 
 Further batches of the gate's rewrites (the queue behind this

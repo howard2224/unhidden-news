@@ -618,7 +618,8 @@
         "verification_note": "Checked against the FSNAU and FAO projection update dated 25 November named in the report."
       }
     ],
-    "last_fetched_at": "2026-12-09T12:16:25.189Z",
+    "last_fetched_at": "2026-12-09T17:16:24.749Z",
     "total": 22
-  }
+  },
+  "ok": true
 }

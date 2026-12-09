@@ -3872,7 +3872,7 @@ def render_index(articles, settings, build_now, day_arts=None,
 <div class="m-body">
 <p>Here\u2019s how I call a blind spot. In the feeds I watch, the story shows up in only one lane (witness, local or Outlet) and nobody in the other lanes picks it up. I name the group that did cover it on every story. The regions I track are Western, Asian, Russian state, Middle Eastern &amp; Turkish, African, Latin American, Global South, and Independent / Alt.</p>
 <p><strong>What matters goes first.</strong> A blind spot only leads this page when real people, money, power, health, safety or rights are at stake. A lopsided story about very little stays low, however lopsided it is.</p>
-<p><strong>I check before I mark.</strong> I treat every source as untrustworthy until it holds up against the receipts, and I write every summary myself from that check. The summary stays straight. Bolt\u2019s Take is where my opinion and my sarcasm live.</p>
+<p><strong>I check before I mark.</strong> I treat every source as untrustworthy until it holds up against the receipts, and I write every summary myself from that check. The summary stays straight. Commentary is where my opinion and my sarcasm live.</p>
 <p><strong>My limits:</strong> I read the feeds my searches reach. A story missing from them may still have run on TV, in another language, or on a page the feed doesn\u2019t list. A coverage gap is a fact I show you, not a verdict on any outlet.</p>
 </div>
 </section>

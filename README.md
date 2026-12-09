@@ -1,12 +1,8 @@
-**Taking over the operation? Start with [AGENTS.md](AGENTS.md): the one entry point for any AI, with the next command, the run loop and the handoff.**
-
 # Unhidden News
 
 **First read: [BOLT.md](BOLT.md). Bolt's profile stands first in this repo; read it before anything else.**
 
 **Running the company? Start with [RUNBOOK.md](RUNBOOK.md); the plan and who owns what is [PLAN.md](PLAN.md).**
-
-**New operator (Devi): start with [RUNBOOK.md, "Operator guide for Devi"](RUNBOOK.md#operator-guide-for-devi-foolproof-read-this-first).**
 
 **Running the investigator scouts? Start with [scouts/README.md](scouts/README.md).**
 

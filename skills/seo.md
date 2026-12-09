@@ -1,6 +1,6 @@
 # Skill: SEO for Unhidden News
 
-Source: the SEO desk's full SEO pass over the live Unhidden News site, by Guru, dated 2026-12-03 (filed at guru-unhidden-news-full-seo-pass-2026-12-03.md). The rules below carry that pass in this repo's instruction form, conformed to the standings the build runbook (build/RUNBOOK.md) records as landed after that pass.
+Source: the Search and SEO Content desk's full SEO pass over the live Unhidden News site, by Guru, dated 2026-12-03 (filed at guru-unhidden-news-full-seo-pass-2026-12-03.md). The rules below carry that pass in this repo's instruction form, conformed to the standings the build runbook (build/RUNBOOK.md) records as landed after that pass.
 
 Use this skill on every story page and every article page. The Analyst carries this skill when writing every article (see skills/analyst-writing.md).
 

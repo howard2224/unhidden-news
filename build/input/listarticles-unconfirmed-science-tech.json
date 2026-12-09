@@ -896,38 +896,10 @@
         "source_url": "https://unbiasedheadlines.com/article/nih-halted-pittsburgh-alzheimers-study-in-its-final-year-after-8-million-spent",
         "summary": "Researchers say the NIH ended a Pittsburgh study examining why Black Americans develop Alzheimer's at twice the rate of white Americans during its fifth and final year, after more than $8 million had been spent. NIH Director Jay Bhattacharya said the agency is ending DEI programs it viewed as wasteful, and participants who contributed four years of data may not receive their results.",
         "verification_note": "Could not be checked — only one outlet report citing researchers was reached, with no primary NIH document named."
-      },
-      {
-        "aim_attention": false,
-        "beat": "Science & Tech",
-        "commentary": "This matters because stopping a study in its final year wastes public money and breaks faith with participants who gave years to the work. What is left unpicked-up is the loss for Black communities facing twice the risk, and no witness or local lane in this feed has told their side.",
-        "country": "United States",
-        "covered_by": "usnewspulse.com",
-        "created_at": "2026-11-24T17:18:55.151Z",
-        "fetched_at": "2026-11-24T17:18:55.151Z",
-        "headline": "Pittsburgh Alzheimer's Study Halted in Final Year, Wasting $8 Million, AP Reports",
-        "id": 41,
-        "image_alt": null,
-        "image_credit": null,
-        "image_url": null,
-        "importance": 8,
-        "is_blindspot": true,
-        "mark": "Unconfirmed",
-        "meta_description": "An Associated Press report says a Pittsburgh study of Alzheimer's disease was stopped abruptly in its fifth and final year after more than $8 million had",
-        "missed_groups": "Asian outlets, African outlets, Local newsrooms, Witness sources",
-        "picked_date": null,
-        "published_date": null,
-        "region_group": "Western",
-        "site_pick": false,
-        "source_name": "usnewspulse.com",
-        "source_type": "outlet",
-        "source_url": "https://usnewspulse.com/health/pittsburgh-alzheimers-study-halted-in-final-year-wasting-8-million-ap-reports",
-        "summary": "An Associated Press report says a Pittsburgh study of Alzheimer's disease was stopped abruptly in its fifth and final year after more than $8 million had been spent. The report says participants in the Hill and Homewood neighbourhoods were left without answers after years of taking part in the work.",
-        "verification_note": "Could not be checked to the standard: only an Associated Press report cited by this aggregator was reached, and no primary study or funding document was reached."
       }
     ],
-    "last_fetched_at": "2026-12-09T17:16:24.749Z",
-    "total": 33
+    "last_fetched_at": "2026-12-09T18:17:07.768Z",
+    "total": 32
   },
   "ok": true
 }

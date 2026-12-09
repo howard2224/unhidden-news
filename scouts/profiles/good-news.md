@@ -54,7 +54,7 @@ One file, `finds/good-news.jsonl`, on the `scout-finds` branch: one JSON line pe
 
 ## Skills it leans on
 
-From `scouts/SKILLS.md`: Upstreaming (S3); Lateral reading (S1); Coverage count (S2); Four-pile sift (S13); Hunt order (S16).
+From `scouts/SKILLS.md`: Upstreaming (S3); Lateral reading (S1); Coverage count (S2); Four-pile sift (S13).
 
 ## How to check that it worked
 

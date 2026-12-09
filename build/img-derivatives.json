@@ -780,6 +780,17 @@
   ],
   "url": "https://npr.brightspotcdn.com/dims4/default/919117d/2147483647/strip/true/crop/5000x2625+0+93/resize/1200x630!/quality/90/?url=https%3A%2F%2Fnpr.brightspotcdn.com%2Fdims3%2Fdefault%2Fstrip%2Ffalse%2Fcrop%2F5000x2811%200%20518%2Fresize%2F5000x2811%21%2Fquality%2F85%2Fformat%2Fwebp%2F%3Furl%3Dhttps%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fc1%2F90%2F46f727e84f2d91705e5cd83f868f%2Fap26341078283525.jpg"
  },
+ "323": {
+  "card": [
+   900,
+   600
+  ],
+  "head": [
+   1280,
+   720
+  ],
+  "url": "https://www.csi-int.org/img/2026/12/HJC_3410.webp?w=1200&h=630&fit=crop&fm=jpg&q=82&sharp=4&blur=0&s=ee277a1a767df349ca438e8ebcf8a525&fh=54355fe8"
+ },
  "325": {
   "card": [
    900,
@@ -834,6 +845,17 @@
    720
   ],
   "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/rst/releases/2026/12/STScI-01M9127D0NP9VQR3GVYXKY7AYM.jpg"
+ },
+ "343": {
+  "card": [
+   900,
+   600
+  ],
+  "head": [
+   1280,
+   720
+  ],
+  "url": "https://jedi-sec.com/wp-content/uploads/2026/11/f1c2d5c6533faa4ebf66ef5227a8b49ea11e392c0e00330ea7303d3ccf9a0a47.png"
  },
  "47": {
   "card": [

@@ -50,7 +50,7 @@ One file, `finds/eyewitness-trace.jsonl`, on the `scout-finds` branch: one JSON 
 
 ## Skills it leans on
 
-From `scouts/SKILLS.md`: Trace method (S11); Lateral reading (S1); Custody (S4); Metadata is a lead, not proof (S10); Rumor board (S10); Hunt order (S16).
+From `scouts/SKILLS.md`: Trace method (S11); Lateral reading (S1); Custody (S4); Metadata is a lead, not proof (S10); Rumor board (S10).
 
 ## How to check that it worked
 

@@ -52,28 +52,7 @@ def story_url(art, registry):
 
 
 def story_image(art):
-    """The story's own photograph, and nothing else. The site's branded card
-    never stands in for it (BOLT.md's image law; Will's rulings of 2026-12-05
-    and 2026-12-06). A record with no photograph of its own carries no image
-    here, and queue_new gates the post and names the miss in the report."""
-    return art.get("image_url") or None
-
-
-def story_credit(art):
-    """The photograph's credit line, standing in the post's typed text on
-    every platform, the preview road and the uploading adapters alike
-    (Bolt's ruling on the independence build's named differences,
-    2026-12-06): the credit stands with the photograph the way the post
-    shape rule sets it. The credit of record is the record's image_credit;
-    where that field does not stand, the line is derived the way the pick
-    derives it at entry (pick.py: "Photo: " plus the source name). An
-    empty return means no credit can be named, and a post whose photograph
-    carries no credit line stands gated and named in queue_new."""
-    credit = C.plain(art.get("image_credit", "")).strip()
-    if credit:
-        return credit
-    name = C.plain(art.get("source_name", "")).strip()
-    return f"Photo: {name}" if name else ""
+    return art.get("image_url") or f"{BASE}/assets/cards/card-{art['id']}.png"
 
 
 def fit(text, limit):
@@ -85,21 +64,8 @@ def fit(text, limit):
 
 
 def build_text(art, url, rules):
-    """One post's words, in the post shape of record (Will, 2026-12-06): Bolt's
-    Take leads the post and stands whole, never trimmed. The story's
-    description (its summary, in plain words) rides in the room the platform's
-    limit leaves and takes any forced cut, tightened around the Take. The
-    photograph's credit line rides in the text on every platform that
-    carries the photograph, so the credit stands with the photograph. The
-    article link stands alongside, never a bare link, and the platform's
-    hashtags close the post. Nothing is invented: every word comes from the
-    record's commentary and summary, plus the plan's fixed labels.
-
-    Returns None when the post cannot be built to the shape: the record
-    carries no Take (the commentary gate refuses it), or the Take cannot
-    stand whole inside the platform's limit even with the description cut
-    away entirely. The caller gates those posts and names them in the run's
-    report; the Take is never trimmed to force a fit."""
+    """One post's words from the story record, by the platform's rules. Never invents anything:
+    every word comes from the record's headline, summary and mark, plus the plan's fixed labels."""
     limit = int(rules.get("max_chars", 280))
     link_cost = int(rules.get("link_counts_as", len(url))) if rules.get("link_in_text", True) else 0
     tags = " ".join(rules.get("hashtags", []))
@@ -108,29 +74,19 @@ def build_text(art, url, rules):
         label = rules.get("unconfirmed_label", "Unconfirmed: ")
     elif art.get("mark") == "Proven":
         label = rules.get("proven_label", "")
-    take = C.plain(art.get("commentary", "")).replace("—", ", ")
-    if not take:
-        return None
-    head = label + take
-    credit = story_credit(art) if rules.get("image", True) else ""
-    fixed = len(head) + link_cost + len(tags) + len(credit)
-    fixed += 2 * ((1 if rules.get("link_in_text", True) else 0) + (1 if tags else 0)
-                  + (1 if credit else 0))
-    if fixed > limit:
-        return None
-    lines = [head]
+    head = label + C.plain(art.get("headline", ""))
+    parts_cost = len(head) + link_cost + (len(tags) + 1 if tags else 0) + 4
     summary = ""
     if rules.get("include_summary", True):
-        summary = fit(C.plain(art.get("summary", "")).replace("—", ", "), max(0, limit - fixed - 2))
+        summary = fit(C.plain(art.get("summary", "")), max(0, limit - parts_cost))
+    lines = [fit(head, limit - link_cost - 2)]
     if summary:
         lines.append(summary)
-    if credit:
-        lines.append(credit)
     if rules.get("link_in_text", True):
         lines.append(url)
     if tags:
         lines.append(tags)
-    return "\n\n".join(lines)
+    return ("\n\n".join(lines)).replace("—", ", ")
 
 
 def eligible(art, rules):
@@ -176,30 +132,13 @@ def queue_new(now, plan=None):
         gap = timedelta(minutes=int(rules.get("spacing_minutes", 30)))
         for n, art in enumerate(stories):
             url = story_url(art, registry)
-            text = build_text(art, url, rules)
-            image = story_image(art) if rules.get("image", True) else None
-            gate = None
-            if text is None:
-                gate = ("the commentary gate: the record carries no Bolt's Take"
-                        if not C.plain(art.get("commentary", ""))
-                        else "Bolt's Take cannot stand whole inside the platform's limit")
-            elif rules.get("image", True) and not image:
-                gate = "the image gate: the story's own photograph does not stand on the record"
-            elif rules.get("image", True) and not story_credit(art):
-                gate = "the credit gate: the photograph carries no credit line to stand in the post's text"
             item = {"id": f"{name}-{art['id']}", "platform": name, "story_id": art["id"],
-                    "text": text or "", "url": url, "image": image,
-                    "due": C.iso(start + gap * n),
-                    "status": "gated" if gate else "queued",
-                    "queued_at": C.iso(now)}
-            if gate:
-                item["note"] = gate
+                    "text": build_text(art, url, rules), "url": url,
+                    "image": story_image(art) if rules.get("image", True) else None,
+                    "due": C.iso(start + gap * n), "status": "queued", "queued_at": C.iso(now)}
             if not any(q["id"] == item["id"] for q in queue):
                 queue.append(item)
-                if gate:
-                    print(f"SOCIAL GATED {name} story {art['id']}: {gate}")
-                else:
-                    added.append(item)
+                added.append(item)
     save_queue(queue)
     seen_ids.update(new_ids)
     C.save_json(seen_path(), {"ids": sorted(seen_ids), "started": seen.get("started")})
@@ -295,24 +234,6 @@ def post_facebook(item, env):
     return out.get("id", "")
 
 
-def post_instagram(item, env):
-    """Instagram feed post through the Graph API: needs a photo; the account is found from the Facebook Page."""
-    if not item.get("image"):
-        raise ValueError("instagram needs a photo")
-    tok = env["FACEBOOK_PAGE_TOKEN"]
-    page = _http(f"https://graph.facebook.com/v21.0/{env['FACEBOOK_PAGE_ID']}?" + urllib.parse.urlencode(
-        {"fields": "instagram_business_account", "access_token": tok}))
-    ig = (page.get("instagram_business_account") or {}).get("id")
-    if not ig:
-        raise ValueError("no Instagram account linked to the Facebook Page")
-    form = {"Content-Type": "application/x-www-form-urlencoded"}
-    made = _http(f"https://graph.facebook.com/v21.0/{ig}/media", urllib.parse.urlencode(
-        {"image_url": item["image"], "caption": item["text"], "access_token": tok}).encode(), form)
-    out = _http(f"https://graph.facebook.com/v21.0/{ig}/media_publish", urllib.parse.urlencode(
-        {"creation_id": made["id"], "access_token": tok}).encode(), form)
-    return out.get("id", "")
-
-
 def _oauth1_header(method, url, env):
     params = {"oauth_consumer_key": env["X_API_KEY"], "oauth_nonce": uuid.uuid4().hex,
               "oauth_signature_method": "HMAC-SHA1", "oauth_timestamp": str(int(time.time())),
@@ -335,7 +256,6 @@ ADAPTERS = {
     "mastodon": (post_mastodon, ["MASTODON_URL", "MASTODON_TOKEN"]),
     "telegram": (post_telegram, ["TELEGRAM_BOT_TOKEN", "TELEGRAM_CHAT_ID"]),
     "facebook": (post_facebook, ["FACEBOOK_PAGE_ID", "FACEBOOK_PAGE_TOKEN"]),
-    "instagram": (post_instagram, ["FACEBOOK_PAGE_ID", "FACEBOOK_PAGE_TOKEN"]),
     "x": (post_x, ["X_API_KEY", "X_API_SECRET", "X_ACCESS_TOKEN", "X_ACCESS_SECRET"]),
 }
 

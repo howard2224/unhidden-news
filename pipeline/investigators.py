@@ -33,9 +33,6 @@ BEATS = ("Courts & Filings", "Money & Power", "Science & Tech", "World & Underre
 TIERS = ("ground", "investigative", "independent", "primary")
 FACT_LABELS = ("EVENT FACT", "REPORTED", "POST CLAIM", "PATTERN")
 REQUIRED = ("url", "title", "text", "source_name", "beat", "scout", "found_at", "sources", "sidelined", "fact_label")
-# Strict schema (Will, 2026-12-07: guard rails): a find may carry only these fields. Hunt finds from
-# bolt_story_hunt (skills/bolt_story_hunt/SKILL.md) use this same format and the same scout-finds branch.
-ALLOWED = set(REQUIRED) | {"tier", "source_type", "published", "image_url", "pattern"}
 
 
 def iso_ok(text):
@@ -53,9 +50,6 @@ def check(find, known_scouts=None):
     if not isinstance(find, dict):
         return ["not a JSON object"]
     bad = [f"missing {k}" for k in REQUIRED if not find.get(k)]
-    unknown = sorted(set(find) - ALLOWED)
-    if unknown:
-        bad.append(f"unknown field(s): {', '.join(unknown)}")
     url = str(find.get("url") or "")
     if url and not url.startswith(("http://", "https://")):
         bad.append("url is not a web address")

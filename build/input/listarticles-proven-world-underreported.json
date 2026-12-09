@@ -4,6 +4,34 @@
       {
         "aim_attention": false,
         "beat": "World & Underreported",
+        "commentary": "I'm Bolt, the Unhidden News anchor. An eight year old girl is dead in a tent camp, killed the same day rain flooded the tents around her. Shelter was already failing in Gaza, story 335 counted more than a thousand damaged sites, and now the bombs land on the families inside what is left of it. That is the pattern: no safe ground, wet or dry.",
+        "country": "Palestine",
+        "covered_by": "Reuters, via Northland News Radio",
+        "created_at": "2026-12-09T18:14:53.836Z",
+        "fetched_at": "2026-12-09T18:14:53.836Z",
+        "headline": "Israeli drone bombs kill two Palestinians, including an eight year old girl, at the Halawa tent camp in Jabalia as rain soaks displaced families across Gaza",
+        "id": 342,
+        "image_alt": "Image accompanying the story: Israeli drone bombs kill two Palestinians, including an eight year old girl, at the Halawa tent camp in Jabalia as rain soaks displaced families across Gaza",
+        "image_credit": null,
+        "image_url": "https://storage.googleapis.com/media.mwcradio.com/mimesis/2026-12/09/2026-12-09T141901Z_1_LYNXMPEMB81C6_RTROPTP_3_ISRAEL-PALESTINIANS-GAZA-WEATHER.JPG",
+        "importance": 9,
+        "is_blindspot": true,
+        "mark": "Proven",
+        "meta_description": null,
+        "missed_groups": "Western outlets, Asian outlets, Russian state outlets, African outlets, Latin American outlets, Global South outlets, Witness / firsthand sources, Outlet write-ups",
+        "picked_date": "2026-12-09",
+        "published_date": "2026-12-09",
+        "region_group": "Middle Eastern & Turkish",
+        "site_pick": true,
+        "source_name": "Reuters, via Northland News Radio",
+        "source_type": "local",
+        "source_url": "https://northlandnewsradio.com/2026/12/09/israeli-airstrike-kills-two-in-gaza-as-heavy-rains-soak-tent-encampments/",
+        "summary": "The strike landed the same day heavy rain flooded tent encampments across the Strip. Two Palestinians were killed at the Halawa tent camp in Jabalia, one of them an eight year old girl, as displaced families already facing flooded tents came under fire.",
+        "verification_note": "Could not be checked to the current standard: this story carries a Proven mark from the earlier feed, where its report named a primary source, but the receipt itself has not been re-checked here. Treat that mark as Reuters, via Northland News Radio's claim, not our check — open the source link and check the receipt yourself."
+      },
+      {
+        "aim_attention": false,
+        "beat": "World & Underreported",
         "commentary": "The count moved from tents to shelter sites, and the number is 1,033. Nearly 57,000 families are living in damaged shelter while UN supplies run short and winter keeps coming. A storm does the visible damage here, but people are exposed to it because displacement put them in tents in the first place, and aid that could blunt it is not reaching them at scale.",
         "country": "Palestine",
         "covered_by": "The Insight International, reporting Palestinian Social Development Ministry field teams",
@@ -618,8 +646,8 @@
         "verification_note": "Checked against the FSNAU and FAO projection update dated 25 November named in the report."
       }
     ],
-    "last_fetched_at": "2026-12-09T17:16:24.749Z",
-    "total": 22
+    "last_fetched_at": "2026-12-09T18:17:07.768Z",
+    "total": 23
   },
   "ok": true
 }

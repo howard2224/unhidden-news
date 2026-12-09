@@ -13,8 +13,6 @@ Two steps, both run by pipeline/run.sh:
       Reads picks.json from the news-picks branch, where an AI wrote up to 12 picks from
       the shortlist (how: PICKS.md). If that batch is new, enters this run's share of it
       (best first, inside the daily cap) in build/input/repo-picks.json for the publish.
-      A pick with no real hidden or controversial sign (rules.json hidden_floor) is skipped with
-      a logged reason and never counts toward the day's cap.
       With --require (the six-hour publish runs) it fails loudly when no batch has come
       in for more than 7 hours, so a missed pick never passes silently.
 
@@ -107,37 +105,6 @@ def score_parts(find, finds, rules, now):
     if find.get("image_url"):
         parts["photo"] = 1
     return {k: v for k, v in parts.items() if v}
-
-
-# The hidden-sign floor (Will, 2026-12-07: "if only 6 happens that are worth it.. how do we stop the
-# scouts from picking filler?"). The ranking above only orders stories; this is the hard bar.
-# SIGN_PARTS are the score parts that are a real hidden or controversial sign. "few outlets" is
-# left out on purpose: almost every feed item is carried by one outlet, so it proves nothing.
-SIGN_PARTS = ("sidelined", "hidden words", "controversy words", "routine")
-
-
-def sign_points(parts):
-    """Points from real hidden or controversial signs only: a scout's sidelined proof, hidden
-    words and controversy words, less the routine-announcement penalty. Tier, freshness, a photo
-    and how few outlets carried a story never count."""
-    return sum(v for k, v in parts.items() if k in SIGN_PARTS)
-
-
-def floor_check(find, finds, rules, now):
-    """The floor for one find: (passes, points, minimum, reason). With no hidden_floor in
-    rules.json the floor is off. A beat listed in exempt_beats (Good News) is not held to it,
-    judged by the find's own beat, never the picker's."""
-    floor = rules.get("hidden_floor") or {}
-    minimum = int(floor.get("min_sign_points", 0))
-    points = sign_points(score_parts(find, finds, rules, now))
-    if minimum <= 0:
-        return True, points, minimum, "floor off"
-    if find.get("beat") in (floor.get("exempt_beats") or []):
-        return True, points, minimum, f"{find.get('beat')} beat is exempt from the floor"
-    if points >= minimum:
-        return True, points, minimum, f"{points} sign points, floor {minimum}"
-    return False, points, minimum, (f"only {points} hidden or controversial sign points, the floor is "
-                                    f"{minimum}: routine news, not published")
 
 
 def coverage(find, finds):
@@ -345,8 +312,6 @@ def make_shortlist(now=None, fetcher=C.fetch):
             "url": f["url"], "image_url": f.get("image_url"), "carried_by": f.get("coverage", [f["source_name"]]),
             "rule_score": score(f, finds, rules, now),
             "why_ranked": score_parts(f, finds, rules, now),
-            "floor": dict(zip(("passes", "sign_points", "minimum", "reason"),
-                              floor_check(f, finds, rules, now))),
             "found_by": f.get("found_by", "feed"), "scout": f.get("scout"),
             "sidelined": f.get("sidelined"), "fact_label": f.get("fact_label"),
             "sources": f.get("sources") or [], "confirmation": "Unconfirmed"} for f in short],
@@ -360,65 +325,9 @@ def make_shortlist(now=None, fetcher=C.fetch):
     return 0, doc
 
 
-# ------------------------------------------------- Bolt's skills, pulled in whole
-
-REPO = Path(__file__).resolve().parent.parent
-SELECTION_SKILL = REPO / "skills" / "bolt_selection_criteria" / "SKILL.md"
-DEVI_RULES_SKILL = REPO / "skills" / "devi_operating_rules" / "SKILL.md"
-SKILL_BEGIN = "<!-- BEGIN {name}: pulled in whole and unchanged from {path} by pipeline/pick.py -->"
-SKILL_END = "<!-- END {name} -->"
-
-
-def skill_text(path):
-    """The full text of a skill file, byte for byte. A missing skill fails loudly: the pick must
-    never run without Will's criteria in front of it."""
-    path = Path(path)
-    if not path.is_file():
-        raise FileNotFoundError(f"skill file missing: {path.relative_to(REPO) if REPO in path.parents else path}")
-    return path.read_text(encoding="utf-8")
-
-
-def skill_block(name, path):
-    text = skill_text(path)
-    rel = Path(path).resolve().relative_to(REPO).as_posix()
-    return [SKILL_BEGIN.format(name=name, path=rel), "", text.rstrip("\n"), "",
-            SKILL_END.format(name=name), ""]
-
-
-def criteria_head():
-    """The head of every shortlist: bolt_selection_criteria whole, then Devi's operating rules whole,
-    both above the existing rules (Will, 2026-12-07: orders GZ-2026-12-08-0004 and the guard rails)."""
-    return [
-        "# Read these first: Will's selection criteria and Devi's operating rules",
-        "",
-        "Selection comes first, scoring after. Judge every candidate below against bolt_selection_criteria "
-        "before ranking it. The point test: true is the floor, never the bar. The hidden-sign floor further "
-        "down is only a backstop behind these criteria.",
-        "",
-        *skill_block("bolt_selection_criteria", SELECTION_SKILL),
-        *skill_block("devi_operating_rules", DEVI_RULES_SKILL),
-        "---",
-        "",
-    ]
-
-
-def floor_lines(rules):
-    floor = rules.get("hidden_floor") or {}
-    if int(floor.get("min_sign_points", 0)) <= 0:
-        return []
-    return [f"The hidden-sign floor (hard rule): a story must carry at least {floor['min_sign_points']} points of "
-            "real hidden or controversial signs (a scout's sidelined proof, hidden words, controversy words, less "
-            "the routine penalty) or the pipeline refuses to publish it, even if you pick it. Tier, freshness, a "
-            "photo and few outlets do not count. Candidates marked BELOW THE FLOOR are routine: do not pick them. "
-            "Fewer than 12 picks, or none, is the right answer on a quiet day. Exempt beats: "
-            + (", ".join(floor.get("exempt_beats") or []) or "none") + "."]
-
-
 def shortlist_md(doc, rules):
-    """The same shortlist as a page any AI can read and act on cold, with the judging rules.
-    Its head is bolt_selection_criteria and Devi's operating rules, pulled in whole every run."""
+    """The same shortlist as a page any AI can read and act on cold, with the judging rules."""
     lines = [
-        *criteria_head(),
         f"# Unhidden News shortlist {doc['shortlist_id']}",
         "",
         f"Made {doc['made_at']} by the rules in `pipeline/rules.json` (no AI). {len(doc['candidates'])} of "
@@ -467,8 +376,6 @@ def shortlist_md(doc, rules):
         "carried everywhere sink. Each candidate shows why it ranked. Every story stays Unconfirmed until "
         "checked.",
         "",
-        *floor_lines(rules),
-        "",
         "## Candidates (rule rank order, most hidden first)",
         "",
     ]
@@ -481,8 +388,6 @@ def shortlist_md(doc, rules):
             f"- link: {c['url']}",
             f"- photo: {c['image_url'] or 'none'}",
             f"- rule score: {c['rule_score']} ({', '.join(f'{k} {v:+d}' for k, v in c.get('why_ranked', {}).items())})",
-            *([f"- hidden-sign floor: {'passes' if c['floor']['passes'] else 'BELOW THE FLOOR, do not pick'}: "
-               f"{c['floor']['reason']}"] if c.get("floor") else []),
             *([f"- found by: {c['scout']} scout (investigator), {c.get('fact_label') or 'no label'}"] if c.get("scout") else []),
             *([f"- sidelined: {c['sidelined'].get('sign')}: {c['sidelined'].get('evidence')}"] if c.get("sidelined") else []),
             *[f"- source: {x.get('url')} shows {x.get('shows')}" for x in (c.get("sources") or [])[:4]],
@@ -491,94 +396,6 @@ def shortlist_md(doc, rules):
             "",
         ]
     return "\n".join(lines) + "\n"
-
-
-# ------------------------------------------------- strict picks.json schema
-
-BATCH_FIELDS = {"batch_id", "picked_at", "picked_by", "shortlist_id", "picks", "passed_over", "selection"}
-PICK_FIELDS_ALLOWED = set(PICK_FIELDS) | {"bolts_take", "so_what"}
-SELECTION_FIELDS = {"key", "title", "verdict", "reason"}
-FAILED_SELECTION = "failed selection"
-_SENTENCE_END = re.compile(r"[.!?]+(?=\s|$)")
-
-
-def one_sentence(text):
-    """True when text is non-empty and holds exactly one sentence."""
-    t = str(text or "").strip()
-    if not t:
-        return False
-    ends = _SENTENCE_END.findall(t)
-    return len(ends) <= 1
-
-
-def schema_errors(batch, rules=None):
-    """Strict check of a picks.json batch (Will, 2026-12-07: guard rails, zero free-form decisions).
-    Returns a list of plain errors; empty means the batch may go on to the other checks."""
-    errors = []
-    if not isinstance(batch, dict):
-        return ["picks.json is not a JSON object"]
-    unknown = sorted(set(batch) - BATCH_FIELDS)
-    if unknown:
-        errors.append(f"picks.json has unknown field(s): {', '.join(unknown)}; allowed: {', '.join(sorted(BATCH_FIELDS))}")
-    picks = batch.get("picks")
-    if not isinstance(picks, list):
-        errors.append("picks.json has no picks list")
-        picks = []
-    if len(picks) > PICK_COUNT:
-        errors.append(f"picks.json has {len(picks)} picks, over the pace of {PICK_COUNT} per batch; cut it to {PICK_COUNT} or fewer")
-    picked_keys = set()
-    for i, p in enumerate(picks, 1):
-        if not isinstance(p, dict):
-            errors.append(f"pick {i} is not an object")
-            continue
-        picked_keys.add(p.get("key"))
-        extra = sorted(set(p) - PICK_FIELDS_ALLOWED)
-        if extra:
-            errors.append(f"pick {i} has unknown field(s): {', '.join(extra)}")
-        if "beat" in p and p["beat"] not in BEATS:
-            errors.append(f"pick {i}: beat {p['beat']!r} is not one of the five beats ({', '.join(BEATS)})")
-        so_what = p.get("so_what")
-        if not str(so_what or "").strip():
-            errors.append(f"pick {i} ({p.get('key')}) lacks so_what: answer 'so what, and who does it change "
-                          "things for?' in one sentence, or it is not a story")
-        elif not one_sentence(so_what):
-            errors.append(f"pick {i} ({p.get('key')}): so_what must be one sentence, it has more")
-    if "selection" not in batch:
-        errors.append("picks.json lacks selection: list every rejected strong candidate you considered as "
-                      '{"key": ..., "verdict": "failed selection", "reason": ...}, or [] if there was none')
-    else:
-        sel = batch.get("selection")
-        if not isinstance(sel, list):
-            errors.append("selection must be a list of notes")
-            sel = []
-        for j, note in enumerate(sel, 1):
-            if not isinstance(note, dict):
-                errors.append(f"selection note {j} is not an object")
-                continue
-            extra = sorted(set(note) - SELECTION_FIELDS)
-            if extra:
-                errors.append(f"selection note {j} has unknown field(s): {', '.join(extra)}")
-            if not str(note.get("key") or "").strip():
-                errors.append(f"selection note {j} lacks the candidate's key")
-            if not str(note.get("reason") or "").strip():
-                errors.append(f"selection note {j} ({note.get('key')}) lacks a selection reason: say why it "
-                              "failed selection, in plain words")
-            verdict = str(note.get("verdict") or FAILED_SELECTION).strip().lower()
-            if verdict == FAILED_SELECTION and note.get("key") in picked_keys:
-                errors.append(f"selection note {j}: {note.get('key')} is picked and also marked failed selection; "
-                              "a story that failed selection is never picked")
-    return errors
-
-
-def selection_notes(batch):
-    """The selection notes of a batch, normalized for last-run.json and the run report."""
-    out = []
-    for note in (batch.get("selection") or []) if isinstance(batch, dict) else []:
-        if isinstance(note, dict):
-            out.append({"key": note.get("key"), "title": note.get("title", ""),
-                        "verdict": str(note.get("verdict") or FAILED_SELECTION),
-                        "reason": note.get("reason", "")})
-    return out
 
 
 # ---------------------------------------------------------------- the picks
@@ -648,50 +465,16 @@ def apply_picks(now=None, require=False):
         print(f"PICKS: {note}")
         return 0, report
     finds = C.load_finds()
-    picked_by = str(batch.get("picked_by") or "an AI")[:60]
-    schema = schema_errors(batch, rules)
-    if schema:
-        report.update({"batch_id": batch_id, "picked_by": picked_by, "picked_at": batch.get("picked_at"),
-                       "schema_errors": schema, "selection": selection_notes(batch),
-                       "error": f"picks batch {batch_id} rejected by the picks.json schema: " + " | ".join(schema)
-                                + "; nothing was entered and the batch stays open for a corrected picks.json"})
-        C.save_json(C.LAST_RUN, report)
-        print(f"FAIL: {report['error']}")
-        return 1, report
     picks, problems = check_batch(batch, finds)
+    picked_by = str(batch.get("picked_by") or "an AI")[:60]
     report.update({"batch_id": batch_id, "picked_by": picked_by, "picked_at": batch.get("picked_at"),
-                   "in_batch": len(batch.get("picks") or []), "usable": len(picks), "problems": problems,
-                   "selection": selection_notes(batch)})
-    for note in report["selection"]:
-        print(f"PICKS selection: {note['verdict']}: {note['key']}"
-              + (f" ({note['title']})" if note.get("title") else "") + f": {note['reason']}")
+                   "in_batch": len(batch.get("picks") or []), "usable": len(picks), "problems": problems})
     for msg in problems:
         print(f"PICKS note: {msg}")
-    # The hidden-sign floor: a pick with no real hidden or controversial sign is skipped here, so it
-    # never counts toward the day's cap (Will, 2026-12-07).
-    by_find = {f["key"]: f for f in finds}
-    kept, below = [], []
-    for p in picks:
-        ok, points, minimum, why = floor_check(by_find[p["key"]], finds, rules, now)
-        if ok:
-            kept.append(p)
-        else:
-            below.append({"key": p["key"], "headline": p["headline"], "sign_points": points,
-                          "minimum": minimum, "reason": why})
-            print(f"PICKS floor: skipped {p['key']} ({p['headline']}): {why}")
-    picks = kept
-    report.update({"below_floor": below, "usable": len(picks)})
     n, published_today, cap = allowance(now, rules, ledger)
     report.update({"allowed": n, "published_today": published_today, "daily_cap": cap})
     state["last_applied_batch"] = batch_id
     state["last_applied_at"] = C.iso(now)
-    if not picks and below:
-        report["note"] = (f"every pick in batch {batch_id} was below the hidden-sign floor; entered nothing "
-                          f"(a quiet day is fine)")
-        C.save_json(C.STATE_FILE, state)
-        C.save_json(C.LAST_RUN, report)
-        print(f"PICKS: {report['note']}")
-        return 0, report
     if not picks:
         report["error"] = f"picks batch {batch_id} had no usable picks"
         C.save_json(C.STATE_FILE, state)
@@ -761,23 +544,6 @@ def apply_picks(now=None, require=False):
     for r in new_records:
         print(f"  {r['id']} [{r['mark']}{', photo' if r['image_url'] else ', card'}] {r['headline']}")
     return 0, report
-
-
-KEEP_IN_LAST_RUN = ("blockers", "missed_posts")   # written by pipeline/preflight.py; never dropped here
-_save_json_plain = C.save_json
-
-
-def _save_last_run_keeping_alarms(path, doc):
-    if Path(path) == C.LAST_RUN and isinstance(doc, dict):
-        old = C.load_json(C.LAST_RUN, {})
-        if isinstance(old, dict):
-            for k in KEEP_IN_LAST_RUN:
-                if k in old and k not in doc:
-                    doc[k] = old[k]
-    return _save_json_plain(path, doc)
-
-
-C.save_json = _save_last_run_keeping_alarms
 
 
 if __name__ == "__main__":

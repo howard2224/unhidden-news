@@ -4,6 +4,34 @@
       {
         "aim_attention": false,
         "beat": "Science & Tech",
+        "commentary": "I'm Bolt, the Unhidden News anchor. Thirty thousand wells that could spew toxic water, and six of them sit under a high school. This risk was underground and unmapped for the people living on top of it. Now the map is public, and every regulator who let those wells age in place has a question to answer in daylight.",
+        "country": "United States",
+        "covered_by": "ProPublica and The Frontier",
+        "created_at": "2026-12-09T18:15:03.203Z",
+        "fetched_at": "2026-12-09T18:15:03.203Z",
+        "headline": "ProPublica and The Frontier map more than 30,000 Oklahoma oil wells at high risk of spewing toxic wastewater, including six under Kiefer High School",
+        "id": 343,
+        "image_alt": "Image accompanying the story: ProPublica and The Frontier map more than 30,000 Oklahoma oil wells at high risk of spewing toxic wastewater, including six under Kiefer High School",
+        "image_credit": null,
+        "image_url": "https://jedi-sec.com/wp-content/uploads/2026/11/f1c2d5c6533faa4ebf66ef5227a8b49ea11e392c0e00330ea7303d3ccf9a0a47.png",
+        "importance": 9,
+        "is_blindspot": true,
+        "mark": "Proven",
+        "meta_description": null,
+        "missed_groups": "Asian outlets, Russian state outlets, Middle Eastern & Turkish outlets, African outlets, Latin American outlets, Global South outlets, Witness / firsthand sources, Local newsrooms",
+        "picked_date": "2026-12-09",
+        "published_date": "2026-12-09",
+        "region_group": "Western",
+        "site_pick": true,
+        "source_name": "ProPublica and The Frontier",
+        "source_type": "outlet",
+        "source_url": "https://jedi-sec.com/2026/12/09/we-mapped-where-toxic-waste-threatens-to-spew-from-oklahoma-oil-wells/",
+        "summary": "The wells sit over land where families live, work, and send their kids to school. ProPublica and The Frontier mapped more than 30,000 Oklahoma oil wells at high risk of spewing toxic wastewater, including six under Kiefer High School.",
+        "verification_note": "Could not be checked to the current standard: this story carries a Proven mark from the earlier feed, where its report named a primary source, but the receipt itself has not been re-checked here. Treat that mark as ProPublica and The Frontier's claim, not our check — open the source link and check the receipt yourself."
+      },
+      {
+        "aim_attention": false,
+        "beat": "Science & Tech",
         "commentary": "A government that builds a system to fight false health claims, then disbands the teams, cancels the grants, scrubs the reports and freezes a ready raw milk warning, is not fighting misinformation. It is making room for it. The people who pay for that room are the ones who believe the next false claim about their own health.",
         "country": "United States",
         "covered_by": "ProPublica",
@@ -954,8 +982,8 @@
         "verification_note": "Checked against the authors' withdrawal note on the paper's own page, which the report cites as blaming script bugs for misleading figures."
       }
     ],
-    "last_fetched_at": "2026-12-09T17:16:24.749Z",
-    "total": 34
+    "last_fetched_at": "2026-12-09T18:17:07.768Z",
+    "total": 35
   },
   "ok": true
 }

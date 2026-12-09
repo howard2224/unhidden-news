@@ -3377,13 +3377,28 @@ def coverage_html(art, measure=False):
     )
 
 
-def take_html(art, variant="feed"):
+TAKE_STANDING_LINE = "I'm Bolt, the Unhidden News anchor."
+
+
+def take_html(art, variant="feed", article=False):
     if not art.get("commentary"):
         return ""
+    # The standing line (Will's order through the Writing desk,
+    # 2026-12-09): on article pages only, the Take opens with the
+    # anchor's standing line as its own line, ahead of the Take's
+    # own text. The line is the builder's standing frame, rendered
+    # the same on every article page; the record's commentary text
+    # is never edited. Every other surface that renders a Take
+    # (story pages, cards, the Good News lead) keeps its form.
+    intro = (
+        f'<p class="tk-intro">{TAKE_STANDING_LINE}</p>'
+        if article else ""
+    )
     if variant == "lead":
         return (
             '<div class="take-lead">'
             f'<p class="tk-kicker">{BOLT_SVG_SMALL} Bolt\u2019s Take</p>'
+            f'{intro}'
             f'<p class="tk-body">{esc(art.get("commentary"))}</p>'
             '<p class="tk-sig">Bolt \u00b7 Gate Zero Agent</p></div>'
         )
@@ -4066,7 +4081,7 @@ def render_article(art, articles, article_ids, settings, build_now):
 <div class="stack" style="max-width:576px">{coverage_html(art, True)}</div>
 <h2 class="sub">How this was checked</h2>
 <div class="stack" style="max-width:768px">{receipt_html(art, True)}</div>
-<div class="stack" style="max-width:672px">{take_html(art, "lead")}</div>
+<div class="stack" style="max-width:672px">{take_html(art, "lead", article=True)}</div>
 <p class="addr">This article\u2019s address: <a href="{article_href(art)}">{esc(article_url(art))}</a></p>
 {sources_list_html(art)}
 {share_html(art)}

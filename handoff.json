@@ -1,12 +1,12 @@
 {
   "schema": "unhidden-news-handoff/1",
   "read_first": "AGENTS.md",
-  "updated_at": "2026-12-09T12:50:07Z",
-  "updated_at_central": "2026-12-09 6:50 AM CT",
+  "updated_at": "2026-12-09T14:43:22Z",
+  "updated_at_central": "2026-12-09 8:43 AM CT",
   "last_run": {
-    "mode": "publish",
-    "at": "2026-12-09T12:49:47Z",
-    "at_central": "2026-12-09 6:49 AM CT",
+    "mode": "scout",
+    "at": "2026-12-09T14:42:56Z",
+    "at_central": "2026-12-09 8:42 AM CT",
     "result": "FAIL",
     "failures": [
       "gate: primer (roster and house rules) exited 1",
@@ -23,23 +23,23 @@
     "batch_waiting_to_be_entered": false,
     "overdue": true,
     "next_pick_slot": "2026-12-09T18:50:00Z",
-    "next_publish_slot": "2026-12-09T13:20:00Z"
+    "next_publish_slot": "2026-12-09T19:20:00Z"
   },
   "site": {
-    "published_today": 0,
+    "published_today": 4,
     "daily_cap": 12
   },
   "investigator_runs_logged": 0,
   "engagement_watch_today": "NOT RUN",
   "next": [
     {
-      "what": "The pick is overdue: no new picks batch since the last one was entered 68.9 hours ago. Do the pick now, as PICKS.md says: read the shortlist, choose up to 12, write each headline, summary and Take, push picks.json to news-picks.",
+      "what": "The pick is overdue: no new picks batch since the last one was entered 70.8 hours ago. Do the pick now, as PICKS.md says: read the shortlist, choose up to 12, write each headline, summary and Take, push picks.json to news-picks.",
       "command": "git fetch origin news-picks pipeline-state && git show origin/pipeline-state:shortlist.md"
     }
   ],
   "blocked": [
     {
-      "what": "The last publish run ended RESULT: FAIL: gate: primer (roster and house rules) exited 1; gate: file this run as an order exited 1; gate: allow publish exited 1",
+      "what": "The last scout run ended RESULT: FAIL: gate: primer (roster and house rules) exited 1; gate: file this run as an order exited 1; gate: allow publish exited 1",
       "owner": "any AI: follow RUNBOOK.md, 'When a step fails'",
       "kind": "operational"
     },
@@ -215,12 +215,12 @@
     "last_order_status": "UNREACHABLE",
     "last_order_client": null,
     "last_order_route_line": null,
-    "last_order_opened_at": "2026-12-09T12:49:47Z",
+    "last_order_opened_at": "2026-12-09T14:42:57Z",
     "gated_steps": {
       "publish": {
         "allowed": false,
         "reason": "the gate order stands UNREACHABLE: no gate credential (GZ_GATE_CREDENTIAL or GZ_GATE_CREDENTIAL_FILE)",
-        "at": "2026-12-09T12:50:06Z"
+        "at": "2026-12-09T14:43:20Z"
       }
     },
     "primer": "gate/primer.md on pipeline-state",

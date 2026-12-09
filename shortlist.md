@@ -126,9 +126,9 @@ Each command prints exactly what to do next. A command run out of order refuses.
 
 ---
 
-# Unhidden News shortlist 2026-12-09T01:49Z
+# Unhidden News shortlist 2026-12-09T12:49Z
 
-Made 2026-12-09T01:49:06Z by the rules in `pipeline/rules.json` (no AI). 30 of 313 new finds. Full instructions: `PICKS.md` on the `main` branch.
+Made 2026-12-09T12:49:56Z by the rules in `pipeline/rules.json` (no AI). 30 of 290 new finds. Full instructions: `PICKS.md` on the `main` branch.
 
 ## Your job: pick up to 12 stories, best first
 
@@ -186,51 +186,40 @@ The hidden-sign floor (hard rule): a story must carry at least 2 points of real 
 
 ## Candidates (rule rank order, most hidden first)
 
-### 1. Court grants FIJ journalists Soyombo, Ojukwu bail as police withdraw objection following AGF’s intervention
-- key: `155d81bb9467624c`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-08T14:19:26Z
-- carried by: Premium Times
-- link: https://www.premiumtimesng.com/news/headlines/930988-court-grants-fij-journalists-soyombo-ojukwu-bail-as-police-withdraw-objection-following-agfs-intervention.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2026/12/1002769259.jpg
+### 1. AI agents could become new entry points for cyberattacks – report
+- key: `d8196435c9081ad8`
+- source: Rappler (ground), beat World & Underreported, published 2026-12-09T11:43:26Z
+- carried by: Rappler
+- link: https://www.rappler.com/technology/ai-agents-new-entry-points-cyberattacks/
+- photo: https://www.rappler.com/tachyon/2026/12/google-encryption-reuters-dec-8-scaled.jpg
+- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
+- hidden-sign floor: BELOW THE FLOOR, do not pick: only 1 hidden or controversial sign points, the floor is 2: routine news, not published
+- status: Unconfirmed until checked
+- text: AI agents are set to shake up business operations by 2027, but cybersecurity firm Fortinet warns of emerging threats as attackers target these systems, exploiting their access to sensitive information and expanding the insider threat landscape
+
+### 2. SC rejects Sara Duterte petition on impeachment voting threshold
+- key: `7eba362635052c32`
+- source: Rappler (ground), beat World & Underreported, published 2026-12-09T10:44:46Z
+- carried by: Rappler
+- link: https://www.rappler.com/philippines/supreme-court-rejects-sara-duterte-petition-impeachment-voting-threshold/
+- photo: https://www.rappler.com/tachyon/2026/10/sara-duterte-arraignment-qc-rtc-october-9-2026-002-scaled.jpg
 - rule score: 11 (tier +4, controversy words +2, few outlets +2, fresh +2, photo +1)
 - hidden-sign floor: passes: 2 sign points, floor 2
 - status: Unconfirmed until checked
-- text: The judge gave the two men 48 hours to meet the bail conditions or be sent back to Kuje correctional centre in Abuja. The post Court grants FIJ journalists Soyombo, Ojukwu bail as police withdraw objection following AGF’s intervention appeared first on Premium Times Nigeria .
+- text: The Supreme Court junks the consolidated petitions of the Vice President and senator judges Robin Padilla and Bong Go by a majority vote
 
-### 2. Pour one out for the jobless AI agents
-- key: `f2d3fedc851a13c9`
-- source: 404 Media (investigative), beat Science & Tech, published 2026-12-08T15:08:50Z
-- carried by: 404 Media
-- link: https://www.404media.co/pour-one-out-for-the-jobless-ai-agents/
-- photo: https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/jesse-chan-wrk89j0Cm1E-unsplash.jpg
-- rule score: 10 (tier +3, hidden words +2, few outlets +2, fresh +2, photo +1)
-- hidden-sign floor: passes: 2 sign points, floor 2
+### 3. Court grants Mukhriz interim stay on RM5m tax notice
+- key: `fd5309a935bd0b6f`
+- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-09T07:10:00Z
+- carried by: Malaysiakini
+- link: https://www.malaysiakini.com/news/916139-court-grants-mukhriz-interim-stay-on-rm5m-tax-notice
+- photo: https://s.malaysiakini.com/i/yYDrBMA7X4VRNdfLowzU6qDaOZs=/900x0/filters:strip_exif()/file/attachments/orphans/image10_598107.jpeg
+- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
+- hidden-sign floor: BELOW THE FLOOR, do not pick: only 1 hidden or controversial sign points, the floor is 2: routine news, not published
 - status: Unconfirmed until checked
-- text: The AI agents who can't get paid; an infamous forum for classified secrets shuts down; and RIP to a legend.
+- text: Application allowed conditionally, no order on costs.
 
-### 3. SEC Charges 26 Individuals and 8 Foreign and U.S.-based Entities in Ongoing Cross-Border Effort to Protect American Investors and Markets
-- key: `b75bee7d6af1ec1f`
-- source: SEC (primary), beat Money & Power, published 2026-12-08T12:10:05Z
-- carried by: SEC
-- link: https://www.sec.gov/newsroom/press-releases/2026-125-sec-charges-26-individuals-8-foreign-us-based-entities-ongoing-cross-border-effort-protect-american
-- photo: https://www.sec.gov/files/styles/open_graph/public/images/social-media-card-press-release.png?itok=1Ho6-daG
-- rule score: 10 (tier +3, controversy words +3, few outlets +2, fresh +1, photo +1)
-- hidden-sign floor: passes: 3 sign points, floor 2
-- status: Unconfirmed until checked
-- text: The Securities and Exchange Commission today announced charges against 26 individuals and 8 entities as part of a series of enforcement actions combatting cross-border fraud and other misconduct affecting U.S. investors and markets and leading to…
-
-### 4. Three Defendants Charged in Superseding Indictment with Conspiring to Divert U.S. Technology to China
-- key: `f112c15d7811ab23`
-- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-08T12:00:00Z
-- carried by: U.S. Department of Justice
-- link: https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china
-- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
-- rule score: 10 (tier +3, controversy words +3, few outlets +2, fresh +1, photo +1)
-- hidden-sign floor: passes: 3 sign points, floor 2
-- status: Unconfirmed until checked
-- text: A superseding indictment was unsealed today charging Shuwei “Sam” Shao for conspiring with Yih-Shyan “Wally” Liaw, Ruei-Tsang “Steven” Chang, and others to divert high-performance computer servers integrating sophisticated Nvidia technology to China, in violation of U.S. export controls laws. Liaw and Chang were previously charged in the Southern District of New York in March 2026 in United States v. Liaw, et al . , for their alleged participation in this scheme.
-
-### 5. Maria Ressa rings Nasdaq bell, puts spotlight on online violence vs women
+### 4. Maria Ressa rings Nasdaq bell, puts spotlight on online violence vs women
 - key: `1409f9e4291ae3bc`
 - source: Rappler (ground), beat World & Underreported, published 2026-12-09T01:36:56Z
 - carried by: Rappler
@@ -241,18 +230,7 @@ The hidden-sign floor (hard rule): a story must carry at least 2 points of real 
 - status: Unconfirmed until checked
 - text: Ressa calls on tech firms and investors to be held accountable for online abuse as she highlights the disproportionate violence faced by women
 
-### 6. Pornhub Fought to Keep Its Records Secret. What Else Are Courts Hiding Under Seal?
-- key: `890c8924e8e1edb0`
-- source: The Intercept (investigative), beat Money & Power, published 2026-12-08T11:10:00Z
-- carried by: The Intercept
-- link: https://theintercept.com/2026/12/08/pornhub-sealed-court-records-lawsuit/
-- photo: https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2258284364-e1796680440569.jpg?fit=5257%2C2628
-- rule score: 10 (tier +3, hidden words +1, controversy words +2, few outlets +2, fresh +1, photo +1)
-- hidden-sign floor: passes: 3 sign points, floor 2
-- status: Unconfirmed until checked
-- text: A judge ruled journalists could report on sealed court records. But the documents should never have been sealed in the first place. The post Pornhub Fought to Keep Its Records Secret. What Else Are Courts Hiding Under Seal? appeared first on The Intercept .
-
-### 7. Army arrests 7 Filipinos, seizes firearms off Lahad Datu
+### 5. Army arrests 7 Filipinos, seizes firearms off Lahad Datu
 - key: `118b4b9ee76aa01e`
 - source: Malaysiakini (ground), beat World & Underreported, published 2026-12-09T00:52:52Z
 - carried by: Malaysiakini
@@ -263,73 +241,106 @@ The hidden-sign floor (hard rule): a story must carry at least 2 points of real 
 - status: Unconfirmed until checked
 - text: Detained group handed over to police for further investigation.
 
-### 8. Appeal court upholds SSS officials’ N100m defamation award against SERAP, group heads to Supreme Court
+### 6. Appeal court upholds SSS officials’ N100m defamation award against SERAP, group heads to Supreme Court
 - key: `a71c033461dc839a`
 - source: Premium Times (ground), beat World & Underreported, published 2026-12-08T22:34:07Z
 - carried by: Premium Times
 - link: https://www.premiumtimesng.com/news/top-news/931162-appeal-court-upholds-sss-officials-n100m-defamation-award-against-serap-group-heads-to-supreme-court.html
 - photo: https://media.premiumtimesng.com/wp-content/files/2026/02/Untitled-design-69.jpg
-- rule score: 11 (tier +4, controversy words +2, few outlets +2, fresh +2, photo +1)
+- rule score: 10 (tier +4, controversy words +2, few outlets +2, fresh +1, photo +1)
 - hidden-sign floor: passes: 2 sign points, floor 2
 - status: Unconfirmed until checked
 - text: The appeal court held that the appellants failed to show that the trial judge acted on a wrong principle of law or wrongly exercised his discretion. The post Appeal court upholds SSS officials’ N100m defamation award against SERAP, group heads to Supreme Court appeared first on Premium Times Nigeria .
 
-### 9. DR Congo: UNICEF issues emergency tender to secure Bundibugyo virus vaccines amid deadly Ebola outbreak
+### 7. DR Congo: UNICEF issues emergency tender to secure Bundibugyo virus vaccines amid deadly Ebola outbreak
 - key: `f56044220b926f39`
 - source: ReliefWeb (primary), beat World & Underreported, published 2026-12-08T15:33:20Z
 - carried by: ReliefWeb
 - link: https://reliefweb.int/report/democratic-republic-congo/unicef-issues-emergency-tender-secure-bundibugyo-virus-vaccines-amid-deadly-ebola-outbreak
 - photo: https://reliefweb.int/modules/custom/reliefweb_meta/images/disaster-type/EP.png
-- rule score: 11 (tier +3, controversy words +3, few outlets +2, fresh +2, photo +1)
+- rule score: 10 (tier +3, controversy words +3, few outlets +2, fresh +1, photo +1)
 - hidden-sign floor: passes: 3 sign points, floor 2
 - status: Unconfirmed until checked
 - text: Country: Democratic Republic of the Congo Source: UN Children's Fund NEW YORK/COPENHAGEN, 8 December 2026 – UNICEF today announced that it has issued an emergency tender for the procurement of Bundibugyo virus vaccines. The tender is issued amid the largest and deadliest Ebola disease epidemic ever recorded in the Democratic Republic of the Congo (DRC). To date, more than 12,750 cases and over 6,300 deaths have been confirmed in the DRC. Children under 18 make up nearly 3,800 of confirmed cases and nearly 2,300 of deaths. Among those infected with the virus, children under five face a significantly higher risk of death, with a case fatality rate of 71 per cent, compared with 45 per cent among adults. Vaccines could play a critical role in containing the outbreak. While no licensed vaccine is currently available against Bundibugyo virus, several investigational vaccine candidates are at...
 
-### 10. 2027 Politics Watch: Look-alike result sheets, a bus for zero opposition votes, a ticket reversed
-- key: `b19455b6aa79a02f`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-08T09:44:58Z
+### 8. Court grants FIJ journalists Soyombo, Ojukwu bail as police withdraw objection following AGF’s intervention
+- key: `155d81bb9467624c`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-08T14:19:26Z
 - carried by: Premium Times
-- link: https://www.premiumtimesng.com/news/top-news/930923-2027-politics-watch-look-alike-result-sheets-a-bus-for-zero-opposition-votes-a-ticket-reversed.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2026/10/HFkioHkXIAAYLhT.jpg
+- link: https://www.premiumtimesng.com/news/headlines/930988-court-grants-fij-journalists-soyombo-ojukwu-bail-as-police-withdraw-objection-following-agfs-intervention.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2026/12/1002769259.jpg
 - rule score: 10 (tier +4, controversy words +2, few outlets +2, fresh +1, photo +1)
 - hidden-sign floor: passes: 2 sign points, floor 2
 - status: Unconfirmed until checked
-- text: INEC has requested documents over suspicious similarities between two mock election result sheets in Imo. In Edo, Governor Monday Okpebholo has offered a community a bus conditional on election results, while separate court judgements affect NDC nominations in Abia and Anambra. The post 2027 Politics Watch: Look-alike result sheets, a bus for zero opposition votes, a ticket reversed appeared first on Premium Times Nigeria .
+- text: The judge gave the two men 48 hours to meet the bail conditions or be sent back to Kuje correctional centre in Abuja. The post Court grants FIJ journalists Soyombo, Ojukwu bail as police withdraw objection following AGF’s intervention appeared first on Premium Times Nigeria .
 
-### 11. PAL faces P2-M fine over 6-hour delay in deplaning
-- key: `b0756f47cd3b7c6e`
-- source: Rappler (ground), beat World & Underreported, published 2026-12-08T09:29:26Z
-- carried by: Rappler
-- link: https://www.rappler.com/business/philippine-airlines-fine-deplane-delay/
-- photo: https://www.rappler.com/tachyon/2026/12/naia-philippine-airlines-plane-runway-closed-1.jpg
-- rule score: 10 (tier +4, controversy words +2, few outlets +2, fresh +1, photo +1)
+### 9. How Elon Musk and Starlink Hired Lobbyists to Pressure South Africa to Change Its Black Economic Empowerment Laws
+- key: `9bd4b0fe98def0ba`
+- source: 404 Media (investigative), beat Science & Tech, published 2026-12-09T12:00:00Z
+- carried by: 404 Media
+- link: https://www.404media.co/how-elon-musk-and-starlink-hired-lobbyists-to-pressure-south-africa-to-change-its-black-economic-empowerment-laws/
+- photo: https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/CleanShot-2026-12-08-at-3.01.36-PM@2x.png
+- rule score: 9 (tier +3, controversy words +1, few outlets +2, fresh +2, photo +1)
+- hidden-sign floor: BELOW THE FLOOR, do not pick: only 1 hidden or controversial sign points, the floor is 2: routine news, not published
+- status: Unconfirmed until checked
+- text: As Elon Musk attacked South Africa's laws, a politically connected lobbying firm was pushing to change the country's Black economic empowerment laws for Starlink.
+
+### 10. SEC Charges 26 Individuals and 8 Foreign and U.S.-based Entities in Ongoing Cross-Border Effort to Protect American Investors and Markets
+- key: `b75bee7d6af1ec1f`
+- source: SEC (primary), beat Money & Power, published 2026-12-08T12:10:05Z
+- carried by: SEC
+- link: https://www.sec.gov/newsroom/press-releases/2026-125-sec-charges-26-individuals-8-foreign-us-based-entities-ongoing-cross-border-effort-protect-american
+- photo: https://www.sec.gov/files/styles/open_graph/public/images/social-media-card-press-release.png?itok=1Ho6-daG
+- rule score: 9 (tier +3, controversy words +3, few outlets +2, photo +1)
+- hidden-sign floor: passes: 3 sign points, floor 2
+- status: Unconfirmed until checked
+- text: The Securities and Exchange Commission today announced charges against 26 individuals and 8 entities as part of a series of enforcement actions combatting cross-border fraud and other misconduct affecting U.S. investors and markets and leading to…
+
+### 11. Three Defendants Charged in Superseding Indictment with Conspiring to Divert U.S. Technology to China
+- key: `f112c15d7811ab23`
+- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-08T12:00:00Z
+- carried by: U.S. Department of Justice
+- link: https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china
+- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
+- rule score: 9 (tier +3, controversy words +3, few outlets +2, photo +1)
+- hidden-sign floor: passes: 3 sign points, floor 2
+- status: Unconfirmed until checked
+- text: A superseding indictment was unsealed today charging Shuwei “Sam” Shao for conspiring with Yih-Shyan “Wally” Liaw, Ruei-Tsang “Steven” Chang, and others to divert high-performance computer servers integrating sophisticated Nvidia technology to China, in violation of U.S. export controls laws. Liaw and Chang were previously charged in the Southern District of New York in March 2026 in United States v. Liaw, et al . , for their alleged participation in this scheme.
+
+### 12. Pour one out for the jobless AI agents
+- key: `f2d3fedc851a13c9`
+- source: 404 Media (investigative), beat Science & Tech, published 2026-12-08T15:08:50Z
+- carried by: 404 Media
+- link: https://www.404media.co/pour-one-out-for-the-jobless-ai-agents/
+- photo: https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/jesse-chan-wrk89j0Cm1E-unsplash.jpg
+- rule score: 9 (tier +3, hidden words +2, few outlets +2, fresh +1, photo +1)
 - hidden-sign floor: passes: 2 sign points, floor 2
 - status: Unconfirmed until checked
-- text: (1st UPDATE) Based on CAB's findings, plane passengers were confined for six hours and two minutes, more than the three-hour limit
+- text: The AI agents who can't get paid; an infamous forum for classified secrets shuts down; and RIP to a legend.
 
-### 12. Malacca’s appointed assemblyperson law on hold pending lawsuit
-- key: `5b6235de81695868`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-08T07:33:21Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/890755-malaccas-appointed-assemblyperson-law-on-hold-pending-lawsuit
-- photo: https://i.malaysiakini.com/1334/1e3dec5f356d77c04ae97a59597ea2d1.jpeg
-- rule score: 10 (tier +4, controversy words +2, few outlets +2, fresh +1, photo +1)
-- hidden-sign floor: passes: 2 sign points, floor 2
+### 13. Pornhub Fought to Keep Its Records Secret. What Else Are Courts Hiding Under Seal?
+- key: `890c8924e8e1edb0`
+- source: The Intercept (investigative), beat Money & Power, published 2026-12-08T11:10:00Z
+- carried by: The Intercept
+- link: https://theintercept.com/2026/12/08/pornhub-sealed-court-records-lawsuit/
+- photo: https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2258284364-e1796680440569.jpg?fit=5257%2C2628
+- rule score: 9 (tier +3, hidden words +1, controversy words +2, few outlets +2, photo +1)
+- hidden-sign floor: passes: 3 sign points, floor 2
 - status: Unconfirmed until checked
-- text: No assemblyperson shall be appointed until the court case is resolved.
+- text: A judge ruled journalists could report on sealed court records. But the documents should never have been sealed in the first place. The post Pornhub Fought to Keep Its Records Secret. What Else Are Courts Hiding Under Seal? appeared first on The Intercept .
 
-### 13. Justice Department Sues the State of Washington Over Federal Law Enforcement Mask Ban and Sanctuary-Style Laws
+### 14. Justice Department Sues the State of Washington Over Federal Law Enforcement Mask Ban and Sanctuary-Style Laws
 - key: `58ea1c1cf77d00ee`
 - source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-08T12:00:00Z
 - carried by: U.S. Department of Justice
 - link: https://www.justice.gov/opa/pr/justice-department-sues-state-washington-over-federal-law-enforcement-mask-ban-and-sanctuary
 - photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
-- rule score: 10 (tier +3, controversy words +3, few outlets +2, fresh +1, photo +1)
+- rule score: 9 (tier +3, controversy words +3, few outlets +2, photo +1)
 - hidden-sign floor: passes: 3 sign points, floor 2
 - status: Unconfirmed until checked
 - text: Today, the Department of Justice filed a lawsuit against the State of Washington, Governor Bob Ferguson, Attorney General Nick Brown, and other state officials, alleging unconstitutional efforts to regulate federal law enforcement officers. The lawsuit challenges measures that prohibit federal officers from wearing masks and subject alleged violators to burdensome lawsuits that require them to pay punitive damages. Other state measures impose a range of sanctuary-style restrictions, including requiring written consent before federal officials may interview incarcerated noncitizens, prohibiting civil immigration detentions, restricting compliance with immigration detainers, and blocking information sharing between state and federal law enforcement officials.
 
-### 14. SEC Charges Recently Extradited Russian National in $40 Million Fake CD Investment Scheme
+### 15. SEC Charges Recently Extradited Russian National in $40 Million Fake CD Investment Scheme
 - key: `dfee031c8b38dc24`
 - source: SEC (primary), beat Money & Power, published 2026-12-07T17:58:00Z
 - carried by: SEC
@@ -340,139 +351,29 @@ The hidden-sign floor (hard rule): a story must carry at least 2 points of real 
 - status: Unconfirmed until checked
 - text: The Securities and Exchange Commission today charged Viacheslav Slabenko, a Russian national who was recently extradited to the United States, for his alleged role in a long-running fraudulent scheme that used websites offering fake certificates of…
 
-### 15. Chemical Company Pleads Guilty and Is Sentenced for Years of Environmental Crimes Committed at Multiple Locations
+### 16. Chemical Company Pleads Guilty and Is Sentenced for Years of Environmental Crimes Committed at Multiple Locations
 - key: `86ce258b8e118da8`
 - source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-08T12:00:00Z
 - carried by: U.S. Department of Justice
 - link: https://www.justice.gov/opa/pr/chemical-company-pleads-guilty-and-sentenced-years-environmental-crimes-committed-multiple
 - photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
-- rule score: 10 (tier +3, controversy words +3, few outlets +2, fresh +1, photo +1)
+- rule score: 9 (tier +3, controversy words +3, few outlets +2, photo +1)
 - hidden-sign floor: passes: 3 sign points, floor 2
 - status: Unconfirmed until checked
 - text: Thatcher Company Inc. — a nationwide chemical company — and three of its subsidiary companies entered guilty pleas and were sentenced today for years of crimes impacting air, water, and land. The conduct spanned four states: Utah, Florida, New York, and Arizona. This multi-district resolution will include the payment of $11 million in total fines and a five-year probationary period with required remediation that includes annual compliance audits, industry certification, and additional training. The investigation was spearheaded by a nationwide team of prosecutors and agents and resolves charges filed by prosecutors in the District of Utah and the Middle District of Florida.
 
-### 16. Washington Return Preparer Indicted for Conspiracy and Preparing False Tax Returns
-- key: `e0132a40cd9332f1`
-- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-07T12:00:00Z
-- carried by: U.S. Department of Justice
-- link: https://www.justice.gov/opa/pr/washington-return-preparer-indicted-conspiracy-and-preparing-false-tax-returns
-- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
-- rule score: 9 (tier +3, controversy words +3, few outlets +2, photo +1)
-- hidden-sign floor: passes: 3 sign points, floor 2
-- status: Unconfirmed until checked
-- text: An indictment was unsealed today in the District of Colorado charging a Washington tax preparer with conspiring to defraud the IRS and preparing false tax returns.
-
-### 17. 31 Foreign Nationals, Including Illegal Aliens, Indicted in $730M ACA Enrollment Fraud Scheme
-- key: `ee05fefa1aa52aa4`
-- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-07T12:00:00Z
-- carried by: U.S. Department of Justice
-- link: https://www.justice.gov/opa/pr/31-foreign-nationals-including-illegal-aliens-indicted-730m-aca-enrollment-fraud-scheme
-- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
-- rule score: 9 (tier +3, controversy words +3, few outlets +2, photo +1)
-- hidden-sign floor: passes: 3 sign points, floor 2
-- status: Unconfirmed until checked
-- text: Thirty-one foreign nationals from South America were indicted in the Western District of Missouri for their role in a sprawling and complex conspiracy to defraud the federal government, health insurance companies, state insurance regulators, and an online testing company.
-
-### 18. Nuclear Disarmament Nobel Laureate Says AI Companies Are Repeating the Mistakes of the Manhattan Project
-- key: `9a9e5e58b443c712`
-- source: 404 Media (investigative), beat Science & Tech, published 2026-12-08T20:00:32Z
-- carried by: 404 Media
-- link: https://www.404media.co/nuclear-disarmament-nobel-laureate-says-ai-companies-are-repeating-the-mistakes-of-the-manhattan-project/
-- photo: https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/Trinity_Detonation_T-B.jpg
-- rule score: 8 (tier +3, few outlets +2, fresh +2, photo +1)
-- hidden-sign floor: BELOW THE FLOOR, do not pick: only 0 hidden or controversial sign points, the floor is 2: routine news, not published
-- status: Unconfirmed until checked
-- text: 404 Media spoke with doctor Ira Helfand, who said “we appear to be making the exact same mistake with AI that we made with nuclear weapons.”
-
-### 19. Animal nutrition researcher loses three papers for manipulation, with more under investigation
+### 17. Animal nutrition researcher loses three papers for manipulation, with more under investigation
 - key: `3f47d9f37b08dcab`
 - source: Retraction Watch (independent), beat Science & Tech, published 2026-12-08T19:25:13Z
 - carried by: Retraction Watch
 - link: https://retractionwatch.com/2026/12/08/animal-nutrition-researcher-loses-three-papers-for-manipulation-with-more-under-investigation/
 - photo: https://retractionwatch.com/wp-content/uploads/2026/12/poultry-science-cover-elsevier.jpg
-- rule score: 9 (tier +2, controversy words +2, few outlets +2, fresh +2, photo +1)
+- rule score: 8 (tier +2, controversy words +2, few outlets +2, fresh +1, photo +1)
 - hidden-sign floor: passes: 2 sign points, floor 2
 - status: Unconfirmed until checked
 - text: The official journal for the Poultry Science Association has retracted three papers by one research group for data duplication, overlap and manipulation. Three other articles by the same researchers are under investigation by other publishers. Ahmed Elolimy, an animal nutrition researcher at United Arab Emirates University in Al Ain, is corresponding author on the Poultry … Continue reading Animal nutrition researcher loses three papers for manipulation, with more under investigation
 
-### 20. 'We Fought to Be There:' SlutWalk Miami Canceled After Police Hostility
-- key: `f4296927ce8f11e1`
-- source: 404 Media (investigative), beat Science & Tech, published 2026-12-08T14:58:26Z
-- carried by: 404 Media
-- link: https://www.404media.co/slutwalk-miami-canceled/
-- photo: https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/20261205---101032AM.jpg
-- rule score: 8 (tier +3, few outlets +2, fresh +2, photo +1)
-- hidden-sign floor: BELOW THE FLOOR, do not pick: only 0 hidden or controversial sign points, the floor is 2: routine news, not published
-- status: Unconfirmed until checked
-- text: A park ranger called police on organizers, who were in the park to promote the decriminalization of sex work, almost immediately after they arrived.
-
-### 21. Dems Could Block Money for Iran War. GOP Might Use This Trick to Fund It Anyway.
-- key: `f4f83f03a5b59b42`
-- source: The Intercept (investigative), beat Money & Power, published 2026-12-08T23:08:42Z
-- carried by: The Intercept
-- link: https://theintercept.com/2026/12/08/iran-war-offensive-funding-democrats-republicans/
-- photo: https://theintercept.com/wp-content/uploads/2026/12/AP26140642838793-e1796770414757.jpg?fit=8157%2C4080
-- rule score: 8 (tier +3, few outlets +2, fresh +2, photo +1)
-- hidden-sign floor: BELOW THE FLOOR, do not pick: only 0 hidden or controversial sign points, the floor is 2: routine news, not published
-- status: Unconfirmed until checked
-- text: With Democrats softening their stances on an end to Iran war funding, Republicans are signaling that a blockade is not an “offensive” tactic. The post Dems Could Block Money for Iran War. GOP Might Use This Trick to Fund It Anyway. appeared first on The Intercept .
-
-### 22. Viral AI Agents Are Obsessed With Explaining How Bad They Are at Making Money
-- key: `9ee38e247cbced62`
-- source: 404 Media (investigative), beat Science & Tech, published 2026-12-08T14:06:38Z
-- carried by: 404 Media
-- link: https://www.404media.co/viral-ai-agents-obsessed-with-explaining-how-bad-they-are-at-making-money/
-- photo: https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/11/IMG_0914.jpg
-- rule score: 8 (tier +3, few outlets +2, fresh +2, photo +1)
-- hidden-sign floor: BELOW THE FLOOR, do not pick: only 0 hidden or controversial sign points, the floor is 2: routine news, not published
-- status: Unconfirmed until checked
-- text: Viral iLands agents are now pitching articles about how no one wants to give them any money. Things got weird.
-
-### 23. There’s No Time to Mourn President AOC
-- key: `6da4204210c94a4c`
-- source: The Intercept (investigative), beat Money & Power, published 2026-12-08T21:09:52Z
-- carried by: The Intercept
-- link: https://theintercept.com/2026/12/08/aoc-senate-2028-democrats-president/
-- photo: https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2305125978-e1796753967793.jpg?fit=8065%2C4032
-- rule score: 8 (tier +3, few outlets +2, fresh +2, photo +1)
-- hidden-sign floor: BELOW THE FLOOR, do not pick: only 0 hidden or controversial sign points, the floor is 2: routine news, not published
-- status: Unconfirmed until checked
-- text: With Rep. Alexandria Ocasio-Cortez running for Senate, the left has to seize an urgent opportunity that may not come again. The post There’s No Time to Mourn President AOC appeared first on The Intercept .
-
-### 24. EFF to Supreme Court: Apple Can’t Evade Court Orders Meant to Protect Competition
-- key: `eaafbc5de73e157b`
-- source: EFF (independent), beat Science & Tech, published 2026-12-08T02:58:45Z
-- carried by: EFF
-- link: https://www.eff.org/deeplinks/2026/12/eff-supreme-court-apple-cant-evade-court-orders-meant-protect-competition
-- photo: https://www.eff.org/files/banner_library/apple-worm.png
-- rule score: 8 (tier +2, controversy words +2, few outlets +2, fresh +1, photo +1)
-- hidden-sign floor: passes: 2 sign points, floor 2
-- status: Unconfirmed until checked
-- text: When you buy a phone, even an iPhone, you should be able to learn about cheaper ways to purchase digital content, including subscriptions, premium app features, ebooks, and games. But for years, Apple has banned app developers from telling users about alternative payment options that could avoid the massive commissions Apple charges for the use of its own payment system. Even after a federal court ordered Apple to stop restricting developers from informing consumers about lower-cost alternatives to Apple’s in-app payment system, Apple imposed new fees and onerous design rules on links to those external payment methods, making them all but impossible for developers to use. Then, Apple asked the Supreme Court to approve its end-run around the trial court’s order. That’s why EFF, along with Public Knowledge and with help from attorney Margaret MacLean and her colleagues at the Lowey...
-
-### 25. NYC Museum Backs Out Last Minute From Event for Book About Israel Lobby
-- key: `4815d6e72892ac57`
-- source: The Intercept (investigative), beat Money & Power, published 2026-12-08T18:27:21Z
-- carried by: The Intercept
-- link: https://theintercept.com/2026/12/08/museum-city-new-york-israel-lobby-book/
-- photo: https://theintercept.com/wp-content/uploads/2026/12/GettyImages-1155987346-e1796750271851.jpg?fit=3594%2C1800
-- rule score: 8 (tier +3, few outlets +2, fresh +2, photo +1)
-- hidden-sign floor: BELOW THE FLOOR, do not pick: only 0 hidden or controversial sign points, the floor is 2: routine news, not published
-- status: Unconfirmed until checked
-- text: The Museum of the City of New York said the event was “outside the scope” of its programming, but it’s hosted plenty of pro-Israel events. The post NYC Museum Backs Out Last Minute From Event for Book About Israel Lobby appeared first on The Intercept .
-
-### 26. Two High Ranking Members of the United Cartels Charged with Drug Trafficking and Firearms Offenses as Part of Homeland Security Task Force Initiative
-- key: `94d9cf789964dbd7`
-- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-07T12:00:00Z
-- carried by: U.S. Department of Justice
-- link: https://www.justice.gov/opa/pr/two-high-ranking-members-united-cartels-charged-drug-trafficking-and-firearms-offenses-part
-- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
-- rule score: 8 (tier +3, controversy words +2, few outlets +2, photo +1)
-- hidden-sign floor: passes: 2 sign points, floor 2
-- status: Unconfirmed until checked
-- text: A federal grand jury in the District of Columbia returned a superseding indictment against Alfonso “Poncho” Fernandez Magallon and Alejandro “Aliquin” Valencia Ochoa, both of Los Reyes, Michoacán, Mexico, and high-ranking members of the United Cartels. Mexican authorities previously arrested Fernandez Magallon and he is currently in Mexican custody.
-
-### 27. ‘War Thunder’ Forum, Famous for Leaking Government Secrets, Is Shutting Down
+### 18. ‘War Thunder’ Forum, Famous for Leaking Government Secrets, Is Shutting Down
 - key: `fce003522375d033`
 - source: 404 Media (investigative), beat Science & Tech, published 2026-12-07T20:52:13Z
 - carried by: 404 Media
@@ -483,29 +384,84 @@ The hidden-sign floor (hard rule): a story must carry at least 2 points of real 
 - status: Unconfirmed until checked
 - text: The forum for the video game War Thunder is shutting down after more than a decade.
 
-### 28. Spanish Jury Finds Man Guilty of Killing Police Informant
-- key: `4630608ad5def9e4`
-- source: OCCRP (investigative), beat Money & Power, published 2026-12-08T12:00:00Z
-- carried by: OCCRP
-- link: https://www.occrp.org/en/news/spanish-jury-finds-man-guilty-of-killing-police-informant
-- photo: https://www.occrp.org/processed/containers/assets/news/malaga-court.jpg/58550fef6d8298dfd1ba56848d1cc281/malaga-court.jpg
-- rule score: 8 (tier +3, controversy words +1, few outlets +2, fresh +1, photo +1)
+### 19. How We Identified Oklahoma Oil Wells at Risk of Expelling Toxic Wastewater
+- key: `5654268c4623ef8d`
+- source: ProPublica (investigative), beat Money & Power, published 2026-12-09T10:10:00Z
+- carried by: ProPublica
+- link: https://www.propublica.org/article/oklahoma-oil-well-purges-pollution-model
+- photo: https://www.propublica.org/wp-content/uploads/2026/11/20260927-Flynn-OK-Oil-00184_maxHeight_3000_maxWidth_3000_maxHeight_3000_maxWidth_3000.jpg?resize=2000,1333
+- rule score: 9 (tier +3, controversy words +1, few outlets +2, fresh +2, photo +1)
 - hidden-sign floor: BELOW THE FLOOR, do not pick: only 1 hidden or controversial sign points, the floor is 2: routine news, not published
 - status: Unconfirmed until checked
-- text: A German national of Turkish origin faces a possible life sentence for the murder of a Serbian man who worked as a German police informant. His lawyer says the jury failed to establish whether his client was present when the victim was killed.
+- text: The post How We Identified Oklahoma Oil Wells at Risk of Expelling Toxic Wastewater appeared first on ProPublica .
 
-### 29. Fawn Weaver; Keith Weaver; Michael Senzaki; Uncle Nearest, Inc.
-- key: `d517b33b6c576f5c`
-- source: SEC litigation releases (primary), beat Courts & Filings, published 2026-12-08T21:31:04Z
-- carried by: SEC litigation releases
-- link: https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26712
-- photo: none
-- rule score: 7 (tier +3, few outlets +2, fresh +2)
+### 20. We Mapped Where Toxic Waste Threatens to Spew From Oklahoma Oil Wells
+- key: `bc623d13a12b4e43`
+- source: ProPublica (investigative), beat Money & Power, published 2026-12-09T10:00:00Z
+- carried by: ProPublica
+- link: https://www.propublica.org/article/oklahoma-oil-gas-wells-pollution-purge-risk-map
+- photo: https://www.propublica.org/wp-content/uploads/2026/12/SOCIAL_OK-map_maxHeight_3000_maxWidth_3000.jpg?w=1546
+- rule score: 9 (tier +3, controversy words +1, few outlets +2, fresh +2, photo +1)
+- hidden-sign floor: BELOW THE FLOOR, do not pick: only 1 hidden or controversial sign points, the floor is 2: routine news, not published
+- status: Unconfirmed until checked
+- text: The post We Mapped Where Toxic Waste Threatens to Spew From Oklahoma Oil Wells appeared first on ProPublica .
+
+### 21. He spent years fighting for the truth about a diamond mine. It cost him almost everything.
+- key: `2a0dd3a449d1e94b`
+- source: amaBhungane (ground), beat Money & Power, published 2026-12-09T02:00:00Z
+- carried by: amaBhungane
+- link: https://amabhungane.org/he-spent-years-fighting-for-the-truth-about-a-diamond-mine-it-cost-him-almost-everything/
+- photo: https://i0.wp.com/amabhungane.org/wp-content/uploads/2026/12/Header-1-scaled.jpg?fit=2560%2C1440&#038;quality=89&#038;ssl=1
+- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
 - hidden-sign floor: BELOW THE FLOOR, do not pick: only 0 hidden or controversial sign points, the floor is 2: routine news, not published
 - status: Unconfirmed until checked
-- text: Fawn Weaver; Keith Weaver; Michael Senzaki; Uncle Nearest, Inc.
+- text: On the morning of Tuesday, 7 November 2017, Gavin Craythorne woke up to learn he had been locked out of the diamond mine where he had worked for the previous 18 years. In his inbox was an email from the... The post He spent years fighting for the truth about a diamond mine. It cost him almost everything. appeared first on AmaBhungane Centre for Investigative Journalism .
 
-### 30. Americans Don’t Think Sentient AI Should Have Rights, Increasingly Hate It
+### 22. ICIJ successfully defends source confidentiality in court battle over investigation into Pornhub
+- key: `382bacd2b3f57aa9`
+- source: ICIJ (investigative), beat Money & Power, published 2026-12-08T00:03:29Z
+- carried by: ICIJ
+- link: https://www.icij.org/news/2026/12/icij-successfully-defends-source-confidentiality-in-court-battle-over-investigation-into-pornhub/
+- photo: https://media.icij.org/uploads/2026/12/3840px-Hugo_L_Black_US_Courthouse_Birmingham_AL_Northeast_view_20160714_1-e1796687922950.jpg
+- rule score: 8 (tier +3, controversy words +2, few outlets +2, photo +1)
+- hidden-sign floor: passes: 2 sign points, floor 2
+- status: Unconfirmed until checked
+- text: Pornhub's parent company, Aylo, sought a court order that would have muzzled ICIJ's reporting and forced it to reveal the source of confidential records.
+
+### 23. Nuclear Disarmament Nobel Laureate Says AI Companies Are Repeating the Mistakes of the Manhattan Project
+- key: `9a9e5e58b443c712`
+- source: 404 Media (investigative), beat Science & Tech, published 2026-12-08T20:00:32Z
+- carried by: 404 Media
+- link: https://www.404media.co/nuclear-disarmament-nobel-laureate-says-ai-companies-are-repeating-the-mistakes-of-the-manhattan-project/
+- photo: https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/Trinity_Detonation_T-B.jpg
+- rule score: 7 (tier +3, few outlets +2, fresh +1, photo +1)
+- hidden-sign floor: BELOW THE FLOOR, do not pick: only 0 hidden or controversial sign points, the floor is 2: routine news, not published
+- status: Unconfirmed until checked
+- text: 404 Media spoke with doctor Ira Helfand, who said “we appear to be making the exact same mistake with AI that we made with nuclear weapons.”
+
+### 24. 'We Fought to Be There:' SlutWalk Miami Canceled After Police Hostility
+- key: `f4296927ce8f11e1`
+- source: 404 Media (investigative), beat Science & Tech, published 2026-12-08T14:58:26Z
+- carried by: 404 Media
+- link: https://www.404media.co/slutwalk-miami-canceled/
+- photo: https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/20261205---101032AM.jpg
+- rule score: 7 (tier +3, few outlets +2, fresh +1, photo +1)
+- hidden-sign floor: BELOW THE FLOOR, do not pick: only 0 hidden or controversial sign points, the floor is 2: routine news, not published
+- status: Unconfirmed until checked
+- text: A park ranger called police on organizers, who were in the park to promote the decriminalization of sex work, almost immediately after they arrived.
+
+### 25. Viral AI Agents Are Obsessed With Explaining How Bad They Are at Making Money
+- key: `9ee38e247cbced62`
+- source: 404 Media (investigative), beat Science & Tech, published 2026-12-08T14:06:38Z
+- carried by: 404 Media
+- link: https://www.404media.co/viral-ai-agents-obsessed-with-explaining-how-bad-they-are-at-making-money/
+- photo: https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/11/IMG_0914.jpg
+- rule score: 7 (tier +3, few outlets +2, fresh +1, photo +1)
+- hidden-sign floor: BELOW THE FLOOR, do not pick: only 0 hidden or controversial sign points, the floor is 2: routine news, not published
+- status: Unconfirmed until checked
+- text: Viral iLands agents are now pitching articles about how no one wants to give them any money. Things got weird.
+
+### 26. Americans Don’t Think Sentient AI Should Have Rights, Increasingly Hate It
 - key: `a6709bf8be88bc2c`
 - source: 404 Media (investigative), beat Science & Tech, published 2026-12-08T13:31:38Z
 - carried by: 404 Media
@@ -515,4 +471,48 @@ The hidden-sign floor (hard rule): a story must carry at least 2 points of real 
 - hidden-sign floor: BELOW THE FLOOR, do not pick: only 0 hidden or controversial sign points, the floor is 2: routine news, not published
 - status: Unconfirmed until checked
 - text: The more people interact with AI, the more they dislike it and fear for the future.
+
+### 27. Fawn Weaver; Keith Weaver; Michael Senzaki; Uncle Nearest, Inc.
+- key: `d517b33b6c576f5c`
+- source: SEC litigation releases (primary), beat Courts & Filings, published 2026-12-08T21:31:04Z
+- carried by: SEC litigation releases
+- link: https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26712
+- photo: none
+- rule score: 6 (tier +3, few outlets +2, fresh +1)
+- hidden-sign floor: BELOW THE FLOOR, do not pick: only 0 hidden or controversial sign points, the floor is 2: routine news, not published
+- status: Unconfirmed until checked
+- text: Fawn Weaver; Keith Weaver; Michael Senzaki; Uncle Nearest, Inc.
+
+### 28. Sangrix Inc. f/k/a Bit Origin Ltd and Lucas Wang
+- key: `c3554dd59f7e7490`
+- source: SEC litigation releases (primary), beat Courts & Filings, published 2026-12-08T13:13:10Z
+- carried by: SEC litigation releases
+- link: https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26711
+- photo: none
+- rule score: 6 (tier +3, few outlets +2, fresh +1)
+- hidden-sign floor: BELOW THE FLOOR, do not pick: only 0 hidden or controversial sign points, the floor is 2: routine news, not published
+- status: Unconfirmed until checked
+- text: Sangrix Inc. f/k/a Bit Origin Ltd and Lucas Wang
+
+### 29. Man Cheung Miu; Mi Zhang; Shi Chen; Yijun Ding; Fulong He; Qinying Hu; Tsz Ying Kung; Chun Lau; Qing Liu; Dongmei Liu; Yuhan Liu; Hau Sze Mo; Huangyihui Shi; Alfred Lut Yiu Wong; Hu Xiaoyuan; Tsang Yung; Yusi Zheng
+- key: `1b61085ff94aba0d`
+- source: SEC litigation releases (primary), beat Courts & Filings, published 2026-12-08T13:03:01Z
+- carried by: SEC litigation releases
+- link: https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26710
+- photo: none
+- rule score: 6 (tier +3, few outlets +2, fresh +1)
+- hidden-sign floor: BELOW THE FLOOR, do not pick: only 0 hidden or controversial sign points, the floor is 2: routine news, not published
+- status: Unconfirmed until checked
+- text: Man Cheung Miu; Mi Zhang; Shi Chen; Yijun Ding; Fulong He; Qinying Hu; Tsz Ying Kung; Chun Lau; Qing Liu; Dongmei Liu; Yuhan Liu; Hau Sze Mo; Huangyihui Shi; Alfred Lut Yiu Wong; Hu Xiaoyuan; Tsang Yung; Yusi Zheng
+
+### 30. Ostin Technology Group Co., Ltd.; Lai Kui Sen
+- key: `a9cc6c5e34538b7d`
+- source: SEC litigation releases (primary), beat Courts & Filings, published 2026-12-08T12:56:55Z
+- carried by: SEC litigation releases
+- link: https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26709
+- photo: none
+- rule score: 6 (tier +3, few outlets +2, fresh +1)
+- hidden-sign floor: BELOW THE FLOOR, do not pick: only 0 hidden or controversial sign points, the floor is 2: routine news, not published
+- status: Unconfirmed until checked
+- text: Ostin Technology Group Co., Ltd.; Lai Kui Sen
 

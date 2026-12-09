@@ -1,9 +1,9 @@
 {
-  "shortlist_id": "2026-12-08T19:33Z",
-  "made_at": "2026-12-08T19:33:54Z",
+  "shortlist_id": "2026-12-09T01:49Z",
+  "made_at": "2026-12-09T01:49:06Z",
   "pick_count": 12,
   "how_to_pick": "Read PICKS.md on the main branch. Pick up to pick_count stories, best first, write picks.json on the news-picks branch, add a line to PICKS-LOG.md there, push.",
-  "candidate_count": 292,
+  "candidate_count": 313,
   "candidates": [
     {
       "key": "155d81bb9467624c",
@@ -17,143 +17,6 @@
       "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/12/1002769259.jpg",
       "carried_by": [
         "Premium Times"
-      ],
-      "rule_score": 11,
-      "why_ranked": {
-        "tier": 4,
-        "controversy words": 2,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "floor": {
-        "passes": true,
-        "sign_points": 2,
-        "minimum": 2,
-        "reason": "2 sign points, floor 2"
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "b75bee7d6af1ec1f",
-      "title": "SEC Charges 26 Individuals and 8 Foreign and U.S.-based Entities in Ongoing Cross-Border Effort to Protect American Investors and Markets",
-      "text": "The Securities and Exchange Commission today announced charges against 26 individuals and 8 entities as part of a series of enforcement actions combatting cross-border fraud and other misconduct affecting U.S. investors and markets and leading to…",
-      "source": "SEC",
-      "source_kind": "primary",
-      "beat": "Money & Power",
-      "published": "2026-12-08T12:10:05Z",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-125-sec-charges-26-individuals-8-foreign-us-based-entities-ongoing-cross-border-effort-protect-american",
-      "image_url": "https://www.sec.gov/files/styles/open_graph/public/images/social-media-card-press-release.png?itok=1Ho6-daG",
-      "carried_by": [
-        "SEC"
-      ],
-      "rule_score": 11,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 3,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "floor": {
-        "passes": true,
-        "sign_points": 3,
-        "minimum": 2,
-        "reason": "3 sign points, floor 2"
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "b19455b6aa79a02f",
-      "title": "2027 Politics Watch: Look-alike result sheets, a bus for zero opposition votes, a ticket reversed",
-      "text": "INEC has requested documents over suspicious similarities between two mock election result sheets in Imo. In Edo, Governor Monday Okpebholo has offered a community a bus conditional on election results, while separate court judgements affect NDC nominations in Abia and Anambra. The post 2027 Politics Watch: Look-alike result sheets, a bus for zero opposition votes, a ticket reversed appeared first on Premium Times Nigeria .",
-      "source": "Premium Times",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-08T09:44:58Z",
-      "url": "https://www.premiumtimesng.com/news/top-news/930923-2027-politics-watch-look-alike-result-sheets-a-bus-for-zero-opposition-votes-a-ticket-reversed.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/10/HFkioHkXIAAYLhT.jpg",
-      "carried_by": [
-        "Premium Times"
-      ],
-      "rule_score": 11,
-      "why_ranked": {
-        "tier": 4,
-        "controversy words": 2,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "floor": {
-        "passes": true,
-        "sign_points": 2,
-        "minimum": 2,
-        "reason": "2 sign points, floor 2"
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "890c8924e8e1edb0",
-      "title": "Pornhub Fought to Keep Its Records Secret. What Else Are Courts Hiding Under Seal?",
-      "text": "A judge ruled journalists could report on sealed court records. But the documents should never have been sealed in the first place. The post Pornhub Fought to Keep Its Records Secret. What Else Are Courts Hiding Under Seal? appeared first on The Intercept .",
-      "source": "The Intercept",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-08T11:10:00Z",
-      "url": "https://theintercept.com/2026/12/08/pornhub-sealed-court-records-lawsuit/",
-      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2258284364-e1796680440569.jpg?fit=5257%2C2628",
-      "carried_by": [
-        "The Intercept"
-      ],
-      "rule_score": 11,
-      "why_ranked": {
-        "tier": 3,
-        "hidden words": 1,
-        "controversy words": 2,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "floor": {
-        "passes": true,
-        "sign_points": 3,
-        "minimum": 2,
-        "reason": "3 sign points, floor 2"
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "b0756f47cd3b7c6e",
-      "title": "PAL faces P2-M fine over 6-hour delay in deplaning",
-      "text": "(1st UPDATE) Based on CAB's findings, plane passengers were confined for six hours and two minutes, more than the three-hour limit",
-      "source": "Rappler",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-08T09:29:26Z",
-      "url": "https://www.rappler.com/business/philippine-airlines-fine-deplane-delay/",
-      "image_url": "https://www.rappler.com/tachyon/2026/12/naia-philippine-airlines-plane-runway-closed-1.jpg",
-      "carried_by": [
-        "Rappler"
       ],
       "rule_score": 11,
       "why_ranked": {
@@ -211,24 +74,24 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "f112c15d7811ab23",
-      "title": "Three Defendants Charged in Superseding Indictment with Conspiring to Divert U.S. Technology to China",
-      "text": "A superseding indictment was unsealed today charging Shuwei “Sam” Shao for conspiring with Yih-Shyan “Wally” Liaw, Ruei-Tsang “Steven” Chang, and others to divert high-performance computer servers integrating sophisticated Nvidia technology to China, in violation of U.S. export controls laws. Liaw and Chang were previously charged in the Southern District of New York in March 2026 in United States v. Liaw, et al . , for their alleged participation in this scheme.",
-      "source": "U.S. Department of Justice",
+      "key": "b75bee7d6af1ec1f",
+      "title": "SEC Charges 26 Individuals and 8 Foreign and U.S.-based Entities in Ongoing Cross-Border Effort to Protect American Investors and Markets",
+      "text": "The Securities and Exchange Commission today announced charges against 26 individuals and 8 entities as part of a series of enforcement actions combatting cross-border fraud and other misconduct affecting U.S. investors and markets and leading to…",
+      "source": "SEC",
       "source_kind": "primary",
-      "beat": "Courts & Filings",
-      "published": "2026-12-08T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china",
-      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
+      "beat": "Money & Power",
+      "published": "2026-12-08T12:10:05Z",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-125-sec-charges-26-individuals-8-foreign-us-based-entities-ongoing-cross-border-effort-protect-american",
+      "image_url": "https://www.sec.gov/files/styles/open_graph/public/images/social-media-card-press-release.png?itok=1Ho6-daG",
       "carried_by": [
-        "U.S. Department of Justice"
+        "SEC"
       ],
-      "rule_score": 11,
+      "rule_score": 10,
       "why_ranked": {
         "tier": 3,
         "controversy words": 3,
         "few outlets": 2,
-        "fresh": 2,
+        "fresh": 1,
         "photo": 1
       },
       "floor": {
@@ -245,31 +108,31 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "085c58232d277fc7",
-      "title": "KL church removes Virgin Mary statue after glass enclosure damaged",
-      "text": "The Church of Our Lady of Fatima in Brickfields lodges a police report to facilitate investigations.",
-      "source": "Malaysiakini",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-08T12:36:20Z",
-      "url": "https://www.malaysiakini.com/news/890788-kl-church-removes-virgin-mary-statue-after-glass-enclosure-damaged",
-      "image_url": "https://s.malaysiakini.com/i/ueF_pdNfD7Ea4wGw8OrWncZaPNU=/900x0/filters:strip_exif()/file/attachments/orphans/6734534534_311768.jpg",
+      "key": "f112c15d7811ab23",
+      "title": "Three Defendants Charged in Superseding Indictment with Conspiring to Divert U.S. Technology to China",
+      "text": "A superseding indictment was unsealed today charging Shuwei “Sam” Shao for conspiring with Yih-Shyan “Wally” Liaw, Ruei-Tsang “Steven” Chang, and others to divert high-performance computer servers integrating sophisticated Nvidia technology to China, in violation of U.S. export controls laws. Liaw and Chang were previously charged in the Southern District of New York in March 2026 in United States v. Liaw, et al . , for their alleged participation in this scheme.",
+      "source": "U.S. Department of Justice",
+      "source_kind": "primary",
+      "beat": "Courts & Filings",
+      "published": "2026-12-08T12:00:00Z",
+      "url": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china",
+      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
       "carried_by": [
-        "Malaysiakini"
+        "U.S. Department of Justice"
       ],
       "rule_score": 10,
       "why_ranked": {
-        "tier": 4,
-        "controversy words": 1,
+        "tier": 3,
+        "controversy words": 3,
         "few outlets": 2,
-        "fresh": 2,
+        "fresh": 1,
         "photo": 1
       },
       "floor": {
-        "passes": false,
-        "sign_points": 1,
+        "passes": true,
+        "sign_points": 3,
         "minimum": 2,
-        "reason": "only 1 hidden or controversial sign points, the floor is 2: routine news, not published"
+        "reason": "3 sign points, floor 2"
       },
       "found_by": "feed",
       "scout": null,
@@ -279,15 +142,15 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "0ce1f979176dea3c",
-      "title": "FACT CHECK: ICC judge clip linking Ressa to Bonoan, Espinosa killing is AI-generated",
-      "text": "The ICC Public Information clarified that the viral online video is a deepfake and does not depict an actual exchange in Duterte’s trial",
+      "key": "1409f9e4291ae3bc",
+      "title": "Maria Ressa rings Nasdaq bell, puts spotlight on online violence vs women",
+      "text": "Ressa calls on tech firms and investors to be held accountable for online abuse as she highlights the disproportionate violence faced by women",
       "source": "Rappler",
       "source_kind": "ground",
       "beat": "World & Underreported",
-      "published": "2026-12-08T11:31:00Z",
-      "url": "https://www.rappler.com/newsbreak/fact-check/icc-judge-ai-generated-clip-maria-ressa-manuel-bonoan-kerwin-espinosa-killing/",
-      "image_url": "https://www.rappler.com/tachyon/2026/12/icc-false-quote.jpg",
+      "published": "2026-12-09T01:36:56Z",
+      "url": "https://www.rappler.com/technology/maria-ressa-rings-nasdaq-bell-spotlight-online-violence-against-women/",
+      "image_url": "https://www.rappler.com/i.ytimg.com/vi/x97nzKAb5jQ/hqdefault.jpg",
       "carried_by": [
         "Rappler"
       ],
@@ -313,15 +176,50 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "d22eb0aa0d2cff5f",
-      "title": "Federal Court postpones hearing on Na’imah’s MACC Act challenge",
-      "text": "Lead lawyer falls ill, delaying proceedings over provisions she says infringe protections against self-incrimination and right to a fair trial.",
+      "key": "890c8924e8e1edb0",
+      "title": "Pornhub Fought to Keep Its Records Secret. What Else Are Courts Hiding Under Seal?",
+      "text": "A judge ruled journalists could report on sealed court records. But the documents should never have been sealed in the first place. The post Pornhub Fought to Keep Its Records Secret. What Else Are Courts Hiding Under Seal? appeared first on The Intercept .",
+      "source": "The Intercept",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2026-12-08T11:10:00Z",
+      "url": "https://theintercept.com/2026/12/08/pornhub-sealed-court-records-lawsuit/",
+      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2258284364-e1796680440569.jpg?fit=5257%2C2628",
+      "carried_by": [
+        "The Intercept"
+      ],
+      "rule_score": 10,
+      "why_ranked": {
+        "tier": 3,
+        "hidden words": 1,
+        "controversy words": 2,
+        "few outlets": 2,
+        "fresh": 1,
+        "photo": 1
+      },
+      "floor": {
+        "passes": true,
+        "sign_points": 3,
+        "minimum": 2,
+        "reason": "3 sign points, floor 2"
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "118b4b9ee76aa01e",
+      "title": "Army arrests 7 Filipinos, seizes firearms off Lahad Datu",
+      "text": "Detained group handed over to police for further investigation.",
       "source": "Malaysiakini",
       "source_kind": "ground",
       "beat": "World & Underreported",
-      "published": "2026-12-08T08:35:01Z",
-      "url": "https://www.malaysiakini.com/news/890761-federal-court-postpones-hearing-on-naimahs-macc-act-challenge",
-      "image_url": "https://s.malaysiakini.com/i/k8tv74OMsshXXlGfJyRas4274Uo=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2024/09/17758cd2ef04da59603cf70dcca59ea3.jpg",
+      "published": "2026-12-09T00:52:52Z",
+      "url": "https://www.malaysiakini.com/news/916105-army-arrests-7-filipinos-seizes-firearms-off-lahad-datu",
+      "image_url": "https://s.malaysiakini.com/i/9CM2BmNSpiFi1edb4f1LV1SjmeM=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/05/b5003a639916b9ae1bce3c5cb3853085.jpg",
       "carried_by": [
         "Malaysiakini"
       ],
@@ -338,6 +236,142 @@
         "sign_points": 1,
         "minimum": 2,
         "reason": "only 1 hidden or controversial sign points, the floor is 2: routine news, not published"
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "a71c033461dc839a",
+      "title": "Appeal court upholds SSS officials’ N100m defamation award against SERAP, group heads to Supreme Court",
+      "text": "The appeal court held that the appellants failed to show that the trial judge acted on a wrong principle of law or wrongly exercised his discretion. The post Appeal court upholds SSS officials’ N100m defamation award against SERAP, group heads to Supreme Court appeared first on Premium Times Nigeria .",
+      "source": "Premium Times",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-08T22:34:07Z",
+      "url": "https://www.premiumtimesng.com/news/top-news/931162-appeal-court-upholds-sss-officials-n100m-defamation-award-against-serap-group-heads-to-supreme-court.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/02/Untitled-design-69.jpg",
+      "carried_by": [
+        "Premium Times"
+      ],
+      "rule_score": 11,
+      "why_ranked": {
+        "tier": 4,
+        "controversy words": 2,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "floor": {
+        "passes": true,
+        "sign_points": 2,
+        "minimum": 2,
+        "reason": "2 sign points, floor 2"
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "f56044220b926f39",
+      "title": "DR Congo: UNICEF issues emergency tender to secure Bundibugyo virus vaccines amid deadly Ebola outbreak",
+      "text": "Country: Democratic Republic of the Congo Source: UN Children's Fund NEW YORK/COPENHAGEN, 8 December 2026 – UNICEF today announced that it has issued an emergency tender for the procurement of Bundibugyo virus vaccines. The tender is issued amid the largest and deadliest Ebola disease epidemic ever recorded in the Democratic Republic of the Congo (DRC). To date, more than 12,750 cases and over 6,300 deaths have been confirmed in the DRC. Children under 18 make up nearly 3,800 of confirmed cases and nearly 2,300 of deaths. Among those infected with the virus, children under five face a significantly higher risk of death, with a case fatality rate of 71 per cent, compared with 45 per cent among adults. Vaccines could play a critical role in containing the outbreak. While no licensed vaccine is currently available against Bundibugyo virus, several investigational vaccine candidates are at...",
+      "source": "ReliefWeb",
+      "source_kind": "primary",
+      "beat": "World & Underreported",
+      "published": "2026-12-08T15:33:20Z",
+      "url": "https://reliefweb.int/report/democratic-republic-congo/unicef-issues-emergency-tender-secure-bundibugyo-virus-vaccines-amid-deadly-ebola-outbreak",
+      "image_url": "https://reliefweb.int/modules/custom/reliefweb_meta/images/disaster-type/EP.png",
+      "carried_by": [
+        "ReliefWeb"
+      ],
+      "rule_score": 11,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 3,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "floor": {
+        "passes": true,
+        "sign_points": 3,
+        "minimum": 2,
+        "reason": "3 sign points, floor 2"
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "b19455b6aa79a02f",
+      "title": "2027 Politics Watch: Look-alike result sheets, a bus for zero opposition votes, a ticket reversed",
+      "text": "INEC has requested documents over suspicious similarities between two mock election result sheets in Imo. In Edo, Governor Monday Okpebholo has offered a community a bus conditional on election results, while separate court judgements affect NDC nominations in Abia and Anambra. The post 2027 Politics Watch: Look-alike result sheets, a bus for zero opposition votes, a ticket reversed appeared first on Premium Times Nigeria .",
+      "source": "Premium Times",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-08T09:44:58Z",
+      "url": "https://www.premiumtimesng.com/news/top-news/930923-2027-politics-watch-look-alike-result-sheets-a-bus-for-zero-opposition-votes-a-ticket-reversed.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/10/HFkioHkXIAAYLhT.jpg",
+      "carried_by": [
+        "Premium Times"
+      ],
+      "rule_score": 10,
+      "why_ranked": {
+        "tier": 4,
+        "controversy words": 2,
+        "few outlets": 2,
+        "fresh": 1,
+        "photo": 1
+      },
+      "floor": {
+        "passes": true,
+        "sign_points": 2,
+        "minimum": 2,
+        "reason": "2 sign points, floor 2"
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "b0756f47cd3b7c6e",
+      "title": "PAL faces P2-M fine over 6-hour delay in deplaning",
+      "text": "(1st UPDATE) Based on CAB's findings, plane passengers were confined for six hours and two minutes, more than the three-hour limit",
+      "source": "Rappler",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-08T09:29:26Z",
+      "url": "https://www.rappler.com/business/philippine-airlines-fine-deplane-delay/",
+      "image_url": "https://www.rappler.com/tachyon/2026/12/naia-philippine-airlines-plane-runway-closed-1.jpg",
+      "carried_by": [
+        "Rappler"
+      ],
+      "rule_score": 10,
+      "why_ranked": {
+        "tier": 4,
+        "controversy words": 2,
+        "few outlets": 2,
+        "fresh": 1,
+        "photo": 1
+      },
+      "floor": {
+        "passes": true,
+        "sign_points": 2,
+        "minimum": 2,
+        "reason": "2 sign points, floor 2"
       },
       "found_by": "feed",
       "scout": null,
@@ -381,92 +415,24 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "24fcd8f05035580d",
-      "title": "ICC states adopt resolution to mitigate or delay US sanctions",
-      "text": "The ICC says it would create a contact group of member states to engage non-member states 'with immediate priority given to engagement on lifting measures which are threatening the functioning of the court'",
-      "source": "Rappler",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-08T07:17:33Z",
-      "url": "https://www.rappler.com/world/europe/icc-states-resolution-mitigate-delay-us-sanctions/",
-      "image_url": "https://www.rappler.com/tachyon/2026/09/rodrigo-duterte-icc-status-conference-september-16-2026-002-scaled.jpg",
+      "key": "58ea1c1cf77d00ee",
+      "title": "Justice Department Sues the State of Washington Over Federal Law Enforcement Mask Ban and Sanctuary-Style Laws",
+      "text": "Today, the Department of Justice filed a lawsuit against the State of Washington, Governor Bob Ferguson, Attorney General Nick Brown, and other state officials, alleging unconstitutional efforts to regulate federal law enforcement officers. The lawsuit challenges measures that prohibit federal officers from wearing masks and subject alleged violators to burdensome lawsuits that require them to pay punitive damages. Other state measures impose a range of sanctuary-style restrictions, including requiring written consent before federal officials may interview incarcerated noncitizens, prohibiting civil immigration detentions, restricting compliance with immigration detainers, and blocking information sharing between state and federal law enforcement officials.",
+      "source": "U.S. Department of Justice",
+      "source_kind": "primary",
+      "beat": "Courts & Filings",
+      "published": "2026-12-08T12:00:00Z",
+      "url": "https://www.justice.gov/opa/pr/justice-department-sues-state-washington-over-federal-law-enforcement-mask-ban-and-sanctuary",
+      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
       "carried_by": [
-        "Rappler"
+        "U.S. Department of Justice"
       ],
       "rule_score": 10,
       "why_ranked": {
-        "tier": 4,
-        "controversy words": 2,
-        "few outlets": 2,
-        "fresh": 1,
-        "photo": 1
-      },
-      "floor": {
-        "passes": true,
-        "sign_points": 2,
-        "minimum": 2,
-        "reason": "2 sign points, floor 2"
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "fce003522375d033",
-      "title": "‘War Thunder’ Forum, Famous for Leaking Government Secrets, Is Shutting Down",
-      "text": "The forum for the video game War Thunder is shutting down after more than a decade.",
-      "source": "404 Media",
-      "source_kind": "investigative",
-      "beat": "Science & Tech",
-      "published": "2026-12-07T20:52:13Z",
-      "url": "https://www.404media.co/war-thunder-shutting-down/",
-      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/WarThunder.jpg",
-      "carried_by": [
-        "404 Media"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 3,
-        "hidden words": 1,
-        "controversy words": 1,
-        "few outlets": 2,
-        "fresh": 1,
-        "photo": 1
-      },
-      "floor": {
-        "passes": true,
-        "sign_points": 2,
-        "minimum": 2,
-        "reason": "2 sign points, floor 2"
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "e0132a40cd9332f1",
-      "title": "Washington Return Preparer Indicted for Conspiracy and Preparing False Tax Returns",
-      "text": "An indictment was unsealed today in the District of Colorado charging a Washington tax preparer with conspiring to defraud the IRS and preparing false tax returns.",
-      "source": "U.S. Department of Justice",
-      "source_kind": "primary",
-      "beat": "Courts & Filings",
-      "published": "2026-12-07T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/washington-return-preparer-indicted-conspiracy-and-preparing-false-tax-returns",
-      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
-      "carried_by": [
-        "U.S. Department of Justice"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
         "tier": 3,
         "controversy words": 3,
         "few outlets": 2,
+        "fresh": 1,
         "photo": 1
       },
       "floor": {
@@ -474,141 +440,6 @@
         "sign_points": 3,
         "minimum": 2,
         "reason": "3 sign points, floor 2"
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "4630608ad5def9e4",
-      "title": "Spanish Jury Finds Man Guilty of Killing Police Informant",
-      "text": "A German national of Turkish origin faces a possible life sentence for the murder of a Serbian man who worked as a German police informant. His lawyer says the jury failed to establish whether his client was present when the victim was killed.",
-      "source": "OCCRP",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-08T12:00:00Z",
-      "url": "https://www.occrp.org/en/news/spanish-jury-finds-man-guilty-of-killing-police-informant",
-      "image_url": "https://www.occrp.org/processed/containers/assets/news/malaga-court.jpg/58550fef6d8298dfd1ba56848d1cc281/malaga-court.jpg",
-      "carried_by": [
-        "OCCRP"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 1,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "floor": {
-        "passes": false,
-        "sign_points": 1,
-        "minimum": 2,
-        "reason": "only 1 hidden or controversial sign points, the floor is 2: routine news, not published"
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "ee05fefa1aa52aa4",
-      "title": "31 Foreign Nationals, Including Illegal Aliens, Indicted in $730M ACA Enrollment Fraud Scheme",
-      "text": "Thirty-one foreign nationals from South America were indicted in the Western District of Missouri for their role in a sprawling and complex conspiracy to defraud the federal government, health insurance companies, state insurance regulators, and an online testing company.",
-      "source": "U.S. Department of Justice",
-      "source_kind": "primary",
-      "beat": "Courts & Filings",
-      "published": "2026-12-07T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/31-foreign-nationals-including-illegal-aliens-indicted-730m-aca-enrollment-fraud-scheme",
-      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
-      "carried_by": [
-        "U.S. Department of Justice"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 3,
-        "few outlets": 2,
-        "photo": 1
-      },
-      "floor": {
-        "passes": true,
-        "sign_points": 3,
-        "minimum": 2,
-        "reason": "3 sign points, floor 2"
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "783d972cf937bad1",
-      "title": "Sanctioned Zimbabwean Tycoon’s Wife Bought 22 Dubai Apartments Months Before the US Sanctioned Her Too",
-      "text": "Sandra Mpunga bought 22 Dubai rental apartments months before being sanctioned in 2022 by the U.S. due to her marriage to Kudakwashe Tagwirei, a well-connected Zimbabwean businessman. Tagwirei, who is also sanctioned, was recently appointed Zimbabwe’s investment minister.",
-      "source": "OCCRP",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-08T09:24:00Z",
-      "url": "https://www.occrp.org/en/news/sanctioned-zimbabwean-tycoons-wife-bought-22-dubai-apartments-months-before-the-us-sanctioned-her-too",
-      "image_url": "https://www.occrp.org/processed/containers/assets/images/stories/CCWatch/daily/dubai-view.jpg/00721c2dce5063647fb1c7ee26791cc9/dubai-view.jpg",
-      "carried_by": [
-        "OCCRP"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 1,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "floor": {
-        "passes": false,
-        "sign_points": 1,
-        "minimum": 2,
-        "reason": "only 1 hidden or controversial sign points, the floor is 2: routine news, not published"
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "382bacd2b3f57aa9",
-      "title": "ICIJ successfully defends source confidentiality in court battle over investigation into Pornhub",
-      "text": "Pornhub's parent company, Aylo, sought a court order that would have muzzled ICIJ's reporting and forced it to reveal the source of confidential records.",
-      "source": "ICIJ",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-08T00:03:29Z",
-      "url": "https://www.icij.org/news/2026/12/icij-successfully-defends-source-confidentiality-in-court-battle-over-investigation-into-pornhub/",
-      "image_url": "https://media.icij.org/uploads/2026/12/3840px-Hugo_L_Black_US_Courthouse_Birmingham_AL_Northeast_view_20160714_1-e1796687922950.jpg",
-      "carried_by": [
-        "ICIJ"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 2,
-        "few outlets": 2,
-        "fresh": 1,
-        "photo": 1
-      },
-      "floor": {
-        "passes": true,
-        "sign_points": 2,
-        "minimum": 2,
-        "reason": "2 sign points, floor 2"
       },
       "found_by": "feed",
       "scout": null,
@@ -651,17 +482,51 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "0d9496c758b29f0e",
-      "title": "SEC Charges Co-Founders, Former CFO, and Tennessee-Based Whiskey Company Uncle Nearest for Fraudulently Inflating Millions of Dollars of Revenue to Attract Private Investors",
-      "text": "The Securities and Exchange Commission today charged co-founders Fawn and Keith Weaver, former CFO Michael Senzaki, and Shelbyville, Tennessee-based whiskey company Uncle Nearest for fraudulently raising more than $136 million from investors, many of…",
-      "source": "SEC",
+      "key": "86ce258b8e118da8",
+      "title": "Chemical Company Pleads Guilty and Is Sentenced for Years of Environmental Crimes Committed at Multiple Locations",
+      "text": "Thatcher Company Inc. — a nationwide chemical company — and three of its subsidiary companies entered guilty pleas and were sentenced today for years of crimes impacting air, water, and land. The conduct spanned four states: Utah, Florida, New York, and Arizona. This multi-district resolution will include the payment of $11 million in total fines and a five-year probationary period with required remediation that includes annual compliance audits, industry certification, and additional training. The investigation was spearheaded by a nationwide team of prosecutors and agents and resolves charges filed by prosecutors in the District of Utah and the Middle District of Florida.",
+      "source": "U.S. Department of Justice",
       "source_kind": "primary",
-      "beat": "Money & Power",
-      "published": "2026-12-07T17:09:00Z",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-123-sec-charges-co-founders-former-cfo-tennessee-based-whiskey-company-uncle-nearest-fraudulently",
-      "image_url": "https://www.sec.gov/files/styles/open_graph/public/images/social-media-card-press-release.png?itok=1Ho6-daG",
+      "beat": "Courts & Filings",
+      "published": "2026-12-08T12:00:00Z",
+      "url": "https://www.justice.gov/opa/pr/chemical-company-pleads-guilty-and-sentenced-years-environmental-crimes-committed-multiple",
+      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
       "carried_by": [
-        "SEC"
+        "U.S. Department of Justice"
+      ],
+      "rule_score": 10,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 3,
+        "few outlets": 2,
+        "fresh": 1,
+        "photo": 1
+      },
+      "floor": {
+        "passes": true,
+        "sign_points": 3,
+        "minimum": 2,
+        "reason": "3 sign points, floor 2"
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "e0132a40cd9332f1",
+      "title": "Washington Return Preparer Indicted for Conspiracy and Preparing False Tax Returns",
+      "text": "An indictment was unsealed today in the District of Colorado charging a Washington tax preparer with conspiring to defraud the IRS and preparing false tax returns.",
+      "source": "U.S. Department of Justice",
+      "source_kind": "primary",
+      "beat": "Courts & Filings",
+      "published": "2026-12-07T12:00:00Z",
+      "url": "https://www.justice.gov/opa/pr/washington-return-preparer-indicted-conspiracy-and-preparing-false-tax-returns",
+      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
+      "carried_by": [
+        "U.S. Department of Justice"
       ],
       "rule_score": 9,
       "why_ranked": {
@@ -684,6 +549,106 @@
       "confirmation": "Unconfirmed"
     },
     {
+      "key": "ee05fefa1aa52aa4",
+      "title": "31 Foreign Nationals, Including Illegal Aliens, Indicted in $730M ACA Enrollment Fraud Scheme",
+      "text": "Thirty-one foreign nationals from South America were indicted in the Western District of Missouri for their role in a sprawling and complex conspiracy to defraud the federal government, health insurance companies, state insurance regulators, and an online testing company.",
+      "source": "U.S. Department of Justice",
+      "source_kind": "primary",
+      "beat": "Courts & Filings",
+      "published": "2026-12-07T12:00:00Z",
+      "url": "https://www.justice.gov/opa/pr/31-foreign-nationals-including-illegal-aliens-indicted-730m-aca-enrollment-fraud-scheme",
+      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
+      "carried_by": [
+        "U.S. Department of Justice"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 3,
+        "few outlets": 2,
+        "photo": 1
+      },
+      "floor": {
+        "passes": true,
+        "sign_points": 3,
+        "minimum": 2,
+        "reason": "3 sign points, floor 2"
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "9a9e5e58b443c712",
+      "title": "Nuclear Disarmament Nobel Laureate Says AI Companies Are Repeating the Mistakes of the Manhattan Project",
+      "text": "404 Media spoke with doctor Ira Helfand, who said “we appear to be making the exact same mistake with AI that we made with nuclear weapons.”",
+      "source": "404 Media",
+      "source_kind": "investigative",
+      "beat": "Science & Tech",
+      "published": "2026-12-08T20:00:32Z",
+      "url": "https://www.404media.co/nuclear-disarmament-nobel-laureate-says-ai-companies-are-repeating-the-mistakes-of-the-manhattan-project/",
+      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/Trinity_Detonation_T-B.jpg",
+      "carried_by": [
+        "404 Media"
+      ],
+      "rule_score": 8,
+      "why_ranked": {
+        "tier": 3,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "floor": {
+        "passes": false,
+        "sign_points": 0,
+        "minimum": 2,
+        "reason": "only 0 hidden or controversial sign points, the floor is 2: routine news, not published"
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "3f47d9f37b08dcab",
+      "title": "Animal nutrition researcher loses three papers for manipulation, with more under investigation",
+      "text": "The official journal for the Poultry Science Association has retracted three papers by one research group for data duplication, overlap and manipulation. Three other articles by the same researchers are under investigation by other publishers. Ahmed Elolimy, an animal nutrition researcher at United Arab Emirates University in Al Ain, is corresponding author on the Poultry … Continue reading Animal nutrition researcher loses three papers for manipulation, with more under investigation",
+      "source": "Retraction Watch",
+      "source_kind": "independent",
+      "beat": "Science & Tech",
+      "published": "2026-12-08T19:25:13Z",
+      "url": "https://retractionwatch.com/2026/12/08/animal-nutrition-researcher-loses-three-papers-for-manipulation-with-more-under-investigation/",
+      "image_url": "https://retractionwatch.com/wp-content/uploads/2026/12/poultry-science-cover-elsevier.jpg",
+      "carried_by": [
+        "Retraction Watch"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 2,
+        "controversy words": 2,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "floor": {
+        "passes": true,
+        "sign_points": 2,
+        "minimum": 2,
+        "reason": "2 sign points, floor 2"
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
       "key": "f4296927ce8f11e1",
       "title": "'We Fought to Be There:' SlutWalk Miami Canceled After Police Hostility",
       "text": "A park ranger called police on organizers, who were in the park to promote the decriminalization of sex work, almost immediately after they arrived.",
@@ -695,6 +660,39 @@
       "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/20261205---101032AM.jpg",
       "carried_by": [
         "404 Media"
+      ],
+      "rule_score": 8,
+      "why_ranked": {
+        "tier": 3,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "floor": {
+        "passes": false,
+        "sign_points": 0,
+        "minimum": 2,
+        "reason": "only 0 hidden or controversial sign points, the floor is 2: routine news, not published"
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "f4f83f03a5b59b42",
+      "title": "Dems Could Block Money for Iran War. GOP Might Use This Trick to Fund It Anyway.",
+      "text": "With Democrats softening their stances on an end to Iran war funding, Republicans are signaling that a blockade is not an “offensive” tactic. The post Dems Could Block Money for Iran War. GOP Might Use This Trick to Fund It Anyway. appeared first on The Intercept .",
+      "source": "The Intercept",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2026-12-08T23:08:42Z",
+      "url": "https://theintercept.com/2026/12/08/iran-war-offensive-funding-democrats-republicans/",
+      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/AP26140642838793-e1796770414757.jpg?fit=8157%2C4080",
+      "carried_by": [
+        "The Intercept"
       ],
       "rule_score": 8,
       "why_ranked": {
@@ -750,50 +748,17 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "94d9cf789964dbd7",
-      "title": "Two High Ranking Members of the United Cartels Charged with Drug Trafficking and Firearms Offenses as Part of Homeland Security Task Force Initiative",
-      "text": "A federal grand jury in the District of Columbia returned a superseding indictment against Alfonso “Poncho” Fernandez Magallon and Alejandro “Aliquin” Valencia Ochoa, both of Los Reyes, Michoacán, Mexico, and high-ranking members of the United Cartels. Mexican authorities previously arrested Fernandez Magallon and he is currently in Mexican custody.",
-      "source": "U.S. Department of Justice",
-      "source_kind": "primary",
-      "beat": "Courts & Filings",
-      "published": "2026-12-07T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/two-high-ranking-members-united-cartels-charged-drug-trafficking-and-firearms-offenses-part",
-      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
-      "carried_by": [
-        "U.S. Department of Justice"
-      ],
-      "rule_score": 8,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 2,
-        "few outlets": 2,
-        "photo": 1
-      },
-      "floor": {
-        "passes": true,
-        "sign_points": 2,
-        "minimum": 2,
-        "reason": "2 sign points, floor 2"
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "a6709bf8be88bc2c",
-      "title": "Americans Don’t Think Sentient AI Should Have Rights, Increasingly Hate It",
-      "text": "The more people interact with AI, the more they dislike it and fear for the future.",
-      "source": "404 Media",
+      "key": "6da4204210c94a4c",
+      "title": "There’s No Time to Mourn President AOC",
+      "text": "With Rep. Alexandria Ocasio-Cortez running for Senate, the left has to seize an urgent opportunity that may not come again. The post There’s No Time to Mourn President AOC appeared first on The Intercept .",
+      "source": "The Intercept",
       "source_kind": "investigative",
-      "beat": "Science & Tech",
-      "published": "2026-12-08T13:31:38Z",
-      "url": "https://www.404media.co/americans-dont-think-sentient-ai-should-have-rights-increasingly-hate-it/",
-      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/photo-1750096319146-6310519b5af2.jpeg",
+      "beat": "Money & Power",
+      "published": "2026-12-08T21:09:52Z",
+      "url": "https://theintercept.com/2026/12/08/aoc-senate-2028-democrats-president/",
+      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2305125978-e1796753967793.jpg?fit=8065%2C4032",
       "carried_by": [
-        "404 Media"
+        "The Intercept"
       ],
       "rule_score": 8,
       "why_ranked": {
@@ -883,85 +848,21 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "c3554dd59f7e7490",
-      "title": "Sangrix Inc. f/k/a Bit Origin Ltd and Lucas Wang",
-      "text": "Sangrix Inc. f/k/a Bit Origin Ltd and Lucas Wang",
-      "source": "SEC litigation releases",
+      "key": "94d9cf789964dbd7",
+      "title": "Two High Ranking Members of the United Cartels Charged with Drug Trafficking and Firearms Offenses as Part of Homeland Security Task Force Initiative",
+      "text": "A federal grand jury in the District of Columbia returned a superseding indictment against Alfonso “Poncho” Fernandez Magallon and Alejandro “Aliquin” Valencia Ochoa, both of Los Reyes, Michoacán, Mexico, and high-ranking members of the United Cartels. Mexican authorities previously arrested Fernandez Magallon and he is currently in Mexican custody.",
+      "source": "U.S. Department of Justice",
       "source_kind": "primary",
       "beat": "Courts & Filings",
-      "published": "2026-12-08T13:13:10Z",
-      "url": "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26711",
-      "image_url": null,
+      "published": "2026-12-07T12:00:00Z",
+      "url": "https://www.justice.gov/opa/pr/two-high-ranking-members-united-cartels-charged-drug-trafficking-and-firearms-offenses-part",
+      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
       "carried_by": [
-        "SEC litigation releases"
+        "U.S. Department of Justice"
       ],
-      "rule_score": 7,
+      "rule_score": 8,
       "why_ranked": {
         "tier": 3,
-        "few outlets": 2,
-        "fresh": 2
-      },
-      "floor": {
-        "passes": false,
-        "sign_points": 0,
-        "minimum": 2,
-        "reason": "only 0 hidden or controversial sign points, the floor is 2: routine news, not published"
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "1b61085ff94aba0d",
-      "title": "Man Cheung Miu; Mi Zhang; Shi Chen; Yijun Ding; Fulong He; Qinying Hu; Tsz Ying Kung; Chun Lau; Qing Liu; Dongmei Liu; Yuhan Liu; Hau Sze Mo; Huangyihui Shi; Alfred Lut Yiu Wong; Hu Xiaoyuan; Tsang Yung; Yusi Zheng",
-      "text": "Man Cheung Miu; Mi Zhang; Shi Chen; Yijun Ding; Fulong He; Qinying Hu; Tsz Ying Kung; Chun Lau; Qing Liu; Dongmei Liu; Yuhan Liu; Hau Sze Mo; Huangyihui Shi; Alfred Lut Yiu Wong; Hu Xiaoyuan; Tsang Yung; Yusi Zheng",
-      "source": "SEC litigation releases",
-      "source_kind": "primary",
-      "beat": "Courts & Filings",
-      "published": "2026-12-08T13:03:01Z",
-      "url": "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26710",
-      "image_url": null,
-      "carried_by": [
-        "SEC litigation releases"
-      ],
-      "rule_score": 7,
-      "why_ranked": {
-        "tier": 3,
-        "few outlets": 2,
-        "fresh": 2
-      },
-      "floor": {
-        "passes": false,
-        "sign_points": 0,
-        "minimum": 2,
-        "reason": "only 0 hidden or controversial sign points, the floor is 2: routine news, not published"
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "09fd727ffca3bd1f",
-      "title": "We Tested 20 Apps That Claim to Find Hidden Cameras: They Were Confusing, Often Unreliable, and Sometimes Useless",
-      "text": "While surveillance is widespread in public spaces , most people expect privacy in their own homes, or in places they stay temporarily. Yet people have reported finding hidden cameras in Airbnbs, disguised as or within smoke detectors , clocks , alarm clocks , cell phone chargers , and even light bulbs. People experiencing intimate partner violence face the threat of these devices being hidden in their homes, giving their abuser access to sensitive conversations, video of other people in the home, or other information they’d like to remain private. Cameras of all sizes are easy to buy and install. As cybersecurity educators, we are regularly contacted by people who are concerned about the potential of recording devices in their home. A seemingly obvious solution to this threat is to use an app to detect the hidden cameras, and we’ve been asked if we recommend the use of these tools. We...",
-      "source": "EFF",
-      "source_kind": "independent",
-      "beat": "Science & Tech",
-      "published": "2026-12-07T04:25:27Z",
-      "url": "https://www.eff.org/deeplinks/2026/12/we-tested-20-apps-claim-find-hidden-cameras-they-were-confusing-often-unreliable",
-      "image_url": "https://www.eff.org/files/banner_library/hiddensurveillancecameras-appsearch.jpg",
-      "carried_by": [
-        "EFF"
-      ],
-      "rule_score": 7,
-      "why_ranked": {
-        "tier": 2,
         "controversy words": 2,
         "few outlets": 2,
         "photo": 1
@@ -980,14 +881,82 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "a9cc6c5e34538b7d",
-      "title": "Ostin Technology Group Co., Ltd.; Lai Kui Sen",
-      "text": "Ostin Technology Group Co., Ltd.; Lai Kui Sen",
+      "key": "fce003522375d033",
+      "title": "‘War Thunder’ Forum, Famous for Leaking Government Secrets, Is Shutting Down",
+      "text": "The forum for the video game War Thunder is shutting down after more than a decade.",
+      "source": "404 Media",
+      "source_kind": "investigative",
+      "beat": "Science & Tech",
+      "published": "2026-12-07T20:52:13Z",
+      "url": "https://www.404media.co/war-thunder-shutting-down/",
+      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/WarThunder.jpg",
+      "carried_by": [
+        "404 Media"
+      ],
+      "rule_score": 8,
+      "why_ranked": {
+        "tier": 3,
+        "hidden words": 1,
+        "controversy words": 1,
+        "few outlets": 2,
+        "photo": 1
+      },
+      "floor": {
+        "passes": true,
+        "sign_points": 2,
+        "minimum": 2,
+        "reason": "2 sign points, floor 2"
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "4630608ad5def9e4",
+      "title": "Spanish Jury Finds Man Guilty of Killing Police Informant",
+      "text": "A German national of Turkish origin faces a possible life sentence for the murder of a Serbian man who worked as a German police informant. His lawyer says the jury failed to establish whether his client was present when the victim was killed.",
+      "source": "OCCRP",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2026-12-08T12:00:00Z",
+      "url": "https://www.occrp.org/en/news/spanish-jury-finds-man-guilty-of-killing-police-informant",
+      "image_url": "https://www.occrp.org/processed/containers/assets/news/malaga-court.jpg/58550fef6d8298dfd1ba56848d1cc281/malaga-court.jpg",
+      "carried_by": [
+        "OCCRP"
+      ],
+      "rule_score": 8,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 1,
+        "few outlets": 2,
+        "fresh": 1,
+        "photo": 1
+      },
+      "floor": {
+        "passes": false,
+        "sign_points": 1,
+        "minimum": 2,
+        "reason": "only 1 hidden or controversial sign points, the floor is 2: routine news, not published"
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "d517b33b6c576f5c",
+      "title": "Fawn Weaver; Keith Weaver; Michael Senzaki; Uncle Nearest, Inc.",
+      "text": "Fawn Weaver; Keith Weaver; Michael Senzaki; Uncle Nearest, Inc.",
       "source": "SEC litigation releases",
       "source_kind": "primary",
       "beat": "Courts & Filings",
-      "published": "2026-12-08T12:56:55Z",
-      "url": "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26709",
+      "published": "2026-12-08T21:31:04Z",
+      "url": "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26712",
       "image_url": null,
       "carried_by": [
         "SEC litigation releases"
@@ -997,6 +966,39 @@
         "tier": 3,
         "few outlets": 2,
         "fresh": 2
+      },
+      "floor": {
+        "passes": false,
+        "sign_points": 0,
+        "minimum": 2,
+        "reason": "only 0 hidden or controversial sign points, the floor is 2: routine news, not published"
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "a6709bf8be88bc2c",
+      "title": "Americans Don’t Think Sentient AI Should Have Rights, Increasingly Hate It",
+      "text": "The more people interact with AI, the more they dislike it and fear for the future.",
+      "source": "404 Media",
+      "source_kind": "investigative",
+      "beat": "Science & Tech",
+      "published": "2026-12-08T13:31:38Z",
+      "url": "https://www.404media.co/americans-dont-think-sentient-ai-should-have-rights-increasingly-hate-it/",
+      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/photo-1750096319146-6310519b5af2.jpeg",
+      "carried_by": [
+        "404 Media"
+      ],
+      "rule_score": 7,
+      "why_ranked": {
+        "tier": 3,
+        "few outlets": 2,
+        "fresh": 1,
+        "photo": 1
       },
       "floor": {
         "passes": false,

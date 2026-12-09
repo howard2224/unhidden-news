@@ -447,6 +447,67 @@ filed under the hand operation of order
 GZ-2026-12-07-0040 for the rerun, and the run's verdict
 rides on the served page read back whole.
 
+## Standing entry (story 307, 2026-12-08)
+
+The Writing gate's filing of 2026-12-08
+(news-story-307-description-gate-thoth-2026-12-08.md)
+stands as one entry, carrying a meta_description only.
+Story 307, the undercover agent who faked grief over
+the killing of Alex Pretti to win entry to the Direct
+Action Minnesota Signal chats, carries a record summary
+that stands outside the band as the build serves it, so
+the gate text was written whole from the story's facts
+as the News desk supplied them (the agent, the false
+name, the faked grief, the man whose killing it used,
+and the chats it won entry to all standing as the record
+carries them), and passed at the gate on the served
+measure: 154 served, in band. The entry stands filed
+under the hand operation of order GZ-2026-12-07-0040
+for the completion run, and the run's verdict rides on
+the served page read back whole.
+
+## Standing entries (stories 330, 335, 326, and 325, 2026-12-09)
+
+The Writing gate's filing of 2026-12-09
+(news-stories-330-335-326-325-descriptions-gate-thoth-2026-12-09.md)
+stands as four entries, each carrying a meta_description
+only. Story 330, the dismantled Health Department system
+for fighting health misinformation, carries a record
+summary that stands outside the band as the build serves
+it, so the gate text was written whole from the record's
+summary as the News desk supplied it (the CDC and NIH
+teams disbanded in early 2025, the grants cancelled, and
+the ready raw milk warning campaign frozen), and passed
+at the gate on the served measure: 157 served, in band.
+Story 335, the Gaza winter storm field count, carries a
+record summary that stands outside the band as the build
+serves it, so the gate text was written whole from the
+record's summary as the News desk supplied it, the
+figures standing as the ministry's field count reports
+them (1,033 shelter sites damaged since December 2,
+nearly 56,700 families affected, Khan Younis hit
+hardest), and passed at the gate on the served measure:
+154 served, in band. Story 326, the ICE hunger strikes,
+carries a record summary that stands outside the band as
+the build serves it, so the gate text was written whole
+from the record's summary as the News desk supplied it,
+the two accounts standing as accounts (the detainees'
+claims on one side, with the hedge on the centers at
+least eight, and the department's reply to NPR on the
+other), and passed at the gate on the served measure:
+156 served, in band. Story 325, the San Antonio ICE
+shooting, carries a record summary that stands outside
+the band as the build serves it, so the gate text was
+written whole from the record's summary as the News desk
+supplied it, the record's two accounts standing in
+conflict (the three witnesses and the bystander video on
+one side, the agency's account on the other), neither
+upgraded, and passed at the gate on the served measure:
+154 served, in band. All four entries stand filed under
+the hand operation of order GZ-2026-12-07-0040 for the
+rerun, and the run's verdict rides on the served pages
+read back whole.
+
 ## Standing to land through this road
 
 Further batches of the gate's rewrites (the queue behind this

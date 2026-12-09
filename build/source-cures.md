@@ -527,6 +527,33 @@ under the hand operation of order GZ-2026-12-07-0040
 for the rerun, and the run's verdict rides on the
 served page read back whole.
 
+## Standing entry (stories 308 and 322, 2026-12-09)
+
+The Writing gate's filing of 2026-12-09
+(news-stories-308-322-descriptions-gate-thoth-2026-12-09.md)
+stands as two entries, each carrying a meta_description
+only. Story 308, the Dow plant in Hahnville, carries a
+record summary that stands outside the band as the build
+serves it, so the gate text was written whole from the
+record's summary as the News desk supplied it, both
+discharge figures standing as the record states them,
+each with its own hedge (about 55,000 pounds of
+1,4-dioxane to air and about 25,000 pounds to the river,
+the largest discharge reported to EPA in nearly 30
+years), and passed at the gate on the served measure:
+159 served, in band. Story 322, the Malaysia deportation
+of Myanmar nationals, carries a record summary that
+stands outside the band as the build serves it, so the
+gate text was written whole from the record's summary
+as the News desk supplied it (the 1,450 deported, the
+33 children, the three Myanmar navy ships, and the
+December plan all standing, with the record's hedge on
+the plan's figure: more than 6,500), and passed at the
+gate on the served measure: 152 served, in band. Both
+entries stand filed under the hand operation of order
+GZ-2026-12-07-0040 for the rerun, and the run's verdict
+rides on the served pages read back whole.
+
 ## Standing to land through this road
 
 Further batches of the gate's rewrites (the queue behind this

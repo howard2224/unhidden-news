@@ -6,8 +6,6 @@ script. The Space stays the living desk surface and the source of
 record for every story; this site renders from the desk's story
 output and never edits a story on its own side.
 
-Unhidden News is not a normal news outlet and does not just serve information. We are here to uncover darkness and to bring out the light. We are trying to right the wrongs. Money coverage runs only when it fits within uncovering what is being hidden; bare money information does not run. Boring headlines do not run.
-
 ## One pass, end to end
 
 ### 1. Pull
@@ -680,6 +678,18 @@ landed at about 9:24 AM, ahead of the ruling, verified
 once on the profile, and stands in the landed set under
 the ruling's own terms; no share ran after the ruling,
 and shares landed before the ruling stand as they landed.
+
+The X exception (Will's ruling, 2026-12-07, ~12:13 CT:
+X posts run link-free.): on X, no article link stands
+inside the post, so no per-post charge rides on it. The
+post keeps the standing shape (the story's own
+photograph with its credit in the text, Bolt's Take
+whole and leading, the description beside it), and the
+post text ends by sending readers to the link in the
+bio; the X profile's website field holds the news
+site. Every other platform keeps the standing shape
+with the article link alongside. The funding call on
+job J8 closes on this ruling; no funding spent.
 
 Story 119's image (note, 2026-12-03): story 119 stands on
 the house card by the standing rule; its record carries no

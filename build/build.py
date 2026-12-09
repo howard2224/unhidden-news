@@ -212,7 +212,7 @@ LINK_NOTES_PATH = BUILD_DIR / "source-link-notes.json"
 # never a record edit, and the record itself is never edited
 # from this desk. One entry per story, keyed by the story's
 # id, carrying the field values it cures (meta_description,
-# published_date, headline) with the value's source named on
+# published_date, headline, summary) with the value's source named on
 # the entry. The builder consults the overlay ahead of the
 # record's own fields for those fields at serve time and at census
 # time, so the served, the stored for census, and the
@@ -1457,11 +1457,15 @@ def story_desc(art):
     """Wording item 2 (2026-12-03): a story's schema description
     carries the story's own summary whole, and this helper is the
     source text the schema slot reads from. No sentence is
-    invented or reworded here. The words are the record's own,
-    whole. (The head's meta slots read meta_desc below: the
+    invented or reworded here. The words are the summary of
+    record, whole: the record-cure overlay's cured summary
+    where one stands, else the record's own summary, read
+    through summary_of so the schema, the summary road under
+    the head description, and every served summary stay one
+    text. (The head's meta slots read meta_desc below: the
     description of record where one stands, else this summary
     trimmed under traffic plan MOVE 4.)"""
-    return " ".join(str(art.get("summary") or "").split())
+    return summary_of(art)
 
 
 # Traffic plan MOVE 4 (2026-12-03): a story's meta description
@@ -1522,7 +1526,7 @@ def meta_desc(art):
     string.
 
     Where no description of record stands, the standing trim
-    road serves: the record's own summary (story_desc), trimmed
+    road serves: the story's served summary (story_desc), trimmed
     in the builder to the MOVE 4 band where it runs longer. The
     band is measured on the SERVED form, the escaped text that
     stands in the page's head: esc turns an apostrophe into
@@ -1889,7 +1893,7 @@ def load_cures():
     """Record cures (build/source-cures.json): supplied field
     values for standing stories, one entry per story, each
     entry carrying the fields it cures (meta_description,
-    published_date, and headline in this form) with the
+    published_date, headline, and summary in this form) with the
     value's source named on the entry. The Space record
     offers no action that
     writes a supplied field onto a standing story, so the
@@ -1937,6 +1941,16 @@ def cured_headline(art):
     return " ".join(str(entry.get("headline") or "").split())
 
 
+def cured_summary(art):
+    """The overlay's cured summary for the story, where an
+    entry stands carrying a non-empty one; else an empty
+    string, and the record's own summary stands."""
+    entry = cure_entry(art)
+    if entry is None:
+        return ""
+    return " ".join(str(entry.get("summary") or "").split())
+
+
 def headline_of(art):
     """The story's headline as the build serves and measures
     it: the record-cure overlay's cured headline where one
@@ -1956,6 +1970,25 @@ def headline_of(art):
     if cured:
         return cured
     return str(art.get("headline") or "")
+
+
+def summary_of(art):
+    """The story's summary as the build serves and measures
+    it: the record-cure overlay's cured summary where one
+    stands (cured_summary, landed as entries in
+    build/source-cures.json), else the record's own summary,
+    whitespace normalized either way. Every surface the
+    story's summary serves reads through here (the story and
+    article pages' summary paragraphs, the card and lead
+    summaries, the schema description and the summary road
+    under the head description through story_desc, and the
+    feed description), and the census reads the served
+    summary through here, so the served text and the
+    measured text stay one text."""
+    cured = cured_summary(art)
+    if cured:
+        return cured
+    return " ".join(str(art.get("summary") or "").split())
 
 
 def published_date_of(art):
@@ -3488,7 +3521,7 @@ def card_html(art, house_idx, good_news=False, headline_href=None,
             story_image_html(art, loading=image_loading),
             head,
             f'<{tag}><a href="{href}">{esc(headline_of(art))}</a></{tag}>',
-            f'<p class="sum open">{esc(art.get("summary"))}</p>',
+            f'<p class="sum open">{esc(summary_of(art))}</p>',
             meta_line(art),
         ]
         if not light:
@@ -3498,7 +3531,7 @@ def card_html(art, house_idx, good_news=False, headline_href=None,
             story_image_html(art, loading=image_loading),
             kicker_row(art.get("beat"), art),
             f'<h3><a href="{href}">{esc(headline_of(art))}</a></h3>',
-            f'<p class="sum clamp3">{esc(art.get("summary"))}</p>',
+            f'<p class="sum clamp3">{esc(summary_of(art))}</p>',
             meta_line(art),
         ]
         if light:
@@ -3682,7 +3715,7 @@ def render_index(articles, settings, build_now, day_arts=None,
         kicker_row(f"{lead.get('beat')} \u00b7 Lead story", lead,
                    f'<span class="imp">Importance {esc(lead.get("importance"))}/10</span>' + date_span(lead)),
         f'<h2><a href="{lead_href}">{esc(headline_of(lead))}</a></h2>',
-        f'<p class="lead-sum clamp3 measure66">{esc(lead.get("summary"))}</p>',
+        f'<p class="lead-sum clamp3 measure66">{esc(summary_of(lead))}</p>',
         meta_line(lead),
     ])
     blind_cards = "\n".join(
@@ -3893,7 +3926,7 @@ def render_story(art, articles, settings, build_now, article_ids=None):
 {story_image_html(art, "lead")}
 {kicker_row(f"{art.get('beat')} \u00b7 Story page", art, f'<span class="imp">Importance {esc(art.get("importance"))}/10</span>' + date_span(art))}
 <h1>{esc(headline_of(art))}</h1>
-<p class="sum measure66">{esc(art.get('summary'))}</p>
+<p class="sum measure66">{esc(summary_of(art))}</p>
 <div class="stack-xs">{meta_line(art)}</div>
 <div class="stack" style="max-width:576px">{coverage_html(art, True)}</div>
 <div class="stack" style="max-width:672px">{take_html(art, "lead")}</div>
@@ -4027,7 +4060,7 @@ def render_article(art, articles, article_ids, settings, build_now):
 {kicker_row(f"{art.get('beat')} \u00b7 Article", art, f'<span class="imp">Importance {esc(art.get("importance"))}/10</span>' + date_span(art))}
 <h1>{esc(headline_of(art))}</h1>
 <h2 class="sub">The story</h2>
-<p class="sum measure66">{esc(art.get('summary'))}</p>
+<p class="sum measure66">{esc(summary_of(art))}</p>
 <div class="stack-xs">{meta_line(art)}</div>
 <h2 class="sub">Who covered it, and who missed it</h2>
 <div class="stack" style="max-width:576px">{coverage_html(art, True)}</div>
@@ -4138,7 +4171,7 @@ def render_good_news(gn_all, all_articles, settings, build_now,
 {story_image_html(lead, "lead")}
 {kicker_row(f"{lead.get('country') or 'World'} \u00b7 Top good news", lead, extra)}
 <h2><a href="{headline_href_for(lead, article_ids)}">{esc(headline_of(lead))}</a></h2>
-<p class="sum" style="margin:12px 0 0;max-width:768px;font-size:17px;line-height:27px;color:var(--body)">{esc(lead.get('summary'))}</p>
+<p class="sum" style="margin:12px 0 0;max-width:768px;font-size:17px;line-height:27px;color:var(--body)">{esc(summary_of(lead))}</p>
 <div class="stack-xs">{meta_line(lead)}</div>
 <div class="stack" style="max-width:672px">{take_html(lead, "lead")}</div>
 <div class="stack" style="max-width:768px">{receipt_html(lead)}</div>
@@ -4346,7 +4379,7 @@ def render_feed(articles, article_ids=None, ledger_dates=None):
             f"<link>{canon}</link>"
             f'<guid isPermaLink="true">{canon}</guid>'
             + (f"<pubDate>{pub}</pubDate>" if pub else "")
-            + f"<description>{esc(art.get('summary'))}</description>"
+            + f"<description>{esc(summary_of(art))}</description>"
             "</item>"
         )
     return (
@@ -4888,7 +4921,7 @@ def main():
         # desk's full SEO pass of 2026-12-03 read them on the
         # live site.) The band's whole rule: the ceiling
         # (META_DESC_MAX) binds every description, and the floor
-        # (META_DESC_MIN) binds only where the record's summary
+        # (META_DESC_MIN) binds only where the story's summary
         # runs longer than the band AND a sentence end stands
         # inside the window; where none stands the cut runs
         # short from the last sentence end before the window,
@@ -4945,7 +4978,7 @@ def main():
                 failures.append(f'{art["id"]}:reader-date-not-in-metaline')
         if '<meta property="og:type" content="article">' not in text:
             failures.append(f'{art["id"]}:og-type-not-article')
-        if len(" ".join(str(art.get("summary") or "").split())) > 300:
+        if len(summary_of(art)) > 300:
             desc_truncated_before += 1
         m = re.search(
             r'<script type="application/ld\+json">(.*?)</script>', text, re.S)
@@ -5223,7 +5256,7 @@ def main():
             continue
         atext = apath.read_text(encoding="utf-8")
         canon = article_url(art)
-        if esc(art.get("summary")) not in atext:
+        if esc(summary_of(art)) not in atext:
             failures.append(f'{art["id"]}:article-summary-not-whole')
         if esc(art.get("verification_note")) not in atext:
             failures.append(f'{art["id"]}:article-check-note-missing')

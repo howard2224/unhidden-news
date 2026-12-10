@@ -3400,18 +3400,17 @@ def coverage_html(art, measure=False):
 def take_html(art, variant="feed", article=False):
     if not art.get("commentary"):
         return ""
-    # The section heading and the standing line (Will's rulings,
-    # 2026-12-09): on article pages the section stands renamed
-    # "Commentary" until videos can put Bolt on screen as a
-    # character, and the anchor's standing line renders nowhere
-    # at the head of the commentary; the morning's standing-line
-    # order stands superseded whole. Every other surface that
-    # renders a Take (story pages, cards, the Good News lead)
-    # keeps the "Bolt's Take" heading and its form. The served
+    # The section heading and the standing line (the settled
+    # form, Writing gate settlement and Will's correction,
+    # 2026-12-09): the heading reads "Our AI, Bolt's Take" on
+    # every website surface this function serves, article pages,
+    # story pages, cards, and the Good News lead alike, and the
+    # anchor's standing line stands retired whole, rendering
+    # nowhere at the head of the commentary. The served
     # commentary reads through commentary_of, which strips the
     # standing line where a record carries the line at the head
     # of its stored commentary; the record is never edited.
-    kicker = "Commentary"
+    kicker = "Our AI, Bolt's Take"
     if variant == "lead":
         return (
             '<div class="take-lead">'

@@ -630,6 +630,35 @@ served, in band. The entry stands filed under order
 GZ-2026-12-10-0020 for the article build, and the run's
 verdict rides on the served page read back whole.
 
+## Standing entry (stories 373 and 374, 2026-12-10)
+
+The Writing gate's filing of 2026-12-10
+(news-stories-373-374-descriptions-gate-thoth-2026-12-10.md)
+stands as two entries, each carrying a meta_description
+only. Story 373, Judge Noel Wise's ruling on the ICE
+body camera videos, carries a record with no stored
+meta_description, so the gate text was written whole
+from the record's summary as the News desk supplied it,
+the ruling, the unsealed filing, and the rejected leak
+claim standing as the order carries them, and passed at
+the gate on the served measure: 153 served, in band.
+Story 374, Nvidia's delayed 10-Q and the Megaspeed
+subpoena, carries a record with no stored
+meta_description, so the gate text was written whole
+from the record's summary as the News desk supplied it,
+the subpoena and the probes standing as the filing
+discloses them, and passed at the gate on the served
+measure: 153 served, in band (raw 148, the served count
+carrying the one apostrophe's escape growth). Cure of
+record, 2026-12-10: the text first filed carried the
+curly apostrophe, which the builder serves literally,
+and the served measure fell to 148, under the floor;
+the words stand unchanged and the apostrophe stands in
+the straight form the count of record assumes. Both
+entries stand filed under the 06:42 cycle cure of
+2026-12-10 for the completion builds, and the run's
+verdict rides on the served pages read back whole.
+
 ## Standing to land through this road
 
 Further batches of the gate's rewrites (the queue behind this

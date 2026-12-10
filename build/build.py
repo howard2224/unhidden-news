@@ -3401,16 +3401,18 @@ def take_html(art, variant="feed", article=False):
     if not art.get("commentary"):
         return ""
     # The section heading and the standing line (the settled
-    # form, Writing gate settlement and Will's correction,
-    # 2026-12-09): the heading reads "Our AI, Bolt's Take" on
-    # every website surface this function serves, article pages,
-    # story pages, cards, and the Good News lead alike, and the
-    # anchor's standing line stands retired whole, rendering
-    # nowhere at the head of the commentary. The served
-    # commentary reads through commentary_of, which strips the
-    # standing line where a record carries the line at the head
-    # of its stored commentary; the record is never edited.
-    kicker = "Our AI, Bolt's Take"
+    # site form, Writing gate re-settlement and Will's ruling
+    # of 2026-12-09 at 14:02 CT): the heading reads "Commentary"
+    # on every website surface this function serves, article
+    # pages, story pages, cards, and the Good News lead alike,
+    # whole and alone, with no label line under the heading,
+    # and the anchor's standing line stands retired whole,
+    # rendering nowhere at the head of the commentary. The
+    # served commentary reads through commentary_of, which
+    # strips the standing line where a record carries the line
+    # at the head of its stored commentary; the record is never
+    # edited.
+    kicker = "Commentary"
     if variant == "lead":
         return (
             '<div class="take-lead">'

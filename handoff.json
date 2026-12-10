@@ -1,17 +1,17 @@
 {
   "schema": "unhidden-news-handoff/1",
   "read_first": "AGENTS.md",
-  "updated_at": "2026-12-09T15:24:44Z",
-  "updated_at_central": "2026-12-09 9:24 AM CT",
+  "updated_at": "2026-12-10T04:12:46Z",
+  "updated_at_central": "2026-12-09 10:12 PM CT",
   "last_run": {
-    "mode": "social",
-    "at": "2026-12-09T15:24:42Z",
-    "at_central": "2026-12-09 9:24 AM CT",
+    "mode": "publish",
+    "at": "2026-12-10T04:12:18Z",
+    "at_central": "2026-12-09 10:12 PM CT",
     "result": "FAIL",
     "failures": [
       "gate: primer (roster and house rules) exited 1",
       "gate: file this run as an order exited 1",
-      "gate: allow social exited 1"
+      "gate: allow publish exited 1"
     ]
   },
   "pick": {
@@ -22,24 +22,24 @@
     "last_applied_at_central": "2026-12-06 9:57 AM CT",
     "batch_waiting_to_be_entered": false,
     "overdue": true,
-    "next_pick_slot": "2026-12-09T18:50:00Z",
-    "next_publish_slot": "2026-12-09T19:20:00Z"
+    "next_pick_slot": "2026-12-10T06:50:00Z",
+    "next_publish_slot": "2026-12-10T07:20:00Z"
   },
   "site": {
-    "published_today": 4,
+    "published_today": 13,
     "daily_cap": 12
   },
   "investigator_runs_logged": 0,
   "engagement_watch_today": "NOT RUN",
   "next": [
     {
-      "what": "The pick is overdue: no new picks batch since the last one was entered 71.5 hours ago. Do the pick now, as PICKS.md says: read the shortlist, choose up to 12, write each headline, summary and Take, push picks.json to news-picks.",
+      "what": "The pick is overdue: no new picks batch since the last one was entered 84.3 hours ago. Do the pick now, as PICKS.md says: read the shortlist, choose up to 12, write each headline, summary and Take, push picks.json to news-picks.",
       "command": "git fetch origin news-picks pipeline-state && git show origin/pipeline-state:shortlist.md"
     }
   ],
   "blocked": [
     {
-      "what": "The last social run ended RESULT: FAIL: gate: primer (roster and house rules) exited 1; gate: file this run as an order exited 1; gate: allow social exited 1",
+      "what": "The last publish run ended RESULT: FAIL: gate: primer (roster and house rules) exited 1; gate: file this run as an order exited 1; gate: allow publish exited 1",
       "owner": "any AI: follow RUNBOOK.md, 'When a step fails'",
       "kind": "operational"
     },
@@ -59,7 +59,7 @@
       "kind": "operational"
     },
     {
-      "what": "Social lanes that do not post from the repo road: facebook, threads, instagram, linkedin, tiktok, substack, bluesky, mastodon, reddit, pinterest, medium, rumble, discord, tumblr, telegram. Switched on in social.json: facebook, threads, instagram, x. Facebook and Threads ride through the house connector lanes, outside this repo.",
+      "what": "Social lanes that do not post from the repo road: bluesky, x, facebook, telegram, mastodon. Switched on in social.json: none. Facebook and Threads ride through the house connector lanes, outside this repo.",
       "owner": "Will: which platforms, and their secrets (names in RUNBOOK.md, 'Secrets')",
       "kind": "will_decision"
     },
@@ -81,67 +81,35 @@
   ],
   "social": [
     {
-      "platform": "facebook",
-      "enabled_in_social_json": true,
-      "repo_road": "OFF",
-      "repo_road_reason": "waiting for repo secrets: FACEBOOK_PAGE_TOKEN",
-      "schedule_state": "riding",
-      "adapter_in_repo": true
-    },
-    {
-      "platform": "threads",
-      "enabled_in_social_json": true,
-      "repo_road": "OFF",
-      "repo_road_reason": "no adapter built for threads yet",
-      "schedule_state": "riding",
-      "adapter_in_repo": false
-    },
-    {
-      "platform": "instagram",
-      "enabled_in_social_json": true,
-      "repo_road": "OFF",
-      "repo_road_reason": "waiting for repo secrets: FACEBOOK_PAGE_TOKEN",
-      "schedule_state": "gated",
-      "adapter_in_repo": true
-    },
-    {
-      "platform": "x",
-      "enabled_in_social_json": true,
-      "repo_road": "ON",
-      "repo_road_reason": "",
-      "schedule_state": "standing-but-not-yet-riding",
-      "adapter_in_repo": true
-    },
-    {
-      "platform": "linkedin",
-      "enabled_in_social_json": false,
-      "repo_road": "OFF",
-      "repo_road_reason": "no adapter built for linkedin yet",
-      "schedule_state": "gated",
-      "adapter_in_repo": false
-    },
-    {
-      "platform": "tiktok",
-      "enabled_in_social_json": false,
-      "repo_road": "OFF",
-      "repo_road_reason": "no adapter built for tiktok yet",
-      "schedule_state": "gated",
-      "adapter_in_repo": false
-    },
-    {
-      "platform": "substack",
-      "enabled_in_social_json": false,
-      "repo_road": "OFF",
-      "repo_road_reason": "no adapter built for substack yet",
-      "schedule_state": "standing-but-not-yet-riding",
-      "adapter_in_repo": false
-    },
-    {
       "platform": "bluesky",
       "enabled_in_social_json": false,
       "repo_road": "OFF",
       "repo_road_reason": "switched off in pipeline/social.json; also waiting for repo secrets: BLUESKY_HANDLE, BLUESKY_APP_PASSWORD",
       "schedule_state": "presence only",
+      "adapter_in_repo": true
+    },
+    {
+      "platform": "x",
+      "enabled_in_social_json": false,
+      "repo_road": "OFF",
+      "repo_road_reason": "switched off in pipeline/social.json",
+      "schedule_state": "standing-but-not-yet-riding",
+      "adapter_in_repo": true
+    },
+    {
+      "platform": "facebook",
+      "enabled_in_social_json": false,
+      "repo_road": "OFF",
+      "repo_road_reason": "switched off in pipeline/social.json; also waiting for repo secrets: FACEBOOK_PAGE_TOKEN",
+      "schedule_state": "riding",
+      "adapter_in_repo": true
+    },
+    {
+      "platform": "telegram",
+      "enabled_in_social_json": false,
+      "repo_road": "OFF",
+      "repo_road_reason": "switched off in pipeline/social.json; also waiting for repo secrets: TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID",
+      "schedule_state": null,
       "adapter_in_repo": true
     },
     {
@@ -151,62 +119,6 @@
       "repo_road_reason": "switched off in pipeline/social.json; also waiting for repo secrets: MASTODON_URL, MASTODON_TOKEN",
       "schedule_state": "presence only",
       "adapter_in_repo": true
-    },
-    {
-      "platform": "reddit",
-      "enabled_in_social_json": false,
-      "repo_road": "OFF",
-      "repo_road_reason": "no adapter built for reddit yet",
-      "schedule_state": "presence only",
-      "adapter_in_repo": false
-    },
-    {
-      "platform": "pinterest",
-      "enabled_in_social_json": false,
-      "repo_road": "OFF",
-      "repo_road_reason": "no adapter built for pinterest yet",
-      "schedule_state": "presence only",
-      "adapter_in_repo": false
-    },
-    {
-      "platform": "medium",
-      "enabled_in_social_json": false,
-      "repo_road": "OFF",
-      "repo_road_reason": "no adapter built for medium yet",
-      "schedule_state": "presence only",
-      "adapter_in_repo": false
-    },
-    {
-      "platform": "rumble",
-      "enabled_in_social_json": false,
-      "repo_road": "OFF",
-      "repo_road_reason": "no adapter built for rumble yet",
-      "schedule_state": "presence only",
-      "adapter_in_repo": false
-    },
-    {
-      "platform": "discord",
-      "enabled_in_social_json": false,
-      "repo_road": "OFF",
-      "repo_road_reason": "no adapter built for discord yet",
-      "schedule_state": "presence only",
-      "adapter_in_repo": false
-    },
-    {
-      "platform": "tumblr",
-      "enabled_in_social_json": false,
-      "repo_road": "OFF",
-      "repo_road_reason": "no adapter built for tumblr yet",
-      "schedule_state": "presence only",
-      "adapter_in_repo": false
-    },
-    {
-      "platform": "telegram",
-      "enabled_in_social_json": false,
-      "repo_road": "OFF",
-      "repo_road_reason": "switched off in pipeline/social.json; also waiting for repo secrets: TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID",
-      "schedule_state": null,
-      "adapter_in_repo": true
     }
   ],
   "gate": {
@@ -215,12 +127,12 @@
     "last_order_status": "UNREACHABLE",
     "last_order_client": null,
     "last_order_route_line": null,
-    "last_order_opened_at": "2026-12-09T15:24:42Z",
+    "last_order_opened_at": "2026-12-10T04:12:18Z",
     "gated_steps": {
-      "social": {
+      "publish": {
         "allowed": false,
         "reason": "the gate order stands UNREACHABLE: no gate credential (GZ_GATE_CREDENTIAL or GZ_GATE_CREDENTIAL_FILE)",
-        "at": "2026-12-09T15:24:42Z"
+        "at": "2026-12-10T04:12:43Z"
       }
     },
     "primer": "gate/primer.md on pipeline-state",

@@ -1,20 +1,188 @@
 {
-  "shortlist_id": "2026-12-09T14:43Z",
-  "made_at": "2026-12-09T14:43:13Z",
+  "shortlist_id": "2026-12-10T04:12Z",
+  "made_at": "2026-12-10T04:12:30Z",
   "pick_count": 12,
   "how_to_pick": "Read PICKS.md on the main branch. Pick up to pick_count stories, best first, write picks.json on the news-picks branch, add a line to PICKS-LOG.md there, push.",
-  "candidate_count": 285,
+  "candidate_count": 303,
   "candidates": [
     {
-      "key": "7eba362635052c32",
-      "title": "SC rejects Sara Duterte petition on impeachment voting threshold",
-      "text": "The Supreme Court junks the consolidated petitions of the Vice President and senator judges Robin Padilla and Bong Go by a majority vote",
+      "key": "15965bb6f1df9116",
+      "title": "Suspects in Noorizwan death case to be charged with manslaughter",
+      "text": "UPDATED 10.45AM | However, it is not clear who and how many will face charges.",
+      "source": "Malaysiakini",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-10T02:12:36Z",
+      "url": "https://www.malaysiakini.com/news/916202-suspects-in-noorizwan-death-case-to-be-charged-with-manslaughter",
+      "image_url": "https://s.malaysiakini.com/i/URTxDQtui5eapBpqb8i4UnTmUGE=/900x0/filters:strip_exif()/file/attachments/orphans/453234432234324_895682.png",
+      "carried_by": [
+        "Malaysiakini"
+      ],
+      "rule_score": 11,
+      "why_ranked": {
+        "tier": 4,
+        "controversy words": 2,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "062a603b78e50c63",
+      "title": "U.S. Regulator Files Civil Suit Against Kazakh Tycoon and His Firm for Alleged Fraud",
+      "text": "The U.S. Securities and Exchange Commission alleges in a civil suit that Freedom Holding and its founder misled investors and concealed liabilities that have grown to nearly $4 billion. The company denies the allegations.",
+      "source": "OCCRP",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2026-12-09T18:03:00Z",
+      "url": "https://www.occrp.org/en/news/us-regulator-files-civil-suit-against-kazakh-tycoon-and-his-firm-for-alleged-fraud",
+      "image_url": "https://www.occrp.org/processed/containers/assets/news/usa-securities-exchange.jpg/d7800ccbbbb2dab3f2e5081379081286/usa-securities-exchange.jpg",
+      "carried_by": [
+        "OCCRP"
+      ],
+      "rule_score": 11,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 3,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "5928330b8c56ff53",
+      "title": "Rappler Recap: Anti-corruption protest tells gov’t the people are still watching",
+      "text": "Despite drawing a smaller crowd, protesters say they are not letting up in the fight against corruption, reminding government that the people are still watching",
       "source": "Rappler",
       "source_kind": "ground",
       "beat": "World & Underreported",
-      "published": "2026-12-09T10:44:46Z",
-      "url": "https://www.rappler.com/philippines/supreme-court-rejects-sara-duterte-petition-impeachment-voting-threshold/",
-      "image_url": "https://www.rappler.com/tachyon/2026/10/sara-duterte-arraignment-qc-rtc-october-9-2026-002-scaled.jpg",
+      "published": "2026-12-10T03:48:17Z",
+      "url": "https://www.rappler.com/philippines/recap-anti-corruption-protest-december-2026/",
+      "image_url": "https://www.youtube.com/embed/kQbKHNTXFRM",
+      "carried_by": [
+        "Rappler"
+      ],
+      "rule_score": 10,
+      "why_ranked": {
+        "tier": 4,
+        "controversy words": 1,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "b5cff866f3ae5068",
+      "title": "Ilan Shor Named 2026 Organized Crime and Corruption Person of the Year; Donald Trump Receives \"Special Recognition\"",
+      "text": "On International Anti-Corruption Day, OCCRP announced that its judging panel has named fugitive Moldovan oligarch Ilan Shor the 2026 Organized Crime and Corruption Person of the Year. After playing a key role in a $1 billion bank heist in Moldova and fleeing a 15-year prison sentence to Moscow, Shor built a new model of cross-border political influence and financial engineering — funding mass vote-buying campaigns and building the A7 payment network, which moved billions to enable crime and sanctions evasion. The judges also issued a Special Recognition for Weakening the Global Fight Against Corruption to U.S. President Donald Trump, citing steps to undermine the U.S. government’s capacity to combat crime and corruption, including rollbacks to foreign bribery enforcement and white-collar crime units. Read the full profiles on our 2026 Person of the Year page .",
+      "source": "OCCRP",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2026-12-09T08:39:00Z",
+      "url": "https://www.occrp.org/en/announcement/ilan-shor-named-2026-organized-crime-and-corruption-person-of-the-year-donald-trump-receives-special-recognition",
+      "image_url": "https://www.occrp.org/processed/containers/assets/poy-shor-header-bgimg.png/df7a9ea6f2efbfcc205034fbe7fcde97/poy-shor-header-bgimg.png",
+      "carried_by": [
+        "OCCRP"
+      ],
+      "rule_score": 10,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 3,
+        "few outlets": 2,
+        "fresh": 1,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "795feba38551df23",
+      "title": "YOURSAY | Justice stuck in extra time",
+      "text": "'Why drag their feet in these investigations?'",
+      "source": "Malaysiakini",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-10T03:30:00Z",
+      "url": "https://www.malaysiakini.com/news/916210-yoursay-justice-stuck-in-extra-time",
+      "image_url": "https://s.malaysiakini.com/i/duJrKUbQRSuu6pHDUBuG2G8rUag=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/7906231699e239d8130d184a4c1438bb.jpg",
+      "carried_by": [
+        "Malaysiakini"
+      ],
+      "rule_score": 10,
+      "why_ranked": {
+        "tier": 4,
+        "controversy words": 1,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "e92bbaa530dfafa3",
+      "title": "Pua: Banks should have been held criminally liable for 1MDB",
+      "text": "Ex-DAP lawmaker also calls for fine-tuning of laws on financial crimes.",
+      "source": "Malaysiakini",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-10T02:39:50Z",
+      "url": "https://www.malaysiakini.com/news/916207-pua-banks-should-have-been-held-criminally-liable-for-1mdb",
+      "image_url": "https://s.malaysiakini.com/i/i5_5QJezDusxtd8LqprVd_vKpbc=/900x0/filters:strip_exif()/file/attachments/orphans/podcast14_947253.png",
+      "carried_by": [
+        "Malaysiakini"
+      ],
+      "rule_score": 10,
+      "why_ranked": {
+        "tier": 4,
+        "controversy words": 1,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "d668d76378f69977",
+      "title": "Nvidia slashes Huang’s salary to $1 as chipmaker details mounting legal woes",
+      "text": "The firm faces risks, including investigations related to potential export violations and corporate governance issues, particularly concerning Huang's personal relationships and a cloud customer under scrutiny for smuggling",
+      "source": "Rappler",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-10T01:58:39Z",
+      "url": "https://www.rappler.com/technology/nvidia-slashes-huang-salary-mounting-legal-woes/",
+      "image_url": "https://www.rappler.com/tachyon/2026/11/jensen-huang-berlin-october-19-2026-reuters.jpg",
       "carried_by": [
         "Rappler"
       ],
@@ -26,12 +194,6 @@
         "fresh": 2,
         "photo": 1
       },
-      "floor": {
-        "passes": true,
-        "sign_points": 2,
-        "minimum": 2,
-        "reason": "2 sign points, floor 2"
-      },
       "found_by": "feed",
       "scout": null,
       "sidelined": null,
@@ -40,15 +202,15 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "4210c79cf88331d3",
-      "title": "Shah Alam councillors rock the boat over flood woes, MB says give mayor space",
-      "text": "There have been calls for mayor to be replaced over flood management issues.",
+      "key": "b68ae590bf89abd0",
+      "title": "DAP MP hails teen facing threats for exposing SPM leak a role model, urges protection",
+      "text": "Student's courage should be commended, not repaid with hostility, says Lip Eng.",
       "source": "Malaysiakini",
       "source_kind": "ground",
       "beat": "World & Underreported",
-      "published": "2026-12-09T13:04:16Z",
-      "url": "https://www.malaysiakini.com/news/916182-shah-alam-councillors-rock-the-boat-over-flood-woes-mb-says-give-mayor-space",
-      "image_url": "https://s.malaysiakini.com/i/usn-IhwIAZk9YOFqr9mZwqAUJac=/900x0/filters:strip_exif()/file/attachments/orphans/AmirudinShari22_348088.png",
+      "published": "2026-12-10T01:38:25Z",
+      "url": "https://www.malaysiakini.com/news/916201-dap-mp-hails-teen-facing-threats-for-exposing-spm-leak-a-role-model-urges-protection",
+      "image_url": "https://s.malaysiakini.com/i/C52pY52Gbh48U622PR6t3fdJ8IU=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/05/8592f1adf481b8f92f69bddfe724a626.jpg",
       "carried_by": [
         "Malaysiakini"
       ],
@@ -60,12 +222,6 @@
         "fresh": 2,
         "photo": 1
       },
-      "floor": {
-        "passes": false,
-        "sign_points": 1,
-        "minimum": 2,
-        "reason": "only 1 hidden or controversial sign points, the floor is 2: routine news, not published"
-      },
       "found_by": "feed",
       "scout": null,
       "sidelined": null,
@@ -74,99 +230,25 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "d8196435c9081ad8",
-      "title": "AI agents could become new entry points for cyberattacks – report",
-      "text": "AI agents are set to shake up business operations by 2027, but cybersecurity firm Fortinet warns of emerging threats as attackers target these systems, exploiting their access to sensitive information and expanding the insider threat landscape",
-      "source": "Rappler",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-09T11:43:26Z",
-      "url": "https://www.rappler.com/technology/ai-agents-new-entry-points-cyberattacks/",
-      "image_url": "https://www.rappler.com/tachyon/2026/12/google-encryption-reuters-dec-8-scaled.jpg",
-      "carried_by": [
-        "Rappler"
-      ],
-      "rule_score": 10,
-      "why_ranked": {
-        "tier": 4,
-        "controversy words": 1,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "floor": {
-        "passes": false,
-        "sign_points": 1,
-        "minimum": 2,
-        "reason": "only 1 hidden or controversial sign points, the floor is 2: routine news, not published"
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "fd5309a935bd0b6f",
-      "title": "Court grants Mukhriz interim stay on RM5m tax notice",
-      "text": "Application allowed conditionally, no order on costs.",
-      "source": "Malaysiakini",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-09T07:10:00Z",
-      "url": "https://www.malaysiakini.com/news/916139-court-grants-mukhriz-interim-stay-on-rm5m-tax-notice",
-      "image_url": "https://s.malaysiakini.com/i/yYDrBMA7X4VRNdfLowzU6qDaOZs=/900x0/filters:strip_exif()/file/attachments/orphans/image10_598107.jpeg",
-      "carried_by": [
-        "Malaysiakini"
-      ],
-      "rule_score": 10,
-      "why_ranked": {
-        "tier": 4,
-        "controversy words": 1,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "floor": {
-        "passes": false,
-        "sign_points": 1,
-        "minimum": 2,
-        "reason": "only 1 hidden or controversial sign points, the floor is 2: routine news, not published"
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "a71c033461dc839a",
-      "title": "Appeal court upholds SSS officials’ N100m defamation award against SERAP, group heads to Supreme Court",
-      "text": "The appeal court held that the appellants failed to show that the trial judge acted on a wrong principle of law or wrongly exercised his discretion. The post Appeal court upholds SSS officials’ N100m defamation award against SERAP, group heads to Supreme Court appeared first on Premium Times Nigeria .",
+      "key": "38fc2e5f4a300bc1",
+      "title": "International Anti-Corruption Day: CISLAC expresses worry over graft in public finance, illicit election funding",
+      "text": "CISLAC described how corruption creates opportunities for organised crime by weakening oversight, buying protection, concealing illicit proceeds and allowing perpetrators to act with impunity. The post International Anti-Corruption Day: CISLAC expresses worry over graft in public finance, illicit election funding appeared first on Premium Times Nigeria .",
       "source": "Premium Times",
       "source_kind": "ground",
       "beat": "World & Underreported",
-      "published": "2026-12-08T22:34:07Z",
-      "url": "https://www.premiumtimesng.com/news/top-news/931162-appeal-court-upholds-sss-officials-n100m-defamation-award-against-serap-group-heads-to-supreme-court.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/02/Untitled-design-69.jpg",
+      "published": "2026-12-09T20:49:17Z",
+      "url": "https://www.premiumtimesng.com/news/top-news/931370-international-anti-corruption-day-cislac-expresses-worry-over-graft-in-public-finance-illicit-election-funding.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/07/732401323_897680705985535_8804836448603704664_n.jpg",
       "carried_by": [
         "Premium Times"
       ],
-      "rule_score": 10,
+      "rule_score": 11,
       "why_ranked": {
         "tier": 4,
         "controversy words": 2,
         "few outlets": 2,
-        "fresh": 1,
+        "fresh": 2,
         "photo": 1
-      },
-      "floor": {
-        "passes": true,
-        "sign_points": 2,
-        "minimum": 2,
-        "reason": "2 sign points, floor 2"
       },
       "found_by": "feed",
       "scout": null,
@@ -176,99 +258,25 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "f56044220b926f39",
-      "title": "DR Congo: UNICEF issues emergency tender to secure Bundibugyo virus vaccines amid deadly Ebola outbreak",
-      "text": "Country: Democratic Republic of the Congo Source: UN Children's Fund NEW YORK/COPENHAGEN, 8 December 2026 – UNICEF today announced that it has issued an emergency tender for the procurement of Bundibugyo virus vaccines. The tender is issued amid the largest and deadliest Ebola disease epidemic ever recorded in the Democratic Republic of the Congo (DRC). To date, more than 12,750 cases and over 6,300 deaths have been confirmed in the DRC. Children under 18 make up nearly 3,800 of confirmed cases and nearly 2,300 of deaths. Among those infected with the virus, children under five face a significantly higher risk of death, with a case fatality rate of 71 per cent, compared with 45 per cent among adults. Vaccines could play a critical role in containing the outbreak. While no licensed vaccine is currently available against Bundibugyo virus, several investigational vaccine candidates are at...",
-      "source": "ReliefWeb",
-      "source_kind": "primary",
+      "key": "975546b63e5e3119",
+      "title": "Corruption Allegations: Group asks Peter Obi to step down from presidential race",
+      "text": "Forward with Tinubu calls on the EFCC to conduct an independent investigation into the allegations against Peter Obi and make its findings public. The post Corruption Allegations: Group asks Peter Obi to step down from presidential race appeared first on Premium Times Nigeria .",
+      "source": "Premium Times",
+      "source_kind": "ground",
       "beat": "World & Underreported",
-      "published": "2026-12-08T15:33:20Z",
-      "url": "https://reliefweb.int/report/democratic-republic-congo/unicef-issues-emergency-tender-secure-bundibugyo-virus-vaccines-amid-deadly-ebola-outbreak",
-      "image_url": "https://reliefweb.int/modules/custom/reliefweb_meta/images/disaster-type/EP.png",
+      "published": "2026-12-09T17:25:34Z",
+      "url": "https://www.premiumtimesng.com/promoted/931352-corruption-allegations-group-asks-peter-obi-to-step-down-from-presidential-race.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/09/1004199605-e1790530084633.jpg",
       "carried_by": [
-        "ReliefWeb"
+        "Premium Times"
       ],
-      "rule_score": 10,
+      "rule_score": 11,
       "why_ranked": {
-        "tier": 3,
-        "controversy words": 3,
-        "few outlets": 2,
-        "fresh": 1,
-        "photo": 1
-      },
-      "floor": {
-        "passes": true,
-        "sign_points": 3,
-        "minimum": 2,
-        "reason": "3 sign points, floor 2"
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "e6bf87fea224fcc3",
-      "title": "UK Recovers More Assets Allegedly Linked to $2.3 Billion Singapore Money Laundering Case",
-      "text": "Bank accounts and three London properties \"deemed to represent the proceeds of crime\" are latest assets U.K. has recovered in connection to Singapore's largest ever money laundering case.",
-      "source": "OCCRP",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-09T13:15:00Z",
-      "url": "https://www.occrp.org/en/news/uk-recovers-assets-singapore-money-laundering-case",
-      "image_url": "https://www.occrp.org/processed/containers/assets/news/uk-tower-canary-wharf-view.jpg/613201f5c61c32bb69cf3353e10e4c38/uk-tower-canary-wharf-view.jpg",
-      "carried_by": [
-        "OCCRP"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 1,
+        "tier": 4,
+        "controversy words": 2,
         "few outlets": 2,
         "fresh": 2,
         "photo": 1
-      },
-      "floor": {
-        "passes": false,
-        "sign_points": 1,
-        "minimum": 2,
-        "reason": "only 1 hidden or controversial sign points, the floor is 2: routine news, not published"
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "9bd4b0fe98def0ba",
-      "title": "How Elon Musk and Starlink Hired Lobbyists to Pressure South Africa to Change Its Black Economic Empowerment Laws",
-      "text": "As Elon Musk attacked South Africa's laws, a politically connected lobbying firm was pushing to change the country's Black economic empowerment laws for Starlink.",
-      "source": "404 Media",
-      "source_kind": "investigative",
-      "beat": "Science & Tech",
-      "published": "2026-12-09T12:00:00Z",
-      "url": "https://www.404media.co/how-elon-musk-and-starlink-hired-lobbyists-to-pressure-south-africa-to-change-its-black-economic-empowerment-laws/",
-      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/CleanShot-2026-12-08-at-3.01.36-PM@2x.png",
-      "carried_by": [
-        "404 Media"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 1,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "floor": {
-        "passes": false,
-        "sign_points": 1,
-        "minimum": 2,
-        "reason": "only 1 hidden or controversial sign points, the floor is 2: routine news, not published"
       },
       "found_by": "feed",
       "scout": null,
@@ -297,80 +305,6 @@
         "few outlets": 2,
         "photo": 1
       },
-      "floor": {
-        "passes": true,
-        "sign_points": 3,
-        "minimum": 2,
-        "reason": "3 sign points, floor 2"
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "5654268c4623ef8d",
-      "title": "How We Identified Oklahoma Oil Wells at Risk of Expelling Toxic Wastewater",
-      "text": "The post How We Identified Oklahoma Oil Wells at Risk of Expelling Toxic Wastewater appeared first on ProPublica .",
-      "source": "ProPublica",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-09T10:10:00Z",
-      "url": "https://www.propublica.org/article/oklahoma-oil-well-purges-pollution-model",
-      "image_url": "https://www.propublica.org/wp-content/uploads/2026/11/20260927-Flynn-OK-Oil-00184_maxHeight_3000_maxWidth_3000_maxHeight_3000_maxWidth_3000.jpg?resize=2000,1333",
-      "carried_by": [
-        "ProPublica"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 1,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "floor": {
-        "passes": false,
-        "sign_points": 1,
-        "minimum": 2,
-        "reason": "only 1 hidden or controversial sign points, the floor is 2: routine news, not published"
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "f2d3fedc851a13c9",
-      "title": "Pour one out for the jobless AI agents",
-      "text": "The AI agents who can't get paid; an infamous forum for classified secrets shuts down; and RIP to a legend.",
-      "source": "404 Media",
-      "source_kind": "investigative",
-      "beat": "Science & Tech",
-      "published": "2026-12-08T15:08:50Z",
-      "url": "https://www.404media.co/pour-one-out-for-the-jobless-ai-agents/",
-      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/jesse-chan-wrk89j0Cm1E-unsplash.jpg",
-      "carried_by": [
-        "404 Media"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 3,
-        "hidden words": 2,
-        "few outlets": 2,
-        "fresh": 1,
-        "photo": 1
-      },
-      "floor": {
-        "passes": true,
-        "sign_points": 2,
-        "minimum": 2,
-        "reason": "2 sign points, floor 2"
-      },
       "found_by": "feed",
       "scout": null,
       "sidelined": null,
@@ -398,12 +332,6 @@
         "few outlets": 2,
         "photo": 1
       },
-      "floor": {
-        "passes": true,
-        "sign_points": 3,
-        "minimum": 2,
-        "reason": "3 sign points, floor 2"
-      },
       "found_by": "feed",
       "scout": null,
       "sidelined": null,
@@ -412,17 +340,17 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "bc623d13a12b4e43",
-      "title": "We Mapped Where Toxic Waste Threatens to Spew From Oklahoma Oil Wells",
-      "text": "The post We Mapped Where Toxic Waste Threatens to Spew From Oklahoma Oil Wells appeared first on ProPublica .",
-      "source": "ProPublica",
+      "key": "be07446791bf098e",
+      "title": "Violent Youth Crime Is Up in NYC. More Cops Haven’t Solved It.",
+      "text": "The attack on Liang Jie Cai came days before teen Omari Harrell died in juvenile detention. Incarcerating more kids has shown no signs of stopping youth violence. The post Violent Youth Crime Is Up in NYC. More Cops Haven’t Solved It. appeared first on The Intercept .",
+      "source": "The Intercept",
       "source_kind": "investigative",
       "beat": "Money & Power",
-      "published": "2026-12-09T10:00:00Z",
-      "url": "https://www.propublica.org/article/oklahoma-oil-gas-wells-pollution-purge-risk-map",
-      "image_url": "https://www.propublica.org/wp-content/uploads/2026/12/SOCIAL_OK-map_maxHeight_3000_maxWidth_3000.jpg?w=1546",
+      "published": "2026-12-09T18:54:47Z",
+      "url": "https://theintercept.com/2026/12/09/youth-crime-killing-nyc-liang-jie-cai-omari-harrell/",
+      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2308900402-e1796834417522.jpg?fit=5355%2C2678",
       "carried_by": [
-        "ProPublica"
+        "The Intercept"
       ],
       "rule_score": 9,
       "why_ranked": {
@@ -431,12 +359,6 @@
         "few outlets": 2,
         "fresh": 2,
         "photo": 1
-      },
-      "floor": {
-        "passes": false,
-        "sign_points": 1,
-        "minimum": 2,
-        "reason": "only 1 hidden or controversial sign points, the floor is 2: routine news, not published"
       },
       "found_by": "feed",
       "scout": null,
@@ -465,12 +387,6 @@
         "few outlets": 2,
         "photo": 1
       },
-      "floor": {
-        "passes": true,
-        "sign_points": 3,
-        "minimum": 2,
-        "reason": "3 sign points, floor 2"
-      },
       "found_by": "feed",
       "scout": null,
       "sidelined": null,
@@ -479,15 +395,15 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "cb3b9d8282617fd0",
-      "title": "Files Reveal Offshore Firms Reselling Coal From Indonesian Conglomerate — And Bankrolling Luxury Spending",
-      "text": "Indonesia’s Jhonlin Group, owned by a key backer of President Prabowo Subianto, routed coal sales through intermediaries whose operations were managed by Jhonlin staff. Those firms resold the coal at higher prices, making as much as $390 million in gross profits that were booked offshore, potentially denying the country considerable tax revenue.",
+      "key": "38cdd2486ef26ac2",
+      "title": "Ukraine Reveals First Conviction in Major Energy Graft Case",
+      "text": "A former executive of Ukraine’s state-owned nuclear power company Energoatom will avoid prison after pleading guilty and providing evidence against other suspects in a $100 million corruption case.",
       "source": "OCCRP",
       "source_kind": "investigative",
       "beat": "Money & Power",
-      "published": "2026-12-09T09:52:00Z",
-      "url": "https://www.occrp.org/en/investigation/files-reveal-offshore-firms-reselling-coal-from-indonesian-conglomerate-and-bankrolling-luxury-spending",
-      "image_url": "https://www.occrp.org/processed/containers/assets/investigations/indonesia-coal-banner.jpg/f4d29aca911ef17d34c0e5776dba7284/indonesia-coal-banner.jpg",
+      "published": "2026-12-09T17:43:00Z",
+      "url": "https://www.occrp.org/en/news/ukraine-reveals-first-conviction-in-major-energy-graft-case",
+      "image_url": "https://www.occrp.org/processed/containers/assets/news/energoatom-ukraine-workers.jpg/320b6ee6110b2ba4cff9db454e76e811/energoatom-ukraine-workers.jpg",
       "carried_by": [
         "OCCRP"
       ],
@@ -499,11 +415,33 @@
         "fresh": 2,
         "photo": 1
       },
-      "floor": {
-        "passes": false,
-        "sign_points": 1,
-        "minimum": 2,
-        "reason": "only 1 hidden or controversial sign points, the floor is 2: routine news, not published"
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "38ad55187fdbcc14",
+      "title": "Azerbaijani Opposition Leader Sentenced to 17 Years in Jail",
+      "text": "An Azerbaijani opposition leader, who criticized the country’s leadership accusing them of corruption and political repression, ended up in jail. He was accused of attempting to forcibly seize power.",
+      "source": "OCCRP",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2026-12-09T16:27:00Z",
+      "url": "https://www.occrp.org/en/news/azerbaijani-opposition-leader-sentenced-to-17-years-in-jail",
+      "image_url": "https://www.occrp.org/processed/containers/assets/news/azerbaijan-ali-karimli.jpg/1352473c2e1866b8ed67b03013f45053/azerbaijan-ali-karimli.jpg",
+      "carried_by": [
+        "OCCRP"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 1,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
       },
       "found_by": "feed",
       "scout": null,
@@ -531,12 +469,6 @@
         "controversy words": 3,
         "few outlets": 2,
         "photo": 1
-      },
-      "floor": {
-        "passes": true,
-        "sign_points": 3,
-        "minimum": 2,
-        "reason": "3 sign points, floor 2"
       },
       "found_by": "feed",
       "scout": null,
@@ -566,12 +498,6 @@
         "few outlets": 2,
         "photo": 1
       },
-      "floor": {
-        "passes": true,
-        "sign_points": 3,
-        "minimum": 2,
-        "reason": "3 sign points, floor 2"
-      },
       "found_by": "feed",
       "scout": null,
       "sidelined": null,
@@ -580,132 +506,25 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "5943b77463bc49e8",
-      "title": "2027: ADP secretary defends suspension of national chairman amid leadership crisis",
-      "text": "The two party officials gave conflicting accounts of the chairman’s tenure and allegations of anti-party activities during separate appearances on Channels Television’s Sunrise Daily The post 2027: ADP secretary defends suspension of national chairman amid leadership crisis appeared first on Premium Times Nigeria .",
-      "source": "Premium Times",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-09T14:38:39Z",
-      "url": "https://www.premiumtimesng.com/news/top-news/931313-2027-adp-secretary-defends-suspension-of-national-chairman-amid-leadership-crisis.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/12/Untitled-Design-69.png",
-      "carried_by": [
-        "Premium Times"
-      ],
-      "rule_score": 10,
-      "why_ranked": {
-        "tier": 4,
-        "hidden words": 1,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "floor": {
-        "passes": false,
-        "sign_points": 1,
-        "minimum": 2,
-        "reason": "only 1 hidden or controversial sign points, the floor is 2: routine news, not published"
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "dfee031c8b38dc24",
-      "title": "SEC Charges Recently Extradited Russian National in $40 Million Fake CD Investment Scheme",
-      "text": "The Securities and Exchange Commission today charged Viacheslav Slabenko, a Russian national who was recently extradited to the United States, for his alleged role in a long-running fraudulent scheme that used websites offering fake certificates of…",
-      "source": "SEC",
-      "source_kind": "primary",
-      "beat": "Money & Power",
-      "published": "2026-12-07T17:58:00Z",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-124-sec-charges-recently-extradited-russian-national-40-million-fake-cd-investment-scheme",
-      "image_url": "https://www.sec.gov/files/styles/open_graph/public/images/social-media-card-press-release.png?itok=1Ho6-daG",
-      "carried_by": [
-        "SEC"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 3,
-        "few outlets": 2,
-        "photo": 1
-      },
-      "floor": {
-        "passes": true,
-        "sign_points": 3,
-        "minimum": 2,
-        "reason": "3 sign points, floor 2"
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "4c59c722a5b13b79",
-      "title": "Mozambique | Drought - Early Action Summary 27/11/2026 (EAP №: EAP2023CR02, Operation №: MDR00001)",
-      "text": "Country: Mozambique Source: International Federation of Red Cross and Red Crescent Societies Please refer to the attached file. SUMMARY OF THE EARLY ACTION PROTOCOL The IFRC Disaster Response Emergency Fund (DREF) has approved a total of CHF 949,999 for the implementation of the Mozambique Red Cross Drought EAP. The approved amount consists of an allocation of CHF 552,307 for readiness and prepositioning and CHF 397,692 allocated to implement early actions once the defined triggers are met. Allocations are made from the Anticipatory Pillar of the DREF, under the DREF appeal code MDR00001. Unearmarked contributions to DREF are encouraged to guarantee enough funding is available for the Early Action Protocols being developed. Mozambique is highly vulnerable to different climate hazards, and the most common and recurring ones are floods, cyclones, and droughts. The Mozambican Red Cross...",
-      "source": "ReliefWeb",
-      "source_kind": "primary",
-      "beat": "World & Underreported",
-      "published": "2026-12-09T13:43:15Z",
-      "url": "https://reliefweb.int/report/mozambique/mozambique-drought-early-action-summary-27112026-eap-no-eap2023cr02-operation-no-mdr00001",
-      "image_url": "https://reliefweb.int/sites/default/files/styles/large/public/previews/67/a9/67a9a326-c2cf-4fa1-81a9-7e4c39c73a35.png",
-      "carried_by": [
-        "ReliefWeb"
-      ],
-      "rule_score": 10,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 2,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "floor": {
-        "passes": true,
-        "sign_points": 2,
-        "minimum": 2,
-        "reason": "2 sign points, floor 2"
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "3f47d9f37b08dcab",
-      "title": "Animal nutrition researcher loses three papers for manipulation, with more under investigation",
-      "text": "The official journal for the Poultry Science Association has retracted three papers by one research group for data duplication, overlap and manipulation. Three other articles by the same researchers are under investigation by other publishers. Ahmed Elolimy, an animal nutrition researcher at United Arab Emirates University in Al Ain, is corresponding author on the Poultry … Continue reading Animal nutrition researcher loses three papers for manipulation, with more under investigation",
-      "source": "Retraction Watch",
+      "key": "0910f7401337b66f",
+      "title": "Congress Can Take Action Now To Restore Strong Patent Reviews",
+      "text": "Small business owners and independent software developers are already beset by the thousands of bad software patents that get asserted every year. Now, they’re losing the rights they have to effectively challenge wrongly granted patents. That’s why EFF has signed on to coalition letters urging U.S. House and Senate lawmakers to restore access to the most effective type of patent challenge, inter partes review or IPR. Congress needs to confront this issue right now, as it is considering renewing the authority of the U.S. Patent and Trademark Office (USPTO) to set fees. IPR gives people a faster, less expensive way to challenge a bad patent than fighting it in district court, which can cost millions of dollars . Congress should tie any renewal of the USPTO’s fee-setting authority to a requirement that the agency do its job. As the letters explain, the Patent Office policies have “rendered...",
+      "source": "EFF",
       "source_kind": "independent",
       "beat": "Science & Tech",
-      "published": "2026-12-08T19:25:13Z",
-      "url": "https://retractionwatch.com/2026/12/08/animal-nutrition-researcher-loses-three-papers-for-manipulation-with-more-under-investigation/",
-      "image_url": "https://retractionwatch.com/wp-content/uploads/2026/12/poultry-science-cover-elsevier.jpg",
+      "published": "2026-12-09T18:01:09Z",
+      "url": "https://www.eff.org/deeplinks/2026/12/congress-can-take-action-now-restore-strong-patent-reviews",
+      "image_url": "https://www.eff.org/files/banner_library/patent-troll-jail.png",
       "carried_by": [
-        "Retraction Watch"
+        "EFF"
       ],
       "rule_score": 8,
       "why_ranked": {
         "tier": 2,
-        "controversy words": 2,
+        "controversy words": 1,
         "few outlets": 2,
-        "fresh": 1,
+        "fresh": 2,
         "photo": 1
-      },
-      "floor": {
-        "passes": true,
-        "sign_points": 2,
-        "minimum": 2,
-        "reason": "2 sign points, floor 2"
       },
       "found_by": "feed",
       "scout": null,
@@ -715,31 +534,24 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "fce003522375d033",
-      "title": "‘War Thunder’ Forum, Famous for Leaking Government Secrets, Is Shutting Down",
-      "text": "The forum for the video game War Thunder is shutting down after more than a decade.",
+      "key": "d2d1bbc02bb83788",
+      "title": "Cloudflare Says It’s ‘Operating Normally’, Despite What a Wave of Crypto Boosters Want You to Think",
+      "text": "Crypto bros want you to think that Cloudflare has been hacked or is working for the NSA. The wave came after Matthew Prince vague posted his way through the AI encryption hype.",
       "source": "404 Media",
       "source_kind": "investigative",
       "beat": "Science & Tech",
-      "published": "2026-12-07T20:52:13Z",
-      "url": "https://www.404media.co/war-thunder-shutting-down/",
-      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/WarThunder.jpg",
+      "published": "2026-12-09T17:53:14Z",
+      "url": "https://www.404media.co/cloudflare-hacked-crypto-bitcoin/",
+      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/Web_Summit_2026_in_Lisbon_09_Nov_2026_26314049146689.jpg",
       "carried_by": [
         "404 Media"
       ],
       "rule_score": 8,
       "why_ranked": {
         "tier": 3,
-        "hidden words": 1,
-        "controversy words": 1,
         "few outlets": 2,
+        "fresh": 2,
         "photo": 1
-      },
-      "floor": {
-        "passes": true,
-        "sign_points": 2,
-        "minimum": 2,
-        "reason": "2 sign points, floor 2"
       },
       "found_by": "feed",
       "scout": null,
@@ -749,15 +561,181 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "869fb4edcacacbf9",
-      "title": "Trading Away Our Humanity to Artificial Intelligence",
-      "text": "Our constant awareness — and my wariness — of a future mediated by AI technology. The post Trading Away Our Humanity to Artificial Intelligence appeared first on The Intercept .",
+      "key": "54d681596954c9cf",
+      "title": "EFF and 11 Civil Society Groups Urge Government to Protect Transparency as UK Launches “British FBI”",
+      "text": "EFF and 11 other civil society groups have written to the UK Home Secretary Shabana Mahmood warning that the government’s planned National Police Service (NPS)—billed as the centerpiece of a major policing overhaul and previously dubbed the “British FBI”—could be left outside the Freedom of Information Act 2000 (FOIA). We urged the Home Secretary to make an immediate public commitment to ensure this does not happen. The new NPS will have important functions that will significantly impact policing across the UK. This includes setting standards, overseeing the expansion of AI in policing, and responsibility for investigating serious crime. To hold this powerful new policing body to account, the public, the press, and civil society groups must have the power to access its records under FOIA. Among the agencies being rolled into the new NPS is the National Crime Agency (NCA), which is the...",
+      "source": "EFF",
+      "source_kind": "independent",
+      "beat": "Science & Tech",
+      "published": "2026-12-09T16:36:19Z",
+      "url": "https://www.eff.org/deeplinks/2026/12/eff-and-11-civil-society-groups-urge-government-protect-transparency-uk-launches",
+      "image_url": "https://www.eff.org/files/banner_library/police-surveillance-hat.jpg",
+      "carried_by": [
+        "EFF"
+      ],
+      "rule_score": 8,
+      "why_ranked": {
+        "tier": 2,
+        "hidden words": 1,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "0175edf0ca427edb",
+      "title": "Illegal Alien Siblings from Honduras Plead Guilty to Alien Smuggling and Fraudulently Sponsoring Unaccompanied Alien Child",
+      "text": "Luis Mendoza Fonseca, 31, an illegal alien from Honduras, pleaded guilty today to smuggling an unaccompanied alien child (UAC) to the United States and submitting a fraudulent application to sponsor and gain custody of the child.",
+      "source": "U.S. Department of Justice",
+      "source_kind": "primary",
+      "beat": "Courts & Filings",
+      "published": "2026-12-09T12:00:00Z",
+      "url": "https://www.justice.gov/opa/pr/illegal-alien-siblings-honduras-plead-guilty-alien-smuggling-and-fraudulently-sponsoring",
+      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
+      "carried_by": [
+        "U.S. Department of Justice"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 2,
+        "few outlets": 2,
+        "fresh": 1,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "9fa491ccb01dad60",
+      "title": "Is anyone ok this week?",
+      "text": "Getting a lot of questions about my 'AI is like the Manhattan Project' shirt that are already answered by the shirt.",
+      "source": "404 Media",
+      "source_kind": "investigative",
+      "beat": "Science & Tech",
+      "published": "2026-12-09T16:26:43Z",
+      "url": "https://www.404media.co/air-force-ai-presentation/",
+      "image_url": "https://images.unsplash.com/photo-1783420534481-0921f378de2f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTc3M3wwfDF8c2VhcmNofDN8fGFpciUyMGZvcmNlfGVufDB8fHx8MTc5NjgzMjAwNnww&ixlib=rb-4.1.0&q=80&w=2000",
+      "carried_by": [
+        "404 Media"
+      ],
+      "rule_score": 8,
+      "why_ranked": {
+        "tier": 3,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "c6ed7661f801b831",
+      "title": "This Is the Air Force AI Presentation That Caused a National Freakout",
+      "text": "The Air Force has finally released a 2023 presentation in which an official said a rogue AI drone killed its human operator in a \"simulated test.\"",
+      "source": "404 Media",
+      "source_kind": "investigative",
+      "beat": "Science & Tech",
+      "published": "2026-12-09T15:37:44Z",
+      "url": "https://www.404media.co/this-is-the-air-force-ai-presentation-that-caused-a-national-freakout/",
+      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/CleanShot-2026-12-09-at-7.27.13-AM@2x.png",
+      "carried_by": [
+        "404 Media"
+      ],
+      "rule_score": 8,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 1,
+        "few outlets": 2,
+        "fresh": 1,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "9bd4b0fe98def0ba",
+      "title": "How Elon Musk and Starlink Hired Lobbyists to Pressure South Africa to Change Its Black Economic Empowerment Laws",
+      "text": "As Elon Musk attacked South Africa's laws, a politically connected lobbying firm was pushing to change the country's Black economic empowerment laws for Starlink.",
+      "source": "404 Media",
+      "source_kind": "investigative",
+      "beat": "Science & Tech",
+      "published": "2026-12-09T12:00:00Z",
+      "url": "https://www.404media.co/how-elon-musk-and-starlink-hired-lobbyists-to-pressure-south-africa-to-change-its-black-economic-empowerment-laws/",
+      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/CleanShot-2026-12-08-at-3.01.36-PM@2x.png",
+      "carried_by": [
+        "404 Media"
+      ],
+      "rule_score": 8,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 1,
+        "few outlets": 2,
+        "fresh": 1,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "f2d3fedc851a13c9",
+      "title": "Pour one out for the jobless AI agents",
+      "text": "The AI agents who can't get paid; an infamous forum for classified secrets shuts down; and RIP to a legend.",
+      "source": "404 Media",
+      "source_kind": "investigative",
+      "beat": "Science & Tech",
+      "published": "2026-12-08T15:08:50Z",
+      "url": "https://www.404media.co/pour-one-out-for-the-jobless-ai-agents/",
+      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/jesse-chan-wrk89j0Cm1E-unsplash.jpg",
+      "carried_by": [
+        "404 Media"
+      ],
+      "rule_score": 8,
+      "why_ranked": {
+        "tier": 3,
+        "hidden words": 2,
+        "few outlets": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "fb586ee3eef476ca",
+      "title": "Establishment Dems Push to Slip Domestic Spying Into “Must-Pass” Funding Bills",
+      "text": "Democrats are joining Republicans to sideline the next Congress and grant the Trump administration a three-year extension of FISA Section 702. The post Establishment Dems Push to Slip Domestic Spying Into “Must-Pass” Funding Bills appeared first on The Intercept .",
       "source": "The Intercept",
       "source_kind": "investigative",
       "beat": "Money & Power",
-      "published": "2026-12-09T11:04:00Z",
-      "url": "https://theintercept.com/2026/12/09/humanity-artificial-intelligence/",
-      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2263649098.jpg?fit=4494%2C2996",
+      "published": "2026-12-09T22:51:18Z",
+      "url": "https://theintercept.com/2026/12/09/fisa-702-surveillance-extension-congress/",
+      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2286575864-e1796855108816.jpg?fit=4000%2C2000",
       "carried_by": [
         "The Intercept"
       ],
@@ -768,12 +746,6 @@
         "fresh": 2,
         "photo": 1
       },
-      "floor": {
-        "passes": false,
-        "sign_points": 0,
-        "minimum": 2,
-        "reason": "only 0 hidden or controversial sign points, the floor is 2: routine news, not published"
-      },
       "found_by": "feed",
       "scout": null,
       "sidelined": null,
@@ -782,193 +754,23 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "9a9e5e58b443c712",
-      "title": "Nuclear Disarmament Nobel Laureate Says AI Companies Are Repeating the Mistakes of the Manhattan Project",
-      "text": "404 Media spoke with doctor Ira Helfand, who said “we appear to be making the exact same mistake with AI that we made with nuclear weapons.”",
-      "source": "404 Media",
-      "source_kind": "investigative",
-      "beat": "Science & Tech",
-      "published": "2026-12-08T20:00:32Z",
-      "url": "https://www.404media.co/nuclear-disarmament-nobel-laureate-says-ai-companies-are-repeating-the-mistakes-of-the-manhattan-project/",
-      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/Trinity_Detonation_T-B.jpg",
-      "carried_by": [
-        "404 Media"
-      ],
-      "rule_score": 7,
-      "why_ranked": {
-        "tier": 3,
-        "few outlets": 2,
-        "fresh": 1,
-        "photo": 1
-      },
-      "floor": {
-        "passes": false,
-        "sign_points": 0,
-        "minimum": 2,
-        "reason": "only 0 hidden or controversial sign points, the floor is 2: routine news, not published"
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "f4296927ce8f11e1",
-      "title": "'We Fought to Be There:' SlutWalk Miami Canceled After Police Hostility",
-      "text": "A park ranger called police on organizers, who were in the park to promote the decriminalization of sex work, almost immediately after they arrived.",
-      "source": "404 Media",
-      "source_kind": "investigative",
-      "beat": "Science & Tech",
-      "published": "2026-12-08T14:58:26Z",
-      "url": "https://www.404media.co/slutwalk-miami-canceled/",
-      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/20261205---101032AM.jpg",
-      "carried_by": [
-        "404 Media"
-      ],
-      "rule_score": 7,
-      "why_ranked": {
-        "tier": 3,
-        "few outlets": 2,
-        "fresh": 1,
-        "photo": 1
-      },
-      "floor": {
-        "passes": false,
-        "sign_points": 0,
-        "minimum": 2,
-        "reason": "only 0 hidden or controversial sign points, the floor is 2: routine news, not published"
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "eaafbc5de73e157b",
-      "title": "EFF to Supreme Court: Apple Can’t Evade Court Orders Meant to Protect Competition",
-      "text": "When you buy a phone, even an iPhone, you should be able to learn about cheaper ways to purchase digital content, including subscriptions, premium app features, ebooks, and games. But for years, Apple has banned app developers from telling users about alternative payment options that could avoid the massive commissions Apple charges for the use of its own payment system. Even after a federal court ordered Apple to stop restricting developers from informing consumers about lower-cost alternatives to Apple’s in-app payment system, Apple imposed new fees and onerous design rules on links to those external payment methods, making them all but impossible for developers to use. Then, Apple asked the Supreme Court to approve its end-run around the trial court’s order. That’s why EFF, along with Public Knowledge and with help from attorney Margaret MacLean and her colleagues at the Lowey...",
-      "source": "EFF",
-      "source_kind": "independent",
-      "beat": "Science & Tech",
-      "published": "2026-12-08T02:58:45Z",
-      "url": "https://www.eff.org/deeplinks/2026/12/eff-supreme-court-apple-cant-evade-court-orders-meant-protect-competition",
-      "image_url": "https://www.eff.org/files/banner_library/apple-worm.png",
-      "carried_by": [
-        "EFF"
-      ],
-      "rule_score": 7,
-      "why_ranked": {
-        "tier": 2,
-        "controversy words": 2,
-        "few outlets": 2,
-        "photo": 1
-      },
-      "floor": {
-        "passes": true,
-        "sign_points": 2,
-        "minimum": 2,
-        "reason": "2 sign points, floor 2"
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "cd839a8d0c25b95c",
-      "title": "Extradited Colombian National Pleads Guilty for Role in Human Smuggling Scheme Involving Disappearance of Boat Carrying 40 Aliens and 2 Captains",
-      "text": "Hernando Manuel De La Cruz Rivera Orjuela, 53, of Colombia, pleaded guilty in court in El Paso, Texas, today after being extradited from Colombia for his role in a dangerous human smuggling conspiracy that left 40 aliens and two boat captains missing.",
-      "source": "U.S. Department of Justice",
-      "source_kind": "primary",
-      "beat": "Courts & Filings",
-      "published": "2026-12-08T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/extradited-colombian-national-pleads-guilty-role-human-smuggling-scheme-involving",
-      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
-      "carried_by": [
-        "U.S. Department of Justice"
-      ],
-      "rule_score": 7,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 1,
-        "few outlets": 2,
-        "photo": 1
-      },
-      "floor": {
-        "passes": false,
-        "sign_points": 1,
-        "minimum": 2,
-        "reason": "only 1 hidden or controversial sign points, the floor is 2: routine news, not published"
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "fd5e77db9a84899b",
-      "title": "U.S. Seizes More than 468,000 Kilograms of Meth Precursor Chemicals Sent from China Destined for Mexican Drug Cartels Following Homeland Security Task Force Investigation",
-      "text": "This year more than 468,000 kilograms of chemicals used to produce methamphetamine and intended for clandestine labs controlled by Mexican drug cartels were seized by Homeland Security Investigations (HSI) special agents.",
-      "source": "U.S. Department of Justice",
-      "source_kind": "primary",
-      "beat": "Courts & Filings",
-      "published": "2026-12-08T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/us-seizes-more-468000-kilograms-meth-precursor-chemicals-sent-china-destined-mexican-drug",
-      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
-      "carried_by": [
-        "U.S. Department of Justice"
-      ],
-      "rule_score": 7,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 1,
-        "few outlets": 2,
-        "photo": 1
-      },
-      "floor": {
-        "passes": false,
-        "sign_points": 1,
-        "minimum": 2,
-        "reason": "only 1 hidden or controversial sign points, the floor is 2: routine news, not published"
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "c3554dd59f7e7490",
-      "title": "Sangrix Inc. f/k/a Bit Origin Ltd and Lucas Wang",
-      "text": "Sangrix Inc. f/k/a Bit Origin Ltd and Lucas Wang",
+      "key": "d34baa4de7084865",
+      "title": "Andrew Nemeth, An Tu Le, and Chan Nhan Le",
+      "text": "Andrew Nemeth, An Tu Le, and Chan Nhan Le",
       "source": "SEC litigation releases",
       "source_kind": "primary",
       "beat": "Courts & Filings",
-      "published": "2026-12-08T13:13:10Z",
-      "url": "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26711",
+      "published": "2026-12-09T22:45:14Z",
+      "url": "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26714",
       "image_url": null,
       "carried_by": [
         "SEC litigation releases"
       ],
-      "rule_score": 5,
+      "rule_score": 7,
       "why_ranked": {
         "tier": 3,
-        "few outlets": 2
-      },
-      "floor": {
-        "passes": false,
-        "sign_points": 0,
-        "minimum": 2,
-        "reason": "only 0 hidden or controversial sign points, the floor is 2: routine news, not published"
+        "few outlets": 2,
+        "fresh": 2
       },
       "found_by": "feed",
       "scout": null,
@@ -978,28 +780,51 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "1b61085ff94aba0d",
-      "title": "Man Cheung Miu; Mi Zhang; Shi Chen; Yijun Ding; Fulong He; Qinying Hu; Tsz Ying Kung; Chun Lau; Qing Liu; Dongmei Liu; Yuhan Liu; Hau Sze Mo; Huangyihui Shi; Alfred Lut Yiu Wong; Hu Xiaoyuan; Tsang Yung; Yusi Zheng",
-      "text": "Man Cheung Miu; Mi Zhang; Shi Chen; Yijun Ding; Fulong He; Qinying Hu; Tsz Ying Kung; Chun Lau; Qing Liu; Dongmei Liu; Yuhan Liu; Hau Sze Mo; Huangyihui Shi; Alfred Lut Yiu Wong; Hu Xiaoyuan; Tsang Yung; Yusi Zheng",
+      "key": "f3986805db381999",
+      "title": "Hector Ignacio Lopez Agudelo",
+      "text": "Hector Ignacio Lopez Agudelo",
       "source": "SEC litigation releases",
       "source_kind": "primary",
       "beat": "Courts & Filings",
-      "published": "2026-12-08T13:03:01Z",
-      "url": "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26710",
+      "published": "2026-12-09T22:38:53Z",
+      "url": "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26713",
       "image_url": null,
       "carried_by": [
         "SEC litigation releases"
       ],
-      "rule_score": 5,
+      "rule_score": 7,
       "why_ranked": {
         "tier": 3,
-        "few outlets": 2
+        "few outlets": 2,
+        "fresh": 2
       },
-      "floor": {
-        "passes": false,
-        "sign_points": 0,
-        "minimum": 2,
-        "reason": "only 0 hidden or controversial sign points, the floor is 2: routine news, not published"
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "fb46563cb8e2fad0",
+      "title": "Three Memphis Gang Members Sentenced for Racketeering, Robbery, Gun Crimes, and Drug Crimes",
+      "text": "Three members of a Memphis-based gang known as Young Mob or Young Mob Military have been sentenced in federal court for crimes ranging from Racketeer Influenced and Corrupt Organizations Act (RICO) conspiracy, robbery, death by firearm, and drug crimes.",
+      "source": "U.S. Department of Justice",
+      "source_kind": "primary",
+      "beat": "Courts & Filings",
+      "published": "2026-12-09T12:00:00Z",
+      "url": "https://www.justice.gov/opa/pr/three-memphis-gang-members-sentenced-racketeering-robbery-gun-crimes-and-drug-crimes",
+      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
+      "carried_by": [
+        "U.S. Department of Justice"
+      ],
+      "rule_score": 8,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 1,
+        "few outlets": 2,
+        "fresh": 1,
+        "photo": 1
       },
       "found_by": "feed",
       "scout": null,

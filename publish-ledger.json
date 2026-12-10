@@ -820,6 +820,60 @@
       "story_published": "2026-12-10",
       "story_stretch": "overnight"
     },
+    "371": {
+      "article_basis": null,
+      "article_published": null,
+      "pick_day": "2026-12-10",
+      "pick_day_basis": "record picked_date",
+      "story_basis": null,
+      "story_published": null,
+      "story_stretch": null
+    },
+    "372": {
+      "article_basis": null,
+      "article_published": null,
+      "pick_day": "2026-12-10",
+      "pick_day_basis": "record picked_date",
+      "story_basis": null,
+      "story_published": null,
+      "story_stretch": null
+    },
+    "373": {
+      "article_basis": null,
+      "article_published": null,
+      "pick_day": "2026-12-10",
+      "pick_day_basis": "record picked_date",
+      "story_basis": "admitted by cycle",
+      "story_published": "2026-12-10",
+      "story_stretch": "daytime"
+    },
+    "374": {
+      "article_basis": null,
+      "article_published": null,
+      "pick_day": "2026-12-10",
+      "pick_day_basis": "record picked_date",
+      "story_basis": "admitted by cycle",
+      "story_published": "2026-12-10",
+      "story_stretch": "daytime"
+    },
+    "376": {
+      "article_basis": "admitted by fast road (order GZ-2026-12-06-0067), riding with its story",
+      "article_published": "2026-12-10",
+      "pick_day": "2026-12-10",
+      "pick_day_basis": "record picked_date",
+      "story_basis": "admitted by fast road (order GZ-2026-12-06-0067)",
+      "story_published": "2026-12-10",
+      "story_stretch": null
+    },
+    "377": {
+      "article_basis": "admitted by fast road (order GZ-2026-12-06-0067), riding with its story",
+      "article_published": "2026-12-10",
+      "pick_day": "2026-12-10",
+      "pick_day_basis": "record picked_date",
+      "story_basis": "admitted by fast road (order GZ-2026-12-06-0067)",
+      "story_published": "2026-12-10",
+      "story_stretch": null
+    },
     "44": {
       "article_basis": "admitted by cycle, riding with its story",
       "article_published": "2026-12-03",

@@ -588,6 +588,31 @@ filed under the hand operation of order
 GZ-2026-12-07-0040 for the rerun, and the run's verdict
 rides on the served pages read back whole.
 
+## Standing entry (stories 336 and 351, 2026-12-09)
+
+The Writing gate's filing of 2026-12-09
+(news-stories-336-351-descriptions-gate-thoth-2026-12-09.md)
+stands as two entries, each carrying a meta_description
+only. Story 336, the Kenya High Court ruling on the US
+Kenya health and data deal, carries a record with no
+stored meta_description, so the gate text was written
+whole from the record's summary as the News desk supplied
+it, both grounds of the ruling standing named, as the
+record carries them (no public participation and no
+privacy assessment), and passed at the gate on the served
+measure: 154 served, in band. Story 351, the House
+Intelligence Committee report on the CIA and the Havana
+syndrome findings, carries a record with no stored
+meta_description, so the gate text was written whole
+from the record's summary as the News desk supplied it
+(the interference and the cover up standing as the
+report states them, and the two criminal referrals
+standing with them), and passed at the gate on the
+served measure: 155 served, in band. Both entries stand
+filed under the hand operation of order
+GZ-2026-12-07-0040 for the rerun, and the run's verdict
+rides on the served pages read back whole.
+
 ## Standing to land through this road
 
 Further batches of the gate's rewrites (the queue behind this

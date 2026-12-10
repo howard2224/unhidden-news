@@ -802,6 +802,24 @@
       "story_published": "2026-12-09",
       "story_stretch": null
     },
+    "357": {
+      "article_basis": "admitted by fast road (order GZ-2026-12-06-0067), riding with its story",
+      "article_published": "2026-12-10",
+      "pick_day": "2026-12-10",
+      "pick_day_basis": "record picked_date",
+      "story_basis": "admitted by fast road (order GZ-2026-12-06-0067)",
+      "story_published": "2026-12-10",
+      "story_stretch": null
+    },
+    "360": {
+      "article_basis": "admitted by cycle, riding with its story",
+      "article_published": "2026-12-10",
+      "pick_day": "2026-12-10",
+      "pick_day_basis": "record picked_date",
+      "story_basis": "admitted by cycle",
+      "story_published": "2026-12-10",
+      "story_stretch": "overnight"
+    },
     "44": {
       "article_basis": "admitted by cycle, riding with its story",
       "article_published": "2026-12-03",

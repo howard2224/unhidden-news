@@ -1,6 +1,6 @@
-# Unhidden News shortlist 2026-12-10T05:39Z
+# Unhidden News shortlist 2026-12-10T22:28Z
 
-Made 2026-12-10T05:39:47Z by the rules in `pipeline/rules.json` (no AI). 30 of 307 new finds. Full instructions: `PICKS.md` on the `main` branch.
+Made 2026-12-10T22:28:58Z by the rules in `pipeline/rules.json` (no AI). 30 of 232 new finds. Full instructions: `PICKS.md` on the `main` branch.
 
 ## Your job: pick up to 12 stories, best first
 
@@ -55,303 +55,303 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 
 ## Candidates (rule rank order, most hidden first)
 
-### 1. Suspects in Noorizwan death case to be charged with manslaughter
-- key: `15965bb6f1df9116`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-10T02:12:36Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/916202-suspects-in-noorizwan-death-case-to-be-charged-with-manslaughter
-- photo: https://s.malaysiakini.com/i/URTxDQtui5eapBpqb8i4UnTmUGE=/900x0/filters:strip_exif()/file/attachments/orphans/453234432234324_895682.png
+### 1. Court orders forfeiture of properties linked to alleged N1.5bn fraud in Borno company
+- key: `88dffffba25addf7`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-10T22:16:35Z
+- carried by: Premium Times
+- link: https://www.premiumtimesng.com/regional/nnorth-east/931646-court-orders-forfeiture-of-properties-linked-to-alleged-n1-5bn-fraud-in-borno-company.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2025/01/pixelcut-export-56.png
+- rule score: 12 (tier +4, controversy words +3, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: EFCC said its investigation whoeed that the company's sales manager diverted N1.5 billion from sales proceeds he received from various customers into his personal accounts The post Court orders forfeiture of properties linked to alleged N1.5bn fraud in Borno company appeared first on Premium Times Nigeria .
+
+### 2. Albania Probes Ex-Defense Minister, Arrests Husband Over Alleged Arms and NATO Kickbacks
+- key: `369d5607ff3e9e9c`
+- source: OCCRP (investigative), beat Money & Power, published 2026-12-10T14:32:00Z
+- carried by: OCCRP
+- link: https://www.occrp.org/en/news/albania-probes-ex-defense-minister-arrests-husband-over-alleged-arms-and-nato-kickbacks
+- photo: https://www.occrp.org/processed/containers/assets/news/albania-exminister-xhacka.jpg/5af24561fcadedff62c518f73b19ba36/albania-exminister-xhacka.jpg
+- rule score: 11 (tier +3, controversy words +3, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Prosecutors suspect state weapons deals and 2019 NATO tenders generated illicit cash in Albania, including funds routed through China and Hong Kong. The investigation led to a travel ban on the former minister and a freeze on eight of her husband’s assets.
+
+### 3. ‘Inhumane’: Basti Roque’s father reacts to son’s initial autopsy results
+- key: `f7fdf4c3d8a704b2`
+- source: Rappler (ground), beat World & Underreported, published 2026-12-10T13:55:48Z
+- carried by: Rappler
+- link: https://www.rappler.com/people/crimes/video-nico-sebastian-roque-father-reaction-initial-autopsy-results/
+- photo: https://www.youtube.com/embed/3mNXGDd-ao0
 - rule score: 11 (tier +4, controversy words +2, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
-- text: UPDATED 10.45AM | However, it is not clear who and how many will face charges.
+- text: The parents of Nico Sebastian ‘Basti’ Roque meet with the Philippine National Police-Criminal Investigation and Detection Group to get updates on the probe into the death of their 19-year-old son
 
-### 2. U.S. Regulator Files Civil Suit Against Kazakh Tycoon and His Firm for Alleged Fraud
+### 4. Alleged Fake Dubai Crown Prince Arraigned in Nigeria
+- key: `a691338de7f15a9a`
+- source: OCCRP (investigative), beat Money & Power, published 2026-12-10T11:10:00Z
+- carried by: OCCRP
+- link: https://www.occrp.org/en/news/alleged-fake-dubai-crown-prince-arraigned-in-nigeria
+- photo: https://www.occrp.org/processed/containers/assets/news/prince-scammer-screenshot-video-occrp.jpg/0ef41673b88870422cfe5798c8eaf89a/prince-scammer-screenshot-video-occrp.jpg
+- rule score: 11 (tier +3, controversy words +3, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Nzube Henry Ikeji and three other men faces charges of fraud and money laundering after a OCCRP documentary early this year confronted him with allegations of posing as Dubai's Crown Prince to defraud a Romanian woman of 3 million euros.
+
+### 5. California Owner of Drug Addiction Treatment Facilities Sentenced to 2 Years in Prison for Paying and Receiving Over $2M in Illegal Kickbacks for Patient Referrals
+- key: `0b102880b35b3747`
+- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-10T12:00:00Z
+- carried by: U.S. Department of Justice
+- link: https://www.justice.gov/opa/pr/california-owner-drug-addiction-treatment-facilities-sentenced-2-years-prison-paying-and
+- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
+- rule score: 11 (tier +3, controversy words +3, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: A California owner of substance abuse treatment facilities was sentenced to 2 years in prison with 3 years of supervised release for paying and receiving illegal kickbacks for patient referrals to treatment facilities located throughout Southern California. In addition to the term of imprisonment, the defendant was ordered to forfeit $987,700 to the United States.
+
+### 6. Kansas City Man Sentenced to 71 Months in Prison on Federal Dog Fighting and Firearms Charges; 53 Dogs Rescued
+- key: `c71339bd0fab9268`
+- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-10T12:00:00Z
+- carried by: U.S. Department of Justice
+- link: https://www.justice.gov/opa/pr/kansas-city-man-sentenced-71-months-prison-federal-dog-fighting-and-firearms-charges-53-dogs
+- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
+- rule score: 11 (tier +3, controversy words +3, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Vinol Wilson, of Kansas City, Missouri, was sentenced today to 71 months in prison and three years of supervised release (including a prohibition of owning dogs) after pleading guilty in July to illegally possessing a firearm after a felony conviction and to multiple federal dog fighting offenses. Those offenses include conspiring to violate the federal Animal Welfare Act’s animal fighting law, keeping a dog for use in dog fighting, and buying and receiving a dog to use in a dog fighting venture. Wilson also faces additional civil forfeiture for the costs of care of 53 pit bull-type dogs rescued in this investigation.
+
+### 7. International Human Rights Day: France, Germany honour Nigerian lawyer for justice advocacy
+- key: `9e22144b09fb20ed`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-10T22:22:47Z
+- carried by: Premium Times
+- link: https://www.premiumtimesng.com/news/more-news/931648-international-human-rights-day-france-germany-honour-nigerian-lawyer-for-justice-advocacy.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2026/12/1002780149-e1796941097168.jpg
+- rule score: 11 (tier +4, controversy words +2, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: The embassies described her work as an “outstanding commitment to defending human rights, combating torture and promoting access to justice in Nigeria” in a joint statement issued on 9 December. The post International Human Rights Day: France, Germany honour Nigerian lawyer for justice advocacy appeared first on Premium Times Nigeria .
+
+### 8. Bolivia Expels Brazilian Drug Lord After Armed Clinic Raid
+- key: `bf08c234d500e69b`
+- source: OCCRP (investigative), beat Money & Power, published 2026-12-10T11:27:00Z
+- carried by: OCCRP
+- link: https://www.occrp.org/en/news/bolivia-expels-brazilian-drug-lord-after-armed-clinic-raid
+- photo: https://www.occrp.org/processed/containers/assets/news/engri-junior-brazil.jpg/21bded396ab944413866dd89c434613e/engri-junior-brazil.jpg
+- rule score: 10 (tier +3, controversy words +2, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: A Brazilian court ordered the trafficker placed in a federal prison after the failed breakout attempt, which prompted a state of emergency across Bolivia’s security agencies. Bolivian police also arrested his lawyer on suspicion of money laundering.
+
+### 9. Through photos, witness Go tells ICC how ‘systematic’ Duterte’s drug war was
+- key: `3be7303e34ea47a9`
+- source: Rappler (ground), beat World & Underreported, published 2026-12-10T16:14:21Z
+- carried by: Rappler
+- link: https://www.rappler.com/philippines/vincent-go-icc-testimony-how-systematic-rodrigo-duterte-drug-war/
+- photo: https://www.youtube.com/embed/ptRYXxG0Ito
+- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: 'We've never seen such a systematic way of killings. So, I felt that it was very different and it needed to be documented properly,' Filipino photojournalist Vincent Go tells the International Criminal Court Trial Chamber III
+
+### 10. MCA Youth wants Bank Negara to clarify TNG's new merchant discount rate policy; firm issues explainer
+- key: `b84373685bba13c1`
+- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-10T13:10:23Z
+- carried by: Malaysiakini
+- link: https://www.malaysiakini.com/news/916269-mca-youth-wants-bank-negara-to-clarify-tngs-new-merchant-discount-rate-policy
+- photo: https://s.malaysiakini.com/i/9YEIHHCliT76_dMhncGfO5KHqy4=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2021/04/dc1d756669f5edcd70cae97f2f003ae7.jpg
+- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: TNG Digital explains MDR is to cover the ongoing maintenance costs.
+
+### 11. Sabah Bersih urges probe into air force drug case over possible political links
+- key: `07bef07ae7396710`
+- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-10T11:11:39Z
+- carried by: Malaysiakini
+- link: https://www.malaysiakini.com/news/916255-sabah-bersih-urges-probe-into-air-force-drug-case-over-possible-political-links
+- photo: https://s.malaysiakini.com/i/ppUBmi8V-xPUK5mbMaPivJ8mgeI=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/05/d96d1f44d9a79141636bae1bf0934db5.jpg
+- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: The group wants authorities to examine whether trafficking proceeds were channelled to politicians or used to finance parties.
+
+### 12. EU bans AI nudification apps
+- key: `1c33e9753d3c6ff7`
+- source: Rappler (ground), beat World & Underreported, published 2026-12-10T10:56:38Z
+- carried by: Rappler
+- link: https://www.rappler.com/technology/eu-bans-ai-nudification-apps/
+- photo: https://www.rappler.com/tachyon/2026/05/deepfake.jpg
+- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: As EU prohibits AI nudification, Philippine lawmakers seek stronger protections against deepfake abuse
+
+### 13. China executes former official in US$330m graft case
+- key: `0989590b9c0f9032`
+- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-10T07:41:22Z
+- carried by: Malaysiakini
+- link: https://www.malaysiakini.com/news/916237-china-executes-former-official-in-us330m-graft-case
+- photo: https://s.malaysiakini.com/i/I89iaChCIkJjyMZXF9hy8_6eOkg=/900x0/filters:strip_exif()/file/attachments/orphans/34534534534_296501.jpg
+- rule score: 10 (tier +4, controversy words +2, few outlets +2, fresh +1, photo +1)
+- status: Unconfirmed until checked
+- text: The Supreme People's Court upheld the death sentence after finding his corruption offences exceptionally serious.
+
+### 14. TIME's Person of the Year Is a Piracy Kingpin
+- key: `e034cf590106074f`
+- source: 404 Media (investigative), beat Science & Tech, published 2026-12-10T18:56:49Z
+- carried by: 404 Media
+- link: https://www.404media.co/times-person-of-the-year-dario-amodei-is-a-piracy-kingpin/
+- photo: https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/CleanShot-2026-12-10-at-10.55.19-AM@2x.png
+- rule score: 9 (tier +3, controversy words +1, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: At both OpenAI and Anthropic, Dario Amodei was personally involved in illegally torrenting millions of books and papers.
+
+### 15. California Political Consultant and Former Public Official Sentenced for Conspiracy to Commit Fraud, Filing a False Tax Return, and Making False Statements
+- key: `a01255010d8e1530`
+- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-10T12:00:00Z
+- carried by: U.S. Department of Justice
+- link: https://www.justice.gov/opa/pr/california-political-consultant-and-former-public-official-sentenced-conspiracy-commit-fraud
+- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
+- rule score: 10 (tier +3, controversy words +2, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Political consultant Dana Williamson, 53, of Carmichael, California, was sentenced today by Chief U.S. District Judge Troy L. Nunley to two years in prison and ordered to pay a total of $729,523 in restitution for conspiracy to commit bank fraud and wire fraud, subscribing to a false tax return, and making false statements to a federal agent.
+
+### 16. Palestinians Doubt New Israeli Leader Will Stop Settler Attacks
+- key: `f04d1376f191d2c5`
+- source: The Intercept (investigative), beat Money & Power, published 2026-12-10T20:36:46Z
+- carried by: The Intercept
+- link: https://theintercept.com/2026/12/10/gadi-eisenkot-israel-palestine-west-bank-gaza/
+- photo: https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2308129183-e1796922544367.jpg?fit=4508%2C2254
+- rule score: 9 (tier +3, controversy words +1, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Palestinians said they welcome Benjamin Netanyahu's political demise but remain skeptical that Gadi Eisenkot's new government will impose meaningful changes. The post Palestinians Doubt New Israeli Leader Will Stop Settler Attacks appeared first on The Intercept .
+
+### 17. International watchdog warns of major gap in US fight against money laundering
+- key: `1cc793e12dde406a`
+- source: ICIJ (investigative), beat Money & Power, published 2026-12-10T19:27:43Z
+- carried by: ICIJ
+- link: https://www.icij.org/investigations/fincen-files/international-watchdog-warns-of-major-gap-in-u-s-fight-against-money-laundering/
+- photo: https://media.icij.org/uploads/2023/12/GettyImages-1787797913.jpg
+- rule score: 10 (tier +3, controversy words +2, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: The Financial Action Task Force knocked Trump admin exemptions to the Corporate Transparency Act — changes now being challenged in court.
+
+### 18. Customs and Border Protection Ordered to Make App for Hunting Down U.S. Citizens
+- key: `c2e029e45f9010f3`
+- source: The Intercept (investigative), beat Money & Power, published 2026-12-10T11:00:00Z
+- carried by: The Intercept
+- link: https://theintercept.com/2026/12/10/cbp-surveillance-app-citizens/
+- photo: https://theintercept.com/wp-content/uploads/2026/12/AP25225181851903-e1796836990738.jpg?fit=4714%2C2357
+- rule score: 9 (tier +3, controversy words +1, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Despite its mission of policing the border, CBP was tasked with making an app to “systematically identify and locate U.S. citizens with outstanding felony warrants.” The post Customs and Border Protection Ordered to Make App for Hunting Down U.S. Citizens appeared first on The Intercept .
+
+### 19. A Latvia-Based Historian Denied Seeking Funding From a Sanctioned Russian Organization. Shortly After, He Applied For More.
+- key: `4d84d4e120b1ef5f`
+- source: OCCRP (investigative), beat Money & Power, published 2026-12-10T10:29:00Z
+- carried by: OCCRP
+- link: https://www.occrp.org/en/project/dear-compatriots/a-latvia-based-historian-told-reporters-he-didnt-seek-funding-from-a-sanctioned-russian-organization-shortly-after-he-applied-for-more
+- photo: https://www.occrp.org/processed/containers/assets/news/valery-engel-research-profile.jpg/87080bba4cd3d1c73a6d663a09920a63/valery-engel-research-profile.jpg
+- rule score: 9 (tier +3, controversy words +1, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Less than a month after telling reporters he had not applied for research grants from the sanctioned Russian organization Pravfond, Russian-Israeli historian Valery Engel filed a new application with the organization seeking their help fighting his expulsion from Latvia, where he was deemed a threat to state security.
+
+### 20. U.S. Regulator Files Civil Suit Against Kazakh Tycoon and His Firm for Alleged Fraud
 - key: `062a603b78e50c63`
 - source: OCCRP (investigative), beat Money & Power, published 2026-12-09T18:03:00Z
 - carried by: OCCRP
 - link: https://www.occrp.org/en/news/us-regulator-files-civil-suit-against-kazakh-tycoon-and-his-firm-for-alleged-fraud
 - photo: https://www.occrp.org/processed/containers/assets/news/usa-securities-exchange.jpg/d7800ccbbbb2dab3f2e5081379081286/usa-securities-exchange.jpg
-- rule score: 11 (tier +3, controversy words +3, few outlets +2, fresh +2, photo +1)
+- rule score: 9 (tier +3, controversy words +3, few outlets +2, photo +1)
 - status: Unconfirmed until checked
 - text: The U.S. Securities and Exchange Commission alleges in a civil suit that Freedom Holding and its founder misled investors and concealed liabilities that have grown to nearly $4 billion. The company denies the allegations.
 
-### 3. Nvidia slashes Huang’s salary to $1 as chipmaker details mounting legal woes
-- key: `d668d76378f69977`
-- source: Rappler (ground), beat World & Underreported, published 2026-12-10T01:58:39Z
-- carried by: Rappler
-- link: https://www.rappler.com/technology/nvidia-slashes-huang-salary-mounting-legal-woes/
-- photo: https://www.rappler.com/tachyon/2026/11/jensen-huang-berlin-october-19-2026-reuters.jpg
-- rule score: 11 (tier +4, controversy words +2, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: The firm faces risks, including investigations related to potential export violations and corporate governance issues, particularly concerning Huang's personal relationships and a cloud customer under scrutiny for smuggling
-
-### 4. International Anti-Corruption Day: CISLAC expresses worry over graft in public finance, illicit election funding
-- key: `38fc2e5f4a300bc1`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-09T20:49:17Z
-- carried by: Premium Times
-- link: https://www.premiumtimesng.com/news/top-news/931370-international-anti-corruption-day-cislac-expresses-worry-over-graft-in-public-finance-illicit-election-funding.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2026/07/732401323_897680705985535_8804836448603704664_n.jpg
-- rule score: 11 (tier +4, controversy words +2, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: CISLAC described how corruption creates opportunities for organised crime by weakening oversight, buying protection, concealing illicit proceeds and allowing perpetrators to act with impunity. The post International Anti-Corruption Day: CISLAC expresses worry over graft in public finance, illicit election funding appeared first on Premium Times Nigeria .
-
-### 5. Ilan Shor Named 2026 Organized Crime and Corruption Person of the Year; Donald Trump Receives "Special Recognition"
-- key: `b5cff866f3ae5068`
-- source: OCCRP (investigative), beat Money & Power, published 2026-12-09T08:39:00Z
-- carried by: OCCRP
-- link: https://www.occrp.org/en/announcement/ilan-shor-named-2026-organized-crime-and-corruption-person-of-the-year-donald-trump-receives-special-recognition
-- photo: https://www.occrp.org/processed/containers/assets/poy-shor-header-bgimg.png/df7a9ea6f2efbfcc205034fbe7fcde97/poy-shor-header-bgimg.png
-- rule score: 10 (tier +3, controversy words +3, few outlets +2, fresh +1, photo +1)
-- status: Unconfirmed until checked
-- text: On International Anti-Corruption Day, OCCRP announced that its judging panel has named fugitive Moldovan oligarch Ilan Shor the 2026 Organized Crime and Corruption Person of the Year. After playing a key role in a $1 billion bank heist in Moldova and fleeing a 15-year prison sentence to Moscow, Shor built a new model of cross-border political influence and financial engineering — funding mass vote-buying campaigns and building the A7 payment network, which moved billions to enable crime and sanctions evasion. The judges also issued a Special Recognition for Weakening the Global Fight Against Corruption to U.S. President Donald Trump, citing steps to undermine the U.S. government’s capacity to combat crime and corruption, including rollbacks to foreign bribery enforcement and white-collar crime units. Read the full profiles on our 2026 Person of the Year page .
-
-### 6. Rappler Recap: Anti-corruption protest tells gov’t the people are still watching
-- key: `5928330b8c56ff53`
-- source: Rappler (ground), beat World & Underreported, published 2026-12-10T03:48:17Z
-- carried by: Rappler
-- link: https://www.rappler.com/philippines/recap-anti-corruption-protest-december-2026/
-- photo: https://www.youtube.com/embed/kQbKHNTXFRM
-- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: Despite drawing a smaller crowd, protesters say they are not letting up in the fight against corruption, reminding government that the people are still watching
-
-### 7. YOURSAY | Justice stuck in extra time
-- key: `795feba38551df23`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-10T03:30:00Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/916210-yoursay-justice-stuck-in-extra-time
-- photo: https://s.malaysiakini.com/i/duJrKUbQRSuu6pHDUBuG2G8rUag=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/7906231699e239d8130d184a4c1438bb.jpg
-- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: 'Why drag their feet in these investigations?'
-
-### 8. Pua: Banks should have been held criminally liable for 1MDB
-- key: `e92bbaa530dfafa3`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-10T02:39:50Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/916207-pua-banks-should-have-been-held-criminally-liable-for-1mdb
-- photo: https://s.malaysiakini.com/i/i5_5QJezDusxtd8LqprVd_vKpbc=/900x0/filters:strip_exif()/file/attachments/orphans/podcast14_947253.png
-- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: Ex-DAP lawmaker also calls for fine-tuning of laws on financial crimes.
-
-### 9. DAP MP hails teen facing threats for exposing SPM leak a role model, urges protection
-- key: `b68ae590bf89abd0`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-10T01:38:25Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/916201-dap-mp-hails-teen-facing-threats-for-exposing-spm-leak-a-role-model-urges-protection
-- photo: https://s.malaysiakini.com/i/C52pY52Gbh48U622PR6t3fdJ8IU=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/05/8592f1adf481b8f92f69bddfe724a626.jpg
-- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: Student's courage should be commended, not repaid with hostility, says Lip Eng.
-
-### 10. Corruption Allegations: Group asks Peter Obi to step down from presidential race
-- key: `975546b63e5e3119`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-09T17:25:34Z
-- carried by: Premium Times
-- link: https://www.premiumtimesng.com/promoted/931352-corruption-allegations-group-asks-peter-obi-to-step-down-from-presidential-race.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2026/09/1004199605-e1790530084633.jpg
-- rule score: 10 (tier +4, controversy words +2, few outlets +2, fresh +1, photo +1)
-- status: Unconfirmed until checked
-- text: Forward with Tinubu calls on the EFCC to conduct an independent investigation into the allegations against Peter Obi and make its findings public. The post Corruption Allegations: Group asks Peter Obi to step down from presidential race appeared first on Premium Times Nigeria .
-
-### 11. Illegal Alien Siblings from Honduras Plead Guilty to Alien Smuggling and Fraudulently Sponsoring Unaccompanied Alien Child
-- key: `0175edf0ca427edb`
-- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-09T12:00:00Z
-- carried by: U.S. Department of Justice
-- link: https://www.justice.gov/opa/pr/illegal-alien-siblings-honduras-plead-guilty-alien-smuggling-and-fraudulently-sponsoring
-- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
-- rule score: 9 (tier +3, controversy words +2, few outlets +2, fresh +1, photo +1)
-- status: Unconfirmed until checked
-- text: Luis Mendoza Fonseca, 31, an illegal alien from Honduras, pleaded guilty today to smuggling an unaccompanied alien child (UAC) to the United States and submitting a fraudulent application to sponsor and gain custody of the child.
-
-### 12. Three Defendants Charged in Superseding Indictment with Conspiring to Divert U.S. Technology to China
-- key: `f112c15d7811ab23`
-- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-08T12:00:00Z
-- carried by: U.S. Department of Justice
-- link: https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china
-- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
-- rule score: 9 (tier +3, controversy words +3, few outlets +2, photo +1)
-- status: Unconfirmed until checked
-- text: A superseding indictment was unsealed today charging Shuwei “Sam” Shao for conspiring with Yih-Shyan “Wally” Liaw, Ruei-Tsang “Steven” Chang, and others to divert high-performance computer servers integrating sophisticated Nvidia technology to China, in violation of U.S. export controls laws. Liaw and Chang were previously charged in the Southern District of New York in March 2026 in United States v. Liaw, et al . , for their alleged participation in this scheme.
-
-### 13. Violent Youth Crime Is Up in NYC. More Cops Haven’t Solved It.
-- key: `be07446791bf098e`
-- source: The Intercept (investigative), beat Money & Power, published 2026-12-09T18:54:47Z
-- carried by: The Intercept
-- link: https://theintercept.com/2026/12/09/youth-crime-killing-nyc-liang-jie-cai-omari-harrell/
-- photo: https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2308900402-e1796834417522.jpg?fit=5355%2C2678
-- rule score: 9 (tier +3, controversy words +1, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: The attack on Liang Jie Cai came days before teen Omari Harrell died in juvenile detention. Incarcerating more kids has shown no signs of stopping youth violence. The post Violent Youth Crime Is Up in NYC. More Cops Haven’t Solved It. appeared first on The Intercept .
-
-### 14. Justice Department Sues the State of Washington Over Federal Law Enforcement Mask Ban and Sanctuary-Style Laws
-- key: `58ea1c1cf77d00ee`
-- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-08T12:00:00Z
-- carried by: U.S. Department of Justice
-- link: https://www.justice.gov/opa/pr/justice-department-sues-state-washington-over-federal-law-enforcement-mask-ban-and-sanctuary
-- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
-- rule score: 9 (tier +3, controversy words +3, few outlets +2, photo +1)
-- status: Unconfirmed until checked
-- text: Today, the Department of Justice filed a lawsuit against the State of Washington, Governor Bob Ferguson, Attorney General Nick Brown, and other state officials, alleging unconstitutional efforts to regulate federal law enforcement officers. The lawsuit challenges measures that prohibit federal officers from wearing masks and subject alleged violators to burdensome lawsuits that require them to pay punitive damages. Other state measures impose a range of sanctuary-style restrictions, including requiring written consent before federal officials may interview incarcerated noncitizens, prohibiting civil immigration detentions, restricting compliance with immigration detainers, and blocking information sharing between state and federal law enforcement officials.
-
-### 15. Ukraine Reveals First Conviction in Major Energy Graft Case
-- key: `38cdd2486ef26ac2`
-- source: OCCRP (investigative), beat Money & Power, published 2026-12-09T17:43:00Z
-- carried by: OCCRP
-- link: https://www.occrp.org/en/news/ukraine-reveals-first-conviction-in-major-energy-graft-case
-- photo: https://www.occrp.org/processed/containers/assets/news/energoatom-ukraine-workers.jpg/320b6ee6110b2ba4cff9db454e76e811/energoatom-ukraine-workers.jpg
-- rule score: 9 (tier +3, controversy words +1, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: A former executive of Ukraine’s state-owned nuclear power company Energoatom will avoid prison after pleading guilty and providing evidence against other suspects in a $100 million corruption case.
-
-### 16. Chemical Company Pleads Guilty and Is Sentenced for Years of Environmental Crimes Committed at Multiple Locations
-- key: `86ce258b8e118da8`
-- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-08T12:00:00Z
-- carried by: U.S. Department of Justice
-- link: https://www.justice.gov/opa/pr/chemical-company-pleads-guilty-and-sentenced-years-environmental-crimes-committed-multiple
-- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
-- rule score: 9 (tier +3, controversy words +3, few outlets +2, photo +1)
-- status: Unconfirmed until checked
-- text: Thatcher Company Inc. — a nationwide chemical company — and three of its subsidiary companies entered guilty pleas and were sentenced today for years of crimes impacting air, water, and land. The conduct spanned four states: Utah, Florida, New York, and Arizona. This multi-district resolution will include the payment of $11 million in total fines and a five-year probationary period with required remediation that includes annual compliance audits, industry certification, and additional training. The investigation was spearheaded by a nationwide team of prosecutors and agents and resolves charges filed by prosecutors in the District of Utah and the Middle District of Florida.
-
-### 17. SEC Charges 26 Individuals and 8 Foreign and U.S.-based Entities in Ongoing Cross-Border Effort to Protect American Investors and Markets
-- key: `b75bee7d6af1ec1f`
-- source: SEC (primary), beat Money & Power, published 2026-12-08T12:10:05Z
-- carried by: SEC
-- link: https://www.sec.gov/newsroom/press-releases/2026-125-sec-charges-26-individuals-8-foreign-us-based-entities-ongoing-cross-border-effort-protect-american
-- photo: https://www.sec.gov/files/styles/open_graph/public/images/social-media-card-press-release.png?itok=1Ho6-daG
-- rule score: 9 (tier +3, controversy words +3, few outlets +2, photo +1)
-- status: Unconfirmed until checked
-- text: The Securities and Exchange Commission today announced charges against 26 individuals and 8 entities as part of a series of enforcement actions combatting cross-border fraud and other misconduct affecting U.S. investors and markets and leading to…
-
-### 18. Pornhub Fought to Keep Its Records Secret. What Else Are Courts Hiding Under Seal?
-- key: `890c8924e8e1edb0`
-- source: The Intercept (investigative), beat Money & Power, published 2026-12-08T11:10:00Z
-- carried by: The Intercept
-- link: https://theintercept.com/2026/12/08/pornhub-sealed-court-records-lawsuit/
-- photo: https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2258284364-e1796680440569.jpg?fit=5257%2C2628
-- rule score: 9 (tier +3, hidden words +1, controversy words +2, few outlets +2, photo +1)
-- status: Unconfirmed until checked
-- text: A judge ruled journalists could report on sealed court records. But the documents should never have been sealed in the first place. The post Pornhub Fought to Keep Its Records Secret. What Else Are Courts Hiding Under Seal? appeared first on The Intercept .
-
-### 19. Congress Can Take Action Now To Restore Strong Patent Reviews
-- key: `0910f7401337b66f`
-- source: EFF (independent), beat Science & Tech, published 2026-12-09T18:01:09Z
-- carried by: EFF
-- link: https://www.eff.org/deeplinks/2026/12/congress-can-take-action-now-restore-strong-patent-reviews
-- photo: https://www.eff.org/files/banner_library/patent-troll-jail.png
-- rule score: 8 (tier +2, controversy words +1, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: Small business owners and independent software developers are already beset by the thousands of bad software patents that get asserted every year. Now, they’re losing the rights they have to effectively challenge wrongly granted patents. That’s why EFF has signed on to coalition letters urging U.S. House and Senate lawmakers to restore access to the most effective type of patent challenge, inter partes review or IPR. Congress needs to confront this issue right now, as it is considering renewing the authority of the U.S. Patent and Trademark Office (USPTO) to set fees. IPR gives people a faster, less expensive way to challenge a bad patent than fighting it in district court, which can cost millions of dollars . Congress should tie any renewal of the USPTO’s fee-setting authority to a requirement that the agency do its job. As the letters explain, the Patent Office policies have “rendered...
-
-### 20. Cloudflare Says It’s ‘Operating Normally’, Despite What a Wave of Crypto Boosters Want You to Think
-- key: `d2d1bbc02bb83788`
-- source: 404 Media (investigative), beat Science & Tech, published 2026-12-09T17:53:14Z
+### 21. The Horsemen of the Attention Economy Apocalypse Want You Hooked on an Endless AI Slop Scroll
+- key: `c8bc96cdce5bfc1c`
+- source: 404 Media (investigative), beat Science & Tech, published 2026-12-10T18:25:51Z
 - carried by: 404 Media
-- link: https://www.404media.co/cloudflare-hacked-crypto-bitcoin/
-- photo: https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/Web_Summit_2026_in_Lisbon_09_Nov_2026_26314049146689.jpg
+- link: https://www.404media.co/perfect-intelligent-media/
+- photo: https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/perfect-ai.png
 - rule score: 8 (tier +3, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
-- text: Crypto bros want you to think that Cloudflare has been hacked or is working for the NSA. The wave came after Matthew Prince vague posted his way through the AI encryption hype.
+- text: Perfect's 'Intelligent Media' an infinite scroll of personalized AI content that changes while you watch and react to it, is a walled garden for your own mind.
 
-### 21. This Is the Air Force AI Presentation That Caused a National Freakout
-- key: `c6ed7661f801b831`
-- source: 404 Media (investigative), beat Science & Tech, published 2026-12-09T15:37:44Z
+### 22. PSA: 404 Media Hoodies & DOOM Code Shirts Back in Stock
+- key: `0fa60a5e808979d2`
+- source: 404 Media (investigative), beat Science & Tech, published 2026-12-10T16:44:08Z
 - carried by: 404 Media
-- link: https://www.404media.co/this-is-the-air-force-ai-presentation-that-caused-a-national-freakout/
-- photo: https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/CleanShot-2026-12-09-at-7.27.13-AM@2x.png
-- rule score: 8 (tier +3, controversy words +1, few outlets +2, fresh +1, photo +1)
-- status: Unconfirmed until checked
-- text: The Air Force has finally released a 2023 presentation in which an official said a rogue AI drone killed its human operator in a "simulated test."
-
-### 22. How Elon Musk and Starlink Hired Lobbyists to Pressure South Africa to Change Its Black Economic Empowerment Laws
-- key: `9bd4b0fe98def0ba`
-- source: 404 Media (investigative), beat Science & Tech, published 2026-12-09T12:00:00Z
-- carried by: 404 Media
-- link: https://www.404media.co/how-elon-musk-and-starlink-hired-lobbyists-to-pressure-south-africa-to-change-its-black-economic-empowerment-laws/
-- photo: https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/CleanShot-2026-12-08-at-3.01.36-PM@2x.png
-- rule score: 8 (tier +3, controversy words +1, few outlets +2, fresh +1, photo +1)
-- status: Unconfirmed until checked
-- text: As Elon Musk attacked South Africa's laws, a politically connected lobbying firm was pushing to change the country's Black economic empowerment laws for Starlink.
-
-### 23. Three Memphis Gang Members Sentenced for Racketeering, Robbery, Gun Crimes, and Drug Crimes
-- key: `fb46563cb8e2fad0`
-- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-09T12:00:00Z
-- carried by: U.S. Department of Justice
-- link: https://www.justice.gov/opa/pr/three-memphis-gang-members-sentenced-racketeering-robbery-gun-crimes-and-drug-crimes
-- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
-- rule score: 8 (tier +3, controversy words +1, few outlets +2, fresh +1, photo +1)
-- status: Unconfirmed until checked
-- text: Three members of a Memphis-based gang known as Young Mob or Young Mob Military have been sentenced in federal court for crimes ranging from Racketeer Influenced and Corrupt Organizations Act (RICO) conspiracy, robbery, death by firearm, and drug crimes.
-
-### 24. Pour one out for the jobless AI agents
-- key: `f2d3fedc851a13c9`
-- source: 404 Media (investigative), beat Science & Tech, published 2026-12-08T15:08:50Z
-- carried by: 404 Media
-- link: https://www.404media.co/pour-one-out-for-the-jobless-ai-agents/
-- photo: https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/jesse-chan-wrk89j0Cm1E-unsplash.jpg
-- rule score: 8 (tier +3, hidden words +2, few outlets +2, photo +1)
-- status: Unconfirmed until checked
-- text: The AI agents who can't get paid; an infamous forum for classified secrets shuts down; and RIP to a legend.
-
-### 25. Establishment Dems Push to Slip Domestic Spying Into “Must-Pass” Funding Bills
-- key: `fb586ee3eef476ca`
-- source: The Intercept (investigative), beat Money & Power, published 2026-12-09T22:51:18Z
-- carried by: The Intercept
-- link: https://theintercept.com/2026/12/09/fisa-702-surveillance-extension-congress/
-- photo: https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2286575864-e1796855108816.jpg?fit=4000%2C2000
+- link: https://www.404media.co/psa-404-media-hoodies-doom-code-shirts-back-in-stock/
+- photo: https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/merch.png
 - rule score: 8 (tier +3, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
-- text: Democrats are joining Republicans to sideline the next Congress and grant the Trump administration a three-year extension of FISA Section 702. The post Establishment Dems Push to Slip Domestic Spying Into “Must-Pass” Funding Bills appeared first on The Intercept .
+- text: Get yer merch here!
 
-### 26. Incoming Veterans Committee Chairs “Incredibly Disturbed” by ProPublica VA Investigation, Promise Hearings
-- key: `1daf8affd588be4c`
-- source: ProPublica (investigative), beat Money & Power, published 2026-12-09T22:00:00Z
-- carried by: ProPublica
-- link: https://www.propublica.org/article/veterans-affairs-committees-va-care-accountability-trump
-- photo: https://www.propublica.org/wp-content/uploads/2026/12/h_16319193-social.jpg?resize=2000,1050
+### 23. Owner of Medical Staffing Company Sentenced to 6 Months in Prison for Facilitating an $11M Health Care Fraud Scheme
+- key: `2824d1beef741123`
+- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-10T12:00:00Z
+- carried by: U.S. Department of Justice
+- link: https://www.justice.gov/opa/pr/owner-medical-staffing-company-sentenced-6-months-prison-facilitating-11m-health-care-fraud
+- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
 - rule score: 9 (tier +3, controversy words +1, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
-- text: The post Incoming Veterans Committee Chairs “Incredibly Disturbed” by ProPublica VA Investigation, Promise Hearings appeared first on ProPublica .
+- text: A Florida owner of a medical staffing company was sentenced yesterday to 6 months in prison for her role in supplying a marketing company with medical practitioners who assisted in the company’s durable medical equipment (DME) fraud scheme. In addition to the term of imprisonment, the defendant was ordered to pay $603,692 in forfeiture to the United States, and $11,470,148 in restitution to the Medicare trust fund.
 
-### 27. Andrew Nemeth, An Tu Le, and Chan Nhan Le
-- key: `d34baa4de7084865`
-- source: SEC litigation releases (primary), beat Courts & Filings, published 2026-12-09T22:45:14Z
-- carried by: SEC litigation releases
-- link: https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26714
-- photo: none
-- rule score: 7 (tier +3, few outlets +2, fresh +2)
-- status: Unconfirmed until checked
-- text: Andrew Nemeth, An Tu Le, and Chan Nhan Le
-
-### 28. EFF and 11 Civil Society Groups Urge Government to Protect Transparency as UK Launches “British FBI”
-- key: `54d681596954c9cf`
-- source: EFF (independent), beat Science & Tech, published 2026-12-09T16:36:19Z
-- carried by: EFF
-- link: https://www.eff.org/deeplinks/2026/12/eff-and-11-civil-society-groups-urge-government-protect-transparency-uk-launches
-- photo: https://www.eff.org/files/banner_library/police-surveillance-hat.jpg
-- rule score: 7 (tier +2, hidden words +1, few outlets +2, fresh +1, photo +1)
-- status: Unconfirmed until checked
-- text: EFF and 11 other civil society groups have written to the UK Home Secretary Shabana Mahmood warning that the government’s planned National Police Service (NPS)—billed as the centerpiece of a major policing overhaul and previously dubbed the “British FBI”—could be left outside the Freedom of Information Act 2000 (FOIA). We urged the Home Secretary to make an immediate public commitment to ensure this does not happen. The new NPS will have important functions that will significantly impact policing across the UK. This includes setting standards, overseeing the expansion of AI in policing, and responsibility for investigating serious crime. To hold this powerful new policing body to account, the public, the press, and civil society groups must have the power to access its records under FOIA. Among the agencies being rolled into the new NPS is the National Crime Agency (NCA), which is the...
-
-### 29. Hector Ignacio Lopez Agudelo
-- key: `f3986805db381999`
-- source: SEC litigation releases (primary), beat Courts & Filings, published 2026-12-09T22:38:53Z
-- carried by: SEC litigation releases
-- link: https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26713
-- photo: none
-- rule score: 7 (tier +3, few outlets +2, fresh +2)
-- status: Unconfirmed until checked
-- text: Hector Ignacio Lopez Agudelo
-
-### 30. Is anyone ok this week?
-- key: `9fa491ccb01dad60`
-- source: 404 Media (investigative), beat Science & Tech, published 2026-12-09T16:26:43Z
+### 24. Data Center Country
+- key: `7c361033b949bfb4`
+- source: 404 Media (investigative), beat Science & Tech, published 2026-12-10T16:06:36Z
 - carried by: 404 Media
-- link: https://www.404media.co/air-force-ai-presentation/
-- photo: https://images.unsplash.com/photo-1783420534481-0921f378de2f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTc3M3wwfDF8c2VhcmNofDN8fGFpciUyMGZvcmNlfGVufDB8fHx8MTc5NjgzMjAwNnww&ixlib=rb-4.1.0&q=80&w=2000
-- rule score: 7 (tier +3, few outlets +2, fresh +1, photo +1)
+- link: https://www.404media.co/data-center-country/
+- photo: https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/stackneutral-1.jpg
+- rule score: 8 (tier +3, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
-- text: Getting a lot of questions about my 'AI is like the Manhattan Project' shirt that are already answered by the shirt.
+- text: Today we present a tour through West Virginia's data center country.
+
+### 25. Justice Department’s Health Care Fraud Section and SDNY Announce Health Care Fraud Task Force
+- key: `c738aa105446c658`
+- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-10T12:00:00Z
+- carried by: U.S. Department of Justice
+- link: https://www.justice.gov/opa/pr/justice-departments-health-care-fraud-section-and-sdny-announce-health-care-fraud-task-force
+- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
+- rule score: 9 (tier +3, controversy words +1, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: The Justice Department today announced the formation of the Health Care Fraud Task Force in the Southern District of New York, a joint partnership between the U.S. Attorney’s Office and the National Fraud Enforcement Division’s Health Care Fraud Section, and the newest location in the Health Care Fraud Section’s Strike Force Program. The Health Care Fraud Task Force will serve as the second Task Force established in the Southern District of New York, along with the Office’s Securities and Commodities Fraud Task Force. Just as the Securities and Commodities Fraud Task Force has served as a global leader in prosecuting corporate and white-collar fraud in the securities and commodities markets, the Health Care Fraud Task Force will play a leading role in prosecuting corporate and white-collar fraud in the health care markets.
+
+### 26. Scientists Investigate Meaning of ;) and :3 In Study with Hundreds of People
+- key: `89e05714239de22a`
+- source: 404 Media (investigative), beat Science & Tech, published 2026-12-10T15:30:37Z
+- carried by: 404 Media
+- link: https://www.404media.co/emoticon-study-kaomojis/
+- photo: https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/data-src-image-54e2ddc7-5715-4eeb-9dee-a49685aaa067--1-.jpeg
+- rule score: 8 (tier +3, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Hundreds of participants with different native languages rated the meanings of popular emoticons, revealing the near-universal appeal of one of the internet’s oldest forms of expression.
+
+### 27. Cameroonian National Pleads Guilty to Conspiring to Provide Material Support to Armed Separatist Fighters to Murder, Kidnap, and Maim Cameroonian Civilians
+- key: `69a6332d8f08b6dc`
+- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-10T12:00:00Z
+- carried by: U.S. Department of Justice
+- link: https://www.justice.gov/opa/pr/cameroonian-national-pleads-guilty-conspiring-provide-material-support-armed-separatist
+- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
+- rule score: 9 (tier +3, controversy words +1, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Eric Tataw, 40, a non-U.S. citizen from Cameroon living in Gaithersburg, Maryland, pleaded guilty today to conspiracy to provide material support to armed separatist militias in Cameroon.
+
+### 28. Telemedicine Company Owner Convicted of $784M Medicare Fraud for Durable Medicine Equipment Scheme
+- key: `b5b3e49f4088723f`
+- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-10T12:00:00Z
+- carried by: U.S. Department of Justice
+- link: https://www.justice.gov/opa/pr/telemedicine-company-owner-convicted-784m-medicare-fraud-durable-medicine-equipment-scheme
+- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
+- rule score: 9 (tier +3, controversy words +1, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: A federal jury in the District of New Jersey yesterday convicted a Florida man who owned a telemedicine company for his role in a fraud scheme that took advantage of elderly and disabled Americans by using foreign call centers to convince them to accept orthotic braces that they did not want or need, for which Medicare was billed over $784 million.
+
+### 29. EFF Fights for the Right to Post Repair Guides Online
+- key: `aea704a3f1a469dd`
+- source: EFF (independent), beat Science & Tech, published 2026-12-10T21:48:27Z
+- carried by: EFF
+- link: https://www.eff.org/deeplinks/2026/12/eff-fights-right-post-repair-guides-online
+- photo: https://www.eff.org/files/banner_library/tinker-tech_0.png
+- rule score: 7 (tier +2, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: When crucial medical devices break, people should be able to fix them. iFixit , an EFF ally, provides the public with the information necessary to do so. iFixit’s Repair Guide Database contains repair guides and manuals for thousands of products, including medical equipment. Thanks to this project, biomedical technicians can quickly and easily access information they need to keep their equipment running—saving time, money, and lives. Not everyone appreciates iFixit’s life-saving work. A representative of Philips, a major manufacturer of medical equipment, is misusing copyright law to have materials in this database taken offline. The firm sent a copyright infringement notice to Amazon Web Services, which hosts the database, regarding a service manual for a medical imaging device. Under the Digital Millennium Copyright Act, these kinds of notices often prompt websites to take down the...
+
+### 30. Congress Can Learn Lessons From a Video Privacy Law Passed in the 1980s
+- key: `7184cc62ac025ac5`
+- source: EFF (independent), beat Science & Tech, published 2026-12-10T21:45:25Z
+- carried by: EFF
+- link: https://www.eff.org/deeplinks/2026/12/congress-can-learn-lessons-video-privacy-law-passed-1980s
+- photo: https://www.eff.org/files/banner_library/law-4.png
+- rule score: 7 (tier +2, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: The 1988 Video Privacy Protection Act (VPPA) was passed long before the modern internet, but it should serve as a model for a future comprehensive consumer privacy law to protect all personal data. The VPPA Protects the Privacy of Videos You Watch The VPPA is not perfect. But even with its flaws, its 38-year-old protections are stronger than many of the privacy proposals we see today from Congress and the states. That needs to change. The law restricts companies from disclosing the movies and videos you watch, recognizing that your viewing history can open a window into who you are. The law was passed with a little bit of lawmakers’ own self-interest in mind. The idea to protect video rental history gained traction after judicial nominee Robert Bork's rental history was disclosed amid confirmation hearings. The VPPA typically requires a company to obtain opt-in consent to disclose your...
 

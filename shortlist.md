@@ -1,6 +1,6 @@
-# Unhidden News shortlist 2026-12-10T04:12Z
+# Unhidden News shortlist 2026-12-10T05:39Z
 
-Made 2026-12-10T04:12:30Z by the rules in `pipeline/rules.json` (no AI). 30 of 303 new finds. Full instructions: `PICKS.md` on the `main` branch.
+Made 2026-12-10T05:39:47Z by the rules in `pipeline/rules.json` (no AI). 30 of 307 new finds. Full instructions: `PICKS.md` on the `main` branch.
 
 ## Your job: pick up to 12 stories, best first
 
@@ -75,47 +75,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The U.S. Securities and Exchange Commission alleges in a civil suit that Freedom Holding and its founder misled investors and concealed liabilities that have grown to nearly $4 billion. The company denies the allegations.
 
-### 3. Rappler Recap: Anti-corruption protest tells gov’t the people are still watching
-- key: `5928330b8c56ff53`
-- source: Rappler (ground), beat World & Underreported, published 2026-12-10T03:48:17Z
-- carried by: Rappler
-- link: https://www.rappler.com/philippines/recap-anti-corruption-protest-december-2026/
-- photo: https://www.youtube.com/embed/kQbKHNTXFRM
-- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: Despite drawing a smaller crowd, protesters say they are not letting up in the fight against corruption, reminding government that the people are still watching
-
-### 4. Ilan Shor Named 2026 Organized Crime and Corruption Person of the Year; Donald Trump Receives "Special Recognition"
-- key: `b5cff866f3ae5068`
-- source: OCCRP (investigative), beat Money & Power, published 2026-12-09T08:39:00Z
-- carried by: OCCRP
-- link: https://www.occrp.org/en/announcement/ilan-shor-named-2026-organized-crime-and-corruption-person-of-the-year-donald-trump-receives-special-recognition
-- photo: https://www.occrp.org/processed/containers/assets/poy-shor-header-bgimg.png/df7a9ea6f2efbfcc205034fbe7fcde97/poy-shor-header-bgimg.png
-- rule score: 10 (tier +3, controversy words +3, few outlets +2, fresh +1, photo +1)
-- status: Unconfirmed until checked
-- text: On International Anti-Corruption Day, OCCRP announced that its judging panel has named fugitive Moldovan oligarch Ilan Shor the 2026 Organized Crime and Corruption Person of the Year. After playing a key role in a $1 billion bank heist in Moldova and fleeing a 15-year prison sentence to Moscow, Shor built a new model of cross-border political influence and financial engineering — funding mass vote-buying campaigns and building the A7 payment network, which moved billions to enable crime and sanctions evasion. The judges also issued a Special Recognition for Weakening the Global Fight Against Corruption to U.S. President Donald Trump, citing steps to undermine the U.S. government’s capacity to combat crime and corruption, including rollbacks to foreign bribery enforcement and white-collar crime units. Read the full profiles on our 2026 Person of the Year page .
-
-### 5. YOURSAY | Justice stuck in extra time
-- key: `795feba38551df23`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-10T03:30:00Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/916210-yoursay-justice-stuck-in-extra-time
-- photo: https://s.malaysiakini.com/i/duJrKUbQRSuu6pHDUBuG2G8rUag=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/7906231699e239d8130d184a4c1438bb.jpg
-- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: 'Why drag their feet in these investigations?'
-
-### 6. Pua: Banks should have been held criminally liable for 1MDB
-- key: `e92bbaa530dfafa3`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-10T02:39:50Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/916207-pua-banks-should-have-been-held-criminally-liable-for-1mdb
-- photo: https://s.malaysiakini.com/i/i5_5QJezDusxtd8LqprVd_vKpbc=/900x0/filters:strip_exif()/file/attachments/orphans/podcast14_947253.png
-- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: Ex-DAP lawmaker also calls for fine-tuning of laws on financial crimes.
-
-### 7. Nvidia slashes Huang’s salary to $1 as chipmaker details mounting legal woes
+### 3. Nvidia slashes Huang’s salary to $1 as chipmaker details mounting legal woes
 - key: `d668d76378f69977`
 - source: Rappler (ground), beat World & Underreported, published 2026-12-10T01:58:39Z
 - carried by: Rappler
@@ -125,17 +85,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The firm faces risks, including investigations related to potential export violations and corporate governance issues, particularly concerning Huang's personal relationships and a cloud customer under scrutiny for smuggling
 
-### 8. DAP MP hails teen facing threats for exposing SPM leak a role model, urges protection
-- key: `b68ae590bf89abd0`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-10T01:38:25Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/916201-dap-mp-hails-teen-facing-threats-for-exposing-spm-leak-a-role-model-urges-protection
-- photo: https://s.malaysiakini.com/i/C52pY52Gbh48U622PR6t3fdJ8IU=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/05/8592f1adf481b8f92f69bddfe724a626.jpg
-- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: Student's courage should be commended, not repaid with hostility, says Lip Eng.
-
-### 9. International Anti-Corruption Day: CISLAC expresses worry over graft in public finance, illicit election funding
+### 4. International Anti-Corruption Day: CISLAC expresses worry over graft in public finance, illicit election funding
 - key: `38fc2e5f4a300bc1`
 - source: Premium Times (ground), beat World & Underreported, published 2026-12-09T20:49:17Z
 - carried by: Premium Times
@@ -145,17 +95,77 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: CISLAC described how corruption creates opportunities for organised crime by weakening oversight, buying protection, concealing illicit proceeds and allowing perpetrators to act with impunity. The post International Anti-Corruption Day: CISLAC expresses worry over graft in public finance, illicit election funding appeared first on Premium Times Nigeria .
 
+### 5. Ilan Shor Named 2026 Organized Crime and Corruption Person of the Year; Donald Trump Receives "Special Recognition"
+- key: `b5cff866f3ae5068`
+- source: OCCRP (investigative), beat Money & Power, published 2026-12-09T08:39:00Z
+- carried by: OCCRP
+- link: https://www.occrp.org/en/announcement/ilan-shor-named-2026-organized-crime-and-corruption-person-of-the-year-donald-trump-receives-special-recognition
+- photo: https://www.occrp.org/processed/containers/assets/poy-shor-header-bgimg.png/df7a9ea6f2efbfcc205034fbe7fcde97/poy-shor-header-bgimg.png
+- rule score: 10 (tier +3, controversy words +3, few outlets +2, fresh +1, photo +1)
+- status: Unconfirmed until checked
+- text: On International Anti-Corruption Day, OCCRP announced that its judging panel has named fugitive Moldovan oligarch Ilan Shor the 2026 Organized Crime and Corruption Person of the Year. After playing a key role in a $1 billion bank heist in Moldova and fleeing a 15-year prison sentence to Moscow, Shor built a new model of cross-border political influence and financial engineering — funding mass vote-buying campaigns and building the A7 payment network, which moved billions to enable crime and sanctions evasion. The judges also issued a Special Recognition for Weakening the Global Fight Against Corruption to U.S. President Donald Trump, citing steps to undermine the U.S. government’s capacity to combat crime and corruption, including rollbacks to foreign bribery enforcement and white-collar crime units. Read the full profiles on our 2026 Person of the Year page .
+
+### 6. Rappler Recap: Anti-corruption protest tells gov’t the people are still watching
+- key: `5928330b8c56ff53`
+- source: Rappler (ground), beat World & Underreported, published 2026-12-10T03:48:17Z
+- carried by: Rappler
+- link: https://www.rappler.com/philippines/recap-anti-corruption-protest-december-2026/
+- photo: https://www.youtube.com/embed/kQbKHNTXFRM
+- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Despite drawing a smaller crowd, protesters say they are not letting up in the fight against corruption, reminding government that the people are still watching
+
+### 7. YOURSAY | Justice stuck in extra time
+- key: `795feba38551df23`
+- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-10T03:30:00Z
+- carried by: Malaysiakini
+- link: https://www.malaysiakini.com/news/916210-yoursay-justice-stuck-in-extra-time
+- photo: https://s.malaysiakini.com/i/duJrKUbQRSuu6pHDUBuG2G8rUag=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/7906231699e239d8130d184a4c1438bb.jpg
+- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: 'Why drag their feet in these investigations?'
+
+### 8. Pua: Banks should have been held criminally liable for 1MDB
+- key: `e92bbaa530dfafa3`
+- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-10T02:39:50Z
+- carried by: Malaysiakini
+- link: https://www.malaysiakini.com/news/916207-pua-banks-should-have-been-held-criminally-liable-for-1mdb
+- photo: https://s.malaysiakini.com/i/i5_5QJezDusxtd8LqprVd_vKpbc=/900x0/filters:strip_exif()/file/attachments/orphans/podcast14_947253.png
+- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Ex-DAP lawmaker also calls for fine-tuning of laws on financial crimes.
+
+### 9. DAP MP hails teen facing threats for exposing SPM leak a role model, urges protection
+- key: `b68ae590bf89abd0`
+- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-10T01:38:25Z
+- carried by: Malaysiakini
+- link: https://www.malaysiakini.com/news/916201-dap-mp-hails-teen-facing-threats-for-exposing-spm-leak-a-role-model-urges-protection
+- photo: https://s.malaysiakini.com/i/C52pY52Gbh48U622PR6t3fdJ8IU=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/05/8592f1adf481b8f92f69bddfe724a626.jpg
+- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Student's courage should be commended, not repaid with hostility, says Lip Eng.
+
 ### 10. Corruption Allegations: Group asks Peter Obi to step down from presidential race
 - key: `975546b63e5e3119`
 - source: Premium Times (ground), beat World & Underreported, published 2026-12-09T17:25:34Z
 - carried by: Premium Times
 - link: https://www.premiumtimesng.com/promoted/931352-corruption-allegations-group-asks-peter-obi-to-step-down-from-presidential-race.html
 - photo: https://media.premiumtimesng.com/wp-content/files/2026/09/1004199605-e1790530084633.jpg
-- rule score: 11 (tier +4, controversy words +2, few outlets +2, fresh +2, photo +1)
+- rule score: 10 (tier +4, controversy words +2, few outlets +2, fresh +1, photo +1)
 - status: Unconfirmed until checked
 - text: Forward with Tinubu calls on the EFCC to conduct an independent investigation into the allegations against Peter Obi and make its findings public. The post Corruption Allegations: Group asks Peter Obi to step down from presidential race appeared first on Premium Times Nigeria .
 
-### 11. Three Defendants Charged in Superseding Indictment with Conspiring to Divert U.S. Technology to China
+### 11. Illegal Alien Siblings from Honduras Plead Guilty to Alien Smuggling and Fraudulently Sponsoring Unaccompanied Alien Child
+- key: `0175edf0ca427edb`
+- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-09T12:00:00Z
+- carried by: U.S. Department of Justice
+- link: https://www.justice.gov/opa/pr/illegal-alien-siblings-honduras-plead-guilty-alien-smuggling-and-fraudulently-sponsoring
+- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
+- rule score: 9 (tier +3, controversy words +2, few outlets +2, fresh +1, photo +1)
+- status: Unconfirmed until checked
+- text: Luis Mendoza Fonseca, 31, an illegal alien from Honduras, pleaded guilty today to smuggling an unaccompanied alien child (UAC) to the United States and submitting a fraudulent application to sponsor and gain custody of the child.
+
+### 12. Three Defendants Charged in Superseding Indictment with Conspiring to Divert U.S. Technology to China
 - key: `f112c15d7811ab23`
 - source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-08T12:00:00Z
 - carried by: U.S. Department of Justice
@@ -164,16 +174,6 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - rule score: 9 (tier +3, controversy words +3, few outlets +2, photo +1)
 - status: Unconfirmed until checked
 - text: A superseding indictment was unsealed today charging Shuwei “Sam” Shao for conspiring with Yih-Shyan “Wally” Liaw, Ruei-Tsang “Steven” Chang, and others to divert high-performance computer servers integrating sophisticated Nvidia technology to China, in violation of U.S. export controls laws. Liaw and Chang were previously charged in the Southern District of New York in March 2026 in United States v. Liaw, et al . , for their alleged participation in this scheme.
-
-### 12. Justice Department Sues the State of Washington Over Federal Law Enforcement Mask Ban and Sanctuary-Style Laws
-- key: `58ea1c1cf77d00ee`
-- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-08T12:00:00Z
-- carried by: U.S. Department of Justice
-- link: https://www.justice.gov/opa/pr/justice-department-sues-state-washington-over-federal-law-enforcement-mask-ban-and-sanctuary
-- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
-- rule score: 9 (tier +3, controversy words +3, few outlets +2, photo +1)
-- status: Unconfirmed until checked
-- text: Today, the Department of Justice filed a lawsuit against the State of Washington, Governor Bob Ferguson, Attorney General Nick Brown, and other state officials, alleging unconstitutional efforts to regulate federal law enforcement officers. The lawsuit challenges measures that prohibit federal officers from wearing masks and subject alleged violators to burdensome lawsuits that require them to pay punitive damages. Other state measures impose a range of sanctuary-style restrictions, including requiring written consent before federal officials may interview incarcerated noncitizens, prohibiting civil immigration detentions, restricting compliance with immigration detainers, and blocking information sharing between state and federal law enforcement officials.
 
 ### 13. Violent Youth Crime Is Up in NYC. More Cops Haven’t Solved It.
 - key: `be07446791bf098e`
@@ -185,15 +185,15 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The attack on Liang Jie Cai came days before teen Omari Harrell died in juvenile detention. Incarcerating more kids has shown no signs of stopping youth violence. The post Violent Youth Crime Is Up in NYC. More Cops Haven’t Solved It. appeared first on The Intercept .
 
-### 14. Chemical Company Pleads Guilty and Is Sentenced for Years of Environmental Crimes Committed at Multiple Locations
-- key: `86ce258b8e118da8`
+### 14. Justice Department Sues the State of Washington Over Federal Law Enforcement Mask Ban and Sanctuary-Style Laws
+- key: `58ea1c1cf77d00ee`
 - source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-08T12:00:00Z
 - carried by: U.S. Department of Justice
-- link: https://www.justice.gov/opa/pr/chemical-company-pleads-guilty-and-sentenced-years-environmental-crimes-committed-multiple
+- link: https://www.justice.gov/opa/pr/justice-department-sues-state-washington-over-federal-law-enforcement-mask-ban-and-sanctuary
 - photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
 - rule score: 9 (tier +3, controversy words +3, few outlets +2, photo +1)
 - status: Unconfirmed until checked
-- text: Thatcher Company Inc. — a nationwide chemical company — and three of its subsidiary companies entered guilty pleas and were sentenced today for years of crimes impacting air, water, and land. The conduct spanned four states: Utah, Florida, New York, and Arizona. This multi-district resolution will include the payment of $11 million in total fines and a five-year probationary period with required remediation that includes annual compliance audits, industry certification, and additional training. The investigation was spearheaded by a nationwide team of prosecutors and agents and resolves charges filed by prosecutors in the District of Utah and the Middle District of Florida.
+- text: Today, the Department of Justice filed a lawsuit against the State of Washington, Governor Bob Ferguson, Attorney General Nick Brown, and other state officials, alleging unconstitutional efforts to regulate federal law enforcement officers. The lawsuit challenges measures that prohibit federal officers from wearing masks and subject alleged violators to burdensome lawsuits that require them to pay punitive damages. Other state measures impose a range of sanctuary-style restrictions, including requiring written consent before federal officials may interview incarcerated noncitizens, prohibiting civil immigration detentions, restricting compliance with immigration detainers, and blocking information sharing between state and federal law enforcement officials.
 
 ### 15. Ukraine Reveals First Conviction in Major Energy Graft Case
 - key: `38cdd2486ef26ac2`
@@ -205,15 +205,15 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: A former executive of Ukraine’s state-owned nuclear power company Energoatom will avoid prison after pleading guilty and providing evidence against other suspects in a $100 million corruption case.
 
-### 16. Azerbaijani Opposition Leader Sentenced to 17 Years in Jail
-- key: `38ad55187fdbcc14`
-- source: OCCRP (investigative), beat Money & Power, published 2026-12-09T16:27:00Z
-- carried by: OCCRP
-- link: https://www.occrp.org/en/news/azerbaijani-opposition-leader-sentenced-to-17-years-in-jail
-- photo: https://www.occrp.org/processed/containers/assets/news/azerbaijan-ali-karimli.jpg/1352473c2e1866b8ed67b03013f45053/azerbaijan-ali-karimli.jpg
-- rule score: 9 (tier +3, controversy words +1, few outlets +2, fresh +2, photo +1)
+### 16. Chemical Company Pleads Guilty and Is Sentenced for Years of Environmental Crimes Committed at Multiple Locations
+- key: `86ce258b8e118da8`
+- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-08T12:00:00Z
+- carried by: U.S. Department of Justice
+- link: https://www.justice.gov/opa/pr/chemical-company-pleads-guilty-and-sentenced-years-environmental-crimes-committed-multiple
+- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
+- rule score: 9 (tier +3, controversy words +3, few outlets +2, photo +1)
 - status: Unconfirmed until checked
-- text: An Azerbaijani opposition leader, who criticized the country’s leadership accusing them of corruption and political repression, ended up in jail. He was accused of attempting to forcibly seize power.
+- text: Thatcher Company Inc. — a nationwide chemical company — and three of its subsidiary companies entered guilty pleas and were sentenced today for years of crimes impacting air, water, and land. The conduct spanned four states: Utah, Florida, New York, and Arizona. This multi-district resolution will include the payment of $11 million in total fines and a five-year probationary period with required remediation that includes annual compliance audits, industry certification, and additional training. The investigation was spearheaded by a nationwide team of prosecutors and agents and resolves charges filed by prosecutors in the District of Utah and the Middle District of Florida.
 
 ### 17. SEC Charges 26 Individuals and 8 Foreign and U.S.-based Entities in Ongoing Cross-Border Effort to Protect American Investors and Markets
 - key: `b75bee7d6af1ec1f`
@@ -255,37 +255,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Crypto bros want you to think that Cloudflare has been hacked or is working for the NSA. The wave came after Matthew Prince vague posted his way through the AI encryption hype.
 
-### 21. EFF and 11 Civil Society Groups Urge Government to Protect Transparency as UK Launches “British FBI”
-- key: `54d681596954c9cf`
-- source: EFF (independent), beat Science & Tech, published 2026-12-09T16:36:19Z
-- carried by: EFF
-- link: https://www.eff.org/deeplinks/2026/12/eff-and-11-civil-society-groups-urge-government-protect-transparency-uk-launches
-- photo: https://www.eff.org/files/banner_library/police-surveillance-hat.jpg
-- rule score: 8 (tier +2, hidden words +1, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: EFF and 11 other civil society groups have written to the UK Home Secretary Shabana Mahmood warning that the government’s planned National Police Service (NPS)—billed as the centerpiece of a major policing overhaul and previously dubbed the “British FBI”—could be left outside the Freedom of Information Act 2000 (FOIA). We urged the Home Secretary to make an immediate public commitment to ensure this does not happen. The new NPS will have important functions that will significantly impact policing across the UK. This includes setting standards, overseeing the expansion of AI in policing, and responsibility for investigating serious crime. To hold this powerful new policing body to account, the public, the press, and civil society groups must have the power to access its records under FOIA. Among the agencies being rolled into the new NPS is the National Crime Agency (NCA), which is the...
-
-### 22. Illegal Alien Siblings from Honduras Plead Guilty to Alien Smuggling and Fraudulently Sponsoring Unaccompanied Alien Child
-- key: `0175edf0ca427edb`
-- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-09T12:00:00Z
-- carried by: U.S. Department of Justice
-- link: https://www.justice.gov/opa/pr/illegal-alien-siblings-honduras-plead-guilty-alien-smuggling-and-fraudulently-sponsoring
-- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
-- rule score: 9 (tier +3, controversy words +2, few outlets +2, fresh +1, photo +1)
-- status: Unconfirmed until checked
-- text: Luis Mendoza Fonseca, 31, an illegal alien from Honduras, pleaded guilty today to smuggling an unaccompanied alien child (UAC) to the United States and submitting a fraudulent application to sponsor and gain custody of the child.
-
-### 23. Is anyone ok this week?
-- key: `9fa491ccb01dad60`
-- source: 404 Media (investigative), beat Science & Tech, published 2026-12-09T16:26:43Z
-- carried by: 404 Media
-- link: https://www.404media.co/air-force-ai-presentation/
-- photo: https://images.unsplash.com/photo-1783420534481-0921f378de2f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTc3M3wwfDF8c2VhcmNofDN8fGFpciUyMGZvcmNlfGVufDB8fHx8MTc5NjgzMjAwNnww&ixlib=rb-4.1.0&q=80&w=2000
-- rule score: 8 (tier +3, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: Getting a lot of questions about my 'AI is like the Manhattan Project' shirt that are already answered by the shirt.
-
-### 24. This Is the Air Force AI Presentation That Caused a National Freakout
+### 21. This Is the Air Force AI Presentation That Caused a National Freakout
 - key: `c6ed7661f801b831`
 - source: 404 Media (investigative), beat Science & Tech, published 2026-12-09T15:37:44Z
 - carried by: 404 Media
@@ -295,7 +265,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The Air Force has finally released a 2023 presentation in which an official said a rogue AI drone killed its human operator in a "simulated test."
 
-### 25. How Elon Musk and Starlink Hired Lobbyists to Pressure South Africa to Change Its Black Economic Empowerment Laws
+### 22. How Elon Musk and Starlink Hired Lobbyists to Pressure South Africa to Change Its Black Economic Empowerment Laws
 - key: `9bd4b0fe98def0ba`
 - source: 404 Media (investigative), beat Science & Tech, published 2026-12-09T12:00:00Z
 - carried by: 404 Media
@@ -305,7 +275,17 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: As Elon Musk attacked South Africa's laws, a politically connected lobbying firm was pushing to change the country's Black economic empowerment laws for Starlink.
 
-### 26. Pour one out for the jobless AI agents
+### 23. Three Memphis Gang Members Sentenced for Racketeering, Robbery, Gun Crimes, and Drug Crimes
+- key: `fb46563cb8e2fad0`
+- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-09T12:00:00Z
+- carried by: U.S. Department of Justice
+- link: https://www.justice.gov/opa/pr/three-memphis-gang-members-sentenced-racketeering-robbery-gun-crimes-and-drug-crimes
+- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
+- rule score: 8 (tier +3, controversy words +1, few outlets +2, fresh +1, photo +1)
+- status: Unconfirmed until checked
+- text: Three members of a Memphis-based gang known as Young Mob or Young Mob Military have been sentenced in federal court for crimes ranging from Racketeer Influenced and Corrupt Organizations Act (RICO) conspiracy, robbery, death by firearm, and drug crimes.
+
+### 24. Pour one out for the jobless AI agents
 - key: `f2d3fedc851a13c9`
 - source: 404 Media (investigative), beat Science & Tech, published 2026-12-08T15:08:50Z
 - carried by: 404 Media
@@ -315,7 +295,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The AI agents who can't get paid; an infamous forum for classified secrets shuts down; and RIP to a legend.
 
-### 27. Establishment Dems Push to Slip Domestic Spying Into “Must-Pass” Funding Bills
+### 25. Establishment Dems Push to Slip Domestic Spying Into “Must-Pass” Funding Bills
 - key: `fb586ee3eef476ca`
 - source: The Intercept (investigative), beat Money & Power, published 2026-12-09T22:51:18Z
 - carried by: The Intercept
@@ -325,7 +305,17 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Democrats are joining Republicans to sideline the next Congress and grant the Trump administration a three-year extension of FISA Section 702. The post Establishment Dems Push to Slip Domestic Spying Into “Must-Pass” Funding Bills appeared first on The Intercept .
 
-### 28. Andrew Nemeth, An Tu Le, and Chan Nhan Le
+### 26. Incoming Veterans Committee Chairs “Incredibly Disturbed” by ProPublica VA Investigation, Promise Hearings
+- key: `1daf8affd588be4c`
+- source: ProPublica (investigative), beat Money & Power, published 2026-12-09T22:00:00Z
+- carried by: ProPublica
+- link: https://www.propublica.org/article/veterans-affairs-committees-va-care-accountability-trump
+- photo: https://www.propublica.org/wp-content/uploads/2026/12/h_16319193-social.jpg?resize=2000,1050
+- rule score: 9 (tier +3, controversy words +1, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: The post Incoming Veterans Committee Chairs “Incredibly Disturbed” by ProPublica VA Investigation, Promise Hearings appeared first on ProPublica .
+
+### 27. Andrew Nemeth, An Tu Le, and Chan Nhan Le
 - key: `d34baa4de7084865`
 - source: SEC litigation releases (primary), beat Courts & Filings, published 2026-12-09T22:45:14Z
 - carried by: SEC litigation releases
@@ -334,6 +324,16 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - rule score: 7 (tier +3, few outlets +2, fresh +2)
 - status: Unconfirmed until checked
 - text: Andrew Nemeth, An Tu Le, and Chan Nhan Le
+
+### 28. EFF and 11 Civil Society Groups Urge Government to Protect Transparency as UK Launches “British FBI”
+- key: `54d681596954c9cf`
+- source: EFF (independent), beat Science & Tech, published 2026-12-09T16:36:19Z
+- carried by: EFF
+- link: https://www.eff.org/deeplinks/2026/12/eff-and-11-civil-society-groups-urge-government-protect-transparency-uk-launches
+- photo: https://www.eff.org/files/banner_library/police-surveillance-hat.jpg
+- rule score: 7 (tier +2, hidden words +1, few outlets +2, fresh +1, photo +1)
+- status: Unconfirmed until checked
+- text: EFF and 11 other civil society groups have written to the UK Home Secretary Shabana Mahmood warning that the government’s planned National Police Service (NPS)—billed as the centerpiece of a major policing overhaul and previously dubbed the “British FBI”—could be left outside the Freedom of Information Act 2000 (FOIA). We urged the Home Secretary to make an immediate public commitment to ensure this does not happen. The new NPS will have important functions that will significantly impact policing across the UK. This includes setting standards, overseeing the expansion of AI in policing, and responsibility for investigating serious crime. To hold this powerful new policing body to account, the public, the press, and civil society groups must have the power to access its records under FOIA. Among the agencies being rolled into the new NPS is the National Crime Agency (NCA), which is the...
 
 ### 29. Hector Ignacio Lopez Agudelo
 - key: `f3986805db381999`
@@ -345,13 +345,13 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Hector Ignacio Lopez Agudelo
 
-### 30. Three Memphis Gang Members Sentenced for Racketeering, Robbery, Gun Crimes, and Drug Crimes
-- key: `fb46563cb8e2fad0`
-- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-09T12:00:00Z
-- carried by: U.S. Department of Justice
-- link: https://www.justice.gov/opa/pr/three-memphis-gang-members-sentenced-racketeering-robbery-gun-crimes-and-drug-crimes
-- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
-- rule score: 8 (tier +3, controversy words +1, few outlets +2, fresh +1, photo +1)
+### 30. Is anyone ok this week?
+- key: `9fa491ccb01dad60`
+- source: 404 Media (investigative), beat Science & Tech, published 2026-12-09T16:26:43Z
+- carried by: 404 Media
+- link: https://www.404media.co/air-force-ai-presentation/
+- photo: https://images.unsplash.com/photo-1783420534481-0921f378de2f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTc3M3wwfDF8c2VhcmNofDN8fGFpciUyMGZvcmNlfGVufDB8fHx8MTc5NjgzMjAwNnww&ixlib=rb-4.1.0&q=80&w=2000
+- rule score: 7 (tier +3, few outlets +2, fresh +1, photo +1)
 - status: Unconfirmed until checked
-- text: Three members of a Memphis-based gang known as Young Mob or Young Mob Military have been sentenced in federal court for crimes ranging from Racketeer Influenced and Corrupt Organizations Act (RICO) conspiracy, robbery, death by firearm, and drug crimes.
+- text: Getting a lot of questions about my 'AI is like the Manhattan Project' shirt that are already answered by the shirt.
 

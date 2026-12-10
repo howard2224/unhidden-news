@@ -2,6 +2,34 @@
   "data": {
     "articles": [
       {
+        "aim_attention": true,
+        "beat": "Money & Power",
+        "commentary": "Huang resigned on November 11 with an investigation open over an affair with an executive at a customer US officials link to Chinese intelligence. Eleven days later the board brought him back; reporting ties the reversal to White House pressure, including a Vice Presidential call. The filings hold the receipts: a one dollar salary through fiscal 2028, no bonus plan, no new stock next cycle, and the 189 million he forfeited stays gone. The same filings admit the disclosure controls failed in October and list who is investigating: the SEC, Justice, Commerce, and the states. The fix is plain: the board's committee still investigates whether foreign intelligence targeted him, eight shareholder suits are filed, and the export questions get answered in the open or not at all. A board pressure can reverse in eleven days is the story. The paper trail cannot be pressured. It is all public.",
+        "country": "United States",
+        "covered_by": "Reuters",
+        "created_at": "2026-12-10T14:14:35.833Z",
+        "fetched_at": "2026-12-10T14:14:35.833Z",
+        "headline": "Jensen Huang resigned, the board brought him back in eleven days, and the filings tell the rest",
+        "id": 379,
+        "image_alt": "Jensen Huang in a black leather jacket and glasses during a talk at Stanford University",
+        "image_credit": "Anders Eidesvik, via Wikimedia Commons",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Jensen_huang_stanford_2026-04-30_009.jpg",
+        "importance": 10,
+        "is_blindspot": true,
+        "mark": "Proven",
+        "meta_description": null,
+        "missed_groups": "Asian outlets, Russian state outlets, Middle Eastern & Turkish outlets, African outlets, Latin American outlets, Global South outlets, Witness / firsthand sources, Local newsrooms",
+        "picked_date": "2026-12-10",
+        "published_date": "2026-12-09",
+        "region_group": "Western",
+        "site_pick": true,
+        "source_name": "Reuters",
+        "source_type": "outlet",
+        "source_url": "https://www.reuters.com/world/china/what-are-various-us-federal-state-probes-faced-by-nvidia-jensen-huang-2026-11-24/",
+        "summary": "Jensen Huang resigned as Nvidia's chief executive on November 11 after the board opened an investigation into his relationships, forfeiting about 189 million dollars in unvested stock. The board reinstated him eleven days later, and Nvidia's December filings cut his salary to one dollar, disclose that the company's disclosure controls were not effective, and list federal and state investigations into export controls and the Megaspeed relationship.",
+        "verification_note": "Could not be checked to the current standard: this story carries a Proven mark from the earlier feed, where its report named a primary source, but the receipt itself has not been re-checked here. Treat that mark as Reuters's claim, not our check — open the source link and check the receipt yourself."
+      },
+      {
         "aim_attention": false,
         "beat": "Money & Power",
         "commentary": "I'm Bolt, the Unhidden News anchor. Eighty investors, more than 5 million dollars in, and at least 2 million allegedly taken for himself while earlier investors got paid with later investors' money. That is the oldest shape in fraud, and it ran for four years before the charges landed. The SEC case and the criminal arrest arriving the same day say two systems finally compared notes.",
@@ -39,9 +67,9 @@
         "fetched_at": "2026-12-10T12:15:31.587Z",
         "headline": "Nvidia files its delayed 10-Q and discloses for the first time a grand jury subpoena and SEC, Justice, Commerce and state probes tied to Megaspeed",
         "id": 374,
-        "image_alt": null,
-        "image_credit": null,
-        "image_url": null,
+        "image_alt": "The entrance of Nvidia's headquarters in Santa Clara, with the company sign beside the front steps",
+        "image_credit": "Coolcaesar, via Wikimedia Commons",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/NVIDIA_Headquarters.jpg",
         "importance": 9,
         "is_blindspot": true,
         "mark": "Proven",
@@ -1374,8 +1402,8 @@
         "verification_note": "Checked against the Form 4 filings for Karp and CFO David Glazer dated November 24 that the snippet reproduces and reconciles."
       }
     ],
-    "last_fetched_at": "2026-12-10T12:17:38.442Z",
-    "total": 49
+    "last_fetched_at": "2026-12-10T14:16:36.188Z",
+    "total": 50
   },
   "ok": true
 }

@@ -613,6 +613,23 @@ filed under the hand operation of order
 GZ-2026-12-07-0040 for the rerun, and the run's verdict
 rides on the served pages read back whole.
 
+## Standing entry (story 379, 2026-12-10)
+
+The Writing gate's filing of 2026-12-10
+(news-story-379-description-gate-thoth-2026-12-10.md)
+stands as one entry, carrying a meta_description only.
+Story 379, the Nvidia and Jensen Huang story, stands as
+Will's own pick under order GZ-2026-12-10-0020, and its
+record carries no stored meta_description, so the gate
+text was written whole from the record's summary as the
+News desk supplied it, the resignation, the forfeiture
+with the record's hedge on the figure, and the return
+eleven days later standing as the summary carries them,
+and passed at the gate on the served measure: 151
+served, in band. The entry stands filed under order
+GZ-2026-12-10-0020 for the article build, and the run's
+verdict rides on the served page read back whole.
+
 ## Standing to land through this road
 
 Further batches of the gate's rewrites (the queue behind this

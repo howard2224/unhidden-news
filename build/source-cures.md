@@ -711,6 +711,43 @@ under the 00:42 cycle cure of 2026-12-11 for the
 completion build, and the run's verdict rides on
 the served page read back whole.
 
+## Standing entry (stories 408, 400, and 390, 2026-12-11)
+
+The Writing gate's filing of 2026-12-11
+(news-stories-408-400-390-descriptions-gate-thoth-2026-12-11.md)
+stands as three entries, each carrying a
+meta_description only. Story 408, the gunmen's raid
+on a secondary school in Ogga, Kogi, where 25
+students were abducted and teacher Seun Abraham
+was killed, carries a record with no stored
+meta_description, so the gate text was written
+whole from the record's summary as the News desk
+supplied it, the police search and rescue standing
+as the record carries it, and passed at the gate
+on the served measure: 153 served, in band. Story
+400, the Senate questioning of Lt. Gen. Patrick
+Frank over the nearly 400 page review of the
+March 1 drone strike that killed six US soldiers
+and cleared Army leadership, carries a record with
+no stored meta_description, so the gate text was
+written whole from the record's summary as the
+News desk supplied it, and passed at the gate on
+the served measure: 154 served, in band. Story
+390, the House vote of 197 to 224 blocking the
+rule that carried the defense bill and the three
+year Section 702 renewal, carries a record with no
+stored meta_description, so the gate text was
+written whole from the record's summary as the
+News desk supplied it, both bills stalled before
+the Christmas break standing as the record carries
+them, and passed at the gate on the served
+measure: 152 served, in band. No apostrophe stands
+in any of the three texts, so the raw and served
+counts are the same in each. The entries stand
+filed under the 06:42 cycle cure of 2026-12-11
+for the completion builds, and the run's verdict
+rides on the served pages read back whole.
+
 ## Standing to land through this road
 
 Further batches of the gate's rewrites (the queue behind this

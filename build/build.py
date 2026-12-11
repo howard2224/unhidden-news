@@ -2942,6 +2942,12 @@ figure.story-img figcaption{margin-top:6px;font-size:12px;color:var(--dim)}
 .follow a:hover{text-decoration:underline;
   text-decoration-color:var(--accent);text-underline-offset:3px}
 
+/* In-body follow band (Will's order, 2026-12-10): the follow
+   block's own ink ground and type, standing in the body of
+   the page; the band adds the bottom margin the foot block
+   does not need, so the section after it keeps its spacing. */
+.follow-band{margin-bottom:8px}
+
 /* Footer */
 footer.site{border-top:1px solid var(--border);margin-top:40px;
   padding:16px 0 8px;font-size:12.5px;line-height:1.65;color:var(--dim)}
@@ -3233,7 +3239,11 @@ def signup_form_html():
 # behind the Instagram sign-in), Reddit and Rumble (the placing
 # run's live read met the platforms' bot walls and could not
 # carry the profile, so the run's verification test stood
-# unmet). The gated set stands off the page whole on the order:
+# unmet). Reddit and Rumble joined the set on Will's order of
+# 2026-12-10, on the News Anchor desk's confirmed set of record
+# (live and verified 2026-12-07); the placing run's fetch limits
+# on those two platforms stand named as limits in that run's
+# report. The gated set stands off the page whole on the order:
 # TikTok, LinkedIn, Tumblr, Pinterest, Discord.
 SOCIAL_PROFILES = [
     ("Facebook", "https://www.facebook.com/unhiddennews"),
@@ -3242,6 +3252,8 @@ SOCIAL_PROFILES = [
     ("YouTube", "https://www.youtube.com/@UnhiddenNews"),
     ("Bluesky", "https://bsky.app/profile/unhiddennews.bsky.social"),
     ("Mastodon", "https://mastodon.social/@unhiddennews"),
+    ("Reddit", "https://www.reddit.com/user/UnhiddenNews/"),
+    ("Rumble", "https://rumble.com/user/unhiddennews"),
     ("Medium", "https://medium.com/@unhiddennews"),
     ("Substack", "https://unhiddennews.substack.com"),
 ]
@@ -3260,6 +3272,30 @@ def follow_html():
         for name, url in SOCIAL_PROFILES
     )
     return f"""<div class="follow">
+<p class="follow-head">Follow Unhidden News</p>
+<ul>
+{links}
+</ul>
+</div>"""
+
+
+def follow_band_html():
+    """The in-body follow band (Will's order, 2026-12-10): the
+    same standing block, rendered from the same SOCIAL_PROFILES
+    set, carried into the body of the page where a landing
+    reader meets it without going to the foot. The above-footer
+    block stands as it stood; the band is a second standing of
+    the same block, not a second list. It stands on the front
+    page under the lead zone, and at the end of every article
+    page and story page body. The band carries the follow class
+    with its own band class, so the census, which reads the
+    block that stands above the footer, keeps reading that
+    block, and the band's links are the same set by construction."""
+    links = "\n".join(
+        f'<li><a href="{esc(url)}">{esc(name)}</a></li>'
+        for name, url in SOCIAL_PROFILES
+    )
+    return f"""<div class="follow follow-band">
 <p class="follow-head">Follow Unhidden News</p>
 <ul>
 {links}
@@ -3852,6 +3888,7 @@ def render_index(articles, settings, build_now, day_arts=None,
 </div>
 </aside>
 </section>
+{follow_band_html()}
 {day_section}
 <div class="tiers-desktop">{tier_explainer_html()}</div>
 <p class="tier-pointer"><b>The three kinds of sources:</b> Witness \u00b7 Local \u00b7 Outlet. I explain the coverage bar just below.</p>
@@ -3967,6 +4004,7 @@ def render_story(art, articles, settings, build_now, article_ids=None):
 <p class="addr">This story\u2019s address: <a href="/stories/{art['slug']}/">{esc(story_url(art))}</a></p>
 {article_link}
 </article>
+{follow_band_html()}
 {related}
 </div>
 {footer_html(settings["SIGNUP_OPEN"], last_fetched)}
@@ -4104,6 +4142,7 @@ def render_article(art, articles, article_ids, settings, build_now):
 {sources_list_html(art)}
 {share_html(art)}
 </article>
+{follow_band_html()}
 {weave}
 </div>
 {footer_html(settings["SIGNUP_OPEN"], last_fetched)}

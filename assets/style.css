@@ -453,6 +453,12 @@ figure.story-img figcaption{margin-top:6px;font-size:12px;color:var(--dim)}
 .follow a:hover{text-decoration:underline;
   text-decoration-color:var(--accent);text-underline-offset:3px}
 
+/* In-body follow band (Will's order, 2026-12-10): the follow
+   block's own ink ground and type, standing in the body of
+   the page; the band adds the bottom margin the foot block
+   does not need, so the section after it keeps its spacing. */
+.follow-band{margin-bottom:8px}
+
 /* Footer */
 footer.site{border-top:1px solid var(--border);margin-top:40px;
   padding:16px 0 8px;font-size:12.5px;line-height:1.65;color:var(--dim)}

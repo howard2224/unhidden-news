@@ -1788,6 +1788,9 @@ def main():
     # 2026-12-07). The block renders from the one standing
     # SOCIAL_PROFILES set through footer_html, carries exactly the
     # verified profiles, and never carries a held or gated host.
+    # Reddit and Rumble left the held list on Will's order of
+    # 2026-12-10, when both joined SOCIAL_PROFILES on the News
+    # Anchor desk's confirmed set of record.
     ad_footer = B.footer_html(False)
     check("AD the footer carries the follow block",
           '<div class="follow">' in ad_footer
@@ -1805,7 +1808,7 @@ def main():
                   for h in ad_hrefs), failures)
     check("AD no held or gated host stands in the block",
           not any(host in ad_block for host in (
-              "threads", "reddit.com", "rumble.com", "tiktok",
+              "threads", "tiktok",
               "linkedin", "tumblr", "pinterest", "discord")),
           failures)
 

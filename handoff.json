@@ -1,17 +1,17 @@
 {
   "schema": "unhidden-news-handoff/1",
   "read_first": "AGENTS.md",
-  "updated_at": "2026-12-11T12:17:34Z",
-  "updated_at_central": "2026-12-11 6:17 AM CT",
+  "updated_at": "2026-12-11T16:27:59Z",
+  "updated_at_central": "2026-12-11 10:27 AM CT",
   "last_run": {
-    "mode": "social",
-    "at": "2026-12-11T12:17:31Z",
-    "at_central": "2026-12-11 6:17 AM CT",
+    "mode": "publish",
+    "at": "2026-12-11T16:27:37Z",
+    "at_central": "2026-12-11 10:27 AM CT",
     "result": "FAIL",
     "failures": [
       "gate: primer (roster and house rules) exited 1",
       "gate: file this run as an order exited 1",
-      "gate: allow social exited 1"
+      "gate: allow publish exited 1"
     ]
   },
   "pick": {
@@ -22,24 +22,24 @@
     "last_applied_at_central": "2026-12-06 9:57 AM CT",
     "batch_waiting_to_be_entered": false,
     "overdue": true,
-    "next_pick_slot": "2026-12-11T12:50:00Z",
-    "next_publish_slot": "2026-12-11T13:20:00Z"
+    "next_pick_slot": "2026-12-11T18:50:00Z",
+    "next_publish_slot": "2026-12-11T19:20:00Z"
   },
   "site": {
-    "published_today": 0,
+    "published_today": 6,
     "daily_cap": 12
   },
   "investigator_runs_logged": 0,
   "engagement_watch_today": "NOT RUN",
   "next": [
     {
-      "what": "The pick is overdue: no new picks batch since the last one was entered 116.3 hours ago. Do the pick now, as PICKS.md says: read the shortlist, choose up to 12, write each headline, summary and Take, push picks.json to news-picks.",
+      "what": "The pick is overdue: no new picks batch since the last one was entered 120.5 hours ago. Do the pick now, as PICKS.md says: read the shortlist, choose up to 12, write each headline, summary and Take, push picks.json to news-picks.",
       "command": "git fetch origin news-picks pipeline-state && git show origin/pipeline-state:shortlist.md"
     }
   ],
   "blocked": [
     {
-      "what": "The last social run ended RESULT: FAIL: gate: primer (roster and house rules) exited 1; gate: file this run as an order exited 1; gate: allow social exited 1",
+      "what": "The last publish run ended RESULT: FAIL: gate: primer (roster and house rules) exited 1; gate: file this run as an order exited 1; gate: allow publish exited 1",
       "owner": "any AI: follow RUNBOOK.md, 'When a step fails'",
       "kind": "operational"
     },
@@ -127,12 +127,12 @@
     "last_order_status": "UNREACHABLE",
     "last_order_client": null,
     "last_order_route_line": null,
-    "last_order_opened_at": "2026-12-11T12:17:31Z",
+    "last_order_opened_at": "2026-12-11T16:27:37Z",
     "gated_steps": {
-      "social": {
+      "publish": {
         "allowed": false,
         "reason": "the gate order stands UNREACHABLE: no gate credential (GZ_GATE_CREDENTIAL or GZ_GATE_CREDENTIAL_FILE)",
-        "at": "2026-12-11T12:17:31Z"
+        "at": "2026-12-11T16:27:56Z"
       }
     },
     "primer": "gate/primer.md on pipeline-state",

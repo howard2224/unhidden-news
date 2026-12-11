@@ -982,6 +982,33 @@
       "story_published": "2026-12-11",
       "story_stretch": "daytime"
     },
+    "415": {
+      "article_basis": "admitted by fast road (order GZ-2026-12-06-0067), riding with its story",
+      "article_published": "2026-12-11",
+      "pick_day": "2026-12-11",
+      "pick_day_basis": "record picked_date",
+      "story_basis": "admitted by fast road (order GZ-2026-12-06-0067)",
+      "story_published": "2026-12-11",
+      "story_stretch": null
+    },
+    "416": {
+      "article_basis": null,
+      "article_published": null,
+      "pick_day": "2026-12-11",
+      "pick_day_basis": "record picked_date",
+      "story_basis": "admitted by cycle",
+      "story_published": "2026-12-11",
+      "story_stretch": "daytime"
+    },
+    "417": {
+      "article_basis": null,
+      "article_published": null,
+      "pick_day": "2026-12-11",
+      "pick_day_basis": "record picked_date",
+      "story_basis": "admitted by cycle",
+      "story_published": "2026-12-11",
+      "story_stretch": "daytime"
+    },
     "44": {
       "article_basis": "admitted by cycle, riding with its story",
       "article_published": "2026-12-03",

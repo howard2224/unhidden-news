@@ -796,6 +796,39 @@ the 12:42 cycle cure of 2026-12-11 for the
 completion builds, and the run's verdict rides on
 the served pages read back whole.
 
+## Standing entry (stories 278 and 274, 2026-12-11)
+
+The Writing gate's filing of 2026-12-11
+(news-stories-278-274-descriptions-gate-thoth-2026-12-11.md)
+stands as two entries, each carrying a
+meta_description only. Both stories stand as the
+catalogue's two standing holds: each record's story
+page stood on the site from the December 7 cycle
+while its article waited, first on the image leg
+and then on the description leg. Story 278,
+Princeton researcher Eva Yi Xie released from ICE
+detention around midnight after a federal judge
+ordered it, with her asylum case still pending,
+carries a record with no stored meta_description,
+so the gate text was written whole from the
+record's summary as the News desk supplied it, and
+passed at the gate on the served measure: 150
+served, in band. Story 274, the strike on the
+alleged drug boat in the Caribbean on December 6
+that killed two people, with SOUTHCOM not saying
+what drugs the boat allegedly carried, carries a
+record with no stored meta_description, so the
+gate text was written whole from the record's
+summary as the News desk supplied it, and passed
+at the gate on the served measure: 153 served, in
+band. The boat and its cargo stand as alleged in
+story 274's text, both times, as the record
+carries them. No apostrophe stands in either text,
+so the raw and served counts are the same in each.
+The entries stand filed for the completion build
+of 2026-12-11, and the run's verdict rides on the
+served pages read back whole.
+
 ## Standing to land through this road
 
 Further batches of the gate's rewrites (the queue behind this

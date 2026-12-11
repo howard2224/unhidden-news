@@ -1,0 +1,62 @@
+{
+ "data": {
+  "articles": [
+   {
+    "aim_attention": true,
+    "beat": "World & Underreported",
+    "commentary": "Twenty-five children taken from their school and their teacher dead. That is the whole fact, and it needs no dressing. Nigeria has watched this happen again and again: gunmen walk into a school, take the children, and the count gets revised upward while families wait. Three students were rescued, police say. Twenty-two families are still waiting tonight, and the waiting is the story until every child is home.",
+    "country": "Nigeria",
+    "covered_by": "TNX.Africa",
+    "created_at": "2026-12-11T12:14:29.371Z",
+    "fetched_at": "2026-12-11T12:14:29.371Z",
+    "headline": "Gunmen raid a school in Kogi, Nigeria, abduct 25 students and kill a teacher",
+    "id": 408,
+    "image_alt": "A red tape stretched across the frame reads 'CRIME SCENE KEEP OUT' in black letters against a blurred outdoor background.",
+    "image_credit": null,
+    "image_url": "https://cdn.standardmedia.co.ke/images/articles/thumbnails/KGjdEJKihVURHVJ717jYuDmFpT31H1aQSrURX9uH.jpg",
+    "importance": 9,
+    "is_blindspot": true,
+    "mark": "Proven",
+    "meta_description": "Gunmen raided a school in Kogi, Nigeria, abducted 25 students, 14 girls and 11 boys, and killed teacher Seun Abraham during the attack on the school today.",
+    "missed_groups": "Western outlets, Asian outlets, Russian state outlets, Middle Eastern & Turkish outlets, African outlets, Latin American outlets, Global South outlets, Witness / firsthand sources, Outlet write-ups",
+    "picked_date": "2026-12-11",
+    "published_date": "2026-12-10",
+    "region_group": "African",
+    "site_pick": true,
+    "source_name": "TNX.Africa",
+    "source_type": "local",
+    "source_url": "https://www.tnx.africa/amp/africa/article/2001563996/gunmen-raid-nigerian-school-kidnap-25-students-kill-teacher-police",
+    "summary": "Gunmen raided a school in Kogi, Nigeria, abducted 25 students, 14 girls and 11 boys, and killed teacher Seun Abraham during the attack on the school today. TNX.Africa reports Kogi state police on the raid at Agunbelewo Secondary School in Ogga, the count revised from 19 to 25 students, and search and rescue operations launched.",
+    "verification_note": "Could not be checked to the current standard: this story carries a Proven mark from the earlier feed, where its report named a primary source, but the receipt itself has not been re-checked here. Treat that mark as TNX.Africa's claim, not our check \u2014 open the source link and check the receipt yourself."
+   },
+   {
+    "aim_attention": false,
+    "beat": "Money & Power",
+    "commentary": "Arms money moves in the dark even in peacetime. In a country fighting for its life, 43 million dollars walking out of the state arms exporter is not bookkeeping, it is blood money taken off the line. The probe is done and the defense holds the files now. What matters next is whether a courtroom finishes what the investigators started.",
+    "country": "Ukraine",
+    "covered_by": "UA4 News",
+    "created_at": "2026-12-11T06:14:42.614Z",
+    "fetched_at": "2026-12-11T06:14:42.614Z",
+    "headline": "Ukraine completes its probe into more than 43 million dollars allegedly stolen from the state arms exporter Ukrspecexport",
+    "id": 397,
+    "image_alt": "Office building on Dehtiarivska Street in Kyiv with an Ukroboronprom sign on the lower block, photographed in 2013",
+    "image_credit": "Artemka",
+    "image_url": "https://ua4.news/images/photos/c-75cf4554b4.jpg",
+    "importance": 8,
+    "is_blindspot": true,
+    "mark": "Proven",
+    "meta_description": "Ukraine completes its probe into more than 43 million dollars allegedly stolen from the state arms exporter Ukrspecexport, prosecutors said on Dec. 10.",
+    "missed_groups": "Asian outlets, Russian state outlets, Middle Eastern & Turkish outlets, African outlets, Latin American outlets, Global South outlets, Witness / firsthand sources, Outlet write-ups",
+    "picked_date": "2026-12-11",
+    "published_date": "2026-12-10",
+    "region_group": "Western",
+    "site_pick": true,
+    "source_name": "UA4 News",
+    "source_type": "local",
+    "source_url": "https://ua4.news/en/news/2026/12/ukrspecexport-ex-head-embezzlement-investigation-completed/",
+    "summary": "Ukraine completes its probe into more than 43 million dollars allegedly stolen from the state arms exporter Ukrspecexport, prosecutors said on Dec. 10. UA4 News reports the Specialized Anti-Corruption Prosecutor's Office and the National Anti-Corruption Bureau finished the pre-trial investigation into a former enterprise head over a 2015 intermediary contract, with losses put at over UAH 1.1 billion and the defense now reviewing the case files.",
+    "verification_note": "Could not be checked to the current standard: this story carries a Proven mark from the earlier feed, where its report named a primary source, but the receipt itself has not been re-checked here. Treat that mark as UA4 News's claim, not our check \u2014 open the source link and check the receipt yourself."
+   }
+  ]
+ }
+}

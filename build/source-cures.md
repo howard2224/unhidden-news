@@ -691,6 +691,26 @@ entries stand filed under the 18:42 cycle cure of
 2026-12-10 for the completion builds, and the run's
 verdict rides on the served pages read back whole.
 
+## Standing entry (story 276, 2026-12-11)
+
+The Writing gate's filing of 2026-12-11
+(news-story-276-description-gate-thoth-2026-12-11.md)
+stands as one entry, carrying a meta_description
+only. Story 276, the federal judge's order of a bond
+hearing within 30 days for Antonio Companioni, a
+legal resident held by ICE for over a year, carries
+a record whose stored meta_description ends
+mid-sentence, so the gate text was written whole
+from the record's summary as the News desk supplied
+it, the bond hearing and the release standing as
+the order carries them, and passed at the gate on
+the served measure: 153 served, in band. No
+apostrophe stands in the text, so the raw and
+served counts are the same. The entry stands filed
+under the 00:42 cycle cure of 2026-12-11 for the
+completion build, and the run's verdict rides on
+the served page read back whole.
+
 ## Standing to land through this road
 
 Further batches of the gate's rewrites (the queue behind this

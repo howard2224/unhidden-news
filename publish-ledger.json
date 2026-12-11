@@ -919,6 +919,15 @@
       "story_published": "2026-12-10",
       "story_stretch": null
     },
+    "390": {
+      "article_basis": null,
+      "article_published": null,
+      "pick_day": "2026-12-11",
+      "pick_day_basis": "record picked_date",
+      "story_basis": null,
+      "story_published": null,
+      "story_stretch": null
+    },
     "391": {
       "article_basis": "admitted by named catch-up, riding with its story",
       "article_published": "2026-12-10",
@@ -926,6 +935,51 @@
       "pick_day_basis": "record picked_date",
       "story_basis": "admitted by named catch-up",
       "story_published": "2026-12-10",
+      "story_stretch": null
+    },
+    "396": {
+      "article_basis": "admitted by fast road (order GZ-2026-12-06-0067), riding with its story",
+      "article_published": "2026-12-11",
+      "pick_day": "2026-12-11",
+      "pick_day_basis": "record picked_date",
+      "story_basis": "admitted by fast road (order GZ-2026-12-06-0067)",
+      "story_published": "2026-12-11",
+      "story_stretch": null
+    },
+    "397": {
+      "article_basis": "admitted by fast road (order GZ-2026-12-06-0067), riding with its story",
+      "article_published": "2026-12-11",
+      "pick_day": "2026-12-11",
+      "pick_day_basis": "record picked_date",
+      "story_basis": "admitted by fast road (order GZ-2026-12-06-0067)",
+      "story_published": "2026-12-11",
+      "story_stretch": null
+    },
+    "398": {
+      "article_basis": "admitted by fast road (order GZ-2026-12-06-0067), riding with its story",
+      "article_published": "2026-12-11",
+      "pick_day": "2026-12-11",
+      "pick_day_basis": "record picked_date",
+      "story_basis": "admitted by fast road (order GZ-2026-12-06-0067)",
+      "story_published": "2026-12-11",
+      "story_stretch": null
+    },
+    "400": {
+      "article_basis": null,
+      "article_published": null,
+      "pick_day": "2026-12-11",
+      "pick_day_basis": "record picked_date",
+      "story_basis": null,
+      "story_published": null,
+      "story_stretch": null
+    },
+    "408": {
+      "article_basis": null,
+      "article_published": null,
+      "pick_day": "2026-12-11",
+      "pick_day_basis": "record picked_date",
+      "story_basis": null,
+      "story_published": null,
       "story_stretch": null
     },
     "44": {

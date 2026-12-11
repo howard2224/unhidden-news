@@ -659,6 +659,38 @@ entries stand filed under the 06:42 cycle cure of
 2026-12-10 for the completion builds, and the run's
 verdict rides on the served pages read back whole.
 
+## Standing entry (stories 388, 389, and 391, 2026-12-10)
+
+The Writing gate's filing of 2026-12-10
+(news-stories-388-389-391-descriptions-gate-thoth-2026-12-10.md)
+stands as three entries, each carrying a meta_description
+only. Story 388, storms collapsing war damaged buildings
+in Gaza, carries a record with no stored meta_description,
+so the gate text was written whole from the record's
+summary as the News desk supplied it, the four killed,
+the two children among them, and the buildings at risk of
+collapse standing as the report carries them, and passed
+at the gate on the served measure: 152 served, in band.
+Story 389, the GBI arrest of Georgia assistant district
+attorney Kevin Stroberg, carries a record with no stored
+meta_description, so the gate text was written whole from
+the record's summary as the News desk supplied it, the
+arrest on the charges and the same day firing standing as
+the report carries them, and passed at the gate on the
+served measure: 155 served, in band. Story 391, Albania's
+travel ban on former defense minister Olta Xhacka and the
+jailing of her husband Artan Gaci, carries a record with
+no stored meta_description, so the gate text was written
+whole from the record's summary as the News desk supplied
+it, the travel ban, the jailing, and the kickbacks
+standing as alleged, as the record carries them, and
+passed at the gate on the served measure: 155 served, in
+band. No apostrophe stands in any of the three texts, so
+the raw and served counts are the same in each. All three
+entries stand filed under the 18:42 cycle cure of
+2026-12-10 for the completion builds, and the run's
+verdict rides on the served pages read back whole.
+
 ## Standing to land through this road
 
 Further batches of the gate's rewrites (the queue behind this

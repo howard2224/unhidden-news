@@ -766,6 +766,36 @@ entry, so the record's stored text serves untouched,
 and no record was edited. The cure follows the road
 stories 207 and 137 took before it.
 
+## Standing entry (stories 417 and 416, 2026-12-11)
+
+The Writing gate's filing of 2026-12-11
+(news-stories-417-416-descriptions-gate-thoth-2026-12-11.md)
+stands as two entries, each carrying a
+meta_description only. Story 417, the investigation
+that found 226 possible breaches of Belgium's ban
+on military shipments to Israel, with the government
+telling its lawyers to refer the case, carries a
+record with no stored meta_description, so the gate
+text was written whole from the record's summary as
+the News desk supplied it, and passed at the gate
+on the served measure: 154 served, in band. The
+text carries one straight apostrophe, in Belgium's,
+and its served count stands computed with the
+escape growth on that apostrophe. Story 416, the
+cyberattacks that took unemployment portals offline
+in at least six states, with 112 people in New
+Jersey having personal data compromised and a
+federal probe open, carries a record with no stored
+meta_description, so the gate text was written
+whole from the record's summary as the News desk
+supplied it, and passed at the gate on the served
+measure: 155 served, in band. No apostrophe stands
+in story 416's text, so the raw and served counts
+are the same there. The entries stand filed under
+the 12:42 cycle cure of 2026-12-11 for the
+completion builds, and the run's verdict rides on
+the served pages read back whole.
+
 ## Standing to land through this road
 
 Further batches of the gate's rewrites (the queue behind this

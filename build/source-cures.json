@@ -323,5 +323,9 @@
  "390": {
   "meta_description": "The House voted 197 to 224 to block the rule carrying the defense bill and the three year Section 702 renewal, stalling both before the Christmas break.",
   "source": "The Writing gate's filing of 2026-12-11 (news-stories-408-400-390-descriptions-gate-thoth-2026-12-11.md), passed at the gate on the served measure (152 served, in band), written whole from the record's summary as the News desk supplied it, the House vote of 197 to 224 blocking the rule that carried the defense bill and the three year Section 702 renewal, and both bills stalled before the Christmas break, standing as the record carries them. Filed under the 06:42 cycle cure of 2026-12-11 for the completion build, and the run's verdict rides on the served page read back whole."
+ },
+ "299": {
+  "published_date": "2026-12-08",
+  "source": "Date only. The maintenance sweep of 2026-12-11 (Will's maintenance standing order, routed by General Planning) found the record carrying the bare month 2026-12, which the article page served whole as its schema datePublished. Date: the story's own source page (the Beyond Pesticides Daily News Blog post), whose dateline reads December 8, 2026, read at the source in the sweep; the record's own created_at and picked_date both stand at 2026-12-08 beside it. No description stands in this entry, so the record's stored text serves untouched."
  }
 }

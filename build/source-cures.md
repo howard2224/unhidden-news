@@ -748,6 +748,24 @@ filed under the 06:42 cycle cure of 2026-12-11
 for the completion builds, and the run's verdict
 rides on the served pages read back whole.
 
+## Standing entry (story 299 date, 2026-12-11)
+
+The maintenance sweep of 2026-12-11 (Will's maintenance
+standing order, routed by General Planning) found story
+299's record carrying the bare month 2026-12 as its
+published_date, and the article page serving that bare
+month whole as its schema datePublished, the one invalid
+date across all 94 article pages. The entry stands as
+one entry carrying a published_date only: 2026-12-08,
+the day stated in the dateline of the story's own
+source page (the Beyond Pesticides Daily News Blog
+post), read at the source in the sweep; the record's
+own created_at and picked_date both stand at
+2026-12-08 beside it. No description stands in the
+entry, so the record's stored text serves untouched,
+and no record was edited. The cure follows the road
+stories 207 and 137 took before it.
+
 ## Standing to land through this road
 
 Further batches of the gate's rewrites (the queue behind this

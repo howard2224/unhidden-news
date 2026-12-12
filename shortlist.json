@@ -1,10 +1,63 @@
 {
-  "shortlist_id": "2026-12-12T05:46Z",
-  "made_at": "2026-12-12T05:46:39Z",
+  "shortlist_id": "2026-12-12T10:08Z",
+  "made_at": "2026-12-12T10:08:58Z",
   "pick_count": 12,
   "how_to_pick": "Read PICKS.md on the main branch. Pick up to pick_count stories, best first, write picks.json on the news-picks branch, add a line to PICKS-LOG.md there, push.",
-  "candidate_count": 190,
+  "candidate_count": 222,
   "candidates": [
+    {
+      "key": "ec8461e6cd61b133",
+      "title": "NOAA froze California's coastal funding while its own review found no instance of the state breaking its grant conditions",
+      "text": "NOAA's review of California's coastal program found no instance of the state violating its grant conditions, yet the agency suspended any new federal coastal money to California 'unless and until the identified deficiencies are satisfactorily addressed,' according to Santa Barbara station KEYT, which read the findings. The Associated Press and Reuters stories on the decision did not mention that finding. Neither did they report that one of NOAA's three cited failures, the Coastal Commission's fight against restarting Sable Offshore's Santa Ynez Unit, had already been found moot by a federal judge in August after federal regulators authorized the restart, or that a court had also struck down the Oceano Dunes off-road phase-out that NOAA called overreach (KEYT). The review, announced December 9 and covering July 2018 to August 2026, rated California 'grossly deficient' on giving priority...",
+      "source": "KEYT (Santa Barbara)",
+      "source_kind": "ground",
+      "beat": "Money & Power",
+      "published": null,
+      "url": "https://keyt.com/news/2026/12/09/trump-administration-halts-all-future-federal-funding-for-californias-coastal-management-program-wednesday",
+      "image_url": "https://keyt.b-cdn.net/2025/10/SableOffshore.webp",
+      "carried_by": [
+        "KEYT (Santa Barbara)"
+      ],
+      "rule_score": 17,
+      "why_ranked": {
+        "tier": 4,
+        "sidelined": 5,
+        "controversy words": 3,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "investigator",
+      "scout": "partial-truth",
+      "sidelined": {
+        "sign": "partial truth",
+        "evidence": "AP (via KTAR, Dec 9) and Reuters (via Insurance Journal, Dec 10) both covered NOAA's suspension; read in full on 2026-12-12, neither reports that NOAA found no grant-condition violations, that the Sable restart dispute was ruled moot in August, or the Oceano Dunes court rulings. KEYT (local) does."
+      },
+      "fact_label": "REPORTED",
+      "sources": [
+        {
+          "url": "https://keyt.com/news/2026/12/09/trump-administration-halts-all-future-federal-funding-for-californias-coastal-management-program-wednesday",
+          "shows": "local report reading NOAA's findings: no grant-condition violations found, the suspension wording, the three cited failures, the moot Sable ruling, Oceano Dunes rulings, ratings and dollar figures"
+        },
+        {
+          "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25063/notice-of-availability-of-evaluation-findings-for-the-california-coastal-zone-management-program",
+          "shows": "NOAA's formal non-adherence finding, filed Dec 9 and published Dec 10, 2026, signed by Timothy R. Petty"
+        },
+        {
+          "url": "https://insurancejournal.com/news/west/2026/12/10/895219.htm",
+          "shows": "Reuters (Nichola Groom) story on the suspension, which does not mention the no-violation finding, the moot Sable ruling or the Oceano Dunes rulings"
+        },
+        {
+          "url": "https://ktar.com/national-news/federal-review-targets-california-coastal-program-and-says-state-agencies-are-hostile-to-oil-and-gas",
+          "shows": "AP story (Dec 9) on the review, which leaves out the same facts"
+        },
+        {
+          "url": "https://documents.coastal.ca.gov/assets/press-releases/2026/dec/Fact-Sheet-CCMP-NOAA-Rebuttal-11.30.26.pdf",
+          "shows": "Coastal Commission fact sheet: 96% figure over 3,700+ reviews, $3.2M and $2.7M (8% of budget), decertification never used in 50+ years"
+        }
+      ],
+      "confirmation": "Unconfirmed"
+    },
     {
       "key": "b5535156f946ba9b",
       "title": "EPA's web archive of two decades of records, including Camp Lejeune contamination files, is set to go dark December 31 with almost no coverage since October",
@@ -47,6 +100,43 @@
         {
           "url": "https://www.yahoo.com/news/us/articles/us-epa-quietly-sets-december-070000859.html",
           "shows": "Oct 28 follow-up (The Cool Down via Yahoo), last coverage found"
+        }
+      ],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "255b9da346f84405",
+      "title": "Off-duty Customs and Border Protection officer, driving with his daughter, shoots and kills a person in San Francisco's Sunset District",
+      "text": "An off-duty U.S. Customs and Border Protection officer shot and killed a person on Quintara Street near 19th Avenue in San Francisco's Sunset District around 5:30 p.m. on Friday, December 11, 2026, Mission Local reported that evening, citing sources close to the case. The officer was driving with his daughter in the car; the sources said the officer did not start what an SFPD officer at the scene called a 'fatal road-rage' incident, without giving details. A worker at a nearby flower stand told Mission Local he heard two shots and saw that the person was dead, though he did not see the shooting, and that police brought a distressed child out of the car. More than a dozen officers, including at least two SFPD detectives, were at the scene. This rests on one local outlet's first report of a developing story. Still missing: the names of the person killed and the officer, any statement from...",
+      "source": "Mission Local",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-12T04:34:50Z",
+      "url": "https://missionlocal.org/2026/12/off-duty-cbp-officer-shoots-kills-person-in-san-francisco/",
+      "image_url": "https://i0.wp.com/missionlocal.org/wp-content/uploads/2026/12/IMG_7590-scaled.jpg?fit=2560%2C1920&ssl=1",
+      "carried_by": [
+        "Mission Local"
+      ],
+      "rule_score": 14,
+      "why_ranked": {
+        "tier": 4,
+        "sidelined": 4,
+        "controversy words": 1,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "investigator",
+      "scout": "eyewitness-trace",
+      "sidelined": {
+        "sign": "local only",
+        "evidence": "Search on 2026-12-12 for 'off-duty CBP officer shooting San Francisco Quintara Sunset road rage' found only Mission Local for this event, about one hour after publication; no TV, wire or national pickup yet. Too new to say whether it will stay local."
+      },
+      "fact_label": "REPORTED",
+      "sources": [
+        {
+          "url": "https://missionlocal.org/2026/12/off-duty-cbp-officer-shoots-kills-person-in-san-francisco/",
+          "shows": "Mission Local, Dec 11 8:34 pm PT: the shooting, location and time, sourcing on the officer, the scene officer's 'road-rage' remark, and the nearby witness account"
         }
       ],
       "confirmation": "Unconfirmed"
@@ -98,6 +188,324 @@
       "confirmation": "Unconfirmed"
     },
     {
+      "key": "d9fa3b2f7ef1eb81",
+      "title": "North Carolina settles teens' suit over near-total cell confinement at a juvenile detention center, capping isolation at 24 hours",
+      "text": "U.S. District Judge Catherine Eagles in Greensboro verbally approved a settlement, Courthouse News reported on December 11, 2026, between the North Carolina Department of Public Safety and three teenagers, aged 15 to 17, who sued in 2024 over confinement at the Cabarrus Juvenile Detention Center. One plaintiff, then 15, said he spent about 23 hours and 50 minutes a day in his cell for about two months, with a 10-minute shower, and went weeks without schoolwork. Under the deal, confinement is allowed only for threats, protection, severe weather or critically low staffing, may not exceed 24 hours or be used for rule breaking, and children get two meals a day outside their rooms, recreation, showers and mental health access, plus schooling on a school calendar and a monitor for five years. The state denies persistent use of solitary confinement. Still missing: the written order, and...",
+      "source": "Courthouse News Service",
+      "source_kind": "independent",
+      "beat": "Courts & Filings",
+      "published": null,
+      "url": "https://www.courthousenews.com/north-carolina-teens-settle-suit-over-solitary-confinement/",
+      "image_url": "https://imagedelivery.net/wKQ19LTSBT0ARz08tkssqQ/www.courthousenews.com/2024/01/greensboro-federal-court-north-carolina.jpg/w=1300,h=585,fit=scale-down",
+      "carried_by": [
+        "Courthouse News Service"
+      ],
+      "rule_score": 14,
+      "why_ranked": {
+        "tier": 2,
+        "sidelined": 4,
+        "controversy words": 3,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "investigator",
+      "scout": "courts-filings",
+      "sidelined": {
+        "sign": "few outlets",
+        "evidence": "On 2026-12-11 the search 'Cabarrus juvenile detention center solitary confinement settlement teens judge Eagles' found 2 outlets on the approval (Courthouse News, Law360 paywalled), plus earlier Carolina Journal items; no wire."
+      },
+      "fact_label": "REPORTED",
+      "sources": [
+        {
+          "url": "https://www.courthousenews.com/north-carolina-teens-settle-suit-over-solitary-confinement/",
+          "shows": "the December 11, 2026 report on the hearing and the settlement terms"
+        },
+        {
+          "url": "https://clearinghouse.net/case/45242/",
+          "shows": "the case record page for Doe 1 v. North Carolina Department of Public Safety (search result)"
+        },
+        {
+          "url": "https://www.carolinajournal.com/settlement-expected-in-nc-juvenile-detention-lawsuit/",
+          "shows": "earlier Carolina Journal report that a settlement was expected (search result)"
+        }
+      ],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "251e0c5302b7f62a",
+      "title": "Oklahoma attorney general moves on a Friday afternoon to drop the 1984 Ada murder case against Karl Fontenot, who spent about 35 years in prison",
+      "text": "On Friday, December 11, 2026, the Oklahoma Attorney General's Office filed a motion in Pontotoc County District Court to dismiss the murder and kidnapping charges against Karl Allen Fontenot, 62, twice convicted with co-defendant Tommy Ward for the 1984 killing of a 24-year-old Ada store clerk. District Judge Carson Brooks granted it. He declined the defense's request to dismiss with prejudice at that hearing, but ruled the dismissal becomes permanent after the scheduled February 16, 2027 trial date unless the state finds new evidence. A federal judge, James H. Payne, ruled in 2019 that Fontenot's conviction and confession were unreliable, after about 35 years in prison. Fontenot told reporters, \"I never done nothing.\" His 2021 federal lawsuit against the city of Ada and others in his prosecution remains pending and has stalled for years. Still missing: the attorney general's stated...",
+      "source": "The Ada News",
+      "source_kind": "ground",
+      "beat": "Courts & Filings",
+      "published": "2026-12-11T21:25:00Z",
+      "url": "https://www.theadanews.com/news/fontenots-charges-dismissed/article_575e7458-2bf1-4646-b9d3-4b52f0aec809.html",
+      "image_url": "https://bloximages.chicago2.vip.townnews.com/theadanews.com/content/tncms/assets/v3/editorial/9/38/93834c3a-e152-41db-846c-974808d61fa6/6b1c6abd1e33a.image.jpg?crop=1557%2C817%2C0%2C256&amp;resize=1200%2C630&amp;order=crop%2Cresize",
+      "carried_by": [
+        "The Ada News"
+      ],
+      "rule_score": 15,
+      "why_ranked": {
+        "tier": 4,
+        "sidelined": 4,
+        "controversy words": 3,
+        "few outlets": 2,
+        "fresh": 1,
+        "photo": 1
+      },
+      "found_by": "investigator",
+      "scout": "courts-filings",
+      "sidelined": {
+        "sign": "local only",
+        "evidence": "searches 'Karl Fontenot charges dismissed attorney general' and '\"Fontenot\" Haraway Ada dismissed December 2026' on 2026-12-12 found no other outlet and no wire carrying the Dec 11 dismissal; filed and ruled on a Friday afternoon"
+      },
+      "fact_label": "REPORTED",
+      "sources": [
+        {
+          "url": "https://www.theadanews.com/news/fontenots-charges-dismissed/article_575e7458-2bf1-4646-b9d3-4b52f0aec809.html",
+          "shows": "local report of the AG's Dec 11 dismissal motion, Judge Brooks's ruling, the Feb 16, 2027 with-prejudice condition, and the pending civil suit"
+        }
+      ],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "3aed0b79320de227",
+      "title": "Carnival settles thousands of alleged Clean Water Act violations across 88 cruise ships for $10.1 million",
+      "text": "The Justice Department and EPA filed a complaint and proposed consent decree in the Southern District of Texas, announced December 10, 2026, alleging that Carnival Corporation broke the Clean Water Act and EPA's Vessel General Permit thousands of times between April 2017 and December 2025 on 88 ships sailing off 16 states, Puerto Rico and the Virgin Islands. The alleged violations include scrubber (open-loop exhaust gas cleaning) washwater, ballast water and graywater over permit limits, discharges of untreated pool and spa water, oil, paint and solids, poor monitoring and late reports. Carnival agrees to a $10.1 million civil penalty, a two-year fleetwide remedial program and a pause on open-loop scrubber discharges in U.S. waters from noncompliant ships until it shows compliance. The decree is open for 30 days of public comment before a judge rules. Carnival paid $20 million in 2019...",
+      "source": "U.S. Department of Justice",
+      "source_kind": "investigative",
+      "beat": "Courts & Filings",
+      "published": "2026-12-10T12:00:00Z",
+      "url": "https://www.justice.gov/opa/pr/settlement-carnival-corporation-addresses-nationwide-violations-clean-water-act-cruise-ships",
+      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
+      "carried_by": [
+        "U.S. Department of Justice"
+      ],
+      "rule_score": 14,
+      "why_ranked": {
+        "tier": 3,
+        "sidelined": 5,
+        "controversy words": 3,
+        "few outlets": 2,
+        "photo": 1
+      },
+      "found_by": "investigator",
+      "scout": "courts-filings",
+      "sidelined": {
+        "sign": "no coverage of the record",
+        "evidence": "On 2026-12-11 searches for 'Carnival $10.1 million Clean Water Act settlement scrubbers 88 ships', 'Carnival consent decree December 2026 EPA scrubber washwater penalty cruise' and 'Carnival pollution settlement Justice Department December 2026 cruise ships washwater thousands of violations' returned only 2019 and older coverage; no story on the December 10 settlement found. No wire."
+      },
+      "fact_label": "EVENT FACT",
+      "sources": [
+        {
+          "url": "https://www.justice.gov/opa/pr/settlement-carnival-corporation-addresses-nationwide-violations-clean-water-act-cruise-ships",
+          "shows": "the DOJ release: complaint, consent decree, $10.1 million penalty, 88 ships, 2017 to 2025, comment period"
+        },
+        {
+          "url": "https://www.npr.org/2019/06/04/729622653/carnival-cruise-lines-hit-with-20-million-penalty-for-environmental-crimes",
+          "shows": "the 2019 $20 million probation-violation penalty (search result)"
+        }
+      ],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "bc33fb48d7ee6b6b",
+      "title": "The 'clean,' 'bare-bones' stopgap the House passed carries $22 billion extra for Navy submarines and a carrier, plus $2 billion for Pentagon AI and cyber",
+      "text": "The stopgap spending bill the House passed 344-74 on December 9 was described by the Associated Press as 'a more bare-bones measure' and by States Newsroom as a 'clean' continuing resolution keeping most funding at current levels. Neither story mentions what the bill text adds on top of current levels. Section 163 adds Navy shipbuilding money at an annual rate of $8.11 billion for the Columbia-class submarine, $8.38 billion for one more Virginia-class submarine, $4.82 billion in Virginia-class advance procurement and $700 million in advance procurement for the next aircraft carrier, about $22 billion in all. Section 165 appropriates an extra $2 billion for Pentagon 'cybersecurity and artificial intelligence', Section 166 adds $300 million for Air Force 'classified activities', and Section 170 raises State Department diplomatic programs by $805 million. GovCon Wire also lists...",
+      "source": "U.S. House (bill text, H.R. 1520 amendment)",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": null,
+      "url": "https://docs.house.gov/billsthisweek/20261207/H1520 ANS (FY 2027 CR).pdf",
+      "image_url": null,
+      "carried_by": [
+        "U.S. House (bill text, H.R. 1520 amendment)"
+      ],
+      "rule_score": 13,
+      "why_ranked": {
+        "tier": 3,
+        "sidelined": 5,
+        "hidden words": 1,
+        "few outlets": 2,
+        "fresh": 2
+      },
+      "found_by": "investigator",
+      "scout": "partial-truth",
+      "sidelined": {
+        "sign": "partial truth",
+        "evidence": "AP (Dec 9) and States Newsroom (Dec 8), read in full on 2026-12-12, call the bill bare-bones or clean and omit Sec. 163/165/166/170 additions; search 'stopgap ... tucked provision' found only GovCon Wire, ZeroHedge and paywalled Bloomberg Government itemizing them"
+      },
+      "fact_label": "EVENT FACT",
+      "sources": [
+        {
+          "url": "https://docs.house.gov/billsthisweek/20261207/H1520 ANS (FY 2027 CR).pdf",
+          "shows": "bill text dated Dec 8, 2026: Sec. 163 shipbuilding amounts, Sec. 165 $2B cyber/AI, Sec. 166 $300M Air Force classified, Sec. 170 $805M State increases"
+        },
+        {
+          "url": "https://www.timesfreepress.com/news/2026/dec/09/the-house-passes-a-short-term-government-funding-bill-to-avoid-a-looming-shutdown/",
+          "shows": "AP (Kevin Freking) story calling it 'a more bare-bones measure', with the 344-74 vote, and no mention of the added defense or State money"
+        },
+        {
+          "url": "https://lailluminator.com/2026/12/08/repub/stopgap-congress/",
+          "shows": "States Newsroom story calling it a 205-page 'clean' CR at current levels, quoting Johnson on no new riders, with no mention of the additions"
+        },
+        {
+          "url": "https://www.govconwire.com/articles/house-continuing-resolution-march-2027-dow-cyber-ai",
+          "shows": "trade report listing the $2B cyber/AI, $300M classified, LRASM, JASSM-ER, Maven flexibility and roughly $22B shipbuilding"
+        },
+        {
+          "url": "https://www.zerohedge.com/political/somethings-going-have-happen-house-gops-shutdown-stopgap-quietly-hands-navy-22-billion",
+          "shows": "one of few outlets itemizing the $22B shipbuilding addition from the bill text"
+        }
+      ],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "7eb48afd1d89017b",
+      "title": "Pattern: in one week, three separate federal systems for locating people surfaced, two of them routed to immigration enforcement, and nobody has put them side by side",
+      "text": "This is a connection drawn by the scouts, not a reported fact. Three items surfaced between December 8 and December 11, each covered on its own. First, The Washington Sun reported on December 8 that USDA quietly began tracking the daily locations of about 13,000 employees on ROOTS, a platform Palantir built under a sole-source contract. Second, the House text of the 2027 defense bill released December 8 carries the Combating Organized Retail Crime Act, which would put a new data-sharing center inside ICE's investigative arm, and Mother Jones reports it could reach retailer license-plate camera data. Third, The Intercept reported on December 10 that a FOIA timeline shows Border Patrol was asked to build an app to identify and locate US citizens with felony warrants. The common thread is new government tooling to know where specific people are, with two of the three pointed at immigration...",
+      "source": "The Washington Sun",
+      "source_kind": "independent",
+      "beat": "Science & Tech",
+      "published": null,
+      "url": "https://www.washingtonsun.com/administration/usda-tracking-workers-palantir-platform",
+      "image_url": "https://static.washingtonsun.com/dims4/default/93bf6c2/2147483647/strip/true/crop/8403x4727+0+875/resize/1440x810!/quality/90/?url=https%3A%2F%2Fk2-prod-aji.s3.us-east-1.amazonaws.com%2Fbrightspot%2F92%2F03%2Fdcb5174f4e6087bf96df5adb44f9%2Fap25189591995574.jpg",
+      "carried_by": [
+        "The Washington Sun"
+      ],
+      "rule_score": 13,
+      "why_ranked": {
+        "tier": 2,
+        "sidelined": 4,
+        "hidden words": 1,
+        "controversy words": 1,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "investigator",
+      "scout": "pattern",
+      "sidelined": {
+        "sign": "pattern",
+        "evidence": "Each dot was covered separately (blindspot scout finds of 2026-12-11 and the site's Dec 11 story on the CBP app). The scouts found no outlet tying them together; no dedicated search for a combined story was run this pass because the shared search budget was spent."
+      },
+      "fact_label": "PATTERN",
+      "sources": [
+        {
+          "url": "https://www.washingtonsun.com/administration/usda-tracking-workers-palantir-platform",
+          "shows": "dot 1: USDA ROOTS location tracking of about 13,000 employees on a Palantir platform (Dec 8)"
+        },
+        {
+          "url": "https://www.commondreams.org/news/congress-ice-surveillance-ndaa",
+          "shows": "dot 2: CORCA in the Dec 8 House NDAA text, the coordination center inside HSI with an ICE-appointed director"
+        },
+        {
+          "url": "https://www.motherjones.com/politics/2026/12/flock-ice-surveillance-dhs-corca-retail-crime-ndaa/",
+          "shows": "dot 2: the hub could reach retailer Flock camera data (Dec 11)"
+        },
+        {
+          "url": "https://theintercept.com/2026/12/10/cbp-surveillance-app-citizens/",
+          "shows": "dot 3: FOIA timeline shows CBP was asked to build an app to locate US citizens with felony warrants (Dec 10)"
+        }
+      ],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "b01dc9af9bbc1a18",
+      "title": "Open-source investigators document 94 RSF attacks on El Fasher's water and other lifelines and find both Sudan armies using starvation as a weapon",
+      "text": "The Centre for Information Resilience's Sudan Witness project published on 10 December 2026 an investigation, 'Siege, Starvation, and Aid Obstruction in Sudan: Findings from Darfur and Kordofan', which finds evidence that both the Sudanese Armed Forces and the Rapid Support Forces use siege and starvation as methods of war. In El Fasher, which the RSF besieged from May 2024 to late October 2025, CIR documented 94 attacks on critical infrastructure and authenticated four videos of RSF commanders and fighters vowing to cut off food and water; Radio Dabanga reports one geolocated clip shows an RSF commander ordering fighters to 'shut off the valves' at the Golo Reservoir, and others show fighters beating men accused of carrying flour into the city. In El Obeid, CIR counted 27 RSF drone strikes on fuel stations, hospitals and markets. Dilling and Kadugli in South Kordofan were besieged or...",
+      "source": "Centre for Information Resilience (Sudan Witness)",
+      "source_kind": "investigative",
+      "beat": "World & Underreported",
+      "published": null,
+      "url": "https://www.info-res.org/sudan-witness/articles/siege-and-starvation-in-sudan/",
+      "image_url": "https://www.dabangasudan.org/wp-content/uploads/2026/12/Screenshot-2026-12-10-at-14.21.45-1024x574.png",
+      "carried_by": [
+        "Centre for Information Resilience (Sudan Witness)"
+      ],
+      "rule_score": 13,
+      "why_ranked": {
+        "tier": 3,
+        "sidelined": 4,
+        "controversy words": 1,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "investigator",
+      "scout": "world-crisis",
+      "sidelined": {
+        "sign": "few outlets",
+        "evidence": "Search on 2026-12-12 for the report title \"Siege, Starvation, and Aid Obstruction in Sudan\" with 'Centre for Information Resilience' found no outlet coverage; only Radio Dabanga (Sudanese independent radio) was found carrying it, via its news listing. No wire."
+      },
+      "fact_label": "REPORTED",
+      "sources": [
+        {
+          "url": "https://www.info-res.org/sudan-witness/articles/siege-and-starvation-in-sudan/",
+          "shows": "the CIR investigation page: 94 attacks in El Fasher, 27 drone strikes in El Obeid, four authenticated videos, Kordofan sieges"
+        },
+        {
+          "url": "https://www.dabangasudan.org/en/all-news/article/centre-for-information-resilience-sudans-warring-parties-using-starvation-as-a-weapon-of-war",
+          "shows": "Radio Dabanga's report of the findings, the Golo Reservoir video and the Videre Est Credere legal assessment"
+        },
+        {
+          "url": "https://www.info-res.org/app/uploads/2026/12/Siege-Starvation-and-Aid-Obstruction-in-Sudan.pdf",
+          "shows": "the full report PDF as linked by Dabanga (not opened)"
+        }
+      ],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "d062c1ffeb999458",
+      "title": "Postal watchdog backs the ballot whistleblower: Trump-ordered mail ballot portal had untested code, AI-written features and an unchecked security flaw",
+      "text": "The USPS Office of Inspector General's December 9, 2026 review (report 26-117-1-R27) of the Federal Ballot Mail Portal, built under President Trump's March 2026 election executive order and halted by the courts before the midterms, found a whistleblower's allegations partially substantiated. The OIG found a planned zero-percent failure rate on 30-ballot samples, so one unverifiable ballot could get a whole mailing refused; incomplete requirements; limited integration testing and no testing results for the portal itself; two significant security deficiencies, one of which it could not confirm was fixed; several features made through AI-assisted coding that were not in the requirements; and no identity check for designees using the portal. It made no formal recommendations because the project was halted, but said any restart must fix governance and testing first. Postal management...",
+      "source": "The Washington Sun",
+      "source_kind": "independent",
+      "beat": "Money & Power",
+      "published": "2026-12-11T22:05:00Z",
+      "url": "https://www.washingtonsun.com/administration/watchdog-mail-ballot-deficiencies",
+      "image_url": "https://static.washingtonsun.com/dims4/default/2ff4bdf/2147483647/strip/true/crop/5336x3002+0+278/resize/1440x810!/quality/90/?url=https%3A%2F%2Fk2-prod-aji.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff5%2Fe7%2F86d304ee4b809ea972cf6f601e71%2Fap26105187727025.jpg",
+      "carried_by": [
+        "The Washington Sun"
+      ],
+      "rule_score": 13,
+      "why_ranked": {
+        "tier": 2,
+        "sidelined": 5,
+        "controversy words": 2,
+        "few outlets": 2,
+        "fresh": 1,
+        "photo": 1
+      },
+      "found_by": "investigator",
+      "scout": "blindspot",
+      "sidelined": {
+        "sign": "dropped",
+        "evidence": "Whistleblower claims were covered Sep 1-5, 2026 (PBS NewsHour, Fortune, CyberScoop, OPB, Stateline, NOTUS). Searches on 2026-12-12 ('USPS inspector general mail ballot portal whistleblower partially substantiated report December 2026'; '\"ballot mail portal\" inspector general AI-assisted coding testing deficiencies') found the Dec 9 OIG findings reported only by The Washington Sun (Dec 11)."
+      },
+      "fact_label": "REPORTED",
+      "sources": [
+        {
+          "url": "https://www.washingtonsun.com/administration/watchdog-mail-ballot-deficiencies",
+          "shows": "the only news report of the OIG findings, with Rep. Garcia's response"
+        },
+        {
+          "url": "https://www.uspsoig.gov/sites/default/files/reports/2026-12/26-117-1-r27.pdf",
+          "shows": "the OIG report itself (26-117-1-R27, Dec 9, 2026): partially substantiated, zero-percent failure rate, missing testing, AI-assisted toggles, unvalidated security deficiency, no designee identity checks, management response"
+        },
+        {
+          "url": "https://www.pbs.org/newshour/politics/whistleblower-postal-services-work-to-comply-with-trump-order-is-rushed-and-sloppy",
+          "shows": "the September whistleblower story drew national coverage"
+        },
+        {
+          "url": "https://cyberscoop.com/usps-whistleblower-ballot-system-2026-midterms/",
+          "shows": "September tech-press coverage of the same whistleblower claims"
+        }
+      ],
+      "confirmation": "Unconfirmed"
+    },
+    {
       "key": "c7d6af0a7ab973f5",
       "title": "Weeks after a federal panel found 33 Niger State miners, 14 of them children, died in an overcrowded NSCDC cell, a panel member says the government has acted on none of its findings",
       "text": "At the Nigerian Bar Association's human rights dialogue in Abuja on December 10, rights activist Deji Adeyanju, who sat on the federal panel of inquiry into the deaths, said the government had not acted on the panel's recommendations, including compensation for bereaved families and survivors, weeks after the report was handed in (NAN report carried by Premium Times, December 11). The detainees, suspected illegal miners, died in Nigeria Security and Civil Defence Corps (NSCDC) custody in Minna on September 17, 2026; nearly 50 men and boys had been packed into a cell of about 12 square metres, and 14 of the dead were children. The panel's report, presented to Interior Minister Olubunmi Tunji-Ojo in late October, recommended N1.4 billion in compensation for the families of 33 dead and 44 survivors and the summary dismissal of the Niger State NSCDC commandant and the officers involved...",
@@ -110,13 +518,12 @@
       "carried_by": [
         "Premium Times (NAN)"
       ],
-      "rule_score": 14,
+      "rule_score": 13,
       "why_ranked": {
         "tier": 4,
         "sidelined": 5,
         "controversy words": 1,
         "few outlets": 2,
-        "fresh": 1,
         "photo": 1
       },
       "found_by": "investigator",
@@ -183,223 +590,86 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "d9fa3b2f7ef1eb81",
-      "title": "North Carolina settles teens' suit over near-total cell confinement at a juvenile detention center, capping isolation at 24 hours",
-      "text": "U.S. District Judge Catherine Eagles in Greensboro verbally approved a settlement, Courthouse News reported on December 11, 2026, between the North Carolina Department of Public Safety and three teenagers, aged 15 to 17, who sued in 2024 over confinement at the Cabarrus Juvenile Detention Center. One plaintiff, then 15, said he spent about 23 hours and 50 minutes a day in his cell for about two months, with a 10-minute shower, and went weeks without schoolwork. Under the deal, confinement is allowed only for threats, protection, severe weather or critically low staffing, may not exceed 24 hours or be used for rule breaking, and children get two meals a day outside their rooms, recreation, showers and mental health access, plus schooling on a school calendar and a monitor for five years. The state denies persistent use of solitary confinement. Still missing: the written order, and...",
-      "source": "Courthouse News Service",
+      "key": "3605082c35bab3c0",
+      "title": "State Department records from a FOIA suit show it arranged airport VIP lounges and appears to have bought ferry tickets for Justice Sotomayor's Greek holiday",
+      "text": "Fix the Court, a court-watchdog group, on December 11, 2026 published the sixth batch of records the State Department has released under its FOIA lawsuit (request FL-2025-00048, civil action 25-cv-00767) about Supreme Court justices' foreign travel. The State Department's November 25, 2026 letter says nine more records were found and released in part. By Fix the Court's reading, the records show Justice Sotomayor was offered state VIP lounges at the Athens and Heraklion, Crete airports on a Greek holiday, the State Department \"appears to have been responsible for purchasing ferry tickets\" for her driver(s) and vehicle(s), and transportation for her and her security detail was estimated at 600 euros a day. Earlier batches, per the group, showed previously unpublicized vacations, up to $6,500 approved for her party's use of a Heathrow VIP suite, and two apparently undisclosed Pritzker...",
+      "source": "Fix the Court",
       "source_kind": "independent",
       "beat": "Courts & Filings",
-      "published": null,
-      "url": "https://www.courthousenews.com/north-carolina-teens-settle-suit-over-solitary-confinement/",
-      "image_url": "https://imagedelivery.net/wKQ19LTSBT0ARz08tkssqQ/www.courthousenews.com/2024/01/greensboro-federal-court-north-carolina.jpg/w=1300,h=585,fit=scale-down",
+      "published": "2026-12-11T00:00:00Z",
+      "url": "https://fixthecourt.com/2026/12/all-six-productions-from-our-state-department-foia-lawsuit-concerning-the-justices-travel-abroad/",
+      "image_url": null,
       "carried_by": [
-        "Courthouse News Service"
+        "Fix the Court"
       ],
-      "rule_score": 14,
+      "rule_score": 13,
       "why_ranked": {
         "tier": 2,
-        "sidelined": 4,
-        "controversy words": 3,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "investigator",
-      "scout": "courts-filings",
-      "sidelined": {
-        "sign": "few outlets",
-        "evidence": "On 2026-12-11 the search 'Cabarrus juvenile detention center solitary confinement settlement teens judge Eagles' found 2 outlets on the approval (Courthouse News, Law360 paywalled), plus earlier Carolina Journal items; no wire."
-      },
-      "fact_label": "REPORTED",
-      "sources": [
-        {
-          "url": "https://www.courthousenews.com/north-carolina-teens-settle-suit-over-solitary-confinement/",
-          "shows": "the December 11, 2026 report on the hearing and the settlement terms"
-        },
-        {
-          "url": "https://clearinghouse.net/case/45242/",
-          "shows": "the case record page for Doe 1 v. North Carolina Department of Public Safety (search result)"
-        },
-        {
-          "url": "https://www.carolinajournal.com/settlement-expected-in-nc-juvenile-detention-lawsuit/",
-          "shows": "earlier Carolina Journal report that a settlement was expected (search result)"
-        }
-      ],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "3aed0b79320de227",
-      "title": "Carnival settles thousands of alleged Clean Water Act violations across 88 cruise ships for $10.1 million",
-      "text": "The Justice Department and EPA filed a complaint and proposed consent decree in the Southern District of Texas, announced December 10, 2026, alleging that Carnival Corporation broke the Clean Water Act and EPA's Vessel General Permit thousands of times between April 2017 and December 2025 on 88 ships sailing off 16 states, Puerto Rico and the Virgin Islands. The alleged violations include scrubber (open-loop exhaust gas cleaning) washwater, ballast water and graywater over permit limits, discharges of untreated pool and spa water, oil, paint and solids, poor monitoring and late reports. Carnival agrees to a $10.1 million civil penalty, a two-year fleetwide remedial program and a pause on open-loop scrubber discharges in U.S. waters from noncompliant ships until it shows compliance. The decree is open for 30 days of public comment before a judge rules. Carnival paid $20 million in 2019...",
-      "source": "U.S. Department of Justice",
-      "source_kind": "investigative",
-      "beat": "Courts & Filings",
-      "published": "2026-12-10T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/settlement-carnival-corporation-addresses-nationwide-violations-clean-water-act-cruise-ships",
-      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
-      "carried_by": [
-        "U.S. Department of Justice"
-      ],
-      "rule_score": 14,
-      "why_ranked": {
-        "tier": 3,
         "sidelined": 5,
-        "controversy words": 3,
-        "few outlets": 2,
-        "photo": 1
+        "hidden words": 2,
+        "controversy words": 2,
+        "few outlets": 2
       },
       "found_by": "investigator",
       "scout": "courts-filings",
       "sidelined": {
         "sign": "no coverage of the record",
-        "evidence": "On 2026-12-11 searches for 'Carnival $10.1 million Clean Water Act settlement scrubbers 88 ships', 'Carnival consent decree December 2026 EPA scrubber washwater penalty cruise' and 'Carnival pollution settlement Justice Department December 2026 cruise ships washwater thousands of violations' returned only 2019 and older coverage; no story on the December 10 settlement found. No wire."
+        "evidence": "search 'Sotomayor Greece State Department ferry tickets VIP lounge Fix the Court' on 2026-12-12 returned only Fix the Court's own pages and older coverage of earlier batches; no outlet found reporting the Nov 25 production"
+      },
+      "fact_label": "REPORTED",
+      "sources": [
+        {
+          "url": "https://fixthecourt.com/2026/12/all-six-productions-from-our-state-department-foia-lawsuit-concerning-the-justices-travel-abroad/",
+          "shows": "Fix the Court's Dec 11 summary of all six productions, including the Nov 25 Greek-holiday findings"
+        },
+        {
+          "url": "https://fixthecourt.com/wp-content/uploads/2026/12/FL-2025-00048-NOV-2026-PRODUCTION.pdf",
+          "shows": "the State Department's Nov 25, 2026 production (release letter readable: nine records released in part; record pages not machine-readable here)"
+        }
+      ],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "1b08bf604805f24c",
+      "title": "Judge sees 'smoke' that ICE knew Ghana would send Moussa Diawara on to Mali, the country a 2012 order shielded him from, but denies his return",
+      "text": "In a December 10, 2026 memorandum opinion in Diawara v. Mullin (No. 26-cv-3440), U.S. District Judge Jia M. Cobb of the District of Columbia denied, without prejudice, Moussa Diawara's emergency motion to be brought back to the United States. An immigration judge ruled in 2012 that he could not be removed to Mali, where he would face persecution. In July ICE deported him to Ghana, where he has no ties, and Ghana then sent him to Mali. The court found it has jurisdiction, but said the records conflict: Diawara's documents list Mali as a destination while a DHS notice names Ghana, and his account of what Ghanaian officials said rested on hearsay. The opinion says \"There is smoke here, enough to raise questions about Defendants' conduct\" and \"It may well be that Defendants knew and disregarded that Ghana would send Diawara to Mali,\" adding \"This is not a finding otherwise.\" It also notes...",
+      "source": "U.S. District Court for the District of Columbia (via Courthouse News)",
+      "source_kind": "investigative",
+      "beat": "Courts & Filings",
+      "published": "2026-12-10T13:21:00Z",
+      "url": "https://www.courthousenews.com/wp-content/uploads/2026/12/did-ice-juke-non-removal-order-for-moussa-diawara.pdf",
+      "image_url": null,
+      "carried_by": [
+        "U.S. District Court for the District of Columbia (via Courthouse News)"
+      ],
+      "rule_score": 13,
+      "why_ranked": {
+        "tier": 3,
+        "sidelined": 5,
+        "controversy words": 3,
+        "few outlets": 2
+      },
+      "found_by": "investigator",
+      "scout": "courts-filings",
+      "sidelined": {
+        "sign": "dropped",
+        "evidence": "case drew national coverage in October (60 Minutes profile); searches 'Moussa Diawara Ghana Mali deported D.C. Circuit' and 'Diawara judge Cobb ruling \"smoke\" Mali Ghana injunction denied' on 2026-12-12 found only one Courthouse News brief on the Dec 10 opinion, no wires"
       },
       "fact_label": "EVENT FACT",
       "sources": [
         {
-          "url": "https://www.justice.gov/opa/pr/settlement-carnival-corporation-addresses-nationwide-violations-clean-water-act-cruise-ships",
-          "shows": "the DOJ release: complaint, consent decree, $10.1 million penalty, 88 ships, 2017 to 2025, comment period"
+          "url": "https://www.courthousenews.com/wp-content/uploads/2026/12/did-ice-juke-non-removal-order-for-moussa-diawara.pdf",
+          "shows": "the Dec 10, 2026 memorandum opinion itself, Diawara v. Mullin, 26-cv-3440 (JMC)"
         },
         {
-          "url": "https://www.npr.org/2019/06/04/729622653/carnival-cruise-lines-hit-with-20-million-penalty-for-environmental-crimes",
-          "shows": "the 2019 $20 million probation-violation penalty (search result)"
+          "url": "https://www.courthousenews.com/did-ice-juke-a-non-removal-order/",
+          "shows": "the only news item found on the ruling, a brief that misnames the court as the D.C. Circuit"
+        },
+        {
+          "url": "https://www.visaverge.com/news/trump-administration-blasts-cbs-for-60-minutes-profile-of-deported-moussa-diawara/",
+          "shows": "earlier national attention to Diawara's case (60 Minutes profile), showing coverage dropped before the ruling"
         }
       ],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "7eb48afd1d89017b",
-      "title": "Pattern: in one week, three separate federal systems for locating people surfaced, two of them routed to immigration enforcement, and nobody has put them side by side",
-      "text": "This is a connection drawn by the scouts, not a reported fact. Three items surfaced between December 8 and December 11, each covered on its own. First, The Washington Sun reported on December 8 that USDA quietly began tracking the daily locations of about 13,000 employees on ROOTS, a platform Palantir built under a sole-source contract. Second, the House text of the 2027 defense bill released December 8 carries the Combating Organized Retail Crime Act, which would put a new data-sharing center inside ICE's investigative arm, and Mother Jones reports it could reach retailer license-plate camera data. Third, The Intercept reported on December 10 that a FOIA timeline shows Border Patrol was asked to build an app to identify and locate US citizens with felony warrants. The common thread is new government tooling to know where specific people are, with two of the three pointed at immigration...",
-      "source": "The Washington Sun",
-      "source_kind": "independent",
-      "beat": "Science & Tech",
-      "published": null,
-      "url": "https://www.washingtonsun.com/administration/usda-tracking-workers-palantir-platform",
-      "image_url": "https://static.washingtonsun.com/dims4/default/93bf6c2/2147483647/strip/true/crop/8403x4727+0+875/resize/1440x810!/quality/90/?url=https%3A%2F%2Fk2-prod-aji.s3.us-east-1.amazonaws.com%2Fbrightspot%2F92%2F03%2Fdcb5174f4e6087bf96df5adb44f9%2Fap25189591995574.jpg",
-      "carried_by": [
-        "The Washington Sun"
-      ],
-      "rule_score": 13,
-      "why_ranked": {
-        "tier": 2,
-        "sidelined": 4,
-        "hidden words": 1,
-        "controversy words": 1,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "investigator",
-      "scout": "pattern",
-      "sidelined": {
-        "sign": "pattern",
-        "evidence": "Each dot was covered separately (blindspot scout finds of 2026-12-11 and the site's Dec 11 story on the CBP app). The scouts found no outlet tying them together; no dedicated search for a combined story was run this pass because the shared search budget was spent."
-      },
-      "fact_label": "PATTERN",
-      "sources": [
-        {
-          "url": "https://www.washingtonsun.com/administration/usda-tracking-workers-palantir-platform",
-          "shows": "dot 1: USDA ROOTS location tracking of about 13,000 employees on a Palantir platform (Dec 8)"
-        },
-        {
-          "url": "https://www.commondreams.org/news/congress-ice-surveillance-ndaa",
-          "shows": "dot 2: CORCA in the Dec 8 House NDAA text, the coordination center inside HSI with an ICE-appointed director"
-        },
-        {
-          "url": "https://www.motherjones.com/politics/2026/12/flock-ice-surveillance-dhs-corca-retail-crime-ndaa/",
-          "shows": "dot 2: the hub could reach retailer Flock camera data (Dec 11)"
-        },
-        {
-          "url": "https://theintercept.com/2026/12/10/cbp-surveillance-app-citizens/",
-          "shows": "dot 3: FOIA timeline shows CBP was asked to build an app to locate US citizens with felony warrants (Dec 10)"
-        }
-      ],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "b0bdd931b9add660",
-      "title": "Court sentences pastor to two years for trafficking seven children",
-      "text": "“Having regard to the foregoing considerations, I impose on the convict under Count One a term of two years’ imprisonment and a fine of N250,000.00,” the judge ruled. The post Court sentences pastor to two years for trafficking seven children appeared first on Premium Times Nigeria .",
-      "source": "Premium Times",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-11T19:59:13Z",
-      "url": "https://www.premiumtimesng.com/news/top-news/931854-court-sentences-pastor-to-two-years-for-trafficking-seven-children.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2018/11/Industral-Court.jpg",
-      "carried_by": [
-        "Premium Times"
-      ],
-      "rule_score": 12,
-      "why_ranked": {
-        "tier": 4,
-        "controversy words": 3,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "d9a52c148babfc46",
-      "title": "Sandiganbayan orders arrest of Gardiola, daughters over malversation, graft charges",
-      "text": "The warrants and hold departure orders issued by the Sandiganbayan First and Seventh divisions also cover a private contractor and several ex-officials of the DPWH-Bulacan 1st District Engineering Office",
-      "source": "Rappler",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-11T09:35:05Z",
-      "url": "https://www.rappler.com/philippines/sandiganbayan-orders-arrest-edwin-gardiola-daughters-malversation-graft/",
-      "image_url": "https://www.rappler.com/tachyon/2022/07/sandiganbayan-20150818.jpg",
-      "carried_by": [
-        "Rappler"
-      ],
-      "rule_score": 11,
-      "why_ranked": {
-        "tier": 4,
-        "controversy words": 3,
-        "few outlets": 2,
-        "fresh": 1,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "0977b79642283abb",
-      "title": "Spyware Company Founder Says Greek Intelligence Service Bought ‘Predator’ Software",
-      "text": "Intellexa founder Tal Dilian told a Greek appeals court that the country’s spy agency exclusively operated his company’s surveillance tool, which was used to spy on journalists, politicians and others. Greece’s Supreme Court previously cleared EYP and state officials of criminal involvement in the case.",
-      "source": "OCCRP",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-11T17:16:00Z",
-      "url": "https://www.occrp.org/en/news/spyware-company-founder-says-greek-intelligence-service-bought-predator-software",
-      "image_url": "https://www.occrp.org/processed/containers/assets/news/phone-hacking-hands.jpg/c3c400e32933267040cea72e3c699e99/phone-hacking-hands.jpg",
-      "carried_by": [
-        "OCCRP"
-      ],
-      "rule_score": 10,
-      "why_ranked": {
-        "tier": 3,
-        "hidden words": 1,
-        "controversy words": 2,
-        "few outlets": 2,
-        "fresh": 1,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
       "confirmation": "Unconfirmed"
     },
     {
@@ -447,74 +717,17 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "b58dddf4df0f872a",
-      "title": "Health Ministry to probe private clinic's alleged refusal of emergency treatment",
-      "text": "MMA urges against premature judgment, stresses doctors’ ethical duty to render emergency assistance.",
+      "key": "a7de3c25aef03756",
+      "title": "Ex-Terengganu boarding school student sues over loss of testicle in alleged bullying",
+      "text": "The victim, now 16, claims the 2023 incident left him traumatised, prompted family to seek compensation through court.",
       "source": "Malaysiakini",
       "source_kind": "ground",
       "beat": "World & Underreported",
-      "published": "2026-12-12T04:20:29Z",
-      "url": "https://www.malaysiakini.com/news/916346-health-ministry-to-probe-private-clinics-alleged-refusal-of-emergency-treatment",
-      "image_url": "https://s.malaysiakini.com/i/us8_DCxOs1u3qS079tdKmrV3cOI=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2020/03/9183ac91e5986a241190a19c316d0dcb.jpg",
+      "published": "2026-12-12T09:30:01Z",
+      "url": "https://www.malaysiakini.com/news/916373-ex-terengganu-boarding-school-student-sues-over-loss-of-testicle-in-alleged-bullying",
+      "image_url": "https://i.ncdn.xyz/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2019/11/f9023d9fbcb61a3c740c6e5fdba171ab.jpg",
       "carried_by": [
         "Malaysiakini"
-      ],
-      "rule_score": 10,
-      "why_ranked": {
-        "tier": 4,
-        "controversy words": 1,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "abe9e2765774fe75",
-      "title": "Abiodun charges Ogun APC on unity, grassroots mobilisation ahead of 2027 elections",
-      "text": "The governor gave the charge on Friday at the inaugural meeting of the State Executive and party functionaries from the state, local government and ward levels, held at the newly completed APC secretariat in Oke-Mosan, Abeokuta. The post Abiodun charges Ogun APC on unity, grassroots mobilisation ahead of 2027 elections appeared first on Premium Times Nigeria .",
-      "source": "Premium Times",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-11T20:49:02Z",
-      "url": "https://www.premiumtimesng.com/promoted/931864-abiodun-charges-ogun-apc-on-unity-grassroots-mobilisation-ahead-of-2027-elections.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/12/2dd363fe-8a1f-4ab5-8241-7b4cc865cbe5.jpeg",
-      "carried_by": [
-        "Premium Times"
-      ],
-      "rule_score": 11,
-      "why_ranked": {
-        "tier": 4,
-        "hidden words": 1,
-        "controversy words": 1,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "3e20c16d1bc9f40b",
-      "title": "Court strikes out Nnamdi Kanu’s N1 billion defamation suit against former lawyer",
-      "text": "The suit was struck out after the judge reportedly described the defamation claim as “inconsequential”. The post Court strikes out Nnamdi Kanu’s N1 billion defamation suit against former lawyer appeared first on Premium Times Nigeria .",
-      "source": "Premium Times",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-11T19:53:10Z",
-      "url": "https://www.premiumtimesng.com/news/top-news/931853-court-strikes-out-nnamdi-kanus-n1-billion-defamation-suit-against-former-lawyer.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2025/11/01-kanu-1.jpg",
-      "carried_by": [
-        "Premium Times"
       ],
       "rule_score": 11,
       "why_ranked": {
@@ -532,21 +745,90 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "0096f98550fe778b",
-      "title": "Food meant for malnourished children still sold in Katsina markets – Officials",
-      "text": "The disclosure comes eight months after Governor Dikko Radda announced approval of a mobile court to handle cases of diversion and illegal sale of the special nutrition commodities The post Food meant for malnourished children still sold in Katsina markets – Officials appeared first on Premium Times Nigeria .",
+      "key": "5dd1e95d402e9c0d",
+      "title": "27 independent abortion clinics closed in 2026, most of them in states that protect abortion, as money and safety pressures mount",
+      "text": "Stateline reports that the Abortion Care Network's annual Communities Need Clinics report counts at least 27 independent abortion clinics closed in 2026, for 127 since Roe v. Wade fell in 2022, and says 20 of this year's closures were in states with abortion-friendly laws. Maryland lost 6, New Jersey 5, Florida and New York 3 each, California 2, and Colorado, Hawaii, Illinois, North Carolina, Ohio, Oregon, Virginia and D.C. one each. At least 11 new clinics opened this year. Independent clinics provide about 58% of U.S. abortions and are the only providers after 29 weeks. Providers quoted cite money pressure, including Medicaid payments below cost, and safety threats. Missing: the 2026 report itself could not be found online, its method is not described, and the article's state list does not plainly add up to the 20 'friendly state' closures it cites.",
+      "source": "Stateline (States Newsroom)",
+      "source_kind": "independent",
+      "beat": "World & Underreported",
+      "published": null,
+      "url": "https://stateline.org/2026/12/08/27-independent-clinics-shuttered-in-2026-most-in-states-with-abortion-rights/",
+      "image_url": "https://stateline.org/wp-content/uploads/2026/12/july-2023_a-preferred-women-s-health-center_ross-williams_georgia-recorder.jpg",
+      "carried_by": [
+        "Stateline (States Newsroom)"
+      ],
+      "rule_score": 11,
+      "why_ranked": {
+        "tier": 2,
+        "sidelined": 4,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "investigator",
+      "scout": "blindspot",
+      "sidelined": {
+        "sign": "few outlets",
+        "evidence": "Searches 'Abortion Care Network independent clinics closed 2026 report December' and '\"Communities Need Clinics\" 2026 report' on 2026-12-12 found one origin (Stateline, republished on about 9 States Newsroom sites) plus Voz; no wire or national outlet."
+      },
+      "fact_label": "REPORTED",
+      "sources": [
+        {
+          "url": "https://stateline.org/2026/12/08/27-independent-clinics-shuttered-in-2026-most-in-states-with-abortion-rights/",
+          "shows": "the original report of the 2026 count, state breakdown and provider quotes (Sofia Resnick, Dec 8, 2026)"
+        },
+        {
+          "url": "https://abortioncarenetwork.org/wp-content/uploads/2025/12/CommunitiesNeedClinics2025.pdf",
+          "shows": "the previous year's edition of the same report, for comparison (2026 edition not found online)"
+        }
+      ],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "b0bdd931b9add660",
+      "title": "Court sentences pastor to two years for trafficking seven children",
+      "text": "“Having regard to the foregoing considerations, I impose on the convict under Count One a term of two years’ imprisonment and a fine of N250,000.00,” the judge ruled. The post Court sentences pastor to two years for trafficking seven children appeared first on Premium Times Nigeria .",
       "source": "Premium Times",
       "source_kind": "ground",
       "beat": "World & Underreported",
-      "published": "2026-12-11T13:02:40Z",
-      "url": "https://www.premiumtimesng.com/health/health-news/931758-food-meant-for-malnourished-children-still-sold-in-katsina-markets-officials.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/12/8cc4474f-c940-43cd-a2b4-0c424fe501fa.png",
+      "published": "2026-12-11T19:59:13Z",
+      "url": "https://www.premiumtimesng.com/news/top-news/931854-court-sentences-pastor-to-two-years-for-trafficking-seven-children.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2018/11/Industral-Court.jpg",
       "carried_by": [
         "Premium Times"
       ],
-      "rule_score": 10,
+      "rule_score": 11,
       "why_ranked": {
         "tier": 4,
+        "controversy words": 3,
+        "few outlets": 2,
+        "fresh": 1,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "0977b79642283abb",
+      "title": "Spyware Company Founder Says Greek Intelligence Service Bought ‘Predator’ Software",
+      "text": "Intellexa founder Tal Dilian told a Greek appeals court that the country’s spy agency exclusively operated his company’s surveillance tool, which was used to spy on journalists, politicians and others. Greece’s Supreme Court previously cleared EYP and state officials of criminal involvement in the case.",
+      "source": "OCCRP",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2026-12-11T17:16:00Z",
+      "url": "https://www.occrp.org/en/news/spyware-company-founder-says-greek-intelligence-service-bought-predator-software",
+      "image_url": "https://www.occrp.org/processed/containers/assets/news/phone-hacking-hands.jpg/c3c400e32933267040cea72e3c699e99/phone-hacking-hands.jpg",
+      "carried_by": [
+        "OCCRP"
+      ],
+      "rule_score": 10,
+      "why_ranked": {
+        "tier": 3,
+        "hidden words": 1,
         "controversy words": 2,
         "few outlets": 2,
         "fresh": 1,
@@ -557,6 +839,125 @@
       "sidelined": null,
       "fact_label": null,
       "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "e346ac5f190d806a",
+      "title": "DOJ: 15 on immigration lookout for Pokémon card trading linked to money laundering",
+      "text": "This comes just after NBI director Melvin Matibag says that several unnamed politicians are supposedly involved in these activities",
+      "source": "Rappler",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-12T09:57:33Z",
+      "url": "https://www.rappler.com/philippines/immigration-lookout-pokemon-cards-money-laundering/",
+      "image_url": "https://www.rappler.com/tachyon/2026/05/alan-cayetano-pokemon-cards.jpg",
+      "carried_by": [
+        "Rappler"
+      ],
+      "rule_score": 10,
+      "why_ranked": {
+        "tier": 4,
+        "controversy words": 1,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "05d518d144ffcf2d",
+      "title": "Feared nearly gone, southern patas monkeys turn up 19 times in the western Serengeti, in groups of up to 40 with mothers carrying babies",
+      "text": "Researchers in Tanzania have confirmed that the southern patas monkey, a primate the IUCN estimates may be down to about 100 mature animals, is still alive and breeding in the western Serengeti. Mongabay reported on 11 December 2026 that a team led by the Grumeti Fund's head scientist George Lohay, working with the Tanzania Wildlife Research Institute and the national parks authority TANAPA, logged 19 sightings between May 2025 and the end of November 2026, from lone animals to groups of up to 40, and saw six females carrying babies. Before that, the last sighting in the region was a lone male in June 2023, and none had been seen for nearly two years. The species' range has shrunk by about 85% since the early 20th century, and it is threatened by habitat loss, fires and competition with people and livestock for land and water. The Grumeti Fund's own 2025 impact report says it launched...",
+      "source": "Mongabay",
+      "source_kind": "independent",
+      "beat": "Good News",
+      "published": "2026-12-11T04:58:00Z",
+      "url": "https://news.mongabay.com/short-article/2026/12/feared-nearly-extinct-rare-patas-monkeys-spotted-again-in-western-serengeti/",
+      "image_url": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/11045413/MatGoodman_Patas-1200x800.jpg",
+      "carried_by": [
+        "Mongabay"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 2,
+        "sidelined": 4,
+        "few outlets": 2,
+        "photo": 1
+      },
+      "found_by": "investigator",
+      "scout": "good-news",
+      "sidelined": {
+        "sign": "few outlets",
+        "evidence": "searches 'southern patas monkey western Serengeti rediscovered Mongabay' and 'patas monkeys western Serengeti Grumeti Fund sightings 2026' on 2026-12-12 found 1 outlet carrying the December 2026 news (Mongabay), no wires; other results were older papers and the 2025 field post"
+      },
+      "fact_label": "REPORTED",
+      "sources": [
+        {
+          "url": "https://news.mongabay.com/short-article/2026/12/feared-nearly-extinct-rare-patas-monkeys-spotted-again-in-western-serengeti/",
+          "shows": "the report: 19 sightings May 2025 to Nov 2026, groups up to 40, six females with babies, last prior sighting June 2023, IUCN estimate of about 100 mature animals, 85% range loss, Lohay quotes"
+        },
+        {
+          "url": "https://grumetifund.org/wp-content/uploads/2026/04/Digital_GF-Impact-Report-2025_.pdf",
+          "shows": "the Grumeti Fund's own 2025 impact report: research on the southern patas monkey launched with government partners in 2025, five confirmed sightings"
+        },
+        {
+          "url": "https://www.mammalwatching.com/community-post/southern-patas-monkey-rediscovered/",
+          "shows": "field post by Yvonne de Jong (23 May 2025): at least 14 southern patas monkeys seen in the western Serengeti on 10 May 2025"
+        }
+      ],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "095482354cb79b25",
+      "title": "Pattern: in the same week, gigawatt AI data centers in New Mexico and Arizona moved forward while the public was commenting on a different plan from the one developers held",
+      "text": "This is a connection drawn by the scouts, not a reported fact. In New Mexico, Searchlight New Mexico reported on December 10 that 'Project Rails' in Los Lunas was pitched at a November community meeting as a 'power plant', while state emails obtained by a residents' group show consultants called it a data center as early as July: a 1,347-acre, roughly $11 billion campus for Trammell Crow with about 1.05 gigawatts of self-generated power, under a mile from Isleta Pueblo. Comments to the state said the Spanish public notice listed different emissions numbers from the English one. In Arizona, KJZZ reported that SpaceX added about 600 acres to its 6-gigawatt Colossus 3 proposal in Cochise County three days after written public comment closed, and on December 9 the county planning commission approved the rezoning 7-2; KTAR reported that Attorney General Kris Mayes sent SpaceX 42 questions,...",
+      "source": "Searchlight New Mexico",
+      "source_kind": "independent",
+      "beat": "Science & Tech",
+      "published": "2026-12-10T15:58:34Z",
+      "url": "https://searchlightnm.org/internal-state-emails-indicate-plans-for-massive-new-data-center-near-los-lunas/",
+      "image_url": "https://searchlightnm.org/wp-content/uploads/2026/12/6b19dba31e77a.image_.webp",
+      "carried_by": [
+        "Searchlight New Mexico"
+      ],
+      "rule_score": 10,
+      "why_ranked": {
+        "tier": 2,
+        "sidelined": 4,
+        "hidden words": 1,
+        "few outlets": 2,
+        "photo": 1
+      },
+      "found_by": "investigator",
+      "scout": "pattern",
+      "sidelined": {
+        "sign": "pattern",
+        "evidence": "Los Lunas has one origin (Searchlight NM) plus trade rewrites, per the eyewitness-trace scout; Colossus 3 is widely covered in Arizona (KJZZ, KTAR, AZFamily, ABC15, Axios Phoenix). Search on 2026-12-12 '\"Los Lunas\" \"Cochise\" data center public comment power plant SpaceX Trammell Crow' found no outlet linking the two; results covered each separately and older NM Project Jupiter stories."
+      },
+      "fact_label": "PATTERN",
+      "sources": [
+        {
+          "url": "https://searchlightnm.org/internal-state-emails-indicate-plans-for-massive-new-data-center-near-los-lunas/",
+          "shows": "dot 1 (Searchlight NM, Dec 10): 'power plant' pitch versus emails describing an $11B, 1,347-acre, 1.05 GW data center; Spanish notice emissions mismatch; no air permit application yet (read by the eyewitness-trace scout)"
+        },
+        {
+          "url": "https://www.kjzz.org/text/business/2026-12-07/spacex-adds-600-acres-to-cochise-county-data-center-proposal-3-days-after-public-comment-closed",
+          "shows": "dot 2 (KJZZ, Taylor Griffith, Dec 7): SpaceX filed a new application adding about 600 acres three days after the written public comment deadline; original 747 acres"
+        },
+        {
+          "url": "https://ktar.com/arizona-politics-news/spacex-data-center-cochise-county-kris-mayes-42-questions",
+          "shows": "dot 2 (KTAR, Dec 8): AG Mayes's 42 questions on gas turbines, water tanks, subsidence; 'the commission will get no public input on the plans it is actually voting on'"
+        },
+        {
+          "url": "https://www.kjzz.org/business/2026-12-10/spacexs-colossus-3-data-center-clears-1st-cochise-county-hurdle-despite-fierce-community-pushback",
+          "shows": "dot 2 (KJZZ, Dec 10): planning and zoning commission approved the rezoning 7-2 on Dec 9; development agreement and state and federal reviews still needed"
+        }
+      ],
       "confirmation": "Unconfirmed"
     },
     {
@@ -577,169 +978,6 @@
         "tier": 3,
         "controversy words": 3,
         "few outlets": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "eeb05c763d625ec4",
-      "title": "Federal Court of Appeals Affirms Former Cuban Military Sergeant’s Fraud and Money Laundering Convictions",
-      "text": "The United States Court of Appeals for the Eighth Circuit upheld the fraud and money laundering convictions of a former sergeant in the Cuban military who participated in a large conspiracy to defraud the Small Business Administration (SBA) out of more than $2.4 million in pandemic benefits.",
-      "source": "U.S. Department of Justice",
-      "source_kind": "primary",
-      "beat": "Courts & Filings",
-      "published": "2026-12-11T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/federal-court-appeals-affirms-former-cuban-military-sergeants-fraud-and-money-laundering",
-      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
-      "carried_by": [
-        "U.S. Department of Justice"
-      ],
-      "rule_score": 10,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 3,
-        "few outlets": 2,
-        "fresh": 1,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "0b102880b35b3747",
-      "title": "California Owner of Drug Addiction Treatment Facilities Sentenced to 2 Years in Prison for Paying and Receiving Over $2M in Illegal Kickbacks for Patient Referrals",
-      "text": "A California owner of substance abuse treatment facilities was sentenced to 2 years in prison with 3 years of supervised release for paying and receiving illegal kickbacks for patient referrals to treatment facilities located throughout Southern California. In addition to the term of imprisonment, the defendant was ordered to forfeit $987,700 to the United States.",
-      "source": "U.S. Department of Justice",
-      "source_kind": "primary",
-      "beat": "Courts & Filings",
-      "published": "2026-12-10T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/california-owner-drug-addiction-treatment-facilities-sentenced-2-years-prison-paying-and",
-      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
-      "carried_by": [
-        "U.S. Department of Justice"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 3,
-        "few outlets": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "c71339bd0fab9268",
-      "title": "Kansas City Man Sentenced to 71 Months in Prison on Federal Dog Fighting and Firearms Charges; 53 Dogs Rescued",
-      "text": "Vinol Wilson, of Kansas City, Missouri, was sentenced today to 71 months in prison and three years of supervised release (including a prohibition of owning dogs) after pleading guilty in July to illegally possessing a firearm after a felony conviction and to multiple federal dog fighting offenses. Those offenses include conspiring to violate the federal Animal Welfare Act’s animal fighting law, keeping a dog for use in dog fighting, and buying and receiving a dog to use in a dog fighting venture. Wilson also faces additional civil forfeiture for the costs of care of 53 pit bull-type dogs rescued in this investigation.",
-      "source": "U.S. Department of Justice",
-      "source_kind": "primary",
-      "beat": "Courts & Filings",
-      "published": "2026-12-10T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/kansas-city-man-sentenced-71-months-prison-federal-dog-fighting-and-firearms-charges-53-dogs",
-      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
-      "carried_by": [
-        "U.S. Department of Justice"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 3,
-        "few outlets": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "3e973e90b3566532",
-      "title": "Nothing burgers on the menu",
-      "text": "Little videos, big data centers, and more.",
-      "source": "404 Media",
-      "source_kind": "investigative",
-      "beat": "Science & Tech",
-      "published": "2026-12-11T18:17:23Z",
-      "url": "https://www.404media.co/nothing-burgers-on-the-menu/",
-      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/nl1211-1.png",
-      "carried_by": [
-        "404 Media"
-      ],
-      "rule_score": 8,
-      "why_ranked": {
-        "tier": 3,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "fb3ba6e833c63dc0",
-      "title": "The Democrats Just Doubled Down on Gerontocracy",
-      "text": "With all the momentum at their backs, House Democrats chose seven members over 70 to lead the country into its next era. The post The Democrats Just Doubled Down on Gerontocracy appeared first on The Intercept .",
-      "source": "The Intercept",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-11T21:17:03Z",
-      "url": "https://theintercept.com/2026/12/11/democrats-gerontocracy-aging-leadership/",
-      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2307204090-e1797016774483.jpg?fit=4000%2C2000",
-      "carried_by": [
-        "The Intercept"
-      ],
-      "rule_score": 8,
-      "why_ranked": {
-        "tier": 3,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "7c87dc3bd0a2d6c5",
-      "title": "Georgia Bans Surrogacy in Fast-Tracked Vote, Catching Clinics Off Guard",
-      "text": "Lawmakers say the fast-tracked ban prevents trafficking and exploitation, but critics question the rushed vote and fertility specialists warn that stored embryos are now in limbo.",
-      "source": "OCCRP",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-11T18:17:00Z",
-      "url": "https://www.occrp.org/en/news/georgia-bans-surrogacy-in-fast-tracked-vote-catching-clinics-off-guard",
-      "image_url": "https://www.occrp.org/processed/containers/assets/news/georgia-parliament-building.jpg/e29680046a58ee638795039b681a21fb/georgia-parliament-building.jpg",
-      "carried_by": [
-        "OCCRP"
-      ],
-      "rule_score": 8,
-      "why_ranked": {
-        "tier": 3,
-        "few outlets": 2,
-        "fresh": 2,
         "photo": 1
       },
       "found_by": "feed",
@@ -806,50 +1044,23 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "a01255010d8e1530",
-      "title": "California Political Consultant and Former Public Official Sentenced for Conspiracy to Commit Fraud, Filing a False Tax Return, and Making False Statements",
-      "text": "Political consultant Dana Williamson, 53, of Carmichael, California, was sentenced today by Chief U.S. District Judge Troy L. Nunley to two years in prison and ordered to pay a total of $729,523 in restitution for conspiracy to commit bank fraud and wire fraud, subscribing to a false tax return, and making false statements to a federal agent.",
-      "source": "U.S. Department of Justice",
-      "source_kind": "primary",
-      "beat": "Courts & Filings",
-      "published": "2026-12-10T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/california-political-consultant-and-former-public-official-sentenced-conspiracy-commit-fraud",
-      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
-      "carried_by": [
-        "U.S. Department of Justice"
-      ],
-      "rule_score": 8,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 2,
-        "few outlets": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "249519057fc0ae2c",
-      "title": "Certbot 5.11.0, Out Now, Strengthens the Web’s Encryption",
-      "text": "Last week we wrote about the changes to the security of popular encryption algorithms and how we were prioritizing getting Certbot users onto stronger certificates . On Tuesday, we followed through with the release of Certbot 5.11.0. Starting with this version, most users’ certificates will be automatically upgraded to the stronger elliptic curve P-384 when their certificates are due for renewal. Certbot 5.11.0 is available for download on all distribution channels we can push updates to directly: snap , Docker , and PyPI . We are also actively working with the major Linux distributions of Debian, Ubuntu, and EPEL (which serves RHEL-based distributions) to backport the switch to P-384 to the versions of Certbot in their repositories. As of writing, this is still a work in progress, but they’ve all agreed to work with us on this and we’re grateful for their quick efforts here. What to...",
-      "source": "EFF",
-      "source_kind": "independent",
+      "key": "3e973e90b3566532",
+      "title": "Nothing burgers on the menu",
+      "text": "Little videos, big data centers, and more.",
+      "source": "404 Media",
+      "source_kind": "investigative",
       "beat": "Science & Tech",
-      "published": "2026-12-11T20:12:41Z",
-      "url": "https://www.eff.org/deeplinks/2026/12/certbot-5110-out-now-strengthens-webs-encryption",
-      "image_url": "https://www.eff.org/files/banner_library/certbot-logo-type-1.png",
+      "published": "2026-12-11T18:17:23Z",
+      "url": "https://www.404media.co/nothing-burgers-on-the-menu/",
+      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/nl1211-1.png",
       "carried_by": [
-        "EFF"
+        "404 Media"
       ],
       "rule_score": 7,
       "why_ranked": {
-        "tier": 2,
+        "tier": 3,
         "few outlets": 2,
-        "fresh": 2,
+        "fresh": 1,
         "photo": 1
       },
       "found_by": "feed",
@@ -887,15 +1098,15 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "3c6ab19147c98c27",
-      "title": "The U.S. Combined Federal Campaign Is Back",
-      "text": "In a surprise twist, the U.S. Office of Personnel Management (OPM) has brought the Combined Federal Campaign (CFC) back for 2026 . If you are a government employee or retiree, now is the time to make your pledge and support EFF’s mission to protect your rights online. The pledge period is open now through February 19, and EFF needs you in the fight for rights, justice, and freedom in our digital world. Eligible current and former government employees can support EFF through the CFC in just a few minutes. Start at GiveCFC.org: Select Give Now to access the CFC giving experience. Sign in to MyTASC or follow the account setup instructions shown. Search for the Electronic Frontier Foundation or our CFC ID #10437. Follow the prompts to pledge a one-time gift or set up a payroll deduction. Done! The CFC has been the world’s largest and most successful annual charity campaign for U.S....",
+      "key": "249519057fc0ae2c",
+      "title": "Certbot 5.11.0, Out Now, Strengthens the Web’s Encryption",
+      "text": "Last week we wrote about the changes to the security of popular encryption algorithms and how we were prioritizing getting Certbot users onto stronger certificates . On Tuesday, we followed through with the release of Certbot 5.11.0. Starting with this version, most users’ certificates will be automatically upgraded to the stronger elliptic curve P-384 when their certificates are due for renewal. Certbot 5.11.0 is available for download on all distribution channels we can push updates to directly: snap , Docker , and PyPI . We are also actively working with the major Linux distributions of Debian, Ubuntu, and EPEL (which serves RHEL-based distributions) to backport the switch to P-384 to the versions of Certbot in their repositories. As of writing, this is still a work in progress, but they’ve all agreed to work with us on this and we’re grateful for their quick efforts here. What to...",
       "source": "EFF",
       "source_kind": "independent",
       "beat": "Science & Tech",
-      "published": "2026-12-11T17:23:06Z",
-      "url": "https://www.eff.org/deeplinks/2026/12/cfc-back-year",
-      "image_url": "https://www.eff.org/files/banner_library/cfc_eff_2020.png",
+      "published": "2026-12-11T20:12:41Z",
+      "url": "https://www.eff.org/deeplinks/2026/12/certbot-5110-out-now-strengthens-webs-encryption",
+      "image_url": "https://www.eff.org/files/banner_library/certbot-logo-type-1.png",
       "carried_by": [
         "EFF"
       ],
@@ -914,48 +1125,23 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "c8bc96cdce5bfc1c",
-      "title": "The Horsemen of the Attention Economy Apocalypse Want You Hooked on an Endless AI Slop Scroll",
-      "text": "Perfect's 'Intelligent Media' an infinite scroll of personalized AI content that changes while you watch and react to it, is a walled garden for your own mind.",
-      "source": "404 Media",
-      "source_kind": "investigative",
+      "key": "3c6ab19147c98c27",
+      "title": "The U.S. Combined Federal Campaign Is Back",
+      "text": "In a surprise twist, the U.S. Office of Personnel Management (OPM) has brought the Combined Federal Campaign (CFC) back for 2026 . If you are a government employee or retiree, now is the time to make your pledge and support EFF’s mission to protect your rights online. The pledge period is open now through February 19, and EFF needs you in the fight for rights, justice, and freedom in our digital world. Eligible current and former government employees can support EFF through the CFC in just a few minutes. Start at GiveCFC.org: Select Give Now to access the CFC giving experience. Sign in to MyTASC or follow the account setup instructions shown. Search for the Electronic Frontier Foundation or our CFC ID #10437. Follow the prompts to pledge a one-time gift or set up a payroll deduction. Done! The CFC has been the world’s largest and most successful annual charity campaign for U.S....",
+      "source": "EFF",
+      "source_kind": "independent",
       "beat": "Science & Tech",
-      "published": "2026-12-10T18:25:51Z",
-      "url": "https://www.404media.co/perfect-intelligent-media/",
-      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/perfect-ai.png",
+      "published": "2026-12-11T17:23:06Z",
+      "url": "https://www.eff.org/deeplinks/2026/12/cfc-back-year",
+      "image_url": "https://www.eff.org/files/banner_library/cfc_eff_2020.png",
       "carried_by": [
-        "404 Media"
+        "EFF"
       ],
       "rule_score": 6,
       "why_ranked": {
-        "tier": 3,
+        "tier": 2,
         "few outlets": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "0fa60a5e808979d2",
-      "title": "PSA: 404 Media Hoodies & DOOM Code Shirts Back in Stock",
-      "text": "Get yer merch here!",
-      "source": "404 Media",
-      "source_kind": "investigative",
-      "beat": "Science & Tech",
-      "published": "2026-12-10T16:44:08Z",
-      "url": "https://www.404media.co/psa-404-media-hoodies-doom-code-shirts-back-in-stock/",
-      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/merch.png",
-      "carried_by": [
-        "404 Media"
-      ],
-      "rule_score": 6,
-      "why_ranked": {
-        "tier": 3,
-        "few outlets": 2,
+        "fresh": 1,
         "photo": 1
       },
       "found_by": "feed",

@@ -4,5 +4,12 @@
   "opened_at": "2026-12-12T05:46:31Z",
   "gate": "https://gate-production-4fa89cef.up.railway.app/mcp",
   "status": "UNREACHABLE",
-  "reason": "no gate credential (GZ_GATE_CREDENTIAL or GZ_GATE_CREDENTIAL_FILE)"
+  "reason": "no gate credential (GZ_GATE_CREDENTIAL or GZ_GATE_CREDENTIAL_FILE)",
+  "gated_steps": {
+    "publish": {
+      "allowed": false,
+      "reason": "the gate order stands UNREACHABLE: no gate credential (GZ_GATE_CREDENTIAL or GZ_GATE_CREDENTIAL_FILE)",
+      "at": "2026-12-12T05:46:53Z"
+    }
+  }
 }

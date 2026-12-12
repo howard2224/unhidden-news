@@ -869,6 +869,39 @@ of 2026-12-11 for the completion build, and the
 run's verdict rides on the served pages read back
 whole.
 
+## Standing entry (stories 313 and 333, 2026-12-12)
+
+The Writing gate's filing of 2026-12-12
+(news-stories-313-333-descriptions-gate-thoth-2026-12-12.md)
+stands as two entries, each carrying a
+meta_description only. Both stories stand as the
+failed 00:42 cycle's census holds: the cycle of
+2026-12-12 stopped before its push on these two
+descriptions, and the cure rerun carries both.
+Story 313, the Lancet withdrawing a 2006 paper
+linking an infant death to codeine in breast milk
+after a SickKids inquiry found important
+toxicology results had been omitted, carries a
+record whose standing description ended
+mid-sentence, so the gate text was written whole
+from the record's summary as the News desk
+supplied it, stands whole in the broken text's
+place, and passed at the gate on the served
+measure: 160 served, in band. Story 333, a King
+County judge ordering Albertsons to pay $900
+million after a trial found its pharmacies helped
+create a public nuisance over opioid
+prescriptions, carries a record with no stored
+meta_description, so the gate text was written
+whole from the record's summary as the News desk
+supplied it, and passed at the gate on the served
+measure: 152 served, in band. No apostrophe stands
+in either text, so the raw and served counts are
+the same in each. The entries stand filed under
+the failed 00:42 cycle cure of 2026-12-12 for the
+completion build, and the run's verdict rides on
+the served pages read back whole.
+
 ## Standing to land through this road
 
 Further batches of the gate's rewrites (the queue behind this

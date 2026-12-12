@@ -7,3 +7,4 @@ Format: `- <picked_at UTC> | batch <batch_id> | <count> picks | by <who picked> 
 - 2026-12-06T15:56:45Z | batch 2026-12-06T16:00Z-b | 3 picks | by Claude (catch-up for Will) | shortlist 2026-12-06T15:54Z
 - 2026-12-12T00:55:45Z | batch 2026-12-12T00:50Z | 7 picks | by Claude (scheduled pick run) | shortlist 2026-12-11T16:27Z
 - 2026-12-12T06:56:08Z | batch 2026-12-12T06:50Z | 11 picks | by Claude (scheduled pick run) | shortlist 2026-12-12T05:46Z
+- 2026-12-12T12:54:33Z | batch 2026-12-12T12:50Z | 12 picks | by Claude (scheduled pick run) | shortlist 2026-12-12T10:08Z

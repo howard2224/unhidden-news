@@ -1,9 +1,53 @@
 {
-  "batch_id": "2026-12-12T06:50Z",
-  "picked_at": "2026-12-12T06:56:08Z",
+  "batch_id": "2026-12-12T12:50Z",
+  "picked_at": "2026-12-12T12:54:33Z",
   "picked_by": "Claude (scheduled pick run)",
-  "shortlist_id": "2026-12-12T05:46Z",
+  "shortlist_id": "2026-12-12T10:08Z",
   "picks": [
+    {
+      "key": "ec8461e6cd61b133",
+      "headline": "NOAA cut off California's coastal money even though its own review found the state broke no grant rules",
+      "summary": "California's coastal program just lost any new federal coastal money, and NOAA's own review found no case of the state breaking its grant conditions. NOAA, the federal ocean agency, says the money stays frozen 'unless and until' California fixes what it calls deficiencies, Santa Barbara station KEYT reports. It matters because part of the case was already settled: one of NOAA's three complaints, the state's fight against restarting Sable Offshore's Santa Ynez Unit, was found moot by a federal judge in August, and a court also struck down the Oceano Dunes off-road phase-out NOAA called overreach. The AP and Reuters stories on the freeze left all of that out, and we don't know yet how California will respond.",
+      "take": "NOAA checked California's homework, found no rule broken, and took the lunch money anyway. Judges had already dealt with parts of the complaint. The big wires just forgot to mention that bit.",
+      "beat": "Money & Power",
+      "importance": 8,
+      "why": "Partial truth: NOAA's own no-violation finding and the court rulings were left out of the AP and Reuters versions; only a local station reported them.",
+      "image_fits": true,
+      "image_note": "Real KEYT photograph of an offshore oil platform on the horizon off the California coast, related to the Sable Offshore dispute NOAA cited."
+    },
+    {
+      "key": "251e0c5302b7f62a",
+      "headline": "Oklahoma drops the 1984 Ada murder case against Karl Fontenot after he spent about 35 years in prison",
+      "summary": "Karl Fontenot, now 62, spent about 35 years in prison for the 1984 killing of a 24-year-old store clerk in Ada, Oklahoma, and on Friday the state's attorney general asked a judge to drop the murder and kidnapping charges. Judge Carson Brooks agreed, and ruled the dismissal becomes permanent after the February 16, 2027 trial date unless the state finds new evidence, The Ada News reports. A federal judge ruled back in 2019 that his conviction and confession were unreliable, so this shows how long a person can wait after the courts say something went wrong. The attorney general hasn't given a reason, Fontenot's 2021 lawsuit against the city of Ada is still stalled, and no other outlet has carried the dismissal. 'I never done nothing,' he told reporters.",
+      "take": "Years after a federal judge called the confession unreliable, the state quietly drops the case on a Friday afternoon. Thirty-five years taken from a man, and the paperwork slips out right before the weekend.",
+      "beat": "Courts & Filings",
+      "importance": 8,
+      "why": "A man held about 35 years on a confession a federal judge called unreliable; filed on a Friday, carried by one local paper only.",
+      "image_fits": true,
+      "image_note": "Real Ada News photograph (Randy Mitchell) of Karl Fontenot speaking to reporters at the Pontotoc County courthouse the day the charges were dropped."
+    },
+    {
+      "key": "1cc793e12dde406a",
+      "headline": "A global money watchdog says Trump's carve-outs to a US law left a major gap in the fight against dirty money",
+      "summary": "An international watchdog, the Financial Action Task Force, says the US has a major gap in its fight against money laundering, the trick of making dirty money look clean, ICIJ reports. The watchdog knocked exemptions the Trump administration carved out of a law called the Corporate Transparency Act. Those changes are now being challenged in court. ICIJ's summary doesn't say who the exemptions let off the hook or how big the gap is.",
+      "take": "A global watchdog checked America's locks on dirty money and found one the administration took off itself. Whoever those exemptions cover gets to keep the curtain drawn. Who asked for that hole, and what did they need to hide?",
+      "beat": "Money & Power",
+      "importance": 8,
+      "why": "Investigative outlet; a quiet rule change that weakens anti-dirty-money checks, now in court.",
+      "image_fits": true,
+      "image_note": "Real Getty photograph of the US Treasury Department building, representative of US money rules."
+    },
+    {
+      "key": "d062c1ffeb999458",
+      "headline": "Postal watchdog finds Trump's mail ballot portal had untested code, AI-written features and a security hole",
+      "summary": "A whistleblower warned that the Postal Service's mail ballot portal, built under President Trump's March 2026 election order, was rushed, and the Postal Service's own inspector general (its internal watchdog) now says the warning partly holds up. The December 9 review found no test results for the portal itself, features written with AI help that weren't in the plan, no identity check for people using it on someone else's behalf, and two serious security gaps, one it couldn't confirm was fixed. It matters for anyone who votes by mail: under the plan, one ballot that couldn't be verified in a 30-ballot sample could get a whole mailing refused. The courts halted the portal before the midterms, and so far only The Washington Sun has reported the findings.",
+      "take": "Guarding the vote with untested code and a few AI side projects is a bold choice. The whistleblower got a 'partially right' stamp. The people who built it got no formal recommendations at all.",
+      "beat": "Money & Power",
+      "importance": 7,
+      "why": "Dropped story: the whistleblower got wide coverage in September, but the watchdog's findings backing it were carried by one outlet.",
+      "image_fits": true,
+      "image_note": "Real AP photograph (Aaron M. Sprecher) of a US post office, representative of the Postal Service portal under review."
+    },
     {
       "key": "f5393c46c104b6d1",
       "headline": "The UAE paid a firm run by top Democratic insiders to lobby lawmakers over its support for a militia in Sudan's war",
@@ -27,15 +71,15 @@
       "image_note": "Real Courthouse News photograph of the federal courthouse in Greensboro, representative of the court that approved the deal."
     },
     {
-      "key": "1cc793e12dde406a",
-      "headline": "A global money watchdog says Trump's carve-outs to a US law left a major gap in the fight against dirty money",
-      "summary": "An international watchdog, the Financial Action Task Force, says the US has a major gap in its fight against money laundering, the trick of making dirty money look clean, ICIJ reports. The watchdog knocked exemptions the Trump administration carved out of a law called the Corporate Transparency Act. Those changes are now being challenged in court. ICIJ's summary doesn't say who the exemptions let off the hook or how big the gap is.",
-      "take": "A global watchdog checked America's locks on dirty money and found one the administration took off itself. Whoever those exemptions cover gets to keep the curtain drawn. Who asked for that hole, and what did they need to hide?",
+      "key": "062a603b78e50c63",
+      "headline": "US regulator sues a Kazakh tycoon's Freedom Holding, saying it hid nearly $4 billion it owes from investors",
+      "summary": "Investors are the people at stake here. The US Securities and Exchange Commission (SEC), a federal regulator, says in a civil suit that Freedom Holding and its founder, a Kazakh tycoon, misled investors and kept quiet about money the company owes, which has grown to nearly $4 billion, OCCRP reports. A civil suit is a lawsuit, not criminal charges, and the company denies the allegations. OCCRP's summary doesn't say how much investors lost or what the SEC wants back.",
+      "take": "Nearly $4 billion in money owed, allegedly kept out of investors' view. The company says it did nothing wrong, which is what everyone says right before the paperwork comes out. If the SEC is right, who was that silence for?",
       "beat": "Money & Power",
-      "importance": 8,
-      "why": "Investigative outlet; a quiet rule change that weakens anti-dirty-money checks, now in court.",
+      "importance": 7,
+      "why": "Investigative outlet; a big hidden-debt claim against a powerful founder.",
       "image_fits": true,
-      "image_note": "Real Getty photograph of the US Treasury Department building, representative of US money rules."
+      "image_note": "Real photograph of the SEC seal on the agency's building, representative of the regulator suing."
     },
     {
       "key": "d9a52c148babfc46",
@@ -71,60 +115,27 @@
       "image_note": "Real credited photograph (Marcin Konsek, via Wikimedia) of the Georgian Parliament building in Tbilisi, representative of the lawmakers who voted."
     },
     {
-      "key": "88dffffba25addf7",
-      "headline": "Court seizes properties tied to a manager accused of diverting ₦1.5bn (about $1.1M) from a Borno company",
-      "summary": "A court has ordered properties forfeited, meaning handed over, that are linked to an alleged ₦1.5 billion (about $1.1 million) fraud at a company in Borno, Premium Times reports. The EFCC, the agency that investigated, says the company's sales manager took money from sales paid by various customers and moved it into his personal accounts. Premium Times' summary doesn't name the company or the manager, or say whether the company gets any of the money back.",
-      "take": "Customers paid, and the money allegedly took a detour into one man's accounts. The court took the properties, but nobody has said who gets made whole. Will the company that was allegedly robbed see a single naira of it?",
+      "key": "5dd1e95d402e9c0d",
+      "headline": "27 independent abortion clinics closed this year, and most were in states that protect abortion",
+      "summary": "Patients in states that protect abortion are losing clinics too: an Abortion Care Network count says at least 27 independent clinics closed in 2026, and 20 of them were in states with abortion-friendly laws, Stateline reports. That makes 127 closed since Roe v. Wade fell in 2022, while at least 11 new ones opened this year. It matters because these small clinics provide about 58% of U.S. abortions and are the only ones offering care after 29 weeks, and providers say Medicaid payments below cost and safety threats are squeezing them. The 2026 report itself isn't online yet, and the article's state list doesn't plainly add up to that 20.",
+      "take": "A state law protecting abortion only helps if there's still a clinic open. Paying below cost isn't a ban, it just works like one, slowly and quietly.",
       "beat": "World & Underreported",
       "importance": 6,
-      "why": "Local court action carried by one outlet, with a clear money trail.",
+      "why": "Few outlets: one origin (Stateline and its sister sites), no wire, and it cuts against the idea that protective states are safe.",
       "image_fits": true,
-      "image_note": "Real file photograph of EFCC officers in their red vests, representative of the agency that investigated."
+      "image_note": "Real Georgia Recorder photograph (Ross Williams) of a clinic escort guiding a driver past protesters at an Atlanta-area clinic, representative."
     },
     {
-      "key": "a691338de7f15a9a",
-      "headline": "Man accused of posing as Dubai's crown prince to con a woman out of €3M (about $3.2M) faces court in Nigeria",
-      "summary": "A Romanian woman was allegedly tricked out of 3 million euros (about $3.2 million) by a man pretending to be Dubai's Crown Prince, OCCRP reports. Nzube Henry Ikeji and three other men were arraigned, meaning formally charged in court, in Nigeria on fraud and money laundering charges. It came after an OCCRP documentary earlier this year confronted Ikeji with the allegations. OCCRP's summary doesn't say whether any of the money has been found.",
-      "take": "The charges came after reporters with a camera asked the questions first. Fake prince, real victim, very real euros. Where were the authorities before the documentary aired?",
-      "beat": "Money & Power",
-      "importance": 6,
-      "why": "Charges that followed an investigative documentary; a victim and a money trail.",
-      "image_fits": true,
-      "image_note": "Real photograph of a laptop showing video of the accused man, from OCCRP's documentary."
-    },
-    {
-      "key": "062a603b78e50c63",
-      "headline": "US regulator sues a Kazakh tycoon's Freedom Holding, saying it hid nearly $4 billion it owes from investors",
-      "summary": "Investors are the people at stake here. The US Securities and Exchange Commission (SEC), a federal regulator, says in a civil suit that Freedom Holding and its founder, a Kazakh tycoon, misled investors and kept quiet about money the company owes, which has grown to nearly $4 billion, OCCRP reports. A civil suit is a lawsuit, not criminal charges, and the company denies the allegations. OCCRP's summary doesn't say how much investors lost or what the SEC wants back.",
-      "take": "Nearly $4 billion in money owed, allegedly kept out of investors' view. The company says it did nothing wrong, which is what everyone says right before the paperwork comes out. If the SEC is right, who was that silence for?",
-      "beat": "Money & Power",
-      "importance": 7,
-      "why": "Investigative outlet; a big hidden-debt claim against a powerful founder.",
-      "image_fits": true,
-      "image_note": "Real photograph of the SEC seal on the agency's building, representative of the regulator suing."
-    },
-    {
-      "key": "f04d1376f191d2c5",
-      "headline": "Palestinians say Israel's new leader, Gadi Eisenkot, may not stop settler attacks on them",
-      "summary": "Palestinians told The Intercept they welcome the political end of Benjamin Netanyahu, but they doubt Gadi Eisenkot's new government will make real changes, including stopping attacks by Israeli settlers. The people living with those attacks are the ones saying a new name at the top may not change much. The Intercept's summary doesn't say what, if anything, the new government has promised them.",
-      "take": "New leader, same question from the people on the receiving end: will anyone stop the attacks? Changing the name on the office door is cheap. What will the new government actually do about the settlers?",
-      "beat": "Money & Power",
-      "importance": 6,
-      "why": "The voices of the people affected, which big coverage of a change in leaders tends to skip.",
-      "image_fits": true,
-      "image_note": "Real Getty photograph of a Palestinian man walking past TV screens showing Gadi Eisenkot."
-    },
-    {
-      "key": "bf08c234d500e69b",
-      "headline": "Bolivia kicks out a Brazilian drug lord after an armed raid on a clinic tried to break him free",
-      "summary": "Bolivia expelled a Brazilian drug trafficker after an armed raid on a clinic in a failed attempt to break him out, OCCRP reports. The breakout attempt put Bolivia's security agencies under a state of emergency, and a Brazilian court has ordered him held in a federal prison. Bolivian police also arrested his lawyer on suspicion of money laundering, meaning hiding where dirty money came from. OCCRP's summary doesn't say who carried out the raid or whether anyone was hurt.",
-      "take": "The lawyer is in cuffs too, on suspicion of laundering money. If the police are right, the legal team was part of the business plan. How far does the network reach past one man in a federal cell?",
-      "beat": "Money & Power",
+      "key": "05d518d144ffcf2d",
+      "headline": "Monkeys feared nearly gone show up 19 times in the western Serengeti, with mothers carrying babies",
+      "summary": "Some good news from Tanzania: the southern patas monkey, which the IUCN (the group that tracks how many are left) estimates may be down to about 100 grown animals, is still out there and having babies. A team led by Grumeti Fund scientist George Lohay logged 19 sightings in the western Serengeti between May 2025 and late November 2026, from lone monkeys to groups of up to 40, and saw six mothers carrying babies, Mongabay reports. Before that, nobody had seen one there since a lone male in June 2023. Their range has shrunk by about 85% since the early 1900s, and they still face habitat loss, fires and competition with people and livestock for land and water.",
+      "take": "Turns out 'nearly gone' isn't 'gone' when somebody actually goes and looks. Now the hard part is leaving them some land and water.",
+      "beat": "Good News",
       "importance": 5,
-      "why": "Investigative outlet; the lawyer's arrest points to the money behind the trafficker.",
+      "why": "A rare comeback carried by one outlet, no wire.",
       "image_fits": true,
-      "image_note": "Real side-by-side police and file photographs of the trafficker, from OCCRP."
+      "image_note": "Real photograph of a southern patas monkey in the western Serengeti, credited to Mat Goodman via Mongabay."
     }
   ],
-  "passed_over": "Carried forward the 7 picks of batch 2026-12-12T00:50Z, which was never entered because publishing was closed, so this batch replaces it whole. Left out until a real photograph stands: the EPA archive shutdown, the Carnival pollution settlement and the GAO White House lobbying ruling (agency logos), the Pinochet agent files (a database screenshot), the Niger State miners panel follow-up (photo of unknown origin), the Indonesian coal offshore files (banner not confirmed as a photograph) and the Greek Predator spyware testimony (stock image, also widely covered). Thin items with only a title or one line (ICE release choices, Malaysian clinic probe, pastor sentencing, diamond mine whistleblower) and routine releases and merch also left out."
+  "passed_over": "Carried forward 7 of the 11 picks of batch 2026-12-12T06:50Z, which was never entered because publishing is closed; this batch replaces it whole. Waiting for a later batch: the Borno property seizure, the fake Dubai prince case, the Eisenkot voices story and the Bolivia expulsion (still new, still valid). Left out until a real photograph stands: the AI data centers pattern (a map), the El Fasher siege findings (a captioned graphic), plus the earlier logo and screenshot cases. The San Francisco off-duty CBP shooting still rests on one first report with no follow-up or official statement, so it waits. Scout finds from the 11:30 UTC run are not in the pipeline's finds yet and could not be keyed safely."
 }

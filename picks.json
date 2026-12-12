@@ -1,39 +1,86 @@
 {
-  "batch_id": "2026-12-06T16:00Z-b",
-  "picked_at": "2026-12-06T15:56:45Z",
-  "picked_by": "Claude (catch-up for Will)",
-  "shortlist_id": "2026-12-06T15:54Z",
+  "batch_id": "2026-12-12T00:50Z",
+  "picked_at": "2026-12-12T00:55:45Z",
+  "picked_by": "Claude (scheduled pick run)",
+  "shortlist_id": "2026-12-11T16:27Z",
   "picks": [
     {
-      "key": "3acfdbb4ab45b7b2",
-      "headline": "Hegseth promised to livestream Nidal Hasan's execution, but only invited guests got to see it",
-      "summary": "Nidal Hasan was executed by firing squad, and Hegseth had promised the public could watch it live. The Intercept talked to people who were there and reports the execution was instead tightly staged, cleaned up, and seen only by invited guests. When officials promise openness about putting someone to death and then choose the audience, the rest of us only get the version they want us to see.",
-      "beat": "Money & Power",
-      "importance": 8,
-      "why": "A broken promise of openness on the most serious thing a government can do",
-      "image_fits": false,
-      "image_note": "could not open the photo from the picking machine; the site card stands"
-    },
-    {
-      "key": "60ec2bd8897b7e34",
-      "headline": "A Borgu village head was killed with his relatives in a November attack, and a writer wants a real crackdown",
-      "summary": "On November 21, attackers hit the village of Lumma Ba'are in Borgu, killing the village head, Malam Bawa Muhammad, along with his relatives and other residents, Samuel Aruwan writes in Premium Times. Houses, shops and other property were looted and set on fire. Aruwan is calling for an aggressive campaign against terrorism and insurgency in the region. This is one writer's opinion column, so it does not give a full death toll or say who carried out the attack.",
+      "key": "d9a52c148babfc46",
+      "headline": "A graft court orders the arrest of Gardiola, daughters and ex-public works officials over misused public money",
+      "summary": "The Sandiganbayan, a court that hears graft cases, ordered the arrest of Gardiola and Gardiola's daughters on malversation and graft charges, Rappler reports. Malversation means misusing public money. The warrants, plus orders barring them from leaving, also cover a private contractor and several former officials of a district engineering office in Bulacan (DPWH-Bulacan 1st District). Rappler's short summary doesn't say how much money is involved or which projects it was meant for.",
+      "take": "Public works money, a private contractor and the officials who were supposed to guard it, all named in one stack of warrants. Funny how the builder and the watchdog keep turning up in the same paperwork. Who else signed off before a court had to step in?",
       "beat": "World & Underreported",
       "importance": 7,
-      "why": "Rural killings that barely reach the news outside the region",
-      "image_fits": false,
-      "image_note": "could not open the photo from the picking machine; the site card stands"
+      "why": "Ground report from one outlet only: arrests reach a contractor and the officials meant to watch the money.",
+      "image_fits": true,
+      "image_note": "Real Rappler photograph of the Sandiganbayan Centennial Building, representative of the court that issued the warrants."
     },
     {
-      "key": "f6a50047e5fcb5e0",
-      "headline": "Jared Kushner sued over a new book, and The Intercept says the judge he drew writes like a Truth Social poster",
-      "summary": "Jared Kushner has filed a lawsuit against a new book, The Intercept reports. The Intercept calls the case weak and says it landed with a judge whose opinions read like Truth Social posts. The story does not name the book or the judge, so those details are still missing.",
+      "key": "1cc793e12dde406a",
+      "headline": "A global money watchdog says Trump's carve-outs to a US law left a major gap in the fight against dirty money",
+      "summary": "An international watchdog, the Financial Action Task Force, says the US has a major gap in its fight against money laundering, the trick of making dirty money look clean, ICIJ reports. The watchdog knocked exemptions the Trump administration carved out of a law called the Corporate Transparency Act. Those changes are now being challenged in court. ICIJ's summary doesn't say who the exemptions let off the hook or how big the gap is.",
+      "take": "A global watchdog checked America's locks on dirty money and found one the administration took off itself. Whoever those exemptions cover gets to keep the curtain drawn. Who asked for that hole, and what did they need to hide?",
+      "beat": "Money & Power",
+      "importance": 8,
+      "why": "Investigative outlet; a quiet rule change that weakens anti-dirty-money checks, now in court.",
+      "image_fits": true,
+      "image_note": "Real Getty photograph of the US Treasury Department building, representative of US money rules."
+    },
+    {
+      "key": "88dffffba25addf7",
+      "headline": "Court seizes properties tied to a manager accused of diverting ₦1.5bn (about $1.1M) from a Borno company",
+      "summary": "A court has ordered properties forfeited, meaning handed over, that are linked to an alleged ₦1.5 billion (about $1.1 million) fraud at a company in Borno, Premium Times reports. The EFCC, the agency that investigated, says the company's sales manager took money from sales paid by various customers and moved it into his personal accounts. Premium Times' summary doesn't name the company or the manager, or say whether the company gets any of the money back.",
+      "take": "Customers paid, and the money allegedly took a detour into one man's accounts. The court took the properties, but nobody has said who gets made whole. Will the company that was allegedly robbed see a single naira of it?",
+      "beat": "World & Underreported",
+      "importance": 6,
+      "why": "Local court action carried by one outlet, with a clear money trail.",
+      "image_fits": true,
+      "image_note": "Real file photograph of EFCC officers in their red vests, representative of the agency that investigated."
+    },
+    {
+      "key": "062a603b78e50c63",
+      "headline": "US regulator sues a Kazakh tycoon's Freedom Holding, saying it hid nearly $4 billion it owes from investors",
+      "summary": "Investors are the people at stake here. The US Securities and Exchange Commission (SEC), a federal regulator, says in a civil suit that Freedom Holding and its founder, a Kazakh tycoon, misled investors and kept quiet about money the company owes, which has grown to nearly $4 billion, OCCRP reports. A civil suit is a lawsuit, not criminal charges, and the company denies the allegations. OCCRP's summary doesn't say how much investors lost or what the SEC wants back.",
+      "take": "Nearly $4 billion in money owed, allegedly kept out of investors' view. The company says it did nothing wrong, which is what everyone says right before the paperwork comes out. If the SEC is right, who was that silence for?",
+      "beat": "Money & Power",
+      "importance": 7,
+      "why": "Investigative outlet; a big hidden-debt claim against a powerful founder.",
+      "image_fits": true,
+      "image_note": "Real photograph of the SEC seal on the agency's building, representative of the regulator suing."
+    },
+    {
+      "key": "a691338de7f15a9a",
+      "headline": "Man accused of posing as Dubai's crown prince to con a woman out of €3M (about $3.2M) faces court in Nigeria",
+      "summary": "A Romanian woman was allegedly tricked out of 3 million euros (about $3.2 million) by a man pretending to be Dubai's Crown Prince, OCCRP reports. Nzube Henry Ikeji and three other men were arraigned, meaning formally charged in court, in Nigeria on fraud and money laundering charges. It came after an OCCRP documentary earlier this year confronted Ikeji with the allegations. OCCRP's summary doesn't say whether any of the money has been found.",
+      "take": "The charges came after reporters with a camera asked the questions first. Fake prince, real victim, very real euros. Where were the authorities before the documentary aired?",
       "beat": "Money & Power",
       "importance": 6,
-      "why": "A powerful family using the courts against a book, before a judge critics call partisan",
-      "image_fits": false,
-      "image_note": "could not open the photo from the picking machine; the site card stands"
+      "why": "Charges that followed an investigative documentary; a victim and a money trail.",
+      "image_fits": true,
+      "image_note": "Real photograph of a laptop showing video of the accused man, from OCCRP's documentary."
+    },
+    {
+      "key": "f04d1376f191d2c5",
+      "headline": "Palestinians say Israel's new leader, Gadi Eisenkot, may not stop settler attacks on them",
+      "summary": "Palestinians told The Intercept they welcome the political end of Benjamin Netanyahu, but they doubt Gadi Eisenkot's new government will make real changes, including stopping attacks by Israeli settlers. The people living with those attacks are the ones saying a new name at the top may not change much. The Intercept's summary doesn't say what, if anything, the new government has promised them.",
+      "take": "New leader, same question from the people on the receiving end: will anyone stop the attacks? Changing the name on the office door is cheap. What will the new government actually do about the settlers?",
+      "beat": "Money & Power",
+      "importance": 6,
+      "why": "The voices of the people affected, which big coverage of a change in leaders tends to skip.",
+      "image_fits": true,
+      "image_note": "Real Getty photograph of a Palestinian man walking past TV screens showing Gadi Eisenkot."
+    },
+    {
+      "key": "bf08c234d500e69b",
+      "headline": "Bolivia kicks out a Brazilian drug lord after an armed raid on a clinic tried to break him free",
+      "summary": "Bolivia expelled a Brazilian drug trafficker after an armed raid on a clinic in a failed attempt to break him out, OCCRP reports. The breakout attempt put Bolivia's security agencies under a state of emergency, and a Brazilian court has ordered him held in a federal prison. Bolivian police also arrested his lawyer on suspicion of money laundering, meaning hiding where dirty money came from. OCCRP's summary doesn't say who carried out the raid or whether anyone was hurt.",
+      "take": "The lawyer is in cuffs too, on suspicion of laundering money. If the police are right, the legal team was part of the business plan. How far does the network reach past one man in a federal cell?",
+      "beat": "Money & Power",
+      "importance": 5,
+      "why": "Investigative outlet; the lawyer's arrest points to the money behind the trafficker.",
+      "image_fits": true,
+      "image_note": "Real side-by-side police and file photographs of the trafficker, from OCCRP."
     }
   ],
-  "passed_over": "Stories already published or near-duplicates (the exam leak), SEC name-only releases, fundraising and blog roundups, and routine politics and culture pieces"
+  "passed_over": "Left out: the Katsina story on food for malnourished children sold in markets (its photo looks AI-made, so it waits for a real photograph); Justice Department releases, EFF posts and 404 Media items whose images are logos, banners or screenshots; thin items with only a title (South Sudan cheat sheet, 1MDB date, ICE detention, Basti Roque lookout); and merch and routine announcements."
 }

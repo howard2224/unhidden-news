@@ -893,8 +893,8 @@
       "story_stretch": null
     },
     "381": {
-      "article_basis": null,
-      "article_published": null,
+      "article_basis": "admitted by named catch-up, catalogue completion",
+      "article_published": "2026-12-11",
       "pick_day": "2026-12-12",
       "pick_day_basis": "record picked_date",
       "story_basis": "admitted by cycle",
@@ -974,8 +974,8 @@
       "story_stretch": null
     },
     "399": {
-      "article_basis": null,
-      "article_published": null,
+      "article_basis": "admitted by named catch-up, catalogue completion",
+      "article_published": "2026-12-11",
       "pick_day": "2026-12-12",
       "pick_day_basis": "record picked_date",
       "story_basis": "admitted by cycle",
@@ -1001,8 +1001,8 @@
       "story_stretch": "daytime"
     },
     "409": {
-      "article_basis": null,
-      "article_published": null,
+      "article_basis": "admitted by named catch-up, catalogue completion",
+      "article_published": "2026-12-11",
       "pick_day": "2026-12-12",
       "pick_day_basis": "record picked_date",
       "story_basis": "admitted by cycle",

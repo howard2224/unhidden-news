@@ -829,6 +829,46 @@ The entries stand filed for the completion build
 of 2026-12-11, and the run's verdict rides on the
 served pages read back whole.
 
+## Standing entry (stories 409, 399, and 381, 2026-12-11)
+
+The Writing gate's filing of 2026-12-11
+(news-stories-409-399-381-descriptions-gate-thoth-2026-12-11.md)
+stands as three entries, each carrying a
+meta_description only. All three stories stand as
+the 18:42 cycle's held articles: each record's
+story page stood on the site while its article
+waited, first on the image leg and then on the
+description leg. Story 409, prosecutors warning
+Bluesky it is a crime not to hand over anonymous
+ICE critics, with the ACLU asking a court for
+emergency relief ahead of a December 17 hearing,
+carries a record with no stored meta_description,
+so the gate text was written whole from the
+record's summary as the News desk supplied it, and
+passed at the gate on the served measure: 160
+served, in band. Story 399, Senator Blumenthal and
+Representative Takano demanding two investigations
+after a ProPublica report tied VA staff cuts to
+delayed care and two veteran deaths, carries a
+record with no stored meta_description, so the
+gate text was written whole from the record's
+summary as the News desk supplied it, and passed
+at the gate on the served measure: 157 served, in
+band. Story 381, House Democrats demanding DHS put
+ICE officers on leave at once after a watchdog
+found more than 2,200 officers got up to 45
+percent less in person training, carries a record
+with no stored meta_description, so the gate text
+was written whole from the record's summary as the
+News desk supplied it, and passed at the gate on
+the served measure: 156 served, in band. No
+apostrophe stands in any of the three texts, so
+the raw and served counts are the same in each.
+The entries stand filed under the 18:42 cycle cure
+of 2026-12-11 for the completion build, and the
+run's verdict rides on the served pages read back
+whole.
+
 ## Standing to land through this road
 
 Further batches of the gate's rewrites (the queue behind this

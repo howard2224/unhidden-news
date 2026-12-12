@@ -1,22 +1,334 @@
 {
-  "shortlist_id": "2026-12-11T16:27Z",
-  "made_at": "2026-12-11T16:27:44Z",
+  "shortlist_id": "2026-12-12T05:46Z",
+  "made_at": "2026-12-12T05:46:39Z",
   "pick_count": 12,
   "how_to_pick": "Read PICKS.md on the main branch. Pick up to pick_count stories, best first, write picks.json on the news-picks branch, add a line to PICKS-LOG.md there, push.",
-  "candidate_count": 204,
+  "candidate_count": 190,
   "candidates": [
     {
-      "key": "d9a52c148babfc46",
-      "title": "Sandiganbayan orders arrest of Gardiola, daughters over malversation, graft charges",
-      "text": "The warrants and hold departure orders issued by the Sandiganbayan First and Seventh divisions also cover a private contractor and several ex-officials of the DPWH-Bulacan 1st District Engineering Office",
-      "source": "Rappler",
+      "key": "b5535156f946ba9b",
+      "title": "EPA's web archive of two decades of records, including Camp Lejeune contamination files, is set to go dark December 31 with almost no coverage since October",
+      "text": "The Environmental Protection Agency's online archive, archive.epa.gov, still carries the banner 'The EPA Archive will retire on December 31, 2026' (page read December 10). Mother Jones reported on October 23 that the end date was added quietly weeks earlier, after the archive had been labeled retiring with no date since March 2023. According to the Environmental Data and Governance Initiative, the archive holds at least 20 years of fact sheets, reports and regulatory records, including the EPA's long investigation of contamination at Camp Lejeune, Clear Skies and Clean Power Plan materials, and climate pages removed from the main site during Trump's first term. EPA points users to 'snapshot collections'; it is not clear how much of the archive the snapshots keep, and EPA did not answer Mother Jones. The Biden-era EPA tried to close the archive in 2022, citing about $2 million a year in...",
+      "source": "U.S. Environmental Protection Agency",
+      "source_kind": "investigative",
+      "beat": "Science & Tech",
+      "published": null,
+      "url": "https://archive.epa.gov/",
+      "image_url": "https://www.epa.gov/sites/all/themes/epa/img/epa-standard-og.jpg",
+      "carried_by": [
+        "U.S. Environmental Protection Agency"
+      ],
+      "rule_score": 16,
+      "why_ranked": {
+        "tier": 3,
+        "sidelined": 5,
+        "hidden words": 1,
+        "controversy words": 2,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "investigator",
+      "scout": "blindspot",
+      "sidelined": {
+        "sign": "dropped",
+        "evidence": "First coverage Mother Jones 2026-10-23, last found The Cool Down/Yahoo 2026-10-28; a Dec 11 search 'agency quietly removed webpage deleted data December 2026' surfaced only those October pieces, while the banner is still live and the shutdown is 20 days away."
+      },
+      "fact_label": "EVENT FACT",
+      "sources": [
+        {
+          "url": "https://archive.epa.gov/",
+          "shows": "the agency's own banner: 'The EPA Archive will retire on December 31, 2026' (stored copy read 2026-12-10)"
+        },
+        {
+          "url": "https://www.motherjones.com/environment/2026/10/epa-online-archive-deletion-zeldin-camp-lejeune-trump-clean-power/",
+          "shows": "Oct 23 report on the quietly added end date, what the archive holds, EDGI comment, no EPA response"
+        },
+        {
+          "url": "https://www.yahoo.com/news/us/articles/us-epa-quietly-sets-december-070000859.html",
+          "shows": "Oct 28 follow-up (The Cool Down via Yahoo), last coverage found"
+        }
+      ],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "bbd9f120cc7d93b7",
+      "title": "Declassified files tie ex-Pinochet agent Armando Fernández Larios, held up by ICE as 'worst of the worst', to the Caravan of Death as his Miami immigration case goes before a judge",
+      "text": "The National Security Archive published Briefing Book #938 on December 9, 2026, edited by Pascale Bonnefoy, John Dinges and Peter Kornbluh, on Armando Fernández Larios, a former officer of Chile's DINA. ICE detained him at his Fort Myers, Florida home in October 2025, listed him in January 2026 among its 'worst of the worst' with a homicide record, held him at Krome for over four months and released him on March 19, 2026 after a habeas petition. The posting says he was set to appear before an immigration judge in Miami on December 10, 2026. The documents and testimony place him in the 1976 Washington bombing that killed Orlando Letelier and U.S. citizen Ronni Moffitt, to which he pleaded guilty in 1987 and served a short sentence, and in the 1973 Caravan of Death killings; they say he lied in U.S. debriefings and failed an FBI polygraph. Chile has asked for his extradition several times...",
+      "source": "National Security Archive",
+      "source_kind": "independent",
+      "beat": "Courts & Filings",
+      "published": null,
+      "url": "https://nsarchive.gwu.edu/briefing-book/chile/2026-12-09/ices-worst-worst-human-rights-abuses-armando-fernandez-larios",
+      "image_url": "https://nsarchive.gwu.edu/sites/default/files/2026-12/1.jpg",
+      "carried_by": [
+        "National Security Archive"
+      ],
+      "rule_score": 14,
+      "why_ranked": {
+        "tier": 2,
+        "sidelined": 4,
+        "hidden words": 1,
+        "controversy words": 2,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "investigator",
+      "scout": "courts-filings",
+      "sidelined": {
+        "sign": "local only",
+        "evidence": "On 2026-12-11 the English search 'Armando Fernández Larios immigration judge Miami December 2026' found no U.S. national story on the December 9 release or December 10 hearing; the case has been carried by Chilean and Spanish-language outlets (Cooperativa, CIPER, El Mostrador, Ex-Ante, CNN Chile, Infobae via EFE) found with 'Fernández Larios audiencia migratoria Miami deportación Chile diciembre'."
+      },
+      "fact_label": "REPORTED",
+      "sources": [
+        {
+          "url": "https://nsarchive.gwu.edu/briefing-book/chile/2026-12-09/ices-worst-worst-human-rights-abuses-armando-fernandez-larios",
+          "shows": "the briefing book with the declassified records, ICE detention dates, release and the December 10 hearing date"
+        },
+        {
+          "url": "https://www.cooperativa.cl/noticias/pais/dd-hh/a-casi-un-ano-de-su-detencion-fernandez-larios-vuelve-a-tribunales-en/2026-08-06/082315.html",
+          "shows": "Chilean coverage of an earlier August 2026 court date (search result)"
+        },
+        {
+          "url": "https://www.ciperchile.cl/2026/07/10/lo-peor-de-lo-peor-ice-y-el-caso-del-exagente-de-la-dina-armando-fernandez-larios/",
+          "shows": "CIPER Chile's July 2026 Spanish version of the case (search result)"
+        }
+      ],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "c7d6af0a7ab973f5",
+      "title": "Weeks after a federal panel found 33 Niger State miners, 14 of them children, died in an overcrowded NSCDC cell, a panel member says the government has acted on none of its findings",
+      "text": "At the Nigerian Bar Association's human rights dialogue in Abuja on December 10, rights activist Deji Adeyanju, who sat on the federal panel of inquiry into the deaths, said the government had not acted on the panel's recommendations, including compensation for bereaved families and survivors, weeks after the report was handed in (NAN report carried by Premium Times, December 11). The detainees, suspected illegal miners, died in Nigeria Security and Civil Defence Corps (NSCDC) custody in Minna on September 17, 2026; nearly 50 men and boys had been packed into a cell of about 12 square metres, and 14 of the dead were children. The panel's report, presented to Interior Minister Olubunmi Tunji-Ojo in late October, recommended N1.4 billion in compensation for the families of 33 dead and 44 survivors and the summary dismissal of the Niger State NSCDC commandant and the officers involved...",
+      "source": "Premium Times (NAN)",
       "source_kind": "ground",
       "beat": "World & Underreported",
-      "published": "2026-12-11T09:35:05Z",
-      "url": "https://www.rappler.com/philippines/sandiganbayan-orders-arrest-edwin-gardiola-daughters-malversation-graft/",
-      "image_url": "https://www.rappler.com/tachyon/2022/07/sandiganbayan-20150818.jpg",
+      "published": "2026-12-11T08:25:00Z",
+      "url": "https://www.premiumtimesng.com/news/top-news/931706-nba-president-expresses-concern-over-detention-of-children.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/07/556870974_17895580965321480_5942233197191698050_n-e1784527396960.jpg",
       "carried_by": [
-        "Rappler"
+        "Premium Times (NAN)"
+      ],
+      "rule_score": 14,
+      "why_ranked": {
+        "tier": 4,
+        "sidelined": 5,
+        "controversy words": 1,
+        "few outlets": 2,
+        "fresh": 1,
+        "photo": 1
+      },
+      "found_by": "investigator",
+      "scout": "world-ground",
+      "sidelined": {
+        "sign": "dropped",
+        "evidence": "Searches 'Minna 33 custody deaths panel report recommendations' and 'Adeyanju Minna panel recommendations not implemented NSCDC miners compensation December' found coverage clustered on Oct 27-28, 2026 (ThisDay, Tribune, Leadership, Sahara Reporters, AFP via CTV) and no follow-up on implementation until the Dec 11 NAN/Premium Times report; no international outlet found on the non-implementation"
+      },
+      "fact_label": "REPORTED",
+      "sources": [
+        {
+          "url": "https://www.premiumtimesng.com/news/top-news/931706-nba-president-expresses-concern-over-detention-of-children.html",
+          "shows": "Dec 11 NAN report: panel member Adeyanju says the government has not acted on the recommendations; 33 dead, 14 children; NBA plans"
+        },
+        {
+          "url": "https://www.thisdaylive.com/2026/10/28/panel-recommends-n1-4bn-compensation-over-37-miners-suffocated-in-nscdc-custody/",
+          "shows": "Oct 28 report on the panel: deaths on Sept 17, N1.4bn for 33 dead and 44 survivors, dismissal of the Niger NSCDC commandant, 14 minors"
+        },
+        {
+          "url": "https://www.ctvnews.ca/world/article/cruel-jail-conditions-caused-dozens-of-nigerian-miners-to-suffocate-probe/",
+          "shows": "AFP wire version of Oct 27, the last international coverage found"
+        }
+      ],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "f71a75230ef99163",
+      "title": "Appeals court shields Bay County Jail counselors after a detainee on suicide watch, with no weekend mental health coverage, blinded himself",
+      "text": "On December 10, 2026 the Eleventh Circuit affirmed summary judgment for two jail mental health counselors and Bay County Sheriff Tommy Ford in Bennett v. Ford, No. 25-10905. A man arrested in Panama City, Florida in July 2020 and held at the Bay County Jail was found with a plastic bag over his head and a shirt tied around his neck on July 17 and put on the jail's strictest suicide precautions. Neither counselor had scheduled weekend coverage and no assessment happened that weekend; early on July 21 he removed both of his eyes and is permanently blind. The court held that deliberate indifference needs proof that each counselor knew their own conduct created a substantial risk, that expert testimony on what they should have known was not enough, and that Florida sovereign immunity barred the negligence claim. Still missing: whether the plaintiff will seek rehearing, and whether the jail...",
+      "source": "U.S. Court of Appeals for the Eleventh Circuit (via Justia)",
+      "source_kind": "investigative",
+      "beat": "Courts & Filings",
+      "published": null,
+      "url": "https://law.justia.com/cases/federal/appellate-courts/ca11/25-10905/25-10905-2026-12-10.html",
+      "image_url": null,
+      "carried_by": [
+        "U.S. Court of Appeals for the Eleventh Circuit (via Justia)"
+      ],
+      "rule_score": 13,
+      "why_ranked": {
+        "tier": 3,
+        "sidelined": 5,
+        "controversy words": 1,
+        "few outlets": 2,
+        "fresh": 2
+      },
+      "found_by": "investigator",
+      "scout": "courts-filings",
+      "sidelined": {
+        "sign": "dropped",
+        "evidence": "Courthouse News covered the oral argument on 2026-06-24; on 2026-12-11 the search 'Eleventh Circuit Bay County Jail inmate blinded himself suicide watch qualified immunity counselors 2026' found no story on the December 10, 2026 ruling."
+      },
+      "fact_label": "EVENT FACT",
+      "sources": [
+        {
+          "url": "https://law.justia.com/cases/federal/appellate-courts/ca11/25-10905/25-10905-2026-12-10.html",
+          "shows": "the December 10, 2026 Eleventh Circuit opinion text"
+        },
+        {
+          "url": "https://courthousenews.com/man-who-tore-out-eyes-in-jail-demands-revival-of-civil-rights-suit/",
+          "shows": "Courthouse News coverage of the oral argument on June 24, 2026, the last coverage found"
+        }
+      ],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "d9fa3b2f7ef1eb81",
+      "title": "North Carolina settles teens' suit over near-total cell confinement at a juvenile detention center, capping isolation at 24 hours",
+      "text": "U.S. District Judge Catherine Eagles in Greensboro verbally approved a settlement, Courthouse News reported on December 11, 2026, between the North Carolina Department of Public Safety and three teenagers, aged 15 to 17, who sued in 2024 over confinement at the Cabarrus Juvenile Detention Center. One plaintiff, then 15, said he spent about 23 hours and 50 minutes a day in his cell for about two months, with a 10-minute shower, and went weeks without schoolwork. Under the deal, confinement is allowed only for threats, protection, severe weather or critically low staffing, may not exceed 24 hours or be used for rule breaking, and children get two meals a day outside their rooms, recreation, showers and mental health access, plus schooling on a school calendar and a monitor for five years. The state denies persistent use of solitary confinement. Still missing: the written order, and...",
+      "source": "Courthouse News Service",
+      "source_kind": "independent",
+      "beat": "Courts & Filings",
+      "published": null,
+      "url": "https://www.courthousenews.com/north-carolina-teens-settle-suit-over-solitary-confinement/",
+      "image_url": "https://imagedelivery.net/wKQ19LTSBT0ARz08tkssqQ/www.courthousenews.com/2024/01/greensboro-federal-court-north-carolina.jpg/w=1300,h=585,fit=scale-down",
+      "carried_by": [
+        "Courthouse News Service"
+      ],
+      "rule_score": 14,
+      "why_ranked": {
+        "tier": 2,
+        "sidelined": 4,
+        "controversy words": 3,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "investigator",
+      "scout": "courts-filings",
+      "sidelined": {
+        "sign": "few outlets",
+        "evidence": "On 2026-12-11 the search 'Cabarrus juvenile detention center solitary confinement settlement teens judge Eagles' found 2 outlets on the approval (Courthouse News, Law360 paywalled), plus earlier Carolina Journal items; no wire."
+      },
+      "fact_label": "REPORTED",
+      "sources": [
+        {
+          "url": "https://www.courthousenews.com/north-carolina-teens-settle-suit-over-solitary-confinement/",
+          "shows": "the December 11, 2026 report on the hearing and the settlement terms"
+        },
+        {
+          "url": "https://clearinghouse.net/case/45242/",
+          "shows": "the case record page for Doe 1 v. North Carolina Department of Public Safety (search result)"
+        },
+        {
+          "url": "https://www.carolinajournal.com/settlement-expected-in-nc-juvenile-detention-lawsuit/",
+          "shows": "earlier Carolina Journal report that a settlement was expected (search result)"
+        }
+      ],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "3aed0b79320de227",
+      "title": "Carnival settles thousands of alleged Clean Water Act violations across 88 cruise ships for $10.1 million",
+      "text": "The Justice Department and EPA filed a complaint and proposed consent decree in the Southern District of Texas, announced December 10, 2026, alleging that Carnival Corporation broke the Clean Water Act and EPA's Vessel General Permit thousands of times between April 2017 and December 2025 on 88 ships sailing off 16 states, Puerto Rico and the Virgin Islands. The alleged violations include scrubber (open-loop exhaust gas cleaning) washwater, ballast water and graywater over permit limits, discharges of untreated pool and spa water, oil, paint and solids, poor monitoring and late reports. Carnival agrees to a $10.1 million civil penalty, a two-year fleetwide remedial program and a pause on open-loop scrubber discharges in U.S. waters from noncompliant ships until it shows compliance. The decree is open for 30 days of public comment before a judge rules. Carnival paid $20 million in 2019...",
+      "source": "U.S. Department of Justice",
+      "source_kind": "investigative",
+      "beat": "Courts & Filings",
+      "published": "2026-12-10T12:00:00Z",
+      "url": "https://www.justice.gov/opa/pr/settlement-carnival-corporation-addresses-nationwide-violations-clean-water-act-cruise-ships",
+      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
+      "carried_by": [
+        "U.S. Department of Justice"
+      ],
+      "rule_score": 14,
+      "why_ranked": {
+        "tier": 3,
+        "sidelined": 5,
+        "controversy words": 3,
+        "few outlets": 2,
+        "photo": 1
+      },
+      "found_by": "investigator",
+      "scout": "courts-filings",
+      "sidelined": {
+        "sign": "no coverage of the record",
+        "evidence": "On 2026-12-11 searches for 'Carnival $10.1 million Clean Water Act settlement scrubbers 88 ships', 'Carnival consent decree December 2026 EPA scrubber washwater penalty cruise' and 'Carnival pollution settlement Justice Department December 2026 cruise ships washwater thousands of violations' returned only 2019 and older coverage; no story on the December 10 settlement found. No wire."
+      },
+      "fact_label": "EVENT FACT",
+      "sources": [
+        {
+          "url": "https://www.justice.gov/opa/pr/settlement-carnival-corporation-addresses-nationwide-violations-clean-water-act-cruise-ships",
+          "shows": "the DOJ release: complaint, consent decree, $10.1 million penalty, 88 ships, 2017 to 2025, comment period"
+        },
+        {
+          "url": "https://www.npr.org/2019/06/04/729622653/carnival-cruise-lines-hit-with-20-million-penalty-for-environmental-crimes",
+          "shows": "the 2019 $20 million probation-violation penalty (search result)"
+        }
+      ],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "7eb48afd1d89017b",
+      "title": "Pattern: in one week, three separate federal systems for locating people surfaced, two of them routed to immigration enforcement, and nobody has put them side by side",
+      "text": "This is a connection drawn by the scouts, not a reported fact. Three items surfaced between December 8 and December 11, each covered on its own. First, The Washington Sun reported on December 8 that USDA quietly began tracking the daily locations of about 13,000 employees on ROOTS, a platform Palantir built under a sole-source contract. Second, the House text of the 2027 defense bill released December 8 carries the Combating Organized Retail Crime Act, which would put a new data-sharing center inside ICE's investigative arm, and Mother Jones reports it could reach retailer license-plate camera data. Third, The Intercept reported on December 10 that a FOIA timeline shows Border Patrol was asked to build an app to identify and locate US citizens with felony warrants. The common thread is new government tooling to know where specific people are, with two of the three pointed at immigration...",
+      "source": "The Washington Sun",
+      "source_kind": "independent",
+      "beat": "Science & Tech",
+      "published": null,
+      "url": "https://www.washingtonsun.com/administration/usda-tracking-workers-palantir-platform",
+      "image_url": "https://static.washingtonsun.com/dims4/default/93bf6c2/2147483647/strip/true/crop/8403x4727+0+875/resize/1440x810!/quality/90/?url=https%3A%2F%2Fk2-prod-aji.s3.us-east-1.amazonaws.com%2Fbrightspot%2F92%2F03%2Fdcb5174f4e6087bf96df5adb44f9%2Fap25189591995574.jpg",
+      "carried_by": [
+        "The Washington Sun"
+      ],
+      "rule_score": 13,
+      "why_ranked": {
+        "tier": 2,
+        "sidelined": 4,
+        "hidden words": 1,
+        "controversy words": 1,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "investigator",
+      "scout": "pattern",
+      "sidelined": {
+        "sign": "pattern",
+        "evidence": "Each dot was covered separately (blindspot scout finds of 2026-12-11 and the site's Dec 11 story on the CBP app). The scouts found no outlet tying them together; no dedicated search for a combined story was run this pass because the shared search budget was spent."
+      },
+      "fact_label": "PATTERN",
+      "sources": [
+        {
+          "url": "https://www.washingtonsun.com/administration/usda-tracking-workers-palantir-platform",
+          "shows": "dot 1: USDA ROOTS location tracking of about 13,000 employees on a Palantir platform (Dec 8)"
+        },
+        {
+          "url": "https://www.commondreams.org/news/congress-ice-surveillance-ndaa",
+          "shows": "dot 2: CORCA in the Dec 8 House NDAA text, the coordination center inside HSI with an ICE-appointed director"
+        },
+        {
+          "url": "https://www.motherjones.com/politics/2026/12/flock-ice-surveillance-dhs-corca-retail-crime-ndaa/",
+          "shows": "dot 2: the hub could reach retailer Flock camera data (Dec 11)"
+        },
+        {
+          "url": "https://theintercept.com/2026/12/10/cbp-surveillance-app-citizens/",
+          "shows": "dot 3: FOIA timeline shows CBP was asked to build an app to locate US citizens with felony warrants (Dec 10)"
+        }
+      ],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "b0bdd931b9add660",
+      "title": "Court sentences pastor to two years for trafficking seven children",
+      "text": "“Having regard to the foregoing considerations, I impose on the convict under Count One a term of two years’ imprisonment and a fine of N250,000.00,” the judge ruled. The post Court sentences pastor to two years for trafficking seven children appeared first on Premium Times Nigeria .",
+      "source": "Premium Times",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-11T19:59:13Z",
+      "url": "https://www.premiumtimesng.com/news/top-news/931854-court-sentences-pastor-to-two-years-for-trafficking-seven-children.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2018/11/Industral-Court.jpg",
+      "carried_by": [
+        "Premium Times"
       ],
       "rule_score": 12,
       "why_ranked": {
@@ -34,17 +346,17 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "88dffffba25addf7",
-      "title": "Court orders forfeiture of properties linked to alleged N1.5bn fraud in Borno company",
-      "text": "EFCC said its investigation whoeed that the company's sales manager diverted N1.5 billion from sales proceeds he received from various customers into his personal accounts The post Court orders forfeiture of properties linked to alleged N1.5bn fraud in Borno company appeared first on Premium Times Nigeria .",
-      "source": "Premium Times",
+      "key": "d9a52c148babfc46",
+      "title": "Sandiganbayan orders arrest of Gardiola, daughters over malversation, graft charges",
+      "text": "The warrants and hold departure orders issued by the Sandiganbayan First and Seventh divisions also cover a private contractor and several ex-officials of the DPWH-Bulacan 1st District Engineering Office",
+      "source": "Rappler",
       "source_kind": "ground",
       "beat": "World & Underreported",
-      "published": "2026-12-10T22:16:35Z",
-      "url": "https://www.premiumtimesng.com/regional/nnorth-east/931646-court-orders-forfeiture-of-properties-linked-to-alleged-n1-5bn-fraud-in-borno-company.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2025/01/pixelcut-export-56.png",
+      "published": "2026-12-11T09:35:05Z",
+      "url": "https://www.rappler.com/philippines/sandiganbayan-orders-arrest-edwin-gardiola-daughters-malversation-graft/",
+      "image_url": "https://www.rappler.com/tachyon/2022/07/sandiganbayan-20150818.jpg",
       "carried_by": [
-        "Premium Times"
+        "Rappler"
       ],
       "rule_score": 11,
       "why_ranked": {
@@ -62,24 +374,155 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "09e496e158fa4f1f",
-      "title": "South Sudan famine warnings, Hezbollah weapons showdown, and two years after Assad: The Cheat Sheet",
-      "text": "A weekly read to keep you in the loop on humanitarian issues.",
-      "source": "The New Humanitarian",
+      "key": "0977b79642283abb",
+      "title": "Spyware Company Founder Says Greek Intelligence Service Bought ‘Predator’ Software",
+      "text": "Intellexa founder Tal Dilian told a Greek appeals court that the country’s spy agency exclusively operated his company’s surveillance tool, which was used to spy on journalists, politicians and others. Greece’s Supreme Court previously cleared EYP and state officials of criminal involvement in the case.",
+      "source": "OCCRP",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2026-12-11T17:16:00Z",
+      "url": "https://www.occrp.org/en/news/spyware-company-founder-says-greek-intelligence-service-bought-predator-software",
+      "image_url": "https://www.occrp.org/processed/containers/assets/news/phone-hacking-hands.jpg/c3c400e32933267040cea72e3c699e99/phone-hacking-hands.jpg",
+      "carried_by": [
+        "OCCRP"
+      ],
+      "rule_score": 10,
+      "why_ranked": {
+        "tier": 3,
+        "hidden words": 1,
+        "controversy words": 2,
+        "few outlets": 2,
+        "fresh": 1,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "ad7a7ca7d064a35a",
+      "title": "GAO rules the White House broke the grassroots lobbying ban and the Antideficiency Act with its SAVE America Act web page",
+      "text": "In decision B-338155, dated December 10, 2026, the Government Accountability Office found that a White House web page promoting the SAVE America Act, a bill pending before Congress, used appropriated funds for grassroots lobbying in violation of section 715 of the 2026 Financial Services and General Government Appropriations Act. GAO said spending money for a prohibited purpose also violated the Antideficiency Act. According to the Standing Record summary of the decision, the original and July 2026 versions of the page broke the law while a March 2026 version complied, GAO told White House Counsel to identify the funds spent and report the violation to the President and Congress, and the White House disputes the legal basis. GAO left the separate criminal Anti-Lobbying Act question to the Justice Department. The decision answers a February 2026 request from Sen. Alex Padilla and Rep....",
+      "source": "US Government Accountability Office",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2026-12-10T12:00:00Z",
+      "url": "https://www.gao.gov/products/b-338155",
+      "image_url": "https://www.gao.gov/themes/custom/gao_uswds/dist/gao-img/gao-gov-icon-800-mod.jpg",
+      "carried_by": [
+        "US Government Accountability Office"
+      ],
+      "rule_score": 11,
+      "why_ranked": {
+        "tier": 3,
+        "sidelined": 4,
+        "controversy words": 1,
+        "few outlets": 2,
+        "photo": 1
+      },
+      "found_by": "investigator",
+      "scout": "money-power",
+      "sidelined": {
+        "sign": "few outlets",
+        "evidence": "Search 'White House violated lobbying ban SAVE America Act GAO watchdog finds' on 2026-12-11 returned only the February 2026 request coverage and no wire or national story on the Dec 10 decision; known carriers of the decision are 3: States Newsroom, The Washington Sun, Standing Record."
+      },
+      "fact_label": "EVENT FACT",
+      "sources": [
+        {
+          "url": "https://www.gao.gov/products/b-338155",
+          "shows": "the GAO decision itself, B-338155, Dec 10, 2026, with its holdings on section 715 and the Antideficiency Act"
+        },
+        {
+          "url": "https://standingrecord.com/entries/2026/12/10/federal-ignoring-statutory-requirements-bd2455cb/",
+          "shows": "summary of the decision, the remedy, the White House response, and the outlets that covered it (States Newsroom, The Washington Sun)"
+        },
+        {
+          "url": "https://www.padilla.senate.gov/wp-content/uploads/26.02.23-GAO-SAVE-Act-WH-Anti-Lobbying-Letter_FINAL.pdf",
+          "shows": "the February 2026 request letter to GAO (seen in search results)"
+        }
+      ],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "b58dddf4df0f872a",
+      "title": "Health Ministry to probe private clinic's alleged refusal of emergency treatment",
+      "text": "MMA urges against premature judgment, stresses doctors’ ethical duty to render emergency assistance.",
+      "source": "Malaysiakini",
       "source_kind": "ground",
       "beat": "World & Underreported",
-      "published": "2026-12-11T16:05:21Z",
-      "url": "https://www.thenewhumanitarian.org/news/2026/12/11/south-sudan-famine-hezbollah-cheat-sheet",
-      "image_url": null,
+      "published": "2026-12-12T04:20:29Z",
+      "url": "https://www.malaysiakini.com/news/916346-health-ministry-to-probe-private-clinics-alleged-refusal-of-emergency-treatment",
+      "image_url": "https://s.malaysiakini.com/i/us8_DCxOs1u3qS079tdKmrV3cOI=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2020/03/9183ac91e5986a241190a19c316d0dcb.jpg",
       "carried_by": [
-        "The New Humanitarian"
+        "Malaysiakini"
       ],
       "rule_score": 10,
       "why_ranked": {
         "tier": 4,
+        "controversy words": 1,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "abe9e2765774fe75",
+      "title": "Abiodun charges Ogun APC on unity, grassroots mobilisation ahead of 2027 elections",
+      "text": "The governor gave the charge on Friday at the inaugural meeting of the State Executive and party functionaries from the state, local government and ward levels, held at the newly completed APC secretariat in Oke-Mosan, Abeokuta. The post Abiodun charges Ogun APC on unity, grassroots mobilisation ahead of 2027 elections appeared first on Premium Times Nigeria .",
+      "source": "Premium Times",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-11T20:49:02Z",
+      "url": "https://www.premiumtimesng.com/promoted/931864-abiodun-charges-ogun-apc-on-unity-grassroots-mobilisation-ahead-of-2027-elections.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/12/2dd363fe-8a1f-4ab5-8241-7b4cc865cbe5.jpeg",
+      "carried_by": [
+        "Premium Times"
+      ],
+      "rule_score": 11,
+      "why_ranked": {
+        "tier": 4,
+        "hidden words": 1,
+        "controversy words": 1,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "3e20c16d1bc9f40b",
+      "title": "Court strikes out Nnamdi Kanu’s N1 billion defamation suit against former lawyer",
+      "text": "The suit was struck out after the judge reportedly described the defamation claim as “inconsequential”. The post Court strikes out Nnamdi Kanu’s N1 billion defamation suit against former lawyer appeared first on Premium Times Nigeria .",
+      "source": "Premium Times",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-11T19:53:10Z",
+      "url": "https://www.premiumtimesng.com/news/top-news/931853-court-strikes-out-nnamdi-kanus-n1-billion-defamation-suit-against-former-lawyer.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2025/11/01-kanu-1.jpg",
+      "carried_by": [
+        "Premium Times"
+      ],
+      "rule_score": 11,
+      "why_ranked": {
+        "tier": 4,
         "controversy words": 2,
         "few outlets": 2,
-        "fresh": 2
+        "fresh": 2,
+        "photo": 1
       },
       "found_by": "feed",
       "scout": null,
@@ -101,259 +544,9 @@
       "carried_by": [
         "Premium Times"
       ],
-      "rule_score": 11,
-      "why_ranked": {
-        "tier": 4,
-        "controversy words": 2,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "a82efa3705ad9199",
-      "title": "Federal Court sets Feb 16 to hear 1MDB's leave to appeal bid",
-      "text": "Application was supposed to have been heard today.",
-      "source": "Malaysiakini",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-11T12:00:27Z",
-      "url": "https://www.malaysiakini.com/news/916324-federal-court-sets-feb-16-to-hear-1mdbs-leave-to-appeal-bid",
-      "image_url": "https://s.malaysiakini.com/i/uCUcfi1iQVUjSFQXwnPuvX0x4kk=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2024/10/d15a8acb4e1c6501e12975958a69dd77.jpg",
-      "carried_by": [
-        "Malaysiakini"
-      ],
       "rule_score": 10,
       "why_ranked": {
         "tier": 4,
-        "controversy words": 1,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "aa01806061dc4bed",
-      "title": "14 under immigration lookout amid probe into Basti Roque’s death",
-      "text": "An immigration lookout bulletin order is only for monitoring purposes and does not prohibit individuals from leaving the Philippines",
-      "source": "Rappler",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-11T11:25:39Z",
-      "url": "https://www.rappler.com/philippines/immigration-lookout-nico-sebastian-roque-investigation-december-11-2026/",
-      "image_url": "https://www.rappler.com/tachyon/2026/12/photo_2026-12-11-18.58.40.jpeg",
-      "carried_by": [
-        "Rappler"
-      ],
-      "rule_score": 10,
-      "why_ranked": {
-        "tier": 4,
-        "controversy words": 1,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "07ea3a32a1f7e13f",
-      "title": "FACT CHECK: Videos falsely link ICC judge’s ‘waste of time’ remark to witness testimony",
-      "text": "ICC Judge Joanna Korner's remark was referring to delays in submitting the preparation logs for the next witness, not to the testimony of Filipino photojournalist Raffy Lerma, contrary to what the viral videos suggest",
-      "source": "Rappler",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-11T09:30:00Z",
-      "url": "https://www.rappler.com/newsbreak/fact-check/video-icc-judge-waste-time-witness-rodrigo-duterte-trial/",
-      "image_url": "https://www.rappler.com/tachyon/2026/12/fact-check-full-post-32.jpg",
-      "carried_by": [
-        "Rappler"
-      ],
-      "rule_score": 10,
-      "why_ranked": {
-        "tier": 4,
-        "controversy words": 1,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "9e22144b09fb20ed",
-      "title": "International Human Rights Day: France, Germany honour Nigerian lawyer for justice advocacy",
-      "text": "The embassies described her work as an “outstanding commitment to defending human rights, combating torture and promoting access to justice in Nigeria” in a joint statement issued on 9 December. The post International Human Rights Day: France, Germany honour Nigerian lawyer for justice advocacy appeared first on Premium Times Nigeria .",
-      "source": "Premium Times",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-10T22:22:47Z",
-      "url": "https://www.premiumtimesng.com/news/more-news/931648-international-human-rights-day-france-germany-honour-nigerian-lawyer-for-justice-advocacy.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/12/1002780149-e1796941097168.jpg",
-      "carried_by": [
-        "Premium Times"
-      ],
-      "rule_score": 10,
-      "why_ranked": {
-        "tier": 4,
-        "controversy words": 2,
-        "few outlets": 2,
-        "fresh": 1,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "e67662b480771941",
-      "title": "They Were Freed From ICE Detention. Then They Faced a Choice: Fight to Stay, or Leave?",
-      "text": "The post They Were Freed From ICE Detention. Then They Faced a Choice: Fight to Stay, or Leave? appeared first on ProPublica .",
-      "source": "ProPublica",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-11T11:05:00Z",
-      "url": "https://www.propublica.org/article/they-were-freed-from-ice-detention-then-they-faced-a-choice-fight-to-stay-or-leave",
-      "image_url": "https://www.propublica.org/wp-content/uploads/2026/12/Norma-01-SOCIAL_preview_maxWidth_3000_maxHeight_3000_ppi_72_embedColorProfile_true_quality_95.jpg?w=1200",
-      "carried_by": [
-        "ProPublica"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 1,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "0b102880b35b3747",
-      "title": "California Owner of Drug Addiction Treatment Facilities Sentenced to 2 Years in Prison for Paying and Receiving Over $2M in Illegal Kickbacks for Patient Referrals",
-      "text": "A California owner of substance abuse treatment facilities was sentenced to 2 years in prison with 3 years of supervised release for paying and receiving illegal kickbacks for patient referrals to treatment facilities located throughout Southern California. In addition to the term of imprisonment, the defendant was ordered to forfeit $987,700 to the United States.",
-      "source": "U.S. Department of Justice",
-      "source_kind": "primary",
-      "beat": "Courts & Filings",
-      "published": "2026-12-10T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/california-owner-drug-addiction-treatment-facilities-sentenced-2-years-prison-paying-and",
-      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
-      "carried_by": [
-        "U.S. Department of Justice"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 3,
-        "few outlets": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "b356bad8bfc6e645",
-      "title": "How Should the Left Respond to Youth Crime?",
-      "text": "The killing of Liang “Jacky” Jie Cai in New York City has supercharged an ugly debate. The post How Should the Left Respond to Youth Crime? appeared first on The Intercept .",
-      "source": "The Intercept",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-11T11:00:00Z",
-      "url": "https://theintercept.com/2026/12/11/new-york-jacky-liang-juvenile-youth-crime/",
-      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/Jacky-Liang-Web.jpg?fit=2000%2C1000",
-      "carried_by": [
-        "The Intercept"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 1,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "c71339bd0fab9268",
-      "title": "Kansas City Man Sentenced to 71 Months in Prison on Federal Dog Fighting and Firearms Charges; 53 Dogs Rescued",
-      "text": "Vinol Wilson, of Kansas City, Missouri, was sentenced today to 71 months in prison and three years of supervised release (including a prohibition of owning dogs) after pleading guilty in July to illegally possessing a firearm after a felony conviction and to multiple federal dog fighting offenses. Those offenses include conspiring to violate the federal Animal Welfare Act’s animal fighting law, keeping a dog for use in dog fighting, and buying and receiving a dog to use in a dog fighting venture. Wilson also faces additional civil forfeiture for the costs of care of 53 pit bull-type dogs rescued in this investigation.",
-      "source": "U.S. Department of Justice",
-      "source_kind": "primary",
-      "beat": "Courts & Filings",
-      "published": "2026-12-10T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/kansas-city-man-sentenced-71-months-prison-federal-dog-fighting-and-firearms-charges-53-dogs",
-      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
-      "carried_by": [
-        "U.S. Department of Justice"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 3,
-        "few outlets": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "1cc793e12dde406a",
-      "title": "International watchdog warns of major gap in US fight against money laundering",
-      "text": "The Financial Action Task Force knocked Trump admin exemptions to the Corporate Transparency Act — changes now being challenged in court.",
-      "source": "ICIJ",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-10T19:27:43Z",
-      "url": "https://www.icij.org/investigations/fincen-files/international-watchdog-warns-of-major-gap-in-u-s-fight-against-money-laundering/",
-      "image_url": "https://media.icij.org/uploads/2023/12/GettyImages-1787797913.jpg",
-      "carried_by": [
-        "ICIJ"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 3,
         "controversy words": 2,
         "few outlets": 2,
         "fresh": 1,
@@ -394,17 +587,45 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "062a603b78e50c63",
-      "title": "U.S. Regulator Files Civil Suit Against Kazakh Tycoon and His Firm for Alleged Fraud",
-      "text": "The U.S. Securities and Exchange Commission alleges in a civil suit that Freedom Holding and its founder misled investors and concealed liabilities that have grown to nearly $4 billion. The company denies the allegations.",
-      "source": "OCCRP",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-09T18:03:00Z",
-      "url": "https://www.occrp.org/en/news/us-regulator-files-civil-suit-against-kazakh-tycoon-and-his-firm-for-alleged-fraud",
-      "image_url": "https://www.occrp.org/processed/containers/assets/news/usa-securities-exchange.jpg/d7800ccbbbb2dab3f2e5081379081286/usa-securities-exchange.jpg",
+      "key": "eeb05c763d625ec4",
+      "title": "Federal Court of Appeals Affirms Former Cuban Military Sergeant’s Fraud and Money Laundering Convictions",
+      "text": "The United States Court of Appeals for the Eighth Circuit upheld the fraud and money laundering convictions of a former sergeant in the Cuban military who participated in a large conspiracy to defraud the Small Business Administration (SBA) out of more than $2.4 million in pandemic benefits.",
+      "source": "U.S. Department of Justice",
+      "source_kind": "primary",
+      "beat": "Courts & Filings",
+      "published": "2026-12-11T12:00:00Z",
+      "url": "https://www.justice.gov/opa/pr/federal-court-appeals-affirms-former-cuban-military-sergeants-fraud-and-money-laundering",
+      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
       "carried_by": [
-        "OCCRP"
+        "U.S. Department of Justice"
+      ],
+      "rule_score": 10,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 3,
+        "few outlets": 2,
+        "fresh": 1,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "0b102880b35b3747",
+      "title": "California Owner of Drug Addiction Treatment Facilities Sentenced to 2 Years in Prison for Paying and Receiving Over $2M in Illegal Kickbacks for Patient Referrals",
+      "text": "A California owner of substance abuse treatment facilities was sentenced to 2 years in prison with 3 years of supervised release for paying and receiving illegal kickbacks for patient referrals to treatment facilities located throughout Southern California. In addition to the term of imprisonment, the defendant was ordered to forfeit $987,700 to the United States.",
+      "source": "U.S. Department of Justice",
+      "source_kind": "primary",
+      "beat": "Courts & Filings",
+      "published": "2026-12-10T12:00:00Z",
+      "url": "https://www.justice.gov/opa/pr/california-owner-drug-addiction-treatment-facilities-sentenced-2-years-prison-paying-and",
+      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
+      "carried_by": [
+        "U.S. Department of Justice"
       ],
       "rule_score": 9,
       "why_ranked": {
@@ -421,17 +642,153 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "e034cf590106074f",
-      "title": "TIME's Person of the Year Is a Piracy Kingpin",
-      "text": "At both OpenAI and Anthropic, Dario Amodei was personally involved in illegally torrenting millions of books and papers.",
+      "key": "c71339bd0fab9268",
+      "title": "Kansas City Man Sentenced to 71 Months in Prison on Federal Dog Fighting and Firearms Charges; 53 Dogs Rescued",
+      "text": "Vinol Wilson, of Kansas City, Missouri, was sentenced today to 71 months in prison and three years of supervised release (including a prohibition of owning dogs) after pleading guilty in July to illegally possessing a firearm after a felony conviction and to multiple federal dog fighting offenses. Those offenses include conspiring to violate the federal Animal Welfare Act’s animal fighting law, keeping a dog for use in dog fighting, and buying and receiving a dog to use in a dog fighting venture. Wilson also faces additional civil forfeiture for the costs of care of 53 pit bull-type dogs rescued in this investigation.",
+      "source": "U.S. Department of Justice",
+      "source_kind": "primary",
+      "beat": "Courts & Filings",
+      "published": "2026-12-10T12:00:00Z",
+      "url": "https://www.justice.gov/opa/pr/kansas-city-man-sentenced-71-months-prison-federal-dog-fighting-and-firearms-charges-53-dogs",
+      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
+      "carried_by": [
+        "U.S. Department of Justice"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 3,
+        "few outlets": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "3e973e90b3566532",
+      "title": "Nothing burgers on the menu",
+      "text": "Little videos, big data centers, and more.",
       "source": "404 Media",
       "source_kind": "investigative",
       "beat": "Science & Tech",
-      "published": "2026-12-10T18:56:49Z",
-      "url": "https://www.404media.co/times-person-of-the-year-dario-amodei-is-a-piracy-kingpin/",
-      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/CleanShot-2026-12-10-at-10.55.19-AM@2x.png",
+      "published": "2026-12-11T18:17:23Z",
+      "url": "https://www.404media.co/nothing-burgers-on-the-menu/",
+      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/nl1211-1.png",
       "carried_by": [
         "404 Media"
+      ],
+      "rule_score": 8,
+      "why_ranked": {
+        "tier": 3,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "fb3ba6e833c63dc0",
+      "title": "The Democrats Just Doubled Down on Gerontocracy",
+      "text": "With all the momentum at their backs, House Democrats chose seven members over 70 to lead the country into its next era. The post The Democrats Just Doubled Down on Gerontocracy appeared first on The Intercept .",
+      "source": "The Intercept",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2026-12-11T21:17:03Z",
+      "url": "https://theintercept.com/2026/12/11/democrats-gerontocracy-aging-leadership/",
+      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2307204090-e1797016774483.jpg?fit=4000%2C2000",
+      "carried_by": [
+        "The Intercept"
+      ],
+      "rule_score": 8,
+      "why_ranked": {
+        "tier": 3,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "7c87dc3bd0a2d6c5",
+      "title": "Georgia Bans Surrogacy in Fast-Tracked Vote, Catching Clinics Off Guard",
+      "text": "Lawmakers say the fast-tracked ban prevents trafficking and exploitation, but critics question the rushed vote and fertility specialists warn that stored embryos are now in limbo.",
+      "source": "OCCRP",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2026-12-11T18:17:00Z",
+      "url": "https://www.occrp.org/en/news/georgia-bans-surrogacy-in-fast-tracked-vote-catching-clinics-off-guard",
+      "image_url": "https://www.occrp.org/processed/containers/assets/news/georgia-parliament-building.jpg/e29680046a58ee638795039b681a21fb/georgia-parliament-building.jpg",
+      "carried_by": [
+        "OCCRP"
+      ],
+      "rule_score": 8,
+      "why_ranked": {
+        "tier": 3,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "e67662b480771941",
+      "title": "They Were Freed From ICE Detention. Then They Faced a Choice: Fight to Stay, or Leave?",
+      "text": "The post They Were Freed From ICE Detention. Then They Faced a Choice: Fight to Stay, or Leave? appeared first on ProPublica .",
+      "source": "ProPublica",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2026-12-11T11:05:00Z",
+      "url": "https://www.propublica.org/article/they-were-freed-from-ice-detention-then-they-faced-a-choice-fight-to-stay-or-leave",
+      "image_url": "https://www.propublica.org/wp-content/uploads/2026/12/Norma-01-SOCIAL_preview_maxWidth_3000_maxHeight_3000_ppi_72_embedColorProfile_true_quality_95.jpg?w=1200",
+      "carried_by": [
+        "ProPublica"
+      ],
+      "rule_score": 8,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 1,
+        "few outlets": 2,
+        "fresh": 1,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "b356bad8bfc6e645",
+      "title": "How Should the Left Respond to Youth Crime?",
+      "text": "The killing of Liang “Jacky” Jie Cai in New York City has supercharged an ugly debate. The post How Should the Left Respond to Youth Crime? appeared first on The Intercept .",
+      "source": "The Intercept",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2026-12-11T11:00:00Z",
+      "url": "https://theintercept.com/2026/12/11/new-york-jacky-liang-juvenile-youth-crime/",
+      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/Jacky-Liang-Web.jpg?fit=2000%2C1000",
+      "carried_by": [
+        "The Intercept"
       ],
       "rule_score": 8,
       "why_ranked": {
@@ -476,21 +833,21 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "7eccb7782f95cf43",
-      "title": "Images From a Divided Moldova",
-      "text": "Moldova is edging closer to EU membership, but its future remains uncertain in the face of mounting aggression from Russia and deep divisions among its own people. Photographer Will Baxter has made a dozen trips to the small Eastern European nation over the past four years to document how competing visions of the country’s future play out in its politics, culture, and everyday life.",
-      "source": "OCCRP",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-11T12:15:00Z",
-      "url": "https://www.occrp.org/en/feature/images-from-a-divided-moldova",
-      "image_url": "https://www.occrp.org/processed/containers/assets/view-mosaic-mother-baby-moldova.jpg/3db69320df9661e0f93bf9d95381629b/view-mosaic-mother-baby-moldova.jpg",
+      "key": "249519057fc0ae2c",
+      "title": "Certbot 5.11.0, Out Now, Strengthens the Web’s Encryption",
+      "text": "Last week we wrote about the changes to the security of popular encryption algorithms and how we were prioritizing getting Certbot users onto stronger certificates . On Tuesday, we followed through with the release of Certbot 5.11.0. Starting with this version, most users’ certificates will be automatically upgraded to the stronger elliptic curve P-384 when their certificates are due for renewal. Certbot 5.11.0 is available for download on all distribution channels we can push updates to directly: snap , Docker , and PyPI . We are also actively working with the major Linux distributions of Debian, Ubuntu, and EPEL (which serves RHEL-based distributions) to backport the switch to P-384 to the versions of Certbot in their repositories. As of writing, this is still a work in progress, but they’ve all agreed to work with us on this and we’re grateful for their quick efforts here. What to...",
+      "source": "EFF",
+      "source_kind": "independent",
+      "beat": "Science & Tech",
+      "published": "2026-12-11T20:12:41Z",
+      "url": "https://www.eff.org/deeplinks/2026/12/certbot-5110-out-now-strengthens-webs-encryption",
+      "image_url": "https://www.eff.org/files/banner_library/certbot-logo-type-1.png",
       "carried_by": [
-        "OCCRP"
+        "EFF"
       ],
-      "rule_score": 8,
+      "rule_score": 7,
       "why_ranked": {
-        "tier": 3,
+        "tier": 2,
         "few outlets": 2,
         "fresh": 2,
         "photo": 1
@@ -503,24 +860,23 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "f04d1376f191d2c5",
-      "title": "Palestinians Doubt New Israeli Leader Will Stop Settler Attacks",
-      "text": "Palestinians said they welcome Benjamin Netanyahu's political demise but remain skeptical that Gadi Eisenkot's new government will impose meaningful changes. The post Palestinians Doubt New Israeli Leader Will Stop Settler Attacks appeared first on The Intercept .",
-      "source": "The Intercept",
+      "key": "e034cf590106074f",
+      "title": "TIME's Person of the Year Is a Piracy Kingpin",
+      "text": "At both OpenAI and Anthropic, Dario Amodei was personally involved in illegally torrenting millions of books and papers.",
+      "source": "404 Media",
       "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-10T20:36:46Z",
-      "url": "https://theintercept.com/2026/12/10/gadi-eisenkot-israel-palestine-west-bank-gaza/",
-      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2308129183-e1796922544367.jpg?fit=4508%2C2254",
+      "beat": "Science & Tech",
+      "published": "2026-12-10T18:56:49Z",
+      "url": "https://www.404media.co/times-person-of-the-year-dario-amodei-is-a-piracy-kingpin/",
+      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/CleanShot-2026-12-10-at-10.55.19-AM@2x.png",
       "carried_by": [
-        "The Intercept"
+        "404 Media"
       ],
-      "rule_score": 8,
+      "rule_score": 7,
       "why_ranked": {
         "tier": 3,
         "controversy words": 1,
         "few outlets": 2,
-        "fresh": 1,
         "photo": 1
       },
       "found_by": "feed",
@@ -531,23 +887,23 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "bf08c234d500e69b",
-      "title": "Bolivia Expels Brazilian Drug Lord After Armed Clinic Raid",
-      "text": "A Brazilian court ordered the trafficker placed in a federal prison after the failed breakout attempt, which prompted a state of emergency across Bolivia’s security agencies. Bolivian police also arrested his lawyer on suspicion of money laundering.",
-      "source": "OCCRP",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-10T11:27:00Z",
-      "url": "https://www.occrp.org/en/news/bolivia-expels-brazilian-drug-lord-after-armed-clinic-raid",
-      "image_url": "https://www.occrp.org/processed/containers/assets/news/engri-junior-brazil.jpg/21bded396ab944413866dd89c434613e/engri-junior-brazil.jpg",
+      "key": "3c6ab19147c98c27",
+      "title": "The U.S. Combined Federal Campaign Is Back",
+      "text": "In a surprise twist, the U.S. Office of Personnel Management (OPM) has brought the Combined Federal Campaign (CFC) back for 2026 . If you are a government employee or retiree, now is the time to make your pledge and support EFF’s mission to protect your rights online. The pledge period is open now through February 19, and EFF needs you in the fight for rights, justice, and freedom in our digital world. Eligible current and former government employees can support EFF through the CFC in just a few minutes. Start at GiveCFC.org: Select Give Now to access the CFC giving experience. Sign in to MyTASC or follow the account setup instructions shown. Search for the Electronic Frontier Foundation or our CFC ID #10437. Follow the prompts to pledge a one-time gift or set up a payroll deduction. Done! The CFC has been the world’s largest and most successful annual charity campaign for U.S....",
+      "source": "EFF",
+      "source_kind": "independent",
+      "beat": "Science & Tech",
+      "published": "2026-12-11T17:23:06Z",
+      "url": "https://www.eff.org/deeplinks/2026/12/cfc-back-year",
+      "image_url": "https://www.eff.org/files/banner_library/cfc_eff_2020.png",
       "carried_by": [
-        "OCCRP"
+        "EFF"
       ],
-      "rule_score": 8,
+      "rule_score": 6,
       "why_ranked": {
-        "tier": 3,
-        "controversy words": 2,
+        "tier": 2,
         "few outlets": 2,
+        "fresh": 1,
         "photo": 1
       },
       "found_by": "feed",
@@ -570,11 +926,10 @@
       "carried_by": [
         "404 Media"
       ],
-      "rule_score": 7,
+      "rule_score": 6,
       "why_ranked": {
         "tier": 3,
         "few outlets": 2,
-        "fresh": 1,
         "photo": 1
       },
       "found_by": "feed",
@@ -594,222 +949,6 @@
       "published": "2026-12-10T16:44:08Z",
       "url": "https://www.404media.co/psa-404-media-hoodies-doom-code-shirts-back-in-stock/",
       "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/merch.png",
-      "carried_by": [
-        "404 Media"
-      ],
-      "rule_score": 7,
-      "why_ranked": {
-        "tier": 3,
-        "few outlets": 2,
-        "fresh": 1,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "2824d1beef741123",
-      "title": "Owner of Medical Staffing Company Sentenced to 6 Months in Prison for Facilitating an $11M Health Care Fraud Scheme",
-      "text": "A Florida owner of a medical staffing company was sentenced yesterday to 6 months in prison for her role in supplying a marketing company with medical practitioners who assisted in the company’s durable medical equipment (DME) fraud scheme. In addition to the term of imprisonment, the defendant was ordered to pay $603,692 in forfeiture to the United States, and $11,470,148 in restitution to the Medicare trust fund.",
-      "source": "U.S. Department of Justice",
-      "source_kind": "primary",
-      "beat": "Courts & Filings",
-      "published": "2026-12-10T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/owner-medical-staffing-company-sentenced-6-months-prison-facilitating-11m-health-care-fraud",
-      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
-      "carried_by": [
-        "U.S. Department of Justice"
-      ],
-      "rule_score": 7,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 1,
-        "few outlets": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "c738aa105446c658",
-      "title": "Justice Department’s Health Care Fraud Section and SDNY Announce Health Care Fraud Task Force",
-      "text": "The Justice Department today announced the formation of the Health Care Fraud Task Force in the Southern District of New York, a joint partnership between the U.S. Attorney’s Office and the National Fraud Enforcement Division’s Health Care Fraud Section, and the newest location in the Health Care Fraud Section’s Strike Force Program. The Health Care Fraud Task Force will serve as the second Task Force established in the Southern District of New York, along with the Office’s Securities and Commodities Fraud Task Force. Just as the Securities and Commodities Fraud Task Force has served as a global leader in prosecuting corporate and white-collar fraud in the securities and commodities markets, the Health Care Fraud Task Force will play a leading role in prosecuting corporate and white-collar fraud in the health care markets.",
-      "source": "U.S. Department of Justice",
-      "source_kind": "primary",
-      "beat": "Courts & Filings",
-      "published": "2026-12-10T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/justice-departments-health-care-fraud-section-and-sdny-announce-health-care-fraud-task-force",
-      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
-      "carried_by": [
-        "U.S. Department of Justice"
-      ],
-      "rule_score": 7,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 1,
-        "few outlets": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "69a6332d8f08b6dc",
-      "title": "Cameroonian National Pleads Guilty to Conspiring to Provide Material Support to Armed Separatist Fighters to Murder, Kidnap, and Maim Cameroonian Civilians",
-      "text": "Eric Tataw, 40, a non-U.S. citizen from Cameroon living in Gaithersburg, Maryland, pleaded guilty today to conspiracy to provide material support to armed separatist militias in Cameroon.",
-      "source": "U.S. Department of Justice",
-      "source_kind": "primary",
-      "beat": "Courts & Filings",
-      "published": "2026-12-10T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/cameroonian-national-pleads-guilty-conspiring-provide-material-support-armed-separatist",
-      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
-      "carried_by": [
-        "U.S. Department of Justice"
-      ],
-      "rule_score": 7,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 1,
-        "few outlets": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "b5b3e49f4088723f",
-      "title": "Telemedicine Company Owner Convicted of $784M Medicare Fraud for Durable Medicine Equipment Scheme",
-      "text": "A federal jury in the District of New Jersey yesterday convicted a Florida man who owned a telemedicine company for his role in a fraud scheme that took advantage of elderly and disabled Americans by using foreign call centers to convince them to accept orthotic braces that they did not want or need, for which Medicare was billed over $784 million.",
-      "source": "U.S. Department of Justice",
-      "source_kind": "primary",
-      "beat": "Courts & Filings",
-      "published": "2026-12-10T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/telemedicine-company-owner-convicted-784m-medicare-fraud-durable-medicine-equipment-scheme",
-      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
-      "carried_by": [
-        "U.S. Department of Justice"
-      ],
-      "rule_score": 7,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 1,
-        "few outlets": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "6b99cbda7b425679",
-      "title": "Unofficial “Recomps” of Grand Theft Auto 6 Spotlight the Need For Stronger User Rights",
-      "text": "The recent blockbuster release of Grand Theft Auto VI kicked off a frenzy of unofficial efforts to make the game playable on desktop computers. Predictably, this has launched a cat-and-mouse game between GTA’s publisher Take-Two Interactive and hobbyists as the publisher tries to stop these projects from happening. Unfortunately, Take-Two is going much farther than simply stopping unauthorized distribution of their game—they are working to stop coders from making it easier for players to play the game they already bought on a different device. Take-Two’s campaign against these ports and “recomps” of GTA show just how hostile the law and publishers’ enforcement practices have become against the rights that users once took for granted, like the right to use media on different devices, sell or give away purchased copies of digital media, or even to keep playing games without the...",
-      "source": "EFF",
-      "source_kind": "independent",
-      "beat": "Science & Tech",
-      "published": "2026-12-10T23:15:22Z",
-      "url": "https://www.eff.org/deeplinks/2026/12/unofficial-recomps-grand-theft-auto-6-spotlight-need-stronger-user-rights",
-      "image_url": "https://www.eff.org/files/banner_library/interoperable-2.png",
-      "carried_by": [
-        "EFF"
-      ],
-      "rule_score": 6,
-      "why_ranked": {
-        "tier": 2,
-        "few outlets": 2,
-        "fresh": 1,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "aea704a3f1a469dd",
-      "title": "EFF Fights for the Right to Post Repair Guides Online",
-      "text": "When crucial medical devices break, people should be able to fix them. iFixit , an EFF ally, provides the public with the information necessary to do so. iFixit’s Repair Guide Database contains repair guides and manuals for thousands of products, including medical equipment. Thanks to this project, biomedical technicians can quickly and easily access information they need to keep their equipment running—saving time, money, and lives. Not everyone appreciates iFixit’s life-saving work. A representative of Philips, a major manufacturer of medical equipment, is misusing copyright law to have materials in this database taken offline. The firm sent a copyright infringement notice to Amazon Web Services, which hosts the database, regarding a service manual for a medical imaging device. Under the Digital Millennium Copyright Act, these kinds of notices often prompt websites to take down the...",
-      "source": "EFF",
-      "source_kind": "independent",
-      "beat": "Science & Tech",
-      "published": "2026-12-10T21:48:27Z",
-      "url": "https://www.eff.org/deeplinks/2026/12/eff-fights-right-post-repair-guides-online",
-      "image_url": "https://www.eff.org/files/banner_library/tinker-tech_0.png",
-      "carried_by": [
-        "EFF"
-      ],
-      "rule_score": 6,
-      "why_ranked": {
-        "tier": 2,
-        "few outlets": 2,
-        "fresh": 1,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "7184cc62ac025ac5",
-      "title": "Congress Can Learn Lessons From a Video Privacy Law Passed in the 1980s",
-      "text": "The 1988 Video Privacy Protection Act (VPPA) was passed long before the modern internet, but it should serve as a model for a future comprehensive consumer privacy law to protect all personal data. The VPPA Protects the Privacy of Videos You Watch The VPPA is not perfect. But even with its flaws, its 38-year-old protections are stronger than many of the privacy proposals we see today from Congress and the states. That needs to change. The law restricts companies from disclosing the movies and videos you watch, recognizing that your viewing history can open a window into who you are. The law was passed with a little bit of lawmakers’ own self-interest in mind. The idea to protect video rental history gained traction after judicial nominee Robert Bork's rental history was disclosed amid confirmation hearings. The VPPA typically requires a company to obtain opt-in consent to disclose your...",
-      "source": "EFF",
-      "source_kind": "independent",
-      "beat": "Science & Tech",
-      "published": "2026-12-10T21:45:25Z",
-      "url": "https://www.eff.org/deeplinks/2026/12/congress-can-learn-lessons-video-privacy-law-passed-1980s",
-      "image_url": "https://www.eff.org/files/banner_library/law-4.png",
-      "carried_by": [
-        "EFF"
-      ],
-      "rule_score": 6,
-      "why_ranked": {
-        "tier": 2,
-        "few outlets": 2,
-        "fresh": 1,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "7c361033b949bfb4",
-      "title": "Data Center Country",
-      "text": "Today we present a tour through West Virginia's data center country.",
-      "source": "404 Media",
-      "source_kind": "investigative",
-      "beat": "Science & Tech",
-      "published": "2026-12-10T16:06:36Z",
-      "url": "https://www.404media.co/data-center-country/",
-      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/stackneutral-1.jpg",
       "carried_by": [
         "404 Media"
       ],

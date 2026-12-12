@@ -1,6 +1,6 @@
 == social pre-flight (blockers per leg)
 PREFLIGHT (social legs): facebook off, threads off, instagram off, x off
-News pipeline: social run at 2026-12-11T12:17:31Z
+News pipeline: social run at 2026-12-12T06:05:17Z
 == gate: primer (roster and house rules)
 GATE PRIMER: FAIL (no gate credential (GZ_GATE_CREDENTIAL or GZ_GATE_CREDENTIAL_FILE)); the last saved gate/primer.md stands
 FAIL: gate: primer (roster and house rules) exited 1
@@ -15,16 +15,20 @@ CYCLE REPORT (order GZ-2026-12-07-0001: the repo runs its own clock)
 PICKS ADMITTED THIS RUN: none (no new picks batch (batch 2026-12-06T16:00Z-b was already entered))
 BENCH: 0 picked and unpublished standing
 PUBLISH GATE REFUSALS: none this run
-FAST ROAD CANDIDATE: Sandiganbayan orders arrest of Gardiola, daughters over malversation, graft charges (Rappler; rules score 12; rules score at the line); the chain stands named in the fastcheck step
+FAST ROAD CANDIDATE: Declassified files tie ex-Pinochet agent Armando Fernández Larios, held up by ICE as 'worst of the worst', to  (National Security Archive; rules score 14; rules score at the line); the chain stands named in the fastcheck step
+FAST ROAD CANDIDATE: North Carolina settles teens' suit over near-total cell confinement at a juvenile detention center, capping is (Courthouse News Service; rules score 14; rules score at the line); the chain stands named in the fastcheck step
+FAST ROAD CANDIDATE: Weeks after a federal panel found 33 Niger State miners, 14 of them children, died in an overcrowded NSCDC cel (Premium Times (NAN); rules score 14; rules score at the line); the chain stands named in the fastcheck step
+FAST ROAD CANDIDATE: Pattern: in one week, three separate federal systems for locating people surfaced, two of them routed to immig (The Washington Sun; rules score 13; rules score at the line); the chain stands named in the fastcheck step
+FAST ROAD CANDIDATE: Court sentences pastor to two years for trafficking seven children (Premium Times; rules score 12; rules score at the line); the chain stands named in the fastcheck step
 FAST ROAD CANDIDATE: 3 held over SPM papers leak to be charged in Ipoh Sessions Court tomorrow (Malaysiakini; rules score 11; rules score at the line); the chain stands named in the fastcheck step
-FAST ROAD CANDIDATE: Court orders forfeiture of properties linked to alleged N1.5bn fraud in Borno company (Premium Times; rules score 11; rules score at the line); the chain stands named in the fastcheck step
+FAST ROAD CANDIDATE: Sandiganbayan orders arrest of Gardiola, daughters over malversation, graft charges (Rappler; rules score 11; rules score at the line); the chain stands named in the fastcheck step
+FAST ROAD CANDIDATE: Abiodun charges Ogun APC on unity, grassroots mobilisation ahead of 2027 elections (Premium Times; rules score 11; rules score at the line); the chain stands named in the fastcheck step
+FAST ROAD CANDIDATE: Court strikes out Nnamdi Kanu’s N1 billion defamation suit against former lawyer (Premium Times; rules score 11; rules score at the line); the chain stands named in the fastcheck step
 FAST ROAD CANDIDATE: PDP, stakeholders hail court ruling disarming Ebonyi security outfit (Premium Times; rules score 10; rules score at the line); the chain stands named in the fastcheck step
 FAST ROAD CANDIDATE: Three teachers face 24 charges over SPM leak, court denies bail (Malaysiakini; rules score 10; rules score at the line); the chain stands named in the fastcheck step
-FAST ROAD CANDIDATE: International Human Rights Day: France, Germany honour Nigerian lawyer for justice advocacy (Premium Times; rules score 10; rules score at the line); the chain stands named in the fastcheck step
-FAST ROAD CANDIDATE: ‘Inhumane’: Basti Roque’s father reacts to son’s initial autopsy results (Rappler; rules score 10; rules score at the line); the chain stands named in the fastcheck step
-FAST ROAD CANDIDATE: 14 under immigration lookout amid probe into Basti Roque’s death (Rappler; rules score 10; rules score at the line); the chain stands named in the fastcheck step
-FAST ROAD CANDIDATE: FACT CHECK: Videos falsely link ICC judge’s ‘waste of time’ remark to witness testimony (Rappler; rules score 10; rules score at the line); the chain stands named in the fastcheck step
-FAST ROAD CANDIDATE: Two cops claim trial to culpable homicide over Noorizwan's custodial death (Malaysiakini; rules score 10; rules score at the line); the chain stands named in the fastcheck step
+FAST ROAD CANDIDATE: Court orders forfeiture of properties linked to alleged N1.5bn fraud in Borno company (Premium Times; rules score 10; rules score at the line); the chain stands named in the fastcheck step
+FAST ROAD CANDIDATE: Food meant for malnourished children still sold in Katsina markets – Officials (Premium Times; rules score 10; rules score at the line); the chain stands named in the fastcheck step
+FAST ROAD CANDIDATE: Health Ministry to probe private clinic's alleged refusal of emergency treatment (Malaysiakini; rules score 10; rules score at the line); the chain stands named in the fastcheck step
 FAST ROAD CANDIDATE: From Coal City to Power City: The Amansiodo Declaration, By Collins Ogbu (Premium Times; rules score 9; rules score at the line); the chain stands named in the fastcheck step
 FAST ROAD CANDIDATE: Why court sealed Next Cash & Carry supermarket – AMAC (Premium Times; rules score 9; rules score at the line); the chain stands named in the fastcheck step
 FAST ROAD CANDIDATE: The widow in Yeoville and the professor’s quietist’s alibi, By Ademola Rabiu (Premium Times; rules score 9; rules score at the line); the chain stands named in the fastcheck step
@@ -42,22 +46,25 @@ FAST ROAD CANDIDATE: International Anti-Corruption Day: CISLAC expresses worry o
 FAST ROAD CANDIDATE: Corruption Allegations: Group asks Peter Obi to step down from presidential race (Premium Times; rules score 9; rules score at the line); the chain stands named in the fastcheck step
 FAST ROAD CANDIDATE: Nvidia slashes Huang’s salary to $1 as chipmaker details mounting legal woes (Rappler; rules score 9; rules score at the line); the chain stands named in the fastcheck step
 FAST ROAD CANDIDATE: Suspects in Noorizwan death case to be charged with manslaughter (Malaysiakini; rules score 9; rules score at the line); the chain stands named in the fastcheck step
-FAST ROAD CANDIDATE: Through photos, witness Go tells ICC how ‘systematic’ Duterte’s drug war was (Rappler; rules score 9; rules score at the line); the chain stands named in the fastcheck step
-FAST ROAD CANDIDATE: MCA Youth wants Bank Negara to clarify TNG's new merchant discount rate policy; firm issues explainer (Malaysiakini; rules score 9; rules score at the line); the chain stands named in the fastcheck step
+FAST ROAD CANDIDATE: International Human Rights Day: France, Germany honour Nigerian lawyer for justice advocacy (Premium Times; rules score 9; rules score at the line); the chain stands named in the fastcheck step
+FAST ROAD CANDIDATE: ‘Inhumane’: Basti Roque’s father reacts to son’s initial autopsy results (Rappler; rules score 9; rules score at the line); the chain stands named in the fastcheck step
 FAST ROAD CANDIDATE: China executes former official in US$330m graft case (Malaysiakini; rules score 9; rules score at the line); the chain stands named in the fastcheck step
-FAST ROAD CANDIDATE: PNP-CIDG urges Basti Roque’s fellow neophytes to come forward (Rappler; rules score 9; rules score at the line); the chain stands named in the fastcheck step
-FAST ROAD CANDIDATE: Senate’s 14-person majority needs to vote as one to convict VP Sara. Who could flip? (Rappler; rules score 9; rules score at the line); the chain stands named in the fastcheck step
-FAST ROAD CANDIDATE: Seafarers’ ID now valid for 10 years (Rappler; rules score 9; rules score at the line); the chain stands named in the fastcheck step
-FAST ROAD CANDIDATE: Mang Inasal at 23: Building on growth, brand strength, and Filipino flavor (Rappler; rules score 9; rules score at the line); the chain stands named in the fastcheck step
-FAST ROAD CANDIDATE: Punch the monkey dies, Japan’s Ichikawa zoo says (Rappler; rules score 9; rules score at the line); the chain stands named in the fastcheck step
-FAST ROAD CANDIDATE: Don't let racial, religious divisions distract from fight against inequality - Amir (Malaysiakini; rules score 9; rules score at the line); the chain stands named in the fastcheck step
-FAST ROAD CANDIDATE: Students protest outside PMO over stalled UUCA repeal (Malaysiakini; rules score 9; rules score at the line); the chain stands named in the fastcheck step
-FAST ROAD CANDIDATE: 'Don't you trust me?': Anwar downplays succession talk over finance minister II post (Malaysiakini; rules score 9; rules score at the line); the chain stands named in the fastcheck step
-FAST ROAD CANDIDATE: MCA man questions govt threat of legal action against parody news outlets (Malaysiakini; rules score 9; rules score at the line); the chain stands named in the fastcheck step
-FAST ROAD CANDIDATE: Sabah emerges as transit hub for regional drug trafficking (Malaysiakini; rules score 9; rules score at the line); the chain stands named in the fastcheck step
-FAST ROAD CANDIDATE: Police to seek remand for drug ring mastermind on return from Indonesia (Malaysiakini; rules score 9; rules score at the line); the chain stands named in the fastcheck step
-FAST ROAD CANDIDATE: No plans for nationwide Waze ban, says Zahid (Malaysiakini; rules score 9; rules score at the line); the chain stands named in the fastcheck step
-FAST ROAD CANDIDATE: Labis residents urge Johor govt to review 2,000ha rare earth mining plan (Malaysiakini; rules score 9; rules score at the line); the chain stands named in the fastcheck step
+FAST ROAD CANDIDATE: 14 under immigration lookout amid probe into Basti Roque’s death (Rappler; rules score 9; rules score at the line); the chain stands named in the fastcheck step
+FAST ROAD CANDIDATE: FACT CHECK: Videos falsely link ICC judge’s ‘waste of time’ remark to witness testimony (Rappler; rules score 9; rules score at the line); the chain stands named in the fastcheck step
+FAST ROAD CANDIDATE: Federal Court sets Feb 16 to hear 1MDB's leave to appeal bid (Malaysiakini; rules score 9; rules score at the line); the chain stands named in the fastcheck step
+FAST ROAD CANDIDATE: Nigerian govt blames past administration for Immigration data breach (Premium Times; rules score 9; rules score at the line); the chain stands named in the fastcheck step
+FAST ROAD CANDIDATE: 2027: ‘You are the government,’ Peter Obi tells Rivers residents (Premium Times; rules score 9; rules score at the line); the chain stands named in the fastcheck step
+FAST ROAD CANDIDATE: Police arraign Lagos hairstylist, woman for assault of 22-year-old (Premium Times; rules score 9; rules score at the line); the chain stands named in the fastcheck step
+FAST ROAD CANDIDATE: ‘You left too soon’ — Francis Duru’s wife mourns as actor is buried (Premium Times; rules score 9; rules score at the line); the chain stands named in the fastcheck step
+FAST ROAD CANDIDATE: The week in photos: December 5-11, 2026 (Rappler; rules score 9; rules score at the line); the chain stands named in the fastcheck step
+FAST ROAD CANDIDATE: Families race to bring home Filipinos recruited in Dubai for Russia’s war (Rappler; rules score 9; rules score at the line); the chain stands named in the fastcheck step
+FAST ROAD CANDIDATE: After cancer treatment, a young girl wants to teach children in hospitals (Rappler; rules score 9; rules score at the line); the chain stands named in the fastcheck step
+FAST ROAD CANDIDATE: After 14 years, Palawan’s P866-million dam is completed — with defects (Rappler; rules score 9; rules score at the line); the chain stands named in the fastcheck step
+FAST ROAD CANDIDATE: [Vantage Point] Manila’s ports need space, not another tollbooth (Rappler; rules score 9; rules score at the line); the chain stands named in the fastcheck step
+FAST ROAD CANDIDATE: Getting lost in the gorgeousness of Apayao (Rappler; rules score 9; rules score at the line); the chain stands named in the fastcheck step
+FAST ROAD CANDIDATE: DAP's apology doesn't negate right to contest Sarawak polls – party leader (Malaysiakini; rules score 9; rules score at the line); the chain stands named in the fastcheck step
+FAST ROAD CANDIDATE: Before Amanah sinks, let Mujahid take over from Mat Sabu - party leader (Malaysiakini; rules score 9; rules score at the line); the chain stands named in the fastcheck step
+FAST ROAD CANDIDATE: Who skipped Parliament most in 2026? (Malaysiakini; rules score 9; rules score at the line); the chain stands named in the fastcheck step
 FAST ROAD CANDIDATE: LIVE UPDATES: Rodrigo Duterte on trial at the ICC (Rappler; rules score 8; rules score at the line); the chain stands named in the fastcheck step
 FAST ROAD CANDIDATE: M'sian embassy denies collecting bio-medical fees from Nepali workers (Malaysiakini; rules score 8; rules score at the line); the chain stands named in the fastcheck step
 FAST ROAD CANDIDATE: Case against Pasir Puteh MP for allegedly insulting prophet's companions postponed (Malaysiakini; rules score 8; rules score at the line); the chain stands named in the fastcheck step
@@ -100,18 +107,32 @@ FAST ROAD CANDIDATE: Rappler Recap: Anti-corruption protest tells gov’t the pe
 FAST ROAD CANDIDATE: YOURSAY | Justice stuck in extra time (Malaysiakini; rules score 8; rules score at the line); the chain stands named in the fastcheck step
 FAST ROAD CANDIDATE: Pua: Banks should have been held criminally liable for 1MDB (Malaysiakini; rules score 8; rules score at the line); the chain stands named in the fastcheck step
 FAST ROAD CANDIDATE: DAP MP hails teen facing threats for exposing SPM leak a role model, urges protection (Malaysiakini; rules score 8; rules score at the line); the chain stands named in the fastcheck step
-FAST ROAD CANDIDATE: HURIWA urges NASS to make election rigging punishable by death (Premium Times; rules score 8; rules score at the line); the chain stands named in the fastcheck step
-FAST ROAD CANDIDATE: 2027: ADC asks court to disqualify seven APC governors, six deputies from seeking reelection (Premium Times; rules score 8; rules score at the line); the chain stands named in the fastcheck step
-FAST ROAD CANDIDATE: Agbakoba writes AGF, proposes safeguards against abuse of state police (Premium Times; rules score 8; rules score at the line); the chain stands named in the fastcheck step
+FAST ROAD CANDIDATE: Through photos, witness Go tells ICC how ‘systematic’ Duterte’s drug war was (Rappler; rules score 8; rules score at the line); the chain stands named in the fastcheck step
 FAST ROAD CANDIDATE: EU bans AI nudification apps (Rappler; rules score 8; rules score at the line); the chain stands named in the fastcheck step
-FAST ROAD CANDIDATE: Khaled leaves cabinet fate to PM amid resignation calls over RMAF drug smuggling (Malaysiakini; rules score 8; rules score at the line); the chain stands named in the fastcheck step
-FAST ROAD CANDIDATE: 2027 school session still set for Jan 4 kick-off, says Fadhlina (Malaysiakini; rules score 8; rules score at the line); the chain stands named in the fastcheck step
+FAST ROAD CANDIDATE: MCA Youth wants Bank Negara to clarify TNG's new merchant discount rate policy; firm issues explainer (Malaysiakini; rules score 8; rules score at the line); the chain stands named in the fastcheck step
 FAST ROAD CANDIDATE: Sabah Bersih urges probe into air force drug case over possible political links (Malaysiakini; rules score 8; rules score at the line); the chain stands named in the fastcheck step
-FAST ROAD CANDIDATE: BDO chief sees little reason for optimism in 2027 (Rappler; rules score 8; rules score at the line); the chain stands named in the fastcheck step
-FAST ROAD CANDIDATE: Three young lives lost, but 'mirror bridge' remains a reflection of unfulfilled hopes (Malaysiakini; rules score 8; rules score at the line); the chain stands named in the fastcheck step
-FAST ROAD CANDIDATE: Govt not amused by 'misleading' parody news accounts (Malaysiakini; rules score 8; rules score at the line); the chain stands named in the fastcheck step
-FAST ROAD CANDIDATE: Astronomers spot 2 supermassive black holes in close proximity (Rappler; rules score 8; rules score at the line); the chain stands named in the fastcheck step
-FAST ROAD CANDIDATE: The Green Report: The biggest environment stories of 2026 (Rappler; rules score 8; rules score at the line); the chain stands named in the fastcheck step
+FAST ROAD CANDIDATE: PNP-CIDG urges Basti Roque’s fellow neophytes to come forward (Rappler; rules score 8; rules score at the line); the chain stands named in the fastcheck step
+FAST ROAD CANDIDATE: Senate’s 14-person majority needs to vote as one to convict VP Sara. Who could flip? (Rappler; rules score 8; rules score at the line); the chain stands named in the fastcheck step
+FAST ROAD CANDIDATE: Seafarers’ ID now valid for 10 years (Rappler; rules score 8; rules score at the line); the chain stands named in the fastcheck step
+FAST ROAD CANDIDATE: Mang Inasal at 23: Building on growth, brand strength, and Filipino flavor (Rappler; rules score 8; rules score at the line); the chain stands named in the fastcheck step
+FAST ROAD CANDIDATE: Punch the monkey dies, Japan’s Ichikawa zoo says (Rappler; rules score 8; rules score at the line); the chain stands named in the fastcheck step
+FAST ROAD CANDIDATE: Don't let racial, religious divisions distract from fight against inequality - Amir (Malaysiakini; rules score 8; rules score at the line); the chain stands named in the fastcheck step
+FAST ROAD CANDIDATE: Students protest outside PMO over stalled UUCA repeal (Malaysiakini; rules score 8; rules score at the line); the chain stands named in the fastcheck step
+FAST ROAD CANDIDATE: 'Don't you trust me?': Anwar downplays succession talk over finance minister II post (Malaysiakini; rules score 8; rules score at the line); the chain stands named in the fastcheck step
+FAST ROAD CANDIDATE: MCA man questions govt threat of legal action against parody news outlets (Malaysiakini; rules score 8; rules score at the line); the chain stands named in the fastcheck step
+FAST ROAD CANDIDATE: Sabah emerges as transit hub for regional drug trafficking (Malaysiakini; rules score 8; rules score at the line); the chain stands named in the fastcheck step
+FAST ROAD CANDIDATE: Police to seek remand for drug ring mastermind on return from Indonesia (Malaysiakini; rules score 8; rules score at the line); the chain stands named in the fastcheck step
+FAST ROAD CANDIDATE: Two cops claim trial to culpable homicide over Noorizwan's custodial death (Malaysiakini; rules score 8; rules score at the line); the chain stands named in the fastcheck step
+FAST ROAD CANDIDATE: 2027 Politics Watch: 18 party logos on ballots, seven governors’ tickets challenged, 13 parties set endorsemen (Premium Times; rules score 8; rules score at the line); the chain stands named in the fastcheck step
+FAST ROAD CANDIDATE: Najib's lawyers deny photo with RMAF drug smuggling mastermind taken recently (Malaysiakini; rules score 8; rules score at the line); the chain stands named in the fastcheck step
+FAST ROAD CANDIDATE: Penang Umno rejects offer to retain single exco post, tells rep to quit (Malaysiakini; rules score 8; rules score at the line); the chain stands named in the fastcheck step
+FAST ROAD CANDIDATE: APC accuses Atiku of attacking Nigeria’s image over anti-Tinubu campaign in US (Premium Times; rules score 8; rules score at the line); the chain stands named in the fastcheck step
+FAST ROAD CANDIDATE: Anthony Joshua defeats Tyson Fury, reclaims heavyweight title (Premium Times; rules score 8; rules score at the line); the chain stands named in the fastcheck step
+FAST ROAD CANDIDATE: Plateau Killings: Shettima seeks clerics’ intervention, promises rebuilding of destroyed homes (Premium Times; rules score 8; rules score at the line); the chain stands named in the fastcheck step
+FAST ROAD CANDIDATE: Rich countries spend over 300 times more on healthcare than poor countries – WHO (Premium Times; rules score 8; rules score at the line); the chain stands named in the fastcheck step
+FAST ROAD CANDIDATE: Pet doctor who worked as janitor now co-owns Dubai vet clinic (Rappler; rules score 8; rules score at the line); the chain stands named in the fastcheck step
+FAST ROAD CANDIDATE: AI helped find a weakness in internet security. What does it mean for your digital privacy? (Rappler; rules score 8; rules score at the line); the chain stands named in the fastcheck step
+FAST ROAD CANDIDATE: How to enjoy your 13th month pay based on your love language (self-love version) (Rappler; rules score 8; rules score at the line); the chain stands named in the fastcheck step
 DAY COUNT: 0 of 12 published today (the all-basis count from the publish ledger)
 PLATFORM CHECK (one per platform, Meta first):
   PLATFORM facebook: standing, not riding (riding)

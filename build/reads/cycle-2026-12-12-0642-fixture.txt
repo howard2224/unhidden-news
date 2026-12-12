@@ -1,0 +1,240 @@
+PASS A story page renders figure
+PASS A credit names image_credit
+PASS A alt is image_alt word for word
+PASS A schema image
+PASS A og:image
+PASS A twitter:image
+PASS A card renders 3:2 slot
+PASS A card credit
+PASS B story page renders figure
+PASS B credit falls back to source_name
+PASS B alt is headline derivation
+PASS B schema image
+PASS C uncreditable photograph stands nowhere
+PASS C branded card figure on story page
+PASS C branded card figure on card
+PASS C card credit names the site
+PASS C schema image is the card
+PASS C og:image is the card
+PASS C twitter:image is the card
+PASS C suppressed counted by rule
+PASS D branded card figure stands
+PASS D card credit names the site
+PASS D schema image is the card
+PASS D og:image is the card
+PASS E filter keeps only site_pick true
+PASS E picked story stands on index
+PASS E unpicked renders nowhere on index
+PASS F standing set holds only the picked beat
+PASS F standing beat hub linked on index
+PASS F empty beat hub linked nowhere on index
+PASS F empty beat hub linked nowhere on story page
+PASS F standing beat hub linked on story page
+PASS G article carries its figure
+PASS G article credit line stands
+PASS G sources list stands
+PASS G original source linked first
+PASS G share on X holds the canonical
+PASS G share on Facebook holds the canonical
+PASS G share on WhatsApp holds the canonical
+PASS G share by email holds the canonical in its body
+PASS G copy-link way stands
+PASS G schema main entity is the article
+PASS G article backlink roads to the front page
+PASS G article carries no link to its story page
+PASS G story page links to its article
+PASS H article carries the branded card figure
+PASS H article card credit names the site
+PASS H article sources stand
+PASS H article share ways stand
+PASS H article schema image is the card
+PASS H article og:image is the card
+PASS I addressed receipt stands linked in the sources list
+PASS I unaddressed receipt named in the sources text
+PASS I no invented link stands in the sources list
+PASS J complete record's article lands with its story
+PASS J incomplete record's article holds for the record
+PASS J held-for-record story page stands regardless
+PASS J report names what the held record misses
+PASS K hub masthead reads 1 story, 1 blindspot
+PASS K hub count line reads 1 story
+PASS K hub carries exactly one h1 naming the beat
+PASS K two-story hub reads 2 stories, 1 blindspot
+PASS L blindspots page carries the blind story
+PASS L blindspots page carries exactly one h1 naming the page
+PASS L blindspots page masthead reads its own counts
+PASS L story page nav links to the Blindspots page
+PASS L blindspots page links its own nav
+PASS L no outlet explainer on the story page
+PASS L outlet explainer stands on the index
+PASS L masthead anchor line stands combined
+PASS L second naming nowhere in the masthead block
+PASS L icon link stands in the story page head
+PASS M overlay kind
+PASS M overlay figure stands
+PASS M overlay credit names its origin
+PASS M overlay alt is the recorded description
+PASS M overlay schema image
+PASS M overlay og:image
+PASS N record road stands under a credit cure
+PASS N credit cure carries the whole credit
+PASS N cured image address stands unchanged
+PASS N cured alt stands unchanged
+PASS N cured credit line stands on the story page
+PASS N dangling slash stands nowhere on the page
+PASS N entry naming another image never moves the credit
+PASS M story card generates
+PASS M story card is a PNG at the standing size
+PASS M front card generates
+PASS M front card is a PNG at the standing size
+PASS M front page thumbnail is the standing card
+PASS O story page carries no onerror handler
+PASS O article page carries no onerror handler
+PASS O index carries no onerror handler
+PASS O lead figure markup is handler-free
+PASS O feed figure markup is handler-free
+PASS P note resolves for the matching address
+PASS P note stands beside the link on the story page
+PASS P note stands beside the link on the article page
+PASS P the link itself stands unchanged
+PASS P entry naming another address never appends
+PASS P receipt line stands as before under a foreign entry
+PASS P no entry resolves no note
+PASS Q canonical is the article where it stands
+PASS Q canonical is the story page where no article stands
+PASS Q stub names its article as canonical
+PASS Q stub refreshes to its article at once
+PASS Q stub line links the headline to the article
+PASS Q stub carries no schema and no masthead
+PASS Q no-article story renders its full page
+PASS Q sitemap lists the shaped story once, at its article
+PASS Q sitemap lists the unshaped story at its story address
+PASS Q feed link and guid carry the canonical shape
+PASS Q article page carries no road to its story address
+PASS R long summary runs short at the last sentence end before the window
+PASS R trim invents nothing and cuts at a sentence end
+PASS R sentence end inside the window is the cut
+PASS R short summary's meta description stands whole
+PASS R word spanning the window serves whole, no cut stands
+PASS R spanning-word standing runs over the ceiling, named not cut
+PASS R ordinary long text holds a sentence end in the window
+PASS R one-sentence apostrophe summary serves whole, no cut stands
+PASS R story page's served description is the whole summary
+PASS R story page meta description is the trimmed form
+PASS R story page og:type is article
+PASS R story schema description stays whole
+PASS R story publisher carries url and logo
+PASS R article page og:type is article
+PASS R article meta description is the trimmed form
+PASS R article publisher carries url and logo
+PASS R month-only item is dated from its created_at
+PASS R undated item is dated from the ledger standing
+PASS R feed date helper names the same roads
+PASS S eager feed figure carries eager and high priority
+PASS S default feed figure stays lazy with no priority
+PASS S index carries exactly one eager image
+PASS S day section holds two card images
+PASS S first day card image is the eager one
+PASS S second day card image stays lazy
+PASS S lead figure stays lazy under the eager rule
+PASS T published_date carries the reader date
+PASS T story page date stands at the headline
+PASS T story page date stands in the metaline
+PASS T article page date stands at the headline
+PASS T article page date stands in the metaline
+PASS T card date stands in the metaline
+PASS T fall-through reads created_at
+PASS T fall-through date stands on the story page
+PASS T fall-through date stands on the card
+PASS T month-only published_date falls through to created_at
+PASS T reader date agrees with the feed cascade
+PASS T stored ledger resolution stands
+PASS T index lead date stands at the headline
+PASS T index lead date stands in the metaline
+PASS U day set stands on the ledger basis
+PASS U unadmitted pick stands nowhere in the day set
+PASS U today section stands
+PASS U section order: lead, today, explainer, blind spot
+PASS U day cards stand in the day's order
+PASS U count line names the whole day
+PASS U blind stream carries the older blind story only
+PASS U fall carries the older story and no day story
+PASS U no full take on the home page
+PASS U no full check note on the home page
+PASS U no lane list on the home page
+PASS U blindspot day card carries the one-line statement
+PASS U day card carries image, credit, and date
+PASS U full card keeps its take, check note, and lane list
+PASS V named set larger than the governor admitted whole
+PASS V every catch-up admission carries the catch-up basis
+PASS V articles ride with the admitted stories
+PASS V incomplete record holds its article for the record
+PASS V standing named story takes its article completion
+PASS V named ids accounted on the face of the run
+PASS V catch-up counts stand apart from the cycle counts
+PASS V catch-up admissions stand in the admission day's set
+PASS V an unnamed run over the same bench stays capped
+PASS W record missing only the image is refused with the image leg named
+PASS W record missing only the sources is refused with the sources leg named
+PASS W record missing only the date is refused with the date leg named
+PASS W record missing only the commentary is refused with the commentary leg named
+PASS W complete record passes the publish gate whole
+PASS X wide source crops to the card slot's exact size
+PASS X wide source crops to the head slot's exact size
+PASS X tall source crops to the card slot's exact size
+PASS X tall source crops to the head slot's exact size
+PASS X matching source resizes straight to the head slot
+PASS X matching source still fits the card slot exactly
+PASS X step produces derivatives for the pictured story
+PASS X produced derivatives stand at the slots' exact sizes
+PASS X unfetchable-named: the non-image source names its story on the fallback road
+PASS X slot sources read the derivatives in each slot
+PASS X fallback story renders its standing address
+PASS Y empty bench fires on the one condition
+PASS Y a picked unpublished record clears the condition
+PASS Y a pool with no pictured story never raises it
+PASS Y a day admitted whole reads day complete, not empty bench
+PASS Y bench counts ride the cycle report
+PASS Z qualifying record publishes through the fast road
+PASS Z fast admissions count apart from the cycle count
+PASS Z nothing else in the run's set moves
+PASS Z a record missing a gate leg is refused with the leg named
+PASS Z a record below the importance floor is refused on its standing
+PASS Z an outlet outside the independent outlets of record is refused on its source
+PASS Z an outlet among the independent outlets of record qualifies
+PASS Z named ids outside the picked set are admitted never and named
+PASS AA overlay description is the served description
+PASS AA overlay date completes the bare month
+PASS AA overlay headline is the served headline
+PASS AA story page head carries the overlay description whole
+PASS AA story page schema carries the completed date
+PASS AA story page carries the cured headline standing
+PASS AA record headline stands nowhere on the story page
+PASS AA no overlay entry serves the stored fields unchanged
+PASS AA hub page carries the front card as its share image
+PASS AA good-news page carries the front card as its share image
+PASS AA blindspots page carries the front card as its share image
+PASS AA spanning-word summary serves whole and takes no under-band entry
+PASS AA description of record under the floor is named and unexcused
+PASS AA summary road under the floor with a sentence end in the window stands unexcused
+PASS AA run-short summary road standing is named under the band and excused
+PASS AA in-band description takes no under-band entry
+PASS AA a description ending a sentence is whole
+PASS AA a description cut mid-thought is not whole
+PASS AA no Google Fonts host stands in the CSS or a rendered page
+PASS AA the CSS declares both families from the site's own assets
+PASS AB sentence end inside the window as served is the cut
+PASS AB no sentence end inside the window runs short from the last one before it
+PASS AB summary with no sentence end serves whole, named not cut
+PASS AB description of record serves uncut past the ceiling
+PASS AC template commentary is named as template
+PASS AC template record is refused with the commentary leg named
+PASS AC the closing note alone trips the match
+PASS AC a real Take passes the commentary leg whole
+PASS AC one echoed boilerplate line alone does not trip the match
+PASS AC an empty commentary fails the leg as before
+PASS AD the footer carries the follow block
+PASS AD every verified profile stands linked in the block
+PASS AD every link in the block stands in the verified set
+PASS AD no held or gated host stands in the block
+{"fixture_failures": []}

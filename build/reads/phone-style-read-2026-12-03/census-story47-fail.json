@@ -1,0 +1,72 @@
+{
+ "figures": [
+  {
+   "i": 0,
+   "cls": "story-img lead",
+   "src": "https://trenbuzz.com/wp-content/uploads/2026/11/21DC-HOMELESS-fmtb-superJumbo-683x1024.avif",
+   "figureDisplay": "none",
+   "inlineStyle": "display: none;",
+   "cardHidden": false,
+   "rectH": 0,
+   "rectW": 0,
+   "slotH": 0,
+   "complete": true,
+   "natural": "0x0"
+  },
+  {
+   "i": 1,
+   "cls": "story-img",
+   "src": "https://immigration-analytics.com/wp-content/uploads/2026/12/Federal-Enforcement-Vehicles-Under-Elevated-Train-Tracks.jpg",
+   "figureDisplay": "none",
+   "inlineStyle": "display: none;",
+   "cardHidden": false,
+   "rectH": 0,
+   "rectW": 0,
+   "slotH": 0,
+   "complete": true,
+   "natural": "0x0"
+  },
+  {
+   "i": 2,
+   "cls": "story-img",
+   "src": "https://ppc.land/content/images/2026/11/epic-foia-lawsuit-odni-section-702-fisc-ruling-chained-filing-cabinet-clerk.jpg",
+   "figureDisplay": "none",
+   "inlineStyle": "display: none;",
+   "cardHidden": false,
+   "rectH": 0,
+   "rectW": 0,
+   "slotH": 0,
+   "complete": true,
+   "natural": "0x0"
+  },
+  {
+   "i": 3,
+   "cls": "story-img",
+   "src": "https://ppc.land/content/images/size/w1200/2026/11/ftc-amazon-monopoly-trial-buy-box-pricing-rules-department-store-pedestal.jpg",
+   "figureDisplay": "none",
+   "inlineStyle": "display: none;",
+   "cardHidden": false,
+   "rectH": 0,
+   "rectW": 0,
+   "slotH": 0,
+   "complete": true,
+   "natural": "0x0"
+  },
+  {
+   "i": 4,
+   "cls": "story-img",
+   "src": "https://news.followyourwill.com/assets/cards/card-119.png",
+   "figureDisplay": "none",
+   "inlineStyle": "display: none;",
+   "cardHidden": false,
+   "rectH": 0,
+   "rectW": 0,
+   "slotH": 0,
+   "complete": true,
+   "natural": "0x0"
+  }
+ ],
+ "docH": 5124,
+ "hiddenCards": 0,
+ "totalCards": 4
+}

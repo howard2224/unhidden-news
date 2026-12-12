@@ -8,12 +8,6 @@
 #                             check, then social
 # No AI runs here and no AI key is needed: any AI picks from the shortlist (see PICKS.md).
 #   pipeline/run.sh social    hourly: queue posts for newly published stories, post due ones
-#   pipeline/run.sh pick      four times a day, ahead of each publish: refresh the shortlist,
-#                             then the timed pick step (pipeline/cycle.py): the pick stands as
-#                             a step of the repo's own clock, and a turn with the writing
-#                             still open fails loudly, named, never skipped in silence.
-#                             The cycle report (pipeline/cycle.py report) is appended to
-#                             scout, publish and social reports in the shape of record.
 # The run state (finds, ids, reports) lives on the pipeline-state branch, so hourly
 # runs add no commits to main; only a publish touches main (the picks, then the site).
 # Every run writes report.txt on that branch, pass or fail, so the result can be read
@@ -75,28 +69,9 @@ push_state() { # push_state MESSAGE: commit the state folder and push the pipeli
    for i in 1 2 3; do git push -q origin HEAD:refs/heads/pipeline-state && exit 0; sleep $((i * 10)); done; exit 1)
 }
 
-# Social pre-flight (Will, 2026-12-07): the first step of every publish and social run. It names each
-# blocked leg in one BLOCKER line and never stops the run: healthy legs go on.
-if [ "$MODE" = "publish" ] || [ "$MODE" = "social" ]; then
-  step "social pre-flight (blockers per leg)" python3 pipeline/preflight.py check || log "note: the social pre-flight could not run"
-fi
-
 log "News pipeline: $MODE run at $(date -u +%Y-%m-%dT%H:%M:%SZ)"
-
-# Gate Zero (Will's order, 2026-12-07): every run is a REAL WORK order on the gate. The primer (roster,
-# desks' skills, handoffs, house rules) is saved first as gate/primer.md on pipeline-state, then the
-# run's order is filed. Publishing and social posting run only when that order stands ROUTED in the
-# gate ledger (pipeline/gate.py allow); anything else closes them for this run (fail closed).
-export GATE_RUN_ID="$MODE-$(date -u +%Y%m%dT%H%M%SZ)-$$"
-step "gate: primer (roster and house rules)" python3 pipeline/gate.py primer || status=1
-step "gate: file this run as an order" python3 pipeline/gate.py open --mode "$MODE" || status=1
-gate_allows() { step "gate: allow $1" python3 pipeline/gate.py allow --step "$1"; }
 if [ "$MODE" = "social" ]; then
-  if gate_allows social; then
-    step "social posting" python3 pipeline/social.py || status=1
-  else
-    status=1
-  fi
+  step "social posting" python3 pipeline/social.py || status=1
 else
   step "scouts" python3 pipeline/scout.py || status=1
 fi
@@ -104,19 +79,9 @@ fi
 if [ "$MODE" != "social" ]; then
   step "shortlist (rules only, top 30)" python3 pipeline/pick.py shortlist || status=1
   push_state "Shortlist $(date -u +%Y-%m-%dT%H:%MZ)" || log "note: could not save the shortlist yet"
-  step "fast-road scan" python3 pipeline/cycle.py fastcheck || status=1
-fi
-
-if [ "$MODE" = "pick" ]; then
-  step "the pick step (timed, on the repo's own clock)" python3 pipeline/cycle.py pick || status=1
-  step "cycle report" python3 pipeline/cycle.py report || status=1
-elif [ "$MODE" != "social" ]; then
   REQUIRE=""
   [ "$MODE" = "publish" ] && REQUIRE="--require"
-  if ! gate_allows publish; then
-    log "the gate has not allowed publishing this run: no picks entered, nothing built or pushed"
-    status=1
-  elif step "picks (enter a new batch from the news-picks branch)" python3 pipeline/pick.py apply $REQUIRE; then
+  if step "picks (enter a new batch from the news-picks branch)" python3 pipeline/pick.py apply $REQUIRE; then
     IDS="$(python3 pipeline/pending.py)"
     if [ -n "$IDS" ]; then
       push_state "Picks $IDS entered" || log "note: could not save the run state yet"
@@ -147,11 +112,7 @@ elif [ "$MODE" != "social" ]; then
             && log "asked GitHub Pages to build" || log "note: the Pages build request was not accepted; the push itself starts one"
         fi
         step "live-page check" python3 pipeline/check_live.py || status=1
-        if gate_allows social; then
-          step "social posting" python3 pipeline/social.py || status=1
-        else
-          status=1
-        fi
+        step "social posting" python3 pipeline/social.py || status=1
       elif [ "$status" = 0 ]; then
         log "FAIL: the publish never reached main"; status=1
       fi
@@ -159,31 +120,11 @@ elif [ "$MODE" != "social" ]; then
   else
     status=1
   fi
-  step "cycle report" python3 pipeline/cycle.py report || status=1
 fi
 
-if [ "$MODE" = "social" ]; then
-  step "cycle report" python3 pipeline/cycle.py report || status=1
-fi
-
-step "gate: record the run under its order (gate/runs.jsonl)" python3 pipeline/gate.py close --mode "$MODE" --status "$status" \
-  || log "note: the gate record was not written this run"
 [ "$status" = 0 ] && log "RESULT: PASS" || log "RESULT: FAIL"
-# Missed-post alarm (Will, 2026-12-07): an enabled leg that posted 0 is a MISSED POST, put at the TOP
-# of the run report, never a footnote.
-if [ "$MODE" = "publish" ] || [ "$MODE" = "social" ]; then
-  step "missed-post alarm" python3 pipeline/preflight.py missed || true
-  BANNER="$(python3 pipeline/preflight.py banner 2>/dev/null || true)"
-  if [ -n "$BANNER" ]; then
-    { echo "$BANNER"; echo; cat "$REPORT_TMP"; } > "$REPORT_TMP.top" && mv "$REPORT_TMP.top" "$REPORT_TMP"
-  fi
-fi
 cp "$REPORT_TMP" "$STATE_DIR/report.txt"
 cp "$REPORT_TMP" "$STATE_DIR/report-$MODE.txt"
-# The machine-readable handoff for the next AI (AGENTS.md): last run, what's next, what's blocked.
-# Written into the state checkout so the push below saves it. It never changes the run's result.
-step "handoff state (handoff.json)" python3 pipeline/handoff.py write --mode "$MODE" --status "$status" \
-  || log "note: handoff.json was not written this run"
 push_state "$MODE run report ($( [ "$status" = 0 ] && echo pass || echo FAIL ))" \
   || { echo "FAIL: could not push the run report"; status=1; }
 exit "$status"

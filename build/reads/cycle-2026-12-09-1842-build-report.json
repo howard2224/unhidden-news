@@ -1,0 +1,252 @@
+{
+  "data_source": "build/input pull slices",
+  "render_only": false,
+  "record_total": 308,
+  "picked": 91,
+  "picked_in_pull": 91,
+  "articles": 89,
+  "bench": {
+    "bench_at_start": 2,
+    "bench_at_start_ids": [
+      351,
+      336
+    ],
+    "pool_unpicked": 217,
+    "pool_unpicked_pictured": 88,
+    "day_admissions": 11,
+    "day_allowance": 12,
+    "bench_empty": false,
+    "day_complete": false
+  },
+  "cycle": {
+    "day": "2026-12-09",
+    "stretch": "daytime",
+    "first_day": false,
+    "share": 5,
+    "share_basis": "daytime stretch: even share of the stretch's remaining allowance over the stretch's remaining cycles",
+    "admitted_story_ids": [
+      351,
+      336
+    ],
+    "held_story_ids": [],
+    "articles_landed_ids": [
+      351,
+      336
+    ],
+    "articles_held_for_record": [
+      278,
+      274
+    ],
+    "articles_held_missing": {
+      "278": [
+        "image"
+      ],
+      "274": [
+        "image"
+      ]
+    },
+    "articles_held_template_commentary": [],
+    "articles_held_for_cadence": [],
+    "day_story_admissions": 7,
+    "day_article_landings": 13,
+    "bench": {
+      "bench_at_start": 2,
+      "bench_at_start_ids": [
+        351,
+        336
+      ],
+      "pool_unpicked": 217,
+      "pool_unpicked_pictured": 88,
+      "day_admissions": 11,
+      "day_allowance": 12,
+      "bench_empty": false,
+      "day_complete": false
+    }
+  },
+  "front_page_day": {
+    "standing": 12,
+    "picked_today": 12
+  },
+  "weave": {
+    "pages": 98,
+    "orphans": 0,
+    "dead_ends": 0,
+    "unreachable": 0,
+    "max_depth": 1
+  },
+  "unpicked": 217,
+  "stories": 91,
+  "proven": 67,
+  "unconfirmed": 24,
+  "story_pages": 91,
+  "hubs": {
+    "Courts & Filings": 27,
+    "Good News": 4,
+    "Money & Power": 16,
+    "Science & Tech": 15,
+    "World & Underreported": 29
+  },
+  "sitemap_entries": 98,
+  "news_sitemap_entries": 4,
+  "feed_items": 30,
+  "registry_size": 363,
+  "signup_open": false,
+  "images_rendering": 91,
+  "images_without": 0,
+  "images_by_road": {
+    "record": 81,
+    "overlay": 3,
+    "card": 7
+  },
+  "images_suppressed_no_credit": [],
+  "images_resized": 84,
+  "resize_fallbacks": {},
+  "link_integrity_checked": 2634,
+  "descriptions_whole": 91,
+  "descriptions_truncated_under_old_cut": 1,
+  "meta_descriptions_from_record": 65,
+  "meta_descriptions_from_overlay": 61,
+  "meta_descriptions_without_record": [
+    81,
+    83,
+    119,
+    121,
+    122,
+    138,
+    145,
+    163,
+    187,
+    219,
+    224,
+    260,
+    274,
+    276,
+    278,
+    299,
+    306,
+    336,
+    350,
+    351,
+    100001,
+    100002,
+    100003,
+    100004,
+    100005,
+    100007
+  ],
+  "meta_descriptions_trimmed": 25,
+  "meta_descriptions_in_band": 90,
+  "meta_descriptions_under_band": [
+    {
+      "id": 81,
+      "served_length": 133,
+      "excused": true
+    },
+    {
+      "id": 83,
+      "served_length": 97,
+      "excused": true
+    },
+    {
+      "id": 121,
+      "served_length": 144,
+      "excused": true
+    },
+    {
+      "id": 122,
+      "served_length": 115,
+      "excused": true
+    },
+    {
+      "id": 145,
+      "served_length": 120,
+      "excused": true
+    },
+    {
+      "id": 260,
+      "served_length": 94,
+      "excused": true
+    },
+    {
+      "id": 274,
+      "served_length": 127,
+      "excused": true
+    },
+    {
+      "id": 276,
+      "served_length": 16,
+      "excused": true
+    },
+    {
+      "id": 350,
+      "served_length": 122,
+      "excused": true
+    },
+    {
+      "id": 351,
+      "served_length": 101,
+      "excused": true
+    },
+    {
+      "id": 100001,
+      "served_length": 117,
+      "excused": true
+    },
+    {
+      "id": 100002,
+      "served_length": 91,
+      "excused": true
+    },
+    {
+      "id": 100004,
+      "served_length": 138,
+      "excused": true
+    },
+    {
+      "id": 100005,
+      "served_length": 98,
+      "excused": true
+    },
+    {
+      "id": 100007,
+      "served_length": 76,
+      "excused": true
+    }
+  ],
+  "meta_descriptions_no_sentence_end_cut": [
+    336
+  ],
+  "descriptions_not_whole": [],
+  "descriptions_not_whole_count": 0,
+  "template_commentary_ids": [
+    219,
+    220,
+    221,
+    223,
+    224,
+    225,
+    226,
+    227,
+    228,
+    230,
+    231,
+    232,
+    233,
+    234,
+    237,
+    239,
+    240,
+    249,
+    250,
+    251,
+    252,
+    253,
+    254
+  ],
+  "template_commentary_count": 23,
+  "reader_dates_standing": 91,
+  "census_failures": [
+    "336:article-meta-description-band"
+  ]
+}
+FAIL: census mismatch

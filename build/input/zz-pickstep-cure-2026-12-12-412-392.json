@@ -1,0 +1,62 @@
+{
+ "data": {
+  "articles": [
+   {
+    "aim_attention": false,
+    "beat": "World & Underreported",
+    "commentary": "Twenty dead in one strike, announced by the president himself, a day after a drone went for his helicopter. Dissidents who broke from the peace deal now work beside the Gulf Clan, and the line between guerrilla war and cartel war keeps getting thinner. The state calls it Dunkirk. The names of the twenty are not in the announcement, and that is where the next questions start.",
+    "country": "Colombia",
+    "covered_by": "News Central TV",
+    "created_at": "2026-12-11T12:14:43.226Z",
+    "fetched_at": "2026-12-11T12:14:43.226Z",
+    "headline": "Colombia says an airstrike on a camp in Antioquia killed 20 FARC dissidents working with the Gulf Clan cartel",
+    "id": 412,
+    "image_alt": "Colombian President Abelardo de la Espriella, wearing a black cap with a tiger emblem, speaks with both hands raised in front of a tiger backdrop.",
+    "image_credit": "News Central TV",
+    "image_url": "https://newscentraltv.com/wp-content/uploads/2026/08/abelardo-de-la-espriella.webp",
+    "importance": 8,
+    "is_blindspot": true,
+    "mark": "Proven",
+    "meta_description": null,
+    "missed_groups": "Western outlets, Asian outlets, Russian state outlets, Middle Eastern & Turkish outlets, African outlets, Global South outlets, Witness / firsthand sources, Local newsrooms",
+    "picked_date": "2026-12-12",
+    "published_date": "2026-12-11",
+    "region_group": "Latin American",
+    "site_pick": true,
+    "source_name": "News Central TV",
+    "source_type": "outlet",
+    "source_url": "https://newscentraltv.com/colombian-president-announces-killing-of-20-farc-dissidents/",
+    "summary": "Colombia says an airstrike on a camp in Antioquia killed 20 FARC dissidents working with the Gulf Clan cartel, and two more fighters were captured there. News Central TV reports President Abelardo de la Espriella saying two more surrendered in the operation he called Dunkirk, in northwestern Antioquia, a day after a drone attack targeted his helicopter.",
+    "verification_note": "Could not be checked to the current standard: this story carries a Proven mark from the earlier feed, where its report named a primary source, but the receipt itself has not been re-checked here. Treat that mark as News Central TV's claim, not our check — open the source link and check the receipt yourself."
+   },
+   {
+    "aim_attention": false,
+    "beat": "World & Underreported",
+    "commentary": "Voluntary is the word doing the heavy lifting here. The UN agency built to protect migrants is helping the EU border force take a bigger share of sending them back, and an Italian official says the end goal is Frontex running returns whole. The safeguards IOM says it applies are not applied the same way by Frontex, by IOM's own account. When the helper and the enforcer merge, the person being returned is the one who loses the difference.",
+    "country": "Italy",
+    "covered_by": "The New Humanitarian",
+    "created_at": "2026-12-11T00:16:47.084Z",
+    "fetched_at": "2026-12-11T00:16:47.084Z",
+    "headline": "The UN migration agency is helping Frontex, the EU border force, take a bigger share of Italy's so called voluntary migrant returns",
+    "id": 392,
+    "image_alt": "A white Frontex patrol vessel with orange trim and FRONTEX signage on its cabin sits docked at the port of Crotone, Italy, under a blue sky.",
+    "image_credit": "Francesco Placco, via Wikimedia Commons",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Imbarcazione_Frontex_al_porto_di_Crotone.jpg",
+    "importance": 8,
+    "is_blindspot": true,
+    "mark": "Proven",
+    "meta_description": "The UN migration agency is helping Frontex, the EU border force, take a bigger share of Italy's so called voluntary migrant returns under a new contract.",
+    "missed_groups": "Asian outlets, Russian state outlets, Middle Eastern & Turkish outlets, African outlets, Latin American outlets, Global South outlets, Witness / firsthand sources, Local newsrooms",
+    "picked_date": "2026-12-12",
+    "published_date": "2026-12-10",
+    "region_group": "Western",
+    "site_pick": true,
+    "source_name": "The New Humanitarian",
+    "source_type": "outlet",
+    "source_url": "https://www.thenewhumanitarian.org/analysis/2026/12/10/iom-helps-frontex-expand-its-role-italy-voluntary-migrant-returns",
+    "summary": "The UN migration agency is helping Frontex, the EU border force, take a bigger share of Italy's so called voluntary migrant returns under a new contract. The New Humanitarian's December 10, 2026 investigation reports a government tender and an IOM spokesperson on Frontex post-arrival help rising from 5 percent of IOM managed return cases toward a possible 10 percent under a new contract expected in early 2027, an Interior Ministry official saying the long term EU goal is Frontex in charge of returns and reintegration whole, and IOM safeguards that Frontex does not apply the same way.",
+    "verification_note": "Could not be checked to the current standard: this story carries a Proven mark from the earlier feed, where its report named a primary source, but the receipt itself has not been re-checked here. Treat that mark as The New Humanitarian's claim, not our check — open the source link and check the receipt yourself."
+   }
+  ]
+ }
+}

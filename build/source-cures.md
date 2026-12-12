@@ -902,6 +902,32 @@ the failed 00:42 cycle cure of 2026-12-12 for the
 completion build, and the run's verdict rides on
 the served pages read back whole.
 
+## Standing entry (story 412, 2026-12-12)
+
+The Writing gate's filing of 2026-12-12
+(news-story-412-description-gate-thoth-2026-12-12.md)
+stands as one entry, carrying a
+meta_description only. Story 412 stands as one
+of the 06:42 cycle's two held articles: the
+story page stood on the site from the cycle
+while the article waited on the image leg and
+the description leg. Story 412, Colombia
+saying an airstrike on a camp in Antioquia
+killed 20 FARC dissidents working with the
+Gulf Clan cartel, and two more fighters were
+captured there, carries a record with no
+stored meta_description, so the gate text was
+written whole from the record's summary as the
+News desk supplied it, and passed at the gate
+on the served measure: 153 served, in band.
+The claim stands as Colombia's saying, as the
+record carries it. No apostrophe stands in the
+text, so the raw and served counts are the
+same. The entry stands filed under the 06:42
+cycle cure of 2026-12-12 for the completion
+build, and the run's verdict rides on the
+served page read back whole.
+
 ## Standing to land through this road
 
 Further batches of the gate's rewrites (the queue behind this

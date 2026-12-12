@@ -1,19 +1,30 @@
 {
-  "batch_id": "2026-12-12T00:50Z",
-  "picked_at": "2026-12-12T00:55:45Z",
+  "batch_id": "2026-12-12T06:50Z",
+  "picked_at": "2026-12-12T06:56:08Z",
   "picked_by": "Claude (scheduled pick run)",
-  "shortlist_id": "2026-12-11T16:27Z",
+  "shortlist_id": "2026-12-12T05:46Z",
   "picks": [
     {
-      "key": "d9a52c148babfc46",
-      "headline": "A graft court orders the arrest of Gardiola, daughters and ex-public works officials over misused public money",
-      "summary": "The Sandiganbayan, a court that hears graft cases, ordered the arrest of Gardiola and Gardiola's daughters on malversation and graft charges, Rappler reports. Malversation means misusing public money. The warrants, plus orders barring them from leaving, also cover a private contractor and several former officials of a district engineering office in Bulacan (DPWH-Bulacan 1st District). Rappler's short summary doesn't say how much money is involved or which projects it was meant for.",
-      "take": "Public works money, a private contractor and the officials who were supposed to guard it, all named in one stack of warrants. Funny how the builder and the watchdog keep turning up in the same paperwork. Who else signed off before a court had to step in?",
+      "key": "f5393c46c104b6d1",
+      "headline": "The UAE paid a firm run by top Democratic insiders to lobby lawmakers over its support for a militia in Sudan's war",
+      "summary": "People in Sudan are living through a war, and Drop Site News reports that the United Arab Emirates (UAE) backs one side, a militia called the RSF that the outlet calls genocidal. Former top Democratic operatives were paid to represent the UAE government while they lobbied lawmakers about that support, Drop Site reports. It matters because the people shaping what lawmakers hear about a war may be working for a foreign government. Drop Site is the only outlet carrying this so far, and we don't know yet what the firm or the lawmakers say.",
+      "take": "Funny how a war half a world away can still be a nice payday for well-connected people in Washington. One outlet noticed. Everybody else was apparently busy.",
       "beat": "World & Underreported",
       "importance": 7,
-      "why": "Ground report from one outlet only: arrests reach a contractor and the officials meant to watch the money.",
+      "why": "Foreign money buying access on a war, carried by one outlet only, no wire.",
       "image_fits": true,
-      "image_note": "Real Rappler photograph of the Sandiganbayan Centennial Building, representative of the court that issued the warrants."
+      "image_note": "Real Getty photograph of a US congressman talking to reporters at the Capitol, representative of the lawmakers who were lobbied."
+    },
+    {
+      "key": "d9fa3b2f7ef1eb81",
+      "headline": "North Carolina settles with teens who say they were locked in a cell almost 24 hours a day",
+      "summary": "Three teenagers, ages 15 to 17, sued North Carolina in 2024 over the Cabarrus Juvenile Detention Center, and one said he spent about 23 hours and 50 minutes a day in his cell for about two months, with a 10-minute shower and weeks without schoolwork. A federal judge in Greensboro verbally approved a settlement, Courthouse News reports: locking kids in their rooms is capped at 24 hours, can't be used as punishment for breaking rules, and comes with meals outside their rooms, school, showers, mental health care and an outside monitor for five years. It matters because these are kids in the state's care, and this is the line the state just agreed not to cross. The state denies it used solitary confinement this way, and the written order isn't out yet.",
+      "take": "The state says it never kept kids in solitary for long stretches. It just agreed to rules against the thing it says it never did.",
+      "beat": "Courts & Filings",
+      "importance": 7,
+      "why": "Children kept in near-total isolation; only a couple of outlets carried the settlement, no wire.",
+      "image_fits": true,
+      "image_note": "Real Courthouse News photograph of the federal courthouse in Greensboro, representative of the court that approved the deal."
     },
     {
       "key": "1cc793e12dde406a",
@@ -27,6 +38,39 @@
       "image_note": "Real Getty photograph of the US Treasury Department building, representative of US money rules."
     },
     {
+      "key": "d9a52c148babfc46",
+      "headline": "A graft court orders the arrest of Gardiola, daughters and ex-public works officials over misused public money",
+      "summary": "The Sandiganbayan, a court that hears graft cases, ordered the arrest of Gardiola and Gardiola's daughters on malversation and graft charges, Rappler reports. Malversation means misusing public money. The warrants, plus orders barring them from leaving, also cover a private contractor and several former officials of a district engineering office in Bulacan (DPWH-Bulacan 1st District). Rappler's short summary doesn't say how much money is involved or which projects it was meant for.",
+      "take": "Public works money, a private contractor and the officials who were supposed to guard it, all named in one stack of warrants. Funny how the builder and the watchdog keep turning up in the same paperwork. Who else signed off before a court had to step in?",
+      "beat": "World & Underreported",
+      "importance": 7,
+      "why": "Ground report from one outlet only: arrests reach a contractor and the officials meant to watch the money.",
+      "image_fits": true,
+      "image_note": "Real Rappler photograph of the Sandiganbayan Centennial Building, representative of the court that issued the warrants."
+    },
+    {
+      "key": "7eb48afd1d89017b",
+      "headline": "In one week, three new federal ways to track where people are came out, and two point at immigration",
+      "summary": "This is a pattern our scouts spotted, not one story any outlet reported. The Washington Sun reported that the Agriculture Department (USDA) quietly began tracking the daily locations of about 13,000 of its own workers on a platform built by Palantir; the House text of the 2027 defense bill would put a new data-sharing center inside the investigative arm of ICE, the immigration enforcement agency, which Mother Jones says could reach store license-plate camera data; and The Intercept reported that Border Patrol was asked to build an app to find US citizens with felony warrants. It matters because each one is a new way for the government to know where specific people are, and each was covered on its own. We don't know whether these efforts are connected at all, and nobody has put them side by side until now.",
+      "take": "One tracking tool is a story. Three in one week starts to look like a hobby.",
+      "beat": "Science & Tech",
+      "importance": 6,
+      "why": "Pattern across three separately covered surveillance items that no outlet has tied together; labeled as a pattern.",
+      "image_fits": true,
+      "image_note": "Real AP photograph (Tom Williams/AP) of the Agriculture Secretary at a news conference, related to the USDA tracking part."
+    },
+    {
+      "key": "7c87dc3bd0a2d6c5",
+      "headline": "Georgia's lawmakers rushed through a surrogacy ban, and doctors say stored embryos are now stuck in limbo",
+      "summary": "Fertility doctors in Georgia, the country, warn that embryos already in storage are now in limbo after lawmakers banned surrogacy in a fast-tracked vote that caught clinics off guard, OCCRP reports. Lawmakers say the ban stops trafficking and exploitation, and critics question why the vote was rushed. It matters because a rule passed in a hurry is now deciding what happens to embryos that already exist. We don't know yet what will happen to those embryos or to the people waiting on them.",
+      "take": "If the ban is about protecting people, it's odd nobody had time to figure out what happens to the embryos already in the freezer. Fast votes make for slow cleanups.",
+      "beat": "Money & Power",
+      "importance": 6,
+      "why": "A rushed law that left clinics and stored embryos with no plan; one outlet carried it.",
+      "image_fits": true,
+      "image_note": "Real credited photograph (Marcin Konsek, via Wikimedia) of the Georgian Parliament building in Tbilisi, representative of the lawmakers who voted."
+    },
+    {
       "key": "88dffffba25addf7",
       "headline": "Court seizes properties tied to a manager accused of diverting ₦1.5bn (about $1.1M) from a Borno company",
       "summary": "A court has ordered properties forfeited, meaning handed over, that are linked to an alleged ₦1.5 billion (about $1.1 million) fraud at a company in Borno, Premium Times reports. The EFCC, the agency that investigated, says the company's sales manager took money from sales paid by various customers and moved it into his personal accounts. Premium Times' summary doesn't name the company or the manager, or say whether the company gets any of the money back.",
@@ -38,17 +82,6 @@
       "image_note": "Real file photograph of EFCC officers in their red vests, representative of the agency that investigated."
     },
     {
-      "key": "062a603b78e50c63",
-      "headline": "US regulator sues a Kazakh tycoon's Freedom Holding, saying it hid nearly $4 billion it owes from investors",
-      "summary": "Investors are the people at stake here. The US Securities and Exchange Commission (SEC), a federal regulator, says in a civil suit that Freedom Holding and its founder, a Kazakh tycoon, misled investors and kept quiet about money the company owes, which has grown to nearly $4 billion, OCCRP reports. A civil suit is a lawsuit, not criminal charges, and the company denies the allegations. OCCRP's summary doesn't say how much investors lost or what the SEC wants back.",
-      "take": "Nearly $4 billion in money owed, allegedly kept out of investors' view. The company says it did nothing wrong, which is what everyone says right before the paperwork comes out. If the SEC is right, who was that silence for?",
-      "beat": "Money & Power",
-      "importance": 7,
-      "why": "Investigative outlet; a big hidden-debt claim against a powerful founder.",
-      "image_fits": true,
-      "image_note": "Real photograph of the SEC seal on the agency's building, representative of the regulator suing."
-    },
-    {
       "key": "a691338de7f15a9a",
       "headline": "Man accused of posing as Dubai's crown prince to con a woman out of €3M (about $3.2M) faces court in Nigeria",
       "summary": "A Romanian woman was allegedly tricked out of 3 million euros (about $3.2 million) by a man pretending to be Dubai's Crown Prince, OCCRP reports. Nzube Henry Ikeji and three other men were arraigned, meaning formally charged in court, in Nigeria on fraud and money laundering charges. It came after an OCCRP documentary earlier this year confronted Ikeji with the allegations. OCCRP's summary doesn't say whether any of the money has been found.",
@@ -58,6 +91,17 @@
       "why": "Charges that followed an investigative documentary; a victim and a money trail.",
       "image_fits": true,
       "image_note": "Real photograph of a laptop showing video of the accused man, from OCCRP's documentary."
+    },
+    {
+      "key": "062a603b78e50c63",
+      "headline": "US regulator sues a Kazakh tycoon's Freedom Holding, saying it hid nearly $4 billion it owes from investors",
+      "summary": "Investors are the people at stake here. The US Securities and Exchange Commission (SEC), a federal regulator, says in a civil suit that Freedom Holding and its founder, a Kazakh tycoon, misled investors and kept quiet about money the company owes, which has grown to nearly $4 billion, OCCRP reports. A civil suit is a lawsuit, not criminal charges, and the company denies the allegations. OCCRP's summary doesn't say how much investors lost or what the SEC wants back.",
+      "take": "Nearly $4 billion in money owed, allegedly kept out of investors' view. The company says it did nothing wrong, which is what everyone says right before the paperwork comes out. If the SEC is right, who was that silence for?",
+      "beat": "Money & Power",
+      "importance": 7,
+      "why": "Investigative outlet; a big hidden-debt claim against a powerful founder.",
+      "image_fits": true,
+      "image_note": "Real photograph of the SEC seal on the agency's building, representative of the regulator suing."
     },
     {
       "key": "f04d1376f191d2c5",
@@ -82,5 +126,5 @@
       "image_note": "Real side-by-side police and file photographs of the trafficker, from OCCRP."
     }
   ],
-  "passed_over": "Left out: the Katsina story on food for malnourished children sold in markets (its photo looks AI-made, so it waits for a real photograph); Justice Department releases, EFF posts and 404 Media items whose images are logos, banners or screenshots; thin items with only a title (South Sudan cheat sheet, 1MDB date, ICE detention, Basti Roque lookout); and merch and routine announcements."
+  "passed_over": "Carried forward the 7 picks of batch 2026-12-12T00:50Z, which was never entered because publishing was closed, so this batch replaces it whole. Left out until a real photograph stands: the EPA archive shutdown, the Carnival pollution settlement and the GAO White House lobbying ruling (agency logos), the Pinochet agent files (a database screenshot), the Niger State miners panel follow-up (photo of unknown origin), the Indonesian coal offshore files (banner not confirmed as a photograph) and the Greek Predator spyware testimony (stock image, also widely covered). Thin items with only a title or one line (ICE release choices, Malaysian clinic probe, pastor sentencing, diamond mine whistleblower) and routine releases and merch also left out."
 }

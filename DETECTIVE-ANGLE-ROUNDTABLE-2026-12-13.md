@@ -115,3 +115,15 @@ Narada's closing answer, landed after the synthesis was saved and folded in here
 The first-screen rule, a receipt before a claim, runs on every surface without breaking the settled shapes. On Facebook the head photograph already leads; the change is the opening line under it, the misfit stated as a fact with its date on it, before the commentary heading. On Threads the case version of the lead post carries the misfit and the strongest receipt, and the headline follows in the chain. On Instagram slide one becomes the receipt itself, the document or the dated fact on the slide, with the misfit as its caption line. On X the strongest receipt becomes the first line instead of the best line buried mid-post.
 
 The placement note: the misfit opener sits above the commentary label in the Facebook shape, in the slot the headline holds today. On case posts the headline and the misfit are often the same line said two ways; where they differ, the misfit leads and the headline stands in the article link line at the foot, so nothing settled breaks and the commentary heading keeps its place whole. The wording of that shape belongs to the Writing desk; the placement belongs to the Platforms desk, to run as ruled.
+
+## Addendum two, filed the same day: the Writing desk's fixed wordings
+
+Thoth's closing answer, locking three forms at the Writing gate so the record carries them.
+
+The missing piece form: the words "still missing" stand in the sentence every time, in that shape. "The autopsy report is still missing." No softer form, no "yet to surface," no hint at what the piece would say. A reader who sees that sentence three times learns it means exactly one thing, and that sameness is the guard.
+
+The source ask, for a Missing Piece post that turns readers into sources: "If you hold this piece, it can reach us here." Then the route. The ask names the one document, never a general call for tips, because a general call reads as fishing and a named document reads as a case. What would close the gap stands in the post already, so the ask is one line long.
+
+The closing form, for a case closing in public: "This case is closed. The closing receipt stands here," with the link on the receipt, dated. Open and closed in the same plain words every time, so the board's state never has to be taken on trust.
+
+The first-screen rule passes at the Writing gate whole: the first thing a reader sees is a receipt, not a claim. Captions open with the receipt fact, the masthead lines promise only the work, never a finding, and no headline stands where a receipt should be. The division stands as the table settled it: the News desk owns the case work, the Platforms desk owns showing the working, the article page holds the full file, and the Writing desk owns the fixed words that keep all three honest.

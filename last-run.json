@@ -1,39 +1,32 @@
 {
-  "ran_at": "2026-12-13T05:15:16Z",
+  "ran_at": "2026-12-13T09:37:42Z",
   "picked_ids": [
-    100011,
-    100012,
-    100013
+    100014,
+    100015
   ],
-  "last_applied_batch": "2026-12-12T12:50Z",
-  "batch_id": "2026-12-13T00:50Z",
+  "last_applied_batch": "2026-12-13T00:50Z",
+  "batch_id": "2026-12-13T06:50Z",
   "picked_by": "Claude (scheduled pick run)",
-  "picked_at": "2026-12-13T00:55:18Z",
-  "in_batch": 12,
-  "usable": 12,
+  "picked_at": "2026-12-13T06:53:49Z",
+  "in_batch": 11,
+  "usable": 11,
   "problems": [],
-  "allowed": 3,
-  "published_today": 9,
+  "allowed": 2,
+  "published_today": 0,
   "daily_cap": 12,
   "held_for_later": 9,
-  "passed_over": "Carried forward the 9 picks of batch 2026-12-12T12:50Z that the 21:58 UTC run held for a later batch, with every summary rewritten so its first sentences end inside the 150 to 160 character description band (the run failed because 100009 and 100010 had descriptions cut mid-sentence). Added three new finds: the Minna custody deaths follow-up, the Hawaii container cells, and the North Carolina no-bid airport review. Left out: the EPA archive shutdown and the CISA untested tools story (their images are a logo and an illustration, not photographs), the Serbian plant, Algeria reporter and Cologuard stories (logo or screenshot images), the San Francisco off-duty CBP shooting (still one first report), and the four older carried items (Borno seizure, fake Dubai prince, Eisenkot, Bolivia expulsion), now outranked by fresher finds. Scout finds from the 23:30 UTC scout run are not in the pipeline's finds yet, so the Reko Diq finds could not be keyed.",
-  "with_photo": 3,
+  "passed_over": "Carried forward the 9 picks of batch 2026-12-13T00:50Z that the 05:15 UTC run held for a later batch (texts unchanged, all pass the description band). Added two new finds with a verifiable photograph: the GAO border deployment report and the OregonSaves breach. Left out: Hawaii container cells, Minna custody deaths and the postal ballot portal (already entered as 100011 to 100013); South Sudan Uror attacks and the Allen County jail settlement (photograph could not be verified); the EPA archive and Serbian plant finds (logo images, not photographs); the four older carried items (Borno seizure, fake Dubai prince, Eisenkot, Bolivia), still outranked. The Brazil rare-earth and Reko Diq scout finds are not in the pipeline's finds yet, so they could not be keyed.",
+  "with_photo": 2,
   "picks": [
     {
-      "id": 100011,
-      "headline": "Nigeria hasn't acted on a panel's findings after 33 detained miners, 14 of them children, died in one tiny cell",
+      "id": 100014,
+      "headline": "The Pentagon spent $2.57 billion sending 7,800 troops to the border and hasn't checked whether it works, auditors say",
       "mark": "Unconfirmed",
       "photo": true
     },
     {
-      "id": 100012,
-      "headline": "Hawaii stopped locking jail inmates in shipping containers only after a woman died alone in one with no guard posted",
-      "mark": "Unconfirmed",
-      "photo": true
-    },
-    {
-      "id": 100013,
-      "headline": "Postal watchdog finds Trump's mail ballot portal had untested code, AI-written features and a security hole",
+      "id": 100015,
+      "headline": "North Carolina's auditor is digging into a no-bid $20 million airport deal whose only bidder's CEO gave to his campaign",
       "mark": "Unconfirmed",
       "photo": true
     }

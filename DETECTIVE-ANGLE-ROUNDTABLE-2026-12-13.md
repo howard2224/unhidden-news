@@ -107,3 +107,11 @@ From the Research desk. Standing, paid access to court records instead of huntin
 ## State
 
 This synthesis is PLACED in this repo as the roundtable's record. No part of it stands adopted until Will rules. The masthead pick, the adoption of the angle as standing direction, and the Research desk's needs list wait on Will's word.
+
+## Addendum, filed the same day: the Platforms desk's placement note
+
+Narada's closing answer, landed after the synthesis was saved and folded in here so the record carries it. Both of Bolt's guards are taken whole at the Platforms desk: the missing piece named as missing, in those words, every time, stands as wording in the post shape for case posts, never softened into a tease; and case board discipline stands, cases close in public or they come off the board, because an unmoving case post keeps getting shared as if it were fresh.
+
+The first-screen rule, a receipt before a claim, runs on every surface without breaking the settled shapes. On Facebook the head photograph already leads; the change is the opening line under it, the misfit stated as a fact with its date on it, before the commentary heading. On Threads the case version of the lead post carries the misfit and the strongest receipt, and the headline follows in the chain. On Instagram slide one becomes the receipt itself, the document or the dated fact on the slide, with the misfit as its caption line. On X the strongest receipt becomes the first line instead of the best line buried mid-post.
+
+The placement note: the misfit opener sits above the commentary label in the Facebook shape, in the slot the headline holds today. On case posts the headline and the misfit are often the same line said two ways; where they differ, the misfit leads and the headline stands in the article link line at the foot, so nothing settled breaks and the commentary heading keeps its place whole. The wording of that shape belongs to the Writing desk; the placement belongs to the Platforms desk, to run as ruled.

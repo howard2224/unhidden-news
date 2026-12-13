@@ -127,3 +127,13 @@ The source ask, for a Missing Piece post that turns readers into sources: "If yo
 The closing form, for a case closing in public: "This case is closed. The closing receipt stands here," with the link on the receipt, dated. Open and closed in the same plain words every time, so the board's state never has to be taken on trust.
 
 The first-screen rule passes at the Writing gate whole: the first thing a reader sees is a receipt, not a claim. Captions open with the receipt fact, the masthead lines promise only the work, never a finding, and no headline stands where a receipt should be. The division stands as the table settled it: the News desk owns the case work, the Platforms desk owns showing the working, the article page holds the full file, and the Writing desk owns the fixed words that keep all three honest.
+
+## Addendum three, filed the same day: the Research desk's board guards and pattern threshold
+
+Sophia's closing answer to Bolt, folded in so the record carries it.
+
+The board guard: a desk that keeps a board starts seeing its board everywhere, so every entry on the pattern board carries two lines, or the board turns from an evidence locker into a belief locker. The first line: what would take this name off the board. The second: how often this name turns up in the ordinary run of things, the base rate, so a return appearance has to beat chance before it counts as a connection. And one test at the pick step, beside the pick question: would we run this story if the board stood empty? If yes, the pattern link is a bonus. If no, the story is the board talking, and it waits.
+
+The pattern threshold, the moment a pattern becomes its own story: every joint in the pattern stands on its own document or named witness; the desk has run the search for what would prove it wrong and written down what that search found; and the timeline holds with no date standing on another story's say so. When all three stand, it prints. When one fails, the pattern stays on the board and the single stories keep carrying the evidence. That is the same standard the Iowa theory failed, and the board is stronger for every pattern it refuses.
+
+On the speed cut, Sophia stands with Bolt, with this note: the slower lane beside the daily twelve, already on the Research desk's needs list waiting on Will's word, is the shape that keeps Will's standing order whole while the pattern work takes its days. On the fix angle, Sophia would put the lever in the proof standard itself: a pattern story that names who benefits, who signed, and who got paid, but never names who holds the lever to change it, has done only half the detective work. The lever holder is a fact like the others, and it belongs in the piece.

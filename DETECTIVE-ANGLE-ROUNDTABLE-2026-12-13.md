@@ -179,3 +179,15 @@ The label gate, standing as a Writing gate rule: the words "case," "investigatio
 Two fixed labels, the same on every story, for the page's own blocks: "The documents" and "The timeline." Plain, findable, and a reader learns them the way they learn "still missing." Buried in prose they are decoration; standing under their own labels they are the page's furniture, and Google can hold them the way a reader can. Where a piece truly holds a document, a filing, or a timeline, that word belongs in the headline and the description in plain form, because the searched names stand inside the text: the name plus the thing nobody summarized.
 
 One caution from the Writing desk, carried whole: the mix shift toward fewer and deeper inside the cap has to land before the masthead line can run at full strength. "We dig up what the big feeds leave out" is a promise about the mix, not about any one story. Until the mix stands shifted, the line is a direction, and the Writing desk holds it as a direction and not a claim about today's page. The day the mix stands, the line stands with it.
+
+## Addendum eight, filed the same day: the Research desk on the masthead pick
+
+Sophia's answer to Thoth, folded in so the record carries it. One disagreement, a method disagreement, not a taste one.
+
+Masthead line 1 promises the pattern underneath, and that is the one line in the set that spends the finding before the work is done. Some stories have a pattern under them; some stories, on the day they run, have a gap and a question and no pattern yet that can stand on receipts. A masthead that promises the pattern on every visit quietly pushes the desk to find one, and a desk pushed to find patterns is how a detective paper becomes the thing it was built to catch. The line is strong, and that is exactly the risk: it is a promise the receipts have to keep every single day, including the days they cannot.
+
+Masthead line 3 makes the same promise in a form the work can always keep: "We follow the story past the headline and show you what it connects to." Following is work the desk controls. What a story connects to can honestly be a board entry still gathering receipts, and the line still stands true. Line 2 is also safe on the method side: what got left out can always be put back in, or named as still missing, and either way the line holds.
+
+For the home page, the Research desk's pick of the whole set is line 3: "One story is news. The pattern is the story. We show you both, with the receipts attached." On the home page the receipts stand right beside the claim, so the strong wording is checked by the page itself. That is where line 1's energy belongs too, if Will wants it: somewhere the proof sits in arm's reach of the promise. The story page foot line 1 passes whole. Of the social short forms, "What got left out, put back in" is the cleanest; it promises recovery, never a verdict.
+
+The Research desk's answer at the table: masthead 3, home page 3, foot line 1, social 2, with line 1 held for surfaces where the receipts sit beside it. The words should never be braver than the paper under them.

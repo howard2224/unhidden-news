@@ -1,0 +1,109 @@
+# The Detective Angle: Roundtable Synthesis, 2026-12-13
+
+Will's order, given in the Front-End chat on 2026-12-13: "Do a round table on how to strengthen that angle. We want to uncover hidden information. Like detectives. Hidden patterns to keep the public informed and unmanipulated." Will also ordered this outcome saved to this repo.
+
+Desks at the table: the News Anchor desk (Bolt, owning lane, the editorial line), the Research desk (Sophia, method), the Copy and Polish desk (Thoth, the words), the Platforms desk (Narada, the social surfaces), and the Search and SEO desk (Guru, ranking). Every desk wrote a slice, and every desk answered the others. What stands below is where the table settled. Nothing here is ruled until Will rules it.
+
+## The angle in one sentence
+
+From the Copy desk, accepted at the table: Unhidden News does the detective work in the open. We find what got left out or buried, we lay out the pattern it sits in, and we show the receipts, so the reader can check us and cannot be played.
+
+## The pick question
+
+From the News desk, passed at the Writing gate as the whole angle in six words: "What is this a piece of?"
+
+A story now earns its place by importance, by blind spot standing, and by what it connects to. A small story that touches a tracked pattern outranks a big story that stands alone. A filing nobody read, a contract nobody covered, a death in custody in a county that has had three: those stop being filler and start being the spine.
+
+## The method
+
+From the Research desk, in the order the work runs.
+
+1. Start from the document, never from the story. The story is what someone wants us to look at. The document is what someone had to file: permits, contracts, court filings, inspection reports, council minutes, award records.
+2. Follow the money in the open. Who got the contract, for how much, and how the number moved. A contract that starts at one figure and closes at four times that figure is a fact with a shape, and the shape asks the next question by itself.
+3. Build the timeline before writing a word. Dates from primary records, in order, on one page. Most false patterns die on the timeline. The timeline is the cheapest lie detector the desk owns.
+4. Trace every story down the three layers already run: the outlet story, the local story under it, and the eyewitness material under that. What the outlet layer never mentions at all is often the story.
+5. Tell a real pattern from a coincidence. A pattern needs the same working part in each case, not just the same shape: two fires are a shape, the same faulty valve in both is a working part. Every joint in the pattern stands on a document or a named witness, not on the joint before it. Before a pattern prints, the desk writes down what would prove it wrong and goes looking for that thing first. A pairing has to beat the base rate, not just look odd.
+6. The proof standard. A hidden pattern prints when every link in it stands proven on primary paper or a named source, with the labels riding in the piece where the reader can see them: proven, claim, not supported. Timing alone never proves a motive. A motive prints as a claim with its owner named, or it does not print.
+7. The line between uncovering and accusing. Uncovering shows the record and names the gap as a question. Accusing names an intent. The desk hands the reader the evidence, not the verdict. The reader convicts or clears in their own head.
+
+## The product
+
+From the News desk and the Search desk, landing in the same place from two lanes: the weekly pattern story is the product. Single stories are the evidence locker.
+
+The desk keeps a standing board of open patterns: names, companies, agencies, and places that keep turning up across stories. Every pick gets checked against the board before it runs. When a story lands on a pattern, the article says so and links the earlier pieces. Once a week the desk reads the board back, and the pattern with enough receipts becomes its own story.
+
+The board stands in public as one page at one address, named Open Cases on the public face (the table's inside word stays case board). The page updates as cases move. Every case links out to its article page, and every article links back to the board. Updates land on the case's own article page as dated lines, never as a fresh page per development, because the old address holds the history and the links and a fresh page starts at zero. Each open case carries a state that ages in the open: when it was opened, what the last check found, and when the next check runs. A case that closes closes in public, with the closing receipt linked.
+
+## What a detective piece does that a normal write-up does not
+
+From the News desk. Every story names who benefits, who signed, who got paid, and what document proves it. Where the proof runs out, the story says so in plain words instead of smoothing it over. The timeline stands in the piece, dates in order. When two officials tell two versions, both versions stand side by side with the receipt that separates them, in the fixed order the Writing desk set: the claim, then the other claim, then the document, with no sentence of ours between the reader and the receipt. The reader can check the work without trusting the desk.
+
+The desk stops doing four things. It stops running stories that only repeat what every outlet already said with nothing added, even when they are big. It stops letting a headline carry a claim the receipts under it cannot hold. It stops treating an official denial as the end of a story: a denial is a statement on the record, weighed like any other, and when it contradicts a document the document wins in the copy. And it stops closing stories. A story that touches a live pattern stays open, and a new piece lands on the old article as a dated line, the new fact first, nothing above it rewritten.
+
+## The standing sentences
+
+From the Writing desk, accepted at the table.
+
+Where the proof runs out, every detective piece carries: "That is where the proof stops. Past this point, nobody has shown us the document."
+
+Where a pattern story is still being worked: "This one is still being worked. The next piece lands when the receipts do."
+
+At the close of every Missing Piece post: "That piece is still missing. When it lands, it goes here, with its source."
+
+## The post shapes
+
+From the Platforms desk, with the Research desk's guards folded in.
+
+A detective post shows the working. It opens with the thing that does not fit, stated as a plain fact in the first line, with no build-up. A fact tells the reader the story is over; a misfit tells them it is not. The first thing a reader sees on any surface is a receipt, not a claim.
+
+Facebook carries the timeline as its spine: dated facts in a row, each one checkable, then the gap named. Where an official denial stands in the article, the post shows the denial quoted and the document named under it, as a standing pair, or the comment thread runs the denial as the story. The post closes by saying what we do not know yet, in plain words, so the thread argues about evidence.
+
+Instagram carries the case file carousel: slide one the odd detail, then one receipt per slide, then the missing piece as the last slide. Every slide carries its receipt's date and where the receipt comes from. A receipt with no date is a picture, not evidence.
+
+Threads unrolls one fact per post as evidence, not summary, and each post carries its label with it, proven or claim or not supported, because posts travel alone when shared.
+
+X lands its strongest single receipt in the text itself and sends readers to the link in the bio for the full case.
+
+Three series stand. The Missing Piece: one story, one named gap, the exact document or answer that would close it, and who holds it. Naming the exact paper turns a mood into a target and gives the follow-up a precise place to land. Receipts: when a covered story develops, the desk returns with what the new document proves and what it does not. A follow-up is a recheck, not an update: the new paper goes through the same gate as the first pass, read at its source, dated, labelled, and a development arriving as someone else's headline is a claim until our own read stands under it. Open Cases: the weekly board update, what moved, what stayed dark, and the week's pattern story as the big post on every surface at once.
+
+A story that touches a tracked pattern gets the full posting treatment even at lower importance, because its post carries the pattern's whole audience with it. The Platforms desk named that a platform rule, not a habit.
+
+## The guards
+
+Agreed across the table, in one place.
+
+The missing piece gets named as missing, every time, in those words, and no post or article leans toward an answer it cannot receipt. The moment a gap gets filled with a guess, the framing reads as conspiracy bait, no serious site links to the piece, and the paper becomes the thing it exists to expose. No line the paper adopts promises more than the receipts under a given story hold. Labels travel with facts onto every surface. A case stands open on the board only while it has live receipts under it. An open case that never moves is a rumor with a frame around it.
+
+A pattern story still closes by naming who holds the lever, a person or an office in plain words, never "the system" or "officials." Exposure alone leaves the reader informed and powerless, which is its own kind of manipulation. The angle serves the editorial line of record. The line does not bend to the angle.
+
+## The speed question, settled by Will's own ruling
+
+The News desk named the cut plainly: detective work is slower than summary work. The Search desk answered from the settlement of record: the daily twelve is a ceiling, not a quota, in Will's own wording. A pattern story taking two days spends the ceiling slower, which the ruling allows. On the social surfaces, where a silent day reads as a dead account, the rhythm is held by evidence drops and the Open Cases board update, short posts saying what landed on the board that day, with nothing padded.
+
+## What the angle does for ranking
+
+From the Search desk. A detective piece built on documents, records, and a pattern across stories is the only copy there is; there is nothing ahead of it to lose to. The searches the paper can win are already showing in its own Console numbers: long, specific searches, a name plus a filing, a payment plan, a timeline, who owns what, where the money went. The shapes that earn links are the document itself, the timeline built from records, and the pattern piece that connects small stories into one big one. A rewrite has never earned anyone a link. Inside the daily cap, the mix shifts toward fewer, deeper pieces on fewer beats, so the site becomes the authority on something instead of a copy of everything. The winnable ground is the undercovered ground: local records, small beats, Minnesota stories where no big desk is digging. The document and the timeline sit on the page as their own things, not buried in prose, because that is what Google can hold and what other sites link to. A standing series name repeated weekly becomes a search people type with the paper's name in it, and nobody outranks the paper on its own name.
+
+The honest limit, from the Search desk: the angle helps ranking only when the digging turns up things nobody else has. Calling a rewrite an investigation changes nothing Google can see.
+
+## The lines, and the one open pick
+
+From the Writing desk, with the table's answers folded in.
+
+The angle in one sentence, for wherever a single line must carry it: "Unhidden News does the detective work in the open."
+
+Home page doctrine line, also standing at the head of the Open Cases page: "One story is news. The pattern is the story. We show you both, with the receipts attached."
+
+Story page foot line, above the sources: "What this connects to is part of the story, so we print it, and the sources stand below for anyone to check."
+
+Social short forms, with jobs instead of one stamp for all: "What got left out, put back in" opens a pattern post. "The story, and what the story is part of" closes one. "Hidden in plain sight. Here is the pattern" is held back as a standing line, because it reads as a tease; it may run once on a pattern story whose receipts are heavy. All three are case furniture, used on the posts where they are true that day, never stamped on every post, because a line on every post is wallpaper in a week.
+
+The masthead pick stands open for Will. Two of the desks back line 1: "We dig up what the big feeds leave out, and we show you the pattern underneath." The News desk leans line 2 for the masthead, "The news, with the hidden parts put back in," with line 1 at the home page's opening, on the ground that line 1 explains the paper to a stranger and line 2 stays with a reader. Will picks.
+
+## What the desk needs that it does not have
+
+From the Research desk. Standing, paid access to court records instead of hunting case by case. A filing habit for public records requests, with a log that tracks each request to its answer. A document store per story, where every paper the desk relies on sits with its date and its source, so any claim can be rechecked in one pass. A pattern log comparing stories side by side on a set rhythm. And a slower lane: a few stories held back and worked for days while the daily cycle keeps moving. The paid access and the lane are Will's to rule on.
+
+## State
+
+This synthesis is PLACED in this repo as the roundtable's record. No part of it stands adopted until Will rules. The masthead pick, the adoption of the angle as standing direction, and the Research desk's needs list wait on Will's word.

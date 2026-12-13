@@ -1,138 +1,165 @@
-News pipeline: publish run at 2026-12-13T05:15:00Z
+News pipeline: publish run at 2026-12-13T22:54:02Z
 == scouts
-SCOUT: read 22 of 23 feeds, saved 16 new finds
-INVESTIGATORS: 10 scout files, 132 good finds, 0 bad lines, 6 new
+SCOUT: read 22 of 23 feeds, saved 22 new finds
+INVESTIGATORS: 10 scout files, 200 good finds, 0 bad lines, 22 new
 SCOUT feed error: HumAngle: HTTPError: HTTP Error 429: Too Many Requests
 == shortlist (rules only, top 30)
-SHORTLIST: 30 of 201 new finds ranked by rules (shortlist 2026-12-13T05:15Z)
+SHORTLIST: 30 of 158 new finds ranked by rules (shortlist 2026-12-13T22:54Z)
 == picks (enter a new batch from the news-picks branch)
-PICKS: batch 2026-12-13T00:50Z by Claude (scheduled pick run): entered 3 (this run's share of 3), 9 held for a later batch: 100011, 100012, 100013
-  100011 [Unconfirmed, photo] Nigeria hasn't acted on a panel's findings after 33 detained miners, 14 of them children, died in one tiny cell
-  100012 [Unconfirmed, photo] Hawaii stopped locking jail inmates in shipping containers only after a woman died alone in one with no guard posted
-  100013 [Unconfirmed, photo] Postal watchdog finds Trump's mail ballot portal had untested code, AI-written features and a security hole
-== build (admit 100011,100012,100013,100009,100010)
+PICKS: batch 2026-12-13T12:50Z by Claude (scheduled pick run): entered 3 (this run's share of 3), 8 held for a later batch: 100016, 100017, 100018
+  100016 [Unconfirmed, photo] North Carolina settles with teens who say they were locked in a cell almost 24 hours a day
+  100017 [Unconfirmed, photo] Records show Reno police ran plate-camera searches for ICE agents even though their own rules ban immigration use
+  100018 [Unconfirmed, photo] The UAE paid a firm run by top Democratic insiders to lobby lawmakers over its support for a militia in Sudan's war
+== build (admit 100016,100017,100018,100009,100010,100011,100012,100013,100014,100015)
 {
   "data_source": "build/input pull slices",
   "render_only": false,
-  "record_total": 461,
-  "picked": 131,
-  "picked_in_pull": 131,
-  "articles": 131,
+  "record_total": 510,
+  "picked": 148,
+  "picked_in_pull": 148,
+  "articles": 146,
   "bench": {
-    "bench_at_start": 5,
+    "bench_at_start": 10,
     "bench_at_start_ids": [
+      100014,
       100012,
       100009,
       100011,
       100010,
-      100013
+      100017,
+      100015,
+      100013,
+      100016,
+      100018
     ],
-    "pool_unpicked": 330,
-    "pool_unpicked_pictured": 114,
-    "day_admissions": 9,
+    "pool_unpicked": 362,
+    "pool_unpicked_pictured": 133,
+    "day_admissions": 6,
     "day_allowance": 12,
     "bench_empty": false,
     "day_complete": false
   },
   "cycle": {
-    "day": "2026-12-12",
+    "day": "2026-12-13",
     "stretch": "named catch-up",
     "first_day": false,
-    "share": 5,
+    "share": 10,
     "share_basis": "named catch-up (Will's ruling, 2026-12-05): the owner's direct order names the set; the per-cycle governor and the stretch allowances govern cycles only and do not bind this road",
     "admitted_story_ids": [
+      100014,
       100012,
       100009,
       100011,
       100010,
-      100013
+      100017,
+      100015,
+      100013,
+      100016,
+      100018
     ],
     "held_story_ids": [],
     "articles_landed_ids": [
+      100014,
       100012,
       100009,
       100011,
       100010,
-      100013
+      100017,
+      100015,
+      100013,
+      100016,
+      100018
     ],
     "articles_held_for_record": [],
     "articles_held_missing": {},
     "articles_held_template_commentary": [],
     "articles_held_for_cadence": [],
-    "day_story_admissions": 3,
-    "day_catch_up_admissions": 7,
+    "day_story_admissions": 2,
+    "day_catch_up_admissions": 14,
     "day_article_landings": 14,
     "catch_up": {
       "named_ids": [
+        100016,
+        100017,
+        100018,
+        100009,
+        100010,
         100011,
         100012,
         100013,
-        100009,
-        100010
+        100014,
+        100015
       ],
       "already_standing_ids": [],
       "not_admissible": []
     },
     "bench": {
-      "bench_at_start": 5,
+      "bench_at_start": 10,
       "bench_at_start_ids": [
+        100014,
         100012,
         100009,
         100011,
         100010,
-        100013
+        100017,
+        100015,
+        100013,
+        100016,
+        100018
       ],
-      "pool_unpicked": 330,
-      "pool_unpicked_pictured": 114,
-      "day_admissions": 9,
+      "pool_unpicked": 362,
+      "pool_unpicked_pictured": 133,
+      "day_admissions": 6,
       "day_allowance": 12,
       "bench_empty": false,
       "day_complete": false
     }
   },
   "front_page_day": {
-    "standing": 10,
-    "picked_today": 10
+    "standing": 16,
+    "picked_today": 16
   },
   "weave": {
-    "pages": 138,
+    "pages": 155,
     "orphans": 0,
     "dead_ends": 0,
     "unreachable": 0,
-    "max_depth": 1
+    "max_depth": 2
   },
-  "unpicked": 330,
-  "stories": 131,
-  "proven": 101,
-  "unconfirmed": 30,
-  "story_pages": 131,
+  "unpicked": 362,
+  "stories": 148,
+  "proven": 111,
+  "unconfirmed": 37,
+  "story_pages": 148,
   "hubs": {
-    "Courts & Filings": 43,
-    "Good News": 4,
-    "Money & Power": 25,
-    "Science & Tech": 18,
-    "World & Underreported": 41
+    "Courts & Filings": 44,
+    "Good News": 5,
+    "Money & Power": 30,
+    "Science & Tech": 20,
+    "World & Underreported": 49
   },
-  "sitemap_entries": 138,
-  "news_sitemap_entries": 1,
+  "sitemap_entries": 155,
+  "news_sitemap_entries": 7,
   "feed_items": 30,
-  "registry_size": 470,
+  "registry_size": 519,
   "signup_open": false,
-  "images_rendering": 131,
+  "images_rendering": 148,
   "images_without": 0,
   "images_by_road": {
-    "record": 119,
+    "record": 136,
     "overlay": 4,
     "card": 8
   },
   "images_suppressed_no_credit": [],
-  "images_resized": 123,
-  "resize_fallbacks": {},
-  "link_integrity_checked": 3770,
-  "descriptions_whole": 131,
+  "images_resized": 139,
+  "resize_fallbacks": {
+    "100014": "fetch failed: HTTPError"
+  },
+  "link_integrity_checked": 4232,
+  "descriptions_whole": 148,
   "descriptions_truncated_under_old_cut": 0,
-  "meta_descriptions_from_record": 102,
-  "meta_descriptions_from_overlay": 89,
+  "meta_descriptions_from_record": 119,
+  "meta_descriptions_from_overlay": 101,
   "meta_descriptions_without_record": [
     81,
     83,
@@ -165,7 +192,7 @@ PICKS: batch 2026-12-13T00:50Z by Claude (scheduled pick run): entered 3 (this r
     100007
   ],
   "meta_descriptions_trimmed": 29,
-  "meta_descriptions_in_band": 131,
+  "meta_descriptions_in_band": 148,
   "meta_descriptions_under_band": [
     {
       "id": 81,
@@ -294,12 +321,12 @@ PICKS: batch 2026-12-13T00:50Z by Claude (scheduled pick run): entered 3 (this r
     435
   ],
   "template_commentary_count": 42,
-  "reader_dates_standing": 131,
+  "reader_dates_standing": 148,
   "census_failures": [
     "100009:article-meta-description-not-whole",
     "100010:article-meta-description-not-whole"
   ]
 }
 FAIL: census mismatch
-FAIL: build (admit 100011,100012,100013,100009,100010) exited 1
+FAIL: build (admit 100016,100017,100018,100009,100010,100011,100012,100013,100014,100015) exited 1
 RESULT: FAIL

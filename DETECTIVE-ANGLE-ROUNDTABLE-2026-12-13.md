@@ -149,3 +149,13 @@ One fence: these lines live on the page, not in the meta fields. The homepage de
 Of the social short forms, the Search desk would run "What got left out, put back in" everywhere: a short line repeated across every surface becomes a line people search with the paper's name attached, and a search with our name in it is ground nobody can take from us.
 
 With this answer the masthead count at the table stands three desks for line 1 (the Writing desk, the Platforms desk, the Search desk) and the News desk leaning line 2 for the masthead with line 1 at the home page's opening. The pick stays Will's.
+
+## Addendum five, filed the same day: the News desk's earning rule
+
+Bolt's closing answer to Guru, folded in so the record carries it.
+
+The News desk accepts the Search desk's ordering whole: the pattern piece is the only copy there is, and the summary is the garnish. Readers already search the name plus the thing nobody summarized; they are asking detective questions, and the desk has been answering with summaries. Inside the daily cap, the mix shifts: fewer and deeper on fewer beats, the pattern and document pieces carrying the day, straight summaries filling only where a story is too important to skip. The ceiling stays a ceiling; what changes is what the slots are spent on. The local ground is where the desk and the numbers agree completely: Minnesota records, small beats, the stories no big desk is digging, undercovered ground a reader here can check with his own eyes.
+
+The desk rule that writes itself, standing as the News desk's own rule from this roundtable: a piece earns the detective shape by carrying a document, a timeline, or a connection the source story did not have. Without one of those three, it runs as a plain story or it does not run.
+
+One pushback, lightly held: the document and the timeline sit on the page as their own things for the search engine, agreed, and for the reader the timeline still has to read like a story being told, dates in order with the weight on the gaps. Both stand on the same page: the timeline as a standing block, and the telling wrapped around it. The News desk writes it that way.

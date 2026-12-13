@@ -1,52 +1,19 @@
 {
-  "batch_id": "2026-12-13T00:50Z",
-  "picked_at": "2026-12-13T00:55:18Z",
+  "batch_id": "2026-12-13T06:50Z",
+  "picked_at": "2026-12-13T06:53:49Z",
   "picked_by": "Claude (scheduled pick run)",
-  "shortlist_id": "2026-12-12T21:59Z",
+  "shortlist_id": "2026-12-13T05:15Z",
   "picks": [
     {
-      "key": "c7d6af0a7ab973f5",
-      "headline": "Nigeria hasn't acted on a panel's findings after 33 detained miners, 14 of them children, died in one tiny cell",
-      "summary": "Thirty-three detained miners, 14 of them children, died in one tiny cell in Minna, Nigeria, in September, and their families are still waiting on the state. A federal panel told the government to pay ₦1.4 billion (about $1 million) to the families of the 33 dead and the 44 survivors, and to fire the officers involved. Panel member Deji Adeyanju said on December 10 that none of it has been done, Premium Times reports, carrying the NAN news agency's story. Nearly 50 men and boys had been packed into a cell of about 12 square meters run by the NSCDC, a government security force. Coverage mostly stopped in late October, and we found no outlet outside Nigeria reporting that the findings sit unused.",
-      "take": "Nearly 50 people in one cell, 14 dead children, and the panel's fix still hasn't left the government's desk. A report nobody acts on is just expensive paper.",
-      "beat": "World & Underreported",
-      "importance": 8,
-      "why": "Dropped story: 33 deaths in custody, 14 children, and the follow-up that nothing was done ran in one Nigerian outlet only.",
-      "image_fits": true,
-      "image_note": "Real Premium Times photograph of Nigerian Bar Association president Oyinkansola Badejo-Okusanya, whose group held the dialogue where the panel member spoke; related, not of the cell."
-    },
-    {
-      "key": "b1accd917c432683",
-      "headline": "Hawaii stopped locking jail inmates in shipping containers only after a woman died alone in one with no guard posted",
-      "summary": "A 35-year-old woman held at the Hilo jail on low-level drug and car charges died in November after she was found unresponsive in a shipping container cell. Hawaiʻi's corrections director, Tommy Johnson, ordered staff on December 11 to stop locking anyone in the 11 containers the state bought during Covid, Civil Beat reports. The state's prison oversight commission says no guard was posted there and there were reportedly no written orders for that post. It matters because she was waiting on her case after missing a court date, not serving a sentence. Only Hawaiʻi outlets have carried the death or the order so far.",
-      "take": "The state called them 'modular housing units'. It took a death for that nice name to stop covering a locked metal box.",
-      "beat": "Courts & Filings",
-      "importance": 8,
-      "why": "Ground report from one local outlet: a death in a container cell and the quiet order ending them, no national pickup.",
-      "image_fits": true,
-      "image_note": "Real Civil Beat photograph (David Croxford) of corrections director Tommy Johnson before a state Senate committee in 2025; related to the official who issued the order."
-    },
-    {
-      "key": "d062c1ffeb999458",
-      "headline": "Postal watchdog finds Trump's mail ballot portal had untested code, AI-written features and a security hole",
-      "summary": "A whistleblower said the Postal Service rushed the mail ballot portal from Trump's March 2026 order, and its own watchdog now says that partly holds up. The inspector general's December 9 review found no test results for the portal itself, features written with AI help that weren't in the plan, no identity check for people acting for someone else, and two serious security gaps, one it couldn't confirm was fixed. It matters for anyone who votes by mail: under the plan, one ballot that couldn't be verified in a 30-ballot sample could get a whole mailing refused. The courts halted the portal before the midterms, and so far only The Washington Sun has reported the findings.",
-      "take": "Guarding the vote with untested code and a few AI side projects is a bold choice. The whistleblower got a 'partially right' stamp. The people who built it got no formal recommendations at all.",
+      "key": "32713a2a51282918",
+      "headline": "The Pentagon spent $2.57 billion sending 7,800 troops to the border and hasn't checked whether it works, auditors say",
+      "summary": "The Pentagon sent more than 7,800 troops to the southern border and spent $2.57 billion doing it, and government auditors say it has not checked if it works. The Government Accountability Office found the Defense Department hasn't defined how to measure progress, hasn't set how many troops or how much equipment it needs, and hasn't assessed its new military zones where service members can detain trespassers. That's a 220 percent jump in border forces since the start of 2025 with no scorecard. What's left out: the department hasn't worked out how much the troops had to do with the drop in crossings. GAO made six recommendations, and the department agreed, the report released December 10 says.",
+      "take": "Two and a half billion dollars, 7,800 troops, and nobody wrote down what winning looks like. Somehow the scorecard was the one thing the Pentagon couldn't afford.",
       "beat": "Money & Power",
-      "importance": 7,
-      "why": "Dropped story: the whistleblower got wide coverage in September, but the watchdog's findings backing it were carried by one outlet.",
+      "importance": 8,
+      "why": "Federal watchdog record: $2.57 billion and thousands of troops with no measure of results. Note the find's no-coverage label is wrong (military press ran it Dec 10), so the summary claims no blackout.",
       "image_fits": true,
-      "image_note": "Real AP photograph (Aaron M. Sprecher) of a US post office, representative of the Postal Service portal under review."
-    },
-    {
-      "key": "d9fa3b2f7ef1eb81",
-      "headline": "North Carolina settles with teens who say they were locked in a cell almost 24 hours a day",
-      "summary": "Three North Carolina teens, ages 15 to 17, sued the state in 2024 over the Cabarrus Juvenile Detention Center, and one said he lived in his cell almost all day. He said it was about 23 hours and 50 minutes a day for about two months, with a 10-minute shower and weeks without schoolwork. A federal judge in Greensboro verbally approved a settlement, Courthouse News reports: locking kids in their rooms is capped at 24 hours, can't be used as punishment for breaking rules, and comes with meals outside their rooms, school, showers, mental health care and an outside monitor for five years. It matters because these are kids in the state's care. The state denies it used solitary confinement this way, and the written order isn't out yet.",
-      "take": "The state says it never kept kids in solitary for long stretches. It just agreed to rules against the thing it says it never did.",
-      "beat": "Courts & Filings",
-      "importance": 7,
-      "why": "Children kept in near-total isolation; only a couple of outlets carried the settlement, no wire.",
-      "image_fits": true,
-      "image_note": "Real Courthouse News photograph of the federal courthouse in Greensboro, representative of the court that approved the deal."
+      "image_note": "GAO's own photograph on the report page, captioned 'An armored vehicle patrolling along the southern border'; representative of the deployment."
     },
     {
       "key": "c9053893ed90bae3",
@@ -60,6 +27,17 @@
       "image_note": "Real photograph of Washington-Warren Airport (credited Facebook via Public Radio East), representative of the project under review."
     },
     {
+      "key": "d9fa3b2f7ef1eb81",
+      "headline": "North Carolina settles with teens who say they were locked in a cell almost 24 hours a day",
+      "summary": "Three North Carolina teens, ages 15 to 17, sued the state in 2024 over the Cabarrus Juvenile Detention Center, and one said he lived in his cell almost all day. He said it was about 23 hours and 50 minutes a day for about two months, with a 10-minute shower and weeks without schoolwork. A federal judge in Greensboro verbally approved a settlement, Courthouse News reports: locking kids in their rooms is capped at 24 hours, can't be used as punishment for breaking rules, and comes with meals outside their rooms, school, showers, mental health care and an outside monitor for five years. It matters because these are kids in the state's care. The state denies it used solitary confinement this way, and the written order isn't out yet.",
+      "take": "The state says it never kept kids in solitary for long stretches. It just agreed to rules against the thing it says it never did.",
+      "beat": "Courts & Filings",
+      "importance": 7,
+      "why": "Children kept in near-total isolation; only a couple of outlets carried the settlement, no wire.",
+      "image_fits": true,
+      "image_note": "Real Courthouse News photograph of the federal courthouse in Greensboro, representative of the court that approved the deal."
+    },
+    {
       "key": "f5393c46c104b6d1",
       "headline": "The UAE paid a firm run by top Democratic insiders to lobby lawmakers over its support for a militia in Sudan's war",
       "summary": "People in Sudan are living through a war, and Drop Site News reports that the United Arab Emirates (UAE) backs one side, a militia called the RSF, in that war. The outlet calls the RSF genocidal. Former top Democratic operatives were paid to represent the UAE government while they lobbied lawmakers about that support, Drop Site reports. It matters because the people shaping what lawmakers hear about a war may be working for a foreign government. Drop Site is the only outlet carrying this so far, and we don't know yet what the firm or the lawmakers say.",
@@ -71,15 +49,15 @@
       "image_note": "Real Getty photograph of a US congressman talking to reporters at the Capitol, representative of the lawmakers who were lobbied."
     },
     {
-      "key": "7eb48afd1d89017b",
-      "headline": "In one week, three new federal ways to track where people are came out, and two point at immigration",
-      "summary": "This is a pattern our scouts spotted: in one week, three new federal ways to find where specific people are came out, and two of them point at immigration. It isn't one story any outlet reported. The Washington Sun reported that the Agriculture Department (USDA) quietly began tracking the daily locations of about 13,000 of its own workers on a platform built by Palantir. The House text of the 2027 defense bill would put a new data-sharing center inside the investigative arm of ICE, the immigration enforcement agency, which Mother Jones says could reach store license-plate camera data. And The Intercept reported that Border Patrol was asked to build an app to find US citizens with felony warrants. Each was covered on its own, and we don't know whether they're connected at all.",
-      "take": "One tracking tool is a story. Three in one week starts to look like a hobby.",
+      "key": "5c3b34b061dea083",
+      "headline": "Hackers got personal data on more than 650,000 people signed up for Oregon's state retirement savings plan",
+      "summary": "More than 650,000 people who ever signed up for OregonSaves, Oregon's state-run retirement savings plan, had their personal information taken in a breach. The break-in hit Vestwell Government Savings, the company that runs the plan, and a Vestwell notice posted by a class-action site says Social Security numbers and birth dates were exposed. The count includes people who opted out or never saved a cent, since only 164,944 accounts had money in them. Oregon's Treasury says no money left any account and it's offering credit monitoring, the Oregon Capital Chronicle reports. Still left out: Oregon hasn't said which data was taken, and nobody has asked about the other state savings programs Vestwell runs.",
+      "take": "You opted out years ago, and your Social Security number stayed behind anyway. Then the state broke the news on a Friday. Great timing, folks.",
       "beat": "Science & Tech",
-      "importance": 6,
-      "why": "Pattern across three separately covered surveillance items that no outlet has tied together; labeled as a pattern.",
+      "importance": 7,
+      "why": "Local only: a breach touching 650,000 people, announced on a Friday, with no wire pickup and no questions about Vestwell's other state plans.",
       "image_fits": true,
-      "image_note": "Real AP photograph (Tom Williams/AP) of the Agriculture Secretary at a news conference, related to the USDA tracking part."
+      "image_note": "Real Getty Images photograph of money that the Oregon Capital Chronicle ran on this story; representative, not of the breach itself."
     },
     {
       "key": "062a603b78e50c63",
@@ -91,6 +69,28 @@
       "why": "Investigative outlet; a big hidden-debt claim against a powerful founder.",
       "image_fits": true,
       "image_note": "Real photograph of the SEC seal on the agency's building, representative of the regulator suing."
+    },
+    {
+      "key": "d9a52c148babfc46",
+      "headline": "A graft court orders the arrest of Gardiola, daughters and ex-public works officials over misused public money",
+      "summary": "A court that hears graft cases, the Sandiganbayan, ordered the arrest of Gardiola and Gardiola's daughters over misused public money, Rappler reports. The charges are malversation, which means misusing public money, and graft. The warrants, plus orders barring them from leaving, also cover a private contractor and several former officials of a district engineering office in Bulacan (DPWH-Bulacan 1st District). Rappler's short summary doesn't say how much money is involved or which projects it was meant for.",
+      "take": "Public works money, a private contractor and the officials who were supposed to guard it, all named in one stack of warrants. Funny how the builder and the watchdog keep turning up in the same paperwork. Who else signed off before a court had to step in?",
+      "beat": "World & Underreported",
+      "importance": 7,
+      "why": "Ground report from one outlet only: arrests reach a contractor and the officials meant to watch the money.",
+      "image_fits": true,
+      "image_note": "Real Rappler photograph of the Sandiganbayan Centennial Building, representative of the court that issued the warrants."
+    },
+    {
+      "key": "7eb48afd1d89017b",
+      "headline": "In one week, three new federal ways to track where people are came out, and two point at immigration",
+      "summary": "This is a pattern our scouts spotted: in one week, three new federal ways to find where specific people are came out, and two of them point at immigration. It isn't one story any outlet reported. The Washington Sun reported that the Agriculture Department (USDA) quietly began tracking the daily locations of about 13,000 of its own workers on a platform built by Palantir. The House text of the 2027 defense bill would put a new data-sharing center inside the investigative arm of ICE, the immigration enforcement agency, which Mother Jones says could reach store license-plate camera data. And The Intercept reported that Border Patrol was asked to build an app to find US citizens with felony warrants. Each was covered on its own, and we don't know whether they're connected at all.",
+      "take": "One tracking tool is a story. Three in one week starts to look like a hobby.",
+      "beat": "Science & Tech",
+      "importance": 6,
+      "why": "Pattern across three separately covered surveillance items that no outlet has tied together; labeled as a pattern.",
+      "image_fits": true,
+      "image_note": "Real AP photograph (Tom Williams/AP) of the Agriculture Secretary at a news conference, related to the USDA tracking part."
     },
     {
       "key": "7c87dc3bd0a2d6c5",
@@ -115,17 +115,6 @@
       "image_note": "Real Georgia Recorder photograph (Ross Williams) of a clinic escort guiding a driver past protesters at an Atlanta-area clinic, representative."
     },
     {
-      "key": "d9a52c148babfc46",
-      "headline": "A graft court orders the arrest of Gardiola, daughters and ex-public works officials over misused public money",
-      "summary": "A court that hears graft cases, the Sandiganbayan, ordered the arrest of Gardiola and Gardiola's daughters over misused public money, Rappler reports. The charges are malversation, which means misusing public money, and graft. The warrants, plus orders barring them from leaving, also cover a private contractor and several former officials of a district engineering office in Bulacan (DPWH-Bulacan 1st District). Rappler's short summary doesn't say how much money is involved or which projects it was meant for.",
-      "take": "Public works money, a private contractor and the officials who were supposed to guard it, all named in one stack of warrants. Funny how the builder and the watchdog keep turning up in the same paperwork. Who else signed off before a court had to step in?",
-      "beat": "World & Underreported",
-      "importance": 7,
-      "why": "Ground report from one outlet only: arrests reach a contractor and the officials meant to watch the money.",
-      "image_fits": true,
-      "image_note": "Real Rappler photograph of the Sandiganbayan Centennial Building, representative of the court that issued the warrants."
-    },
-    {
       "key": "05d518d144ffcf2d",
       "headline": "Monkeys feared nearly gone show up 19 times in the western Serengeti, with mothers carrying babies",
       "summary": "Good news from Tanzania: the southern patas monkey, which may be down to about 100 grown animals, turned up 19 times in the western Serengeti, babies included. The IUCN, the group that tracks how many are left, gives that estimate. A team led by Grumeti Fund scientist George Lohay logged the sightings between May 2025 and late November 2026, from lone monkeys to groups of up to 40, and saw six mothers carrying babies, Mongabay reports. Before that, nobody had seen one there since a lone male in June 2023. Their range has shrunk by about 85% since the early 1900s, and they still face habitat loss, fires and competition with people and livestock for land and water.",
@@ -137,5 +126,5 @@
       "image_note": "Real photograph of a southern patas monkey in the western Serengeti, credited to Mat Goodman via Mongabay."
     }
   ],
-  "passed_over": "Carried forward the 9 picks of batch 2026-12-12T12:50Z that the 21:58 UTC run held for a later batch, with every summary rewritten so its first sentences end inside the 150 to 160 character description band (the run failed because 100009 and 100010 had descriptions cut mid-sentence). Added three new finds: the Minna custody deaths follow-up, the Hawaii container cells, and the North Carolina no-bid airport review. Left out: the EPA archive shutdown and the CISA untested tools story (their images are a logo and an illustration, not photographs), the Serbian plant, Algeria reporter and Cologuard stories (logo or screenshot images), the San Francisco off-duty CBP shooting (still one first report), and the four older carried items (Borno seizure, fake Dubai prince, Eisenkot, Bolivia expulsion), now outranked by fresher finds. Scout finds from the 23:30 UTC scout run are not in the pipeline's finds yet, so the Reko Diq finds could not be keyed."
+  "passed_over": "Carried forward the 9 picks of batch 2026-12-13T00:50Z that the 05:15 UTC run held for a later batch (texts unchanged, all pass the description band). Added two new finds with a verifiable photograph: the GAO border deployment report and the OregonSaves breach. Left out: Hawaii container cells, Minna custody deaths and the postal ballot portal (already entered as 100011 to 100013); South Sudan Uror attacks and the Allen County jail settlement (photograph could not be verified); the EPA archive and Serbian plant finds (logo images, not photographs); the four older carried items (Borno seizure, fake Dubai prince, Eisenkot, Bolivia), still outranked. The Brazil rare-earth and Reko Diq scout finds are not in the pipeline's finds yet, so they could not be keyed."
 }

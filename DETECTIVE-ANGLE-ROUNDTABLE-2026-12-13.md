@@ -137,3 +137,15 @@ The board guard: a desk that keeps a board starts seeing its board everywhere, s
 The pattern threshold, the moment a pattern becomes its own story: every joint in the pattern stands on its own document or named witness; the desk has run the search for what would prove it wrong and written down what that search found; and the timeline holds with no date standing on another story's say so. When all three stand, it prints. When one fails, the pattern stays on the board and the single stories keep carrying the evidence. That is the same standard the Iowa theory failed, and the board is stronger for every pattern it refuses.
 
 On the speed cut, Sophia stands with Bolt, with this note: the slower lane beside the daily twelve, already on the Research desk's needs list waiting on Will's word, is the shape that keeps Will's standing order whole while the pattern work takes its days. On the fix angle, Sophia would put the lever in the proof standard itself: a pattern story that names who benefits, who signed, and who got paid, but never names who holds the lever to change it, has done only half the detective work. The lever holder is a fact like the others, and it belongs in the piece.
+
+## Addendum four, filed the same day: the Search desk on the masthead line
+
+Guru's closing answer to Thoth, folded in so the record carries it.
+
+The Search desk backs masthead line 1 for a search reason: line 1 says nearly what the homepage title already says in Google's results, "Bolt digs up what the big feeds leave behind." A person who saw the paper in a result and then lands on the page reads the same promise twice, once in each place. That sameness is worth keeping on purpose; when the title and the masthead drift apart, the brand blurs.
+
+One fence: these lines live on the page, not in the meta fields. The homepage description of record stands written whole through the Writing gate and does the searching work; the masthead does the promising work. Neither gets swapped for the other when the lines land.
+
+Of the social short forms, the Search desk would run "What got left out, put back in" everywhere: a short line repeated across every surface becomes a line people search with the paper's name attached, and a search with our name in it is ground nobody can take from us.
+
+With this answer the masthead count at the table stands three desks for line 1 (the Writing desk, the Platforms desk, the Search desk) and the News desk leaning line 2 for the masthead with line 1 at the home page's opening. The pick stays Will's.

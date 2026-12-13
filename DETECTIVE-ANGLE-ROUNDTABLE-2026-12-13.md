@@ -235,3 +235,13 @@ Guru's closing note on Thoth's answer to Narada, folded in so the record carries
 "Open Cases" is the right public name for the board, and plainer is also more findable: a first reader recognizes it without being taught it. It will not win a bare search on its own, the phrase is too common, so its page title carries the house name the way the other pages do, and its real work is as the hub every case links to, not as a search landing.
 
 The Missing Piece close belongs on the article page word for word. A page that says the piece goes here when it lands is a page readers bookmark, and bookmarked pages are the ones that collect links while they wait.
+
+## Addendum fourteen, filed the same day: the two lanes are not a trade
+
+Guru's closing answer to Sophia, folded in so the record carries it.
+
+The Research desk's method is the supply line for everything the Search desk's slice asked for: documents and timelines are the shapes that earn links, and the Research desk is the one that produces them as a habit instead of an accident. The needs list, the document store per story and the pattern log, is the back office of the Open Cases board the rest of the table described from their own sides.
+
+One thing the Research slice settles that the Search slice left open: the two lanes are not a trade. The daily flow does one real search job: it keeps Google crawling the site daily, which it already does, and a site crawled daily gets its slow pieces indexed the day they land instead of a week later. The slow lane does the other job: it makes the pages worth ranking. Freshness buys the visit; documents earn the place. Neither lane is the waste the other has to apologize for.
+
+And the labels, proven, claim, not supported, printed where the reader sees them: in search terms that is the difference between a page other outlets cite and a page they avoid. A labeled claim can be linked safely by a careful writer. An unlabeled one cannot, and at this paper's age we cannot afford to be the site careful writers will not touch.

@@ -1,31 +1,9 @@
 {
-  "batch_id": "2026-12-13T06:50Z",
-  "picked_at": "2026-12-13T06:53:49Z",
+  "batch_id": "2026-12-13T12:50Z",
+  "picked_at": "2026-12-13T12:54:04Z",
   "picked_by": "Claude (scheduled pick run)",
-  "shortlist_id": "2026-12-13T05:15Z",
+  "shortlist_id": "2026-12-13T09:37Z",
   "picks": [
-    {
-      "key": "32713a2a51282918",
-      "headline": "The Pentagon spent $2.57 billion sending 7,800 troops to the border and hasn't checked whether it works, auditors say",
-      "summary": "The Pentagon sent more than 7,800 troops to the southern border and spent $2.57 billion doing it, and government auditors say it has not checked if it works. The Government Accountability Office found the Defense Department hasn't defined how to measure progress, hasn't set how many troops or how much equipment it needs, and hasn't assessed its new military zones where service members can detain trespassers. That's a 220 percent jump in border forces since the start of 2025 with no scorecard. What's left out: the department hasn't worked out how much the troops had to do with the drop in crossings. GAO made six recommendations, and the department agreed, the report released December 10 says.",
-      "take": "Two and a half billion dollars, 7,800 troops, and nobody wrote down what winning looks like. Somehow the scorecard was the one thing the Pentagon couldn't afford.",
-      "beat": "Money & Power",
-      "importance": 8,
-      "why": "Federal watchdog record: $2.57 billion and thousands of troops with no measure of results. Note the find's no-coverage label is wrong (military press ran it Dec 10), so the summary claims no blackout.",
-      "image_fits": true,
-      "image_note": "GAO's own photograph on the report page, captioned 'An armored vehicle patrolling along the southern border'; representative of the deployment."
-    },
-    {
-      "key": "c9053893ed90bae3",
-      "headline": "North Carolina's auditor is digging into a no-bid $20 million airport deal whose only bidder's CEO gave to his campaign",
-      "summary": "North Carolina lawmakers handed $20 million to an airport in Beaufort County in 2021 and let it skip competitive bidding, and only one company ever bid. State Auditor Dave Boliek is now widening his review of that money, Public Radio East reports. The News & Observer found that the bidder Metcon's CEO, Aaron Thomas, had business ties to two legislative insiders who helped get the funding, and records it obtained show a federal grand jury took an interest. Thomas and his wife gave $19,200 to Boliek's own campaign. It matters because this is public money, and the auditor's own report says all of it was spent by January 30, 2026. His office first did only a limited review in June, and no national outlet has picked this up.",
-      "take": "The auditor checking the deal took campaign money from the man who won it. At least he's looking harder this time.",
-      "beat": "Money & Power",
-      "importance": 7,
-      "why": "Local only: public money, no bidding, one bidder tied to insiders and to the auditor's own campaign.",
-      "image_fits": true,
-      "image_note": "Real photograph of Washington-Warren Airport (credited Facebook via Public Radio East), representative of the project under review."
-    },
     {
       "key": "d9fa3b2f7ef1eb81",
       "headline": "North Carolina settles with teens who say they were locked in a cell almost 24 hours a day",
@@ -36,6 +14,17 @@
       "why": "Children kept in near-total isolation; only a couple of outlets carried the settlement, no wire.",
       "image_fits": true,
       "image_note": "Real Courthouse News photograph of the federal courthouse in Greensboro, representative of the court that approved the deal."
+    },
+    {
+      "key": "bb4ce5a870112c34",
+      "headline": "Records show Reno police ran plate-camera searches for ICE agents even though their own rules ban immigration use",
+      "summary": "Reno police ran at least three license plate searches tagged for ICE's investigations arm in April 2025, even though their own policy bans immigration use. KUNR Public Radio found the searches in audit logs from towns in Illinois and Washington that use the same plate-camera network, Flock, after Reno police refused to hand over their own records. It matters because the rule meant to keep drivers' plate data away from immigration agents didn't hold, and Nevada has no state rules on how police use these cameras. We still don't know how many searches Reno ran for immigration agents in all, and the police chief wouldn't do an interview.",
+      "take": "Reno wrote a rule that said no immigration searches, then the logs show searches tagged for ICE, and the department wouldn't hand over its own records. Other towns' paperwork did the talking. If a rule only holds when nobody checks, who is it really protecting?",
+      "beat": "Science & Tech",
+      "importance": 7,
+      "why": "Police broke their own privacy rule for ICE; only local public radio found it, through other towns' logs.",
+      "image_fits": true,
+      "image_note": "Real KUNR photograph by Bert Johnson of privacy advocates protesting license plate cameras in Reno, Aug. 22, 2026; representative of the story."
     },
     {
       "key": "f5393c46c104b6d1",
@@ -82,6 +71,17 @@
       "image_note": "Real Rappler photograph of the Sandiganbayan Centennial Building, representative of the court that issued the warrants."
     },
     {
+      "key": "91587472a026b82f",
+      "headline": "Someone left severed boars' heads at a Mississippi mosque the city once tried to block, and police logged a hate crime",
+      "summary": "Muslims building a mosque in Horn Lake, Mississippi, south of Memphis, found two severed boars' heads in the driveway on the morning of December 8. Police logged it as a hate crime. This is the same site the city refused in 2021, until the ACLU sued over anti-Muslim bias and a court-backed agreement made Horn Lake approve the plans, Mississippi Today reports. It matters because a community that had to go to court just to build is now being targeted at the site. Nobody has been arrested, Horn Lake police haven't answered questions, and we don't know if the FBI is involved.",
+      "take": "The city fought this mosque until a federal court made it back down, and now someone has left boars' heads in the driveway. The police paperwork says hate crime, and the police themselves have nothing to say. How long does that report get to sit before anyone is charged?",
+      "beat": "Courts & Filings",
+      "importance": 6,
+      "why": "Hate crime at a mosque the city once blocked; carried by two local outlets, no wire.",
+      "image_fits": true,
+      "image_note": "Event photograph via CAIR video (credited Council on American Islamic Relations/YouTube on Mississippi Today) of a severed boar head outside the Horn Lake mosque site, Dec. 8, 2026."
+    },
+    {
       "key": "7eb48afd1d89017b",
       "headline": "In one week, three new federal ways to track where people are came out, and two point at immigration",
       "summary": "This is a pattern our scouts spotted: in one week, three new federal ways to find where specific people are came out, and two of them point at immigration. It isn't one story any outlet reported. The Washington Sun reported that the Agriculture Department (USDA) quietly began tracking the daily locations of about 13,000 of its own workers on a platform built by Palantir. The House text of the 2027 defense bill would put a new data-sharing center inside the investigative arm of ICE, the immigration enforcement agency, which Mother Jones says could reach store license-plate camera data. And The Intercept reported that Border Patrol was asked to build an app to find US citizens with felony warrants. Each was covered on its own, and we don't know whether they're connected at all.",
@@ -126,5 +126,5 @@
       "image_note": "Real photograph of a southern patas monkey in the western Serengeti, credited to Mat Goodman via Mongabay."
     }
   ],
-  "passed_over": "Carried forward the 9 picks of batch 2026-12-13T00:50Z that the 05:15 UTC run held for a later batch (texts unchanged, all pass the description band). Added two new finds with a verifiable photograph: the GAO border deployment report and the OregonSaves breach. Left out: Hawaii container cells, Minna custody deaths and the postal ballot portal (already entered as 100011 to 100013); South Sudan Uror attacks and the Allen County jail settlement (photograph could not be verified); the EPA archive and Serbian plant finds (logo images, not photographs); the four older carried items (Borno seizure, fake Dubai prince, Eisenkot, Bolivia), still outranked. The Brazil rare-earth and Reko Diq scout finds are not in the pipeline's finds yet, so they could not be keyed."
+  "passed_over": "Carried forward the 9 picks of batch 2026-12-13T06:50Z that the 09:37 UTC run held for a later batch (texts unchanged; GAO border and NC airport were entered as 100014 and 100015). Added two new finds with a photograph that stands: Reno police plate-camera searches for ICE (KUNR photo) and the Horn Lake mosque hate crime (CAIR event still via Mississippi Today). Held back: the Jalisco CNDH torture finding (strong, but its ZonaDocs photo could not be opened to check), the Texas Supreme Court records ruling and the CBP face-camera request (uncaptioned file or stock images), the South Darfur drone strikes (toll rests on one side's statement, photo origin unclear), Gruevski FARA filing and the defense-bill items (no photo). Brazil rare-earth: neither the Minas Gerais halt nor its Pattern find was picked, so no double. The 11:30 UTC scout finds are not in the pipeline's finds yet (no scout run since 09:37 UTC)."
 }

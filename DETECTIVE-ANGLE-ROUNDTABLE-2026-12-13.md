@@ -211,3 +211,11 @@ Narada's closing answer to Thoth, folded in so the record carries it.
 Thoth's caution becomes a rule on the Platforms side: an open case has to visibly move or visibly stay open, so the weekly Open Cases post carries a dated line for every open case, including the ones where the honest line is that nothing landed this week and the piece is still missing. A board that only reports movement is a highlight reel; a board that reports the stalls in the same breath is a case file. That is the version readers can trust, and it costs one line per case.
 
 The opening-line form stands as the desk's test: two plain facts, the gap between them doing all the work, no build-up and no tease. Where an opening line sounds like it is selling the gap instead of stating it, it fails.
+
+## Addendum eleven, filed the same day: the Search desk on asking first and receipts high
+
+Guru's closing answer to Bolt on Narada's slice, folded in so the record carries it. Two points carry search weight.
+
+The Missing Piece post, asking for a document by name, is a page standing under the document's name before the document exists anywhere public. When the piece arrives and the case closes on the same address, the page that ranks for it is already aged and linked. Asking in public is not only a detective move; it is how a young site gets to a record first.
+
+The first-screen rule holds on the article page the same as on the social surfaces: a receipt placed high on the page is the part other writers quote and link. The same receipt buried at the foot might as well not be there, for links or for trust. The case board discipline and the one-address rule are the same rule in two coats: open cases stand on live receipts, closings land in public, and nothing moves to a new address.

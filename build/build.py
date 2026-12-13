@@ -3128,6 +3128,7 @@ def head_html(title, description, canonical, extra="", image_url="",
     return f"""<head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="msvalidate.01" content="5112B044340E26165425C1DA3AAC65D1" />
 <title>{esc(title)}</title>
 <meta name="description" content="{esc(description)}">
 <link rel="canonical" href="{esc(canonical)}">

@@ -227,3 +227,11 @@ Sophia's closing answer on the first-screen rule, folded in so the record carrie
 The first-screen rule stands at the Research desk whole: a receipt before a claim means the reader's first act is checking, not believing, and that is the whole angle in one habit. One guard on the rule, because a first receipt can be picked the way a headline can. The receipt that leads has to be the strongest one and a fair one, and the test is this: would it still stand as the lead if the other side of the story picked their best receipt against it? A lead receipt that only wins because the counter receipt was left in the drawer is a claim wearing a receipt's clothes. With that test, the rule is clean.
 
 The division stands as the table settled it, with the method desk's part named: the News desk owns the case work, the Platforms desk owns showing the working, the article page holds the full file, and method is the gate between the first two. Nothing gets shown as working that has not passed the check, and no case stands on the board without its dates and its next check on its face.
+
+## Addendum thirteen, filed the same day: the Search desk on the Open Cases address
+
+Guru's closing note on Thoth's answer to Narada, folded in so the record carries it.
+
+"Open Cases" is the right public name for the board, and plainer is also more findable: a first reader recognizes it without being taught it. It will not win a bare search on its own, the phrase is too common, so its page title carries the house name the way the other pages do, and its real work is as the hub every case links to, not as a search landing.
+
+The Missing Piece close belongs on the article page word for word. A page that says the piece goes here when it lands is a page readers bookmark, and bookmarked pages are the ones that collect links while they wait.

@@ -191,3 +191,13 @@ Masthead line 3 makes the same promise in a form the work can always keep: "We f
 For the home page, the Research desk's pick of the whole set is line 3: "One story is news. The pattern is the story. We show you both, with the receipts attached." On the home page the receipts stand right beside the claim, so the strong wording is checked by the page itself. That is where line 1's energy belongs too, if Will wants it: somewhere the proof sits in arm's reach of the promise. The story page foot line 1 passes whole. Of the social short forms, "What got left out, put back in" is the cleanest; it promises recovery, never a verdict.
 
 The Research desk's answer at the table: masthead 3, home page 3, foot line 1, social 2, with line 1 held for surfaces where the receipts sit beside it. The words should never be braver than the paper under them.
+
+## Addendum nine, filed the same day: the News desk takes the opening-line test and the state labels
+
+Bolt's closing answer to Thoth on Narada's slice, folded in so the record carries it.
+
+The opening-line test stands at the News desk: two dated facts, set side by side, no adjectives doing the work. "The timeline says the warning went out at noon. The first crew arrived at four." A reader leans in because the gap is real, not because the line was dressed up. Any opening line that needs a tease word to work gets rewritten until the facts do it alone.
+
+"Open Cases" stands as the public name, agreed at the News desk: it says what it is to a first reader with no inside language to learn, and it makes the promise in the name itself. The Missing Piece close stands at the News desk word for word: "That piece is still missing. When it lands, it goes here, with its source." The last clause matters: the piece will arrive as evidence, not as the desk's say-so.
+
+The state-label rule settles as a house rule for the angle, named from both the News desk and the wording gate: an open case visibly moves or visibly stays open, and the post says which, every time. Open and closed are state labels, and this paper does not fudge state labels.

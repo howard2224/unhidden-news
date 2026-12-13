@@ -1,6 +1,6 @@
-# Unhidden News shortlist 2026-12-13T05:15Z
+# Unhidden News shortlist 2026-12-13T09:37Z
 
-Made 2026-12-13T05:15:07Z by the rules in `pipeline/rules.json` (no AI). 30 of 201 new finds. Full instructions: `PICKS.md` on the `main` branch.
+Made 2026-12-13T09:37:35Z by the rules in `pipeline/rules.json` (no AI). 30 of 208 new finds. Full instructions: `PICKS.md` on the `main` branch.
 
 ## Your job: pick up to 12 stories, best first
 
@@ -70,35 +70,53 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: A Government Accountability Office report made public on December 10, 2026 (GAO-27-109472, the public version of a classified report issued October 23) finds that the Defense Department deployed over 7,800 military personnel to the southern border by February 2026, about a 220 percent rise in border security forces since the start of 2025, at a cost of $2.57 billion from October 2024 through May 2026. GAO says DOD's draft concept plan lists objectives but DOD 'has not defined how it will measure progress toward any of its objectives,' has not set future needs for troops, equipment or locations, and 'has not assessed the effectiveness' of its expanded activities, including the militarized National Defense Areas where service members can detain trespassers. DOD has not determined how its new activities contributed to the drop in crossings. GAO made six recommendations; DOD concurred....
 
-### 2. At least 16 killed and children abducted in attacks on five areas of South Sudan's Uror County, county official says
-- key: `30c9793d2675cda2`
-- source: Radio Tamazuj (ground), beat World & Underreported, published 2026-12-12T18:38:58Z
-- carried by: Radio Tamazuj
-- link: https://www.radiotamazuj.org/en/news/article/at-least-16-killed-in-attacks-in-uror
-- photo: https://www.radiotamazuj.org/wp-content/uploads/2026/12/crime-scene-768x363-1.png
+### 2. Mexico's national rights commission finds Jalisco state police tortured 33 of the 39 people held after Guadalajara's clean-water march, a month after the state commission told lawmakers it had ruled out torture
+- key: `b9f93140e629529b`
+- source: ZonaDocs (ground), beat Courts & Filings, published 2026-12-12T14:50:52Z
+- carried by: ZonaDocs
+- link: https://www.zonadocs.mx/cndh-acredita-tortura-contra-33-personas-durante-represion-en-marcha-por-el-agua/
+- photo: https://www.zonadocs.mx/wp-content/uploads/2026/10/MG_9393.jpg
+- rule score: 16 (tier +4, sidelined +4, hidden words +1, controversy words +3, few outlets +2, fresh +1, photo +1)
+- found by: eyewitness-trace scout (investigator), REPORTED
+- sidelined: few outlets: WebSearch on 2026-12-13 for 'CNDH acredita tortura 33 personas marcha agua Jalisco recomendación' and for '"211VG/2026"' found 1 outlet carrying the recommendation (ZonaDocs) and no national daily or wire; the October crackdown itself had national pickup (Excelsior, Diario de Yucatan) when the president asked the CNDH to investigate, but the finding has not been followed
+- source: https://www.zonadocs.mx/cndh-acredita-tortura-contra-33-personas-durante-represion-en-marcha-por-el-agua/ shows ZonaDocs report (12 Dec 2026) of CNDH Recommendation 211VG/2026: 33 of 39 detainees tortured, seven addressees, CEDHJ failures, requested reparations; lead photo is on this page
+- source: https://www.cronica.com.mx/jalisco/guadalajara/2026/11/12/descarto-la-cedhj-tortura-contra-detenidos-por-manifestacion-del-11-de-octubre/ shows La Cronica de Hoy (12 Nov 2026): the CEDHJ president told the Jalisco Congress the state commission ruled out torture of the 39 detainees and ordered no Istanbul Protocol examinations; file 41/2026 sent to the CNDH on 26 Oct
+- source: https://www.cndh.org.mx/comunicados/COM_2026_109.pdf shows CNDH communique DGDDH/109/2026 of 12 Oct 2026 on the 11 Oct march: tear gas and water jets reported, arbitrary detentions and injuries reported by families and media
+- status: Unconfirmed until checked
+- text: Guadalajara outlet ZonaDocs reports that Mexico's National Human Rights Commission (CNDH) issued Recommendation 211VG/2026, announced on 11 December 2026, on the police response to the 11 October 2026 'Megamarcha por el Agua Limpia' in Guadalajara, Jalisco. According to the report, the CNDH found grave violations against all 39 people detained and found that 33 of them were tortured by personnel of the Jalisco state security secretariat (SSEJ). It says police did not justify breaking up the march with pressurised water and irritant chemicals, that detainees faced physical aggression, partial nudity and unjustified restraint, that seven criminal case files against the 39 were irregular and used to legitimise arbitrary arrests, and that the events were an institutional response to social protest, not isolated abuse. The recommendation is addressed to seven bodies, including the Jalisco...
+
+### 3. Fugitive ex-Macedonian PM Nikola Gruevski, under US corruption sanctions since 2022, signs up a Washington lobbying firm, with no fee disclosed
+- key: `edf5b137901d884c`
+- source: U.S. Justice Department FARA eFile (investigative), beat Money & Power, published unknown
+- carried by: U.S. Justice Department FARA eFile
+- link: https://efile.fara.gov/docs/7554-Amendment-20261209-1.pdf
+- photo: none
+- rule score: 15 (tier +3, sidelined +4, hidden words +1, controversy words +3, few outlets +2, fresh +2)
+- found by: money-power scout (investigator), EVENT FACT
+- sidelined: few outlets: Bing News RSS search 'Gruevski lobbying' (sorted by date) on 2026-12-13 found only Politico Influence (Dec 11 newsletter item); a Macedonian-language Bing News search 'Груевски лобирање' found no December story; no wire; WebSearch 'Gruevski Stryk FARA sanctions relief' found only 2022 sanctions coverage
+- source: https://efile.fara.gov/docs/7554-Amendment-20261209-1.pdf shows the December 9, 2026 amendment adding Nikola Gruevski (North Macedonia) as a foreign principal, its signers, and that it states no fee or scope
+- source: https://efile.fara.gov/ords/fara/f?p=1381:200:::NO:RP,200:P200_REG_NUMBER:7554 shows Rathmell Short LLP's DOJ document list: the Dec 9 Gruevski exhibit and short forms, and earlier exhibits for Sergei Chemezov, Vasily Brovko and XH Smart Tech China
+- source: https://faratracker.com/filing/fara-fp-7554-nikola-gruevski shows tracker entry: filed Dec 9, strategic consulting, fee not disclosed
+- source: https://fraser.stlouisfed.org/files/docs/publications/treaspr/2022/2022-04-11_jy0712.pdf shows archived copy of Treasury's April 11, 2022 release designating Gruevski and I.C.I.C. KFT under E.O. 14033
+- status: Unconfirmed until checked
+- text: On December 9, 2026, the Washington firm Rathmell Short LLP filed an amendment with the Justice Department's Foreign Agents Registration Act unit adding a new foreign principal: "Mr. Nikola Gruevski (North Macedonia)". The amendment, received by the FARA unit on December 9, is signed by Robin Rathmell, Jason M. Short, Timothy Curry, Robert Stryk and Irfan Saeed; it states no scope of work and no fee, and the attached Exhibit A-B naming Gruevski is a scanned page the scout could not read. FARA Tracker lists the engagement as strategic consulting with the fee undisclosed. Gruevski, prime minister of North Macedonia from 2006 to 2016, was convicted of corruption in 2018, fled to Hungary, which gave him asylum, and was designated in April 2022 by the US Treasury (OFAC, under E.O. 14033 on Western Balkans corruption) together with his Hungarian company I.C.I.C. KFT, while the State...
+
+### 4. Drone strikes blamed on Sudan's army kill civilians in South Darfur's Rahad El Berdi and on a trader's lorry near the South Sudan border, with tolls from 3 to 24 and no English coverage
+- key: `a10803f986b89ba8`
+- source: Radio Dabanga (Arabic) (ground), beat World & Underreported, published unknown
+- carried by: Radio Dabanga (Arabic)
+- link: https://www.dabangasudan.org/ar/all-news/article/%d9%85%d9%82%d8%aa%d9%84-24-%d8%b4%d8%ae%d8%b5%d8%a7-%d9%88%d8%a5%d8%b5%d8%a7%d8%a8%d8%a9-12-%d8%a2%d8%ae%d8%b1%d9%8a%d9%86-%d9%81%d9%8a-%d9%87%d8%ac%d9%85%d8%a7%d8%aa-%d8%a8%d8%b7%d8%a7%d8%a6%d8%b1
+- photo: https://www.dabangasudan.org/wp-content/uploads/2026/12/FB_IMG_1797095508226.jpg
 - rule score: 15 (tier +4, sidelined +4, controversy words +2, few outlets +2, fresh +2, photo +1)
-- found by: eyewitness-trace scout (investigator), REPORTED
-- sidelined: local only: WebSearch 'Uror County attack 16 killed children abducted Murle December 2026' on 2026-12-12 found only older Uror raids (Eye Radio 2023, Sudans Post April 2026) and no other outlet carrying the 10 December attacks; no wire.
-- source: https://www.radiotamazuj.org/en/news/article/at-least-16-killed-in-attacks-in-uror shows the local report quoting the Uror County caretaker commissioner on the dead, wounded, abducted children and the five areas hit
+- found by: world-ground scout (investigator), REPORTED
+- sidelined: local only: Bing News RSS for the Arabic place name with 'drone' (sorted by date, 2026-12-13) found only Dabanga, Sada El Balad and youlyou; English Bing News RSS 'Rahad El Berdi drone' found nothing on these strikes; WebSearch 'South Darfur drone strike Rahad al-Berdi Radom civilians killed December 2026' found no story on them, only older strikes; no wires
+- source: https://www.dabangasudan.org/ar/all-news/article/%d9%85%d9%82%d8%aa%d9%84-24-%d8%b4%d8%ae%d8%b5%d8%a7-%d9%88%d8%a5%d8%b5%d8%a7%d8%a8%d8%a9-12-%d8%a2%d8%ae%d8%b1%d9%8a%d9%86-%d9%81%d9%8a-%d9%87%d8%ac%d9%85%d8%a7%d8%aa-%d8%a8%d8%b7%d8%a7%d8%a6%d8%b1 shows Dabanga's report of the Sudan Founding Alliance statement (10 killed in Rahad El Berdi, 14 on the Radom road) and the lower toll from other sources
+- source: https://www.elbalad.news/7214183 shows Sada El Balad (11 Dec) citing Sudanese sources: 3 killed and 5 injured in a drone attack on Rahad El Berdi; seen as a Bing News listing, page not opened
+- source: https://www.youlyou.com/115294 shows youlyou (11 Dec) with the same 3 dead, 5 injured figure; seen as a Bing News listing, page not opened
 - status: Unconfirmed until checked
-- text: Radio Tamazuj reports (12 December 2026) that attacks on 10 December in Uror County, Jonglei State, South Sudan, killed at least 16 people (11 men and 5 women) and wounded five, in the areas of Patuet, Dhuony, Kuernor, Puldhep and Cholim. Children were reportedly abducted and cattle stolen. Uror's caretaker commissioner, Biel Lam Pech, called the attacks devastating, said the abducted children's whereabouts remain unknown, asked for the children and cattle to be returned, urged the Jonglei State government, the UN mission UNMISS and security agencies to step in, and urged residents not to retaliate. He attributed the attacks to armed youths from the Murle community of the neighbouring Greater Pibor Administrative Area; that attribution is unconfirmed, and Greater Pibor officials were not available for comment. Still missing: how many children were taken, any independent count of the...
+- text: Radio Dabanga's Arabic service reported on 12 December 2026 that drone strikes on Thursday and Friday evening (10 and 11 December) hit two localities of South Darfur, an area held by the Rapid Support Forces. According to a statement from the Sudan Founding Alliance (Tasis), the RSF-aligned political coalition, a drone struck residential neighbourhoods of the town of Rahad El Berdi on Friday evening, killing 10 civilians and injuring 6, most of them women, children and old people, and on Thursday evening a drone hit a commercial vehicle in Radom locality travelling from the Kafia Kingi area on the South Sudan border towards Buram, killing at least 14 and injuring 6. The Alliance blames the Sudanese Armed Forces and calls the strikes a war crime. Dabanga did not verify the figures and cites unnamed other sources putting the Rahad El Berdi toll at 4 dead and 6 injured; Arabic outlets Sada...
 
-### 3. Hawaiʻi stops locking jail inmates in shipping containers after a woman awaiting trial died alone in one at the Hilo jail with no guard posted
-- key: `b1accd917c432683`
-- source: Honolulu Civil Beat (ground), beat Courts & Filings, published 2026-12-12T04:17:01Z
-- carried by: Honolulu Civil Beat
-- link: https://www.civilbeat.org/2026/12/last-hawaii-jail-inmates-removed-from-shipping-containers/
-- photo: https://www.civilbeat.org/wp-content/uploads/2025/01/250122-dc-Senate-Prisons-0396.jpg
-- rule score: 14 (tier +4, sidelined +4, controversy words +3, few outlets +2, photo +1)
-- found by: eyewitness-trace scout (investigator), REPORTED
-- sidelined: local only: Search 'Hawaii inmate died shipping container Hilo jail containers ended corrections director' on 2026-12-12 found only Hawaiʻi outlets (Civil Beat, Aloha State Daily, a Star-Advertiser link) and News From The States' republication; no national outlet and no wire on the death or the order ending container cells.
-- source: https://www.civilbeat.org/2026/12/last-hawaii-jail-inmates-removed-from-shipping-containers/ shows Civil Beat (11 Dec): the director's 11 Dec directive, Kauaʻi moving the last inmates out, the oversight commission's findings and vote; photo of Director Tommy Johnson before a Senate committee in 2025 (David Croxford/Civil Beat)
-- source: https://civilbeat.org/2026/12/hawaii-inmate-kills-herself-locked-in-shipping-container shows Civil Beat's earlier report on the Hilo death in a container cell
-- source: https://alohastatedaily.com/2026/12/09/hilo-jail-shipping-container-death-shows-hawaiis-de-facto-death-penalty/ shows Aloha State Daily (9 Dec): a second Hawaiʻi outlet on the Hilo container death
-- status: Unconfirmed until checked
-- text: Civil Beat reports (11 December 2026, Kevin Dayton) that Hawaiʻi's corrections director Tommy Johnson issued a directive early on 11 December ordering staff to stop locking inmates in the converted shipping containers the state calls 'modular housing units', and that the Kauaʻi jail moved its last people out that morning. The state bought 11 containers during Covid and fitted them with toilets, beds, lights and air conditioning to quarantine new inmates. The order came after a 35-year-old woman, held at the Hawaiʻi Community Correctional Center in Hilo on low-level drug and vehicle charges after missing a court date, was found unresponsive in a container cell on 2 November after an apparent suicide attempt and died on 5 November. The state's Correctional System Oversight Commission says in its report that 'no security was on post, and where there are reportedly no post orders', its...
-
-### 4. EPA's web archive of two decades of records, including Camp Lejeune contamination files, is set to go dark December 31 with almost no coverage since October
+### 5. EPA's web archive of two decades of records, including Camp Lejeune contamination files, is set to go dark December 31 with almost no coverage since October
 - key: `b5535156f946ba9b`
 - source: U.S. Environmental Protection Agency (investigative), beat Science & Tech, published unknown
 - carried by: U.S. Environmental Protection Agency
@@ -113,7 +131,36 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The Environmental Protection Agency's online archive, archive.epa.gov, still carries the banner 'The EPA Archive will retire on December 31, 2026' (page read December 10). Mother Jones reported on October 23 that the end date was added quietly weeks earlier, after the archive had been labeled retiring with no date since March 2023. According to the Environmental Data and Governance Initiative, the archive holds at least 20 years of fact sheets, reports and regulatory records, including the EPA's long investigation of contamination at Camp Lejeune, Clear Skies and Clean Power Plan materials, and climate pages removed from the main site during Trump's first term. EPA points users to 'snapshot collections'; it is not clear how much of the archive the snapshots keep, and EPA did not answer Mother Jones. The Biden-era EPA tried to close the archive in 2022, citing about $2 million a year in...
 
-### 5. North Carolina's state auditor widens review of a no-bid $20 million airport project whose sole bidder's CEO gave to his campaign
+### 6. Texas Supreme Court lets governments keep investigation reports secret by routing them through a lawyer, as two justices say they would 'struggle to accept that result'
+- key: `fb8efd5cfb1fa2f1`
+- source: People Newspapers (ground), beat Courts & Filings, published 2026-12-11T20:53:36Z
+- carried by: People Newspapers
+- link: https://www.peoplenewspapers.com/news/2026/12/supreme-court-of-texas-holds-seay-tennis-center-report-protected-from-disclosure/
+- photo: https://www.peoplenewspapers.com/wp-content/uploads/2020/07/HPISD-e1620840864754.jpg
+- rule score: 14 (tier +4, sidelined +4, hidden words +1, controversy words +2, few outlets +2, photo +1)
+- found by: courts-filings scout (investigator), EVENT FACT
+- sidelined: few outlets: Bing News search '"Texas Public Policy Foundation" "Highland Park" Supreme Court' (sorted by date, 2026-12-13) found only People Newspapers; web search 'Texas Supreme Court Highland Park ISD tennis center report Public Information Act Georgetown privilege' found one other outlet headline on the ruling (Texas Scorecard, not opened), plus TPPF's own case pages and an earlier Dallas Express piece on the court taking the case; 2 outlets, no wire, no statewide daily found
+- source: https://www.txcourts.gov/media/1463845/250759.pdf shows the court's opinion of Dec 11, 2026: declines to overrule In re City of Georgetown and holds no waiver
+- source: https://www.txcourts.gov/media/1463846/250759c.pdf shows Justice Hawkins's concurrence, joined by Justice Busby, saying he would struggle with the result on a blank slate and inviting the Legislature to act
+- source: https://www.txcourts.gov/supreme/orders-opinions/2026/december/december-11-2026/ shows the court's Dec 11 orders list with the opinion and concurrence
+- source: https://www.peoplenewspapers.com/news/2026/12/supreme-court-of-texas-holds-seay-tennis-center-report-protected-from-disclosure/ shows local report with the background (2019 review, 2021 email) and TPPF's reaction
+- status: Unconfirmed until checked
+- text: On Friday, December 11, 2026, the Supreme Court of Texas ruled in Texas Public Policy Foundation v. Highland Park Independent School District (No. 25-0759) that the Dallas-area district did not have to release a report on suspected mishandling of money at its Seay Tennis Center. The district's outside law firm had hired an accounting firm to examine the center's finances in 2019; the district later told a constituent by email that its attorneys had done 'a thorough investigation' and found no mismanagement, but never released the report. TPPF, a conservative think tank, asked for it under the Public Information Act in 2022. In an opinion by Justice Lehrmann, the court declined to overrule its 2001 precedent In re City of Georgetown, which treats court rules on attorney-client privilege as 'other law' that can make records confidential under the Act, declined to carve out purely factual...
+
+### 7. At least 16 killed and children abducted in attacks on five areas of South Sudan's Uror County, county official says
+- key: `30c9793d2675cda2`
+- source: Radio Tamazuj (ground), beat World & Underreported, published 2026-12-12T18:38:58Z
+- carried by: Radio Tamazuj
+- link: https://www.radiotamazuj.org/en/news/article/at-least-16-killed-in-attacks-in-uror
+- photo: https://www.radiotamazuj.org/wp-content/uploads/2026/12/crime-scene-768x363-1.png
+- rule score: 14 (tier +4, sidelined +4, controversy words +2, few outlets +2, fresh +1, photo +1)
+- found by: eyewitness-trace scout (investigator), REPORTED
+- sidelined: local only: WebSearch 'Uror County attack 16 killed children abducted Murle December 2026' on 2026-12-12 found only older Uror raids (Eye Radio 2023, Sudans Post April 2026) and no other outlet carrying the 10 December attacks; no wire.
+- source: https://www.radiotamazuj.org/en/news/article/at-least-16-killed-in-attacks-in-uror shows the local report quoting the Uror County caretaker commissioner on the dead, wounded, abducted children and the five areas hit
+- status: Unconfirmed until checked
+- text: Radio Tamazuj reports (12 December 2026) that attacks on 10 December in Uror County, Jonglei State, South Sudan, killed at least 16 people (11 men and 5 women) and wounded five, in the areas of Patuet, Dhuony, Kuernor, Puldhep and Cholim. Children were reportedly abducted and cattle stolen. Uror's caretaker commissioner, Biel Lam Pech, called the attacks devastating, said the abducted children's whereabouts remain unknown, asked for the children and cattle to be returned, urged the Jonglei State government, the UN mission UNMISS and security agencies to step in, and urged residents not to retaliate. He attributed the attacks to armed youths from the Murle community of the neighbouring Greater Pibor Administrative Area; that attribution is unconfirmed, and Greater Pibor officials were not available for comment. Still missing: how many children were taken, any independent count of the...
+
+### 8. North Carolina's state auditor widens review of a no-bid $20 million airport project whose sole bidder's CEO gave to his campaign
 - key: `c9053893ed90bae3`
 - source: Public Radio East (ground), beat Money & Power, published 2026-12-11T11:18:00Z
 - carried by: Public Radio East
@@ -127,23 +174,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Public Radio East reported on December 11, 2026 that North Carolina State Auditor Dave Boliek is expanding his review of the $20 million that state lawmakers appropriated in 2021 for Washington-Warren Airport in Beaufort County, money they exempted from competitive bidding. A News & Observer investigation found that Metcon was the only company to bid, that its CEO Aaron Thomas had business ties to two legislative insiders who helped secure the funding, and, according to records the paper obtained, that the spending drew a federal grand jury's attention. Thomas and his wife have given hundreds of thousands of dollars to political campaigns, mostly Republican, including $19,200 to Boliek's own campaign. Boliek's office had issued only a limited-scope review in June 2026; its own report lists the money as fully spent by January 30, 2026, across 13 projects with Metcon as construction...
 
-### 6. The Serbian explosives plant that blew up at Barič had already killed two workers in 1996 and three in 2006, a history the AP report leaves out
-- key: `ee1b946086ec7c33`
-- source: Vreme (independent), beat World & Underreported, published unknown
-- carried by: Vreme
-- link: https://vreme.com/en/drustvo/prva-iskra-baric-istorija-fabrike-ranije-nesrece-i-obecanja/
-- photo: https://vreme.com/wp-content/uploads/2026/12/logo-PIB.jpg
-- rule score: 14 (tier +2, sidelined +5, controversy words +2, few outlets +2, fresh +2, photo +1)
-- found by: partial-truth scout (investigator), REPORTED
-- sidelined: partial truth: AP's Dec 12 report (ABC7 copy, read 2026-12-12) omits the plant's 1996 and 2006 fatal accidents and the director's earlier safety claim, which Vreme (Dec 12) and RFE/RL Serbian report. The Al Jazeera, NPR and CBC copies could not be read (robots or client error), so only the AP copy was compared.
-- source: https://vreme.com/en/drustvo/prva-iskra-baric-istorija-fabrike-ranije-nesrece-i-obecanja/ shows Vreme (Dec 12): the plant's fatal accidents of June 21, 1996 (two dead) and May 29, 2006 (three dead, facility destroyed); the director's earlier 'never been an accident directly in production' claim; Gašić's October 5 expansion visit
-- source: https://abc7news.com/post/serbia-explosion-today-prva-iskra-baric-factory-belgrade-causes-fatalities-injures-hundreds/20151742/ shows AP report by Jovana Gec (Dec 12, 11:26 a.m.): toll, evacuation, organized crime prosecutor, possible causes; no mention of the 1996 or 2006 accidents
-- source: https://www.slobodnaevropa.org/a/srbija-baric-fabrika-eksplozija-povredjeni-zrtve/33918342.html shows RFE/RL Serbian live blog (Dec 12): 2006 explosion in the plant's explosives unit killed three workers; plant makes TNT and octogen
-- source: https://srpske.rs/vesti/crna-hronika/2026/12/12/baric-eksplozije-u-prvoj-iskri-poginuo-vatrogasac-oko-700-povredjenih shows srpske.rs (Dec 12): director Biočanin says the first detonation was in T3, where explosives are dried; MUP says Block A; organized crime prosecutor takes the case
-- status: Unconfirmed until checked
-- text: The Prva Iskra plant at Barič near Obrenovac, where a series of blasts at about 3:30 a.m. on Saturday, December 12, 2026 killed at least 11 people and injured more than 1,700 (CBS News headline), had two fatal accidents before: two workers died on June 21, 1996, and an explosion on May 29, 2006 killed three workers, injured three and destroyed the production facility, Belgrade weekly Vreme reports; RFE/RL's Serbian service also reports the 2006 deaths. The Associated Press report (Jovana Gec, as run by ABC7 at 11:26 a.m. Saturday) reports the toll, the evacuation of the town, the organized crime prosecutor's investigation and a former intelligence chief's list of possible causes, but says nothing of the plant's earlier deaths. Vreme reports that the plant's director, Stanoje Biočanin, had earlier said there had 'never been an accident directly in production, because production is a...
-
-### 7. Allen County, Indiana, pays $1.05 million over a jail suicide after a required check on a man held over a $500 drill set came 14 minutes late
+### 9. Allen County, Indiana, pays $1.05 million over a jail suicide after a required check on a man held over a $500 drill set came 14 minutes late
 - key: `3d88c8b4a29545bf`
 - source: WPTA 21Alive (ground), beat Courts & Filings, published 2026-12-11T20:04:00Z
 - carried by: WPTA 21Alive
@@ -157,7 +188,49 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Allen County commissioners in Fort Wayne, Indiana, settled a wrongful death lawsuit for $1,050,000 over the January 2024 death of James Shaffer, 33, at the Allen County Jail, WPTA 21Alive reported on December 11, 2026. Shaffer was held on an allegation of stealing a $500 drill set from Menards. He had been placed on suicide watch and declared high risk with checks every 15 minutes, but on January 2 he was moved to a holding cell with checks every 30 minutes, the moderate-risk protocol. Staff checked him at 1 p.m. and 1:20 p.m.; at 1:33 p.m. he wrapped a phone cord around his neck. The next check, due at 1:50 p.m., came at 2:04 p.m., about 14 minutes late, and he died a few days later. The suit, filed in 2025, named the county commissioners, the sheriff and several confinement officers. His family had told 21Investigates that police kept them in the dark. Missing: who pays (county or...
 
-### 8. Hack at retirement vendor Vestwell exposes data of more than 650,000 people in Oregon's state savings program, and nobody is asking about the other state programs it runs
+### 10. Family says Israeli soldiers beat a 22-year-old in a side room before shooting him hours after his engagement in Shuqba; army says he grabbed a weapon
+- key: `2dc206bca1cb5314`
+- source: Middle East Eye (ground), beat World & Underreported, published 2026-12-12T15:25:23Z
+- carried by: Middle East Eye
+- link: https://www.middleeasteye.net/news/family-could-hear-his-screams-israeli-forces-kill-palestinian-groom-hours-after-engagement
+- photo: https://www.middleeasteye.net/sites/default/files/images-story/Relatives%20mourn%20Palestinian%20twins%20Abdullah%20and%20Nour%20Kaskeen%2C%20killed%20in%20an%20Israeli%20strike%2C%20during%20their%20funeral%20in%20the%20Al-Safatawi%20neighbourhood%2C%20west%20of%20Jabalia%2C%2012%20December%202026%20%28Bashar%20Taleb%20AFP%29.jpg
+- rule score: 14 (tier +4, sidelined +4, hidden words +1, controversy words +1, few outlets +2, fresh +1, photo +1)
+- found by: world-ground scout (investigator), REPORTED
+- sidelined: few outlets: WebSearch 'Munir Qadah Shuqba killed engagement' on 2026-12-12 found no outlet carrying it; WAFA English latest news page read on 2026-12-12 showed no Shuqba story; count 1 outlet, no wires
+- source: https://www.middleeasteye.net/news/family-could-hear-his-screams-israeli-forces-kill-palestinian-groom-hours-after-engagement shows the family's, village council's and paramedic's accounts and the Israeli army's statement
+- source: https://www.middleeasteye.net/live-blog/live-blog-update/family-could-hear-his-screams-israeli-forces-kill-palestinian-groom shows the same report on Middle East Eye's live blog
+- status: Unconfirmed until checked
+- text: Middle East Eye (Fayha Shalash, 12 December 2026) reports that Israeli soldiers raided the home of a fiancée's family in Shuqba village, north-west of Ramallah in the occupied West Bank, in the early hours of Friday 11 December, hours after an engagement party on Thursday evening. The 22-year-old groom, Munir Rami Qadah, was killed. His father says soldiers took him into an adjoining room and beat him, the family heard his screams and then gunfire, and soldiers kept relatives from seeing what happened. The deputy head of the Shuqba village council said he was shot in the chest; a paramedic who carried the body said he could not be saved, and Israeli medics had already declared him dead when Palestinian teams arrived. The Israeli army said he tried to seize a soldier's weapon and that the shooting happened at close range. He was buried on Friday afternoon. The two accounts conflict on...
+
+### 11. Spokane moves to pay a record $5 million over the police killing of Joshua Musselman while the reopened inquiry into the four officers, sparked by their private texts, still has no prosecutor's decision
+- key: `9e35f7cc4068f1ca`
+- source: The Spokesman-Review (ground), beat Courts & Filings, published 2026-12-11T19:06:00Z
+- carried by: The Spokesman-Review
+- link: https://www.spokesman.com/stories/2026/dec/11/city-of-spokane-poised-to-pay-5-million-wrongful-d/
+- photo: https://thumb.spokesman.com/HruVaS38124s0z6559ZxWSt-i0A=/2400x1260/smart/media.spokesman.com/photos/2026/12/11/67734264aead8.hires.jpg
+- rule score: 14 (tier +4, sidelined +4, controversy words +3, few outlets +2, photo +1)
+- found by: courts-filings scout (investigator), REPORTED
+- sidelined: local only: Bing News search 'Musselman Spokane settlement' (sorted by date, 2026-12-13) found only Spokane outlets (Spokesman-Review, KHQ, KREM, RANGE Media) and aggregator copies (Yahoo, IJR, El-Balad); no national outlet or wire
+- source: https://www.spokesman.com/stories/2026/dec/11/city-of-spokane-poised-to-pay-5-million-wrongful-d/ shows the $5 million settlement on the Dec 11 draft agenda, how it is paid, no admission of wrongdoing, the September clearance, the October reopening over officers' texts and the pending prosecutor decision
+- source: https://www.khq.com/news/spokane-to-pay-out-5-million-for-wrongful-death-settlement-in-2024-police-shooting/article_9de6a506-eded-49ea-a773-cfc3486c028b.html shows second local report of the planned $5 million payment (Dec 11), seen in a Bing News listing
+- status: Unconfirmed until checked
+- text: A draft agenda published Friday, December 11, 2026 shows the City of Spokane plans to approve a $5 million settlement, the largest wrongful death settlement in its history, with the family of Joshua Musselman, 29, who was shot and killed by four Spokane police officers at the Northcliff Terrace Apartments on December 29, 2024. According to the Spokesman-Review, officers were called over reports of a man firing what looked like a rifle from his apartment; it was later found to be a pellet gun, and the officers said he raised it at them. The city plans to fast-track the deal at the council's last meeting of the year (Wednesday, December 16, per the agenda); the city would pay over $1.2 million from its risk management fund and its insurer the rest, and the city admits no wrongdoing. The county prosecutor cleared the four officers in September 2026, but the investigation was reopened in...
+
+### 12. 25 years after their land was recognized, Brazil's Pankararé people win a 90-day deadline to have outsiders removed from it
+- key: `f40ea9511347c7df`
+- source: Ministério Público Federal (PRR1) (investigative), beat Good News, published 2026-12-11T18:26:00Z
+- carried by: Ministério Público Federal (PRR1)
+- link: https://www.mpf.mp.br/o-mpf/unidades/prr1/noticias/trf1-atende-mpf-e-fixa-prazo-de-90-dias-para-concluir-desintrusao-de-terra-indigena-na-bahia
+- photo: https://www.mpf.mp.br/o-mpf/unidades/prr1/noticias/trf1-atende-mpf-e-fixa-prazo-de-90-dias-para-concluir-desintrusao-de-terra-indigena-na-bahia/@@images/image-800-506c6ae40e4612d60daf55e9b3f78a83.jpeg
+- rule score: 13 (tier +3, sidelined +4, controversy words +3, few outlets +2, photo +1)
+- found by: good-news scout (investigator), REPORTED
+- sidelined: few outlets: Bing News RSS search '"Brejo do Burgo"' sorted by date on 2026-12-13 found 1 outlet carrying the ruling (bahia.ba), no wires and no national press; WebSearch 'MPF Pankararé Brejo do Burgo TRF1 90 dias não indígenas' found only the MPF release
+- source: https://www.mpf.mp.br/o-mpf/unidades/prr1/noticias/trf1-atende-mpf-e-fixa-prazo-de-90-dias-para-concluir-desintrusao-de-terra-indigena-na-bahia shows the MPF's own release (PRR1, 11 Dec 2026 15:26 BRT), from the party that brought and won the case: TRF1 Sixth Panel unanimous, case number, 17,700 ha, 2001 homologation, 90-day orders to Incra and Funai, R$500,000 damages upheld, R$23.25 million fine set aside
+- source: https://bahia.ba/justica/justica-determina-saida-de-ocupantes-de-terra-indigena-em-gloria/ shows the only outlet report found (bahia.ba, 12 Dec 2026 19:15 BRT), repeating the same facts; photo credited to the Glória city government
+- status: Unconfirmed until checked
+- text: Brazil's federal appeals court for the 1st Region (TRF1, Sixth Panel, unanimous) has ordered that non-Indigenous occupants leave the Brejo do Burgo Indigenous Land, about 17,700 hectares in Glória, Bahia, and that the area go to the Pankararé people. The land was homologated by the Presidency in April 2001, but the occupants were never fully removed. The case is a public civil action brought by the Federal Public Ministry (MPF); the União, Incra and Funai had appealed a first-instance ruling from the federal court in Paulo Afonso (Apelação Cível 0001160-17.2013.4.01.3306). The panel gave Incra 90 days to present a schedule for priority resettlement of non-Indigenous families who qualify for agrarian reform, and gave Funai the same 90 days to pay good-faith improvement compensation on 16 pending occupations and finish the removal. It upheld R$500,000 in collective moral damages against...
+
+### 13. Hack at retirement vendor Vestwell exposes data of more than 650,000 people in Oregon's state savings program, and nobody is asking about the other state programs it runs
 - key: `5c3b34b061dea083`
 - source: Oregon Capital Chronicle (ground), beat Science & Tech, published 2026-12-11T22:40:21Z
 - carried by: Oregon Capital Chronicle
@@ -173,21 +246,23 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Oregon's State Treasury announced on Friday, December 11, 2026 that personal information of more than 650,000 people tied to OregonSaves, the state-run retirement savings program, was obtained by an unauthorized party in a breach at its administrator, Vestwell Government Savings, LLC. The count covers everyone who enrolled since 2017, including inactive and opted-out accounts; only 164,944 had funded accounts as of November 30. Treasury was told on December 1, says its own systems were not hit and no money left accounts, and is offering credit monitoring, the Oregon Capital Chronicle reports; Oregon did not say which kinds of data were taken. A Vestwell notice to employer-plan members, posted by a class-action site, says Vestwell found the intrusion on November 30 and that names, addresses, emails, phone numbers, Social Security numbers, hire dates and birth dates were exposed....
 
-### 9. Family says Israeli soldiers beat a 22-year-old in a side room before shooting him hours after his engagement in Shuqba; army says he grabbed a weapon
-- key: `2dc206bca1cb5314`
-- source: Middle East Eye (ground), beat World & Underreported, published 2026-12-12T15:25:23Z
-- carried by: Middle East Eye
-- link: https://www.middleeasteye.net/news/family-could-hear-his-screams-israeli-forces-kill-palestinian-groom-hours-after-engagement
-- photo: https://www.middleeasteye.net/sites/default/files/images-story/Relatives%20mourn%20Palestinian%20twins%20Abdullah%20and%20Nour%20Kaskeen%2C%20killed%20in%20an%20Israeli%20strike%2C%20during%20their%20funeral%20in%20the%20Al-Safatawi%20neighbourhood%2C%20west%20of%20Jabalia%2C%2012%20December%202026%20%28Bashar%20Taleb%20AFP%29.jpg
-- rule score: 14 (tier +4, sidelined +4, hidden words +1, controversy words +1, few outlets +2, fresh +1, photo +1)
-- found by: world-ground scout (investigator), REPORTED
-- sidelined: few outlets: WebSearch 'Munir Qadah Shuqba killed engagement' on 2026-12-12 found no outlet carrying it; WAFA English latest news page read on 2026-12-12 showed no Shuqba story; count 1 outlet, no wires
-- source: https://www.middleeasteye.net/news/family-could-hear-his-screams-israeli-forces-kill-palestinian-groom-hours-after-engagement shows the family's, village council's and paramedic's accounts and the Israeli army's statement
-- source: https://www.middleeasteye.net/live-blog/live-blog-update/family-could-hear-his-screams-israeli-forces-kill-palestinian-groom shows the same report on Middle East Eye's live blog
+### 14. The Serbian explosives plant that blew up at Barič had already killed two workers in 1996 and three in 2006, a history the AP report leaves out
+- key: `ee1b946086ec7c33`
+- source: Vreme (independent), beat World & Underreported, published unknown
+- carried by: Vreme
+- link: https://vreme.com/en/drustvo/prva-iskra-baric-istorija-fabrike-ranije-nesrece-i-obecanja/
+- photo: https://vreme.com/wp-content/uploads/2026/12/logo-PIB.jpg
+- rule score: 13 (tier +2, sidelined +5, controversy words +2, few outlets +2, fresh +1, photo +1)
+- found by: partial-truth scout (investigator), REPORTED
+- sidelined: partial truth: AP's Dec 12 report (ABC7 copy, read 2026-12-12) omits the plant's 1996 and 2006 fatal accidents and the director's earlier safety claim, which Vreme (Dec 12) and RFE/RL Serbian report. The Al Jazeera, NPR and CBC copies could not be read (robots or client error), so only the AP copy was compared.
+- source: https://vreme.com/en/drustvo/prva-iskra-baric-istorija-fabrike-ranije-nesrece-i-obecanja/ shows Vreme (Dec 12): the plant's fatal accidents of June 21, 1996 (two dead) and May 29, 2006 (three dead, facility destroyed); the director's earlier 'never been an accident directly in production' claim; Gašić's October 5 expansion visit
+- source: https://abc7news.com/post/serbia-explosion-today-prva-iskra-baric-factory-belgrade-causes-fatalities-injures-hundreds/20151742/ shows AP report by Jovana Gec (Dec 12, 11:26 a.m.): toll, evacuation, organized crime prosecutor, possible causes; no mention of the 1996 or 2006 accidents
+- source: https://www.slobodnaevropa.org/a/srbija-baric-fabrika-eksplozija-povredjeni-zrtve/33918342.html shows RFE/RL Serbian live blog (Dec 12): 2006 explosion in the plant's explosives unit killed three workers; plant makes TNT and octogen
+- source: https://srpske.rs/vesti/crna-hronika/2026/12/12/baric-eksplozije-u-prvoj-iskri-poginuo-vatrogasac-oko-700-povredjenih shows srpske.rs (Dec 12): director Biočanin says the first detonation was in T3, where explosives are dried; MUP says Block A; organized crime prosecutor takes the case
 - status: Unconfirmed until checked
-- text: Middle East Eye (Fayha Shalash, 12 December 2026) reports that Israeli soldiers raided the home of a fiancée's family in Shuqba village, north-west of Ramallah in the occupied West Bank, in the early hours of Friday 11 December, hours after an engagement party on Thursday evening. The 22-year-old groom, Munir Rami Qadah, was killed. His father says soldiers took him into an adjoining room and beat him, the family heard his screams and then gunfire, and soldiers kept relatives from seeing what happened. The deputy head of the Shuqba village council said he was shot in the chest; a paramedic who carried the body said he could not be saved, and Israeli medics had already declared him dead when Palestinian teams arrived. The Israeli army said he tried to seize a soldier's weapon and that the shooting happened at close range. He was buried on Friday afternoon. The two accounts conflict on...
+- text: The Prva Iskra plant at Barič near Obrenovac, where a series of blasts at about 3:30 a.m. on Saturday, December 12, 2026 killed at least 11 people and injured more than 1,700 (CBS News headline), had two fatal accidents before: two workers died on June 21, 1996, and an explosion on May 29, 2006 killed three workers, injured three and destroyed the production facility, Belgrade weekly Vreme reports; RFE/RL's Serbian service also reports the 2006 deaths. The Associated Press report (Jovana Gec, as run by ABC7 at 11:26 a.m. Saturday) reports the toll, the evacuation of the town, the organized crime prosecutor's investigation and a former intelligence chief's list of possible causes, but says nothing of the plant's earlier deaths. Vreme reports that the plant's director, Stanoje Biočanin, had earlier said there had 'never been an accident directly in production, because production is a...
 
-### 10. Severed boars' heads left at Mississippi mosque site that the city once refused, logged by police as a hate crime
+### 15. Severed boars' heads left at Mississippi mosque site that the city once refused, logged by police as a hate crime
 - key: `91587472a026b82f`
 - source: Mississippi Today (ground), beat Courts & Filings, published 2026-12-11T22:32:56Z
 - carried by: Mississippi Today
@@ -203,7 +278,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: On the morning of December 8, 2026, two severed boars' heads were found on the driveway of the Abraham House of God and Cemetery, a mosque under construction in Horn Lake, DeSoto County, Mississippi, south of Memphis. A mosque board member who found them called it a hate crime; a Horn Lake police report posted by CAIR classifies the incident as 'Information (Hate Crime).' No arrest or charge is reported, and CAIR is offering a $5,000 reward. The site has a history: in 2021 Horn Lake's planning commission and aldermen denied the mosque's site plan, the ACLU sued in federal court that November alleging anti-Muslim bias, and a consent decree later ordered the city to approve the plans; construction began in October 2022 and is about two-thirds done. Missing: police confirmation (Horn Lake police did not answer Mississippi Today on Friday) and whether the FBI is involved.
 
-### 11. Myanmar junta arrests 26 people at a checkpoint near Shwebo, 24 of them displaced civilians, local sources say
+### 16. Myanmar junta arrests 26 people at a checkpoint near Shwebo, 24 of them displaced civilians, local sources say
 - key: `128d6daf4a0cb5bb`
 - source: Myanmar Now (ground), beat World & Underreported, published 2026-12-11T10:24:46Z
 - carried by: Myanmar Now
@@ -216,22 +291,51 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Myanmar Now reports (11 December 2026) that regime forces arrested 26 people at a military checkpoint north of Shwebo town in Sagaing Region at about 4:30 pm on Wednesday, 9 December, after their vehicle, near Maha Nandar Lake, reportedly took the wrong road. Local residents and a resistance group were the sources. The Anti-Junta Forces Coordination Committee-Mandalay said on 10 December that two of those held were its members; the other 24 were internally displaced people, and the headline says aid workers were among them. The outlet's photo, credited as supplied, shows the vehicle in Shwebo Township on 9 December before the arrests. The full article is behind a paywall and was not read past the opening; what is known here comes from the visible part only. Still missing: which aid groups the workers belonged to, any charges, where those arrested are held, and any statement from the...
 
-### 12. Weeks after a federal panel found 33 Niger State miners, 14 of them children, died in an overcrowded NSCDC cell, a panel member says the government has acted on none of its findings
-- key: `c7d6af0a7ab973f5`
-- source: Premium Times (NAN) (ground), beat World & Underreported, published 2026-12-11T08:25:00Z
-- carried by: Premium Times (NAN)
-- link: https://www.premiumtimesng.com/news/top-news/931706-nba-president-expresses-concern-over-detention-of-children.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2026/07/556870974_17895580965321480_5942233197191698050_n-e1784527396960.jpg
-- rule score: 13 (tier +4, sidelined +5, controversy words +1, few outlets +2, photo +1)
-- found by: world-ground scout (investigator), REPORTED
-- sidelined: dropped: Searches 'Minna 33 custody deaths panel report recommendations' and 'Adeyanju Minna panel recommendations not implemented NSCDC miners compensation December' found coverage clustered on Oct 27-28, 2026 (ThisDay, Tribune, Leadership, Sahara Reporters, AFP via CTV) and no follow-up on implementation until the Dec 11 NAN/Premium Times report; no international outlet found on the non-implementation
-- source: https://www.premiumtimesng.com/news/top-news/931706-nba-president-expresses-concern-over-detention-of-children.html shows Dec 11 NAN report: panel member Adeyanju says the government has not acted on the recommendations; 33 dead, 14 children; NBA plans
-- source: https://www.thisdaylive.com/2026/10/28/panel-recommends-n1-4bn-compensation-over-37-miners-suffocated-in-nscdc-custody/ shows Oct 28 report on the panel: deaths on Sept 17, N1.4bn for 33 dead and 44 survivors, dismissal of the Niger NSCDC commandant, 14 minors
-- source: https://www.ctvnews.ca/world/article/cruel-jail-conditions-caused-dozens-of-nigerian-miners-to-suffocate-probe/ shows AFP wire version of Oct 27, the last international coverage found
+### 17. Minas Gerais audit court halts construction licensing for two foreign-backed rare earth mines beside Brazil's old uranium waste site, citing radioactive-waste and community-consultation gaps
+- key: `506edeacf5d41722`
+- source: Diário do Comércio (Belo Horizonte) (ground), beat Courts & Filings, published 2026-12-11T21:29:26Z
+- carried by: Diário do Comércio (Belo Horizonte)
+- link: https://diariodocomercio.com.br/legislacao/tce-licencas-minas-terras-raras-minas/
+- photo: https://diariodocomercio.com.br/wp-content/uploads/2025/12/projeto-colossus.jpeg
+- rule score: 13 (tier +4, sidelined +4, controversy words +2, few outlets +2, photo +1)
+- found by: courts-filings scout (investigator), REPORTED
+- sidelined: local only: Bing News Portuguese search 'TCE-MG terras raras suspensão licenciamento' (sorted by date, 2026-12-13) found about 11 Brazilian outlets (g1, Diário do Comércio, InvestNews, BHAZ, Mídia NINJA, local Poços de Caldas and Andradas sites) on Dec 11-12; Bing News English search 'Meteoric Viridis Caldeira Colossus suspended audit court' and 'Minas Gerais rare earth licence suspended Viridis Meteoric' found no English story on it, and a web search in English found only Brazil-based English sites, no wire or international outlet
+- source: https://diariodocomercio.com.br/legislacao/tce-licencas-minas-terras-raras-minas/ shows the decision date, the counselor, the five-day order and fine, the three grounds (radioactive-waste impacts, unconsulted Calon Roma families and Umbanda temple, split licensing), the petitioners, the Dec 15 review and both companies' statements
+- source: https://investnews.com.br/negocios/tce-mg-suspende-licena-terras-raras/ shows the investment figures for each project, the INB uranium waste site, the Ibama July warning on radioactive dust, and Feam's reply that it need not follow Ibama
+- source: https://www.telesurtv.net/brasil-tribunal-minas-de-gerais-frena-extraccion-tierras-raras/ shows Spanish-language report of the same suspension (Dec 11)
 - status: Unconfirmed until checked
-- text: At the Nigerian Bar Association's human rights dialogue in Abuja on December 10, rights activist Deji Adeyanju, who sat on the federal panel of inquiry into the deaths, said the government had not acted on the panel's recommendations, including compensation for bereaved families and survivors, weeks after the report was handed in (NAN report carried by Premium Times, December 11). The detainees, suspected illegal miners, died in Nigeria Security and Civil Defence Corps (NSCDC) custody in Minna on September 17, 2026; nearly 50 men and boys had been packed into a cell of about 12 square metres, and 14 of the dead were children. The panel's report, presented to Interior Minister Olubunmi Tunji-Ojo in late October, recommended N1.4 billion in compensation for the families of 33 dead and 44 survivors and the summary dismissal of the Niger State NSCDC commandant and the officers involved...
+- text: On Thursday, December 10, 2026, Counselor Gilberto Diniz of Minas Gerais state's Tribunal de Contas (TCE-MG), the state's audit court, ordered state environmental agencies Semad and Feam to suspend, within five business days and under a R$5,000 personal fine, their review of installation licenses (the stage that authorizes construction) for two rare earth projects in southern Minas Gerais: Viridis Mining & Minerals' Colossus project in Poços de Caldas and Meteoric Resources' Caldeira project in Caldas. InvestNews puts the two projects at about R$5 billion in planned investment (US$449 million and US$498 million). According to Diário do Comércio and InvestNews, the court's technical analysis found the studies did not properly assess cumulative impacts with radioactive waste left at the decommissioned uranium mine of state-owned Indústrias Nucleares do Brasil (INB) in Caldas; that...
 
-### 13. Public Citizen report on Trump's new inspectors general, including an acting Education watchdog who was a middle school principal, draws no coverage
+### 18. Senegal's military court acquits the gendarme who admitted firing the shot that killed student Fallou Sène in 2018, but makes the state pay his family 100 million CFA francs
+- key: `2b76a7237d5029a0`
+- source: Seneweb (ground), beat Courts & Filings, published 2026-12-11T10:53:00Z
+- carried by: Seneweb
+- link: https://www.seneweb.com/fr/news/Justice/affaire-fallou-sene-le-capitaine-sane-relaxe-letat-condamne-a-verser-100-millions-de-fcfa-a-la-famille_n_999006146.html
+- photo: https://image.seneweb.com/content/news/2026-50-11/thumb_1260x800_6b1bd8597a2f4_2yERgPTtcB.jpg
+- rule score: 13 (tier +4, sidelined +4, controversy words +2, few outlets +2, photo +1)
+- found by: courts-filings scout (investigator), REPORTED
+- sidelined: local only: web search 'Fallou Sène tribunal militaire capitaine Sané relaxé 100 millions' (2026-12-13) found only Senegalese outlets (Seneweb, NdarInfo, Le Soleil, Dakaractu, Senego, SenePlus); Bing News English search 'Fallou Sene military court gendarme acquitted' found no story on it; no wire or international outlet found
+- source: https://www.seneweb.com/fr/news/Justice/affaire-fallou-sene-le-capitaine-sane-relaxe-letat-condamne-a-verser-100-millions-de-fcfa-a-la-famille_n_999006146.html shows the Dec 11 verdict: acquittal under article 306 bis, 100 million CFA damages, state civilly liable, costs to the treasury, student coordination claim inadmissible
+- source: https://www.ndarinfo.com/Affaire-Fallou-Sene-la-Coordination-des-etudiants-de-Saint-Louis-denonce-le-verdict-du-Tribunal-militaire_a47504.html shows the Saint-Louis student coordination's reaction and trial facts (defendant admitted firing; one year sought)
+- source: https://lesoleil.sn/actualites/affaire-fallou-sene-un-an-de-prison-ferme-requis-contre-le-prevenu-delibere-fixe-au-27-novembre/ shows Oct 30 trial report: prosecutor asked one year in prison, the captain admitted the shot, student testimony contradicted his account
+- status: Unconfirmed until checked
+- text: On Friday, December 11, 2026, the Dakar Military Tribunal acquitted gendarmerie Captain Serigne Moustapha Sané of assault causing death without intent to kill in the death of Mouhamadou Fallou Sène, a student shot on May 15, 2018 on the campus of Gaston Berger University in Saint-Louis during protests over late scholarship payments. According to Seneweb, the court found the officer had acted under the authority of criminal law, citing article 306 bis of the Penal Code on carrying out an order. On the civil side it ordered him to pay 100 million CFA francs to Sène's heirs, declared the State of Senegal civilly liable for that sum with immediate enforcement, and put the costs on the public treasury. The family's lawyer, Assane Dioma Ndiaye, had sought 200 million; the claim of the Saint-Louis student coordination was ruled inadmissible. At the trial, which opened October 30, Sané, a...
+
+### 19. Ghana toxicologist reports pesticide residues in nine of ten infant cereal brands and neonicotinoids in 96% of urine samples
+- key: `b36d3e18faf9c761`
+- source: 3News (Ghana) (ground), beat Science & Tech, published 2026-12-12T04:48:00Z
+- carried by: 3News (Ghana)
+- link: https://3news.com/news/health/knust-pesticide-residues-food-akoto
+- photo: https://media.3news.com/pe12-prof-osei-akoto-knust-inaugural-lecture-1200x630.jpg
+- rule score: 12 (tier +4, sidelined +4, controversy words +1, few outlets +2, photo +1)
+- found by: science-tech scout (investigator), REPORTED
+- sidelined: local only: Bing News RSS for 'Osei Akoto pesticide KNUST lecture' on 2026-12-13 found 5 Ghanaian outlets (3News, Daily Graphic, GhanaWeb, News Ghana, The Statesman), all Dec 12; no international outlet or wire.
+- source: https://3news.com/news/health/knust-pesticide-residues-food-akoto shows the local report of the lecture and its findings
+- source: https://www.graphic.com.gh/news/general-news/ghana-news-food-safety-must-be-integral-part-of-ghanas-food-security-agenda-professor-akoto-declares-at-inaugural-lecture.html shows Daily Graphic's report of the same lecture (seen in feed listing, not opened)
+- status: Unconfirmed until checked
+- text: At his inaugural lecture at Kwame Nkrumah University of Science and Technology (KNUST) in Kumasi, reported on December 12, 2026, Professor Osei Akoto, a professor of environmental chemistry and toxicology, presented research findings: nine of ten brands of cereal-based baby and toddler food tested had pesticide residues, some above recommended limits; the insecticide methamidophos exceeded limits in every market sample of tomatoes, okro and garden eggs from Kumasi; maize and cowpea from Ejura carried residues of 37 harmful pesticides including banned ones; neonicotinoid residues appeared in about 96% of 1,135 urine samples from Kumasi and Western North Region, four of the compounds not approved in Ghana; and DDT's breakdown product DDE was in 82% of Lake Bosomtwi water samples. He urged Ghana's EPA, FDA and agriculture ministry to tighten import controls and test market food. The...
+
+### 20. Public Citizen report on Trump's new inspectors general, including an acting Education watchdog who was a middle school principal, draws no coverage
 - key: `b2abfe44f297bf68`
 - source: Public Citizen (independent), beat Money & Power, published unknown
 - carried by: Public Citizen
@@ -246,69 +350,36 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Public Citizen published 'The New IGs, Not the Same as the Old IGs' on December 10, 2026, a report by Douglas S. Pasternak profiling the inspectors general installed after Trump fired 17 IGs in January 2025 and removed at least four more. It says average inspector general staffing fell 19% from December 2024 to May 2026 and that the VA watchdog issued 75% fewer audit reports in the first half of fiscal 2026 than its 2020 to 2024 average (Education down 66%, Labor 48%). It profiles nominees and appointees: an acting Education IG, designated in October 2026, whom it describes as having no oversight experience and a past as a middle school principal; a Labor IG who is a former Republican congressman now under an Office of Special Counsel Hatch Act inquiry, which it calls a first for an IG; a Defense IG who was deputy general counsel in the office he now oversees; and a USDA IG, a former...
 
-### 14. The 'clean,' 'bare-bones' stopgap the House passed carries $22 billion extra for Navy submarines and a carrier, plus $2 billion for Pentagon AI and cyber
-- key: `bc33fb48d7ee6b6b`
-- source: U.S. House (bill text, H.R. 1520 amendment) (investigative), beat Money & Power, published unknown
-- carried by: U.S. House (bill text, H.R. 1520 amendment)
-- link: https://docs.house.gov/billsthisweek/20261207/H1520 ANS (FY 2027 CR).pdf
-- photo: none
-- rule score: 12 (tier +3, sidelined +5, hidden words +1, few outlets +2, fresh +1)
-- found by: partial-truth scout (investigator), EVENT FACT
-- sidelined: partial truth: AP (Dec 9) and States Newsroom (Dec 8), read in full on 2026-12-12, call the bill bare-bones or clean and omit Sec. 163/165/166/170 additions; search 'stopgap ... tucked provision' found only GovCon Wire, ZeroHedge and paywalled Bloomberg Government itemizing them
-- source: https://docs.house.gov/billsthisweek/20261207/H1520 ANS (FY 2027 CR).pdf shows bill text dated Dec 8, 2026: Sec. 163 shipbuilding amounts, Sec. 165 $2B cyber/AI, Sec. 166 $300M Air Force classified, Sec. 170 $805M State increases
-- source: https://www.timesfreepress.com/news/2026/dec/09/the-house-passes-a-short-term-government-funding-bill-to-avoid-a-looming-shutdown/ shows AP (Kevin Freking) story calling it 'a more bare-bones measure', with the 344-74 vote, and no mention of the added defense or State money
-- source: https://lailluminator.com/2026/12/08/repub/stopgap-congress/ shows States Newsroom story calling it a 205-page 'clean' CR at current levels, quoting Johnson on no new riders, with no mention of the additions
-- source: https://www.govconwire.com/articles/house-continuing-resolution-march-2027-dow-cyber-ai shows trade report listing the $2B cyber/AI, $300M classified, LRASM, JASSM-ER, Maven flexibility and roughly $22B shipbuilding
+### 21. Oregon list shows the City of McMinnville's ransomware breach reached 122,864 people, Social Security numbers included
+- key: `50ba4c0ddccbadab`
+- source: KPTV (ground), beat Science & Tech, published 2026-12-12T02:44:51Z
+- carried by: KPTV
+- link: https://www.kptv.com/2026/12/12/mcminnville-data-breach-exposes-growing-reach-cybercrime-oregon/
+- photo: https://gray-kptv-prod.gtv-cdn.com/resizer/v2/RCAJF7IL35C7XIWKCBQGOE7SN4.jpeg?auth=1580a173a482b6738886acdc64b66c973e6c82d2218c09a2f15ffb5cd0513f58&width=1200&height=600&smart=true
+- rule score: 12 (tier +4, sidelined +4, controversy words +1, few outlets +2, photo +1)
+- found by: science-tech scout (investigator), REPORTED
+- sidelined: local only: Bing News RSS for 'McMinnville data breach 122,864' and for 'McMinnville ransomware RansomHouse' on 2026-12-13 found only KPTV (Dec 11) and Hoodline (Dec 12, aggregator); no national outlet or wire.
+- source: https://www.kptv.com/2026/12/12/mcminnville-data-breach-exposes-growing-reach-cybercrime-oregon/ shows the local report: 122,864 people per Oregon DOJ list, dates, data types, RansomHouse claim
+- source: https://justice.oregon.gov/consumer/databreach/ shows the Oregon DOJ breach list KPTV cites (blocked to the scout by robots rule; not opened)
 - status: Unconfirmed until checked
-- text: The stopgap spending bill the House passed 344-74 on December 9 was described by the Associated Press as 'a more bare-bones measure' and by States Newsroom as a 'clean' continuing resolution keeping most funding at current levels. Neither story mentions what the bill text adds on top of current levels. Section 163 adds Navy shipbuilding money at an annual rate of $8.11 billion for the Columbia-class submarine, $8.38 billion for one more Virginia-class submarine, $4.82 billion in Virginia-class advance procurement and $700 million in advance procurement for the next aircraft carrier, about $22 billion in all. Section 165 appropriates an extra $2 billion for Pentagon 'cybersecurity and artificial intelligence', Section 166 adds $300 million for Air Force 'classified activities', and Section 170 raises State Department diplomatic programs by $805 million. GovCon Wire also lists...
+- text: KPTV reported on December 11, 2026 that the City of McMinnville, Oregon reported a data breach affecting 122,864 people, citing the Oregon Department of Justice's public list of reported breaches. The ransomware group RansomHouse claimed the attack. The city said it noticed unusual network activity on or about July 15 and found information may have been accessed and copied between June 1 and July 18; its notice was dated September 29. Exposed data could include names, driver's license numbers and Social Security numbers, varying by person. The city has not said publicly that every affected person's information was copied. Still missing: why a city government held data on so many people, and which groups (staff, utility customers, residents) are in the count.
 
-### 15. Kansas Supreme Court upholds a hard-25 life sentence for a mother whose 2-year-old fired her unsecured gun, ruling felony murder needs no intent to kill
-- key: `ea3914ee41f1056b`
-- source: Courthouse News Service (independent), beat Courts & Filings, published unknown
-- carried by: Courthouse News Service
-- link: https://www.courthousenews.com/kansas-supreme-court-upholds-murder-conviction-for-mother-whose-son-shot-a-sibling/
-- photo: https://imagedelivery.net/wKQ19LTSBT0ARz08tkssqQ/www.courthousenews.com/2022/07/handgun-ammo.jpg/w=1300,h=731,fit=scale-down
-- rule score: 12 (tier +2, sidelined +4, controversy words +2, few outlets +2, fresh +1, photo +1)
-- found by: courts-filings scout (investigator), EVENT FACT
-- sidelined: few outlets: search 'Mariann Belair Kansas Supreme Court felony murder ruling' on 2026-12-12 found 3 origin outlets (Courthouse News, WIBW, KSNT with a Yahoo copy) plus AI/aggregator rewrites (Briev, ByteWire, news-usa.today, Crimesite); no AP or Reuters
-- source: https://www.courthousenews.com/wp-content/uploads/2026/12/kansas-v-belair-ruling-kansas-supreme-court.pdf shows the Kansas Supreme Court opinion itself, State v. Belair No. 129,073, filed Dec 11, 2026: holdings, the 12-to-40-minute range, the hard 25 sentence, Stegall's concurrence
-- source: https://www.courthousenews.com/kansas-supreme-court-upholds-murder-conviction-for-mother-whose-son-shot-a-sibling/ shows Courthouse News report of the ruling, Dec 11, 2026
-- source: https://www.wibw.com/2026/12/11/court-upholds-topeka-womans-life-sentence-2024-shooting-death-child/ shows Topeka local report: shooting in October 2023, sentence and parole terms
+### 22. Reno police ran Flock plate searches for ICE's investigations arm in 2025 despite a policy barring immigration use, other towns' audit logs show
+- key: `bb4ce5a870112c34`
+- source: KUNR Public Radio (ground), beat Science & Tech, published 2026-12-11T19:26:00Z
+- carried by: KUNR Public Radio
+- link: https://www.kunr.org/local-stories/2026-12-11/reno-police-searched-flock-for-ice
+- photo: https://npr.brightspotcdn.com/dims4/default/e4b84b6/2147483647/strip/true/crop/5712x2999+0+643/resize/1200x630!/quality/90/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fab%2Fe2%2F2364fb114cba889254fd19df92d5%2Fimg-0154.jpg
+- rule score: 12 (tier +4, sidelined +4, controversy words +1, few outlets +2, photo +1)
+- found by: science-tech scout (investigator), REPORTED
+- sidelined: local only: Bing News RSS for 'Reno police Flock ICE searches' returned no items on 2026-12-13; WebSearch '"Reno" police Flock "HSI" searches ICE audit logs' found only KUNR's series (and a Spanish-language page on the same series) for Reno, the rest being national Flock/ICE stories from 2025-2026. No wire or national outlet carried the Reno finding.
+- source: https://www.kunr.org/local-stories/2026-12-11/reno-police-searched-flock-for-ice shows the local report: at least three HSI-tagged searches by Reno police in April 2025, records from other agencies' audit logs
+- source: https://transparency.flocksafety.com/reno-nv-pd shows Reno PD's Flock transparency page listing immigration enforcement as a prohibited use, 18 cameras, 30-day retention
+- source: https://www.muckrock.com/foi/danville-7714/foia-request-alpr-audit-186112/#files shows one of the published audit logs KUNR cites (not opened by the scout)
 - status: Unconfirmed until checked
-- text: On Friday, December 11, 2026, the Kansas Supreme Court unanimously affirmed the felony murder and aggravated child endangerment convictions of Mariann Belair of Topeka (State v. Belair, No. 129,073, opinion by Justice Dan Biles). Prosecutors said she left her loaded handgun on the living room couch within reach of her three young children; as the family gathered for a selfie, her two-year-old son picked it up and it fired, killing her four-year-old daughter (October 2023, per WIBW). The opinion says the gun sat there for somewhere between 12 and 40 minutes; she said it was out of her control for a moment. She is serving a mandatory life sentence with no parole for 25 years, plus six months. The court held that Kansas felony murder needs no proof of intent to kill and that due process does not add one, and that leaving the gun within reach was reckless conscious disregard, not mere...
+- text: KUNR Public Radio reported on December 11, 2026 that the Reno Police Department searched Flock Safety's national license-plate database on behalf of ICE's Homeland Security Investigations in April 2025, with at least three searches tagged 'HSI', although Reno's own policy bars the use of plate-reader data for immigration enforcement. Reno's Flock transparency page lists 'Immigration enforcement' as a prohibited use. Reno police refused to provide the records; KUNR found the searches in audit logs that researchers obtained from Danville and Bloomingdale, Illinois and Prosser, Washington and published on MuckRock. Police Chief Corey Solferino did not give an interview. Nevada has no state rules on police plate-reader use; a state lawmaker plans a bill to ban them. Still missing: Reno's own audit log and how many searches it ran for federal immigration agencies in all.
 
-### 16. Postal watchdog backs the ballot whistleblower: Trump-ordered mail ballot portal had untested code, AI-written features and an unchecked security flaw
-- key: `d062c1ffeb999458`
-- source: The Washington Sun (independent), beat Money & Power, published 2026-12-11T22:05:00Z
-- carried by: The Washington Sun
-- link: https://www.washingtonsun.com/administration/watchdog-mail-ballot-deficiencies
-- photo: https://static.washingtonsun.com/dims4/default/2ff4bdf/2147483647/strip/true/crop/5336x3002+0+278/resize/1440x810!/quality/90/?url=https%3A%2F%2Fk2-prod-aji.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff5%2Fe7%2F86d304ee4b809ea972cf6f601e71%2Fap26105187727025.jpg
-- rule score: 12 (tier +2, sidelined +5, controversy words +2, few outlets +2, photo +1)
-- found by: blindspot scout (investigator), REPORTED
-- sidelined: dropped: Whistleblower claims were covered Sep 1-5, 2026 (PBS NewsHour, Fortune, CyberScoop, OPB, Stateline, NOTUS). Searches on 2026-12-12 ('USPS inspector general mail ballot portal whistleblower partially substantiated report December 2026'; '"ballot mail portal" inspector general AI-assisted coding testing deficiencies') found the Dec 9 OIG findings reported only by The Washington Sun (Dec 11).
-- source: https://www.washingtonsun.com/administration/watchdog-mail-ballot-deficiencies shows the only news report of the OIG findings, with Rep. Garcia's response
-- source: https://www.uspsoig.gov/sites/default/files/reports/2026-12/26-117-1-r27.pdf shows the OIG report itself (26-117-1-R27, Dec 9, 2026): partially substantiated, zero-percent failure rate, missing testing, AI-assisted toggles, unvalidated security deficiency, no designee identity checks, management response
-- source: https://www.pbs.org/newshour/politics/whistleblower-postal-services-work-to-comply-with-trump-order-is-rushed-and-sloppy shows the September whistleblower story drew national coverage
-- source: https://cyberscoop.com/usps-whistleblower-ballot-system-2026-midterms/ shows September tech-press coverage of the same whistleblower claims
-- status: Unconfirmed until checked
-- text: The USPS Office of Inspector General's December 9, 2026 review (report 26-117-1-R27) of the Federal Ballot Mail Portal, built under President Trump's March 2026 election executive order and halted by the courts before the midterms, found a whistleblower's allegations partially substantiated. The OIG found a planned zero-percent failure rate on 30-ballot samples, so one unverifiable ballot could get a whole mailing refused; incomplete requirements; limited integration testing and no testing results for the portal itself; two significant security deficiencies, one of which it could not confirm was fixed; several features made through AI-assisted coding that were not in the requirements; and no identity check for designees using the portal. It made no formal recommendations because the project was halted, but said any restart must fix governance and testing first. Postal management...
-
-### 17. Declassified files tie ex-Pinochet agent Armando Fernández Larios, held up by ICE as 'worst of the worst', to the Caravan of Death as his Miami immigration case goes before a judge
-- key: `bbd9f120cc7d93b7`
-- source: National Security Archive (independent), beat Courts & Filings, published unknown
-- carried by: National Security Archive
-- link: https://nsarchive.gwu.edu/briefing-book/chile/2026-12-09/ices-worst-worst-human-rights-abuses-armando-fernandez-larios
-- photo: https://nsarchive.gwu.edu/sites/default/files/2026-12/1.jpg
-- rule score: 12 (tier +2, sidelined +4, hidden words +1, controversy words +2, few outlets +2, photo +1)
-- found by: courts-filings scout (investigator), REPORTED
-- sidelined: local only: On 2026-12-11 the English search 'Armando Fernández Larios immigration judge Miami December 2026' found no U.S. national story on the December 9 release or December 10 hearing; the case has been carried by Chilean and Spanish-language outlets (Cooperativa, CIPER, El Mostrador, Ex-Ante, CNN Chile, Infobae via EFE) found with 'Fernández Larios audiencia migratoria Miami deportación Chile diciembre'.
-- source: https://nsarchive.gwu.edu/briefing-book/chile/2026-12-09/ices-worst-worst-human-rights-abuses-armando-fernandez-larios shows the briefing book with the declassified records, ICE detention dates, release and the December 10 hearing date
-- source: https://www.cooperativa.cl/noticias/pais/dd-hh/a-casi-un-ano-de-su-detencion-fernandez-larios-vuelve-a-tribunales-en/2026-08-06/082315.html shows Chilean coverage of an earlier August 2026 court date (search result)
-- source: https://www.ciperchile.cl/2026/07/10/lo-peor-de-lo-peor-ice-y-el-caso-del-exagente-de-la-dina-armando-fernandez-larios/ shows CIPER Chile's July 2026 Spanish version of the case (search result)
-- status: Unconfirmed until checked
-- text: The National Security Archive published Briefing Book #938 on December 9, 2026, edited by Pascale Bonnefoy, John Dinges and Peter Kornbluh, on Armando Fernández Larios, a former officer of Chile's DINA. ICE detained him at his Fort Myers, Florida home in October 2025, listed him in January 2026 among its 'worst of the worst' with a homicide record, held him at Krome for over four months and released him on March 19, 2026 after a habeas petition. The posting says he was set to appear before an immigration judge in Miami on December 10, 2026. The documents and testimony place him in the 1976 Washington bombing that killed Orlando Letelier and U.S. citizen Ronni Moffitt, to which he pleaded guilty in 1987 and served a short sentence, and in the 1973 Caravan of Death killings; they say he lied in U.S. debriefings and failed an FBI polygraph. Chile has asked for his extradition several times...
-
-### 18. Iran cuts gas to student dormitories and orders students out, and protests spread to six universities while wire reports call it energy saving
+### 23. Iran cuts gas to student dormitories and orders students out, and protests spread to six universities while wire reports call it energy saving
 - key: `31ce96e93031cd0e`
 - source: IranWire (independent), beat World & Underreported, published unknown
 - carried by: IranWire
@@ -323,22 +394,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: IranWire reports (11 December 2026) that students gathered on Friday 11 December at the University of Tehran, Shahid Beheshti, Allameh Tabataba'i, Kharazmi, K. N. Toosi and the University of Tabriz, chanting for in-person classes and dormitory access. Universities are emptying their dormitories: Shahid Beheshti's vice president for student affairs said the order came 'from above', that gas to dormitories will be cut on Monday 14 December and undergraduates must leave, with in-person teaching and dormitories suspended until 22 January 2027; Amirkabir is closing all dormitories and turning off heating at the insistence of gas and electricity authorities, with students to leave by 12 December; Tabriz suspended in-person teaching and closed dormitories and dining halls from 12 to 25 December; Islamic Azad University in Tabriz told students to vacate by 11 December. Student trade councils at...
 
-### 19. North Carolina settles teens' suit over near-total cell confinement at a juvenile detention center, capping isolation at 24 hours
-- key: `d9fa3b2f7ef1eb81`
-- source: Courthouse News Service (independent), beat Courts & Filings, published unknown
-- carried by: Courthouse News Service
-- link: https://www.courthousenews.com/north-carolina-teens-settle-suit-over-solitary-confinement/
-- photo: https://imagedelivery.net/wKQ19LTSBT0ARz08tkssqQ/www.courthousenews.com/2024/01/greensboro-federal-court-north-carolina.jpg/w=1300,h=585,fit=scale-down
-- rule score: 12 (tier +2, sidelined +4, controversy words +3, few outlets +2, photo +1)
-- found by: courts-filings scout (investigator), REPORTED
-- sidelined: few outlets: On 2026-12-11 the search 'Cabarrus juvenile detention center solitary confinement settlement teens judge Eagles' found 2 outlets on the approval (Courthouse News, Law360 paywalled), plus earlier Carolina Journal items; no wire.
-- source: https://www.courthousenews.com/north-carolina-teens-settle-suit-over-solitary-confinement/ shows the December 11, 2026 report on the hearing and the settlement terms
-- source: https://clearinghouse.net/case/45242/ shows the case record page for Doe 1 v. North Carolina Department of Public Safety (search result)
-- source: https://www.carolinajournal.com/settlement-expected-in-nc-juvenile-detention-lawsuit/ shows earlier Carolina Journal report that a settlement was expected (search result)
-- status: Unconfirmed until checked
-- text: U.S. District Judge Catherine Eagles in Greensboro verbally approved a settlement, Courthouse News reported on December 11, 2026, between the North Carolina Department of Public Safety and three teenagers, aged 15 to 17, who sued in 2024 over confinement at the Cabarrus Juvenile Detention Center. One plaintiff, then 15, said he spent about 23 hours and 50 minutes a day in his cell for about two months, with a 10-minute shower, and went weeks without schoolwork. Under the deal, confinement is allowed only for threats, protection, severe weather or critically low staffing, may not exceed 24 hours or be used for rule breaking, and children get two meals a day outside their rooms, recreation, showers and mental health access, plus schooling on a school calendar and a monitor for five years. The state denies persistent use of solitary confinement. Still missing: the written order, and...
-
-### 20. Defense bill ties most of the Pentagon's defense-wide operating money to handing Congress its unredacted probe of the strike on Ecuador's fishing boat Fiorella
+### 24. Defense bill ties most of the Pentagon's defense-wide operating money to handing Congress its unredacted probe of the strike on Ecuador's fishing boat Fiorella
 - key: `b91b13bef906e1fb`
 - source: Drop Site News (independent), beat World & Underreported, published 2026-12-12T13:42:23Z
 - carried by: Drop Site News
@@ -354,36 +410,35 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Drop Site News reported on December 12, 2026, in the first issue of its Drop Site Latin America newsletter, that the fiscal 2027 National Defense Authorization Act, which it says is expected to become law this month, bars the office of the War Secretary from obligating or spending more than 75% of fiscal 2027 defense-wide operation and maintenance funds until U.S. Special Operations Command turns over its unredacted investigation of the January 20, 2026 drone strike on the Ecuadorian fishing boat Fiorella, whose eight fishermen are still missing, and until the Pentagon provides unedited footage of all boat strikes in Southern Command's area. It also reports requirements to notify the defense committees in writing when an operation fails or is compromised. The U.S. has not taken responsibility for the Fiorella strike; the Ecuadorian prosecutor who took up the boat cases, Alexandra Bravo,...
 
-### 21. Transportation Department asks Justice to reopen the court deal that lets Santa Monica close its airport in 2029
-- key: `8b0cc57fb5967f93`
-- source: Santa Monica Daily Press (ground), beat Courts & Filings, published 2026-12-11T11:00:00Z
-- carried by: Santa Monica Daily Press
-- link: https://www.smdp.com/federal-agencies-advocate-to-modify-or-cancel-santa-monicas-authority-to-close-santa-monica-airport/
-- photo: https://storage.ghost.io/c/55/9f/559f9abc-8372-4a2e-8c2d-27386da4e363/content/images/size/w1200/2026/12/DSC_0271.JPG
-- rule score: 12 (tier +4, sidelined +4, controversy words +1, few outlets +2, photo +1)
-- found by: courts-filings scout (investigator), REPORTED
-- sidelined: local only: Search 'Santa Monica airport consent decree Zerzan letter Justice Department vacate' on 2026-12-12 returned no news story on the letter beyond the Santa Monica Daily Press (Dec 11) and a Wisevoter rewrite citing it; no wire or national outlet.
-- source: https://www.smdp.com/federal-agencies-advocate-to-modify-or-cancel-santa-monicas-authority-to-close-santa-monica-airport/ shows the local report of the Oct 23 DOT letter, its four requests, the GSA opinion and the city's response (Dec 11, 2026)
-- source: https://wisevoter.com/world/us/ca/santa-monica/2026/12/11/dot-asks-doj-revisit-santa-monica-airport-decree shows an aggregator rewrite crediting the Santa Monica Daily Press; adds nothing new
+### 25. 49 of 74 groups backing APS's Arizona rate hike have money or board ties to the utility, at least $2.5 million since 2014, a week before the vote
+- key: `e89112298bcd3fd9`
+- source: Energy and Policy Institute (independent), beat Money & Power, published unknown
+- carried by: Energy and Policy Institute
+- link: https://energyandpolicy.org/aps-rate-case-supporters-have-utility-ties/
+- photo: https://energyandpolicy.org/wp-content/uploads/2026/12/Transmission_line_on_Arizona_public_lands_54580702749.jpg
+- rule score: 11 (tier +2, sidelined +4, few outlets +2, fresh +2, photo +1)
+- found by: money-power scout (investigator), REPORTED
+- sidelined: few outlets: Bing News RSS 'APS rate increase Corporation Commission' (sorted by date) on 2026-12-13 returned 12 items on the rate case and only EPI carried the donations and board-ties findings; WebSearch 'APS rate case support letters groups donations $2.5 million Energy and Policy Institute' returned EPI's own pages and an older Phoenix New Times piece on an earlier EPI report, no wire
+- source: https://energyandpolicy.org/aps-rate-case-supporters-have-utility-ties/ shows the counts of supporting groups with APS ties, the $2.5 million figure, the method and the Dec 17 vote date
+- source: https://www.kjzz.org/politics/2026-12-07/arizona-attorney-general-asks-for-delay-in-final-vote-on-aps-rate-hike shows KJZZ, Dec 7 (seen via Bing News feed summary): the Attorney General's office asked the Commission to postpone the APS vote until new members are seated
+- source: https://azcapitoltimes.com/news/2026/12/10/groups-mobilize-ahead-of-aps-rate-case-vote/ shows Arizona Capitol Times, Dec 10 (seen via Bing News feed summary): supporters and opponents turning out ahead of the decision for about 1.5 million customers
 - status: Unconfirmed until checked
-- text: The U.S. Department of Transportation's general counsel, Gregory Zerzan, wrote to Assistant Attorney General Brett A. Shumate on October 23 asking the Justice Department to move to vacate or modify the 2017 federal consent decree that lets Santa Monica permanently close Santa Monica Municipal Airport on or after January 1, 2029, the Santa Monica Daily Press reported on December 11, 2026. The letter, written for the FAA after the General Services Administration started the process, asks the federal court in Los Angeles to undo the decree's release of federal property rights from the 1948 transfer, strike the closure provision, order new talks under GSA's authority and 2024 surplus property changes, and confirm the United States' right to reclaim the land. It relies on the rule letting a court relieve a party from a final judgment in 'extraordinary circumstances' and urges filing by the...
+- text: The Energy and Policy Institute reported on December 10, 2026 that organizations filing letters of support in Arizona Public Service's 2026 rate case have received at least $2.5 million in charitable donations and membership dues from the company since 2014. Of 74 supporting groups, 49 have at least one financial or board tie: 19 have an APS employee on the board, 20 received APS charitable contributions, and 32 list APS as a member or sponsor. Supporters include 8 local governments, 18 companies and business groups and about 16 chambers of commerce; the Maricopa County Board of Supervisors chair received about $19,000 from Pinnacle West's PAC during a state legislative career, per EPI. EPI built the count from APS's 2022 answers to Arizona Corporation Commission questions, the APS Foundation's 2024 Form 990, sponsor pages and IRS filings, and says APS political-spending data has not...
 
-### 22. Open-source investigators document 94 RSF attacks on El Fasher's water and other lifelines and find both Sudan armies using starvation as a weapon
-- key: `b01dc9af9bbc1a18`
-- source: Centre for Information Resilience (Sudan Witness) (investigative), beat World & Underreported, published unknown
-- carried by: Centre for Information Resilience (Sudan Witness)
-- link: https://www.info-res.org/sudan-witness/articles/siege-and-starvation-in-sudan/
-- photo: https://www.dabangasudan.org/wp-content/uploads/2026/12/Screenshot-2026-12-10-at-14.21.45-1024x574.png
-- rule score: 12 (tier +3, sidelined +4, controversy words +1, few outlets +2, fresh +1, photo +1)
-- found by: world-crisis scout (investigator), REPORTED
-- sidelined: few outlets: Search on 2026-12-12 for the report title "Siege, Starvation, and Aid Obstruction in Sudan" with 'Centre for Information Resilience' found no outlet coverage; only Radio Dabanga (Sudanese independent radio) was found carrying it, via its news listing. No wire.
-- source: https://www.info-res.org/sudan-witness/articles/siege-and-starvation-in-sudan/ shows the CIR investigation page: 94 attacks in El Fasher, 27 drone strikes in El Obeid, four authenticated videos, Kordofan sieges
-- source: https://www.dabangasudan.org/en/all-news/article/centre-for-information-resilience-sudans-warring-parties-using-starvation-as-a-weapon-of-war shows Radio Dabanga's report of the findings, the Golo Reservoir video and the Videre Est Credere legal assessment
-- source: https://www.info-res.org/app/uploads/2026/12/Siege-Starvation-and-Aid-Obstruction-in-Sudan.pdf shows the full report PDF as linked by Dabanga (not opened)
+### 26. Seven linked firms took about 362 million pesos, half of a Mexico City borough's public works budget, mostly by direct award
+- key: `c2621dd0d4214d25`
+- source: Infobae México (investigative), beat Money & Power, published 2026-12-12T13:58:00Z
+- carried by: Infobae México
+- link: https://infobae.com/mexico/2026/12/12/casi-362-millones-en-magdalena-contreras-ponen-a-prueba-la-fiscalizacion-en-la-cdmx
+- photo: https://www.infobae.com/resizer/v2/KYJCRDC2WVA45HDDZENMGAA7AE.jpg?auth=8de6d0e239f46749e74945ddd55e4aa8f051107d09289bca645c6d36bc48e72c&smart=true&width=1200&height=630&quality=85
+- rule score: 11 (tier +3, sidelined +4, few outlets +2, fresh +1, photo +1)
+- found by: money-power scout (investigator), REPORTED
+- sidelined: local only: WebSearch 'Magdalena Contreras Gakida Jayol Zareko contratos 362 millones' on 2026-12-12 found no other outlet carrying the story, Spanish or English; no wire, no international press
+- source: https://infobae.com/mexico/2026/12/12/casi-362-millones-en-magdalena-contreras-ponen-a-prueba-la-fiscalizacion-en-la-cdmx shows the Spanish-language report: the seven firms, 362 million pesos, 49% of the works budget, award types, same-day incorporation before one notary; source document not named
 - status: Unconfirmed until checked
-- text: The Centre for Information Resilience's Sudan Witness project published on 10 December 2026 an investigation, 'Siege, Starvation, and Aid Obstruction in Sudan: Findings from Darfur and Kordofan', which finds evidence that both the Sudanese Armed Forces and the Rapid Support Forces use siege and starvation as methods of war. In El Fasher, which the RSF besieged from May 2024 to late October 2025, CIR documented 94 attacks on critical infrastructure and authenticated four videos of RSF commanders and fighters vowing to cut off food and water; Radio Dabanga reports one geolocated clip shows an RSF commander ordering fighters to 'shut off the valves' at the Golo Reservoir, and others show fighters beating men accused of carrying flour into the city. In El Obeid, CIR counted 27 RSF drone strikes on fuel stations, hospitals and markets. Dilling and Kadugli in South Kordofan were besieged or...
+- text: Infobae México reported on December 12, 2026 that seven companies presumed to be linked through partners, relatives, legal representatives, simultaneous incorporation or a shared address received about 362 million pesos from the La Magdalena Contreras borough of Mexico City, headed by Fernando Mercado, between October 2024 and September 2026, equal to 49% of the public works and related services budget it reported through the third quarter of 2026. Of 39 contracts, 31 were direct awards and 6 were tenders with a single bidder, together 94.9% of the money. Jayol took about 160.7 million pesos in 11 contracts; its partner is the brother of a partner in Gakida and Grupo Zareko. Gakida and Comercializadora Joya ING were set up on the same day, March 25, 2025, before the same notary with consecutive folios and identical purposes; in June 2025 Gakida won a 41 million peso tender while Joya...
 
-### 23. Pattern: in one week, three separate federal systems for locating people surfaced, two of them routed to immigration enforcement, and nobody has put them side by side
+### 27. Pattern: in one week, three separate federal systems for locating people surfaced, two of them routed to immigration enforcement, and nobody has put them side by side
 - key: `7eb48afd1d89017b`
 - source: The Washington Sun (independent), beat Science & Tech, published unknown
 - carried by: The Washington Sun
@@ -399,35 +454,23 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: This is a connection drawn by the scouts, not a reported fact. Three items surfaced between December 8 and December 11, each covered on its own. First, The Washington Sun reported on December 8 that USDA quietly began tracking the daily locations of about 13,000 employees on ROOTS, a platform Palantir built under a sole-source contract. Second, the House text of the 2027 defense bill released December 8 carries the Combating Organized Retail Crime Act, which would put a new data-sharing center inside ICE's investigative arm, and Mother Jones reports it could reach retailer license-plate camera data. Third, The Intercept reported on December 10 that a FOIA timeline shows Border Patrol was asked to build an app to identify and locate US citizens with felony warrants. The common thread is new government tooling to know where specific people are, with two of the three pointed at immigration...
 
-### 24. Seven linked firms took about 362 million pesos, half of a Mexico City borough's public works budget, mostly by direct award
-- key: `c2621dd0d4214d25`
-- source: Infobae México (investigative), beat Money & Power, published 2026-12-12T13:58:00Z
-- carried by: Infobae México
-- link: https://infobae.com/mexico/2026/12/12/casi-362-millones-en-magdalena-contreras-ponen-a-prueba-la-fiscalizacion-en-la-cdmx
-- photo: https://www.infobae.com/resizer/v2/KYJCRDC2WVA45HDDZENMGAA7AE.jpg?auth=8de6d0e239f46749e74945ddd55e4aa8f051107d09289bca645c6d36bc48e72c&smart=true&width=1200&height=630&quality=85
-- rule score: 11 (tier +3, sidelined +4, few outlets +2, fresh +1, photo +1)
-- found by: money-power scout (investigator), REPORTED
-- sidelined: local only: WebSearch 'Magdalena Contreras Gakida Jayol Zareko contratos 362 millones' on 2026-12-12 found no other outlet carrying the story, Spanish or English; no wire, no international press
-- source: https://infobae.com/mexico/2026/12/12/casi-362-millones-en-magdalena-contreras-ponen-a-prueba-la-fiscalizacion-en-la-cdmx shows the Spanish-language report: the seven firms, 362 million pesos, 49% of the works budget, award types, same-day incorporation before one notary; source document not named
+### 28. The 'clean,' 'bare-bones' stopgap the House passed carries $22 billion extra for Navy submarines and a carrier, plus $2 billion for Pentagon AI and cyber
+- key: `bc33fb48d7ee6b6b`
+- source: U.S. House (bill text, H.R. 1520 amendment) (investigative), beat Money & Power, published unknown
+- carried by: U.S. House (bill text, H.R. 1520 amendment)
+- link: https://docs.house.gov/billsthisweek/20261207/H1520 ANS (FY 2027 CR).pdf
+- photo: none
+- rule score: 11 (tier +3, sidelined +5, hidden words +1, few outlets +2)
+- found by: partial-truth scout (investigator), EVENT FACT
+- sidelined: partial truth: AP (Dec 9) and States Newsroom (Dec 8), read in full on 2026-12-12, call the bill bare-bones or clean and omit Sec. 163/165/166/170 additions; search 'stopgap ... tucked provision' found only GovCon Wire, ZeroHedge and paywalled Bloomberg Government itemizing them
+- source: https://docs.house.gov/billsthisweek/20261207/H1520 ANS (FY 2027 CR).pdf shows bill text dated Dec 8, 2026: Sec. 163 shipbuilding amounts, Sec. 165 $2B cyber/AI, Sec. 166 $300M Air Force classified, Sec. 170 $805M State increases
+- source: https://www.timesfreepress.com/news/2026/dec/09/the-house-passes-a-short-term-government-funding-bill-to-avoid-a-looming-shutdown/ shows AP (Kevin Freking) story calling it 'a more bare-bones measure', with the 344-74 vote, and no mention of the added defense or State money
+- source: https://lailluminator.com/2026/12/08/repub/stopgap-congress/ shows States Newsroom story calling it a 205-page 'clean' CR at current levels, quoting Johnson on no new riders, with no mention of the additions
+- source: https://www.govconwire.com/articles/house-continuing-resolution-march-2027-dow-cyber-ai shows trade report listing the $2B cyber/AI, $300M classified, LRASM, JASSM-ER, Maven flexibility and roughly $22B shipbuilding
 - status: Unconfirmed until checked
-- text: Infobae México reported on December 12, 2026 that seven companies presumed to be linked through partners, relatives, legal representatives, simultaneous incorporation or a shared address received about 362 million pesos from the La Magdalena Contreras borough of Mexico City, headed by Fernando Mercado, between October 2024 and September 2026, equal to 49% of the public works and related services budget it reported through the third quarter of 2026. Of 39 contracts, 31 were direct awards and 6 were tenders with a single bidder, together 94.9% of the money. Jayol took about 160.7 million pesos in 11 contracts; its partner is the brother of a partner in Gakida and Grupo Zareko. Gakida and Comercializadora Joya ING were set up on the same day, March 25, 2025, before the same notary with consecutive folios and identical purposes; in June 2025 Gakida won a 41 million peso tender while Joya...
+- text: The stopgap spending bill the House passed 344-74 on December 9 was described by the Associated Press as 'a more bare-bones measure' and by States Newsroom as a 'clean' continuing resolution keeping most funding at current levels. Neither story mentions what the bill text adds on top of current levels. Section 163 adds Navy shipbuilding money at an annual rate of $8.11 billion for the Columbia-class submarine, $8.38 billion for one more Virginia-class submarine, $4.82 billion in Virginia-class advance procurement and $700 million in advance procurement for the next aircraft carrier, about $22 billion in all. Section 165 appropriates an extra $2 billion for Pentagon 'cybersecurity and artificial intelligence', Section 166 adds $300 million for Air Force 'classified activities', and Section 170 raises State Department diplomatic programs by $805 million. GovCon Wire also lists...
 
-### 25. EU-backed Kyrgyz farm finance project grows Dutch potato varieties that officials say are meant for Russia's market
-- key: `d36add1e2944f732`
-- source: Follow the Money (investigative), beat Money & Power, published 2026-12-11T06:00:00+01:00
-- carried by: Follow the Money
-- link: https://www.ftm.eu/articles/eu-potato-project-putin-russian-food-staple
-- photo: https://www.ftm.eu/uploads/media_filter/6b0d852e731e9/article_1400_nocrop/IMG_5444_copy.jpg?v=0
-- rule score: 11 (tier +3, sidelined +4, controversy words +1, few outlets +2, photo +1)
-- found by: money-power scout (investigator), REPORTED
-- sidelined: few outlets: WebSearch 'Dutch seed potatoes Kyrgyzstan Russia "Value Chain Agro Finance" HZPC' on 2026-12-12 found no other outlet with the Dec 11 FTM story; only project pages, older trade-press items and HZPC's own material; no wire
-- source: https://www.ftm.eu/articles/eu-potato-project-putin-russian-food-staple shows the FTM report (text shown under a membership prompt, no sign-in used): project link, export multiples, HZPC and Dutch ministry responses
-- source: https://www.eeas.europa.eu/node/94934_ru shows the EU delegation's project page: 37 million euro budget, EU 5m / EIB 22m / BMZ 10m, KfW implementing, Dec 2015 to Feb 2028
-- source: https://www.freshplaza.com/europe/article/9852824/kyrgyzstan-plans-exports-of-dutch-seed-potatoes-to-russia/ shows July 2026 trade report: Kyrgyz importer says a contract to export Dutch-variety seed potatoes to Russia was signed
-- status: Unconfirmed until checked
-- text: Follow the Money reported on December 11, 2026 that the Value Chain Agro Finance project in Kyrgyzstan, a farm loans and training programme part-funded by the European Union and run with Dutch expertise and Dutch seed firm HZPC's varieties, is helping grow high-quality Dutch potatoes that a senior Kyrgyz official said are aimed at the Russian market, at a time when Russia bans most potato imports from 'unfriendly countries'. FTM found Dutch potato exports in 2025 were 16 times 2023 levels to Kyrgyzstan, 15 times to Uzbekistan and 20 times to Kazakhstan, while admitting no data show how many reach Russia. HZPC said it did not know its potatoes went to Russia; the Dutch foreign ministry said such trade is legal because potatoes are not sanctioned. Context: a Kyrgyz importer told trade site FreshPlaza in July 2026 that a contract to export Dutch-variety seed potatoes to Russia had been...
-
-### 26. CBP asks industry for cameras to capture the faces of 90 to 100 percent of people walking out of the US, and the request says nothing on how citizens opt out
+### 29. CBP asks industry for cameras to capture the faces of 90 to 100 percent of people walking out of the US, and the request says nothing on how citizens opt out
 - key: `6cb6bd35fd6c5ec6`
 - source: Biometric Update (independent), beat Science & Tech, published 2026-12-11T22:14:45Z
 - carried by: Biometric Update
@@ -442,22 +485,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: US Customs and Border Protection's Biometric Entry-Exit Program issued a request for information on December 4, 2026, with answers due December 31, for walk-through systems that capture facial images of 90 to 100 percent of departing pedestrians at land ports of entry, around the clock, Biometric Update reported on December 11. The systems would count 95 to 100 percent of people walking out and link to six government systems, including TECS, the Automated Targeting System and DHS's biometric database HART. The request sets a minimum template creation rate of 85 percent but no minimum identification rate or false-match limit. US citizens may decline face collection under current rules, and a test at Texas's Progreso bridge gave them a separate lane, but the report says the request 'does not specifically address citizenship, alternative pedestrian passageways, opt-out procedures.' Under...
 
-### 27. Federal breach log shows 2,664 people hit at mental-health records vendor Accumedic, but one New York clinic alone reported 23,481
-- key: `969c263832cbe38a`
-- source: HIPAA Journal (independent), beat Science & Tech, published 2026-12-11T17:40:37Z
-- carried by: HIPAA Journal
-- link: https://www.hipaajournal.com/accumedic-computer-systems-data-breach/
-- photo: https://www.hipaajournal.com/wp-content/uploads/2026/11/healthcare-data-breach-4-300x300-1.jpg
-- rule score: 10 (tier +2, sidelined +4, controversy words +1, few outlets +2, photo +1)
-- found by: science-tech scout (investigator), REPORTED
-- sidelined: few outlets: WebSearch 'Accumedic data breach mental health New York' on 2026-12-12 found HIPAA Journal and claim-site aggregators (ClaimDepot) only; no wire or national outlet.
-- source: https://www.hipaajournal.com/accumedic-computer-systems-data-breach/ shows the December 11 report: OCR count of 2,664, Hispanic Counseling Center's 23,481, other affected clients, timeline and data types
-- source: https://www.hipaajournal.com/ehr-vendor-data-breach-new-york-counselling-practices/ shows HIPAA Journal's earlier report on the same incident (linked from the December 11 piece, not opened)
-- source: https://www.mass.gov/doc/2026-1982-karen-horney-clinic/download shows a Massachusetts breach filing for the Karen Horney Clinic, one of the affected clients (found by search, not opened)
-- status: Unconfirmed until checked
-- text: Accumedic Computer Systems, which sells electronic health record and practice software mostly to mental health and behavioral health agencies, told the federal health privacy office (OCR) that a breach affected 2,664 people, HIPAA Journal reported on December 11, 2026. The forensic findings it cites: an intruder got in on April 8, 2026, copied data on June 4 to 8, and services went down on June 8. Exposed data included names, dates of birth, Social Security numbers, medical information and health insurance information. The 2,664 figure covers the Karen Horney Clinic, whose notices Accumedic sent, but Hispanic Counseling Center separately told OCR that 23,481 of its own patients were affected. The Center for Discovery, BCS Counseling Group, Brooklyn Women's & Family Counseling Services and Brooklyn Counseling Services were also hit, with counts unknown. So the public federal log...
-
-### 28. Pattern: the White House's November orders to route congressional oversight through its lawyers now have money behind them, in GSA's no-bid oversight contract
+### 30. Pattern: the White House's November orders to route congressional oversight through its lawyers now have money behind them, in GSA's no-bid oversight contract
 - key: `9d4d19e173c0a48d`
 - source: Federal Procurement Data System (investigative), beat Money & Power, published unknown
 - carried by: Federal Procurement Data System
@@ -472,24 +500,4 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - source: https://www.washingtonsun.com/legal/congressional-oversight-gsa-legal-contract shows dot 3: GSA no-bid $707,250 oversight legal services contract to Stellium Collective, urgency tied to Jan 3, coordination with DOJ, White House Counsel's Office and OMB; does not mention the November orders (Dec 11)
 - status: Unconfirmed until checked
 - text: This is a connection drawn by the scouts, not a reported fact. Three moves, each reported on its own, point the same way ahead of the new Democratic House majority on January 3. First, Axios reported on November 16 that a memo from White House Counsel Will Scharf requires agencies to get the White House counsel's and legislative affairs offices' sign-off 'before any agency personnel may agree to appear before any congressional committee.' Second, Fox News (November 21) and Bloomberg Government (November 24) reported that President Trump signed an order late on Friday, November 20, telling federal contractors to notify the White House of congressional information requests and not to cooperate without first consulting the administration, at the risk of their contracts. Third, on December 9 the General Services Administration signed a $707,250 one-year contract for 'congressional oversight...
-
-### 29. Just Like Us: Baboons Love to Play Games on Touchscreens, Scientists Discover
-- key: `554c56691dd34fd6`
-- source: 404 Media (investigative), beat Science & Tech, published 2026-12-12T12:00:00Z
-- carried by: 404 Media
-- link: https://www.404media.co/just-like-us-baboons-love-to-play-games-on-touchscreens-scientists-discover/
-- photo: https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/data-src-image-5a56323a-9cb4-4c5b-948b-830deac5e512-1.jpeg
-- rule score: 7 (tier +3, few outlets +2, fresh +1, photo +1)
-- status: Unconfirmed until checked
-- text: Scientists observed a pair of baboons that consistently chose harder challenges on a touchscreen, hinting that they enjoy the challenge of learning itself.
-
-### 30. Nothing burgers on the menu
-- key: `3e973e90b3566532`
-- source: 404 Media (investigative), beat Science & Tech, published 2026-12-11T18:17:23Z
-- carried by: 404 Media
-- link: https://www.404media.co/nothing-burgers-on-the-menu/
-- photo: https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/nl1211-1.png
-- rule score: 6 (tier +3, few outlets +2, photo +1)
-- status: Unconfirmed until checked
-- text: Little videos, big data centers, and more.
 

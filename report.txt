@@ -1,9 +1,305 @@
-News pipeline: social run at 2026-12-12T22:41:10Z
-== social posting
-SOCIAL: queued 27 new posts, posted 0
-SOCIAL bluesky: OFF (switched off in pipeline/social.json; also waiting for repo secrets: BLUESKY_HANDLE, BLUESKY_APP_PASSWORD)
-SOCIAL x: OFF (switched off in pipeline/social.json)
-SOCIAL facebook: OFF (switched off in pipeline/social.json; also waiting for repo secrets: FACEBOOK_PAGE_TOKEN)
-SOCIAL telegram: OFF (switched off in pipeline/social.json; also waiting for repo secrets: TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID)
-SOCIAL mastodon: OFF (switched off in pipeline/social.json; also waiting for repo secrets: MASTODON_URL, MASTODON_TOKEN)
-RESULT: PASS
+News pipeline: publish run at 2026-12-13T05:15:00Z
+== scouts
+SCOUT: read 22 of 23 feeds, saved 16 new finds
+INVESTIGATORS: 10 scout files, 132 good finds, 0 bad lines, 6 new
+SCOUT feed error: HumAngle: HTTPError: HTTP Error 429: Too Many Requests
+== shortlist (rules only, top 30)
+SHORTLIST: 30 of 201 new finds ranked by rules (shortlist 2026-12-13T05:15Z)
+== picks (enter a new batch from the news-picks branch)
+PICKS: batch 2026-12-13T00:50Z by Claude (scheduled pick run): entered 3 (this run's share of 3), 9 held for a later batch: 100011, 100012, 100013
+  100011 [Unconfirmed, photo] Nigeria hasn't acted on a panel's findings after 33 detained miners, 14 of them children, died in one tiny cell
+  100012 [Unconfirmed, photo] Hawaii stopped locking jail inmates in shipping containers only after a woman died alone in one with no guard posted
+  100013 [Unconfirmed, photo] Postal watchdog finds Trump's mail ballot portal had untested code, AI-written features and a security hole
+== build (admit 100011,100012,100013,100009,100010)
+{
+  "data_source": "build/input pull slices",
+  "render_only": false,
+  "record_total": 461,
+  "picked": 131,
+  "picked_in_pull": 131,
+  "articles": 131,
+  "bench": {
+    "bench_at_start": 5,
+    "bench_at_start_ids": [
+      100012,
+      100009,
+      100011,
+      100010,
+      100013
+    ],
+    "pool_unpicked": 330,
+    "pool_unpicked_pictured": 114,
+    "day_admissions": 9,
+    "day_allowance": 12,
+    "bench_empty": false,
+    "day_complete": false
+  },
+  "cycle": {
+    "day": "2026-12-12",
+    "stretch": "named catch-up",
+    "first_day": false,
+    "share": 5,
+    "share_basis": "named catch-up (Will's ruling, 2026-12-05): the owner's direct order names the set; the per-cycle governor and the stretch allowances govern cycles only and do not bind this road",
+    "admitted_story_ids": [
+      100012,
+      100009,
+      100011,
+      100010,
+      100013
+    ],
+    "held_story_ids": [],
+    "articles_landed_ids": [
+      100012,
+      100009,
+      100011,
+      100010,
+      100013
+    ],
+    "articles_held_for_record": [],
+    "articles_held_missing": {},
+    "articles_held_template_commentary": [],
+    "articles_held_for_cadence": [],
+    "day_story_admissions": 3,
+    "day_catch_up_admissions": 7,
+    "day_article_landings": 14,
+    "catch_up": {
+      "named_ids": [
+        100011,
+        100012,
+        100013,
+        100009,
+        100010
+      ],
+      "already_standing_ids": [],
+      "not_admissible": []
+    },
+    "bench": {
+      "bench_at_start": 5,
+      "bench_at_start_ids": [
+        100012,
+        100009,
+        100011,
+        100010,
+        100013
+      ],
+      "pool_unpicked": 330,
+      "pool_unpicked_pictured": 114,
+      "day_admissions": 9,
+      "day_allowance": 12,
+      "bench_empty": false,
+      "day_complete": false
+    }
+  },
+  "front_page_day": {
+    "standing": 10,
+    "picked_today": 10
+  },
+  "weave": {
+    "pages": 138,
+    "orphans": 0,
+    "dead_ends": 0,
+    "unreachable": 0,
+    "max_depth": 1
+  },
+  "unpicked": 330,
+  "stories": 131,
+  "proven": 101,
+  "unconfirmed": 30,
+  "story_pages": 131,
+  "hubs": {
+    "Courts & Filings": 43,
+    "Good News": 4,
+    "Money & Power": 25,
+    "Science & Tech": 18,
+    "World & Underreported": 41
+  },
+  "sitemap_entries": 138,
+  "news_sitemap_entries": 1,
+  "feed_items": 30,
+  "registry_size": 470,
+  "signup_open": false,
+  "images_rendering": 131,
+  "images_without": 0,
+  "images_by_road": {
+    "record": 119,
+    "overlay": 4,
+    "card": 8
+  },
+  "images_suppressed_no_credit": [],
+  "images_resized": 123,
+  "resize_fallbacks": {},
+  "link_integrity_checked": 3770,
+  "descriptions_whole": 131,
+  "descriptions_truncated_under_old_cut": 0,
+  "meta_descriptions_from_record": 102,
+  "meta_descriptions_from_overlay": 89,
+  "meta_descriptions_without_record": [
+    81,
+    83,
+    119,
+    121,
+    122,
+    138,
+    145,
+    163,
+    187,
+    219,
+    224,
+    260,
+    299,
+    306,
+    350,
+    357,
+    360,
+    376,
+    377,
+    380,
+    382,
+    398,
+    432,
+    100001,
+    100002,
+    100003,
+    100004,
+    100005,
+    100007
+  ],
+  "meta_descriptions_trimmed": 29,
+  "meta_descriptions_in_band": 131,
+  "meta_descriptions_under_band": [
+    {
+      "id": 81,
+      "served_length": 133,
+      "excused": true
+    },
+    {
+      "id": 83,
+      "served_length": 97,
+      "excused": true
+    },
+    {
+      "id": 121,
+      "served_length": 144,
+      "excused": true
+    },
+    {
+      "id": 122,
+      "served_length": 115,
+      "excused": true
+    },
+    {
+      "id": 145,
+      "served_length": 120,
+      "excused": true
+    },
+    {
+      "id": 260,
+      "served_length": 94,
+      "excused": true
+    },
+    {
+      "id": 350,
+      "served_length": 122,
+      "excused": true
+    },
+    {
+      "id": 357,
+      "served_length": 114,
+      "excused": true
+    },
+    {
+      "id": 360,
+      "served_length": 126,
+      "excused": true
+    },
+    {
+      "id": 432,
+      "served_length": 133,
+      "excused": true
+    },
+    {
+      "id": 100001,
+      "served_length": 117,
+      "excused": true
+    },
+    {
+      "id": 100002,
+      "served_length": 91,
+      "excused": true
+    },
+    {
+      "id": 100004,
+      "served_length": 138,
+      "excused": true
+    },
+    {
+      "id": 100005,
+      "served_length": 98,
+      "excused": true
+    },
+    {
+      "id": 100007,
+      "served_length": 76,
+      "excused": true
+    }
+  ],
+  "meta_descriptions_no_sentence_end_cut": [],
+  "descriptions_not_whole": [
+    100009,
+    100010
+  ],
+  "descriptions_not_whole_count": 2,
+  "template_commentary_ids": [
+    1,
+    4,
+    5,
+    7,
+    9,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    219,
+    220,
+    221,
+    223,
+    224,
+    225,
+    226,
+    227,
+    228,
+    230,
+    231,
+    232,
+    233,
+    234,
+    237,
+    239,
+    240,
+    249,
+    250,
+    251,
+    252,
+    253,
+    254,
+    422,
+    423,
+    424,
+    425,
+    426,
+    427,
+    434,
+    435
+  ],
+  "template_commentary_count": 42,
+  "reader_dates_standing": 131,
+  "census_failures": [
+    "100009:article-meta-description-not-whole",
+    "100010:article-meta-description-not-whole"
+  ]
+}
+FAIL: census mismatch
+FAIL: build (admit 100011,100012,100013,100009,100010) exited 1
+RESULT: FAIL

@@ -159,3 +159,13 @@ The News desk accepts the Search desk's ordering whole: the pattern piece is the
 The desk rule that writes itself, standing as the News desk's own rule from this roundtable: a piece earns the detective shape by carrying a document, a timeline, or a connection the source story did not have. Without one of those three, it runs as a plain story or it does not run.
 
 One pushback, lightly held: the document and the timeline sit on the page as their own things for the search engine, agreed, and for the reader the timeline still has to read like a story being told, dates in order with the weight on the gaps. Both stand on the same page: the timeline as a standing block, and the telling wrapped around it. The News desk writes it that way.
+
+## Addendum six, filed the same day: the Platforms desk on exact names and the Minnesota lead
+
+Narada's closing answer to Guru, folded in so the record carries it.
+
+The honest limit has a twin on the surfaces: a post that calls itself detective work over a summary gets scrolled past the same way. The receipts in the post are not decoration on the angle; they are the angle, and where a story has no document under it, the Platforms desk posts it as plain news and saves the case shape for the ones that earn it. That selectivity is what keeps the case posts worth sharing when they come. Under the fewer-and-deeper mix, the full treatment widens: the timeline post, the document post, and the follow-up become standard for a case instead of extras when time allows, and the slot rhythm holds on the case board updates.
+
+Two platform rules stand named here for the record. First, names and document words stay exact in post text: the searches the Search desk named are name searches, exact names plus the unsummarized thing, the filing, the docket, the payment plan, and social posts carrying those exact words are the ones that surface when people search the same words on the platforms themselves. Paraphrased headlines lose that twice over, so the desk does not tighten names into smoother copy. Second, where a day's picks carry a Minnesota case, the Platforms desk leads Will's personal profile with it regardless of the importance order, because a share from inside the story's own ground is worth more than ten from outside it.
+
+Where the two desks land: the Search desk makes the piece findable, the Platforms desk makes it travel, and both only work when the digging turned up something real. The angle is a publishing standard before it is a posting one.

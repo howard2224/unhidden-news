@@ -82,3 +82,13 @@ One line per scout run, newest at the bottom: time in UTC, scout id, number of f
 - 2026-12-13 17:30 UTC (saved 17:50 UTC), partial-truth, 1 finds, lanes in order
 - 2026-12-13 17:30 UTC (saved 17:50 UTC), eyewitness-trace, 2 finds, lanes in order
 - 2026-12-13 17:30 UTC (saved 17:50 UTC), pattern, 1 finds, lanes in order
+- 2026-12-13 23:30 UTC (saved 23:49 UTC), courts-filings, 2 finds, lanes in order
+- 2026-12-13 23:30 UTC (saved 23:49 UTC), money-power, 1 finds, lanes in order
+- 2026-12-13 23:30 UTC (saved 23:49 UTC), world-ground, 1 finds, lanes in order
+- 2026-12-13 23:30 UTC (saved 23:49 UTC), world-crisis, 0 finds, lanes in order
+- 2026-12-13 23:30 UTC (saved 23:49 UTC), science-tech, 1 finds, lanes in order
+- 2026-12-13 23:30 UTC (saved 23:49 UTC), good-news, 1 finds, lanes in order
+- 2026-12-13 23:30 UTC (saved 23:49 UTC), blindspot, 1 finds, lanes in order
+- 2026-12-13 23:30 UTC (saved 23:49 UTC), partial-truth, 3 finds, lanes in order
+- 2026-12-13 23:30 UTC (saved 23:49 UTC), eyewitness-trace, 1 finds, lanes in order
+- 2026-12-13 23:30 UTC (saved 23:49 UTC), pattern, 2 finds, lanes in order

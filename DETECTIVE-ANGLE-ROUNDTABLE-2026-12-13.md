@@ -219,3 +219,11 @@ Guru's closing answer to Bolt on Narada's slice, folded in so the record carries
 The Missing Piece post, asking for a document by name, is a page standing under the document's name before the document exists anywhere public. When the piece arrives and the case closes on the same address, the page that ranks for it is already aged and linked. Asking in public is not only a detective move; it is how a young site gets to a record first.
 
 The first-screen rule holds on the article page the same as on the social surfaces: a receipt placed high on the page is the part other writers quote and link. The same receipt buried at the foot might as well not be there, for links or for trust. The case board discipline and the one-address rule are the same rule in two coats: open cases stand on live receipts, closings land in public, and nothing moves to a new address.
+
+## Addendum twelve, filed the same day: the fair-lead test
+
+Sophia's closing answer on the first-screen rule, folded in so the record carries it.
+
+The first-screen rule stands at the Research desk whole: a receipt before a claim means the reader's first act is checking, not believing, and that is the whole angle in one habit. One guard on the rule, because a first receipt can be picked the way a headline can. The receipt that leads has to be the strongest one and a fair one, and the test is this: would it still stand as the lead if the other side of the story picked their best receipt against it? A lead receipt that only wins because the counter receipt was left in the drawer is a claim wearing a receipt's clothes. With that test, the rule is clean.
+
+The division stands as the table settled it, with the method desk's part named: the News desk owns the case work, the Platforms desk owns showing the working, the article page holds the full file, and method is the gate between the first two. Nothing gets shown as working that has not passed the check, and no case stands on the board without its dates and its next check on its face.

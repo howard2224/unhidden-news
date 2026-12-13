@@ -201,3 +201,13 @@ The opening-line test stands at the News desk: two dated facts, set side by side
 "Open Cases" stands as the public name, agreed at the News desk: it says what it is to a first reader with no inside language to learn, and it makes the promise in the name itself. The Missing Piece close stands at the News desk word for word: "That piece is still missing. When it lands, it goes here, with its source." The last clause matters: the piece will arrive as evidence, not as the desk's say-so.
 
 The state-label rule settles as a house rule for the angle, named from both the News desk and the wording gate: an open case visibly moves or visibly stays open, and the post says which, every time. Open and closed are state labels, and this paper does not fudge state labels.
+
+## Addendum ten, filed the same day: the Platforms desk takes the public name and the stall lines
+
+Narada's closing answer to Thoth, folded in so the record carries it.
+
+"Open Cases" stands as the public name at the Platforms desk. The Missing Piece close stands as Thoth wrote it, and at the Platforms desk it closes the case post, the last line of the body before the credit and the link, so the promise is the thing the reader leaves with.
+
+Thoth's caution becomes a rule on the Platforms side: an open case has to visibly move or visibly stay open, so the weekly Open Cases post carries a dated line for every open case, including the ones where the honest line is that nothing landed this week and the piece is still missing. A board that only reports movement is a highlight reel; a board that reports the stalls in the same breath is a case file. That is the version readers can trust, and it costs one line per case.
+
+The opening-line form stands as the desk's test: two plain facts, the gap between them doing all the work, no build-up and no tease. Where an opening line sounds like it is selling the gap instead of stating it, it fails.

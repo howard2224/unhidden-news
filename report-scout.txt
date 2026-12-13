@@ -1,78 +1,99 @@
-News pipeline: scout run at 2026-12-12T21:59:04Z
+News pipeline: scout run at 2026-12-13T09:37:27Z
 == scouts
-SCOUT: read 22 of 23 feeds, saved 20 new finds
-INVESTIGATORS: 10 scout files, 112 good finds, 0 bad lines, 31 new
+SCOUT: read 22 of 23 feeds, saved 16 new finds
+INVESTIGATORS: 10 scout files, 162 good finds, 0 bad lines, 15 new
 SCOUT feed error: HumAngle: HTTPError: HTTP Error 429: Too Many Requests
 == shortlist (rules only, top 30)
-SHORTLIST: 30 of 204 new finds ranked by rules (shortlist 2026-12-12T21:59Z)
+SHORTLIST: 30 of 208 new finds ranked by rules (shortlist 2026-12-13T09:37Z)
 == picks (enter a new batch from the news-picks branch)
-PICKS: batch 2026-12-12T12:50Z by Claude (scheduled pick run): entered 3 (this run's share of 3), 9 held for a later batch: 100008, 100009, 100010
-  100008 [Unconfirmed, photo] NOAA cut off California's coastal money even though its own review found the state broke no grant rules
-  100009 [Unconfirmed, photo] Oklahoma drops the 1984 Ada murder case against Karl Fontenot after he spent about 35 years in prison
-  100010 [Unconfirmed, photo] A global money watchdog says Trump's carve-outs to a US law left a major gap in the fight against dirty money
-== build (admit 100008,100009,100010)
+PICKS: batch 2026-12-13T06:50Z by Claude (scheduled pick run): entered 2 (this run's share of 2), 9 held for a later batch: 100014, 100015
+  100014 [Unconfirmed, photo] The Pentagon spent $2.57 billion sending 7,800 troops to the border and hasn't checked whether it works, auditors say
+  100015 [Unconfirmed, photo] North Carolina's auditor is digging into a no-bid $20 million airport deal whose only bidder's CEO gave to his campaign
+== build (admit 100014,100015,100009,100010,100011,100012,100013)
 {
   "data_source": "build/input pull slices",
   "render_only": false,
-  "record_total": 458,
-  "picked": 128,
-  "picked_in_pull": 128,
-  "articles": 128,
+  "record_total": 463,
+  "picked": 133,
+  "picked_in_pull": 133,
+  "articles": 133,
   "bench": {
-    "bench_at_start": 2,
+    "bench_at_start": 7,
     "bench_at_start_ids": [
+      100014,
+      100012,
       100009,
-      100010
+      100011,
+      100010,
+      100015,
+      100013
     ],
     "pool_unpicked": 330,
     "pool_unpicked_pictured": 114,
-    "day_admissions": 9,
+    "day_admissions": 0,
     "day_allowance": 12,
     "bench_empty": false,
     "day_complete": false
   },
   "cycle": {
-    "day": "2026-12-12",
+    "day": "2026-12-13",
     "stretch": "named catch-up",
     "first_day": false,
-    "share": 2,
+    "share": 7,
     "share_basis": "named catch-up (Will's ruling, 2026-12-05): the owner's direct order names the set; the per-cycle governor and the stretch allowances govern cycles only and do not bind this road",
     "admitted_story_ids": [
+      100014,
+      100012,
       100009,
-      100010
+      100011,
+      100010,
+      100015,
+      100013
     ],
     "held_story_ids": [],
     "articles_landed_ids": [
+      100014,
+      100012,
       100009,
-      100010
+      100011,
+      100010,
+      100015,
+      100013
     ],
     "articles_held_for_record": [],
     "articles_held_missing": {},
     "articles_held_template_commentary": [],
     "articles_held_for_cadence": [],
-    "day_story_admissions": 3,
-    "day_catch_up_admissions": 4,
-    "day_article_landings": 11,
+    "day_story_admissions": 0,
+    "day_catch_up_admissions": 7,
+    "day_article_landings": 7,
     "catch_up": {
       "named_ids": [
-        100008,
+        100014,
+        100015,
         100009,
-        100010
+        100010,
+        100011,
+        100012,
+        100013
       ],
-      "already_standing_ids": [
-        100008
-      ],
+      "already_standing_ids": [],
       "not_admissible": []
     },
     "bench": {
-      "bench_at_start": 2,
+      "bench_at_start": 7,
       "bench_at_start_ids": [
+        100014,
+        100012,
         100009,
-        100010
+        100011,
+        100010,
+        100015,
+        100013
       ],
       "pool_unpicked": 330,
       "pool_unpicked_pictured": 114,
-      "day_admissions": 9,
+      "day_admissions": 0,
       "day_allowance": 12,
       "bench_empty": false,
       "day_complete": false
@@ -83,43 +104,45 @@ PICKS: batch 2026-12-12T12:50Z by Claude (scheduled pick run): entered 3 (this r
     "picked_today": 7
   },
   "weave": {
-    "pages": 135,
+    "pages": 140,
     "orphans": 0,
     "dead_ends": 0,
     "unreachable": 0,
     "max_depth": 1
   },
   "unpicked": 330,
-  "stories": 128,
+  "stories": 133,
   "proven": 101,
-  "unconfirmed": 27,
-  "story_pages": 128,
+  "unconfirmed": 32,
+  "story_pages": 133,
   "hubs": {
-    "Courts & Filings": 42,
+    "Courts & Filings": 43,
     "Good News": 4,
-    "Money & Power": 24,
+    "Money & Power": 27,
     "Science & Tech": 18,
-    "World & Underreported": 40
+    "World & Underreported": 41
   },
-  "sitemap_entries": 135,
-  "news_sitemap_entries": 8,
+  "sitemap_entries": 140,
+  "news_sitemap_entries": 2,
   "feed_items": 30,
-  "registry_size": 467,
+  "registry_size": 472,
   "signup_open": false,
-  "images_rendering": 128,
+  "images_rendering": 133,
   "images_without": 0,
   "images_by_road": {
-    "record": 116,
+    "record": 121,
     "overlay": 4,
     "card": 8
   },
   "images_suppressed_no_credit": [],
-  "images_resized": 120,
-  "resize_fallbacks": {},
-  "link_integrity_checked": 3686,
-  "descriptions_whole": 128,
+  "images_resized": 124,
+  "resize_fallbacks": {
+    "100014": "fetch failed: HTTPError"
+  },
+  "link_integrity_checked": 3826,
+  "descriptions_whole": 133,
   "descriptions_truncated_under_old_cut": 0,
-  "meta_descriptions_from_record": 99,
+  "meta_descriptions_from_record": 104,
   "meta_descriptions_from_overlay": 89,
   "meta_descriptions_without_record": [
     81,
@@ -153,7 +176,7 @@ PICKS: batch 2026-12-12T12:50Z by Claude (scheduled pick run): entered 3 (this r
     100007
   ],
   "meta_descriptions_trimmed": 29,
-  "meta_descriptions_in_band": 128,
+  "meta_descriptions_in_band": 133,
   "meta_descriptions_under_band": [
     {
       "id": 81,
@@ -282,12 +305,12 @@ PICKS: batch 2026-12-12T12:50Z by Claude (scheduled pick run): entered 3 (this r
     435
   ],
   "template_commentary_count": 42,
-  "reader_dates_standing": 128,
+  "reader_dates_standing": 133,
   "census_failures": [
     "100009:article-meta-description-not-whole",
     "100010:article-meta-description-not-whole"
   ]
 }
 FAIL: census mismatch
-FAIL: build (admit 100008,100009,100010) exited 1
+FAIL: build (admit 100014,100015,100009,100010,100011,100012,100013) exited 1
 RESULT: FAIL

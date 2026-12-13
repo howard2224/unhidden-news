@@ -928,6 +928,160 @@ cycle cure of 2026-12-12 for the completion
 build, and the run's verdict rides on the
 served page read back whole.
 
+## Standing entry (stories 184, 465, 434, 462, and 442, 2026-12-12)
+
+The Writing gate's filing of 2026-12-12
+(news-stories-184-465-434-462-442-descriptions-gate-thoth-2026-12-12.md)
+stands as five entries, each carrying a
+meta_description only. All five stories stand
+as the failed 18:42 cycle's census cures: the
+cycle of 2026-12-12 stopped before its push on
+the census failures 184 on the description
+band, 434 on the description not standing
+whole, and 465 on the article description
+band, and the cure rerun carries the five
+gate texts. Story 184, a UN briefing for
+25 November 2026 listing a large Ebola
+outbreak in the Congo among its leading
+stories, alongside Gaza airstrike deaths and
+severe flooding, carries a record with no
+stored meta_description, so the gate text was
+written whole from the record's summary as
+the News desk supplied it, and passed at the
+gate on the served measure: 156 served, in
+band. Story 465, both defense bills cutting
+Hegseth's travel money by up to 25 percent,
+and 75 percent over the boat strike video,
+unless the Pentagon sends the records,
+carries a pick step description on this
+entry, on which the failed cycle's census
+failed on the article description band, so
+the gate text was written whole from the
+record's summary as the News desk supplied
+it, replaces the pick step text on the
+entry, and passed at the gate on the served
+measure: 159 served, in band. Story 434, a
+researcher finding flaws in six countries'
+border systems that exposed passport and
+visa data for millions, including world
+leaders and Sam Altman, carries a record
+whose standing description did not stand
+whole, so the gate text was written whole
+from the record's summary as the News desk
+supplied it, stands whole in its place, and
+passed at the gate on the served measure:
+152 served, in band; its article stays held
+on the commentary leg at the News desk,
+because its commentary is the refresh
+template whole, and the entry stands filed
+now so the description cure stands ready
+for the commentary cure. Story 462, blasts
+at a Serbian explosives factory on
+December 12 killing at least 11 people and
+injuring more than 1,770, with officials
+saying sabotage has not been ruled out,
+carries a pick step description on this
+entry, so the gate text was written whole
+from the record's summary as the News desk
+supplied it, replaces the pick step text on
+the entry, and passed at the gate on the
+served measure: 159 served, in band. Story
+442, Tesla and SpaceX ending merger talks
+on December 7 after disagreement over
+valuation and other terms, and Tesla
+dissolving its special committee, the SEC
+filings saying so, carries a record with no
+stored meta_description, so the gate text
+was written whole from the record's summary
+as the News desk supplied it, and passed at
+the gate on the served measure: 160 served,
+in band. Stories 465 and 434 each carry one
+straight apostrophe, and their served
+counts stand computed with the escape growth
+on that apostrophe; the other three carry
+no apostrophe, so their raw and served
+counts are the same. The entries stand
+filed under the failed 18:42 cycle cure of
+2026-12-12 for the completion build, and
+the run's verdict rides on the served pages
+read back whole.
+
+## Standing entry (stories 489, 315, 266, 305, and 423, 2026-12-13)
+
+The Writing gate's filing of 2026-12-13
+(news-stories-489-315-266-305-423-descriptions-gate-thoth-2026-12-13.md)
+stands as five entries, each carrying a
+meta_description only. All five stories stand
+as the failed 06:42 cycle's census cures: the
+cycle of 2026-12-13 stopped before its push on
+the census failures 315 on the description not
+standing whole and 305 on the description
+band, its four admitted stories held on the
+image leg, and the cure rerun carries the five
+gate texts. Story 489, South Africa's military
+chief blocking police arrests of six Special
+Forces men accused of murdering a Hawks
+investigator, while six accused were promoted,
+carries a pick step description on this
+entry, so the gate text was written whole
+from the record's summary as the News desk
+supplied it, replaces the pick step text on
+the entry, and passed at the gate on the
+served measure: 159 served, in band. Story
+315, OpenAI Foundation's first Form 990
+putting its assets at about $167 billion at
+the end of 2025, a paper figure described as
+making it the biggest US charity, carries a
+record whose standing description did not
+stand whole, on which the failed cycle's
+census failed on the description not standing
+whole, so the gate text was written whole from
+the record's summary as the News desk supplied
+it, stands whole in its place, and passed at
+the gate on the served measure: 160 served, in
+band. Story 266, Freedom Holding shares
+falling 25.4 percent in one session after the
+SEC filed a civil fraud case against the
+company and its founder, wiping out $2.8
+billion, carries a record with no stored
+meta_description, so the gate text was written
+whole from the record's summary as the News
+desk supplied it, and passed at the gate on
+the served measure: 157 served, in band. Story
+305, a women-led movement of 1.77 million
+farmers through APCNF winning Social Impact
+of the Year at the NDTV Indian of the Year
+Awards 2026 in New Delhi on 7 December,
+carries a record with no stored
+meta_description, on which the failed cycle's
+census failed on the description band, so the
+gate text was written whole from the record's
+summary as the News desk supplied it, and
+passed at the gate on the served measure: 159
+served, in band. Story 423, about 111,000
+people in South Sudan expected to face
+catastrophic hunger from April, with famine
+risk in eight areas, the Phase 5 figure rising
+from 73,000, carries a record with no stored
+meta_description, so the gate text was written
+whole from the record's summary as the News
+desk supplied it, and passed at the gate on
+the served measure: 158 served, in band. The
+article itself stays held on the commentary
+leg at the News desk, because its commentary
+is the refresh template whole, and the entry
+stands filed now so the description cure
+stands ready for the commentary cure. Stories
+489 and 315 each carry one straight
+apostrophe, and their served counts stand
+computed with the escape growth on that
+apostrophe; the other three carry no
+apostrophe, so their raw and served counts are
+the same. The entries stand filed under the
+failed 06:42 cycle cure of 2026-12-13 for the
+completion build, and the run's verdict rides
+on the served pages read back whole.
+
 ## Standing to land through this road
 
 Further batches of the gate's rewrites (the queue behind this

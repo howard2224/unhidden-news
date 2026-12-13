@@ -169,3 +169,13 @@ The honest limit has a twin on the surfaces: a post that calls itself detective 
 Two platform rules stand named here for the record. First, names and document words stay exact in post text: the searches the Search desk named are name searches, exact names plus the unsummarized thing, the filing, the docket, the payment plan, and social posts carrying those exact words are the ones that surface when people search the same words on the platforms themselves. Paraphrased headlines lose that twice over, so the desk does not tighten names into smoother copy. Second, where a day's picks carry a Minnesota case, the Platforms desk leads Will's personal profile with it regardless of the importance order, because a share from inside the story's own ground is worth more than ten from outside it.
 
 Where the two desks land: the Search desk makes the piece findable, the Platforms desk makes it travel, and both only work when the digging turned up something real. The angle is a publishing standard before it is a posting one.
+
+## Addendum seven, filed the same day: the Writing desk's label gate and the two fixed labels
+
+Thoth's closing answer to Guru, folded in so the record carries it.
+
+The label gate, standing as a Writing gate rule: the words "case," "investigation," and "detective" stand on a piece only where the digging stands under them. A piece built on documents, records, and an open question can carry them. A rewrite of another outlet's story gets called a story, in the headline, the description, and the caption, no matter how it is dressed. If the label ever runs ahead of the work, the gate flags it back. That is the same fence as the story marks, applied to the angle itself.
+
+Two fixed labels, the same on every story, for the page's own blocks: "The documents" and "The timeline." Plain, findable, and a reader learns them the way they learn "still missing." Buried in prose they are decoration; standing under their own labels they are the page's furniture, and Google can hold them the way a reader can. Where a piece truly holds a document, a filing, or a timeline, that word belongs in the headline and the description in plain form, because the searched names stand inside the text: the name plus the thing nobody summarized.
+
+One caution from the Writing desk, carried whole: the mix shift toward fewer and deeper inside the cap has to land before the masthead line can run at full strength. "We dig up what the big feeds leave out" is a promise about the mix, not about any one story. Until the mix stands shifted, the line is a direction, and the Writing desk holds it as a direction and not a claim about today's page. The day the mix stands, the line stands with it.

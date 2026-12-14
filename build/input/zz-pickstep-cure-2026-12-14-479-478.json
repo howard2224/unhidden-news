@@ -1,0 +1,62 @@
+{
+ "data": {
+  "articles": [
+   {
+    "aim_attention": false,
+    "beat": "Money & Power",
+    "commentary": "A quarter of the market value vanished, then the stock shrugged, but the question about whether 2 billion dollars of equity is real did not get the memo to disappear. What is left unpicked-up is the balance-sheet claim itself, while most feeds seem content to watch the ticker recover and call that closure.",
+    "country": "United States",
+    "covered_by": "www.ainvest.com",
+    "created_at": "2026-12-13T04:17:51.504Z",
+    "fetched_at": "2026-12-13T04:17:51.504Z",
+    "headline": "Freedom Holding's Stock Erased the SEC Suit in Two Days. Its Balance Sheet Didn't.",
+    "id": 479,
+    "image_alt": "The glass facade of the U.S. Securities and Exchange Commission headquarters in Washington, D.C., with ornate street lamps in front of it.",
+    "image_credit": "David (dbking), via Wikimedia Commons",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Facade_of_the_U.S._Securities_and_Exchange_Commission_headquarters%2C_Washington%2C_D.C.jpg",
+    "importance": 9,
+    "is_blindspot": true,
+    "mark": "Proven",
+    "meta_description": null,
+    "missed_groups": "Asian outlets, Russian state outlets, Middle Eastern & Turkish outlets, Local newsrooms, Witness sources",
+    "picked_date": "2026-12-14",
+    "published_date": null,
+    "region_group": "Western",
+    "site_pick": true,
+    "source_name": "www.ainvest.com",
+    "source_type": "outlet",
+    "source_url": "https://www.ainvest.com/news/freedom-holdings-stock-erased-the-sec-suit-in-two-days-its-balance-sheet-did-not-2612/",
+    "summary": "Shares in Nasdaq-listed Freedom Holding fell 25.4 percent on December 4 to close at $131.01 after the SEC accused the firm and chief executive Timur Turlov of fraud, wiping about $2.8 billion from its market value. The article argues the central question is whether the company's reported $2 billion in equity is real, rather than the size of any fine.",
+    "verification_note": "Checked against the SEC suit accusing Freedom Holding and Timur Turlov of fraud named in the snippet."
+   },
+   {
+    "aim_attention": false,
+    "beat": "Money & Power",
+    "commentary": "A delayed filing from a company this size is not paperwork trouble, it is a warning light on the controls investors are asked to trust. What stays conveniently quiet is the board investigation linked to it, while everyone outside this one outlet lane apparently waits for the share price to do the reporting.",
+    "country": "United States",
+    "covered_by": "mapmytimes.com",
+    "created_at": "2026-12-13T03:17:01.188Z",
+    "fetched_at": "2026-12-13T03:17:01.188Z",
+    "headline": "Nvidia Delays Form 10-Q Filing Over Material Financial Control Weaknesses",
+    "id": 478,
+    "image_alt": "Nvidia chief executive Jensen Huang speaking on a panel under the glowing green Nvidia logo at GTC",
+    "image_credit": "Cjantsch / Wikimedia Commons (CC BY-SA 4.0)",
+    "image_url": "https://mapmytimes.com/s3-media/e1787c4b-747b-45ea-98bd-310987bdc917.webp",
+    "importance": 9,
+    "is_blindspot": true,
+    "mark": "Proven",
+    "meta_description": null,
+    "missed_groups": "Asian outlets, Russian state outlets, Local newsrooms, Witness sources",
+    "picked_date": "2026-12-14",
+    "published_date": null,
+    "region_group": "Western",
+    "site_pick": true,
+    "source_name": "mapmytimes.com",
+    "source_type": "outlet",
+    "source_url": "https://mapmytimes.com/articles/nvidia-delays-form-10q-quarterly-filing-internal-control-weaknesses-2026",
+    "summary": "Nvidia said on 4 December 2026 that its quarterly Form 10-Q would be late after problems were found in its financial reporting controls, in connection with a board investigation. Shares fell nearly 8 percent during the day.",
+    "verification_note": "Checked against Nvidia's 4 December 2026 disclosure that its Form 10-Q filing would be delayed over material weaknesses in financial reporting controls."
+   }
+  ]
+ }
+}

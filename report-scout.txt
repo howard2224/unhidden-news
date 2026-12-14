@@ -1,10 +1,10 @@
-News pipeline: scout run at 2026-12-14T01:48:42Z
+News pipeline: scout run at 2026-12-14T17:15:03Z
 == scouts
-SCOUT: read 22 of 23 feeds, saved 9 new finds
-INVESTIGATORS: 10 scout files, 213 good finds, 0 bad lines, 3 new
+SCOUT: read 22 of 23 feeds, saved 40 new finds
+INVESTIGATORS: 10 scout files, 213 good finds, 0 bad lines, 0 new
 SCOUT feed error: HumAngle: HTTPError: HTTP Error 429: Too Many Requests
 == shortlist (rules only, top 30)
-SHORTLIST: 30 of 156 new finds ranked by rules (shortlist 2026-12-14T01:48Z)
+SHORTLIST: 30 of 155 new finds ranked by rules (shortlist 2026-12-14T17:15Z)
 == picks (enter a new batch from the news-picks branch)
 PICKS: no new picks batch (batch 2026-12-13T12:50Z was already entered)
 == build (admit 100009,100010,100011,100012,100013,100014,100015,100016,100017,100018)
@@ -31,13 +31,13 @@ PICKS: no new picks batch (batch 2026-12-13T12:50Z was already entered)
     ],
     "pool_unpicked": 362,
     "pool_unpicked_pictured": 133,
-    "day_admissions": 6,
+    "day_admissions": 0,
     "day_allowance": 12,
     "bench_empty": false,
     "day_complete": false
   },
   "cycle": {
-    "day": "2026-12-13",
+    "day": "2026-12-14",
     "stretch": "named catch-up",
     "first_day": false,
     "share": 10,
@@ -71,9 +71,9 @@ PICKS: no new picks batch (batch 2026-12-13T12:50Z was already entered)
     "articles_held_missing": {},
     "articles_held_template_commentary": [],
     "articles_held_for_cadence": [],
-    "day_story_admissions": 2,
-    "day_catch_up_admissions": 14,
-    "day_article_landings": 14,
+    "day_story_admissions": 0,
+    "day_catch_up_admissions": 10,
+    "day_article_landings": 10,
     "catch_up": {
       "named_ids": [
         100009,
@@ -106,15 +106,15 @@ PICKS: no new picks batch (batch 2026-12-13T12:50Z was already entered)
       ],
       "pool_unpicked": 362,
       "pool_unpicked_pictured": 133,
-      "day_admissions": 6,
+      "day_admissions": 0,
       "day_allowance": 12,
       "bench_empty": false,
       "day_complete": false
     }
   },
   "front_page_day": {
-    "standing": 16,
-    "picked_today": 16
+    "standing": 10,
+    "picked_today": 10
   },
   "weave": {
     "pages": 155,
@@ -136,7 +136,7 @@ PICKS: no new picks batch (batch 2026-12-13T12:50Z was already entered)
     "World & Underreported": 49
   },
   "sitemap_entries": 155,
-  "news_sitemap_entries": 2,
+  "news_sitemap_entries": 1,
   "feed_items": 30,
   "registry_size": 519,
   "signup_open": false,
@@ -152,7 +152,7 @@ PICKS: no new picks batch (batch 2026-12-13T12:50Z was already entered)
   "resize_fallbacks": {
     "100014": "fetch failed: HTTPError"
   },
-  "link_integrity_checked": 4232,
+  "link_integrity_checked": 4231,
   "descriptions_whole": 148,
   "descriptions_truncated_under_old_cut": 0,
   "meta_descriptions_from_record": 119,

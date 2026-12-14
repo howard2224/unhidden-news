@@ -1,16 +1,13 @@
-News pipeline: publish run at 2026-12-13T22:54:02Z
+News pipeline: scout run at 2026-12-14T01:48:42Z
 == scouts
-SCOUT: read 22 of 23 feeds, saved 22 new finds
-INVESTIGATORS: 10 scout files, 200 good finds, 0 bad lines, 22 new
+SCOUT: read 22 of 23 feeds, saved 9 new finds
+INVESTIGATORS: 10 scout files, 213 good finds, 0 bad lines, 3 new
 SCOUT feed error: HumAngle: HTTPError: HTTP Error 429: Too Many Requests
 == shortlist (rules only, top 30)
-SHORTLIST: 30 of 158 new finds ranked by rules (shortlist 2026-12-13T22:54Z)
+SHORTLIST: 30 of 156 new finds ranked by rules (shortlist 2026-12-14T01:48Z)
 == picks (enter a new batch from the news-picks branch)
-PICKS: batch 2026-12-13T12:50Z by Claude (scheduled pick run): entered 3 (this run's share of 3), 8 held for a later batch: 100016, 100017, 100018
-  100016 [Unconfirmed, photo] North Carolina settles with teens who say they were locked in a cell almost 24 hours a day
-  100017 [Unconfirmed, photo] Records show Reno police ran plate-camera searches for ICE agents even though their own rules ban immigration use
-  100018 [Unconfirmed, photo] The UAE paid a firm run by top Democratic insiders to lobby lawmakers over its support for a militia in Sudan's war
-== build (admit 100016,100017,100018,100009,100010,100011,100012,100013,100014,100015)
+PICKS: no new picks batch (batch 2026-12-13T12:50Z was already entered)
+== build (admit 100009,100010,100011,100012,100013,100014,100015,100016,100017,100018)
 {
   "data_source": "build/input pull slices",
   "render_only": false,
@@ -79,16 +76,16 @@ PICKS: batch 2026-12-13T12:50Z by Claude (scheduled pick run): entered 3 (this r
     "day_article_landings": 14,
     "catch_up": {
       "named_ids": [
-        100016,
-        100017,
-        100018,
         100009,
         100010,
         100011,
         100012,
         100013,
         100014,
-        100015
+        100015,
+        100016,
+        100017,
+        100018
       ],
       "already_standing_ids": [],
       "not_admissible": []
@@ -139,7 +136,7 @@ PICKS: batch 2026-12-13T12:50Z by Claude (scheduled pick run): entered 3 (this r
     "World & Underreported": 49
   },
   "sitemap_entries": 155,
-  "news_sitemap_entries": 7,
+  "news_sitemap_entries": 2,
   "feed_items": 30,
   "registry_size": 519,
   "signup_open": false,
@@ -328,5 +325,5 @@ PICKS: batch 2026-12-13T12:50Z by Claude (scheduled pick run): entered 3 (this r
   ]
 }
 FAIL: census mismatch
-FAIL: build (admit 100016,100017,100018,100009,100010,100011,100012,100013,100014,100015) exited 1
+FAIL: build (admit 100009,100010,100011,100012,100013,100014,100015,100016,100017,100018) exited 1
 RESULT: FAIL

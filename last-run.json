@@ -1,41 +1,6 @@
 {
-  "ran_at": "2026-12-13T22:54:25Z",
-  "picked_ids": [
-    100016,
-    100017,
-    100018
-  ],
-  "last_applied_batch": "2026-12-13T06:50Z",
-  "batch_id": "2026-12-13T12:50Z",
-  "picked_by": "Claude (scheduled pick run)",
-  "picked_at": "2026-12-13T12:54:04Z",
-  "in_batch": 11,
-  "usable": 11,
-  "problems": [],
-  "allowed": 3,
-  "published_today": 6,
-  "daily_cap": 12,
-  "held_for_later": 8,
-  "passed_over": "Carried forward the 9 picks of batch 2026-12-13T06:50Z that the 09:37 UTC run held for a later batch (texts unchanged; GAO border and NC airport were entered as 100014 and 100015). Added two new finds with a photograph that stands: Reno police plate-camera searches for ICE (KUNR photo) and the Horn Lake mosque hate crime (CAIR event still via Mississippi Today). Held back: the Jalisco CNDH torture finding (strong, but its ZonaDocs photo could not be opened to check), the Texas Supreme Court records ruling and the CBP face-camera request (uncaptioned file or stock images), the South Darfur drone strikes (toll rests on one side's statement, photo origin unclear), Gruevski FARA filing and the defense-bill items (no photo). Brazil rare-earth: neither the Minas Gerais halt nor its Pattern find was picked, so no double. The 11:30 UTC scout finds are not in the pipeline's finds yet (no scout run since 09:37 UTC).",
-  "with_photo": 3,
-  "picks": [
-    {
-      "id": 100016,
-      "headline": "North Carolina settles with teens who say they were locked in a cell almost 24 hours a day",
-      "mark": "Unconfirmed",
-      "photo": true
-    },
-    {
-      "id": 100017,
-      "headline": "Records show Reno police ran plate-camera searches for ICE agents even though their own rules ban immigration use",
-      "mark": "Unconfirmed",
-      "photo": true
-    },
-    {
-      "id": 100018,
-      "headline": "The UAE paid a firm run by top Democratic insiders to lobby lawmakers over its support for a militia in Sudan's war",
-      "mark": "Unconfirmed",
-      "photo": true
-    }
-  ]
+  "ran_at": "2026-12-14T01:48:58Z",
+  "picked_ids": [],
+  "last_applied_batch": "2026-12-13T12:50Z",
+  "note": "no new picks batch (batch 2026-12-13T12:50Z was already entered)"
 }

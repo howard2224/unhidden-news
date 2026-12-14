@@ -1,6 +1,6 @@
-# Unhidden News shortlist 2026-12-14T15:42Z
+# Unhidden News shortlist 2026-12-14T17:15Z
 
-Made 2026-12-14T15:42:12Z by the rules in `pipeline/rules.json` (no AI). 30 of 116 new finds. Full instructions: `PICKS.md` on the `main` branch.
+Made 2026-12-14T17:15:14Z by the rules in `pipeline/rules.json` (no AI). 30 of 155 new finds. Full instructions: `PICKS.md` on the `main` branch.
 
 ## Your job: pick up to 12 stories, best first
 
@@ -235,7 +235,27 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The Chinakuri No. 3 colliery in Kulti, Asansol (West Bengal), where a suspected methane explosion on the evening of Dec. 13 killed at least one worker and left dozens trapped (counts range from about 48 to 82 and are not official), is not simply a state mine. Eastern Coalfields Limited (ECL), a Coal India subsidiary, signed it over on June 11, 2025 to M/s Innovative Mining Projects Pvt Ltd as a Mine Developer and Operator (MDO) on a revenue-sharing basis; IndustrialPunch reported then that the mine was closed at handover and called it Coal India's first mine handed to an MDO on revenue sharing, and ECL's own post on X announced the handover. Construction World (Nov. 4, 2025) reported the terms: a 25-year contract, 8% of revenue to ECL, 16.7 million tonnes extractable, 1 million tonnes a year peak, ECL's first underground mine under the MDO model, inaugurated by the coal minister....
 
-### 13. Barič blast plant had a police safety inspection in October 2025 whose ordered fixes the defence ministry never counted, and Serbia's military intelligence chief told MPs he gave no sabotage warning, facts the CBS/AP report leaves out
+### 13. Gardiola surrenders after arrest warrant issued | The wRap
+- key: `decf908fc950d6fb`
+- source: Rappler (ground), beat World & Underreported, published 2026-12-14T14:13:00Z
+- carried by: Rappler
+- link: https://www.rappler.com/video/daily-wrap/december-14-2026/
+- photo: https://www.youtube.com/embed/sn5bl9HSW9A
+- rule score: 11 (tier +4, controversy words +2, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Today’s headlines: Edwin Gardiola, national budget, dead sea turtles
+
+### 14. Niger sanctions two judges, demotes Sharia court worker
+- key: `224463c71be89973`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-14T14:04:09Z
+- carried by: Premium Times
+- link: https://www.premiumtimesng.com/regional/north-central/932392-niger-sanctions-two-judges-demotes-sharia-court-worker.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2026/05/392541.jpg
+- rule score: 12 (tier +4, controversy words +3, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: The Niger State Judicial Service Commission demoted a Sharia Court of Appeal staff member over alleged fund misappropriation and placed two judges under one-year supervision following disciplinary petitions The post Niger sanctions two judges, demotes Sharia court worker appeared first on Premium Times Nigeria .
+
+### 15. Barič blast plant had a police safety inspection in October 2025 whose ordered fixes the defence ministry never counted, and Serbia's military intelligence chief told MPs he gave no sabotage warning, facts the CBS/AP report leaves out
 - key: `971f20bd886fd168`
 - source: Vreme (independent), beat World & Underreported, published 2026-12-13T09:04:00Z
 - carried by: Vreme
@@ -250,7 +270,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Before the blasts that killed at least 13 people at the Prva Iskra explosives plant in Barič, Serbia, the Interior Ministry (MUP) inspected the plant for fire and pyrotechnic safety in October 2025 and ordered measures, and Deputy Defence Minister Mile Jelić has said the ministry did not establish how many were carried out: 'we did not determine the number of measures that were fixed, but they say almost all were fixed, except one', Belgrade weekly Vreme reports (Igor Božić, Dec. 13). Vreme also reports that the Defence Inspectorate checked environmental protection at the plant in late November 2026, weeks before the blasts, and production was not halted, and that Defence Minister Bratislav Gašić's Oct. 5 visit statement said nothing of worker or resident safety. On sabotage, which Gašić raised within hours, Vreme reports that military intelligence (VBA) director Nenad Nešović told a...
 
-### 14. Ugandan police shoot a 17-year-old student dead at his home in Bududa while arresting him over a cape taken in a circumcision-festival fight
+### 16. Ugandan police shoot a 17-year-old student dead at his home in Bududa while arresting him over a cape taken in a circumcision-festival fight
 - key: `6a75fa532eb17bad`
 - source: The Observer (Uganda), via Uganda Radio Network (ground), beat World & Underreported, published 2026-12-12T20:56:00Z
 - carried by: The Observer (Uganda), via Uganda Radio Network
@@ -263,7 +283,17 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The Observer, carrying a Uganda Radio Network (URN) report published 12 December 2026, says four officers from Bukalasi Police Post went on Saturday morning to a home in Batsebangwe village, Bukalasi parish, Bududa district, to arrest a 17-year-old senior one student of Nkoma Senior Secondary School in Mbale over a complaint dating from the August Imbalu circumcision celebrations in Namasho, where he took another youth's cape during a fight. Village chairman John Mabyale says that as the boy walked toward a bathroom an officer identified only by a first name cocked his gun and shot him several times in the legs, and he died of the wounds; Mabyale asked why the police shot him instead of arresting him. The police version given in the report is that the boy was armed with a panga. Local-versus-official: the residents' account (shot while walking to the bathroom) and the police account...
 
-### 15. Connecticut state police took 194 days on average to close FOIA requests in 2025, with about 1,178 still open, and seven agencies never produced their own request logs
+### 17. Fugitive Physician Extradited from Spain to Serve Sentence for Medicare Fraud Scheme
+- key: `003ca3eace1a7572`
+- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-14T12:00:00Z
+- carried by: U.S. Department of Justice
+- link: https://www.justice.gov/opa/pr/fugitive-physician-extradited-spain-serve-sentence-medicare-fraud-scheme
+- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
+- rule score: 10 (tier +3, controversy words +2, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Lilit Gagikovna Baltaian, 61, a California physician who spent two years as a fugitive in Spain after pleading guilty to a health care fraud scheme, was extradited to the United States, made her initial appearance in Los Angeles federal court on Friday, where she was detained.
+
+### 18. Connecticut state police took 194 days on average to close FOIA requests in 2025, with about 1,178 still open, and seven agencies never produced their own request logs
 - key: `a838f3fbb97998cf`
 - source: Inside Investigator (Connecticut) (independent), beat Courts & Filings, published 2026-12-13T11:00:00Z
 - carried by: Inside Investigator (Connecticut)
@@ -277,7 +307,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Inside Investigator, a Connecticut nonprofit newsroom, asked 33 state agencies in January 2026 for their FOIA logs and published its analysis on Dec 13. Across agencies that answered (UConn excluded), about 27,429 requests waited an average of 50 days to be closed, with agency averages from 16 to 194 days. The Department of Emergency Services and Public Protection (state police) logged 24,194 requests in 2025, averaging 194 days; about 1,178 of its 2025 requests were still open, averaging 352 days, and nearly 450 had been open a year or more (LexisNexis alone filed over 8,300 of them). The longest wait found was 499 days at the Department of Administrative Services. Seven agencies, including Correction, Criminal Justice, DMV, DOT, DEEP, Legislative Management and the Secretary of the State, had neither produced their logs nor answered a status request by publication. Connecticut law...
 
-### 16. Pattern: in the same week, a city in West Virginia and Montana's attorney general put new settlement money into private nonprofits they just created, one with FOIA ruled out and one with records law left unaddressed
+### 19. Pattern: in the same week, a city in West Virginia and Montana's attorney general put new settlement money into private nonprofits they just created, one with FOIA ruled out and one with records law left unaddressed
 - key: `21510e5e32595c9d`
 - source: Charleston Gazette-Mail (ground), beat Money & Power, published unknown
 - carried by: Charleston Gazette-Mail
@@ -293,7 +323,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: This is a connection drawn by the scouts, not a reported fact. In Huntington, West Virginia, the city council on December 10, 2026 authorized the Huntington Foundation for a Thriving City, an independent private nonprofit, to receive the city's $19 million half of a $38 million opioid settlement with Cardinal Health and McKesson; the mayor appoints its seven trustees, subject to council approval. The Charleston Gazette-Mail (December 12) quotes Mayor Patrick Farrell: 'Since the foundation will be private, it will not be subject to the Freedom of Information Act.' He said it would still hold open meetings and report publicly, without saying how, and a resident asked for 'concrete answers' before the money is handed over. In Montana, the Daily Montanan reported (December 9-10) that Attorney General Austin Knudsen assigned at least $69.4 million of the state's Meta settlement to the...
 
-### 17. Cameroon's health ministry hands CFA1.25 billion in no-bid contracts for a Kribi imaging center, 96% of it to one company, Funding Group SA
+### 20. Cameroon's health ministry hands CFA1.25 billion in no-bid contracts for a Kribi imaging center, 96% of it to one company, Funding Group SA
 - key: `4def18d594c60f21`
 - source: StopBlaBlaCam (independent), beat Money & Power, published unknown
 - carried by: StopBlaBlaCam
@@ -306,46 +336,17 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: StopBlaBlaCam reported on December 11, 2026 (17:54 site time) that Cameroon's Public Health Minister Malachie Manaouda signed award decisions on November 30, 2026 for three contracts to build and equip a medical imaging center in Kribi, all awarded without competitive bidding under a single direct-contracting authorization issued on September 16, 2026 by the Ministry of Public Contracts (Minmap). The decisions were published on December 7 and 9 on the website of the public contracts regulator ARMP, according to the article. Funding Group SA leads a consortium with Alpha Commercial Company Ltd for the building (nearly CFA320 million including taxes, two months) and alone holds the imaging equipment supply and installation contract (CFA880.7 million); Yopirus Sarl has the non-biomedical equipment (CFA47 million). Funding Group SA's two contracts come to just over CFA1.2 billion, 96.2% of...
 
-### 18. South Dakota lawmakers will first hear pitches for $48 million in Meta settlement money in a closed-door work group, using the Legislature's exemption from the open meetings law
-- key: `16a591141cab5958`
-- source: South Dakota Searchlight (republished by KOTA Territory News) (independent), beat Money & Power, published 2026-12-12T16:00:00Z
-- carried by: South Dakota Searchlight (republished by KOTA Territory News)
-- link: https://www.kotatv.com/2026/12/12/social-media-settlement-spending-ideas-will-initially-be-heard-closed-lawmaker-meetings/
-- photo: https://gray-kota-prod.gtv-cdn.com/resizer/v2/5EP352RRKFGGVKYX2GTN76UWRY.jpeg?auth=2d08db87b0a15de038e20de2f13d77f9becc9891c7d2375a3e9d03ae4619966d&width=1200&height=600&smart=true
-- rule score: 10 (tier +2, sidelined +4, controversy words +1, few outlets +2, photo +1)
-- found by: money-power scout (investigator), REPORTED
-- sidelined: local only: WebSearch 'South Dakota Meta settlement money appropriations work group closed meetings Otten Derby' on 2026-12-13 found only the Searchlight report (via News From the States), KOTA's republication and a Dec 8 Dakota News Now budget-prep story; Bing News RSS (sorted by date) surfaced only KOTA; no national outlet or wire
-- source: https://www.kotatv.com/2026/12/12/social-media-settlement-spending-ideas-will-initially-be-heard-closed-lawmaker-meetings/ shows the Searchlight report as republished, with the settlement figures, the closed work group and lawmakers' quotes
-- source: https://www.newsfromthestates.com/node/441806 shows search hit on the States Newsroom syndication page for the same Searchlight report (listed by WebSearch, not opened)
+### 21. Meta wanted an 'army of contractors' on book eating duty
+- key: `5888606117198d8c`
+- source: 404 Media (investigative), beat Science & Tech, published 2026-12-14T16:56:47Z
+- carried by: 404 Media
+- link: https://www.404media.co/meta-project-vellum/
+- photo: https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/March_Against_The_Machines_Protest_Against_AI_26339535608156.jpg
+- rule score: 9 (tier +3, controversy words +1, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
-- text: South Dakota Searchlight (John Hult) reported on December 9, 2026, republished by KOTA on December 12, that South Dakota's share of Meta's $17.1 billion settlement with state attorneys general ($4.2 million in September for the Cambridge Analytica claims plus ten annual $4.8 million payments for the child-harm claims, $48 million guaranteed, more than $13 million in hand by the 2027 session) sits in the Attorney General's Consumer Protection Fund, which the settlement says is spent 'in the sole discretion of the Attorney General, for any lawful purpose.' Attorney General Marty Jackley says lawmakers should decide most of it; his office plans to ask for $1 million, and Gov. Larry Rhoden proposes $4.6 million a year for victim services from January 2028. The Joint Appropriations Committee will first hear spending ideas in a closed work group early in the session that starts January 12,...
+- text: “Training on books from piracy sites: Not okay,” a presentation slide called "Why Book Scanning?” reads. “Buying a book, cutting off the spine, scanning pages: Fine.”
 
-### 19. Meta hit by apparent outage as users report issues accessing FB, Instagram, WhatsApp
-- key: `9b580c583d2c04d7`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-14T05:40:47Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/916447-meta-hit-by-apparent-outage-as-users-report-issues-accessing-fb-instagram-whatsapp
-- photo: https://icf.newscdn.net/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2021/10/569636d6d2762b6fd941eff766cefbde.jpg
-- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: Downdetector records surge in user complaints.
-
-### 20. Iran cuts gas to student dormitories and orders students out, and protests spread to six universities while wire reports call it energy saving
-- key: `31ce96e93031cd0e`
-- source: IranWire (independent), beat World & Underreported, published unknown
-- carried by: IranWire
-- link: https://iranwire.com/en/news/161462-student-protests-spread-over-university-closures-and-forced-dormitory-evictions/
-- photo: https://static.prod.iranwire.com/_versions_jpeg/articleslide/%D8%AA%D8%AE%D9%84%DB%8C%D9%87-%D8%AE%D9%88%D8%A7%D8%A8%DA%AF%D8%A7%D9%87_aSvn__v1024x512__box_0%2C0%2C1488%2C782.jpeg
-- rule score: 10 (tier +2, sidelined +5, few outlets +2, photo +1)
-- found by: world-ground scout (investigator), REPORTED
-- sidelined: partial truth: WebSearch 'Iran universities dormitories closed gas cut students protest Shahid Beheshti Amirkabir December 2026' on 2026-12-12 found the AFP closure story (Times of Israel, Hurriyet, FMT, Kuwait Times) framed as energy saving with no dormitory evictions or protests; a Persian search for the Beheshti dormitory protest found no fresh report; IranWire is the only outlet found reporting the protests
-- source: https://iranwire.com/en/news/161462-student-protests-spread-over-university-closures-and-forced-dormitory-evictions/ shows the student protests at six universities, the dormitory closures and gas cut, the official's 'from above' remark, and the nine councils' letter, from student channels and university statements
-- source: https://www.timesofisrael.com/several-iranian-provinces-shutter-schools-and-universities-to-save-energy/ shows the AFP wire version (10 December): closures in at least 16 provinces to save energy, classes online, no mention of dormitory evictions or protests
-- source: https://www.freemalaysiatoday.com/category/world/2026/12/10/iranian-province-closes-schools-universities-to-save-energy shows a second copy of the wire version on West Azerbaijan, also without dormitories or protests
-- status: Unconfirmed until checked
-- text: IranWire reports (11 December 2026) that students gathered on Friday 11 December at the University of Tehran, Shahid Beheshti, Allameh Tabataba'i, Kharazmi, K. N. Toosi and the University of Tabriz, chanting for in-person classes and dormitory access. Universities are emptying their dormitories: Shahid Beheshti's vice president for student affairs said the order came 'from above', that gas to dormitories will be cut on Monday 14 December and undergraduates must leave, with in-person teaching and dormitories suspended until 22 January 2027; Amirkabir is closing all dormitories and turning off heating at the insistence of gas and electricity authorities, with students to leave by 12 December; Tabriz suspended in-person teaching and closed dormitories and dining halls from 12 to 25 December; Islamic Azad University in Tabriz told students to vacate by 11 December. Student trade councils at...
-
-### 21. UK-wide river study ties higher levels of the 'forever chemical' TFA to golf courses and arable land, with a Glasgow river at 78,500 ng/L; fungicides used by greenkeepers can break down into it
+### 22. UK-wide river study ties higher levels of the 'forever chemical' TFA to golf courses and arable land, with a Glasgow river at 78,500 ng/L; fungicides used by greenkeepers can break down into it
 - key: `69a63566a15d4905`
 - source: The Golf Business (independent), beat Science & Tech, published 2026-12-13T10:12:00Z
 - carried by: The Golf Business
@@ -359,16 +360,6 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - source: https://ground.news/article/forever-chemical-tfa-found-in-all-but-one-of-tested-uk-rivers shows the earlier June 2025 coverage of TFA in UK rivers (13 articles, BBC, Sky, Scotsman), so the broad finding is not new
 - status: Unconfirmed until checked
 - text: A peer-reviewed study in Environmental Science: Processes & Impacts (Royal Society of Chemistry; published online November 11, 2026; Cardiff University repository record; lead author Rowan D. Stanforth, last author Alistair Boxall of the University of York) sampled 54 sites on 32 rivers across all four UK nations over four seasons (214 samples). It found trifluoroacetic acid (TFA), an ultra-short-chain PFAS, at 98% of sites, with a median of 201 ng/L, a mean of 2,210 ng/L and a maximum of 78,500 ng/L in the River Kelvin in Glasgow. Its abstract says golf course exposure and intermediate arable land cover were significantly associated with higher TFA loads, possibly reflecting PFAS pesticide use. The Golf Business reported the golf link on December 13 (citing The Times as first to report it), adding that a 2024 survey of UK greenkeepers found three widely used fungicides...
-
-### 22. Fugitive Physician Extradited from Spain to Serve Sentence for Medicare Fraud Scheme
-- key: `003ca3eace1a7572`
-- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-14T12:00:00Z
-- carried by: U.S. Department of Justice
-- link: https://www.justice.gov/opa/pr/fugitive-physician-extradited-spain-serve-sentence-medicare-fraud-scheme
-- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
-- rule score: 10 (tier +3, controversy words +2, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: Lilit Gagikovna Baltaian, 61, a California physician who spent two years as a fugitive in Spain after pleading guilty to a health care fraud scheme, was extradited to the United States, made her initial appearance in Los Angeles federal court on Friday, where she was detained.
 
 ### 23. 49 of 74 groups backing APS's Arizona rate hike have money or board ties to the utility, at least $2.5 million since 2014, a week before the vote
 - key: `e89112298bcd3fd9`
@@ -385,37 +376,17 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The Energy and Policy Institute reported on December 10, 2026 that organizations filing letters of support in Arizona Public Service's 2026 rate case have received at least $2.5 million in charitable donations and membership dues from the company since 2014. Of 74 supporting groups, 49 have at least one financial or board tie: 19 have an APS employee on the board, 20 received APS charitable contributions, and 32 list APS as a member or sponsor. Supporters include 8 local governments, 18 companies and business groups and about 16 chambers of commerce; the Maricopa County Board of Supervisors chair received about $19,000 from Pinnacle West's PAC during a state legislative career, per EPI. EPI built the count from APS's 2022 answers to Arizona Corporation Commission questions, the APS Foundation's 2024 Form 990, sponsor pages and IRS filings, and says APS political-spending data has not...
 
-### 24. Latheefa urges action on rape call targeting missing Rohingya teen, says no civilised society can tolerate it
-- key: `2d3da30dbb9bce09`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-14T14:07:24Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/916486-latheefa-urges-action-on-rape-call-targeting-missing-rohingya-teen-says-no-civilised-society-can-tolerate-it
-- photo: https://s.malaysiakini.com/i/Eb2BpclLVudvZwXo0uKoE3ayzag=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/82e9f3efefa49e9d5d3aa1b4ed311a6d.jpg
-- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+### 24. This Is How Meta Planned to Buy and Destroy Millions of Books to Train AI
+- key: `a40b9eb4cc8f1fa0`
+- source: 404 Media (investigative), beat Science & Tech, published 2026-12-14T15:51:10Z
+- carried by: 404 Media
+- link: https://www.404media.co/this-is-how-meta-planned-to-buy-and-destroy-millions-of-books-to-train-ai/
+- photo: https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/CleanShot-2026-12-14-at-7.43.07-AM@2x-1.png
+- rule score: 8 (tier +3, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
-- text: The disgusting social media comments attracted support from other users.
+- text: The company considered buying small book chains or private libraries and hiring an “army of contractors” to scan and destroy books in order to meet its insatiable demand for data, internal presentations show.
 
-### 25. Free aid doesn't necessarily mean good aid - expert
-- key: `05036fab672b2128`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-14T11:48:40Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/916478-free-aid-doesnt-necessarily-mean-good-aid-expert
-- photo: https://s.malaysiakini.com/i/T5vYP8PWNoBVzxXoRV7BE4fSaWE=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2023/12/11f86506d74c2375f2e07ae5a8a7c6ab.jpg
-- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: Noor Azlan says if implementation is poorly planned, it can produce bad outcomes.
-
-### 26. High-water-demand industries must turn to alternative sources - PM
-- key: `202fd87ae8313b80`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-14T10:29:40Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/916475-high-water-demand-industries-must-turn-to-alternative-sources-pm
-- photo: https://s.malaysiakini.com/i/S_BBHMsSWZxhCWqsKNr6AGkAnSw=/900x0/filters:strip_exif()/file/attachments/orphans/anwar12_515020.jpg
-- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: It is among matters federal, state govts must work together to address, Anwar says.
-
-### 27. Goodbye Marathon, the Most Beautiful and Tragic Game I Ever Played
+### 25. Goodbye Marathon, the Most Beautiful and Tragic Game I Ever Played
 - key: `3a03c4fc555dba0f`
 - source: 404 Media (investigative), beat Science & Tech, published 2026-12-14T14:35:55Z
 - carried by: 404 Media
@@ -425,7 +396,17 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Marathon's new update transforms the game into what its studio hopes will appeal to more people. The thrill and the tension are gone. Marathon, for me, is dead.
 
-### 28. Pentagon Pushes for Less Oversight on Weapons Spending as Trump Seeks $1.5T Budget
+### 26. How a California Climate Program Benefited Wisconsin Dairies With a History of Water Pollution
+- key: `27f54701399ea461`
+- source: ProPublica (investigative), beat Money & Power, published 2026-12-14T12:00:00Z
+- carried by: ProPublica
+- link: https://www.propublica.org/article/wisconsin-dairy-farms-water-pollution-california-methane
+- photo: https://www.propublica.org/wp-content/uploads/2026/12/20251215-Timmerman-WI-Manure-418-social_maxHeight_3000_maxWidth_3000.jpg?resize=2000,1050
+- rule score: 8 (tier +3, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: The post How a California Climate Program Benefited Wisconsin Dairies With a History of Water Pollution appeared first on ProPublica .
+
+### 27. Pentagon Pushes for Less Oversight on Weapons Spending as Trump Seeks $1.5T Budget
 - key: `58dc522cb9e336aa`
 - source: The Intercept (investigative), beat Money & Power, published 2026-12-14T11:00:00Z
 - carried by: The Intercept
@@ -435,23 +416,33 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The Pentagon is angling for more power to let military officials shift money between programs without congressional approval. The post Pentagon Pushes for Less Oversight on Weapons Spending as Trump Seeks $1.5T Budget appeared first on The Intercept .
 
-### 29. ICE Officials Say DHS Chief Markwayne Mullin Gave False Testimony Under Oath About ICE Training
-- key: `2131e0fee0362633`
-- source: The Intercept (investigative), beat Money & Power, published 2026-12-14T10:00:00Z
-- carried by: The Intercept
-- link: https://theintercept.com/2026/12/14/ice-markwayne-mullin-surge-hires/
-- photo: https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2305208731-e1797110685868.jpg?fit=5472%2C2736
-- rule score: 8 (tier +3, few outlets +2, fresh +2, photo +1)
+### 28. EFF Launches Tool to Help People Take Control of AI
+- key: `6c45b89ec5d8d9ff`
+- source: EFF (independent), beat Science & Tech, published 2026-12-14T17:00:31Z
+- carried by: EFF
+- link: https://www.eff.org/press/releases/eff-launches-tool-help-people-take-control-ai
+- photo: https://www.eff.org/files/banner_library/just-the-lynx-banner-2.png
+- rule score: 7 (tier +2, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
-- text: Mullin told Congress all surge hires had been retrained or removed — then changed his story. ICE officials say none of it is true. The post ICE Officials Say DHS Chief Markwayne Mullin Gave False Testimony Under Oath About ICE Training appeared first on The Intercept .
+- text: New Browser Extension Provides the Power of Choice Over AI Search Summaries SAN FRANCISCO – The Electronic Frontier Foundation (EFF) today introduced “ Just the Links ,” a free, simple browser extension that gives people control over whether they see AI search summaries. “Just the Links, in true EFF fashion, puts you in control while respecting your privacy,” s aid Rory Mir, EFF’s Director of Open Access and Tech Community Engagement. “The extension simply changes Google’s or Bing’s URL as you search in a way that prevents AI overviews from appearing, without altering the rest of your search experience. It’s a simple fix delivered in open-source code written by humans.” Just the Links makes sure people have an easy way to turn off AI search summaries and be in control of how they use AI. People should be able to choose whether they see AI search summaries – which sometimes provide...
 
-### 30. How a California Climate Program Benefited Wisconsin Dairies With a History of Water Pollution
-- key: `27f54701399ea461`
-- source: ProPublica (investigative), beat Money & Power, published 2026-12-14T12:00:00Z
-- carried by: ProPublica
-- link: https://www.propublica.org/article/wisconsin-dairy-farms-water-pollution-california-methane
-- photo: https://www.propublica.org/wp-content/uploads/2026/12/20251215-Timmerman-WI-Manure-418-social_maxHeight_3000_maxWidth_3000.jpg?resize=2000,1050
-- rule score: 8 (tier +3, few outlets +2, fresh +2, photo +1)
+### 29. Just the Links: Giving you Control Over AI Overviews
+- key: `fac77a88686583fd`
+- source: EFF (independent), beat Science & Tech, published 2026-12-14T17:00:00Z
+- carried by: EFF
+- link: https://www.eff.org/deeplinks/2026/12/just-links-giving-you-control-over-ai-overviews
+- photo: https://www.eff.org/files/banner_library/just-the-lynx-banner-2.png
+- rule score: 7 (tier +2, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
-- text: The post How a California Climate Program Benefited Wisconsin Dairies With a History of Water Pollution appeared first on ProPublica .
+- text: You deserve to use search on your own terms. Today, EFF is launching Just the Links - a free browser extension that puts you in control of your search results by blocking AI Overviews on Google and Bing. Install Now Take back control of Your search Your Browser, Your Choice AI search summaries aren’t for everyone. Yes, you might know not to eat rocks when AI tells you to, but everyone is susceptible to more subtle inaccuracies , pieces of misinformation , and malicious links . If you want to avoid bad info, get the full context, or support the people behind the citation, it makes sense to go straight to the source. It would be great if Google and Bing had just implemented this opt-out setting themselves. But since they didn’t, we did. Introducing Just the Links Just the Links, in true EFF fashion, puts you in control while respecting your privacy. The extension simply changes Google's...
+
+### 30. U.S. and Foreign Partners Disrupt One of the World’s Largest Ransomware Networks
+- key: `e2b49aafd06cc1ad`
+- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-14T12:00:00Z
+- carried by: U.S. Department of Justice
+- link: https://www.justice.gov/opa/pr/us-and-foreign-partners-disrupt-one-worlds-largest-ransomware-networks
+- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
+- rule score: 6 (tier +3, routine -2, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: The Justice Department announced today a coordinated disruption conducted in concert with 12 other international law enforcement partners across Europe, North America and Asia, Europol, and Eurojust, against the Akira ransomware group.
 

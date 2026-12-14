@@ -1,9 +1,9 @@
 {
-  "shortlist_id": "2026-12-14T15:42Z",
-  "made_at": "2026-12-14T15:42:12Z",
+  "shortlist_id": "2026-12-14T17:15Z",
+  "made_at": "2026-12-14T17:15:14Z",
   "pick_count": 12,
   "how_to_pick": "Read PICKS.md on the main branch. Pick up to pick_count stories, best first, write picks.json on the news-picks branch, add a line to PICKS-LOG.md there, push.",
-  "candidate_count": 116,
+  "candidate_count": 155,
   "candidates": [
     {
       "key": "28abacf3cf20473e",
@@ -562,6 +562,62 @@
       "confirmation": "Unconfirmed"
     },
     {
+      "key": "decf908fc950d6fb",
+      "title": "Gardiola surrenders after arrest warrant issued | The wRap",
+      "text": "Today’s headlines: Edwin Gardiola, national budget, dead sea turtles",
+      "source": "Rappler",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-14T14:13:00Z",
+      "url": "https://www.rappler.com/video/daily-wrap/december-14-2026/",
+      "image_url": "https://www.youtube.com/embed/sn5bl9HSW9A",
+      "carried_by": [
+        "Rappler"
+      ],
+      "rule_score": 11,
+      "why_ranked": {
+        "tier": 4,
+        "controversy words": 2,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "224463c71be89973",
+      "title": "Niger sanctions two judges, demotes Sharia court worker",
+      "text": "The Niger State Judicial Service Commission demoted a Sharia Court of Appeal staff member over alleged fund misappropriation and placed two judges under one-year supervision following disciplinary petitions The post Niger sanctions two judges, demotes Sharia court worker appeared first on Premium Times Nigeria .",
+      "source": "Premium Times",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-14T14:04:09Z",
+      "url": "https://www.premiumtimesng.com/regional/north-central/932392-niger-sanctions-two-judges-demotes-sharia-court-worker.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/05/392541.jpg",
+      "carried_by": [
+        "Premium Times"
+      ],
+      "rule_score": 12,
+      "why_ranked": {
+        "tier": 4,
+        "controversy words": 3,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
       "key": "971f20bd886fd168",
       "title": "Barič blast plant had a police safety inspection in October 2025 whose ordered fixes the defence ministry never counted, and Serbia's military intelligence chief told MPs he gave no sabotage warning, facts the CBS/AP report leaves out",
       "text": "Before the blasts that killed at least 13 people at the Prva Iskra explosives plant in Barič, Serbia, the Interior Ministry (MUP) inspected the plant for fire and pyrotechnic safety in October 2025 and ordered measures, and Deputy Defence Minister Mile Jelić has said the ministry did not establish how many were carried out: 'we did not determine the number of measures that were fixed, but they say almost all were fixed, except one', Belgrade weekly Vreme reports (Igor Božić, Dec. 13). Vreme also reports that the Defence Inspectorate checked environmental protection at the plant in late November 2026, weeks before the blasts, and production was not halted, and that Defence Minister Bratislav Gašić's Oct. 5 visit statement said nothing of worker or resident safety. On sabotage, which Gašić raised within hours, Vreme reports that military intelligence (VBA) director Nenad Nešović told a...",
@@ -638,6 +694,34 @@
           "shows": "the URN report with the village chairman's account and the police claim"
         }
       ],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "003ca3eace1a7572",
+      "title": "Fugitive Physician Extradited from Spain to Serve Sentence for Medicare Fraud Scheme",
+      "text": "Lilit Gagikovna Baltaian, 61, a California physician who spent two years as a fugitive in Spain after pleading guilty to a health care fraud scheme, was extradited to the United States, made her initial appearance in Los Angeles federal court on Friday, where she was detained.",
+      "source": "U.S. Department of Justice",
+      "source_kind": "primary",
+      "beat": "Courts & Filings",
+      "published": "2026-12-14T12:00:00Z",
+      "url": "https://www.justice.gov/opa/pr/fugitive-physician-extradited-spain-serve-sentence-medicare-fraud-scheme",
+      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
+      "carried_by": [
+        "U.S. Department of Justice"
+      ],
+      "rule_score": 10,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 2,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
       "confirmation": "Unconfirmed"
     },
     {
@@ -778,61 +862,21 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "16a591141cab5958",
-      "title": "South Dakota lawmakers will first hear pitches for $48 million in Meta settlement money in a closed-door work group, using the Legislature's exemption from the open meetings law",
-      "text": "South Dakota Searchlight (John Hult) reported on December 9, 2026, republished by KOTA on December 12, that South Dakota's share of Meta's $17.1 billion settlement with state attorneys general ($4.2 million in September for the Cambridge Analytica claims plus ten annual $4.8 million payments for the child-harm claims, $48 million guaranteed, more than $13 million in hand by the 2027 session) sits in the Attorney General's Consumer Protection Fund, which the settlement says is spent 'in the sole discretion of the Attorney General, for any lawful purpose.' Attorney General Marty Jackley says lawmakers should decide most of it; his office plans to ask for $1 million, and Gov. Larry Rhoden proposes $4.6 million a year for victim services from January 2028. The Joint Appropriations Committee will first hear spending ideas in a closed work group early in the session that starts January 12,...",
-      "source": "South Dakota Searchlight (republished by KOTA Territory News)",
-      "source_kind": "independent",
-      "beat": "Money & Power",
-      "published": "2026-12-12T16:00:00Z",
-      "url": "https://www.kotatv.com/2026/12/12/social-media-settlement-spending-ideas-will-initially-be-heard-closed-lawmaker-meetings/",
-      "image_url": "https://gray-kota-prod.gtv-cdn.com/resizer/v2/5EP352RRKFGGVKYX2GTN76UWRY.jpeg?auth=2d08db87b0a15de038e20de2f13d77f9becc9891c7d2375a3e9d03ae4619966d&width=1200&height=600&smart=true",
+      "key": "5888606117198d8c",
+      "title": "Meta wanted an 'army of contractors' on book eating duty",
+      "text": "“Training on books from piracy sites: Not okay,” a presentation slide called \"Why Book Scanning?” reads. “Buying a book, cutting off the spine, scanning pages: Fine.”",
+      "source": "404 Media",
+      "source_kind": "investigative",
+      "beat": "Science & Tech",
+      "published": "2026-12-14T16:56:47Z",
+      "url": "https://www.404media.co/meta-project-vellum/",
+      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/March_Against_The_Machines_Protest_Against_AI_26339535608156.jpg",
       "carried_by": [
-        "South Dakota Searchlight (republished by KOTA Territory News)"
+        "404 Media"
       ],
-      "rule_score": 10,
+      "rule_score": 9,
       "why_ranked": {
-        "tier": 2,
-        "sidelined": 4,
-        "controversy words": 1,
-        "few outlets": 2,
-        "photo": 1
-      },
-      "found_by": "investigator",
-      "scout": "money-power",
-      "sidelined": {
-        "sign": "local only",
-        "evidence": "WebSearch 'South Dakota Meta settlement money appropriations work group closed meetings Otten Derby' on 2026-12-13 found only the Searchlight report (via News From the States), KOTA's republication and a Dec 8 Dakota News Now budget-prep story; Bing News RSS (sorted by date) surfaced only KOTA; no national outlet or wire"
-      },
-      "fact_label": "REPORTED",
-      "sources": [
-        {
-          "url": "https://www.kotatv.com/2026/12/12/social-media-settlement-spending-ideas-will-initially-be-heard-closed-lawmaker-meetings/",
-          "shows": "the Searchlight report as republished, with the settlement figures, the closed work group and lawmakers' quotes"
-        },
-        {
-          "url": "https://www.newsfromthestates.com/node/441806",
-          "shows": "search hit on the States Newsroom syndication page for the same Searchlight report (listed by WebSearch, not opened)"
-        }
-      ],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "9b580c583d2c04d7",
-      "title": "Meta hit by apparent outage as users report issues accessing FB, Instagram, WhatsApp",
-      "text": "Downdetector records surge in user complaints.",
-      "source": "Malaysiakini",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-14T05:40:47Z",
-      "url": "https://www.malaysiakini.com/news/916447-meta-hit-by-apparent-outage-as-users-report-issues-accessing-fb-instagram-whatsapp",
-      "image_url": "https://icf.newscdn.net/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2021/10/569636d6d2762b6fd941eff766cefbde.jpg",
-      "carried_by": [
-        "Malaysiakini"
-      ],
-      "rule_score": 10,
-      "why_ranked": {
-        "tier": 4,
+        "tier": 3,
         "controversy words": 1,
         "few outlets": 2,
         "fresh": 2,
@@ -843,49 +887,6 @@
       "sidelined": null,
       "fact_label": null,
       "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "31ce96e93031cd0e",
-      "title": "Iran cuts gas to student dormitories and orders students out, and protests spread to six universities while wire reports call it energy saving",
-      "text": "IranWire reports (11 December 2026) that students gathered on Friday 11 December at the University of Tehran, Shahid Beheshti, Allameh Tabataba'i, Kharazmi, K. N. Toosi and the University of Tabriz, chanting for in-person classes and dormitory access. Universities are emptying their dormitories: Shahid Beheshti's vice president for student affairs said the order came 'from above', that gas to dormitories will be cut on Monday 14 December and undergraduates must leave, with in-person teaching and dormitories suspended until 22 January 2027; Amirkabir is closing all dormitories and turning off heating at the insistence of gas and electricity authorities, with students to leave by 12 December; Tabriz suspended in-person teaching and closed dormitories and dining halls from 12 to 25 December; Islamic Azad University in Tabriz told students to vacate by 11 December. Student trade councils at...",
-      "source": "IranWire",
-      "source_kind": "independent",
-      "beat": "World & Underreported",
-      "published": null,
-      "url": "https://iranwire.com/en/news/161462-student-protests-spread-over-university-closures-and-forced-dormitory-evictions/",
-      "image_url": "https://static.prod.iranwire.com/_versions_jpeg/articleslide/%D8%AA%D8%AE%D9%84%DB%8C%D9%87-%D8%AE%D9%88%D8%A7%D8%A8%DA%AF%D8%A7%D9%87_aSvn__v1024x512__box_0%2C0%2C1488%2C782.jpeg",
-      "carried_by": [
-        "IranWire"
-      ],
-      "rule_score": 10,
-      "why_ranked": {
-        "tier": 2,
-        "sidelined": 5,
-        "few outlets": 2,
-        "photo": 1
-      },
-      "found_by": "investigator",
-      "scout": "world-ground",
-      "sidelined": {
-        "sign": "partial truth",
-        "evidence": "WebSearch 'Iran universities dormitories closed gas cut students protest Shahid Beheshti Amirkabir December 2026' on 2026-12-12 found the AFP closure story (Times of Israel, Hurriyet, FMT, Kuwait Times) framed as energy saving with no dormitory evictions or protests; a Persian search for the Beheshti dormitory protest found no fresh report; IranWire is the only outlet found reporting the protests"
-      },
-      "fact_label": "REPORTED",
-      "sources": [
-        {
-          "url": "https://iranwire.com/en/news/161462-student-protests-spread-over-university-closures-and-forced-dormitory-evictions/",
-          "shows": "the student protests at six universities, the dormitory closures and gas cut, the official's 'from above' remark, and the nine councils' letter, from student channels and university statements"
-        },
-        {
-          "url": "https://www.timesofisrael.com/several-iranian-provinces-shutter-schools-and-universities-to-save-energy/",
-          "shows": "the AFP wire version (10 December): closures in at least 16 provinces to save energy, classes online, no mention of dormitory evictions or protests"
-        },
-        {
-          "url": "https://www.freemalaysiatoday.com/category/world/2026/12/10/iranian-province-closes-schools-universities-to-save-energy",
-          "shows": "a second copy of the wire version on West Azerbaijan, also without dormitories or protests"
-        }
-      ],
       "confirmation": "Unconfirmed"
     },
     {
@@ -932,34 +933,6 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "003ca3eace1a7572",
-      "title": "Fugitive Physician Extradited from Spain to Serve Sentence for Medicare Fraud Scheme",
-      "text": "Lilit Gagikovna Baltaian, 61, a California physician who spent two years as a fugitive in Spain after pleading guilty to a health care fraud scheme, was extradited to the United States, made her initial appearance in Los Angeles federal court on Friday, where she was detained.",
-      "source": "U.S. Department of Justice",
-      "source_kind": "primary",
-      "beat": "Courts & Filings",
-      "published": "2026-12-14T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/fugitive-physician-extradited-spain-serve-sentence-medicare-fraud-scheme",
-      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
-      "carried_by": [
-        "U.S. Department of Justice"
-      ],
-      "rule_score": 10,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 2,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
       "key": "e89112298bcd3fd9",
       "title": "49 of 74 groups backing APS's Arizona rate hike have money or board ties to the utility, at least $2.5 million since 2014, a week before the vote",
       "text": "The Energy and Policy Institute reported on December 10, 2026 that organizations filing letters of support in Arizona Public Service's 2026 rate case have received at least $2.5 million in charitable donations and membership dues from the company since 2014. Of 74 supporting groups, 49 have at least one financial or board tie: 19 have an APS employee on the board, 20 received APS charitable contributions, and 32 list APS as a member or sponsor. Supporters include 8 local governments, 18 companies and business groups and about 16 chambers of commerce; the Maricopa County Board of Supervisors chair received about $19,000 from Pinnacle West's PAC during a state legislative career, per EPI. EPI built the count from APS's 2022 answers to Arizona Corporation Commission questions, the APS Foundation's 2024 Form 990, sponsor pages and IRS filings, and says APS political-spending data has not...",
@@ -1003,75 +976,21 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "2d3da30dbb9bce09",
-      "title": "Latheefa urges action on rape call targeting missing Rohingya teen, says no civilised society can tolerate it",
-      "text": "The disgusting social media comments attracted support from other users.",
-      "source": "Malaysiakini",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-14T14:07:24Z",
-      "url": "https://www.malaysiakini.com/news/916486-latheefa-urges-action-on-rape-call-targeting-missing-rohingya-teen-says-no-civilised-society-can-tolerate-it",
-      "image_url": "https://s.malaysiakini.com/i/Eb2BpclLVudvZwXo0uKoE3ayzag=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/82e9f3efefa49e9d5d3aa1b4ed311a6d.jpg",
+      "key": "a40b9eb4cc8f1fa0",
+      "title": "This Is How Meta Planned to Buy and Destroy Millions of Books to Train AI",
+      "text": "The company considered buying small book chains or private libraries and hiring an “army of contractors” to scan and destroy books in order to meet its insatiable demand for data, internal presentations show.",
+      "source": "404 Media",
+      "source_kind": "investigative",
+      "beat": "Science & Tech",
+      "published": "2026-12-14T15:51:10Z",
+      "url": "https://www.404media.co/this-is-how-meta-planned-to-buy-and-destroy-millions-of-books-to-train-ai/",
+      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/CleanShot-2026-12-14-at-7.43.07-AM@2x-1.png",
       "carried_by": [
-        "Malaysiakini"
+        "404 Media"
       ],
-      "rule_score": 9,
+      "rule_score": 8,
       "why_ranked": {
-        "tier": 4,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "05036fab672b2128",
-      "title": "Free aid doesn't necessarily mean good aid - expert",
-      "text": "Noor Azlan says if implementation is poorly planned, it can produce bad outcomes.",
-      "source": "Malaysiakini",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-14T11:48:40Z",
-      "url": "https://www.malaysiakini.com/news/916478-free-aid-doesnt-necessarily-mean-good-aid-expert",
-      "image_url": "https://s.malaysiakini.com/i/T5vYP8PWNoBVzxXoRV7BE4fSaWE=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2023/12/11f86506d74c2375f2e07ae5a8a7c6ab.jpg",
-      "carried_by": [
-        "Malaysiakini"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 4,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "202fd87ae8313b80",
-      "title": "High-water-demand industries must turn to alternative sources - PM",
-      "text": "It is among matters federal, state govts must work together to address, Anwar says.",
-      "source": "Malaysiakini",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-14T10:29:40Z",
-      "url": "https://www.malaysiakini.com/news/916475-high-water-demand-industries-must-turn-to-alternative-sources-pm",
-      "image_url": "https://s.malaysiakini.com/i/S_BBHMsSWZxhCWqsKNr6AGkAnSw=/900x0/filters:strip_exif()/file/attachments/orphans/anwar12_515020.jpg",
-      "carried_by": [
-        "Malaysiakini"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 4,
+        "tier": 3,
         "few outlets": 2,
         "fresh": 2,
         "photo": 1
@@ -1095,6 +1014,33 @@
       "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/Expedition_Blog_Perimeter_01_1920x814.jpg",
       "carried_by": [
         "404 Media"
+      ],
+      "rule_score": 8,
+      "why_ranked": {
+        "tier": 3,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "27f54701399ea461",
+      "title": "How a California Climate Program Benefited Wisconsin Dairies With a History of Water Pollution",
+      "text": "The post How a California Climate Program Benefited Wisconsin Dairies With a History of Water Pollution appeared first on ProPublica .",
+      "source": "ProPublica",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2026-12-14T12:00:00Z",
+      "url": "https://www.propublica.org/article/wisconsin-dairy-farms-water-pollution-california-methane",
+      "image_url": "https://www.propublica.org/wp-content/uploads/2026/12/20251215-Timmerman-WI-Manure-418-social_maxHeight_3000_maxWidth_3000.jpg?resize=2000,1050",
+      "carried_by": [
+        "ProPublica"
       ],
       "rule_score": 8,
       "why_ranked": {
@@ -1138,21 +1084,21 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "2131e0fee0362633",
-      "title": "ICE Officials Say DHS Chief Markwayne Mullin Gave False Testimony Under Oath About ICE Training",
-      "text": "Mullin told Congress all surge hires had been retrained or removed — then changed his story. ICE officials say none of it is true. The post ICE Officials Say DHS Chief Markwayne Mullin Gave False Testimony Under Oath About ICE Training appeared first on The Intercept .",
-      "source": "The Intercept",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-14T10:00:00Z",
-      "url": "https://theintercept.com/2026/12/14/ice-markwayne-mullin-surge-hires/",
-      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2305208731-e1797110685868.jpg?fit=5472%2C2736",
+      "key": "6c45b89ec5d8d9ff",
+      "title": "EFF Launches Tool to Help People Take Control of AI",
+      "text": "New Browser Extension Provides the Power of Choice Over AI Search Summaries SAN FRANCISCO – The Electronic Frontier Foundation (EFF) today introduced “ Just the Links ,” a free, simple browser extension that gives people control over whether they see AI search summaries. “Just the Links, in true EFF fashion, puts you in control while respecting your privacy,” s aid Rory Mir, EFF’s Director of Open Access and Tech Community Engagement. “The extension simply changes Google’s or Bing’s URL as you search in a way that prevents AI overviews from appearing, without altering the rest of your search experience. It’s a simple fix delivered in open-source code written by humans.” Just the Links makes sure people have an easy way to turn off AI search summaries and be in control of how they use AI. People should be able to choose whether they see AI search summaries – which sometimes provide...",
+      "source": "EFF",
+      "source_kind": "independent",
+      "beat": "Science & Tech",
+      "published": "2026-12-14T17:00:31Z",
+      "url": "https://www.eff.org/press/releases/eff-launches-tool-help-people-take-control-ai",
+      "image_url": "https://www.eff.org/files/banner_library/just-the-lynx-banner-2.png",
       "carried_by": [
-        "The Intercept"
+        "EFF"
       ],
-      "rule_score": 8,
+      "rule_score": 7,
       "why_ranked": {
-        "tier": 3,
+        "tier": 2,
         "few outlets": 2,
         "fresh": 2,
         "photo": 1
@@ -1165,21 +1111,49 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "27f54701399ea461",
-      "title": "How a California Climate Program Benefited Wisconsin Dairies With a History of Water Pollution",
-      "text": "The post How a California Climate Program Benefited Wisconsin Dairies With a History of Water Pollution appeared first on ProPublica .",
-      "source": "ProPublica",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-14T12:00:00Z",
-      "url": "https://www.propublica.org/article/wisconsin-dairy-farms-water-pollution-california-methane",
-      "image_url": "https://www.propublica.org/wp-content/uploads/2026/12/20251215-Timmerman-WI-Manure-418-social_maxHeight_3000_maxWidth_3000.jpg?resize=2000,1050",
+      "key": "fac77a88686583fd",
+      "title": "Just the Links: Giving you Control Over AI Overviews",
+      "text": "You deserve to use search on your own terms. Today, EFF is launching Just the Links - a free browser extension that puts you in control of your search results by blocking AI Overviews on Google and Bing. Install Now Take back control of Your search Your Browser, Your Choice AI search summaries aren’t for everyone. Yes, you might know not to eat rocks when AI tells you to, but everyone is susceptible to more subtle inaccuracies , pieces of misinformation , and malicious links . If you want to avoid bad info, get the full context, or support the people behind the citation, it makes sense to go straight to the source. It would be great if Google and Bing had just implemented this opt-out setting themselves. But since they didn’t, we did. Introducing Just the Links Just the Links, in true EFF fashion, puts you in control while respecting your privacy. The extension simply changes Google's...",
+      "source": "EFF",
+      "source_kind": "independent",
+      "beat": "Science & Tech",
+      "published": "2026-12-14T17:00:00Z",
+      "url": "https://www.eff.org/deeplinks/2026/12/just-links-giving-you-control-over-ai-overviews",
+      "image_url": "https://www.eff.org/files/banner_library/just-the-lynx-banner-2.png",
       "carried_by": [
-        "ProPublica"
+        "EFF"
       ],
-      "rule_score": 8,
+      "rule_score": 7,
+      "why_ranked": {
+        "tier": 2,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "e2b49aafd06cc1ad",
+      "title": "U.S. and Foreign Partners Disrupt One of the World’s Largest Ransomware Networks",
+      "text": "The Justice Department announced today a coordinated disruption conducted in concert with 12 other international law enforcement partners across Europe, North America and Asia, Europol, and Eurojust, against the Akira ransomware group.",
+      "source": "U.S. Department of Justice",
+      "source_kind": "primary",
+      "beat": "Courts & Filings",
+      "published": "2026-12-14T12:00:00Z",
+      "url": "https://www.justice.gov/opa/pr/us-and-foreign-partners-disrupt-one-worlds-largest-ransomware-networks",
+      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
+      "carried_by": [
+        "U.S. Department of Justice"
+      ],
+      "rule_score": 6,
       "why_ranked": {
         "tier": 3,
+        "routine": -2,
         "few outlets": 2,
         "fresh": 2,
         "photo": 1

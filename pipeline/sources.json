@@ -205,6 +205,13 @@
       "off_because": "feed address not found (HTTP 404 on 2026-12-06); find the new address"
     },
     {
+      "name": "Ministry of Science and ICT (MSIT)",
+      "url": "https://english.msit.go.kr/eng/bbs/list.do?sCode=eng&mId=4&mPid=2",
+      "beat": "Science & Tech",
+      "tier": "primary",
+      "source_type": "outlet"
+    },
+    {
       "name": "The Markup",
       "url": "https://themarkup.org/feeds/rss.xml",
       "beat": "Science & Tech",

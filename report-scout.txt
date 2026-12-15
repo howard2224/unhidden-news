@@ -1,20 +1,20 @@
-News pipeline: scout run at 2026-12-14T17:15:03Z
+News pipeline: scout run at 2026-12-15T13:52:09Z
 == scouts
-SCOUT: read 22 of 23 feeds, saved 40 new finds
+SCOUT: read 22 of 23 feeds, saved 69 new finds
 INVESTIGATORS: 10 scout files, 213 good finds, 0 bad lines, 0 new
 SCOUT feed error: HumAngle: HTTPError: HTTP Error 429: Too Many Requests
 == shortlist (rules only, top 30)
-SHORTLIST: 30 of 155 new finds ranked by rules (shortlist 2026-12-14T17:15Z)
+SHORTLIST: 30 of 156 new finds ranked by rules (shortlist 2026-12-15T13:52Z)
 == picks (enter a new batch from the news-picks branch)
 PICKS: no new picks batch (batch 2026-12-13T12:50Z was already entered)
-== build (admit 100009,100010,100011,100012,100013,100014,100015,100016,100017,100018)
+== build (admit 100014,100015,100016,100017,100018)
 {
   "data_source": "build/input pull slices",
   "render_only": false,
-  "record_total": 510,
-  "picked": 148,
-  "picked_in_pull": 148,
-  "articles": 146,
+  "record_total": 573,
+  "picked": 154,
+  "picked_in_pull": 159,
+  "articles": 152,
   "bench": {
     "bench_at_start": 10,
     "bench_at_start_ids": [
@@ -29,41 +29,31 @@ PICKS: no new picks batch (batch 2026-12-13T12:50Z was already entered)
       100016,
       100018
     ],
-    "pool_unpicked": 362,
-    "pool_unpicked_pictured": 133,
+    "pool_unpicked": 414,
+    "pool_unpicked_pictured": 162,
     "day_admissions": 0,
     "day_allowance": 12,
     "bench_empty": false,
     "day_complete": false
   },
   "cycle": {
-    "day": "2026-12-14",
+    "day": "2026-12-15",
     "stretch": "named catch-up",
     "first_day": false,
-    "share": 10,
+    "share": 5,
     "share_basis": "named catch-up (Will's ruling, 2026-12-05): the owner's direct order names the set; the per-cycle governor and the stretch allowances govern cycles only and do not bind this road",
     "admitted_story_ids": [
       100014,
-      100012,
-      100009,
-      100011,
-      100010,
       100017,
       100015,
-      100013,
       100016,
       100018
     ],
     "held_story_ids": [],
     "articles_landed_ids": [
       100014,
-      100012,
-      100009,
-      100011,
-      100010,
       100017,
       100015,
-      100013,
       100016,
       100018
     ],
@@ -72,15 +62,10 @@ PICKS: no new picks batch (batch 2026-12-13T12:50Z was already entered)
     "articles_held_template_commentary": [],
     "articles_held_for_cadence": [],
     "day_story_admissions": 0,
-    "day_catch_up_admissions": 10,
-    "day_article_landings": 10,
+    "day_catch_up_admissions": 5,
+    "day_article_landings": 5,
     "catch_up": {
       "named_ids": [
-        100009,
-        100010,
-        100011,
-        100012,
-        100013,
         100014,
         100015,
         100016,
@@ -104,8 +89,8 @@ PICKS: no new picks batch (batch 2026-12-13T12:50Z was already entered)
         100016,
         100018
       ],
-      "pool_unpicked": 362,
-      "pool_unpicked_pictured": 133,
+      "pool_unpicked": 414,
+      "pool_unpicked_pictured": 162,
       "day_admissions": 0,
       "day_allowance": 12,
       "bench_empty": false,
@@ -113,50 +98,50 @@ PICKS: no new picks batch (batch 2026-12-13T12:50Z was already entered)
     }
   },
   "front_page_day": {
-    "standing": 10,
-    "picked_today": 10
+    "standing": 5,
+    "picked_today": 5
   },
   "weave": {
-    "pages": 155,
+    "pages": 161,
     "orphans": 0,
     "dead_ends": 0,
     "unreachable": 0,
     "max_depth": 2
   },
-  "unpicked": 362,
-  "stories": 148,
-  "proven": 111,
-  "unconfirmed": 37,
-  "story_pages": 148,
+  "unpicked": 414,
+  "stories": 154,
+  "proven": 120,
+  "unconfirmed": 34,
+  "story_pages": 154,
   "hubs": {
-    "Courts & Filings": 44,
-    "Good News": 5,
-    "Money & Power": 30,
-    "Science & Tech": 20,
-    "World & Underreported": 49
+    "Courts & Filings": 43,
+    "Good News": 6,
+    "Money & Power": 31,
+    "Science & Tech": 21,
+    "World & Underreported": 53
   },
-  "sitemap_entries": 155,
-  "news_sitemap_entries": 1,
+  "sitemap_entries": 161,
+  "news_sitemap_entries": 0,
   "feed_items": 30,
-  "registry_size": 519,
+  "registry_size": 582,
   "signup_open": false,
-  "images_rendering": 148,
+  "images_rendering": 154,
   "images_without": 0,
   "images_by_road": {
-    "record": 136,
+    "record": 142,
     "overlay": 4,
     "card": 8
   },
   "images_suppressed_no_credit": [],
-  "images_resized": 139,
+  "images_resized": 145,
   "resize_fallbacks": {
     "100014": "fetch failed: HTTPError"
   },
-  "link_integrity_checked": 4231,
-  "descriptions_whole": 148,
+  "link_integrity_checked": 4398,
+  "descriptions_whole": 154,
   "descriptions_truncated_under_old_cut": 0,
-  "meta_descriptions_from_record": 119,
-  "meta_descriptions_from_overlay": 101,
+  "meta_descriptions_from_record": 125,
+  "meta_descriptions_from_overlay": 112,
   "meta_descriptions_without_record": [
     81,
     83,
@@ -189,7 +174,7 @@ PICKS: no new picks batch (batch 2026-12-13T12:50Z was already entered)
     100007
   ],
   "meta_descriptions_trimmed": 29,
-  "meta_descriptions_in_band": 148,
+  "meta_descriptions_in_band": 154,
   "meta_descriptions_under_band": [
     {
       "id": 81,
@@ -268,11 +253,8 @@ PICKS: no new picks batch (batch 2026-12-13T12:50Z was already entered)
     }
   ],
   "meta_descriptions_no_sentence_end_cut": [],
-  "descriptions_not_whole": [
-    100009,
-    100010
-  ],
-  "descriptions_not_whole_count": 2,
+  "descriptions_not_whole": [],
+  "descriptions_not_whole_count": 0,
   "template_commentary_ids": [
     1,
     4,
@@ -318,12 +300,21 @@ PICKS: no new picks batch (batch 2026-12-13T12:50Z was already entered)
     435
   ],
   "template_commentary_count": 42,
-  "reader_dates_standing": 148,
-  "census_failures": [
-    "100009:article-meta-description-not-whole",
-    "100010:article-meta-description-not-whole"
-  ]
+  "reader_dates_standing": 154,
+  "census_failures": []
 }
-FAIL: census mismatch
-FAIL: build (admit 100009,100010,100011,100012,100013,100014,100015,100016,100017,100018) exited 1
+OK: build complete, census clean
+== published to main
+asked GitHub Pages to build
+== live-page check
+FAIL: the live-page check found problems:
+  - the pick step left no picked stories
+FAIL: live-page check exited 1
+== social posting
+SOCIAL: queued 27 new posts, posted 0
+SOCIAL bluesky: OFF (switched off in pipeline/social.json; also waiting for repo secrets: BLUESKY_HANDLE, BLUESKY_APP_PASSWORD)
+SOCIAL x: OFF (switched off in pipeline/social.json)
+SOCIAL facebook: OFF (switched off in pipeline/social.json; also waiting for repo secrets: FACEBOOK_PAGE_TOKEN)
+SOCIAL telegram: OFF (switched off in pipeline/social.json; also waiting for repo secrets: TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID)
+SOCIAL mastodon: OFF (switched off in pipeline/social.json; also waiting for repo secrets: MASTODON_URL, MASTODON_TOKEN)
 RESULT: FAIL

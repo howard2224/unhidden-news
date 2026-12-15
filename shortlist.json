@@ -1,52 +1,37 @@
 {
-  "shortlist_id": "2026-12-15T13:52Z",
-  "made_at": "2026-12-15T13:52:17Z",
+  "shortlist_id": "2026-12-15T14:42Z",
+  "made_at": "2026-12-15T14:42:12Z",
   "pick_count": 12,
   "how_to_pick": "Read PICKS.md on the main branch. Pick up to pick_count stories, best first, write picks.json on the news-picks branch, add a line to PICKS-LOG.md there, push.",
-  "candidate_count": 156,
+  "candidate_count": 161,
   "candidates": [
     {
-      "key": "e27481df6ff540f9",
-      "title": "Brazil's federal police say a DNIT highway unit chief in Minas Gerais got about R$1 million in cash deposits as they probe R$30 million in overpriced road works",
-      "text": "Brazil's Federal Police, with the Comptroller General (CGU) and federal prosecutors (MPF), carried out Operation Lago Turvo on December 10, 2026 against suspected fraud in highway maintenance contracts run by the federal roads agency DNIT's office in Teofilo Otoni, northeastern Minas Gerais, on the BR-116 and BR-367, with searches also in Para and five other states. ISTOE (December 13) reports the CGU estimates overpricing above R$30 million in eight contracts (MPF: R$29.7 million loss on contracts of about R$566 million), alleged payment for work not done or done below standard, and a bid-rigging line in which rival bids in ten electronic auctions came from the same IP address. A federal court in Governador Valadares suspended two DNIT servants for 90 days, barred three unnamed companies from DNIT bids in Minas Gerais for 180 days and froze up to R$8.6 million. MundoBA (December 12),...",
-      "source": "ISTOE Independente",
+      "key": "a8dcf36443128ef8",
+      "title": "Killers, Kidnappers, and War Criminals: Inside the Mercenary Pipeline from Colombia to Sudan",
+      "text": "Leaked Somali travel records and Colombian judicial documents show how dozens of Colombian men with violent criminal records or facing prosecution for serious crimes — including for extrajudicial killings and other war crimes — ended up at a key staging post for mercenaries en route to fight in Sudan’s bloody civil war.",
+      "source": "OCCRP",
       "source_kind": "investigative",
       "beat": "Money & Power",
-      "published": "2026-12-13T14:31:00Z",
-      "url": "https://istoe.com.br/pf-operacao-lago-turvo-fraude-rodovias-federais-dnit-2",
-      "image_url": "https://istoe.com.br/wp-content/uploads/2026/12/Captura-de-tela-2026-12-13-112916-1002x630.png",
+      "published": "2026-12-15T13:00:00Z",
+      "url": "https://www.occrp.org/en/investigation/killers-kidnappers-and-war-criminals-inside-the-mercenary-pipeline-from-colombia-to-sudan",
+      "image_url": "https://www.occrp.org/processed/containers/assets/investigations/colombia-sudan/merceries_header_final.jpg/128cd610edf0512f6ba6caa0aa3615d7/merceries_header_final.jpg",
       "carried_by": [
-        "ISTOE Independente"
+        "OCCRP"
       ],
-      "rule_score": 13,
+      "rule_score": 12,
       "why_ranked": {
         "tier": 3,
-        "sidelined": 4,
+        "hidden words": 1,
         "controversy words": 3,
         "few outlets": 2,
+        "fresh": 2,
         "photo": 1
       },
-      "found_by": "investigator",
-      "scout": "money-power",
-      "sidelined": {
-        "sign": "local only",
-        "evidence": "Bing News RSS for '\"Lago Turvo\"' on 2026-12-13 returned 9 items from 7 outlets, all Brazilian Portuguese-language (ISTOE, g1 regional, Fato Amazonico, MundoBA, Sim Noticias, NSC Total, brasilemfolhas); no English-language or international outlet and no wire"
-      },
-      "fact_label": "REPORTED",
-      "sources": [
-        {
-          "url": "https://istoe.com.br/pf-operacao-lago-turvo-fraude-rodovias-federais-dnit-2",
-          "shows": "ISTOE account of Operation Lago Turvo: agencies, highways, amounts, warrants, suspensions, bidding ban, asset freeze, alleged crimes, no conviction"
-        },
-        {
-          "url": "https://mundoba.com.br/justica/chefe-do-dnit-em-minas-gerais-recebeu-r-128-milhao-em-dinheiro-vivo-aponta-pf/",
-          "shows": "court-order details: R$1.028 million in cash deposits to the Teofilo Otoni unit head, superintendent's cash and expenses paid by third parties, R$8.68 million CGU overpricing flag, judge's 90-day removal"
-        },
-        {
-          "url": "https://www.nsctotal.com.br/seguranca/dois-chefes-do-dnit-sao-afastados-sob-suspeita-de-fraudes-em-licitacoes-de-rodovias-com-prejuizo-estimado-em-r-30-milhoes",
-          "shows": "a further Brazilian report of the suspensions (seen in Bing feed only)"
-        }
-      ],
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
       "confirmation": "Unconfirmed"
     },
     {
@@ -93,53 +78,24 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "a8dcf36443128ef8",
-      "title": "Killers, Kidnappers, and War Criminals: Inside the Mercenary Pipeline from Colombia to Sudan",
-      "text": "Leaked Somali travel records and Colombian judicial documents show how dozens of Colombian men with violent criminal records or facing prosecution for serious crimes — including for extrajudicial killings and other war crimes — ended up at a key staging post for mercenaries en route to fight in Sudan’s bloody civil war.",
-      "source": "OCCRP",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-15T13:00:00Z",
-      "url": "https://www.occrp.org/en/investigation/killers-kidnappers-and-war-criminals-inside-the-mercenary-pipeline-from-colombia-to-sudan",
-      "image_url": "https://www.occrp.org/processed/containers/assets/investigations/colombia-sudan/merceries_header_final.jpg/128cd610edf0512f6ba6caa0aa3615d7/merceries_header_final.jpg",
-      "carried_by": [
-        "OCCRP"
-      ],
-      "rule_score": 12,
-      "why_ranked": {
-        "tier": 3,
-        "hidden words": 1,
-        "controversy words": 3,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "224463c71be89973",
-      "title": "Niger sanctions two judges, demotes Sharia court worker",
-      "text": "The Niger State Judicial Service Commission demoted a Sharia Court of Appeal staff member over alleged fund misappropriation and placed two judges under one-year supervision following disciplinary petitions The post Niger sanctions two judges, demotes Sharia court worker appeared first on Premium Times Nigeria .",
+      "key": "bf763189875b97ff",
+      "title": "2027: NDC crisis deepens as aspirants vow to challenge court ruling on fresh Enugu primary",
+      "text": "A Federal High Court in Abuja nullified all NDC primary elections in Enugu State on 12 December and ordered fresh primaries in the state within 14 days. The post 2027: NDC crisis deepens as aspirants vow to challenge court ruling on fresh Enugu primary appeared first on Premium Times Nigeria .",
       "source": "Premium Times",
       "source_kind": "ground",
       "beat": "World & Underreported",
-      "published": "2026-12-14T14:04:09Z",
-      "url": "https://www.premiumtimesng.com/regional/north-central/932392-niger-sanctions-two-judges-demotes-sharia-court-worker.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/05/392541.jpg",
+      "published": "2026-12-15T12:13:42Z",
+      "url": "https://www.premiumtimesng.com/news/top-news/932619-2027-ndc-crisis-deepens-as-aspirants-vow-to-challenge-court-ruling-on-fresh-enugu-primary.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/05/Nigeria-Democratic-Congress-copy.jpg",
       "carried_by": [
         "Premium Times"
       ],
       "rule_score": 11,
       "why_ranked": {
         "tier": 4,
-        "controversy words": 3,
+        "controversy words": 2,
         "few outlets": 2,
-        "fresh": 1,
+        "fresh": 2,
         "photo": 1
       },
       "found_by": "feed",
@@ -215,34 +171,6 @@
         "controversy words": 3,
         "few outlets": 2,
         "fresh": 1,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "bf763189875b97ff",
-      "title": "2027: NDC crisis deepens as aspirants vow to challenge court ruling on fresh Enugu primary",
-      "text": "A Federal High Court in Abuja nullified all NDC primary elections in Enugu State on 12 December and ordered fresh primaries in the state within 14 days. The post 2027: NDC crisis deepens as aspirants vow to challenge court ruling on fresh Enugu primary appeared first on Premium Times Nigeria .",
-      "source": "Premium Times",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-15T12:13:42Z",
-      "url": "https://www.premiumtimesng.com/news/top-news/932619-2027-ndc-crisis-deepens-as-aspirants-vow-to-challenge-court-ruling-on-fresh-enugu-primary.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/05/Nigeria-Democratic-Congress-copy.jpg",
-      "carried_by": [
-        "Premium Times"
-      ],
-      "rule_score": 11,
-      "why_ranked": {
-        "tier": 4,
-        "controversy words": 2,
-        "few outlets": 2,
-        "fresh": 2,
         "photo": 1
       },
       "found_by": "feed",
@@ -365,6 +293,88 @@
       "confirmation": "Unconfirmed"
     },
     {
+      "key": "224463c71be89973",
+      "title": "Niger sanctions two judges, demotes Sharia court worker",
+      "text": "The Niger State Judicial Service Commission demoted a Sharia Court of Appeal staff member over alleged fund misappropriation and placed two judges under one-year supervision following disciplinary petitions The post Niger sanctions two judges, demotes Sharia court worker appeared first on Premium Times Nigeria .",
+      "source": "Premium Times",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-14T14:04:09Z",
+      "url": "https://www.premiumtimesng.com/regional/north-central/932392-niger-sanctions-two-judges-demotes-sharia-court-worker.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/05/392541.jpg",
+      "carried_by": [
+        "Premium Times"
+      ],
+      "rule_score": 10,
+      "why_ranked": {
+        "tier": 4,
+        "controversy words": 3,
+        "few outlets": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "08858ad77977b870",
+      "title": "Dual U.S. and Russian Citizen Indicted for Conspiring to Violate Sanctions",
+      "text": "A grand jury in the District of New Jersey returned an indictment today charging Anton Zalesov, also known as Anton Zalessov, 43, a dual U.S. and Russian citizen, with conspiring to violate sanctions against Russian state-owned development bank VEB.RF, formerly known as “Vnesheconombank” (VEB), and for criminal contempt after failing to comply with a grand jury subpoena in 2025.",
+      "source": "U.S. Department of Justice",
+      "source_kind": "primary",
+      "beat": "Courts & Filings",
+      "published": "2026-12-14T12:00:00Z",
+      "url": "https://www.justice.gov/opa/pr/dual-us-and-russian-citizen-indicted-conspiring-violate-sanctions",
+      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
+      "carried_by": [
+        "U.S. Department of Justice"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 3,
+        "few outlets": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "637553d8a29da354",
+      "title": "Bosnian Police Arrest Eight in Drug, Arms Smuggling Raids Tied to Sky and Anom",
+      "text": "Police in Bosnia and Herzegovina arrested eight suspects on Tuesday during raids across 11 locations targeting an organized crime group suspected of international drug and weapons smuggling. Investigators documented the transport of more than 4 million euros ($4.3 million) and at least 98,900 Swiss francs ($114,000) in criminal proceeds hidden in specially built vehicle compartments while prosecutors noted the group used specially modified vehicles to smuggle drugs, weapons, ammunition, and explosives too. Operation Princ drew on evidence from the encrypted Sky and Anom apps obtained from partner institutions in European Union countries, authorities said . The State Investigation and Protection Agency (SIPA) suspects the group operated between December 2019 and June 2021 across Bosnia, Serbia, Switzerland, and 11 EU member states, trafficking hundreds of kilograms of cannabis, cocaine...",
+      "source": "OCCRP",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2026-12-15T13:57:00Z",
+      "url": "https://www.occrp.org/en/news/bosnian-police-arrest-eight-in-drug-arms-smuggling-raids-tied-to-sky-and-anom",
+      "image_url": "https://www.occrp.org/processed/containers/assets/news-brief-generic-europe.jpg/9c6210d87caa0af5f31c4c957b754685/news-brief-generic-europe.jpg",
+      "carried_by": [
+        "OCCRP"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 1,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
       "key": "a422b3467e0cfff6",
       "title": "Bodycam: NYPD Arrests Pro-Palestine Protesters Instead of Egyptian Officials Who Beat Them",
       "text": "New NYPD body camera footage reveals what experts called a biased investigation of two brothers, one of them 15, arrested at the Egyptian U.N. mission. The post Bodycam: NYPD Arrests Pro-Palestine Protesters Instead of Egyptian Officials Who Beat Them appeared first on The Intercept .",
@@ -376,6 +386,62 @@
       "image_url": "https://theintercept.com/wp-content/uploads/2026/12/bodycam-screenshot-UN-e1797020408101.png?fit=2880%2C1440",
       "carried_by": [
         "The Intercept"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 1,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "ad4d72a4c1479aa3",
+      "title": "Dr. Joseph Mercola Retracts His Articles Criticizing Vitamin K Shots Following ProPublica’s New Questions",
+      "text": "The post Dr. Joseph Mercola Retracts His Articles Criticizing Vitamin K Shots Following ProPublica’s New Questions appeared first on ProPublica .",
+      "source": "ProPublica",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2026-12-15T10:30:00Z",
+      "url": "https://www.propublica.org/article/joseph-mercola-vitamin-k-shot-retractions",
+      "image_url": "https://www.propublica.org/wp-content/uploads/2026/12/VK-mercola-1-PD3-SOCIAL_maxHeight_3000_maxWidth_3000.jpg?w=1200",
+      "carried_by": [
+        "ProPublica"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 1,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "20f980036db9c128",
+      "title": "This Telecom Giant Charges Some Alaska Schools $80,000 or More Per Student for Internet",
+      "text": "The post This Telecom Giant Charges Some Alaska Schools $80,000 or More Per Student for Internet appeared first on ProPublica .",
+      "source": "ProPublica",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2026-12-15T10:00:00Z",
+      "url": "https://www.propublica.org/article/alaska-schools-internet-gci",
+      "image_url": "https://www.propublica.org/wp-content/uploads/2026/12/M-Lester_AK-Telecom_261118Tuluksak037.jpg?resize=2000,1333",
+      "carried_by": [
+        "ProPublica"
       ],
       "rule_score": 9,
       "why_ranked": {
@@ -476,89 +542,6 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "08858ad77977b870",
-      "title": "Dual U.S. and Russian Citizen Indicted for Conspiring to Violate Sanctions",
-      "text": "A grand jury in the District of New Jersey returned an indictment today charging Anton Zalesov, also known as Anton Zalessov, 43, a dual U.S. and Russian citizen, with conspiring to violate sanctions against Russian state-owned development bank VEB.RF, formerly known as “Vnesheconombank” (VEB), and for criminal contempt after failing to comply with a grand jury subpoena in 2025.",
-      "source": "U.S. Department of Justice",
-      "source_kind": "primary",
-      "beat": "Courts & Filings",
-      "published": "2026-12-14T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/dual-us-and-russian-citizen-indicted-conspiring-violate-sanctions",
-      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
-      "carried_by": [
-        "U.S. Department of Justice"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 3,
-        "few outlets": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "ad4d72a4c1479aa3",
-      "title": "Dr. Joseph Mercola Retracts His Articles Criticizing Vitamin K Shots Following ProPublica’s New Questions",
-      "text": "The post Dr. Joseph Mercola Retracts His Articles Criticizing Vitamin K Shots Following ProPublica’s New Questions appeared first on ProPublica .",
-      "source": "ProPublica",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-15T10:30:00Z",
-      "url": "https://www.propublica.org/article/joseph-mercola-vitamin-k-shot-retractions",
-      "image_url": "https://www.propublica.org/wp-content/uploads/2026/12/VK-mercola-1-PD3-SOCIAL_maxHeight_3000_maxWidth_3000.jpg?w=1200",
-      "carried_by": [
-        "ProPublica"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 1,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "20f980036db9c128",
-      "title": "This Telecom Giant Charges Some Alaska Schools $80,000 or More Per Student for Internet",
-      "text": "The post This Telecom Giant Charges Some Alaska Schools $80,000 or More Per Student for Internet appeared first on ProPublica .",
-      "source": "ProPublica",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-15T10:00:00Z",
-      "url": "https://www.propublica.org/article/alaska-schools-internet-gci",
-      "image_url": "https://www.propublica.org/wp-content/uploads/2026/12/M-Lester_AK-Telecom_261118Tuluksak037.jpg?resize=2000,1333",
-      "carried_by": [
-        "ProPublica"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 1,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
       "key": "326a73511dd6f3bf",
       "title": "Gadi Eisenkot’s Government Needs You to Believe Israel Has Been Transformed",
       "text": "From Tom Friedman to Chuck Schumer, Israel and its supporters need us to believe this is a new Israel. It’s anything but. The post Gadi Eisenkot’s Government Needs You to Believe Israel Has Been Transformed appeared first on The Intercept .",
@@ -613,6 +596,33 @@
       "confirmation": "Unconfirmed"
     },
     {
+      "key": "b6456afaf69eb67b",
+      "title": "Four Defendants Sentenced to Total of 143 Months in Prison and $10.2M in Restitution for Roles in Feeding Our Future Fraud Scheme",
+      "text": "The Justice Department announced that four defendants were sentenced to a total of 143 months in prison for their roles in the $250 million fraud scheme that exploited a federally funded child nutrition program during the COVID-19 pandemic.",
+      "source": "U.S. Department of Justice",
+      "source_kind": "primary",
+      "beat": "Courts & Filings",
+      "published": "2026-12-14T12:00:00Z",
+      "url": "https://www.justice.gov/opa/pr/four-defendants-sentenced-total-143-months-prison-and-102m-restitution-roles-feeding-our",
+      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
+      "carried_by": [
+        "U.S. Department of Justice"
+      ],
+      "rule_score": 7,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 1,
+        "few outlets": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
       "key": "15a9ee0f167efc66",
       "title": "Why Did the Cop Search the Flock ALPR Data? \"Because.\"",
       "text": "\"BECAUSE.\" That's the one-word reason a San Joaquin County deputy sheriff cited to justify 28 searches of automated license plate reader (ALPR) data through the Flock network in 2025. The deputy ran six other searches using the misspelling \"becasue.\" When a cop searches Flock ALPR data, they are generally required to leave a description of the reason for the search. Over the last year, EFF has analyzed search logs from thousands of agencies, uncovering reasons related to protests and racist language . The logs also revealed a widespread lack of accountability, with officers entering \"LOL,\" \" LMAO ,\" or even just mashing their keyboards when asked for justification. These findings come from the same kind of Network Audit Logs that have also revealed searches related to immigration enforcement and abortion . But perhaps nothing better captures the recklessness and hubris of these searches...",
@@ -631,6 +641,33 @@
         "hidden words": 1,
         "few outlets": 2,
         "fresh": 1,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "dcb758cb09a06a03",
+      "title": "5 Cochran Crips Gang Members Indicted for Racketeering Conspiracy and 7 Murders",
+      "text": "A grand jury indicted five additional members of the Cochran Crips today for racketeering conspiracy and murder in St. Louis, Missouri.",
+      "source": "U.S. Department of Justice",
+      "source_kind": "primary",
+      "beat": "Courts & Filings",
+      "published": "2026-12-14T12:00:00Z",
+      "url": "https://www.justice.gov/opa/pr/5-cochran-crips-gang-members-indicted-racketeering-conspiracy-and-7-murders",
+      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
+      "carried_by": [
+        "U.S. Department of Justice"
+      ],
+      "rule_score": 7,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 1,
+        "few outlets": 2,
         "photo": 1
       },
       "found_by": "feed",
@@ -677,33 +714,6 @@
       "published": "2026-12-14T15:51:10Z",
       "url": "https://www.404media.co/this-is-how-meta-planned-to-buy-and-destroy-millions-of-books-to-train-ai/",
       "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/CleanShot-2026-12-14-at-7.43.07-AM@2x-1.png",
-      "carried_by": [
-        "404 Media"
-      ],
-      "rule_score": 7,
-      "why_ranked": {
-        "tier": 3,
-        "few outlets": 2,
-        "fresh": 1,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "3a03c4fc555dba0f",
-      "title": "Goodbye Marathon, the Most Beautiful and Tragic Game I Ever Played",
-      "text": "Marathon's new update transforms the game into what its studio hopes will appeal to more people. The thrill and the tension are gone. Marathon, for me, is dead.",
-      "source": "404 Media",
-      "source_kind": "investigative",
-      "beat": "Science & Tech",
-      "published": "2026-12-14T14:35:55Z",
-      "url": "https://www.404media.co/goodbye-marathon-the-most-beautiful-and-tragic-game-i-ever-played-symbiosis-update/",
-      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/Expedition_Blog_Perimeter_01_1920x814.jpg",
       "carried_by": [
         "404 Media"
       ],
@@ -774,59 +784,6 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "4023650e9f671738",
-      "title": "Theodore P. Woo",
-      "text": "Theodore P. Woo",
-      "source": "SEC litigation releases",
-      "source_kind": "primary",
-      "beat": "Courts & Filings",
-      "published": "2026-12-14T18:10:13Z",
-      "url": "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26716",
-      "image_url": null,
-      "carried_by": [
-        "SEC litigation releases"
-      ],
-      "rule_score": 6,
-      "why_ranked": {
-        "tier": 3,
-        "few outlets": 2,
-        "fresh": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "b6456afaf69eb67b",
-      "title": "Four Defendants Sentenced to Total of 143 Months in Prison and $10.2M in Restitution for Roles in Feeding Our Future Fraud Scheme",
-      "text": "The Justice Department announced that four defendants were sentenced to a total of 143 months in prison for their roles in the $250 million fraud scheme that exploited a federally funded child nutrition program during the COVID-19 pandemic.",
-      "source": "U.S. Department of Justice",
-      "source_kind": "primary",
-      "beat": "Courts & Filings",
-      "published": "2026-12-14T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/four-defendants-sentenced-total-143-months-prison-and-102m-restitution-roles-feeding-our",
-      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
-      "carried_by": [
-        "U.S. Department of Justice"
-      ],
-      "rule_score": 7,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 1,
-        "few outlets": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
       "key": "6c45b89ec5d8d9ff",
       "title": "EFF Launches Tool to Help People Take Control of AI",
       "text": "New Browser Extension Provides the Power of Choice Over AI Search Summaries SAN FRANCISCO – The Electronic Frontier Foundation (EFF) today introduced “ Just the Links ,” a free, simple browser extension that gives people control over whether they see AI search summaries. “Just the Links, in true EFF fashion, puts you in control while respecting your privacy,” s aid Rory Mir, EFF’s Director of Open Access and Tech Community Engagement. “The extension simply changes Google’s or Bing’s URL as you search in a way that prevents AI overviews from appearing, without altering the rest of your search experience. It’s a simple fix delivered in open-source code written by humans.” Just the Links makes sure people have an easy way to turn off AI search summaries and be in control of how they use AI. People should be able to choose whether they see AI search summaries – which sometimes provide...",
@@ -854,23 +811,49 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "dcb758cb09a06a03",
-      "title": "5 Cochran Crips Gang Members Indicted for Racketeering Conspiracy and 7 Murders",
-      "text": "A grand jury indicted five additional members of the Cochran Crips today for racketeering conspiracy and murder in St. Louis, Missouri.",
-      "source": "U.S. Department of Justice",
+      "key": "4023650e9f671738",
+      "title": "Theodore P. Woo",
+      "text": "Theodore P. Woo",
+      "source": "SEC litigation releases",
       "source_kind": "primary",
       "beat": "Courts & Filings",
-      "published": "2026-12-14T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/5-cochran-crips-gang-members-indicted-racketeering-conspiracy-and-7-murders",
-      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
+      "published": "2026-12-14T18:10:13Z",
+      "url": "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26716",
+      "image_url": null,
       "carried_by": [
-        "U.S. Department of Justice"
+        "SEC litigation releases"
       ],
-      "rule_score": 7,
+      "rule_score": 6,
       "why_ranked": {
         "tier": 3,
-        "controversy words": 1,
         "few outlets": 2,
+        "fresh": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "fac77a88686583fd",
+      "title": "Just the Links: Giving you Control Over AI Overviews",
+      "text": "You deserve to use search on your own terms. Today, EFF is launching Just the Links - a free browser extension that puts you in control of your search results by blocking AI Overviews on Google and Bing. Install Now Take back control of Your search Your Browser, Your Choice AI search summaries aren’t for everyone. Yes, you might know not to eat rocks when AI tells you to, but everyone is susceptible to more subtle inaccuracies , pieces of misinformation , and malicious links . If you want to avoid bad info, get the full context, or support the people behind the citation, it makes sense to go straight to the source. It would be great if Google and Bing had just implemented this opt-out setting themselves. But since they didn’t, we did. Introducing Just the Links Just the Links, in true EFF fashion, puts you in control while respecting your privacy. The extension simply changes Google's...",
+      "source": "EFF",
+      "source_kind": "independent",
+      "beat": "Science & Tech",
+      "published": "2026-12-14T17:00:00Z",
+      "url": "https://www.eff.org/deeplinks/2026/12/just-links-giving-you-control-over-ai-overviews",
+      "image_url": "https://www.eff.org/files/banner_library/just-the-lynx-banner-2.png",
+      "carried_by": [
+        "EFF"
+      ],
+      "rule_score": 6,
+      "why_ranked": {
+        "tier": 2,
+        "few outlets": 2,
+        "fresh": 1,
         "photo": 1
       },
       "found_by": "feed",

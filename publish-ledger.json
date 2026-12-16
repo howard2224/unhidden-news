@@ -1397,40 +1397,40 @@
       "story_stretch": "overnight"
     },
     "551": {
-      "article_basis": null,
-      "article_published": null,
+      "article_basis": "admitted by named catch-up, catalogue completion",
+      "article_published": "2026-12-15",
       "pick_day": "2026-12-15",
       "pick_day_basis": "record picked_date",
-      "story_basis": null,
-      "story_published": null,
-      "story_stretch": null
+      "story_basis": "admitted by cycle",
+      "story_published": "2026-12-15",
+      "story_stretch": "daytime"
     },
     "560": {
-      "article_basis": null,
-      "article_published": null,
+      "article_basis": "admitted by named catch-up, catalogue completion",
+      "article_published": "2026-12-15",
       "pick_day": "2026-12-15",
       "pick_day_basis": "record picked_date",
-      "story_basis": null,
-      "story_published": null,
-      "story_stretch": null
+      "story_basis": "admitted by cycle",
+      "story_published": "2026-12-15",
+      "story_stretch": "daytime"
     },
     "561": {
-      "article_basis": null,
-      "article_published": null,
+      "article_basis": "admitted by named catch-up, catalogue completion",
+      "article_published": "2026-12-15",
       "pick_day": "2026-12-15",
       "pick_day_basis": "record picked_date",
-      "story_basis": null,
-      "story_published": null,
-      "story_stretch": null
+      "story_basis": "admitted by cycle",
+      "story_published": "2026-12-15",
+      "story_stretch": "daytime"
     },
     "564": {
-      "article_basis": null,
-      "article_published": null,
+      "article_basis": "admitted by cycle, riding with its story",
+      "article_published": "2026-12-15",
       "pick_day": "2026-12-15",
       "pick_day_basis": "record picked_date",
-      "story_basis": null,
-      "story_published": null,
-      "story_stretch": null
+      "story_basis": "admitted by cycle",
+      "story_published": "2026-12-15",
+      "story_stretch": "daytime"
     },
     "567": {
       "article_basis": null,
@@ -1442,13 +1442,13 @@
       "story_stretch": null
     },
     "569": {
-      "article_basis": null,
-      "article_published": null,
+      "article_basis": "admitted by cycle, riding with its story",
+      "article_published": "2026-12-15",
       "pick_day": "2026-12-15",
       "pick_day_basis": "record picked_date",
-      "story_basis": null,
-      "story_published": null,
-      "story_stretch": null
+      "story_basis": "admitted by cycle",
+      "story_published": "2026-12-15",
+      "story_stretch": "daytime"
     },
     "572": {
       "article_basis": "admitted by named catch-up, riding with its story",
@@ -1459,12 +1459,111 @@
       "story_published": "2026-12-15",
       "story_stretch": null
     },
+    "581": {
+      "article_basis": null,
+      "article_published": null,
+      "pick_day": "2026-12-16",
+      "pick_day_basis": "record picked_date",
+      "story_basis": null,
+      "story_published": null,
+      "story_stretch": null
+    },
+    "593": {
+      "article_basis": null,
+      "article_published": null,
+      "pick_day": "2026-12-16",
+      "pick_day_basis": "record picked_date",
+      "story_basis": null,
+      "story_published": null,
+      "story_stretch": null
+    },
+    "596": {
+      "article_basis": null,
+      "article_published": null,
+      "pick_day": "2026-12-16",
+      "pick_day_basis": "record picked_date",
+      "story_basis": null,
+      "story_published": null,
+      "story_stretch": null
+    },
+    "597": {
+      "article_basis": null,
+      "article_published": null,
+      "pick_day": "2026-12-16",
+      "pick_day_basis": "record picked_date",
+      "story_basis": null,
+      "story_published": null,
+      "story_stretch": null
+    },
     "601": {
       "article_basis": "admitted by fast road (order GZ-2026-12-06-0067), riding with its story",
       "article_published": "2026-12-15",
       "pick_day": "2026-12-15",
       "pick_day_basis": "record picked_date",
       "story_basis": "admitted by fast road (order GZ-2026-12-06-0067)",
+      "story_published": "2026-12-15",
+      "story_stretch": null
+    },
+    "603": {
+      "article_basis": null,
+      "article_published": null,
+      "pick_day": "2026-12-16",
+      "pick_day_basis": "record picked_date",
+      "story_basis": null,
+      "story_published": null,
+      "story_stretch": null
+    },
+    "604": {
+      "article_basis": null,
+      "article_published": null,
+      "pick_day": "2026-12-16",
+      "pick_day_basis": "record picked_date",
+      "story_basis": null,
+      "story_published": null,
+      "story_stretch": null
+    },
+    "605": {
+      "article_basis": "admitted by named catch-up, riding with its story",
+      "article_published": "2026-12-15",
+      "pick_day": "2026-12-16",
+      "pick_day_basis": "record picked_date",
+      "story_basis": "admitted by named catch-up",
+      "story_published": "2026-12-15",
+      "story_stretch": null
+    },
+    "609": {
+      "article_basis": "admitted by named catch-up, riding with its story",
+      "article_published": "2026-12-15",
+      "pick_day": "2026-12-16",
+      "pick_day_basis": "record picked_date",
+      "story_basis": "admitted by named catch-up",
+      "story_published": "2026-12-15",
+      "story_stretch": null
+    },
+    "610": {
+      "article_basis": "admitted by named catch-up, riding with its story",
+      "article_published": "2026-12-15",
+      "pick_day": "2026-12-16",
+      "pick_day_basis": "record picked_date",
+      "story_basis": "admitted by named catch-up",
+      "story_published": "2026-12-15",
+      "story_stretch": null
+    },
+    "611": {
+      "article_basis": "admitted by named catch-up, riding with its story",
+      "article_published": "2026-12-15",
+      "pick_day": "2026-12-16",
+      "pick_day_basis": "record picked_date",
+      "story_basis": "admitted by named catch-up",
+      "story_published": "2026-12-15",
+      "story_stretch": null
+    },
+    "612": {
+      "article_basis": "admitted by named catch-up, riding with its story",
+      "article_published": "2026-12-15",
+      "pick_day": "2026-12-16",
+      "pick_day_basis": "record picked_date",
+      "story_basis": "admitted by named catch-up",
       "story_published": "2026-12-15",
       "story_stretch": null
     },

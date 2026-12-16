@@ -1,6 +1,6 @@
-# Unhidden News shortlist 2026-12-16T08:56Z
+# Unhidden News shortlist 2026-12-16T13:39Z
 
-Made 2026-12-16T08:56:42Z by the rules in `pipeline/rules.json` (no AI). 30 of 203 new finds. Full instructions: `PICKS.md` on the `main` branch.
+Made 2026-12-16T13:39:14Z by the rules in `pipeline/rules.json` (no AI). 30 of 219 new finds. Full instructions: `PICKS.md` on the `main` branch.
 
 ## Your job: pick up to 12 stories, best first
 
@@ -55,7 +55,17 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 
 ## Candidates (rule rank order, most hidden first)
 
-### 1. Court jails ex-INEC official five years over N163.9m election funds
+### 1. SC ruling paves way for Junjun Binay’s political comeback
+- key: `e3c6eeadafbe1964`
+- source: Rappler (ground), beat World & Underreported, published 2026-12-16T12:54:33Z
+- carried by: Rappler
+- link: https://www.rappler.com/philippines/metro-manila/supreme-court-clears-junjun-binay-administrative-charges-makati-school-building/
+- photo: https://www.rappler.com/tachyon/2026/08/supreme-court.jpeg
+- rule score: 12 (tier +4, controversy words +3, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: The Supreme Court reverses the Court of Appeals ruling that found the former Makati mayor guilty of administrative charges stemming from the Makati Science High School building project
+
+### 2. Court jails ex-INEC official five years over N163.9m election funds
 - key: `3b64231b43934dad`
 - source: Premium Times (ground), beat World & Underreported, published 2026-12-16T07:08:45Z
 - carried by: Premium Times
@@ -64,16 +74,6 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - rule score: 11 (tier +4, hidden words +1, controversy words +1, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
 - text: The Economic and Financial Crimes Commission (EFCC) had arraigned Nyako alongside Usman Bukar, the late administrative secretary of INEC in Plateau State, over their alleged involvement in the transactions The post Court jails ex-INEC official five years over N163.9m election funds appeared first on Premium Times Nigeria .
-
-### 2. Killers, Kidnappers, and War Criminals: Inside the Mercenary Pipeline from Colombia to Sudan
-- key: `a8dcf36443128ef8`
-- source: OCCRP (investigative), beat Money & Power, published 2026-12-15T13:00:00Z
-- carried by: OCCRP
-- link: https://www.occrp.org/en/investigation/killers-kidnappers-and-war-criminals-inside-the-mercenary-pipeline-from-colombia-to-sudan
-- photo: https://www.occrp.org/processed/containers/assets/investigations/colombia-sudan/merceries_header_final.jpg/128cd610edf0512f6ba6caa0aa3615d7/merceries_header_final.jpg
-- rule score: 11 (tier +3, hidden words +1, controversy words +3, few outlets +2, fresh +1, photo +1)
-- status: Unconfirmed until checked
-- text: Leaked Somali travel records and Colombian judicial documents show how dozens of Colombian men with violent criminal records or facing prosecution for serious crimes — including for extrajudicial killings and other war crimes — ended up at a key staging post for mercenaries en route to fight in Sudan’s bloody civil war.
 
 ### 3. NBA sets up committee to ensure effective justice system
 - key: `cac1a554a062fc05`
@@ -105,17 +105,27 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The Vice President and two senators renew their call for a status quo ante order and/or temporary restraining order against the Senate impeachment court’s voting threshold ruling
 
-### 6. Four Additional Medical Practices in Florida and Louisiana Agree to Pay More Than $5M to Resolve Allegations of Fraudulent Claims for Cranial Ultrasounds
-- key: `1a5ac1754892336e`
-- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-15T12:00:00Z
+### 6. Nevada Man Charged in $56M Medicare Wound Care Fraud Scheme
+- key: `5a92ba5afd79bf66`
+- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-16T12:00:00Z
 - carried by: U.S. Department of Justice
-- link: https://www.justice.gov/opa/pr/four-additional-medical-practices-florida-and-louisiana-agree-pay-more-5m-resolve
+- link: https://www.justice.gov/opa/pr/nevada-man-charged-56m-medicare-wound-care-fraud-scheme
 - photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
-- rule score: 10 (tier +3, controversy words +3, few outlets +2, fresh +1, photo +1)
+- rule score: 11 (tier +3, controversy words +3, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
-- text: Florida ophthalmology practice Boynton Eye Institute, P.A., Louisiana ophthalmology practice Alexandria Eye and Laser Center LLC doing business as Louisiana Eye & Laser Center, and two affiliated Florida radiology practices, iCare Radiology LLC and Insight Radiology LLC, have agreed to pay a total of more than $5 million to resolve alleged violations of the False Claims Act arising from their billing for trans-cranial doppler ultrasounds (TCDs) through a kickback arrangement with a third-party testing company. All four practices have agreed to cooperate with the Justice Department’s ongoing investigations of other participants in the alleged scheme. To date, the United States has reached civil resolutions with thirteen medical practices, which have agreed to pay a total of more than $15.4 million, in connection with the alleged scheme.
+- text: A federal grand jury in the Northern District of Illinois returned an indictment yesterday charging Dell John Navata, 54, of Las Vegas, Nevada, with a $56 million scheme to defraud Medicare by billing for expensive amniotic wound allografts that were either never applied to patients or were applied to patients by people posing as medical professionals.
 
-### 7. Cyprus Clears Russian Lobby Group of Swaying 2016 Sanctions Vote
+### 7. Supreme Court Opened the Door for Huge Numbers of Lawsuits Against Private ICE Jails
+- key: `946832d61bd40576`
+- source: The Intercept (investigative), beat Money & Power, published 2026-12-16T11:00:00Z
+- carried by: The Intercept
+- link: https://theintercept.com/2026/12/16/ice-private-prisons-lawsuit-wages/
+- photo: https://theintercept.com/wp-content/uploads/2026/12/AP19282772676138_c61be2-e1797287928482.jpg?fit=4987%2C2493
+- rule score: 10 (tier +3, controversy words +2, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: GEO Group lost a $23 million judgment for back pay to ICE detainees for minimum wage violations. The Supreme Court let it stand. The post Supreme Court Opened the Door for Huge Numbers of Lawsuits Against Private ICE Jails appeared first on The Intercept .
+
+### 8. Cyprus Clears Russian Lobby Group of Swaying 2016 Sanctions Vote
 - key: `6c1b989245d8a6db`
 - source: OCCRP (investigative), beat Money & Power, published 2026-12-15T19:05:00Z
 - carried by: OCCRP
@@ -124,16 +134,6 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - rule score: 10 (tier +3, controversy words +3, few outlets +2, fresh +1, photo +1)
 - status: Unconfirmed until checked
 - text: An anti-corruption investigation found no evidence linking a 15,000 euro donation or Russian lobbying to Cyprus’s 2016 parliamentary vote to lift Moscow sanctions, despite leaked emails and OCCRP reporting raising red flags.
-
-### 8. Nevada and Texas Defendants Charged with Distributing Toxic Food Products Called “Diamond Shruumz”
-- key: `7235120813aa23bf`
-- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-15T12:00:00Z
-- carried by: U.S. Department of Justice
-- link: https://www.justice.gov/opa/pr/nevada-and-texas-defendants-charged-distributing-toxic-food-products-called-diamond-shruumz
-- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
-- rule score: 10 (tier +3, controversy words +3, few outlets +2, fresh +1, photo +1)
-- status: Unconfirmed until checked
-- text: In an indictment unsealed today, a federal grand jury in the Central District of California charged three individuals in connection with the sale of allegedly toxic “Diamond Shruumz” food products, including a line of chocolate bars, gummies, and “infused cones.” The indictment alleges the products contained harmful substances, including psilocin, a Schedule I controlled substance, psilacetin, a synthetic analogue of psilocin, as well as muscimol and ibotenic acid, poisonous neurotoxin components of the mushroom amanita muscaria that are capable of causing dizziness, delirium, convulsions, and comas.
 
 ### 9. Croatian Economist, “Anti-Corruption Crusader” to Settle With US regulator
 - key: `ea2f40160163fac1`
@@ -145,7 +145,37 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The Croatian anti-graft advocate agreed to settle SEC allegations that he raised more than $48 million through a “fraudulent scheme” at his New York hedge fund, after a federal indictment on fraud charges.
 
-### 10. Landmark ruling in Ratu Naga challenge limits MACC's power to deny access to lawyers
+### 10. Killers, Kidnappers, and War Criminals: Inside the Mercenary Pipeline from Colombia to Sudan
+- key: `a8dcf36443128ef8`
+- source: OCCRP (investigative), beat Money & Power, published 2026-12-15T13:00:00Z
+- carried by: OCCRP
+- link: https://www.occrp.org/en/investigation/killers-kidnappers-and-war-criminals-inside-the-mercenary-pipeline-from-colombia-to-sudan
+- photo: https://www.occrp.org/processed/containers/assets/investigations/colombia-sudan/merceries_header_final.jpg/128cd610edf0512f6ba6caa0aa3615d7/merceries_header_final.jpg
+- rule score: 10 (tier +3, hidden words +1, controversy words +3, few outlets +2, photo +1)
+- status: Unconfirmed until checked
+- text: Leaked Somali travel records and Colombian judicial documents show how dozens of Colombian men with violent criminal records or facing prosecution for serious crimes — including for extrajudicial killings and other war crimes — ended up at a key staging post for mercenaries en route to fight in Sudan’s bloody civil war.
+
+### 11. N Sembilan royal council, secretary seek to cite six plaintiffs for contempt
+- key: `5f27df2a6c7b8aaa`
+- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-16T12:41:32Z
+- carried by: Malaysiakini
+- link: https://www.malaysiakini.com/news/916657-n-sembilan-royal-council-secretary-seek-to-cite-six-plaintiffs-for-contempt
+- photo: https://s.malaysiakini.com/i/WgRYCwd1bmTBu0pXy3Vn1PG103c=/900x0/filters:strip_exif()/file/attachments/orphans/3453453453453_838299.png
+- rule score: 10 (tier +4, hidden words +1, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: This is over their alleged deliberate evasion of personal service of committal papers.
+
+### 12. Diokno channels Alan Cayetano, quotes his 2012 Corona conviction speech
+- key: `d5db8033345ceac6`
+- source: Rappler (ground), beat World & Underreported, published 2026-12-16T10:33:56Z
+- carried by: Rappler
+- link: https://www.rappler.com/philippines/chel-diokno-quotes-alan-cayetano-corona-conviction-speech/
+- photo: https://www.youtube.com/embed/z8fu9nmanfU
+- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: "Many remember a statement of a senator-judge in the past. 'If you did not disclose, we have to depose. If you are not fit, you cannot sit,'" Diokno says
+
+### 13. Landmark ruling in Ratu Naga challenge limits MACC's power to deny access to lawyers
 - key: `06d96301e51a84c8`
 - source: Malaysiakini (ground), beat World & Underreported, published 2026-12-16T07:26:46Z
 - carried by: Malaysiakini
@@ -155,65 +185,35 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Victory reinforces constitutional safeguards for those arrested, say lawyers.
 
-### 11. Court allows ex-rep Husam to be declared bankrupt
-- key: `8b7e5df9e7d0bbf4`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-16T04:19:57Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/916597-court-allows-ex-rep-husam-to-be-declared-bankrupt
-- photo: https://s.malaysiakini.com/i/estXYWR8r0JP5WmN6hA26NoEjG4=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2024/09/9b4c3c5ca24ba754c988b3229990c6c6.jpg
-- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: This comes after former exco failed to pay RM273,120 in damages to a Kelantan company.
-
-### 12. After boy, 4, dies from alleged stone pestle assault, Suhakam urges public not to look away
-- key: `ad90c2338a1ee77e`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-16T04:09:10Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/916594-after-boy-4-dies-from-alleged-stone-pestle-assault-suhakam-urges-public-not-to-look-away
-- photo: https://s.malaysiakini.com/i/GvvsaZD2qXSy7s0mSXzIKBhPn00=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2024/03/5f8de73913ed690d7e849c7f1695cfae.jpg
-- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: Commissioner says neighbours must recognise the warning signs, while the Child Act provides safeguards for those reporting suspected abuse.
-
-### 13. Musa accepts The Edge's retraction, apology
-- key: `7dfb8e4396619ab0`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-15T23:00:00Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/916574-musa-accepts-the-edges-retraction-apology
-- photo: https://s.malaysiakini.com/i/6o05H4ujCF9g-NlUz9keMFeeGUA=/900x0/filters:strip_exif()/file/attachments/orphans/332242423423_645608.jpg
-- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: Publication had erroneously linked the governor to a construction firm.
-
-### 14. Maryland Union Leader Sentenced for Defrauding Union to Enrich Herself
-- key: `32d478111fa85a61`
+### 14. Four Additional Medical Practices in Florida and Louisiana Agree to Pay More Than $5M to Resolve Allegations of Fraudulent Claims for Cranial Ultrasounds
+- key: `1a5ac1754892336e`
 - source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-15T12:00:00Z
 - carried by: U.S. Department of Justice
-- link: https://www.justice.gov/opa/pr/maryland-union-leader-sentenced-defrauding-union-enrich-herself
+- link: https://www.justice.gov/opa/pr/four-additional-medical-practices-florida-and-louisiana-agree-pay-more-5m-resolve
 - photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
-- rule score: 9 (tier +3, controversy words +2, few outlets +2, fresh +1, photo +1)
+- rule score: 9 (tier +3, controversy words +3, few outlets +2, photo +1)
 - status: Unconfirmed until checked
-- text: The former president of a union chapter that represented federal employees at the National Institutes of Health (NIH) was sentenced today to 42 months in prison for her participation in a wire fraud conspiracy and eight counts of money laundering.
+- text: Florida ophthalmology practice Boynton Eye Institute, P.A., Louisiana ophthalmology practice Alexandria Eye and Laser Center LLC doing business as Louisiana Eye & Laser Center, and two affiliated Florida radiology practices, iCare Radiology LLC and Insight Radiology LLC, have agreed to pay a total of more than $5 million to resolve alleged violations of the False Claims Act arising from their billing for trans-cranial doppler ultrasounds (TCDs) through a kickback arrangement with a third-party testing company. All four practices have agreed to cooperate with the Justice Department’s ongoing investigations of other participants in the alleged scheme. To date, the United States has reached civil resolutions with thirteen medical practices, which have agreed to pay a total of more than $15.4 million, in connection with the alleged scheme.
 
-### 15. Hakeem Jeffries Was Ready to Cave on Domestic Spy Law, but Freedom Caucus Forced Johnson to Pull Vote
-- key: `1083177e6089d838`
-- source: The Intercept (investigative), beat Money & Power, published 2026-12-15T22:15:22Z
+### 15. Nevada and Texas Defendants Charged with Distributing Toxic Food Products Called “Diamond Shruumz”
+- key: `7235120813aa23bf`
+- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-15T12:00:00Z
+- carried by: U.S. Department of Justice
+- link: https://www.justice.gov/opa/pr/nevada-and-texas-defendants-charged-distributing-toxic-food-products-called-diamond-shruumz
+- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
+- rule score: 9 (tier +3, controversy words +3, few outlets +2, photo +1)
+- status: Unconfirmed until checked
+- text: In an indictment unsealed today, a federal grand jury in the Central District of California charged three individuals in connection with the sale of allegedly toxic “Diamond Shruumz” food products, including a line of chocolate bars, gummies, and “infused cones.” The indictment alleges the products contained harmful substances, including psilocin, a Schedule I controlled substance, psilacetin, a synthetic analogue of psilocin, as well as muscimol and ibotenic acid, poisonous neurotoxin components of the mushroom amanita muscaria that are capable of causing dizziness, delirium, convulsions, and comas.
+
+### 16. Bombing of Minab, Iran, School Drove This Air Force Officer to Become a Conscientious Objector
+- key: `cfd6aacf522badc6`
+- source: The Intercept (investigative), beat Money & Power, published 2026-12-16T10:00:00Z
 - carried by: The Intercept
-- link: https://theintercept.com/2026/12/15/fisa-domestic-spying-freedom-caucus/
-- photo: https://theintercept.com/wp-content/uploads/2026/12/AP24268642650778-e1797370660397.jpg?fit=6587%2C3294
+- link: https://theintercept.com/2026/12/16/minab-iran-military-air-force-conscientious-objector/
+- photo: https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2294124737-e1797374598751.jpg?fit=4000%2C2000
 - rule score: 9 (tier +3, controversy words +1, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
-- text: The far-right Freedom Caucus revolted against renewing FISA’s warrantless spying powers, while Democratic leadership didn’t take a position. The post Hakeem Jeffries Was Ready to Cave on Domestic Spy Law, but Freedom Caucus Forced Johnson to Pull Vote appeared first on The Intercept .
-
-### 16. Extradited Nigerian National Sentenced for Money Laundering in Connection with Sextortion and Other Fraud Schemes
-- key: `b37bcd5ced99a557`
-- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-15T12:00:00Z
-- carried by: U.S. Department of Justice
-- link: https://www.justice.gov/opa/pr/extradited-nigerian-national-sentenced-money-laundering-connection-sextortion-and-other
-- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
-- rule score: 9 (tier +3, controversy words +2, few outlets +2, fresh +1, photo +1)
-- status: Unconfirmed until checked
-- text: Olamide Shanu, 35, a Nigerian national, was sentenced today to eight years in prison for his role in several cyber-enabled sextortion schemes that defrauded approximately 150 American victims and caused millions of dollars in losses.
+- text: Second Lt. Alejandro Muniz said he could not countenance Trump’s “cavalier” rhetoric and promises of war crimes against Iranians. The post Bombing of Minab, Iran, School Drove This Air Force Officer to Become a Conscientious Objector appeared first on The Intercept .
 
 ### 17. Latvian Police Honor Investigator Behind Magnitsky, Money Laundering Probes
 - key: `e20ece875b188ff6`
@@ -225,67 +225,47 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Vadim Kleiner received a Latvian State Police badge of merit for long-running money laundering investigations rooted in the Magnitsky fraud and OCCRP’s Proxy Platform reporting.
 
-### 18. Former Goldman Sachs Banker Sentenced in Scheme to Bribe Ghanaian Officials
+### 18. Maryland Union Leader Sentenced for Defrauding Union to Enrich Herself
+- key: `32d478111fa85a61`
+- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-15T12:00:00Z
+- carried by: U.S. Department of Justice
+- link: https://www.justice.gov/opa/pr/maryland-union-leader-sentenced-defrauding-union-enrich-herself
+- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
+- rule score: 8 (tier +3, controversy words +2, few outlets +2, photo +1)
+- status: Unconfirmed until checked
+- text: The former president of a union chapter that represented federal employees at the National Institutes of Health (NIH) was sentenced today to 42 months in prison for her participation in a wire fraud conspiracy and eight counts of money laundering.
+
+### 19. Extradited Nigerian National Sentenced for Money Laundering in Connection with Sextortion and Other Fraud Schemes
+- key: `b37bcd5ced99a557`
+- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-15T12:00:00Z
+- carried by: U.S. Department of Justice
+- link: https://www.justice.gov/opa/pr/extradited-nigerian-national-sentenced-money-laundering-connection-sextortion-and-other
+- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
+- rule score: 8 (tier +3, controversy words +2, few outlets +2, photo +1)
+- status: Unconfirmed until checked
+- text: Olamide Shanu, 35, a Nigerian national, was sentenced today to eight years in prison for his role in several cyber-enabled sextortion schemes that defrauded approximately 150 American victims and caused millions of dollars in losses.
+
+### 20. Former Goldman Sachs Banker Sentenced in Scheme to Bribe Ghanaian Officials
 - key: `5079fe6c5598e110`
 - source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-15T12:00:00Z
 - carried by: U.S. Department of Justice
 - link: https://www.justice.gov/opa/pr/former-goldman-sachs-banker-sentenced-scheme-bribe-ghanaian-officials
 - photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
-- rule score: 9 (tier +3, controversy words +2, few outlets +2, fresh +1, photo +1)
+- rule score: 8 (tier +3, controversy words +2, few outlets +2, photo +1)
 - status: Unconfirmed until checked
 - text: Asante Kwako Berko, 53, a dual U.S.-Ghanaian citizen and former investment banker, was sentenced today in Brooklyn, New York, to 10 years in prison and to pay a $50,000 fine and $2.5 million in forfeiture for his role in a scheme to bribe Ghanaian government officials in connection with the development and financing of a power plant in Ghana.
 
-### 19. Dual U.S. and Russian Citizen Indicted for Conspiring to Violate Sanctions
-- key: `08858ad77977b870`
-- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-14T12:00:00Z
-- carried by: U.S. Department of Justice
-- link: https://www.justice.gov/opa/pr/dual-us-and-russian-citizen-indicted-conspiring-violate-sanctions
-- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
-- rule score: 9 (tier +3, controversy words +3, few outlets +2, photo +1)
+### 21. Defense Contractor Told FBI He Illegally Bankrolled Top Senate Democrat’s Campaign
+- key: `f52b60d550400734`
+- source: ProPublica (investigative), beat Money & Power, published 2026-12-16T11:30:00Z
+- carried by: ProPublica
+- link: https://www.propublica.org/article/brian-schatz-campaign-contributions-martin-kao-navatek
+- photo: https://www.propublica.org/wp-content/uploads/2026/12/Final-PP3-Beatrice-Caciotti-1.jpg?resize=2000,1050
+- rule score: 9 (tier +3, controversy words +1, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
-- text: A grand jury in the District of New Jersey returned an indictment today charging Anton Zalesov, also known as Anton Zalessov, 43, a dual U.S. and Russian citizen, with conspiring to violate sanctions against Russian state-owned development bank VEB.RF, formerly known as “Vnesheconombank” (VEB), and for criminal contempt after failing to comply with a grand jury subpoena in 2025.
+- text: The post Defense Contractor Told FBI He Illegally Bankrolled Top Senate Democrat’s Campaign appeared first on ProPublica .
 
-### 20. Stencils and Scams: Inside the Lucrative World of Banksy Knockoffs
-- key: `203d7a65f38aa6c4`
-- source: OCCRP (investigative), beat Money & Power, published 2026-12-16T05:00:00Z
-- carried by: OCCRP
-- link: https://www.occrp.org/en/feature/cardboard-copies-and-phony-certificates-inside-the-lucrative-world-of-banksy-knockoffs
-- photo: https://www.occrp.org/processed/containers/assets/investigations/banksy-copies/banksy-header-final2.jpg/de61980de9a89106954046cefb22c3cf/banksy-header-final2.jpg
-- rule score: 8 (tier +3, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: Using spray paint and stencils, the anonymous street artist Banksy has become one of the world’s most successful living artists — and also one of the easiest to copy.
-
-### 21. Bosnian Police Arrest Eight in Drug, Arms Smuggling Raids Tied to Sky and Anom
-- key: `637553d8a29da354`
-- source: OCCRP (investigative), beat Money & Power, published 2026-12-15T13:57:00Z
-- carried by: OCCRP
-- link: https://www.occrp.org/en/news/bosnian-police-arrest-eight-in-drug-arms-smuggling-raids-tied-to-sky-and-anom
-- photo: https://www.occrp.org/processed/containers/assets/news-brief-generic-europe.jpg/9c6210d87caa0af5f31c4c957b754685/news-brief-generic-europe.jpg
-- rule score: 8 (tier +3, controversy words +1, few outlets +2, fresh +1, photo +1)
-- status: Unconfirmed until checked
-- text: Police in Bosnia and Herzegovina arrested eight suspects on Tuesday during raids across 11 locations targeting an organized crime group suspected of international drug and weapons smuggling. Investigators documented the transport of more than 4 million euros ($4.3 million) and at least 98,900 Swiss francs ($114,000) in criminal proceeds hidden in specially built vehicle compartments while prosecutors noted the group used specially modified vehicles to smuggle drugs, weapons, ammunition, and explosives too. Operation Princ drew on evidence from the encrypted Sky and Anom apps obtained from partner institutions in European Union countries, authorities said . The State Investigation and Protection Agency (SIPA) suspects the group operated between December 2019 and June 2021 across Bosnia, Serbia, Switzerland, and 11 EU member states, trafficking hundreds of kilograms of cannabis, cocaine...
-
-### 22. Fugitive Physician Extradited from Spain to Serve Sentence for Medicare Fraud Scheme
-- key: `003ca3eace1a7572`
-- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-14T12:00:00Z
-- carried by: U.S. Department of Justice
-- link: https://www.justice.gov/opa/pr/fugitive-physician-extradited-spain-serve-sentence-medicare-fraud-scheme
-- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
-- rule score: 8 (tier +3, controversy words +2, few outlets +2, photo +1)
-- status: Unconfirmed until checked
-- text: Lilit Gagikovna Baltaian, 61, a California physician who spent two years as a fugitive in Spain after pleading guilty to a health care fraud scheme, was extradited to the United States, made her initial appearance in Los Angeles federal court on Friday, where she was detained.
-
-### 23. Bodycam: NYPD Arrests Pro-Palestine Protesters Instead of Egyptian Officials Who Beat Them
-- key: `a422b3467e0cfff6`
-- source: The Intercept (investigative), beat Money & Power, published 2026-12-15T11:00:00Z
-- carried by: The Intercept
-- link: https://theintercept.com/2026/12/15/nypd-body-camera-un-egypt-gaza-protest/
-- photo: https://theintercept.com/wp-content/uploads/2026/12/bodycam-screenshot-UN-e1797020408101.png?fit=2880%2C1440
-- rule score: 8 (tier +3, controversy words +1, few outlets +2, fresh +1, photo +1)
-- status: Unconfirmed until checked
-- text: New NYPD body camera footage reveals what experts called a biased investigation of two brothers, one of them 15, arrested at the Egyptian U.N. mission. The post Bodycam: NYPD Arrests Pro-Palestine Protesters Instead of Egyptian Officials Who Beat Them appeared first on The Intercept .
-
-### 24. Impact: Apple Delays AI Always Listening Features
+### 22. Impact: Apple Delays AI Always Listening Features
 - key: `a56352917bac781b`
 - source: 404 Media (investigative), beat Science & Tech, published 2026-12-15T14:47:00Z
 - carried by: 404 Media
@@ -295,7 +275,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Apple delays its AI listening features after 404 Media's reporting; the wild reason cops use Flock; and ICE's heart emojis.
 
-### 25. Meta wanted an 'army of contractors' on book eating duty
+### 23. Meta wanted an 'army of contractors' on book eating duty
 - key: `5888606117198d8c`
 - source: 404 Media (investigative), beat Science & Tech, published 2026-12-14T16:56:47Z
 - carried by: 404 Media
@@ -305,7 +285,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: “Training on books from piracy sites: Not okay,” a presentation slide called "Why Book Scanning?” reads. “Buying a book, cutting off the spine, scanning pages: Fine.”
 
-### 26. Journal editors launch ‘soft strike,’ citing lack of editorial independence from Springer Nature
+### 24. Journal editors launch ‘soft strike,’ citing lack of editorial independence from Springer Nature
 - key: `86ebb19867285ca6`
 - source: Retraction Watch (independent), beat Science & Tech, published 2026-12-15T18:24:04Z
 - carried by: Retraction Watch
@@ -315,7 +295,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The editorial board of the Journal of International Relations and Development has announced a “soft strike” because the journal “can no longer guarantee the independent conduct of its editorial work” from its publisher, Springer Nature. In a December 14 letter, the editorial board — three co-editors-in-chief, seven associate editors and a managing editor — expressed … Continue reading Journal editors launch ‘soft strike,’ citing lack of editorial independence from Springer Nature
 
-### 27. ‘JUST BECAUSE:’ Cops Explain Why They Searched Thousands of Flock Cameras
+### 25. ‘JUST BECAUSE:’ Cops Explain Why They Searched Thousands of Flock Cameras
 - key: `c09cfd4ecc4684da`
 - source: 404 Media (investigative), beat Science & Tech, published 2026-12-14T22:06:31Z
 - carried by: 404 Media
@@ -325,7 +305,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Police tell Flock they are allowed to search the license plate system "BECAUSE I SAID SO."
 
-### 28. Why Did the Cop Search the Flock ALPR Data? "Because."
+### 26. Why Did the Cop Search the Flock ALPR Data? "Because."
 - key: `15a9ee0f167efc66`
 - source: EFF (independent), beat Science & Tech, published 2026-12-14T22:01:02Z
 - carried by: EFF
@@ -335,7 +315,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: "BECAUSE." That's the one-word reason a San Joaquin County deputy sheriff cited to justify 28 searches of automated license plate reader (ALPR) data through the Flock network in 2025. The deputy ran six other searches using the misspelling "becasue." When a cop searches Flock ALPR data, they are generally required to leave a description of the reason for the search. Over the last year, EFF has analyzed search logs from thousands of agencies, uncovering reasons related to protests and racist language . The logs also revealed a widespread lack of accountability, with officers entering "LOL," " LMAO ," or even just mashing their keyboards when asked for justification. These findings come from the same kind of Network Audit Logs that have also revealed searches related to immigration enforcement and abortion . But perhaps nothing better captures the recklessness and hubris of these searches...
 
-### 29. Goodbye Marathon, the Most Beautiful and Tragic Game I Ever Played
+### 27. Goodbye Marathon, the Most Beautiful and Tragic Game I Ever Played
 - key: `3a03c4fc555dba0f`
 - source: 404 Media (investigative), beat Science & Tech, published 2026-12-14T14:35:55Z
 - carried by: 404 Media
@@ -345,7 +325,17 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Marathon's new update transforms the game into what its studio hopes will appeal to more people. The thrill and the tension are gone. Marathon, for me, is dead.
 
-### 30. EFF Launches Tool to Help People Take Control of AI
+### 28. Justice Department Seeks to Shut Down Louisiana-Based Return Preparer
+- key: `b04cc827139637ed`
+- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-15T12:00:00Z
+- carried by: U.S. Department of Justice
+- link: https://www.justice.gov/opa/pr/justice-department-seeks-shut-down-louisiana-based-return-preparer
+- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
+- rule score: 7 (tier +3, controversy words +1, few outlets +2, photo +1)
+- status: Unconfirmed until checked
+- text: The United States filed a complaint today in the U.S. District Court for the Eastern District of Louisiana seeking to enjoin a New Orleans-based return preparer, Charde Gross and her firm Rapid Refund Tax Services, LLC, from preparing federal income tax returns for others.
+
+### 29. EFF Launches Tool to Help People Take Control of AI
 - key: `6c45b89ec5d8d9ff`
 - source: EFF (independent), beat Science & Tech, published 2026-12-14T17:00:31Z
 - carried by: EFF
@@ -354,4 +344,14 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - rule score: 5 (tier +2, few outlets +2, photo +1)
 - status: Unconfirmed until checked
 - text: New Browser Extension Provides the Power of Choice Over AI Search Summaries SAN FRANCISCO – The Electronic Frontier Foundation (EFF) today introduced “ Just the Links ,” a free, simple browser extension that gives people control over whether they see AI search summaries. “Just the Links, in true EFF fashion, puts you in control while respecting your privacy,” s aid Rory Mir, EFF’s Director of Open Access and Tech Community Engagement. “The extension simply changes Google’s or Bing’s URL as you search in a way that prevents AI overviews from appearing, without altering the rest of your search experience. It’s a simple fix delivered in open-source code written by humans.” Just the Links makes sure people have an easy way to turn off AI search summaries and be in control of how they use AI. People should be able to choose whether they see AI search summaries – which sometimes provide...
+
+### 30. Ohio Missionary Sentenced to 33 Years in Prison for Sexually Abusing Children in Haiti
+- key: `4d524e85dd8ac879`
+- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-15T12:00:00Z
+- carried by: U.S. Department of Justice
+- link: https://www.justice.gov/opa/pr/ohio-missionary-sentenced-33-years-prison-sexually-abusing-children-haiti
+- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
+- rule score: 6 (tier +3, few outlets +2, photo +1)
+- status: Unconfirmed until checked
+- text: Jeriah Mast, 45, of Millersburg, Ohio, was sentenced to 33 years in prison for sexually abusing children in Haiti while serving as a missionary. He was also sentenced to 15 years of supervised release following that term of imprisonment and ordered to pay $31,200 in restitution.
 

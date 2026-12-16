@@ -1,6 +1,6 @@
-# Unhidden News shortlist 2026-12-16T06:57Z
+# Unhidden News shortlist 2026-12-16T07:38Z
 
-Made 2026-12-16T06:57:42Z by the rules in `pipeline/rules.json` (no AI). 30 of 194 new finds. Full instructions: `PICKS.md` on the `main` branch.
+Made 2026-12-16T07:38:53Z by the rules in `pipeline/rules.json` (no AI). 30 of 198 new finds. Full instructions: `PICKS.md` on the `main` branch.
 
 ## Your job: pick up to 12 stories, best first
 
@@ -55,15 +55,15 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 
 ## Candidates (rule rank order, most hidden first)
 
-### 1. Cyprus Clears Russian Lobby Group of Swaying 2016 Sanctions Vote
-- key: `6c1b989245d8a6db`
-- source: OCCRP (investigative), beat Money & Power, published 2026-12-15T19:05:00Z
-- carried by: OCCRP
-- link: https://www.occrp.org/en/news/cyprus-clears-russian-lobby-group-of-swaying-2016-sanctions-vote
-- photo: https://www.occrp.org/processed/containers/assets/scoops/nicosia-cyprus-view---medium-(1).jpg/5f5adb5c0816044926687b08ae8fed16/nicosia-cyprus-view---medium-(1).jpg
-- rule score: 11 (tier +3, controversy words +3, few outlets +2, fresh +2, photo +1)
+### 1. NBA sets up committee to ensure effective justice system
+- key: `cac1a554a062fc05`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-16T06:29:17Z
+- carried by: Premium Times
+- link: https://www.premiumtimesng.com/news/more-news/932808-nba-sets-up-committee-to-ensure-effective-justice-system.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2026/07/556870974_17895580965321480_5942233197191698050_n-e1784527396960.jpg
+- rule score: 11 (tier +4, controversy words +2, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
-- text: An anti-corruption investigation found no evidence linking a 15,000 euro donation or Russian lobbying to Cyprus’s 2016 parliamentary vote to lift Moscow sanctions, despite leaked emails and OCCRP reporting raising red flags.
+- text: She said the NBA committee is tasked with monitoring court proceedings, especially the conduct of judges. The post NBA sets up committee to ensure effective justice system appeared first on Premium Times Nigeria .
 
 ### 2. Killers, Kidnappers, and War Criminals: Inside the Mercenary Pipeline from Colombia to Sudan
 - key: `a8dcf36443128ef8`
@@ -75,17 +75,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Leaked Somali travel records and Colombian judicial documents show how dozens of Colombian men with violent criminal records or facing prosecution for serious crimes — including for extrajudicial killings and other war crimes — ended up at a key staging post for mercenaries en route to fight in Sudan’s bloody civil war.
 
-### 3. NBA sets up committee to ensure effective justice system
-- key: `cac1a554a062fc05`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-16T06:29:17Z
-- carried by: Premium Times
-- link: https://www.premiumtimesng.com/news/more-news/932808-nba-sets-up-committee-to-ensure-effective-justice-system.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2026/07/556870974_17895580965321480_5942233197191698050_n-e1784527396960.jpg
-- rule score: 11 (tier +4, controversy words +2, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: She said the NBA committee is tasked with monitoring court proceedings, especially the conduct of judges. The post NBA sets up committee to ensure effective justice system appeared first on Premium Times Nigeria .
-
-### 4. “I Lost So Much” - Killings and Abuses of Ethiopian Migrants Across the Eastern Route [EN/AR]
+### 3. “I Lost So Much” - Killings and Abuses of Ethiopian Migrants Across the Eastern Route [EN/AR]
 - key: `4ff3b95d42f108c6`
 - source: ReliefWeb (primary), beat World & Underreported, published 2026-12-16T06:12:56Z
 - carried by: ReliefWeb
@@ -95,17 +85,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Countries: Ethiopia, Djibouti, Saudi Arabia, Yemen Source: Human Rights Watch Please refer to the attached files. Ethiopian Migrants Abused at Every Border Trafficking, Torture, Unlawful Expulsions on ‘Eastern Route:’ Djibouti, Yemen, Saudi Arabia Ethiopian migrants and asylum seekers traveling the “Eastern Route” to Saudi Arabia face killings, torture, trafficking, arbitrary detention, or unlawful expulsion in every country they pass through. The Eastern Route runs from the Horn of Africa across Djibouti and Yemen into Saudi Arabia and is one of the world’s busiest and most dangerous migration corridors, causing migrants to depend on smuggling and trafficking networks that profit from and abuse them at every stage. The authorities in Saudi Arabia, Yemen, and Djibouti should end unlawful pushbacks and collective expulsions, allow people to seek international protection, and respect due...
 
-### 5. Croatian Economist, “Anti-Corruption Crusader” to Settle With US regulator
-- key: `ea2f40160163fac1`
-- source: OCCRP (investigative), beat Money & Power, published 2026-12-15T15:38:00Z
-- carried by: OCCRP
-- link: https://www.occrp.org/en/news/croatian-economist-anti-corruption-crusader-to-settle-with-us-regulator
-- photo: https://www.occrp.org/processed/containers/assets/news/usa-securities-exchange.jpg/d7800ccbbbb2dab3f2e5081379081286/usa-securities-exchange.jpg
-- rule score: 10 (tier +3, controversy words +3, few outlets +2, fresh +1, photo +1)
-- status: Unconfirmed until checked
-- text: The Croatian anti-graft advocate agreed to settle SEC allegations that he raised more than $48 million through a “fraudulent scheme” at his New York hedge fund, after a federal indictment on fraud charges.
-
-### 6. Sara Duterte challenges SC ruling on impeachment conviction threshold
+### 4. Sara Duterte challenges SC ruling on impeachment conviction threshold
 - key: `fcf2bee3fa6d3b91`
 - source: Rappler (ground), beat World & Underreported, published 2026-12-16T04:49:19Z
 - carried by: Rappler
@@ -115,57 +95,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The Vice President and two senators renew their call for a status quo ante order and/or temporary restraining order against the Senate impeachment court’s voting threshold ruling
 
-### 7. Court allows ex-rep Husam to be declared bankrupt
-- key: `8b7e5df9e7d0bbf4`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-16T04:19:57Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/916597-court-allows-ex-rep-husam-to-be-declared-bankrupt
-- photo: https://s.malaysiakini.com/i/estXYWR8r0JP5WmN6hA26NoEjG4=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2024/09/9b4c3c5ca24ba754c988b3229990c6c6.jpg
-- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: This comes after former exco failed to pay RM273,120 in damages to a Kelantan company.
-
-### 8. After boy, 4, dies from alleged stone pestle assault, Suhakam urges public not to look away
-- key: `ad90c2338a1ee77e`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-16T04:09:10Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/916594-after-boy-4-dies-from-alleged-stone-pestle-assault-suhakam-urges-public-not-to-look-away
-- photo: https://s.malaysiakini.com/i/GvvsaZD2qXSy7s0mSXzIKBhPn00=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2024/03/5f8de73913ed690d7e849c7f1695cfae.jpg
-- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: Commissioner says neighbours must recognise the warning signs, while the Child Act provides safeguards for those reporting suspected abuse.
-
-### 9. Musa accepts The Edge's retraction, apology
-- key: `7dfb8e4396619ab0`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-15T23:00:00Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/916574-musa-accepts-the-edges-retraction-apology
-- photo: https://s.malaysiakini.com/i/6o05H4ujCF9g-NlUz9keMFeeGUA=/900x0/filters:strip_exif()/file/attachments/orphans/332242423423_645608.jpg
-- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: Publication had erroneously linked the governor to a construction firm.
-
-### 10. 2027: NDC crisis deepens as aspirants vow to challenge court ruling on fresh Enugu primary
-- key: `bf763189875b97ff`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-15T12:13:42Z
-- carried by: Premium Times
-- link: https://www.premiumtimesng.com/news/top-news/932619-2027-ndc-crisis-deepens-as-aspirants-vow-to-challenge-court-ruling-on-fresh-enugu-primary.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2026/05/Nigeria-Democratic-Congress-copy.jpg
-- rule score: 10 (tier +4, controversy words +2, few outlets +2, fresh +1, photo +1)
-- status: Unconfirmed until checked
-- text: A Federal High Court in Abuja nullified all NDC primary elections in Enugu State on 12 December and ordered fresh primaries in the state within 14 days. The post 2027: NDC crisis deepens as aspirants vow to challenge court ruling on fresh Enugu primary appeared first on Premium Times Nigeria .
-
-### 11. Niger sanctions two judges, demotes Sharia court worker
-- key: `224463c71be89973`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-14T14:04:09Z
-- carried by: Premium Times
-- link: https://www.premiumtimesng.com/regional/north-central/932392-niger-sanctions-two-judges-demotes-sharia-court-worker.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2026/05/392541.jpg
-- rule score: 10 (tier +4, controversy words +3, few outlets +2, photo +1)
-- status: Unconfirmed until checked
-- text: The Niger State Judicial Service Commission demoted a Sharia Court of Appeal staff member over alleged fund misappropriation and placed two judges under one-year supervision following disciplinary petitions The post Niger sanctions two judges, demotes Sharia court worker appeared first on Premium Times Nigeria .
-
-### 12. Four Additional Medical Practices in Florida and Louisiana Agree to Pay More Than $5M to Resolve Allegations of Fraudulent Claims for Cranial Ultrasounds
+### 5. Four Additional Medical Practices in Florida and Louisiana Agree to Pay More Than $5M to Resolve Allegations of Fraudulent Claims for Cranial Ultrasounds
 - key: `1a5ac1754892336e`
 - source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-15T12:00:00Z
 - carried by: U.S. Department of Justice
@@ -175,7 +105,17 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Florida ophthalmology practice Boynton Eye Institute, P.A., Louisiana ophthalmology practice Alexandria Eye and Laser Center LLC doing business as Louisiana Eye & Laser Center, and two affiliated Florida radiology practices, iCare Radiology LLC and Insight Radiology LLC, have agreed to pay a total of more than $5 million to resolve alleged violations of the False Claims Act arising from their billing for trans-cranial doppler ultrasounds (TCDs) through a kickback arrangement with a third-party testing company. All four practices have agreed to cooperate with the Justice Department’s ongoing investigations of other participants in the alleged scheme. To date, the United States has reached civil resolutions with thirteen medical practices, which have agreed to pay a total of more than $15.4 million, in connection with the alleged scheme.
 
-### 13. Nevada and Texas Defendants Charged with Distributing Toxic Food Products Called “Diamond Shruumz”
+### 6. Cyprus Clears Russian Lobby Group of Swaying 2016 Sanctions Vote
+- key: `6c1b989245d8a6db`
+- source: OCCRP (investigative), beat Money & Power, published 2026-12-15T19:05:00Z
+- carried by: OCCRP
+- link: https://www.occrp.org/en/news/cyprus-clears-russian-lobby-group-of-swaying-2016-sanctions-vote
+- photo: https://www.occrp.org/processed/containers/assets/scoops/nicosia-cyprus-view---medium-(1).jpg/5f5adb5c0816044926687b08ae8fed16/nicosia-cyprus-view---medium-(1).jpg
+- rule score: 10 (tier +3, controversy words +3, few outlets +2, fresh +1, photo +1)
+- status: Unconfirmed until checked
+- text: An anti-corruption investigation found no evidence linking a 15,000 euro donation or Russian lobbying to Cyprus’s 2016 parliamentary vote to lift Moscow sanctions, despite leaked emails and OCCRP reporting raising red flags.
+
+### 7. Nevada and Texas Defendants Charged with Distributing Toxic Food Products Called “Diamond Shruumz”
 - key: `7235120813aa23bf`
 - source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-15T12:00:00Z
 - carried by: U.S. Department of Justice
@@ -185,15 +125,75 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: In an indictment unsealed today, a federal grand jury in the Central District of California charged three individuals in connection with the sale of allegedly toxic “Diamond Shruumz” food products, including a line of chocolate bars, gummies, and “infused cones.” The indictment alleges the products contained harmful substances, including psilocin, a Schedule I controlled substance, psilacetin, a synthetic analogue of psilocin, as well as muscimol and ibotenic acid, poisonous neurotoxin components of the mushroom amanita muscaria that are capable of causing dizziness, delirium, convulsions, and comas.
 
-### 14. Dual U.S. and Russian Citizen Indicted for Conspiring to Violate Sanctions
-- key: `08858ad77977b870`
-- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-14T12:00:00Z
-- carried by: U.S. Department of Justice
-- link: https://www.justice.gov/opa/pr/dual-us-and-russian-citizen-indicted-conspiring-violate-sanctions
-- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
-- rule score: 9 (tier +3, controversy words +3, few outlets +2, photo +1)
+### 8. Croatian Economist, “Anti-Corruption Crusader” to Settle With US regulator
+- key: `ea2f40160163fac1`
+- source: OCCRP (investigative), beat Money & Power, published 2026-12-15T15:38:00Z
+- carried by: OCCRP
+- link: https://www.occrp.org/en/news/croatian-economist-anti-corruption-crusader-to-settle-with-us-regulator
+- photo: https://www.occrp.org/processed/containers/assets/news/usa-securities-exchange.jpg/d7800ccbbbb2dab3f2e5081379081286/usa-securities-exchange.jpg
+- rule score: 10 (tier +3, controversy words +3, few outlets +2, fresh +1, photo +1)
 - status: Unconfirmed until checked
-- text: A grand jury in the District of New Jersey returned an indictment today charging Anton Zalesov, also known as Anton Zalessov, 43, a dual U.S. and Russian citizen, with conspiring to violate sanctions against Russian state-owned development bank VEB.RF, formerly known as “Vnesheconombank” (VEB), and for criminal contempt after failing to comply with a grand jury subpoena in 2025.
+- text: The Croatian anti-graft advocate agreed to settle SEC allegations that he raised more than $48 million through a “fraudulent scheme” at his New York hedge fund, after a federal indictment on fraud charges.
+
+### 9. Landmark ruling in Ratu Naga challenge limits MACC's power to deny access to lawyers
+- key: `06d96301e51a84c8`
+- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-16T07:26:46Z
+- carried by: Malaysiakini
+- link: https://www.malaysiakini.com/news/916617-landmark-ruling-in-ratu-naga-challenge-limits-maccs-power-to-deny-access-to-lawyers
+- photo: https://s.malaysiakini.com/i/N7XTExloJ1pbWxZalNS4KNZ4h4k=/900x0/filters:strip_exif()/file/attachments/orphans/image1_806712.jpeg
+- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Victory reinforces constitutional safeguards for those arrested, say lawyers.
+
+### 10. Court jails ex-INEC official five years over N163.9m election funds
+- key: `3b64231b43934dad`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-16T07:08:45Z
+- carried by: Premium Times
+- link: https://www.premiumtimesng.com/news/top-news/932822-court-jails-ex-inec-official-five-years-over-n163-9m-election-funds.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2026/03/INEC-1062x598-1.jpg
+- rule score: 11 (tier +4, hidden words +1, controversy words +1, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: The Economic and Financial Crimes Commission (EFCC) had arraigned Nyako alongside Usman Bukar, the late administrative secretary of INEC in Plateau State, over their alleged involvement in the transactions The post Court jails ex-INEC official five years over N163.9m election funds appeared first on Premium Times Nigeria .
+
+### 11. Court allows ex-rep Husam to be declared bankrupt
+- key: `8b7e5df9e7d0bbf4`
+- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-16T04:19:57Z
+- carried by: Malaysiakini
+- link: https://www.malaysiakini.com/news/916597-court-allows-ex-rep-husam-to-be-declared-bankrupt
+- photo: https://s.malaysiakini.com/i/estXYWR8r0JP5WmN6hA26NoEjG4=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2024/09/9b4c3c5ca24ba754c988b3229990c6c6.jpg
+- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: This comes after former exco failed to pay RM273,120 in damages to a Kelantan company.
+
+### 12. After boy, 4, dies from alleged stone pestle assault, Suhakam urges public not to look away
+- key: `ad90c2338a1ee77e`
+- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-16T04:09:10Z
+- carried by: Malaysiakini
+- link: https://www.malaysiakini.com/news/916594-after-boy-4-dies-from-alleged-stone-pestle-assault-suhakam-urges-public-not-to-look-away
+- photo: https://s.malaysiakini.com/i/GvvsaZD2qXSy7s0mSXzIKBhPn00=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2024/03/5f8de73913ed690d7e849c7f1695cfae.jpg
+- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Commissioner says neighbours must recognise the warning signs, while the Child Act provides safeguards for those reporting suspected abuse.
+
+### 13. Musa accepts The Edge's retraction, apology
+- key: `7dfb8e4396619ab0`
+- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-15T23:00:00Z
+- carried by: Malaysiakini
+- link: https://www.malaysiakini.com/news/916574-musa-accepts-the-edges-retraction-apology
+- photo: https://s.malaysiakini.com/i/6o05H4ujCF9g-NlUz9keMFeeGUA=/900x0/filters:strip_exif()/file/attachments/orphans/332242423423_645608.jpg
+- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Publication had erroneously linked the governor to a construction firm.
+
+### 14. Maryland Union Leader Sentenced for Defrauding Union to Enrich Herself
+- key: `32d478111fa85a61`
+- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-15T12:00:00Z
+- carried by: U.S. Department of Justice
+- link: https://www.justice.gov/opa/pr/maryland-union-leader-sentenced-defrauding-union-enrich-herself
+- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
+- rule score: 9 (tier +3, controversy words +2, few outlets +2, fresh +1, photo +1)
+- status: Unconfirmed until checked
+- text: The former president of a union chapter that represented federal employees at the National Institutes of Health (NIH) was sentenced today to 42 months in prison for her participation in a wire fraud conspiracy and eight counts of money laundering.
 
 ### 15. Hakeem Jeffries Was Ready to Cave on Domestic Spy Law, but Freedom Caucus Forced Johnson to Pull Vote
 - key: `1083177e6089d838`
@@ -205,27 +205,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The far-right Freedom Caucus revolted against renewing FISA’s warrantless spying powers, while Democratic leadership didn’t take a position. The post Hakeem Jeffries Was Ready to Cave on Domestic Spy Law, but Freedom Caucus Forced Johnson to Pull Vote appeared first on The Intercept .
 
-### 16. Latvian Police Honor Investigator Behind Magnitsky, Money Laundering Probes
-- key: `e20ece875b188ff6`
-- source: OCCRP (investigative), beat Money & Power, published 2026-12-14T20:03:00Z
-- carried by: OCCRP
-- link: https://www.occrp.org/en/news/latvian-police-honor-investigator-behind-magnitsky-money-laundering-probes
-- photo: https://www.occrp.org/processed/containers/assets/investigations/russia-dubai-beach-magnitsky/tombstone-magnitsky.jpg/e67c3537d9dd6a5e568fa5c0854804bc/tombstone-magnitsky.jpg
-- rule score: 9 (tier +3, controversy words +3, few outlets +2, photo +1)
-- status: Unconfirmed until checked
-- text: Vadim Kleiner received a Latvian State Police badge of merit for long-running money laundering investigations rooted in the Magnitsky fraud and OCCRP’s Proxy Platform reporting.
-
-### 17. Maryland Union Leader Sentenced for Defrauding Union to Enrich Herself
-- key: `32d478111fa85a61`
-- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-15T12:00:00Z
-- carried by: U.S. Department of Justice
-- link: https://www.justice.gov/opa/pr/maryland-union-leader-sentenced-defrauding-union-enrich-herself
-- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
-- rule score: 9 (tier +3, controversy words +2, few outlets +2, fresh +1, photo +1)
-- status: Unconfirmed until checked
-- text: The former president of a union chapter that represented federal employees at the National Institutes of Health (NIH) was sentenced today to 42 months in prison for her participation in a wire fraud conspiracy and eight counts of money laundering.
-
-### 18. Extradited Nigerian National Sentenced for Money Laundering in Connection with Sextortion and Other Fraud Schemes
+### 16. Extradited Nigerian National Sentenced for Money Laundering in Connection with Sextortion and Other Fraud Schemes
 - key: `b37bcd5ced99a557`
 - source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-15T12:00:00Z
 - carried by: U.S. Department of Justice
@@ -235,17 +215,17 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Olamide Shanu, 35, a Nigerian national, was sentenced today to eight years in prison for his role in several cyber-enabled sextortion schemes that defrauded approximately 150 American victims and caused millions of dollars in losses.
 
-### 19. Stencils and Scams: Inside the Lucrative World of Banksy Knockoffs
-- key: `203d7a65f38aa6c4`
-- source: OCCRP (investigative), beat Money & Power, published 2026-12-16T05:00:00Z
+### 17. Latvian Police Honor Investigator Behind Magnitsky, Money Laundering Probes
+- key: `e20ece875b188ff6`
+- source: OCCRP (investigative), beat Money & Power, published 2026-12-14T20:03:00Z
 - carried by: OCCRP
-- link: https://www.occrp.org/en/feature/cardboard-copies-and-phony-certificates-inside-the-lucrative-world-of-banksy-knockoffs
-- photo: https://www.occrp.org/processed/containers/assets/investigations/banksy-copies/banksy-header-final2.jpg/de61980de9a89106954046cefb22c3cf/banksy-header-final2.jpg
-- rule score: 8 (tier +3, few outlets +2, fresh +2, photo +1)
+- link: https://www.occrp.org/en/news/latvian-police-honor-investigator-behind-magnitsky-money-laundering-probes
+- photo: https://www.occrp.org/processed/containers/assets/investigations/russia-dubai-beach-magnitsky/tombstone-magnitsky.jpg/e67c3537d9dd6a5e568fa5c0854804bc/tombstone-magnitsky.jpg
+- rule score: 9 (tier +3, controversy words +3, few outlets +2, photo +1)
 - status: Unconfirmed until checked
-- text: Using spray paint and stencils, the anonymous street artist Banksy has become one of the world’s most successful living artists — and also one of the easiest to copy.
+- text: Vadim Kleiner received a Latvian State Police badge of merit for long-running money laundering investigations rooted in the Magnitsky fraud and OCCRP’s Proxy Platform reporting.
 
-### 20. Former Goldman Sachs Banker Sentenced in Scheme to Bribe Ghanaian Officials
+### 18. Former Goldman Sachs Banker Sentenced in Scheme to Bribe Ghanaian Officials
 - key: `5079fe6c5598e110`
 - source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-15T12:00:00Z
 - carried by: U.S. Department of Justice
@@ -254,6 +234,26 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - rule score: 9 (tier +3, controversy words +2, few outlets +2, fresh +1, photo +1)
 - status: Unconfirmed until checked
 - text: Asante Kwako Berko, 53, a dual U.S.-Ghanaian citizen and former investment banker, was sentenced today in Brooklyn, New York, to 10 years in prison and to pay a $50,000 fine and $2.5 million in forfeiture for his role in a scheme to bribe Ghanaian government officials in connection with the development and financing of a power plant in Ghana.
+
+### 19. Dual U.S. and Russian Citizen Indicted for Conspiring to Violate Sanctions
+- key: `08858ad77977b870`
+- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-14T12:00:00Z
+- carried by: U.S. Department of Justice
+- link: https://www.justice.gov/opa/pr/dual-us-and-russian-citizen-indicted-conspiring-violate-sanctions
+- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
+- rule score: 9 (tier +3, controversy words +3, few outlets +2, photo +1)
+- status: Unconfirmed until checked
+- text: A grand jury in the District of New Jersey returned an indictment today charging Anton Zalesov, also known as Anton Zalessov, 43, a dual U.S. and Russian citizen, with conspiring to violate sanctions against Russian state-owned development bank VEB.RF, formerly known as “Vnesheconombank” (VEB), and for criminal contempt after failing to comply with a grand jury subpoena in 2025.
+
+### 20. Stencils and Scams: Inside the Lucrative World of Banksy Knockoffs
+- key: `203d7a65f38aa6c4`
+- source: OCCRP (investigative), beat Money & Power, published 2026-12-16T05:00:00Z
+- carried by: OCCRP
+- link: https://www.occrp.org/en/feature/cardboard-copies-and-phony-certificates-inside-the-lucrative-world-of-banksy-knockoffs
+- photo: https://www.occrp.org/processed/containers/assets/investigations/banksy-copies/banksy-header-final2.jpg/de61980de9a89106954046cefb22c3cf/banksy-header-final2.jpg
+- rule score: 8 (tier +3, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Using spray paint and stencils, the anonymous street artist Banksy has become one of the world’s most successful living artists — and also one of the easiest to copy.
 
 ### 21. Bosnian Police Arrest Eight in Drug, Arms Smuggling Raids Tied to Sky and Anom
 - key: `637553d8a29da354`
@@ -305,7 +305,17 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: “Training on books from piracy sites: Not okay,” a presentation slide called "Why Book Scanning?” reads. “Buying a book, cutting off the spine, scanning pages: Fine.”
 
-### 26. ‘JUST BECAUSE:’ Cops Explain Why They Searched Thousands of Flock Cameras
+### 26. Journal editors launch ‘soft strike,’ citing lack of editorial independence from Springer Nature
+- key: `86ebb19867285ca6`
+- source: Retraction Watch (independent), beat Science & Tech, published 2026-12-15T18:24:04Z
+- carried by: Retraction Watch
+- link: https://retractionwatch.com/2026/12/15/journal-international-relations-development-editors-soft-strike-editorial-independence-springer-nature/
+- photo: https://retractionwatch.com/wp-content/uploads/2026/12/Journal-of-International-Relations-and-Development-cover.jpeg
+- rule score: 6 (tier +2, few outlets +2, fresh +1, photo +1)
+- status: Unconfirmed until checked
+- text: The editorial board of the Journal of International Relations and Development has announced a “soft strike” because the journal “can no longer guarantee the independent conduct of its editorial work” from its publisher, Springer Nature. In a December 14 letter, the editorial board — three co-editors-in-chief, seven associate editors and a managing editor — expressed … Continue reading Journal editors launch ‘soft strike,’ citing lack of editorial independence from Springer Nature
+
+### 27. ‘JUST BECAUSE:’ Cops Explain Why They Searched Thousands of Flock Cameras
 - key: `c09cfd4ecc4684da`
 - source: 404 Media (investigative), beat Science & Tech, published 2026-12-14T22:06:31Z
 - carried by: 404 Media
@@ -315,7 +325,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Police tell Flock they are allowed to search the license plate system "BECAUSE I SAID SO."
 
-### 27. Why Did the Cop Search the Flock ALPR Data? "Because."
+### 28. Why Did the Cop Search the Flock ALPR Data? "Because."
 - key: `15a9ee0f167efc66`
 - source: EFF (independent), beat Science & Tech, published 2026-12-14T22:01:02Z
 - carried by: EFF
@@ -325,7 +335,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: "BECAUSE." That's the one-word reason a San Joaquin County deputy sheriff cited to justify 28 searches of automated license plate reader (ALPR) data through the Flock network in 2025. The deputy ran six other searches using the misspelling "becasue." When a cop searches Flock ALPR data, they are generally required to leave a description of the reason for the search. Over the last year, EFF has analyzed search logs from thousands of agencies, uncovering reasons related to protests and racist language . The logs also revealed a widespread lack of accountability, with officers entering "LOL," " LMAO ," or even just mashing their keyboards when asked for justification. These findings come from the same kind of Network Audit Logs that have also revealed searches related to immigration enforcement and abortion . But perhaps nothing better captures the recklessness and hubris of these searches...
 
-### 28. Goodbye Marathon, the Most Beautiful and Tragic Game I Ever Played
+### 29. Goodbye Marathon, the Most Beautiful and Tragic Game I Ever Played
 - key: `3a03c4fc555dba0f`
 - source: 404 Media (investigative), beat Science & Tech, published 2026-12-14T14:35:55Z
 - carried by: 404 Media
@@ -334,16 +344,6 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - rule score: 6 (tier +3, few outlets +2, photo +1)
 - status: Unconfirmed until checked
 - text: Marathon's new update transforms the game into what its studio hopes will appeal to more people. The thrill and the tension are gone. Marathon, for me, is dead.
-
-### 29. Journal editors launch ‘soft strike,’ citing lack of editorial independence from Springer Nature
-- key: `86ebb19867285ca6`
-- source: Retraction Watch (independent), beat Science & Tech, published 2026-12-15T18:24:04Z
-- carried by: Retraction Watch
-- link: https://retractionwatch.com/2026/12/15/journal-international-relations-development-editors-soft-strike-editorial-independence-springer-nature/
-- photo: https://retractionwatch.com/wp-content/uploads/2026/12/Journal-of-International-Relations-and-Development-cover.jpeg
-- rule score: 6 (tier +2, few outlets +2, fresh +1, photo +1)
-- status: Unconfirmed until checked
-- text: The editorial board of the Journal of International Relations and Development has announced a “soft strike” because the journal “can no longer guarantee the independent conduct of its editorial work” from its publisher, Springer Nature. In a December 14 letter, the editorial board — three co-editors-in-chief, seven associate editors and a managing editor — expressed … Continue reading Journal editors launch ‘soft strike,’ citing lack of editorial independence from Springer Nature
 
 ### 30. EFF Launches Tool to Help People Take Control of AI
 - key: `6c45b89ec5d8d9ff`

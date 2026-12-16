@@ -1,27 +1,27 @@
 {
-  "shortlist_id": "2026-12-16T06:57Z",
-  "made_at": "2026-12-16T06:57:42Z",
+  "shortlist_id": "2026-12-16T07:38Z",
+  "made_at": "2026-12-16T07:38:53Z",
   "pick_count": 12,
   "how_to_pick": "Read PICKS.md on the main branch. Pick up to pick_count stories, best first, write picks.json on the news-picks branch, add a line to PICKS-LOG.md there, push.",
-  "candidate_count": 194,
+  "candidate_count": 198,
   "candidates": [
     {
-      "key": "6c1b989245d8a6db",
-      "title": "Cyprus Clears Russian Lobby Group of Swaying 2016 Sanctions Vote",
-      "text": "An anti-corruption investigation found no evidence linking a 15,000 euro donation or Russian lobbying to Cyprus’s 2016 parliamentary vote to lift Moscow sanctions, despite leaked emails and OCCRP reporting raising red flags.",
-      "source": "OCCRP",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-15T19:05:00Z",
-      "url": "https://www.occrp.org/en/news/cyprus-clears-russian-lobby-group-of-swaying-2016-sanctions-vote",
-      "image_url": "https://www.occrp.org/processed/containers/assets/scoops/nicosia-cyprus-view---medium-(1).jpg/5f5adb5c0816044926687b08ae8fed16/nicosia-cyprus-view---medium-(1).jpg",
+      "key": "cac1a554a062fc05",
+      "title": "NBA sets up committee to ensure effective justice system",
+      "text": "She said the NBA committee is tasked with monitoring court proceedings, especially the conduct of judges. The post NBA sets up committee to ensure effective justice system appeared first on Premium Times Nigeria .",
+      "source": "Premium Times",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-16T06:29:17Z",
+      "url": "https://www.premiumtimesng.com/news/more-news/932808-nba-sets-up-committee-to-ensure-effective-justice-system.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/07/556870974_17895580965321480_5942233197191698050_n-e1784527396960.jpg",
       "carried_by": [
-        "OCCRP"
+        "Premium Times"
       ],
       "rule_score": 11,
       "why_ranked": {
-        "tier": 3,
-        "controversy words": 3,
+        "tier": 4,
+        "controversy words": 2,
         "few outlets": 2,
         "fresh": 2,
         "photo": 1
@@ -63,34 +63,6 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "cac1a554a062fc05",
-      "title": "NBA sets up committee to ensure effective justice system",
-      "text": "She said the NBA committee is tasked with monitoring court proceedings, especially the conduct of judges. The post NBA sets up committee to ensure effective justice system appeared first on Premium Times Nigeria .",
-      "source": "Premium Times",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-16T06:29:17Z",
-      "url": "https://www.premiumtimesng.com/news/more-news/932808-nba-sets-up-committee-to-ensure-effective-justice-system.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/07/556870974_17895580965321480_5942233197191698050_n-e1784527396960.jpg",
-      "carried_by": [
-        "Premium Times"
-      ],
-      "rule_score": 11,
-      "why_ranked": {
-        "tier": 4,
-        "controversy words": 2,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
       "key": "4ff3b95d42f108c6",
       "title": "“I Lost So Much” - Killings and Abuses of Ethiopian Migrants Across the Eastern Route [EN/AR]",
       "text": "Countries: Ethiopia, Djibouti, Saudi Arabia, Yemen Source: Human Rights Watch Please refer to the attached files. Ethiopian Migrants Abused at Every Border Trafficking, Torture, Unlawful Expulsions on ‘Eastern Route:’ Djibouti, Yemen, Saudi Arabia Ethiopian migrants and asylum seekers traveling the “Eastern Route” to Saudi Arabia face killings, torture, trafficking, arbitrary detention, or unlawful expulsion in every country they pass through. The Eastern Route runs from the Horn of Africa across Djibouti and Yemen into Saudi Arabia and is one of the world’s busiest and most dangerous migration corridors, causing migrants to depend on smuggling and trafficking networks that profit from and abuse them at every stage. The authorities in Saudi Arabia, Yemen, and Djibouti should end unlawful pushbacks and collective expulsions, allow people to seek international protection, and respect due...",
@@ -109,6 +81,118 @@
         "controversy words": 3,
         "few outlets": 2,
         "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "fcf2bee3fa6d3b91",
+      "title": "Sara Duterte challenges SC ruling on impeachment conviction threshold",
+      "text": "The Vice President and two senators renew their call for a status quo ante order and/or temporary restraining order against the Senate impeachment court’s voting threshold ruling",
+      "source": "Rappler",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-16T04:49:19Z",
+      "url": "https://www.rappler.com/philippines/sara-duterte-challenges-sc-ruling-impeachment-conviction-threshold/",
+      "image_url": "https://www.rappler.com/tachyon/2026/09/sara-duterte-quezon-city-rtc-september-5-2026-003-scaled.jpg",
+      "carried_by": [
+        "Rappler"
+      ],
+      "rule_score": 11,
+      "why_ranked": {
+        "tier": 4,
+        "controversy words": 2,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "1a5ac1754892336e",
+      "title": "Four Additional Medical Practices in Florida and Louisiana Agree to Pay More Than $5M to Resolve Allegations of Fraudulent Claims for Cranial Ultrasounds",
+      "text": "Florida ophthalmology practice Boynton Eye Institute, P.A., Louisiana ophthalmology practice Alexandria Eye and Laser Center LLC doing business as Louisiana Eye & Laser Center, and two affiliated Florida radiology practices, iCare Radiology LLC and Insight Radiology LLC, have agreed to pay a total of more than $5 million to resolve alleged violations of the False Claims Act arising from their billing for trans-cranial doppler ultrasounds (TCDs) through a kickback arrangement with a third-party testing company. All four practices have agreed to cooperate with the Justice Department’s ongoing investigations of other participants in the alleged scheme. To date, the United States has reached civil resolutions with thirteen medical practices, which have agreed to pay a total of more than $15.4 million, in connection with the alleged scheme.",
+      "source": "U.S. Department of Justice",
+      "source_kind": "primary",
+      "beat": "Courts & Filings",
+      "published": "2026-12-15T12:00:00Z",
+      "url": "https://www.justice.gov/opa/pr/four-additional-medical-practices-florida-and-louisiana-agree-pay-more-5m-resolve",
+      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
+      "carried_by": [
+        "U.S. Department of Justice"
+      ],
+      "rule_score": 10,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 3,
+        "few outlets": 2,
+        "fresh": 1,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "6c1b989245d8a6db",
+      "title": "Cyprus Clears Russian Lobby Group of Swaying 2016 Sanctions Vote",
+      "text": "An anti-corruption investigation found no evidence linking a 15,000 euro donation or Russian lobbying to Cyprus’s 2016 parliamentary vote to lift Moscow sanctions, despite leaked emails and OCCRP reporting raising red flags.",
+      "source": "OCCRP",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2026-12-15T19:05:00Z",
+      "url": "https://www.occrp.org/en/news/cyprus-clears-russian-lobby-group-of-swaying-2016-sanctions-vote",
+      "image_url": "https://www.occrp.org/processed/containers/assets/scoops/nicosia-cyprus-view---medium-(1).jpg/5f5adb5c0816044926687b08ae8fed16/nicosia-cyprus-view---medium-(1).jpg",
+      "carried_by": [
+        "OCCRP"
+      ],
+      "rule_score": 10,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 3,
+        "few outlets": 2,
+        "fresh": 1,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "7235120813aa23bf",
+      "title": "Nevada and Texas Defendants Charged with Distributing Toxic Food Products Called “Diamond Shruumz”",
+      "text": "In an indictment unsealed today, a federal grand jury in the Central District of California charged three individuals in connection with the sale of allegedly toxic “Diamond Shruumz” food products, including a line of chocolate bars, gummies, and “infused cones.” The indictment alleges the products contained harmful substances, including psilocin, a Schedule I controlled substance, psilacetin, a synthetic analogue of psilocin, as well as muscimol and ibotenic acid, poisonous neurotoxin components of the mushroom amanita muscaria that are capable of causing dizziness, delirium, convulsions, and comas.",
+      "source": "U.S. Department of Justice",
+      "source_kind": "primary",
+      "beat": "Courts & Filings",
+      "published": "2026-12-15T12:00:00Z",
+      "url": "https://www.justice.gov/opa/pr/nevada-and-texas-defendants-charged-distributing-toxic-food-products-called-diamond-shruumz",
+      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
+      "carried_by": [
+        "U.S. Department of Justice"
+      ],
+      "rule_score": 10,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 3,
+        "few outlets": 2,
+        "fresh": 1,
         "photo": 1
       },
       "found_by": "feed",
@@ -147,22 +231,51 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "fcf2bee3fa6d3b91",
-      "title": "Sara Duterte challenges SC ruling on impeachment conviction threshold",
-      "text": "The Vice President and two senators renew their call for a status quo ante order and/or temporary restraining order against the Senate impeachment court’s voting threshold ruling",
-      "source": "Rappler",
+      "key": "06d96301e51a84c8",
+      "title": "Landmark ruling in Ratu Naga challenge limits MACC's power to deny access to lawyers",
+      "text": "Victory reinforces constitutional safeguards for those arrested, say lawyers.",
+      "source": "Malaysiakini",
       "source_kind": "ground",
       "beat": "World & Underreported",
-      "published": "2026-12-16T04:49:19Z",
-      "url": "https://www.rappler.com/philippines/sara-duterte-challenges-sc-ruling-impeachment-conviction-threshold/",
-      "image_url": "https://www.rappler.com/tachyon/2026/09/sara-duterte-quezon-city-rtc-september-5-2026-003-scaled.jpg",
+      "published": "2026-12-16T07:26:46Z",
+      "url": "https://www.malaysiakini.com/news/916617-landmark-ruling-in-ratu-naga-challenge-limits-maccs-power-to-deny-access-to-lawyers",
+      "image_url": "https://s.malaysiakini.com/i/N7XTExloJ1pbWxZalNS4KNZ4h4k=/900x0/filters:strip_exif()/file/attachments/orphans/image1_806712.jpeg",
       "carried_by": [
-        "Rappler"
+        "Malaysiakini"
+      ],
+      "rule_score": 10,
+      "why_ranked": {
+        "tier": 4,
+        "controversy words": 1,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "3b64231b43934dad",
+      "title": "Court jails ex-INEC official five years over N163.9m election funds",
+      "text": "The Economic and Financial Crimes Commission (EFCC) had arraigned Nyako alongside Usman Bukar, the late administrative secretary of INEC in Plateau State, over their alleged involvement in the transactions The post Court jails ex-INEC official five years over N163.9m election funds appeared first on Premium Times Nigeria .",
+      "source": "Premium Times",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-16T07:08:45Z",
+      "url": "https://www.premiumtimesng.com/news/top-news/932822-court-jails-ex-inec-official-five-years-over-n163-9m-election-funds.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/03/INEC-1062x598-1.jpg",
+      "carried_by": [
+        "Premium Times"
       ],
       "rule_score": 11,
       "why_ranked": {
         "tier": 4,
-        "controversy words": 2,
+        "hidden words": 1,
+        "controversy words": 1,
         "few outlets": 2,
         "fresh": 2,
         "photo": 1
@@ -259,21 +372,21 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "bf763189875b97ff",
-      "title": "2027: NDC crisis deepens as aspirants vow to challenge court ruling on fresh Enugu primary",
-      "text": "A Federal High Court in Abuja nullified all NDC primary elections in Enugu State on 12 December and ordered fresh primaries in the state within 14 days. The post 2027: NDC crisis deepens as aspirants vow to challenge court ruling on fresh Enugu primary appeared first on Premium Times Nigeria .",
-      "source": "Premium Times",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-15T12:13:42Z",
-      "url": "https://www.premiumtimesng.com/news/top-news/932619-2027-ndc-crisis-deepens-as-aspirants-vow-to-challenge-court-ruling-on-fresh-enugu-primary.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/05/Nigeria-Democratic-Congress-copy.jpg",
+      "key": "32d478111fa85a61",
+      "title": "Maryland Union Leader Sentenced for Defrauding Union to Enrich Herself",
+      "text": "The former president of a union chapter that represented federal employees at the National Institutes of Health (NIH) was sentenced today to 42 months in prison for her participation in a wire fraud conspiracy and eight counts of money laundering.",
+      "source": "U.S. Department of Justice",
+      "source_kind": "primary",
+      "beat": "Courts & Filings",
+      "published": "2026-12-15T12:00:00Z",
+      "url": "https://www.justice.gov/opa/pr/maryland-union-leader-sentenced-defrauding-union-enrich-herself",
+      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
       "carried_by": [
-        "Premium Times"
+        "U.S. Department of Justice"
       ],
-      "rule_score": 10,
+      "rule_score": 9,
       "why_ranked": {
-        "tier": 4,
+        "tier": 3,
         "controversy words": 2,
         "few outlets": 2,
         "fresh": 1,
@@ -287,23 +400,24 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "224463c71be89973",
-      "title": "Niger sanctions two judges, demotes Sharia court worker",
-      "text": "The Niger State Judicial Service Commission demoted a Sharia Court of Appeal staff member over alleged fund misappropriation and placed two judges under one-year supervision following disciplinary petitions The post Niger sanctions two judges, demotes Sharia court worker appeared first on Premium Times Nigeria .",
-      "source": "Premium Times",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-14T14:04:09Z",
-      "url": "https://www.premiumtimesng.com/regional/north-central/932392-niger-sanctions-two-judges-demotes-sharia-court-worker.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/05/392541.jpg",
+      "key": "1083177e6089d838",
+      "title": "Hakeem Jeffries Was Ready to Cave on Domestic Spy Law, but Freedom Caucus Forced Johnson to Pull Vote",
+      "text": "The far-right Freedom Caucus revolted against renewing FISA’s warrantless spying powers, while Democratic leadership didn’t take a position. The post Hakeem Jeffries Was Ready to Cave on Domestic Spy Law, but Freedom Caucus Forced Johnson to Pull Vote appeared first on The Intercept .",
+      "source": "The Intercept",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2026-12-15T22:15:22Z",
+      "url": "https://theintercept.com/2026/12/15/fisa-domestic-spying-freedom-caucus/",
+      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/AP24268642650778-e1797370660397.jpg?fit=6587%2C3294",
       "carried_by": [
-        "Premium Times"
+        "The Intercept"
       ],
-      "rule_score": 10,
+      "rule_score": 9,
       "why_ranked": {
-        "tier": 4,
-        "controversy words": 3,
+        "tier": 3,
+        "controversy words": 1,
         "few outlets": 2,
+        "fresh": 2,
         "photo": 1
       },
       "found_by": "feed",
@@ -314,22 +428,22 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "1a5ac1754892336e",
-      "title": "Four Additional Medical Practices in Florida and Louisiana Agree to Pay More Than $5M to Resolve Allegations of Fraudulent Claims for Cranial Ultrasounds",
-      "text": "Florida ophthalmology practice Boynton Eye Institute, P.A., Louisiana ophthalmology practice Alexandria Eye and Laser Center LLC doing business as Louisiana Eye & Laser Center, and two affiliated Florida radiology practices, iCare Radiology LLC and Insight Radiology LLC, have agreed to pay a total of more than $5 million to resolve alleged violations of the False Claims Act arising from their billing for trans-cranial doppler ultrasounds (TCDs) through a kickback arrangement with a third-party testing company. All four practices have agreed to cooperate with the Justice Department’s ongoing investigations of other participants in the alleged scheme. To date, the United States has reached civil resolutions with thirteen medical practices, which have agreed to pay a total of more than $15.4 million, in connection with the alleged scheme.",
+      "key": "b37bcd5ced99a557",
+      "title": "Extradited Nigerian National Sentenced for Money Laundering in Connection with Sextortion and Other Fraud Schemes",
+      "text": "Olamide Shanu, 35, a Nigerian national, was sentenced today to eight years in prison for his role in several cyber-enabled sextortion schemes that defrauded approximately 150 American victims and caused millions of dollars in losses.",
       "source": "U.S. Department of Justice",
       "source_kind": "primary",
       "beat": "Courts & Filings",
       "published": "2026-12-15T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/four-additional-medical-practices-florida-and-louisiana-agree-pay-more-5m-resolve",
+      "url": "https://www.justice.gov/opa/pr/extradited-nigerian-national-sentenced-money-laundering-connection-sextortion-and-other",
       "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
       "carried_by": [
         "U.S. Department of Justice"
       ],
-      "rule_score": 10,
+      "rule_score": 9,
       "why_ranked": {
         "tier": 3,
-        "controversy words": 3,
+        "controversy words": 2,
         "few outlets": 2,
         "fresh": 1,
         "photo": 1
@@ -342,22 +456,49 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "7235120813aa23bf",
-      "title": "Nevada and Texas Defendants Charged with Distributing Toxic Food Products Called “Diamond Shruumz”",
-      "text": "In an indictment unsealed today, a federal grand jury in the Central District of California charged three individuals in connection with the sale of allegedly toxic “Diamond Shruumz” food products, including a line of chocolate bars, gummies, and “infused cones.” The indictment alleges the products contained harmful substances, including psilocin, a Schedule I controlled substance, psilacetin, a synthetic analogue of psilocin, as well as muscimol and ibotenic acid, poisonous neurotoxin components of the mushroom amanita muscaria that are capable of causing dizziness, delirium, convulsions, and comas.",
+      "key": "e20ece875b188ff6",
+      "title": "Latvian Police Honor Investigator Behind Magnitsky, Money Laundering Probes",
+      "text": "Vadim Kleiner received a Latvian State Police badge of merit for long-running money laundering investigations rooted in the Magnitsky fraud and OCCRP’s Proxy Platform reporting.",
+      "source": "OCCRP",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2026-12-14T20:03:00Z",
+      "url": "https://www.occrp.org/en/news/latvian-police-honor-investigator-behind-magnitsky-money-laundering-probes",
+      "image_url": "https://www.occrp.org/processed/containers/assets/investigations/russia-dubai-beach-magnitsky/tombstone-magnitsky.jpg/e67c3537d9dd6a5e568fa5c0854804bc/tombstone-magnitsky.jpg",
+      "carried_by": [
+        "OCCRP"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 3,
+        "few outlets": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "5079fe6c5598e110",
+      "title": "Former Goldman Sachs Banker Sentenced in Scheme to Bribe Ghanaian Officials",
+      "text": "Asante Kwako Berko, 53, a dual U.S.-Ghanaian citizen and former investment banker, was sentenced today in Brooklyn, New York, to 10 years in prison and to pay a $50,000 fine and $2.5 million in forfeiture for his role in a scheme to bribe Ghanaian government officials in connection with the development and financing of a power plant in Ghana.",
       "source": "U.S. Department of Justice",
       "source_kind": "primary",
       "beat": "Courts & Filings",
       "published": "2026-12-15T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/nevada-and-texas-defendants-charged-distributing-toxic-food-products-called-diamond-shruumz",
+      "url": "https://www.justice.gov/opa/pr/former-goldman-sachs-banker-sentenced-scheme-bribe-ghanaian-officials",
       "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
       "carried_by": [
         "U.S. Department of Justice"
       ],
-      "rule_score": 10,
+      "rule_score": 9,
       "why_ranked": {
         "tier": 3,
-        "controversy words": 3,
+        "controversy words": 2,
         "few outlets": 2,
         "fresh": 1,
         "photo": 1
@@ -397,117 +538,6 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "1083177e6089d838",
-      "title": "Hakeem Jeffries Was Ready to Cave on Domestic Spy Law, but Freedom Caucus Forced Johnson to Pull Vote",
-      "text": "The far-right Freedom Caucus revolted against renewing FISA’s warrantless spying powers, while Democratic leadership didn’t take a position. The post Hakeem Jeffries Was Ready to Cave on Domestic Spy Law, but Freedom Caucus Forced Johnson to Pull Vote appeared first on The Intercept .",
-      "source": "The Intercept",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-15T22:15:22Z",
-      "url": "https://theintercept.com/2026/12/15/fisa-domestic-spying-freedom-caucus/",
-      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/AP24268642650778-e1797370660397.jpg?fit=6587%2C3294",
-      "carried_by": [
-        "The Intercept"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 1,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "e20ece875b188ff6",
-      "title": "Latvian Police Honor Investigator Behind Magnitsky, Money Laundering Probes",
-      "text": "Vadim Kleiner received a Latvian State Police badge of merit for long-running money laundering investigations rooted in the Magnitsky fraud and OCCRP’s Proxy Platform reporting.",
-      "source": "OCCRP",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-14T20:03:00Z",
-      "url": "https://www.occrp.org/en/news/latvian-police-honor-investigator-behind-magnitsky-money-laundering-probes",
-      "image_url": "https://www.occrp.org/processed/containers/assets/investigations/russia-dubai-beach-magnitsky/tombstone-magnitsky.jpg/e67c3537d9dd6a5e568fa5c0854804bc/tombstone-magnitsky.jpg",
-      "carried_by": [
-        "OCCRP"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 3,
-        "few outlets": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "32d478111fa85a61",
-      "title": "Maryland Union Leader Sentenced for Defrauding Union to Enrich Herself",
-      "text": "The former president of a union chapter that represented federal employees at the National Institutes of Health (NIH) was sentenced today to 42 months in prison for her participation in a wire fraud conspiracy and eight counts of money laundering.",
-      "source": "U.S. Department of Justice",
-      "source_kind": "primary",
-      "beat": "Courts & Filings",
-      "published": "2026-12-15T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/maryland-union-leader-sentenced-defrauding-union-enrich-herself",
-      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
-      "carried_by": [
-        "U.S. Department of Justice"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 2,
-        "few outlets": 2,
-        "fresh": 1,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "b37bcd5ced99a557",
-      "title": "Extradited Nigerian National Sentenced for Money Laundering in Connection with Sextortion and Other Fraud Schemes",
-      "text": "Olamide Shanu, 35, a Nigerian national, was sentenced today to eight years in prison for his role in several cyber-enabled sextortion schemes that defrauded approximately 150 American victims and caused millions of dollars in losses.",
-      "source": "U.S. Department of Justice",
-      "source_kind": "primary",
-      "beat": "Courts & Filings",
-      "published": "2026-12-15T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/extradited-nigerian-national-sentenced-money-laundering-connection-sextortion-and-other",
-      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
-      "carried_by": [
-        "U.S. Department of Justice"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 2,
-        "few outlets": 2,
-        "fresh": 1,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
       "key": "203d7a65f38aa6c4",
       "title": "Stencils and Scams: Inside the Lucrative World of Banksy Knockoffs",
       "text": "Using spray paint and stencils, the anonymous street artist Banksy has become one of the world’s most successful living artists — and also one of the easiest to copy.",
@@ -525,34 +555,6 @@
         "tier": 3,
         "few outlets": 2,
         "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "5079fe6c5598e110",
-      "title": "Former Goldman Sachs Banker Sentenced in Scheme to Bribe Ghanaian Officials",
-      "text": "Asante Kwako Berko, 53, a dual U.S.-Ghanaian citizen and former investment banker, was sentenced today in Brooklyn, New York, to 10 years in prison and to pay a $50,000 fine and $2.5 million in forfeiture for his role in a scheme to bribe Ghanaian government officials in connection with the development and financing of a power plant in Ghana.",
-      "source": "U.S. Department of Justice",
-      "source_kind": "primary",
-      "beat": "Courts & Filings",
-      "published": "2026-12-15T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/former-goldman-sachs-banker-sentenced-scheme-bribe-ghanaian-officials",
-      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
-      "carried_by": [
-        "U.S. Department of Justice"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 2,
-        "few outlets": 2,
-        "fresh": 1,
         "photo": 1
       },
       "found_by": "feed",
@@ -700,6 +702,33 @@
       "confirmation": "Unconfirmed"
     },
     {
+      "key": "86ebb19867285ca6",
+      "title": "Journal editors launch ‘soft strike,’ citing lack of editorial independence from Springer Nature",
+      "text": "The editorial board of the Journal of International Relations and Development has announced a “soft strike” because the journal “can no longer guarantee the independent conduct of its editorial work” from its publisher, Springer Nature. In a December 14 letter, the editorial board — three co-editors-in-chief, seven associate editors and a managing editor — expressed … Continue reading Journal editors launch ‘soft strike,’ citing lack of editorial independence from Springer Nature",
+      "source": "Retraction Watch",
+      "source_kind": "independent",
+      "beat": "Science & Tech",
+      "published": "2026-12-15T18:24:04Z",
+      "url": "https://retractionwatch.com/2026/12/15/journal-international-relations-development-editors-soft-strike-editorial-independence-springer-nature/",
+      "image_url": "https://retractionwatch.com/wp-content/uploads/2026/12/Journal-of-International-Relations-and-Development-cover.jpeg",
+      "carried_by": [
+        "Retraction Watch"
+      ],
+      "rule_score": 6,
+      "why_ranked": {
+        "tier": 2,
+        "few outlets": 2,
+        "fresh": 1,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
       "key": "c09cfd4ecc4684da",
       "title": "‘JUST BECAUSE:’ Cops Explain Why They Searched Thousands of Flock Cameras",
       "text": "Police tell Flock they are allowed to search the license plate system \"BECAUSE I SAID SO.\"",
@@ -769,33 +798,6 @@
       "why_ranked": {
         "tier": 3,
         "few outlets": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "86ebb19867285ca6",
-      "title": "Journal editors launch ‘soft strike,’ citing lack of editorial independence from Springer Nature",
-      "text": "The editorial board of the Journal of International Relations and Development has announced a “soft strike” because the journal “can no longer guarantee the independent conduct of its editorial work” from its publisher, Springer Nature. In a December 14 letter, the editorial board — three co-editors-in-chief, seven associate editors and a managing editor — expressed … Continue reading Journal editors launch ‘soft strike,’ citing lack of editorial independence from Springer Nature",
-      "source": "Retraction Watch",
-      "source_kind": "independent",
-      "beat": "Science & Tech",
-      "published": "2026-12-15T18:24:04Z",
-      "url": "https://retractionwatch.com/2026/12/15/journal-international-relations-development-editors-soft-strike-editorial-independence-springer-nature/",
-      "image_url": "https://retractionwatch.com/wp-content/uploads/2026/12/Journal-of-International-Relations-and-Development-cover.jpeg",
-      "carried_by": [
-        "Retraction Watch"
-      ],
-      "rule_score": 6,
-      "why_ranked": {
-        "tier": 2,
-        "few outlets": 2,
-        "fresh": 1,
         "photo": 1
       },
       "found_by": "feed",

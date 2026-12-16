@@ -1,9 +1,9 @@
 {
-  "shortlist_id": "2026-12-16T13:39Z",
-  "made_at": "2026-12-16T13:39:14Z",
+  "shortlist_id": "2026-12-16T17:54Z",
+  "made_at": "2026-12-16T17:54:27Z",
   "pick_count": 12,
   "how_to_pick": "Read PICKS.md on the main branch. Pick up to pick_count stories, best first, write picks.json on the news-picks branch, add a line to PICKS-LOG.md there, push.",
-  "candidate_count": 219,
+  "candidate_count": 229,
   "candidates": [
     {
       "key": "e3c6eeadafbe1964",
@@ -21,6 +21,34 @@
       "rule_score": 12,
       "why_ranked": {
         "tier": 4,
+        "controversy words": 3,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "5a92ba5afd79bf66",
+      "title": "Nevada Man Charged in $56M Medicare Wound Care Fraud Scheme",
+      "text": "A federal grand jury in the Northern District of Illinois returned an indictment yesterday charging Dell John Navata, 54, of Las Vegas, Nevada, with a $56 million scheme to defraud Medicare by billing for expensive amniotic wound allografts that were either never applied to patients or were applied to patients by people posing as medical professionals.",
+      "source": "U.S. Department of Justice",
+      "source_kind": "primary",
+      "beat": "Courts & Filings",
+      "published": "2026-12-16T12:00:00Z",
+      "url": "https://www.justice.gov/opa/pr/nevada-man-charged-56m-medicare-wound-care-fraud-scheme",
+      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
+      "carried_by": [
+        "U.S. Department of Justice"
+      ],
+      "rule_score": 11,
+      "why_ranked": {
+        "tier": 3,
         "controversy words": 3,
         "few outlets": 2,
         "fresh": 2,
@@ -119,62 +147,6 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "fcf2bee3fa6d3b91",
-      "title": "Sara Duterte challenges SC ruling on impeachment conviction threshold",
-      "text": "The Vice President and two senators renew their call for a status quo ante order and/or temporary restraining order against the Senate impeachment court’s voting threshold ruling",
-      "source": "Rappler",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-16T04:49:19Z",
-      "url": "https://www.rappler.com/philippines/sara-duterte-challenges-sc-ruling-impeachment-conviction-threshold/",
-      "image_url": "https://www.rappler.com/tachyon/2026/09/sara-duterte-quezon-city-rtc-september-5-2026-003-scaled.jpg",
-      "carried_by": [
-        "Rappler"
-      ],
-      "rule_score": 11,
-      "why_ranked": {
-        "tier": 4,
-        "controversy words": 2,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "5a92ba5afd79bf66",
-      "title": "Nevada Man Charged in $56M Medicare Wound Care Fraud Scheme",
-      "text": "A federal grand jury in the Northern District of Illinois returned an indictment yesterday charging Dell John Navata, 54, of Las Vegas, Nevada, with a $56 million scheme to defraud Medicare by billing for expensive amniotic wound allografts that were either never applied to patients or were applied to patients by people posing as medical professionals.",
-      "source": "U.S. Department of Justice",
-      "source_kind": "primary",
-      "beat": "Courts & Filings",
-      "published": "2026-12-16T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/nevada-man-charged-56m-medicare-wound-care-fraud-scheme",
-      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
-      "carried_by": [
-        "U.S. Department of Justice"
-      ],
-      "rule_score": 11,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 3,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
       "key": "946832d61bd40576",
       "title": "Supreme Court Opened the Door for Huge Numbers of Lawsuits Against Private ICE Jails",
       "text": "GEO Group lost a $23 million judgment for back pay to ICE detainees for minimum wage violations. The Supreme Court let it stand. The post Supreme Court Opened the Door for Huge Numbers of Lawsuits Against Private ICE Jails appeared first on The Intercept .",
@@ -191,6 +163,34 @@
       "why_ranked": {
         "tier": 3,
         "controversy words": 2,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "645a078ff080b472",
+      "title": "Justice Department Sues the City of Houston for Refusing to Notify Federal Immigration Enforcement About Illegal Aliens",
+      "text": "The Justice Department has filed a lawsuit against the City of Houston over its Executive Order No. 1-74, which forbids Houston police officers from contacting Immigration and Customs Enforcement about illegal aliens with outstanding federal immigration warrants.",
+      "source": "U.S. Department of Justice",
+      "source_kind": "primary",
+      "beat": "Courts & Filings",
+      "published": "2026-12-16T12:00:00Z",
+      "url": "https://www.justice.gov/opa/pr/justice-department-sues-city-houston-refusing-notify-federal-immigration-enforcement-about",
+      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
+      "carried_by": [
+        "U.S. Department of Justice"
+      ],
+      "rule_score": 11,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 3,
         "few outlets": 2,
         "fresh": 2,
         "photo": 1
@@ -231,34 +231,6 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "ea2f40160163fac1",
-      "title": "Croatian Economist, “Anti-Corruption Crusader” to Settle With US regulator",
-      "text": "The Croatian anti-graft advocate agreed to settle SEC allegations that he raised more than $48 million through a “fraudulent scheme” at his New York hedge fund, after a federal indictment on fraud charges.",
-      "source": "OCCRP",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-15T15:38:00Z",
-      "url": "https://www.occrp.org/en/news/croatian-economist-anti-corruption-crusader-to-settle-with-us-regulator",
-      "image_url": "https://www.occrp.org/processed/containers/assets/news/usa-securities-exchange.jpg/d7800ccbbbb2dab3f2e5081379081286/usa-securities-exchange.jpg",
-      "carried_by": [
-        "OCCRP"
-      ],
-      "rule_score": 10,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 3,
-        "few outlets": 2,
-        "fresh": 1,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
       "key": "a8dcf36443128ef8",
       "title": "Killers, Kidnappers, and War Criminals: Inside the Mercenary Pipeline from Colombia to Sudan",
       "text": "Leaked Somali travel records and Colombian judicial documents show how dozens of Colombian men with violent criminal records or facing prosecution for serious crimes — including for extrajudicial killings and other war crimes — ended up at a key staging post for mercenaries en route to fight in Sudan’s bloody civil war.",
@@ -277,6 +249,62 @@
         "hidden words": 1,
         "controversy words": 3,
         "few outlets": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "bf6895ce2dcd141f",
+      "title": "2027 Politics Watch: New voterless polling units, Uzodimma wins back ticket, Chinese refinery deal",
+      "text": "INEC explains the creation of hundreds of polling units without voters, as the Court of Appeal restores Hope Uzodimma’s senatorial nomination and NNPC outlines plans to transfer majority stakes in two refineries to a Chinese consortium. The post 2027 Politics Watch: New voterless polling units, Uzodimma wins back ticket, Chinese refinery deal appeared first on Premium Times Nigeria .",
+      "source": "Premium Times",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-16T15:27:45Z",
+      "url": "https://www.premiumtimesng.com/news/headlines/932950-2027-politics-watch-new-voterless-polling-units-uzodimma-wins-back-ticket-chinese-refinery-deal.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/10/HS6GbrSXQAAVO7r-e1791292319271.jpg",
+      "carried_by": [
+        "Premium Times"
+      ],
+      "rule_score": 11,
+      "why_ranked": {
+        "tier": 4,
+        "controversy words": 2,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "02d0457718346ee7",
+      "title": "2027: PDP sues Gombe APC governorship candidate over certificates",
+      "text": "The Peoples Democratic Party (PDP) asks the Federal High Court to disqualify the All Progressives Congress (APC) governorship candidate in Gombe State, Jamilu Gwamna, for alleged discrepancies in his certificates. The post 2027: PDP sues Gombe APC governorship candidate over certificates appeared first on Premium Times Nigeria .",
+      "source": "Premium Times",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-16T14:54:31Z",
+      "url": "https://www.premiumtimesng.com/regional/nnorth-east/932941-2027-pdp-sues-gombe-apc-governorship-candidate-over-certificates.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/12/1003359096.jpg",
+      "carried_by": [
+        "Premium Times"
+      ],
+      "rule_score": 11,
+      "why_ranked": {
+        "tier": 4,
+        "controversy words": 2,
+        "few outlets": 2,
+        "fresh": 2,
         "photo": 1
       },
       "found_by": "feed",
@@ -326,34 +354,6 @@
       "image_url": "https://www.youtube.com/embed/z8fu9nmanfU",
       "carried_by": [
         "Rappler"
-      ],
-      "rule_score": 10,
-      "why_ranked": {
-        "tier": 4,
-        "controversy words": 1,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "06d96301e51a84c8",
-      "title": "Landmark ruling in Ratu Naga challenge limits MACC's power to deny access to lawyers",
-      "text": "Victory reinforces constitutional safeguards for those arrested, say lawyers.",
-      "source": "Malaysiakini",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-16T07:26:46Z",
-      "url": "https://www.malaysiakini.com/news/916617-landmark-ruling-in-ratu-naga-challenge-limits-maccs-power-to-deny-access-to-lawyers",
-      "image_url": "https://s.malaysiakini.com/i/N7XTExloJ1pbWxZalNS4KNZ4h4k=/900x0/filters:strip_exif()/file/attachments/orphans/image1_806712.jpeg",
-      "carried_by": [
-        "Malaysiakini"
       ],
       "rule_score": 10,
       "why_ranked": {
@@ -425,6 +425,90 @@
       "confirmation": "Unconfirmed"
     },
     {
+      "key": "5576d54b5e25b8ab",
+      "title": "SEC Charges Investment Adviser RTW with Repeat Beneficial Ownership Reporting Violations During Contested Director Election",
+      "text": "The Securities and Exchange Commission today announced settled charges against RTW Investments LP, a registered investment adviser, for failing to disclose significant beneficial ownership positions in Masimo Corporation that it acquired for the purpose…",
+      "source": "SEC",
+      "source_kind": "primary",
+      "beat": "Money & Power",
+      "published": "2026-12-16T14:30:24Z",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-134-sec-charges-investment-adviser-rtw-repeat-beneficial-ownership-reporting-violations-during-contested",
+      "image_url": "https://www.sec.gov/files/styles/open_graph/public/images/social-media-card-press-release.png?itok=1Ho6-daG",
+      "carried_by": [
+        "SEC"
+      ],
+      "rule_score": 10,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 2,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "f52b60d550400734",
+      "title": "Defense Contractor Told FBI He Illegally Bankrolled Top Senate Democrat’s Campaign",
+      "text": "The post Defense Contractor Told FBI He Illegally Bankrolled Top Senate Democrat’s Campaign appeared first on ProPublica .",
+      "source": "ProPublica",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2026-12-16T11:30:00Z",
+      "url": "https://www.propublica.org/article/brian-schatz-campaign-contributions-martin-kao-navatek",
+      "image_url": "https://www.propublica.org/wp-content/uploads/2026/12/Final-PP3-Beatrice-Caciotti-1.jpg?resize=2000,1050",
+      "carried_by": [
+        "ProPublica"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 1,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "a502c349137c64ee",
+      "title": "How A 'Shadow Fleet' Of Tankers Faked Their Location — and Moved Sanctioned Oil Products for Iran, Russia and Venezuela",
+      "text": "A groundbreaking new analysis of satellite and ship tracking data by the nonprofit environmental watchdog SkyTruth identified 245 commercial tankers that have been “spoofing” location data, obscuring what appear to be sanctioned cargoes.",
+      "source": "OCCRP",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2026-12-16T10:44:00Z",
+      "url": "https://www.occrp.org/en/investigation/how-a-shadow-fleet-of-tankers-faked-their-location-and-moved-sanctioned-oil-for-iran-russia-and-venezuela",
+      "image_url": "https://www.occrp.org/processed/containers/assets/investigations/ship-spoofing-shadow-fleet/ship-spoofing-shadow-fleet-banner.jpg/bf42a1be04c03ccda2a8f57b372336bd/ship-spoofing-shadow-fleet-banner.jpg",
+      "carried_by": [
+        "OCCRP"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 1,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
       "key": "cfd6aacf522badc6",
       "title": "Bombing of Minab, Iran, School Drove This Air Force Officer to Become a Conscientious Objector",
       "text": "Second Lt. Alejandro Muniz said he could not countenance Trump’s “cavalier” rhetoric and promises of war crimes against Iranians. The post Bombing of Minab, Iran, School Drove This Air Force Officer to Become a Conscientious Objector appeared first on The Intercept .",
@@ -453,15 +537,15 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "e20ece875b188ff6",
-      "title": "Latvian Police Honor Investigator Behind Magnitsky, Money Laundering Probes",
-      "text": "Vadim Kleiner received a Latvian State Police badge of merit for long-running money laundering investigations rooted in the Magnitsky fraud and OCCRP’s Proxy Platform reporting.",
+      "key": "ea2f40160163fac1",
+      "title": "Croatian Economist, “Anti-Corruption Crusader” to Settle With US regulator",
+      "text": "The Croatian anti-graft advocate agreed to settle SEC allegations that he raised more than $48 million through a “fraudulent scheme” at his New York hedge fund, after a federal indictment on fraud charges.",
       "source": "OCCRP",
       "source_kind": "investigative",
       "beat": "Money & Power",
-      "published": "2026-12-14T20:03:00Z",
-      "url": "https://www.occrp.org/en/news/latvian-police-honor-investigator-behind-magnitsky-money-laundering-probes",
-      "image_url": "https://www.occrp.org/processed/containers/assets/investigations/russia-dubai-beach-magnitsky/tombstone-magnitsky.jpg/e67c3537d9dd6a5e568fa5c0854804bc/tombstone-magnitsky.jpg",
+      "published": "2026-12-15T15:38:00Z",
+      "url": "https://www.occrp.org/en/news/croatian-economist-anti-corruption-crusader-to-settle-with-us-regulator",
+      "image_url": "https://www.occrp.org/processed/containers/assets/news/usa-securities-exchange.jpg/d7800ccbbbb2dab3f2e5081379081286/usa-securities-exchange.jpg",
       "carried_by": [
         "OCCRP"
       ],
@@ -470,6 +554,60 @@
         "tier": 3,
         "controversy words": 3,
         "few outlets": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "1239bbdf7b4acd25",
+      "title": "Take a picture, it lasts longer",
+      "text": "A big announcement from Kodak, this week's pod, cool news out of Toronto and more.",
+      "source": "404 Media",
+      "source_kind": "investigative",
+      "beat": "Science & Tech",
+      "published": "2026-12-16T16:20:19Z",
+      "url": "https://www.404media.co/take-a-picture-it-lasts-longer/",
+      "image_url": "https://images.unsplash.com/photo-1752564023730-66e4eea2e1f9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTc3M3wwfDF8c2VhcmNofDY0fHxrb2RhayUyMG1pY3JvZmlsbXxlbnwwfHx8fDE3OTc0Mzc1NjN8MA&ixlib=rb-4.1.0&q=80&w=2000",
+      "carried_by": [
+        "404 Media"
+      ],
+      "rule_score": 8,
+      "why_ranked": {
+        "tier": 3,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "4f0baff1ba357130",
+      "title": "‘No One Can Hack Microfilm:’ Kodak Resurrects 500-Year Analog Archival Format Amid AI Threat",
+      "text": "New scanning techniques and machines are making microfilm archives more accessible.",
+      "source": "404 Media",
+      "source_kind": "investigative",
+      "beat": "Science & Tech",
+      "published": "2026-12-16T14:45:02Z",
+      "url": "https://www.404media.co/no-one-can-hack-microfilm-kodak-resurrects-500-year-analog-archival-format-amid-ai-threat/",
+      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/3840px-16mm_silver_microfilm_reel_of_Patent_Search_Reports_from_1991.jpg",
+      "carried_by": [
+        "404 Media"
+      ],
+      "rule_score": 8,
+      "why_ranked": {
+        "tier": 3,
+        "few outlets": 2,
+        "fresh": 2,
         "photo": 1
       },
       "found_by": "feed",
@@ -561,72 +699,17 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "f52b60d550400734",
-      "title": "Defense Contractor Told FBI He Illegally Bankrolled Top Senate Democrat’s Campaign",
-      "text": "The post Defense Contractor Told FBI He Illegally Bankrolled Top Senate Democrat’s Campaign appeared first on ProPublica .",
-      "source": "ProPublica",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-16T11:30:00Z",
-      "url": "https://www.propublica.org/article/brian-schatz-campaign-contributions-martin-kao-navatek",
-      "image_url": "https://www.propublica.org/wp-content/uploads/2026/12/Final-PP3-Beatrice-Caciotti-1.jpg?resize=2000,1050",
+      "key": "b04cc827139637ed",
+      "title": "Justice Department Seeks to Shut Down Louisiana-Based Return Preparer",
+      "text": "The United States filed a complaint today in the U.S. District Court for the Eastern District of Louisiana seeking to enjoin a New Orleans-based return preparer, Charde Gross and her firm Rapid Refund Tax Services, LLC, from preparing federal income tax returns for others.",
+      "source": "U.S. Department of Justice",
+      "source_kind": "primary",
+      "beat": "Courts & Filings",
+      "published": "2026-12-15T12:00:00Z",
+      "url": "https://www.justice.gov/opa/pr/justice-department-seeks-shut-down-louisiana-based-return-preparer",
+      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
       "carried_by": [
-        "ProPublica"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 1,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "a56352917bac781b",
-      "title": "Impact: Apple Delays AI Always Listening Features",
-      "text": "Apple delays its AI listening features after 404 Media's reporting; the wild reason cops use Flock; and ICE's heart emojis.",
-      "source": "404 Media",
-      "source_kind": "investigative",
-      "beat": "Science & Tech",
-      "published": "2026-12-15T14:47:00Z",
-      "url": "https://www.404media.co/impact-apple-delays-ai-always-listening-features/",
-      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/06.jpg",
-      "carried_by": [
-        "404 Media"
-      ],
-      "rule_score": 7,
-      "why_ranked": {
-        "tier": 3,
-        "few outlets": 2,
-        "fresh": 1,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "5888606117198d8c",
-      "title": "Meta wanted an 'army of contractors' on book eating duty",
-      "text": "“Training on books from piracy sites: Not okay,” a presentation slide called \"Why Book Scanning?” reads. “Buying a book, cutting off the spine, scanning pages: Fine.”",
-      "source": "404 Media",
-      "source_kind": "investigative",
-      "beat": "Science & Tech",
-      "published": "2026-12-14T16:56:47Z",
-      "url": "https://www.404media.co/meta-project-vellum/",
-      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/March_Against_The_Machines_Protest_Against_AI_26339535608156.jpg",
-      "carried_by": [
-        "404 Media"
+        "U.S. Department of Justice"
       ],
       "rule_score": 7,
       "why_ranked": {
@@ -660,6 +743,32 @@
         "tier": 2,
         "few outlets": 2,
         "fresh": 1,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "a56352917bac781b",
+      "title": "Impact: Apple Delays AI Always Listening Features",
+      "text": "Apple delays its AI listening features after 404 Media's reporting; the wild reason cops use Flock; and ICE's heart emojis.",
+      "source": "404 Media",
+      "source_kind": "investigative",
+      "beat": "Science & Tech",
+      "published": "2026-12-15T14:47:00Z",
+      "url": "https://www.404media.co/impact-apple-delays-ai-always-listening-features/",
+      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/06.jpg",
+      "carried_by": [
+        "404 Media"
+      ],
+      "rule_score": 6,
+      "why_ranked": {
+        "tier": 3,
+        "few outlets": 2,
         "photo": 1
       },
       "found_by": "feed",
@@ -712,111 +821,6 @@
       "why_ranked": {
         "tier": 2,
         "hidden words": 1,
-        "few outlets": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "3a03c4fc555dba0f",
-      "title": "Goodbye Marathon, the Most Beautiful and Tragic Game I Ever Played",
-      "text": "Marathon's new update transforms the game into what its studio hopes will appeal to more people. The thrill and the tension are gone. Marathon, for me, is dead.",
-      "source": "404 Media",
-      "source_kind": "investigative",
-      "beat": "Science & Tech",
-      "published": "2026-12-14T14:35:55Z",
-      "url": "https://www.404media.co/goodbye-marathon-the-most-beautiful-and-tragic-game-i-ever-played-symbiosis-update/",
-      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/Expedition_Blog_Perimeter_01_1920x814.jpg",
-      "carried_by": [
-        "404 Media"
-      ],
-      "rule_score": 6,
-      "why_ranked": {
-        "tier": 3,
-        "few outlets": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "b04cc827139637ed",
-      "title": "Justice Department Seeks to Shut Down Louisiana-Based Return Preparer",
-      "text": "The United States filed a complaint today in the U.S. District Court for the Eastern District of Louisiana seeking to enjoin a New Orleans-based return preparer, Charde Gross and her firm Rapid Refund Tax Services, LLC, from preparing federal income tax returns for others.",
-      "source": "U.S. Department of Justice",
-      "source_kind": "primary",
-      "beat": "Courts & Filings",
-      "published": "2026-12-15T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/justice-department-seeks-shut-down-louisiana-based-return-preparer",
-      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
-      "carried_by": [
-        "U.S. Department of Justice"
-      ],
-      "rule_score": 7,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 1,
-        "few outlets": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "6c45b89ec5d8d9ff",
-      "title": "EFF Launches Tool to Help People Take Control of AI",
-      "text": "New Browser Extension Provides the Power of Choice Over AI Search Summaries SAN FRANCISCO – The Electronic Frontier Foundation (EFF) today introduced “ Just the Links ,” a free, simple browser extension that gives people control over whether they see AI search summaries. “Just the Links, in true EFF fashion, puts you in control while respecting your privacy,” s aid Rory Mir, EFF’s Director of Open Access and Tech Community Engagement. “The extension simply changes Google’s or Bing’s URL as you search in a way that prevents AI overviews from appearing, without altering the rest of your search experience. It’s a simple fix delivered in open-source code written by humans.” Just the Links makes sure people have an easy way to turn off AI search summaries and be in control of how they use AI. People should be able to choose whether they see AI search summaries – which sometimes provide...",
-      "source": "EFF",
-      "source_kind": "independent",
-      "beat": "Science & Tech",
-      "published": "2026-12-14T17:00:31Z",
-      "url": "https://www.eff.org/press/releases/eff-launches-tool-help-people-take-control-ai",
-      "image_url": "https://www.eff.org/files/banner_library/just-the-lynx-banner-2.png",
-      "carried_by": [
-        "EFF"
-      ],
-      "rule_score": 5,
-      "why_ranked": {
-        "tier": 2,
-        "few outlets": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "4d524e85dd8ac879",
-      "title": "Ohio Missionary Sentenced to 33 Years in Prison for Sexually Abusing Children in Haiti",
-      "text": "Jeriah Mast, 45, of Millersburg, Ohio, was sentenced to 33 years in prison for sexually abusing children in Haiti while serving as a missionary. He was also sentenced to 15 years of supervised release following that term of imprisonment and ordered to pay $31,200 in restitution.",
-      "source": "U.S. Department of Justice",
-      "source_kind": "primary",
-      "beat": "Courts & Filings",
-      "published": "2026-12-15T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/ohio-missionary-sentenced-33-years-prison-sexually-abusing-children-haiti",
-      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
-      "carried_by": [
-        "U.S. Department of Justice"
-      ],
-      "rule_score": 6,
-      "why_ranked": {
-        "tier": 3,
         "few outlets": 2,
         "photo": 1
       },

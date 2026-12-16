@@ -1,9 +1,9 @@
 {
-  "shortlist_id": "2026-12-16T17:54Z",
-  "made_at": "2026-12-16T17:54:27Z",
+  "shortlist_id": "2026-12-16T19:42Z",
+  "made_at": "2026-12-16T19:42:15Z",
   "pick_count": 12,
   "how_to_pick": "Read PICKS.md on the main branch. Pick up to pick_count stories, best first, write picks.json on the news-picks branch, add a line to PICKS-LOG.md there, push.",
-  "candidate_count": 229,
+  "candidate_count": 236,
   "candidates": [
     {
       "key": "e3c6eeadafbe1964",
@@ -62,106 +62,21 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "3b64231b43934dad",
-      "title": "Court jails ex-INEC official five years over N163.9m election funds",
-      "text": "The Economic and Financial Crimes Commission (EFCC) had arraigned Nyako alongside Usman Bukar, the late administrative secretary of INEC in Plateau State, over their alleged involvement in the transactions The post Court jails ex-INEC official five years over N163.9m election funds appeared first on Premium Times Nigeria .",
+      "key": "bf6895ce2dcd141f",
+      "title": "2027 Politics Watch: New voterless polling units, Uzodimma wins back ticket, Chinese refinery deal",
+      "text": "INEC explains the creation of hundreds of polling units without voters, as the Court of Appeal restores Hope Uzodimma’s senatorial nomination and NNPC outlines plans to transfer majority stakes in two refineries to a Chinese consortium. The post 2027 Politics Watch: New voterless polling units, Uzodimma wins back ticket, Chinese refinery deal appeared first on Premium Times Nigeria .",
       "source": "Premium Times",
       "source_kind": "ground",
       "beat": "World & Underreported",
-      "published": "2026-12-16T07:08:45Z",
-      "url": "https://www.premiumtimesng.com/news/top-news/932822-court-jails-ex-inec-official-five-years-over-n163-9m-election-funds.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/03/INEC-1062x598-1.jpg",
+      "published": "2026-12-16T15:27:45Z",
+      "url": "https://www.premiumtimesng.com/news/headlines/932950-2027-politics-watch-new-voterless-polling-units-uzodimma-wins-back-ticket-chinese-refinery-deal.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/10/HS6GbrSXQAAVO7r-e1791292319271.jpg",
       "carried_by": [
         "Premium Times"
       ],
       "rule_score": 11,
       "why_ranked": {
         "tier": 4,
-        "hidden words": 1,
-        "controversy words": 1,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "cac1a554a062fc05",
-      "title": "NBA sets up committee to ensure effective justice system",
-      "text": "She said the NBA committee is tasked with monitoring court proceedings, especially the conduct of judges. The post NBA sets up committee to ensure effective justice system appeared first on Premium Times Nigeria .",
-      "source": "Premium Times",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-16T06:29:17Z",
-      "url": "https://www.premiumtimesng.com/news/more-news/932808-nba-sets-up-committee-to-ensure-effective-justice-system.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/07/556870974_17895580965321480_5942233197191698050_n-e1784527396960.jpg",
-      "carried_by": [
-        "Premium Times"
-      ],
-      "rule_score": 11,
-      "why_ranked": {
-        "tier": 4,
-        "controversy words": 2,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "4ff3b95d42f108c6",
-      "title": "“I Lost So Much” - Killings and Abuses of Ethiopian Migrants Across the Eastern Route [EN/AR]",
-      "text": "Countries: Ethiopia, Djibouti, Saudi Arabia, Yemen Source: Human Rights Watch Please refer to the attached files. Ethiopian Migrants Abused at Every Border Trafficking, Torture, Unlawful Expulsions on ‘Eastern Route:’ Djibouti, Yemen, Saudi Arabia Ethiopian migrants and asylum seekers traveling the “Eastern Route” to Saudi Arabia face killings, torture, trafficking, arbitrary detention, or unlawful expulsion in every country they pass through. The Eastern Route runs from the Horn of Africa across Djibouti and Yemen into Saudi Arabia and is one of the world’s busiest and most dangerous migration corridors, causing migrants to depend on smuggling and trafficking networks that profit from and abuse them at every stage. The authorities in Saudi Arabia, Yemen, and Djibouti should end unlawful pushbacks and collective expulsions, allow people to seek international protection, and respect due...",
-      "source": "ReliefWeb",
-      "source_kind": "primary",
-      "beat": "World & Underreported",
-      "published": "2026-12-16T06:12:56Z",
-      "url": "https://reliefweb.int/report/ethiopia/i-lost-so-much-killings-and-abuses-ethiopian-migrants-across-eastern-route-enar",
-      "image_url": "https://reliefweb.int/sites/default/files/styles/large/public/previews/96/1f/961f8b9f-3dde-4d61-8a3a-e9f7cea1515d.png",
-      "carried_by": [
-        "ReliefWeb"
-      ],
-      "rule_score": 11,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 3,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "946832d61bd40576",
-      "title": "Supreme Court Opened the Door for Huge Numbers of Lawsuits Against Private ICE Jails",
-      "text": "GEO Group lost a $23 million judgment for back pay to ICE detainees for minimum wage violations. The Supreme Court let it stand. The post Supreme Court Opened the Door for Huge Numbers of Lawsuits Against Private ICE Jails appeared first on The Intercept .",
-      "source": "The Intercept",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-16T11:00:00Z",
-      "url": "https://theintercept.com/2026/12/16/ice-private-prisons-lawsuit-wages/",
-      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/AP19282772676138_c61be2-e1797287928482.jpg?fit=4987%2C2493",
-      "carried_by": [
-        "The Intercept"
-      ],
-      "rule_score": 10,
-      "why_ranked": {
-        "tier": 3,
         "controversy words": 2,
         "few outlets": 2,
         "fresh": 2,
@@ -203,24 +118,108 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "6c1b989245d8a6db",
-      "title": "Cyprus Clears Russian Lobby Group of Swaying 2016 Sanctions Vote",
-      "text": "An anti-corruption investigation found no evidence linking a 15,000 euro donation or Russian lobbying to Cyprus’s 2016 parliamentary vote to lift Moscow sanctions, despite leaked emails and OCCRP reporting raising red flags.",
-      "source": "OCCRP",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-15T19:05:00Z",
-      "url": "https://www.occrp.org/en/news/cyprus-clears-russian-lobby-group-of-swaying-2016-sanctions-vote",
-      "image_url": "https://www.occrp.org/processed/containers/assets/scoops/nicosia-cyprus-view---medium-(1).jpg/5f5adb5c0816044926687b08ae8fed16/nicosia-cyprus-view---medium-(1).jpg",
+      "key": "02d0457718346ee7",
+      "title": "2027: PDP sues Gombe APC governorship candidate over certificates",
+      "text": "The Peoples Democratic Party (PDP) asks the Federal High Court to disqualify the All Progressives Congress (APC) governorship candidate in Gombe State, Jamilu Gwamna, for alleged discrepancies in his certificates. The post 2027: PDP sues Gombe APC governorship candidate over certificates appeared first on Premium Times Nigeria .",
+      "source": "Premium Times",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-16T14:54:31Z",
+      "url": "https://www.premiumtimesng.com/regional/nnorth-east/932941-2027-pdp-sues-gombe-apc-governorship-candidate-over-certificates.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/12/1003359096.jpg",
       "carried_by": [
-        "OCCRP"
+        "Premium Times"
+      ],
+      "rule_score": 11,
+      "why_ranked": {
+        "tier": 4,
+        "controversy words": 2,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "5576d54b5e25b8ab",
+      "title": "SEC Charges Investment Adviser RTW with Repeat Beneficial Ownership Reporting Violations During Contested Director Election",
+      "text": "The Securities and Exchange Commission today announced settled charges against RTW Investments LP, a registered investment adviser, for failing to disclose significant beneficial ownership positions in Masimo Corporation that it acquired for the purpose…",
+      "source": "SEC",
+      "source_kind": "primary",
+      "beat": "Money & Power",
+      "published": "2026-12-16T14:30:24Z",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-134-sec-charges-investment-adviser-rtw-repeat-beneficial-ownership-reporting-violations-during-contested",
+      "image_url": "https://www.sec.gov/files/styles/open_graph/public/images/social-media-card-press-release.png?itok=1Ho6-daG",
+      "carried_by": [
+        "SEC"
       ],
       "rule_score": 10,
       "why_ranked": {
         "tier": 3,
+        "controversy words": 2,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "946832d61bd40576",
+      "title": "Supreme Court Opened the Door for Huge Numbers of Lawsuits Against Private ICE Jails",
+      "text": "GEO Group lost a $23 million judgment for back pay to ICE detainees for minimum wage violations. The Supreme Court let it stand. The post Supreme Court Opened the Door for Huge Numbers of Lawsuits Against Private ICE Jails appeared first on The Intercept .",
+      "source": "The Intercept",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2026-12-16T11:00:00Z",
+      "url": "https://theintercept.com/2026/12/16/ice-private-prisons-lawsuit-wages/",
+      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/AP19282772676138_c61be2-e1797287928482.jpg?fit=4987%2C2493",
+      "carried_by": [
+        "The Intercept"
+      ],
+      "rule_score": 10,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 2,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "227762c8fd05f840",
+      "title": "3 Illegal Alien MS-13 Members Sentenced to Life in Prison for Murder Spree Across California and Nevada Following Homeland Security Task Force Investigation",
+      "text": "Today, a federal District Court judge in the District of Nevada sentenced the third of three illegal aliens convicted by a federal jury earlier this year of conspiracy to participate in a racketeering enterprise involving murders and attempted murder, as well as murder in aid of racketeering, kidnapping in aid of racketeering, attempted murder in aid of racketeering, and related gun offenses. Each of the three men, Luis Reynaldo Reyes-Castillo, 30, also known as “Molesto,” of El Salvador; David Arturo Perez-Manchame, 27, also known as “Herbi,” of Honduras; and Joel Vargas-Escobar, 30, also known as “Momia,” of El Salvador, received life sentences.",
+      "source": "U.S. Department of Justice",
+      "source_kind": "primary",
+      "beat": "Courts & Filings",
+      "published": "2026-12-16T12:00:00Z",
+      "url": "https://www.justice.gov/opa/pr/3-illegal-alien-ms-13-members-sentenced-life-prison-murder-spree-across-california-and",
+      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
+      "carried_by": [
+        "U.S. Department of Justice"
+      ],
+      "rule_score": 11,
+      "why_ranked": {
+        "tier": 3,
         "controversy words": 3,
         "few outlets": 2,
-        "fresh": 1,
+        "fresh": 2,
         "photo": 1
       },
       "found_by": "feed",
@@ -249,62 +248,6 @@
         "hidden words": 1,
         "controversy words": 3,
         "few outlets": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "bf6895ce2dcd141f",
-      "title": "2027 Politics Watch: New voterless polling units, Uzodimma wins back ticket, Chinese refinery deal",
-      "text": "INEC explains the creation of hundreds of polling units without voters, as the Court of Appeal restores Hope Uzodimma’s senatorial nomination and NNPC outlines plans to transfer majority stakes in two refineries to a Chinese consortium. The post 2027 Politics Watch: New voterless polling units, Uzodimma wins back ticket, Chinese refinery deal appeared first on Premium Times Nigeria .",
-      "source": "Premium Times",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-16T15:27:45Z",
-      "url": "https://www.premiumtimesng.com/news/headlines/932950-2027-politics-watch-new-voterless-polling-units-uzodimma-wins-back-ticket-chinese-refinery-deal.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/10/HS6GbrSXQAAVO7r-e1791292319271.jpg",
-      "carried_by": [
-        "Premium Times"
-      ],
-      "rule_score": 11,
-      "why_ranked": {
-        "tier": 4,
-        "controversy words": 2,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "02d0457718346ee7",
-      "title": "2027: PDP sues Gombe APC governorship candidate over certificates",
-      "text": "The Peoples Democratic Party (PDP) asks the Federal High Court to disqualify the All Progressives Congress (APC) governorship candidate in Gombe State, Jamilu Gwamna, for alleged discrepancies in his certificates. The post 2027: PDP sues Gombe APC governorship candidate over certificates appeared first on Premium Times Nigeria .",
-      "source": "Premium Times",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-16T14:54:31Z",
-      "url": "https://www.premiumtimesng.com/regional/nnorth-east/932941-2027-pdp-sues-gombe-apc-governorship-candidate-over-certificates.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/12/1003359096.jpg",
-      "carried_by": [
-        "Premium Times"
-      ],
-      "rule_score": 11,
-      "why_ranked": {
-        "tier": 4,
-        "controversy words": 2,
-        "few outlets": 2,
-        "fresh": 2,
         "photo": 1
       },
       "found_by": "feed",
@@ -371,6 +314,91 @@
       "confirmation": "Unconfirmed"
     },
     {
+      "key": "3b64231b43934dad",
+      "title": "Court jails ex-INEC official five years over N163.9m election funds",
+      "text": "The Economic and Financial Crimes Commission (EFCC) had arraigned Nyako alongside Usman Bukar, the late administrative secretary of INEC in Plateau State, over their alleged involvement in the transactions The post Court jails ex-INEC official five years over N163.9m election funds appeared first on Premium Times Nigeria .",
+      "source": "Premium Times",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-16T07:08:45Z",
+      "url": "https://www.premiumtimesng.com/news/top-news/932822-court-jails-ex-inec-official-five-years-over-n163-9m-election-funds.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/03/INEC-1062x598-1.jpg",
+      "carried_by": [
+        "Premium Times"
+      ],
+      "rule_score": 10,
+      "why_ranked": {
+        "tier": 4,
+        "hidden words": 1,
+        "controversy words": 1,
+        "few outlets": 2,
+        "fresh": 1,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "cac1a554a062fc05",
+      "title": "NBA sets up committee to ensure effective justice system",
+      "text": "She said the NBA committee is tasked with monitoring court proceedings, especially the conduct of judges. The post NBA sets up committee to ensure effective justice system appeared first on Premium Times Nigeria .",
+      "source": "Premium Times",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-16T06:29:17Z",
+      "url": "https://www.premiumtimesng.com/news/more-news/932808-nba-sets-up-committee-to-ensure-effective-justice-system.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/07/556870974_17895580965321480_5942233197191698050_n-e1784527396960.jpg",
+      "carried_by": [
+        "Premium Times"
+      ],
+      "rule_score": 10,
+      "why_ranked": {
+        "tier": 4,
+        "controversy words": 2,
+        "few outlets": 2,
+        "fresh": 1,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "4ff3b95d42f108c6",
+      "title": "“I Lost So Much” - Killings and Abuses of Ethiopian Migrants Across the Eastern Route [EN/AR]",
+      "text": "Countries: Ethiopia, Djibouti, Saudi Arabia, Yemen Source: Human Rights Watch Please refer to the attached files. Ethiopian Migrants Abused at Every Border Trafficking, Torture, Unlawful Expulsions on ‘Eastern Route:’ Djibouti, Yemen, Saudi Arabia Ethiopian migrants and asylum seekers traveling the “Eastern Route” to Saudi Arabia face killings, torture, trafficking, arbitrary detention, or unlawful expulsion in every country they pass through. The Eastern Route runs from the Horn of Africa across Djibouti and Yemen into Saudi Arabia and is one of the world’s busiest and most dangerous migration corridors, causing migrants to depend on smuggling and trafficking networks that profit from and abuse them at every stage. The authorities in Saudi Arabia, Yemen, and Djibouti should end unlawful pushbacks and collective expulsions, allow people to seek international protection, and respect due...",
+      "source": "ReliefWeb",
+      "source_kind": "primary",
+      "beat": "World & Underreported",
+      "published": "2026-12-16T06:12:56Z",
+      "url": "https://reliefweb.int/report/ethiopia/i-lost-so-much-killings-and-abuses-ethiopian-migrants-across-eastern-route-enar",
+      "image_url": "https://reliefweb.int/sites/default/files/styles/large/public/previews/96/1f/961f8b9f-3dde-4d61-8a3a-e9f7cea1515d.png",
+      "carried_by": [
+        "ReliefWeb"
+      ],
+      "rule_score": 10,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 3,
+        "few outlets": 2,
+        "fresh": 1,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
       "key": "1a5ac1754892336e",
       "title": "Four Additional Medical Practices in Florida and Louisiana Agree to Pay More Than $5M to Resolve Allegations of Fraudulent Claims for Cranial Ultrasounds",
       "text": "Florida ophthalmology practice Boynton Eye Institute, P.A., Louisiana ophthalmology practice Alexandria Eye and Laser Center LLC doing business as Louisiana Eye & Laser Center, and two affiliated Florida radiology practices, iCare Radiology LLC and Insight Radiology LLC, have agreed to pay a total of more than $5 million to resolve alleged violations of the False Claims Act arising from their billing for trans-cranial doppler ultrasounds (TCDs) through a kickback arrangement with a third-party testing company. All four practices have agreed to cooperate with the Justice Department’s ongoing investigations of other participants in the alleged scheme. To date, the United States has reached civil resolutions with thirteen medical practices, which have agreed to pay a total of more than $15.4 million, in connection with the alleged scheme.",
@@ -388,61 +416,6 @@
         "tier": 3,
         "controversy words": 3,
         "few outlets": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "7235120813aa23bf",
-      "title": "Nevada and Texas Defendants Charged with Distributing Toxic Food Products Called “Diamond Shruumz”",
-      "text": "In an indictment unsealed today, a federal grand jury in the Central District of California charged three individuals in connection with the sale of allegedly toxic “Diamond Shruumz” food products, including a line of chocolate bars, gummies, and “infused cones.” The indictment alleges the products contained harmful substances, including psilocin, a Schedule I controlled substance, psilacetin, a synthetic analogue of psilocin, as well as muscimol and ibotenic acid, poisonous neurotoxin components of the mushroom amanita muscaria that are capable of causing dizziness, delirium, convulsions, and comas.",
-      "source": "U.S. Department of Justice",
-      "source_kind": "primary",
-      "beat": "Courts & Filings",
-      "published": "2026-12-15T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/nevada-and-texas-defendants-charged-distributing-toxic-food-products-called-diamond-shruumz",
-      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
-      "carried_by": [
-        "U.S. Department of Justice"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 3,
-        "few outlets": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "5576d54b5e25b8ab",
-      "title": "SEC Charges Investment Adviser RTW with Repeat Beneficial Ownership Reporting Violations During Contested Director Election",
-      "text": "The Securities and Exchange Commission today announced settled charges against RTW Investments LP, a registered investment adviser, for failing to disclose significant beneficial ownership positions in Masimo Corporation that it acquired for the purpose…",
-      "source": "SEC",
-      "source_kind": "primary",
-      "beat": "Money & Power",
-      "published": "2026-12-16T14:30:24Z",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-134-sec-charges-investment-adviser-rtw-repeat-beneficial-ownership-reporting-violations-during-contested",
-      "image_url": "https://www.sec.gov/files/styles/open_graph/public/images/social-media-card-press-release.png?itok=1Ho6-daG",
-      "carried_by": [
-        "SEC"
-      ],
-      "rule_score": 10,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 2,
-        "few outlets": 2,
-        "fresh": 2,
         "photo": 1
       },
       "found_by": "feed",
@@ -471,6 +444,33 @@
         "controversy words": 1,
         "few outlets": 2,
         "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "7235120813aa23bf",
+      "title": "Nevada and Texas Defendants Charged with Distributing Toxic Food Products Called “Diamond Shruumz”",
+      "text": "In an indictment unsealed today, a federal grand jury in the Central District of California charged three individuals in connection with the sale of allegedly toxic “Diamond Shruumz” food products, including a line of chocolate bars, gummies, and “infused cones.” The indictment alleges the products contained harmful substances, including psilocin, a Schedule I controlled substance, psilacetin, a synthetic analogue of psilocin, as well as muscimol and ibotenic acid, poisonous neurotoxin components of the mushroom amanita muscaria that are capable of causing dizziness, delirium, convulsions, and comas.",
+      "source": "U.S. Department of Justice",
+      "source_kind": "primary",
+      "beat": "Courts & Filings",
+      "published": "2026-12-15T12:00:00Z",
+      "url": "https://www.justice.gov/opa/pr/nevada-and-texas-defendants-charged-distributing-toxic-food-products-called-diamond-shruumz",
+      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
+      "carried_by": [
+        "U.S. Department of Justice"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 3,
+        "few outlets": 2,
         "photo": 1
       },
       "found_by": "feed",
@@ -527,6 +527,33 @@
         "controversy words": 1,
         "few outlets": 2,
         "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "6c1b989245d8a6db",
+      "title": "Cyprus Clears Russian Lobby Group of Swaying 2016 Sanctions Vote",
+      "text": "An anti-corruption investigation found no evidence linking a 15,000 euro donation or Russian lobbying to Cyprus’s 2016 parliamentary vote to lift Moscow sanctions, despite leaked emails and OCCRP reporting raising red flags.",
+      "source": "OCCRP",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2026-12-15T19:05:00Z",
+      "url": "https://www.occrp.org/en/news/cyprus-clears-russian-lobby-group-of-swaying-2016-sanctions-vote",
+      "image_url": "https://www.occrp.org/processed/containers/assets/scoops/nicosia-cyprus-view---medium-(1).jpg/5f5adb5c0816044926687b08ae8fed16/nicosia-cyprus-view---medium-(1).jpg",
+      "carried_by": [
+        "OCCRP"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 3,
+        "few outlets": 2,
         "photo": 1
       },
       "found_by": "feed",
@@ -699,60 +726,6 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "b04cc827139637ed",
-      "title": "Justice Department Seeks to Shut Down Louisiana-Based Return Preparer",
-      "text": "The United States filed a complaint today in the U.S. District Court for the Eastern District of Louisiana seeking to enjoin a New Orleans-based return preparer, Charde Gross and her firm Rapid Refund Tax Services, LLC, from preparing federal income tax returns for others.",
-      "source": "U.S. Department of Justice",
-      "source_kind": "primary",
-      "beat": "Courts & Filings",
-      "published": "2026-12-15T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/justice-department-seeks-shut-down-louisiana-based-return-preparer",
-      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
-      "carried_by": [
-        "U.S. Department of Justice"
-      ],
-      "rule_score": 7,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 1,
-        "few outlets": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "86ebb19867285ca6",
-      "title": "Journal editors launch ‘soft strike,’ citing lack of editorial independence from Springer Nature",
-      "text": "The editorial board of the Journal of International Relations and Development has announced a “soft strike” because the journal “can no longer guarantee the independent conduct of its editorial work” from its publisher, Springer Nature. In a December 14 letter, the editorial board — three co-editors-in-chief, seven associate editors and a managing editor — expressed … Continue reading Journal editors launch ‘soft strike,’ citing lack of editorial independence from Springer Nature",
-      "source": "Retraction Watch",
-      "source_kind": "independent",
-      "beat": "Science & Tech",
-      "published": "2026-12-15T18:24:04Z",
-      "url": "https://retractionwatch.com/2026/12/15/journal-international-relations-development-editors-soft-strike-editorial-independence-springer-nature/",
-      "image_url": "https://retractionwatch.com/wp-content/uploads/2026/12/Journal-of-International-Relations-and-Development-cover.jpeg",
-      "carried_by": [
-        "Retraction Watch"
-      ],
-      "rule_score": 6,
-      "why_ranked": {
-        "tier": 2,
-        "few outlets": 2,
-        "fresh": 1,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
       "key": "a56352917bac781b",
       "title": "Impact: Apple Delays AI Always Listening Features",
       "text": "Apple delays its AI listening features after 404 Media's reporting; the wild reason cops use Flock; and ICE's heart emojis.",
@@ -821,6 +794,32 @@
       "why_ranked": {
         "tier": 2,
         "hidden words": 1,
+        "few outlets": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "86ebb19867285ca6",
+      "title": "Journal editors launch ‘soft strike,’ citing lack of editorial independence from Springer Nature",
+      "text": "The editorial board of the Journal of International Relations and Development has announced a “soft strike” because the journal “can no longer guarantee the independent conduct of its editorial work” from its publisher, Springer Nature. In a December 14 letter, the editorial board — three co-editors-in-chief, seven associate editors and a managing editor — expressed … Continue reading Journal editors launch ‘soft strike,’ citing lack of editorial independence from Springer Nature",
+      "source": "Retraction Watch",
+      "source_kind": "independent",
+      "beat": "Science & Tech",
+      "published": "2026-12-15T18:24:04Z",
+      "url": "https://retractionwatch.com/2026/12/15/journal-international-relations-development-editors-soft-strike-editorial-independence-springer-nature/",
+      "image_url": "https://retractionwatch.com/wp-content/uploads/2026/12/Journal-of-International-Relations-and-Development-cover.jpeg",
+      "carried_by": [
+        "Retraction Watch"
+      ],
+      "rule_score": 5,
+      "why_ranked": {
+        "tier": 2,
         "few outlets": 2,
         "photo": 1
       },

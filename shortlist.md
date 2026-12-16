@@ -1,6 +1,6 @@
-# Unhidden News shortlist 2026-12-15T14:42Z
+# Unhidden News shortlist 2026-12-16T06:57Z
 
-Made 2026-12-15T14:42:12Z by the rules in `pipeline/rules.json` (no AI). 30 of 161 new finds. Full instructions: `PICKS.md` on the `main` branch.
+Made 2026-12-16T06:57:42Z by the rules in `pipeline/rules.json` (no AI). 30 of 194 new finds. Full instructions: `PICKS.md` on the `main` branch.
 
 ## Your job: pick up to 12 stories, best first
 
@@ -55,108 +55,107 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 
 ## Candidates (rule rank order, most hidden first)
 
-### 1. Killers, Kidnappers, and War Criminals: Inside the Mercenary Pipeline from Colombia to Sudan
+### 1. Cyprus Clears Russian Lobby Group of Swaying 2016 Sanctions Vote
+- key: `6c1b989245d8a6db`
+- source: OCCRP (investigative), beat Money & Power, published 2026-12-15T19:05:00Z
+- carried by: OCCRP
+- link: https://www.occrp.org/en/news/cyprus-clears-russian-lobby-group-of-swaying-2016-sanctions-vote
+- photo: https://www.occrp.org/processed/containers/assets/scoops/nicosia-cyprus-view---medium-(1).jpg/5f5adb5c0816044926687b08ae8fed16/nicosia-cyprus-view---medium-(1).jpg
+- rule score: 11 (tier +3, controversy words +3, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: An anti-corruption investigation found no evidence linking a 15,000 euro donation or Russian lobbying to Cyprus’s 2016 parliamentary vote to lift Moscow sanctions, despite leaked emails and OCCRP reporting raising red flags.
+
+### 2. Killers, Kidnappers, and War Criminals: Inside the Mercenary Pipeline from Colombia to Sudan
 - key: `a8dcf36443128ef8`
 - source: OCCRP (investigative), beat Money & Power, published 2026-12-15T13:00:00Z
 - carried by: OCCRP
 - link: https://www.occrp.org/en/investigation/killers-kidnappers-and-war-criminals-inside-the-mercenary-pipeline-from-colombia-to-sudan
 - photo: https://www.occrp.org/processed/containers/assets/investigations/colombia-sudan/merceries_header_final.jpg/128cd610edf0512f6ba6caa0aa3615d7/merceries_header_final.jpg
-- rule score: 12 (tier +3, hidden words +1, controversy words +3, few outlets +2, fresh +2, photo +1)
+- rule score: 11 (tier +3, hidden words +1, controversy words +3, few outlets +2, fresh +1, photo +1)
 - status: Unconfirmed until checked
 - text: Leaked Somali travel records and Colombian judicial documents show how dozens of Colombian men with violent criminal records or facing prosecution for serious crimes — including for extrajudicial killings and other war crimes — ended up at a key staging post for mercenaries en route to fight in Sudan’s bloody civil war.
 
-### 2. Three years on, families of 10 Guatemalan chicken traders who vanished in Chiapas say no field search has been made and Guatemala's prosecutors lost their DNA samples
-- key: `0a96e851492d7e9a`
-- source: Prensa Comunitaria (republishing Avispa Midia) (ground), beat World & Underreported, published unknown
-- carried by: Prensa Comunitaria (republishing Avispa Midia)
-- link: https://prensacomunitaria.org/2026/12/gobiernos-de-guatemala-y-mexico-incumplen-con-la-busqueda-de-10-trabajadores-migrantes-desaparecidos-en-chiapas/
-- photo: https://prensacomunitaria.org/wp-content/uploads/2026/12/Los-10-trabajadores-migrantes-desaparecieron-en-los-municipios-de-la-Sierra-Mariscal-controlados-por-la-delincuencia-organizada.jpeg
-- rule score: 12 (tier +4, sidelined +5, few outlets +2, photo +1)
-- found by: eyewitness-trace scout (investigator), REPORTED
-- sidelined: dropped: Search '10 trabajadores guatemaltecos desaparecidos Frontera Comalapa Cuyotenango búsqueda Frayba' (2026-12-13) found coverage in Nov-Dec 2023 (Emisoras Unidas, El Universal, Vanguardia, UnoTV, La Hora) and in 2024 (La Hora 24 Jul and 19 Nov, Emisoras Unidas 24 Jul), then nothing; a second search for the Dec 2026 report's own terms (Avispa Midia, Sierra Mariscal, muestras genéticas) found no other outlet. The lost-DNA and no-field-search claims appear only in this report.
-- source: https://prensacomunitaria.org/2026/12/gobiernos-de-guatemala-y-mexico-incumplen-con-la-busqueda-de-10-trabajadores-migrantes-desaparecidos-en-chiapas/ shows the 13 Dec 2026 report by Jeny Pascacio (Avispa Midia): family accounts, lost DNA samples, Frayba saying no field search, UN urgent measures
-- source: https://emisorasunidas.com/2023/11/24/guatemaltecos-desaparecidos-chiapas-mexico-noviembre-2023/ shows first coverage of the disappearance, 24 Nov 2023
-- source: https://lahora.gt/nacionales/dguzman/2024/11/19/familias-de-comerciantes-originarios-de-cuyotenango-desaparecidos-en-mexico-en-2023-exigen-respuestas/ shows last earlier coverage found, La Hora 19 Nov 2024, families demanding answers
+### 3. NBA sets up committee to ensure effective justice system
+- key: `cac1a554a062fc05`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-16T06:29:17Z
+- carried by: Premium Times
+- link: https://www.premiumtimesng.com/news/more-news/932808-nba-sets-up-committee-to-ensure-effective-justice-system.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2026/07/556870974_17895580965321480_5942233197191698050_n-e1784527396960.jpg
+- rule score: 11 (tier +4, controversy words +2, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
-- text: Ten Guatemalan traders from Cuyotenango and San Francisco Zapotitlán, Suchitepéquez, aged 17 to 58, disappeared on 16 November 2023 in the Sierra Mariscal of Chiapas, Mexico, an area the report says organised crime contests, while selling chickens in border towns; only two of the twelve people travelling reached the meeting point in Frontera Comalapa. In a report by Avispa Midia republished by Prensa Comunitaria on 13 December 2026, the families speak first-hand: the father of the driver says Guatemala's Public Ministry lost the first DNA samples and gave no explanation (the first collection took one relative per case; the Argentine Forensic Anthropology Team later took more); the mother of the 17-year-old says Guatemalan prosecutors told her the case belonged to Mexico; families say extortion calls demanded 20,000 quetzales per worker after the names were posted online, that some paid,...
+- text: She said the NBA committee is tasked with monitoring court proceedings, especially the conduct of judges. The post NBA sets up committee to ensure effective justice system appeared first on Premium Times Nigeria .
 
-### 3. 2027: NDC crisis deepens as aspirants vow to challenge court ruling on fresh Enugu primary
+### 4. “I Lost So Much” - Killings and Abuses of Ethiopian Migrants Across the Eastern Route [EN/AR]
+- key: `4ff3b95d42f108c6`
+- source: ReliefWeb (primary), beat World & Underreported, published 2026-12-16T06:12:56Z
+- carried by: ReliefWeb
+- link: https://reliefweb.int/report/ethiopia/i-lost-so-much-killings-and-abuses-ethiopian-migrants-across-eastern-route-enar
+- photo: https://reliefweb.int/sites/default/files/styles/large/public/previews/96/1f/961f8b9f-3dde-4d61-8a3a-e9f7cea1515d.png
+- rule score: 11 (tier +3, controversy words +3, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Countries: Ethiopia, Djibouti, Saudi Arabia, Yemen Source: Human Rights Watch Please refer to the attached files. Ethiopian Migrants Abused at Every Border Trafficking, Torture, Unlawful Expulsions on ‘Eastern Route:’ Djibouti, Yemen, Saudi Arabia Ethiopian migrants and asylum seekers traveling the “Eastern Route” to Saudi Arabia face killings, torture, trafficking, arbitrary detention, or unlawful expulsion in every country they pass through. The Eastern Route runs from the Horn of Africa across Djibouti and Yemen into Saudi Arabia and is one of the world’s busiest and most dangerous migration corridors, causing migrants to depend on smuggling and trafficking networks that profit from and abuse them at every stage. The authorities in Saudi Arabia, Yemen, and Djibouti should end unlawful pushbacks and collective expulsions, allow people to seek international protection, and respect due...
+
+### 5. Croatian Economist, “Anti-Corruption Crusader” to Settle With US regulator
+- key: `ea2f40160163fac1`
+- source: OCCRP (investigative), beat Money & Power, published 2026-12-15T15:38:00Z
+- carried by: OCCRP
+- link: https://www.occrp.org/en/news/croatian-economist-anti-corruption-crusader-to-settle-with-us-regulator
+- photo: https://www.occrp.org/processed/containers/assets/news/usa-securities-exchange.jpg/d7800ccbbbb2dab3f2e5081379081286/usa-securities-exchange.jpg
+- rule score: 10 (tier +3, controversy words +3, few outlets +2, fresh +1, photo +1)
+- status: Unconfirmed until checked
+- text: The Croatian anti-graft advocate agreed to settle SEC allegations that he raised more than $48 million through a “fraudulent scheme” at his New York hedge fund, after a federal indictment on fraud charges.
+
+### 6. Sara Duterte challenges SC ruling on impeachment conviction threshold
+- key: `fcf2bee3fa6d3b91`
+- source: Rappler (ground), beat World & Underreported, published 2026-12-16T04:49:19Z
+- carried by: Rappler
+- link: https://www.rappler.com/philippines/sara-duterte-challenges-sc-ruling-impeachment-conviction-threshold/
+- photo: https://www.rappler.com/tachyon/2026/09/sara-duterte-quezon-city-rtc-september-5-2026-003-scaled.jpg
+- rule score: 11 (tier +4, controversy words +2, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: The Vice President and two senators renew their call for a status quo ante order and/or temporary restraining order against the Senate impeachment court’s voting threshold ruling
+
+### 7. Court allows ex-rep Husam to be declared bankrupt
+- key: `8b7e5df9e7d0bbf4`
+- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-16T04:19:57Z
+- carried by: Malaysiakini
+- link: https://www.malaysiakini.com/news/916597-court-allows-ex-rep-husam-to-be-declared-bankrupt
+- photo: https://s.malaysiakini.com/i/estXYWR8r0JP5WmN6hA26NoEjG4=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2024/09/9b4c3c5ca24ba754c988b3229990c6c6.jpg
+- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: This comes after former exco failed to pay RM273,120 in damages to a Kelantan company.
+
+### 8. After boy, 4, dies from alleged stone pestle assault, Suhakam urges public not to look away
+- key: `ad90c2338a1ee77e`
+- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-16T04:09:10Z
+- carried by: Malaysiakini
+- link: https://www.malaysiakini.com/news/916594-after-boy-4-dies-from-alleged-stone-pestle-assault-suhakam-urges-public-not-to-look-away
+- photo: https://s.malaysiakini.com/i/GvvsaZD2qXSy7s0mSXzIKBhPn00=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2024/03/5f8de73913ed690d7e849c7f1695cfae.jpg
+- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Commissioner says neighbours must recognise the warning signs, while the Child Act provides safeguards for those reporting suspected abuse.
+
+### 9. Musa accepts The Edge's retraction, apology
+- key: `7dfb8e4396619ab0`
+- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-15T23:00:00Z
+- carried by: Malaysiakini
+- link: https://www.malaysiakini.com/news/916574-musa-accepts-the-edges-retraction-apology
+- photo: https://s.malaysiakini.com/i/6o05H4ujCF9g-NlUz9keMFeeGUA=/900x0/filters:strip_exif()/file/attachments/orphans/332242423423_645608.jpg
+- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Publication had erroneously linked the governor to a construction firm.
+
+### 10. 2027: NDC crisis deepens as aspirants vow to challenge court ruling on fresh Enugu primary
 - key: `bf763189875b97ff`
 - source: Premium Times (ground), beat World & Underreported, published 2026-12-15T12:13:42Z
 - carried by: Premium Times
 - link: https://www.premiumtimesng.com/news/top-news/932619-2027-ndc-crisis-deepens-as-aspirants-vow-to-challenge-court-ruling-on-fresh-enugu-primary.html
 - photo: https://media.premiumtimesng.com/wp-content/files/2026/05/Nigeria-Democratic-Congress-copy.jpg
-- rule score: 11 (tier +4, controversy words +2, few outlets +2, fresh +2, photo +1)
+- rule score: 10 (tier +4, controversy words +2, few outlets +2, fresh +1, photo +1)
 - status: Unconfirmed until checked
 - text: A Federal High Court in Abuja nullified all NDC primary elections in Enugu State on 12 December and ordered fresh primaries in the state within 14 days. The post 2027: NDC crisis deepens as aspirants vow to challenge court ruling on fresh Enugu primary appeared first on Premium Times Nigeria .
 
-### 4. Niger's expulsion of its Mahamid Arabs spills into Nigeria: Yobe counts 4,784 arrivals sleeping in the open, and troops detain 17, eleven of them children
-- key: `0f07da3a462048dd`
-- source: The ICIR (ground), beat World & Underreported, published 2026-12-13T17:54:00Z
-- carried by: The ICIR
-- link: https://www.icirnigeria.org/yobe-govt-welcomes-nearly-5000-arab-refugees-expelled-from-niger-over-alleged-links-to-terrorists/
-- photo: https://www.icirnigeria.org/wp-content/uploads/2021/08/Governor-Mai-Mala-Buni.jpg
-- rule score: 11 (tier +4, sidelined +4, few outlets +2, photo +1)
-- found by: world-ground scout (investigator), REPORTED
-- sidelined: local only: Bing News sorted by date for 'Mahamid Yobe' (13 Dec 2026) returned 11 items, all Nigerian outlets (HumAngle, ICIR, Punch, Daily Trust, Gazette, Legit, DailyPost, Solacebase, The Real Media, Nigerian Voice, Zagazola); a 13 Dec web search for 'Mahamid Arabs Niger expulsion Nigeria Yobe refugees' found Chadian, Arab and French-language coverage of the expulsion and AFP's 15 November wire, but no international wire on the arrivals in Nigeria.
-- source: https://www.icirnigeria.org/yobe-govt-welcomes-nearly-5000-arab-refugees-expelled-from-niger-over-alleged-links-to-terrorists/ shows SEMA's Dr Mohamed Jalo confirms 4,784 arrivals in 736 households, conditions, places, NHRC and IOM DTM profiling; the Geidam ward head on the Emir's no-land instruction
-- source: https://dailytrust.com/inflow-of-arab-refugees-from-niger-sparks-fear-in-yobe/ shows second outlet with the SEMA figures, the 31 December deadline, Chadian citizenship of Shuwa descent, and a Kanamma resident's call for Immigration Service checks
-- source: https://www.thenigerianvoice.com/news/377957/joint-military-and-dss-operation-intercepts-17-mahamid-arab.html shows 241 Battalion and DSS intercept 17 Mahamid (3 men, 3 women, 11 children) at the Nguru border on 11 December; no weapons found; handed to NIS and DSS
-- source: https://www.bssnews.net/international/446090 shows AFP wire version of 15 November: expulsion order and the Boko Haram accusation, with no mention of Nigeria or Yobe
-- status: Unconfirmed until checked
-- text: UPDATE to this scout's 11 December find on Niger ordering its Arab Mahamid community out of Diffa by 31 December; that find covered only arrivals in Chad, and this one adds new facts from Nigeria. On Sunday 13 December the Yobe State Emergency Management Agency (SEMA), in a statement from Damaturu by Dr Mohamed Jalo, its Director of Search and Rescue Operations, confirmed that 4,784 Mahamid (also written Muhamid) Arabs from Niger, in 736 households, have entered Geidam Local Government Area; the first 200-plus households came in the first week of November and later groups arrived by vehicle. SEMA says they are sleeping in open spaces and unfinished buildings without shelter, food, water or documents, and that it is profiling them with the National Human Rights Commission and IOM's Displacement Tracking Matrix; more arrivals are expected or reported in Kanamma, Toshia, Yunusari, Bukarti,...
-
-### 5. Latvian Police Honor Investigator Behind Magnitsky, Money Laundering Probes
-- key: `e20ece875b188ff6`
-- source: OCCRP (investigative), beat Money & Power, published 2026-12-14T20:03:00Z
-- carried by: OCCRP
-- link: https://www.occrp.org/en/news/latvian-police-honor-investigator-behind-magnitsky-money-laundering-probes
-- photo: https://www.occrp.org/processed/containers/assets/investigations/russia-dubai-beach-magnitsky/tombstone-magnitsky.jpg/e67c3537d9dd6a5e568fa5c0854804bc/tombstone-magnitsky.jpg
-- rule score: 10 (tier +3, controversy words +3, few outlets +2, fresh +1, photo +1)
-- status: Unconfirmed until checked
-- text: Vadim Kleiner received a Latvian State Police badge of merit for long-running money laundering investigations rooted in the Magnitsky fraud and OCCRP’s Proxy Platform reporting.
-
-### 6. Overdue bonds, SEC complaint? At least Paolo Villar has a governance certificate
-- key: `3d4a1e602b691ba1`
-- source: Rappler (ground), beat World & Underreported, published 2026-12-15T09:30:00Z
-- carried by: Rappler
-- link: https://www.rappler.com/newsbreak/inside-track/vista-land-paolo-villar-certificate-corporate-governance/
-- photo: https://www.rappler.com/tachyon/2025/05/newsbreak-inside-track.jpeg
-- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: Vista Land president Paolo Villar, facing an SEC complaint over alleged market manipulation and insider trading, earns a corporate governance training certificate the very day his company misses a multi-billion bond payment
-
-### 7. Bersatu violated PN's spirit? PAS breached coalition’s constitution first – Tun Faisal
-- key: `9c5b9e3e3195705d`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-15T09:20:00Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/916549-bersatu-violated-pn-spirit-pas-broke-coalitions-constitution-first-tun-faisal
-- photo: https://s.malaysiakini.com/i/KsD2KUpiIPw0Wojhw6stHEtPu1c=/900x0/filters:strip_exif()/file/attachments/887/07fcf7127983621dc6ad6d867c54f81d_733413.jpg
-- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: Bersatu info chief says the party should avoid coalition meetings for now to avert possible legal complications.
-
-### 8. FACT CHECK: Video of ICC judge unhappy with witnesses is AI-generated
-- key: `7b9b59790fdd8160`
-- source: Rappler (ground), beat World & Underreported, published 2026-12-15T09:09:58Z
-- carried by: Rappler
-- link: https://www.rappler.com/newsbreak/fact-check/icc-judge-ai-generated-video-dissatisfied-testimony/
-- photo: https://www.rappler.com/tachyon/2026/12/fact-check-inline-icc-judge-ai-generated-video-dissatisfied-testimony.jpg
-- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: ICC Presiding Judge Joanna Korner’s use of the Filipino language in the latter part of her statement is also suspicious; it can be recalled that in the fifth pre-trial conference, Korner herself rejected the victims’ request to use Tagalog in the opening statement, saying that English must be used throughout the trial
-
-### 9. EAIC reprimands disciplinary authorities for leniency in integrity-related misconduct cases
-- key: `1e0b70b496da7900`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-15T08:28:40Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/916542-eaic-reprimands-disciplinary-authorities-for-leniency-in-integrity-related-misconduct-cases
-- photo: https://s.malaysiakini.com/i/EG6SzO_3zDSD7SJngUoIYS7f1I0=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2019/08/645bd09d2b8e0fff67daaeb9097874f1.jpg
-- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: Some authorities appear to be protecting errant officers, giving mere warnings - Ismail.
-
-### 10. Niger sanctions two judges, demotes Sharia court worker
+### 11. Niger sanctions two judges, demotes Sharia court worker
 - key: `224463c71be89973`
 - source: Premium Times (ground), beat World & Underreported, published 2026-12-14T14:04:09Z
 - carried by: Premium Times
@@ -166,7 +165,27 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The Niger State Judicial Service Commission demoted a Sharia Court of Appeal staff member over alleged fund misappropriation and placed two judges under one-year supervision following disciplinary petitions The post Niger sanctions two judges, demotes Sharia court worker appeared first on Premium Times Nigeria .
 
-### 11. Dual U.S. and Russian Citizen Indicted for Conspiring to Violate Sanctions
+### 12. Four Additional Medical Practices in Florida and Louisiana Agree to Pay More Than $5M to Resolve Allegations of Fraudulent Claims for Cranial Ultrasounds
+- key: `1a5ac1754892336e`
+- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-15T12:00:00Z
+- carried by: U.S. Department of Justice
+- link: https://www.justice.gov/opa/pr/four-additional-medical-practices-florida-and-louisiana-agree-pay-more-5m-resolve
+- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
+- rule score: 10 (tier +3, controversy words +3, few outlets +2, fresh +1, photo +1)
+- status: Unconfirmed until checked
+- text: Florida ophthalmology practice Boynton Eye Institute, P.A., Louisiana ophthalmology practice Alexandria Eye and Laser Center LLC doing business as Louisiana Eye & Laser Center, and two affiliated Florida radiology practices, iCare Radiology LLC and Insight Radiology LLC, have agreed to pay a total of more than $5 million to resolve alleged violations of the False Claims Act arising from their billing for trans-cranial doppler ultrasounds (TCDs) through a kickback arrangement with a third-party testing company. All four practices have agreed to cooperate with the Justice Department’s ongoing investigations of other participants in the alleged scheme. To date, the United States has reached civil resolutions with thirteen medical practices, which have agreed to pay a total of more than $15.4 million, in connection with the alleged scheme.
+
+### 13. Nevada and Texas Defendants Charged with Distributing Toxic Food Products Called “Diamond Shruumz”
+- key: `7235120813aa23bf`
+- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-15T12:00:00Z
+- carried by: U.S. Department of Justice
+- link: https://www.justice.gov/opa/pr/nevada-and-texas-defendants-charged-distributing-toxic-food-products-called-diamond-shruumz
+- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
+- rule score: 10 (tier +3, controversy words +3, few outlets +2, fresh +1, photo +1)
+- status: Unconfirmed until checked
+- text: In an indictment unsealed today, a federal grand jury in the Central District of California charged three individuals in connection with the sale of allegedly toxic “Diamond Shruumz” food products, including a line of chocolate bars, gummies, and “infused cones.” The indictment alleges the products contained harmful substances, including psilocin, a Schedule I controlled substance, psilacetin, a synthetic analogue of psilocin, as well as muscimol and ibotenic acid, poisonous neurotoxin components of the mushroom amanita muscaria that are capable of causing dizziness, delirium, convulsions, and comas.
+
+### 14. Dual U.S. and Russian Citizen Indicted for Conspiring to Violate Sanctions
 - key: `08858ad77977b870`
 - source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-14T12:00:00Z
 - carried by: U.S. Department of Justice
@@ -176,67 +195,77 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: A grand jury in the District of New Jersey returned an indictment today charging Anton Zalesov, also known as Anton Zalessov, 43, a dual U.S. and Russian citizen, with conspiring to violate sanctions against Russian state-owned development bank VEB.RF, formerly known as “Vnesheconombank” (VEB), and for criminal contempt after failing to comply with a grand jury subpoena in 2025.
 
-### 12. Bosnian Police Arrest Eight in Drug, Arms Smuggling Raids Tied to Sky and Anom
+### 15. Hakeem Jeffries Was Ready to Cave on Domestic Spy Law, but Freedom Caucus Forced Johnson to Pull Vote
+- key: `1083177e6089d838`
+- source: The Intercept (investigative), beat Money & Power, published 2026-12-15T22:15:22Z
+- carried by: The Intercept
+- link: https://theintercept.com/2026/12/15/fisa-domestic-spying-freedom-caucus/
+- photo: https://theintercept.com/wp-content/uploads/2026/12/AP24268642650778-e1797370660397.jpg?fit=6587%2C3294
+- rule score: 9 (tier +3, controversy words +1, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: The far-right Freedom Caucus revolted against renewing FISA’s warrantless spying powers, while Democratic leadership didn’t take a position. The post Hakeem Jeffries Was Ready to Cave on Domestic Spy Law, but Freedom Caucus Forced Johnson to Pull Vote appeared first on The Intercept .
+
+### 16. Latvian Police Honor Investigator Behind Magnitsky, Money Laundering Probes
+- key: `e20ece875b188ff6`
+- source: OCCRP (investigative), beat Money & Power, published 2026-12-14T20:03:00Z
+- carried by: OCCRP
+- link: https://www.occrp.org/en/news/latvian-police-honor-investigator-behind-magnitsky-money-laundering-probes
+- photo: https://www.occrp.org/processed/containers/assets/investigations/russia-dubai-beach-magnitsky/tombstone-magnitsky.jpg/e67c3537d9dd6a5e568fa5c0854804bc/tombstone-magnitsky.jpg
+- rule score: 9 (tier +3, controversy words +3, few outlets +2, photo +1)
+- status: Unconfirmed until checked
+- text: Vadim Kleiner received a Latvian State Police badge of merit for long-running money laundering investigations rooted in the Magnitsky fraud and OCCRP’s Proxy Platform reporting.
+
+### 17. Maryland Union Leader Sentenced for Defrauding Union to Enrich Herself
+- key: `32d478111fa85a61`
+- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-15T12:00:00Z
+- carried by: U.S. Department of Justice
+- link: https://www.justice.gov/opa/pr/maryland-union-leader-sentenced-defrauding-union-enrich-herself
+- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
+- rule score: 9 (tier +3, controversy words +2, few outlets +2, fresh +1, photo +1)
+- status: Unconfirmed until checked
+- text: The former president of a union chapter that represented federal employees at the National Institutes of Health (NIH) was sentenced today to 42 months in prison for her participation in a wire fraud conspiracy and eight counts of money laundering.
+
+### 18. Extradited Nigerian National Sentenced for Money Laundering in Connection with Sextortion and Other Fraud Schemes
+- key: `b37bcd5ced99a557`
+- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-15T12:00:00Z
+- carried by: U.S. Department of Justice
+- link: https://www.justice.gov/opa/pr/extradited-nigerian-national-sentenced-money-laundering-connection-sextortion-and-other
+- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
+- rule score: 9 (tier +3, controversy words +2, few outlets +2, fresh +1, photo +1)
+- status: Unconfirmed until checked
+- text: Olamide Shanu, 35, a Nigerian national, was sentenced today to eight years in prison for his role in several cyber-enabled sextortion schemes that defrauded approximately 150 American victims and caused millions of dollars in losses.
+
+### 19. Stencils and Scams: Inside the Lucrative World of Banksy Knockoffs
+- key: `203d7a65f38aa6c4`
+- source: OCCRP (investigative), beat Money & Power, published 2026-12-16T05:00:00Z
+- carried by: OCCRP
+- link: https://www.occrp.org/en/feature/cardboard-copies-and-phony-certificates-inside-the-lucrative-world-of-banksy-knockoffs
+- photo: https://www.occrp.org/processed/containers/assets/investigations/banksy-copies/banksy-header-final2.jpg/de61980de9a89106954046cefb22c3cf/banksy-header-final2.jpg
+- rule score: 8 (tier +3, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Using spray paint and stencils, the anonymous street artist Banksy has become one of the world’s most successful living artists — and also one of the easiest to copy.
+
+### 20. Former Goldman Sachs Banker Sentenced in Scheme to Bribe Ghanaian Officials
+- key: `5079fe6c5598e110`
+- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-15T12:00:00Z
+- carried by: U.S. Department of Justice
+- link: https://www.justice.gov/opa/pr/former-goldman-sachs-banker-sentenced-scheme-bribe-ghanaian-officials
+- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
+- rule score: 9 (tier +3, controversy words +2, few outlets +2, fresh +1, photo +1)
+- status: Unconfirmed until checked
+- text: Asante Kwako Berko, 53, a dual U.S.-Ghanaian citizen and former investment banker, was sentenced today in Brooklyn, New York, to 10 years in prison and to pay a $50,000 fine and $2.5 million in forfeiture for his role in a scheme to bribe Ghanaian government officials in connection with the development and financing of a power plant in Ghana.
+
+### 21. Bosnian Police Arrest Eight in Drug, Arms Smuggling Raids Tied to Sky and Anom
 - key: `637553d8a29da354`
 - source: OCCRP (investigative), beat Money & Power, published 2026-12-15T13:57:00Z
 - carried by: OCCRP
 - link: https://www.occrp.org/en/news/bosnian-police-arrest-eight-in-drug-arms-smuggling-raids-tied-to-sky-and-anom
 - photo: https://www.occrp.org/processed/containers/assets/news-brief-generic-europe.jpg/9c6210d87caa0af5f31c4c957b754685/news-brief-generic-europe.jpg
-- rule score: 9 (tier +3, controversy words +1, few outlets +2, fresh +2, photo +1)
+- rule score: 8 (tier +3, controversy words +1, few outlets +2, fresh +1, photo +1)
 - status: Unconfirmed until checked
 - text: Police in Bosnia and Herzegovina arrested eight suspects on Tuesday during raids across 11 locations targeting an organized crime group suspected of international drug and weapons smuggling. Investigators documented the transport of more than 4 million euros ($4.3 million) and at least 98,900 Swiss francs ($114,000) in criminal proceeds hidden in specially built vehicle compartments while prosecutors noted the group used specially modified vehicles to smuggle drugs, weapons, ammunition, and explosives too. Operation Princ drew on evidence from the encrypted Sky and Anom apps obtained from partner institutions in European Union countries, authorities said . The State Investigation and Protection Agency (SIPA) suspects the group operated between December 2019 and June 2021 across Bosnia, Serbia, Switzerland, and 11 EU member states, trafficking hundreds of kilograms of cannabis, cocaine...
 
-### 13. Bodycam: NYPD Arrests Pro-Palestine Protesters Instead of Egyptian Officials Who Beat Them
-- key: `a422b3467e0cfff6`
-- source: The Intercept (investigative), beat Money & Power, published 2026-12-15T11:00:00Z
-- carried by: The Intercept
-- link: https://theintercept.com/2026/12/15/nypd-body-camera-un-egypt-gaza-protest/
-- photo: https://theintercept.com/wp-content/uploads/2026/12/bodycam-screenshot-UN-e1797020408101.png?fit=2880%2C1440
-- rule score: 9 (tier +3, controversy words +1, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: New NYPD body camera footage reveals what experts called a biased investigation of two brothers, one of them 15, arrested at the Egyptian U.N. mission. The post Bodycam: NYPD Arrests Pro-Palestine Protesters Instead of Egyptian Officials Who Beat Them appeared first on The Intercept .
-
-### 14. Dr. Joseph Mercola Retracts His Articles Criticizing Vitamin K Shots Following ProPublica’s New Questions
-- key: `ad4d72a4c1479aa3`
-- source: ProPublica (investigative), beat Money & Power, published 2026-12-15T10:30:00Z
-- carried by: ProPublica
-- link: https://www.propublica.org/article/joseph-mercola-vitamin-k-shot-retractions
-- photo: https://www.propublica.org/wp-content/uploads/2026/12/VK-mercola-1-PD3-SOCIAL_maxHeight_3000_maxWidth_3000.jpg?w=1200
-- rule score: 9 (tier +3, controversy words +1, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: The post Dr. Joseph Mercola Retracts His Articles Criticizing Vitamin K Shots Following ProPublica’s New Questions appeared first on ProPublica .
-
-### 15. This Telecom Giant Charges Some Alaska Schools $80,000 or More Per Student for Internet
-- key: `20f980036db9c128`
-- source: ProPublica (investigative), beat Money & Power, published 2026-12-15T10:00:00Z
-- carried by: ProPublica
-- link: https://www.propublica.org/article/alaska-schools-internet-gci
-- photo: https://www.propublica.org/wp-content/uploads/2026/12/M-Lester_AK-Telecom_261118Tuluksak037.jpg?resize=2000,1333
-- rule score: 9 (tier +3, controversy words +1, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: The post This Telecom Giant Charges Some Alaska Schools $80,000 or More Per Student for Internet appeared first on ProPublica .
-
-### 16. Owner of Car at the Scene of Deadly San Francisco CBP Shooting Identified
-- key: `d84750ca2be414e2`
-- source: The Intercept (investigative), beat Money & Power, published 2026-12-14T22:43:11Z
-- carried by: The Intercept
-- link: https://theintercept.com/2026/12/14/san-francisco-cbp-shooting-road-rage/
-- photo: https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2308889373-e1797284150645.jpg?fit=5480%2C2740
-- rule score: 9 (tier +3, controversy words +2, few outlets +2, fresh +1, photo +1)
-- status: Unconfirmed until checked
-- text: The car owner’s name matches that of a CBP officer based in San Francisco, according to a database of leaked DHS employee information. The post Owner of Car at the Scene of Deadly San Francisco CBP Shooting Identified appeared first on The Intercept .
-
-### 17. Meta wanted an 'army of contractors' on book eating duty
-- key: `5888606117198d8c`
-- source: 404 Media (investigative), beat Science & Tech, published 2026-12-14T16:56:47Z
-- carried by: 404 Media
-- link: https://www.404media.co/meta-project-vellum/
-- photo: https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/March_Against_The_Machines_Protest_Against_AI_26339535608156.jpg
-- rule score: 8 (tier +3, controversy words +1, few outlets +2, fresh +1, photo +1)
-- status: Unconfirmed until checked
-- text: “Training on books from piracy sites: Not okay,” a presentation slide called "Why Book Scanning?” reads. “Buying a book, cutting off the spine, scanning pages: Fine.”
-
-### 18. Fugitive Physician Extradited from Spain to Serve Sentence for Medicare Fraud Scheme
+### 22. Fugitive Physician Extradited from Spain to Serve Sentence for Medicare Fraud Scheme
 - key: `003ca3eace1a7572`
 - source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-14T12:00:00Z
 - carried by: U.S. Department of Justice
@@ -246,123 +275,83 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Lilit Gagikovna Baltaian, 61, a California physician who spent two years as a fugitive in Spain after pleading guilty to a health care fraud scheme, was extradited to the United States, made her initial appearance in Los Angeles federal court on Friday, where she was detained.
 
-### 19. Gadi Eisenkot’s Government Needs You to Believe Israel Has Been Transformed
-- key: `326a73511dd6f3bf`
-- source: The Intercept (investigative), beat Money & Power, published 2026-12-15T10:00:00Z
+### 23. Bodycam: NYPD Arrests Pro-Palestine Protesters Instead of Egyptian Officials Who Beat Them
+- key: `a422b3467e0cfff6`
+- source: The Intercept (investigative), beat Money & Power, published 2026-12-15T11:00:00Z
 - carried by: The Intercept
-- link: https://theintercept.com/2026/12/15/eisenkot-netanyahu-israel-prime-minister/
-- photo: https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2309282337-e1797286361743.jpg?fit=4300%2C2150
-- rule score: 8 (tier +3, few outlets +2, fresh +2, photo +1)
+- link: https://theintercept.com/2026/12/15/nypd-body-camera-un-egypt-gaza-protest/
+- photo: https://theintercept.com/wp-content/uploads/2026/12/bodycam-screenshot-UN-e1797020408101.png?fit=2880%2C1440
+- rule score: 8 (tier +3, controversy words +1, few outlets +2, fresh +1, photo +1)
 - status: Unconfirmed until checked
-- text: From Tom Friedman to Chuck Schumer, Israel and its supporters need us to believe this is a new Israel. It’s anything but. The post Gadi Eisenkot’s Government Needs You to Believe Israel Has Been Transformed appeared first on The Intercept .
+- text: New NYPD body camera footage reveals what experts called a biased investigation of two brothers, one of them 15, arrested at the Egyptian U.N. mission. The post Bodycam: NYPD Arrests Pro-Palestine Protesters Instead of Egyptian Officials Who Beat Them appeared first on The Intercept .
 
-### 20. ‘JUST BECAUSE:’ Cops Explain Why They Searched Thousands of Flock Cameras
+### 24. Impact: Apple Delays AI Always Listening Features
+- key: `a56352917bac781b`
+- source: 404 Media (investigative), beat Science & Tech, published 2026-12-15T14:47:00Z
+- carried by: 404 Media
+- link: https://www.404media.co/impact-apple-delays-ai-always-listening-features/
+- photo: https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/06.jpg
+- rule score: 7 (tier +3, few outlets +2, fresh +1, photo +1)
+- status: Unconfirmed until checked
+- text: Apple delays its AI listening features after 404 Media's reporting; the wild reason cops use Flock; and ICE's heart emojis.
+
+### 25. Meta wanted an 'army of contractors' on book eating duty
+- key: `5888606117198d8c`
+- source: 404 Media (investigative), beat Science & Tech, published 2026-12-14T16:56:47Z
+- carried by: 404 Media
+- link: https://www.404media.co/meta-project-vellum/
+- photo: https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/March_Against_The_Machines_Protest_Against_AI_26339535608156.jpg
+- rule score: 7 (tier +3, controversy words +1, few outlets +2, photo +1)
+- status: Unconfirmed until checked
+- text: “Training on books from piracy sites: Not okay,” a presentation slide called "Why Book Scanning?” reads. “Buying a book, cutting off the spine, scanning pages: Fine.”
+
+### 26. ‘JUST BECAUSE:’ Cops Explain Why They Searched Thousands of Flock Cameras
 - key: `c09cfd4ecc4684da`
 - source: 404 Media (investigative), beat Science & Tech, published 2026-12-14T22:06:31Z
 - carried by: 404 Media
 - link: https://www.404media.co/just-because-cops-explain-why-they-searched-thousands-of-flock-cameras/
 - photo: https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/CleanShot-2026-12-14-at-2.02.10-PM@2x.png
-- rule score: 7 (tier +3, few outlets +2, fresh +1, photo +1)
+- rule score: 6 (tier +3, few outlets +2, photo +1)
 - status: Unconfirmed until checked
 - text: Police tell Flock they are allowed to search the license plate system "BECAUSE I SAID SO."
 
-### 21. Four Defendants Sentenced to Total of 143 Months in Prison and $10.2M in Restitution for Roles in Feeding Our Future Fraud Scheme
-- key: `b6456afaf69eb67b`
-- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-14T12:00:00Z
-- carried by: U.S. Department of Justice
-- link: https://www.justice.gov/opa/pr/four-defendants-sentenced-total-143-months-prison-and-102m-restitution-roles-feeding-our
-- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
-- rule score: 7 (tier +3, controversy words +1, few outlets +2, photo +1)
-- status: Unconfirmed until checked
-- text: The Justice Department announced that four defendants were sentenced to a total of 143 months in prison for their roles in the $250 million fraud scheme that exploited a federally funded child nutrition program during the COVID-19 pandemic.
-
-### 22. Why Did the Cop Search the Flock ALPR Data? "Because."
+### 27. Why Did the Cop Search the Flock ALPR Data? "Because."
 - key: `15a9ee0f167efc66`
 - source: EFF (independent), beat Science & Tech, published 2026-12-14T22:01:02Z
 - carried by: EFF
 - link: https://www.eff.org/deeplinks/2026/12/why-did-cop-search-flock-alpr-data-because
 - photo: https://www.eff.org/files/banner_library/flock-vector-2b.png
-- rule score: 7 (tier +2, hidden words +1, few outlets +2, fresh +1, photo +1)
+- rule score: 6 (tier +2, hidden words +1, few outlets +2, photo +1)
 - status: Unconfirmed until checked
 - text: "BECAUSE." That's the one-word reason a San Joaquin County deputy sheriff cited to justify 28 searches of automated license plate reader (ALPR) data through the Flock network in 2025. The deputy ran six other searches using the misspelling "becasue." When a cop searches Flock ALPR data, they are generally required to leave a description of the reason for the search. Over the last year, EFF has analyzed search logs from thousands of agencies, uncovering reasons related to protests and racist language . The logs also revealed a widespread lack of accountability, with officers entering "LOL," " LMAO ," or even just mashing their keyboards when asked for justification. These findings come from the same kind of Network Audit Logs that have also revealed searches related to immigration enforcement and abortion . But perhaps nothing better captures the recklessness and hubris of these searches...
 
-### 23. 5 Cochran Crips Gang Members Indicted for Racketeering Conspiracy and 7 Murders
-- key: `dcb758cb09a06a03`
-- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-14T12:00:00Z
-- carried by: U.S. Department of Justice
-- link: https://www.justice.gov/opa/pr/5-cochran-crips-gang-members-indicted-racketeering-conspiracy-and-7-murders
-- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
-- rule score: 7 (tier +3, controversy words +1, few outlets +2, photo +1)
-- status: Unconfirmed until checked
-- text: A grand jury indicted five additional members of the Cochran Crips today for racketeering conspiracy and murder in St. Louis, Missouri.
-
-### 24. Apple Delaying AI Listening Features on Apple Watch After Backlash
-- key: `fbd7a5d0350bacdc`
-- source: 404 Media (investigative), beat Science & Tech, published 2026-12-14T21:28:01Z
+### 28. Goodbye Marathon, the Most Beautiful and Tragic Game I Ever Played
+- key: `3a03c4fc555dba0f`
+- source: 404 Media (investigative), beat Science & Tech, published 2026-12-14T14:35:55Z
 - carried by: 404 Media
-- link: https://www.404media.co/apple-watch-siri-recap-live-rewind-delayed-privacy/
-- photo: https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/07-2.jpg
-- rule score: 7 (tier +3, few outlets +2, fresh +1, photo +1)
+- link: https://www.404media.co/goodbye-marathon-the-most-beautiful-and-tragic-game-i-ever-played-symbiosis-update/
+- photo: https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/Expedition_Blog_Perimeter_01_1920x814.jpg
+- rule score: 6 (tier +3, few outlets +2, photo +1)
 - status: Unconfirmed until checked
-- text: Earlier this month, 404 Media showed how the new Siri Recap and Live Rewind features captured conversations of strangers without their knowledge or consent. States said they were looking into the issue, and now Apple says it will delay the features’ rollout.
+- text: Marathon's new update transforms the game into what its studio hopes will appeal to more people. The thrill and the tension are gone. Marathon, for me, is dead.
 
-### 25. This Is How Meta Planned to Buy and Destroy Millions of Books to Train AI
-- key: `a40b9eb4cc8f1fa0`
-- source: 404 Media (investigative), beat Science & Tech, published 2026-12-14T15:51:10Z
-- carried by: 404 Media
-- link: https://www.404media.co/this-is-how-meta-planned-to-buy-and-destroy-millions-of-books-to-train-ai/
-- photo: https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/CleanShot-2026-12-14-at-7.43.07-AM@2x-1.png
-- rule score: 7 (tier +3, few outlets +2, fresh +1, photo +1)
+### 29. Journal editors launch ‘soft strike,’ citing lack of editorial independence from Springer Nature
+- key: `86ebb19867285ca6`
+- source: Retraction Watch (independent), beat Science & Tech, published 2026-12-15T18:24:04Z
+- carried by: Retraction Watch
+- link: https://retractionwatch.com/2026/12/15/journal-international-relations-development-editors-soft-strike-editorial-independence-springer-nature/
+- photo: https://retractionwatch.com/wp-content/uploads/2026/12/Journal-of-International-Relations-and-Development-cover.jpeg
+- rule score: 6 (tier +2, few outlets +2, fresh +1, photo +1)
 - status: Unconfirmed until checked
-- text: The company considered buying small book chains or private libraries and hiring an “army of contractors” to scan and destroy books in order to meet its insatiable demand for data, internal presentations show.
+- text: The editorial board of the Journal of International Relations and Development has announced a “soft strike” because the journal “can no longer guarantee the independent conduct of its editorial work” from its publisher, Springer Nature. In a December 14 letter, the editorial board — three co-editors-in-chief, seven associate editors and a managing editor — expressed … Continue reading Journal editors launch ‘soft strike,’ citing lack of editorial independence from Springer Nature
 
-### 26. Goldco Direct LLC; Trevor Gerszt; Johnathan Douglas (“JD”) Koehler; Kenneth (“Sean”) Dozier; James Assalley
-- key: `c419aac60abaa4f3`
-- source: SEC litigation releases (primary), beat Courts & Filings, published 2026-12-14T23:07:48Z
-- carried by: SEC litigation releases
-- link: https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26718
-- photo: none
-- rule score: 6 (tier +3, few outlets +2, fresh +1)
-- status: Unconfirmed until checked
-- text: Goldco Direct LLC; Trevor Gerszt; Johnathan Douglas (“JD”) Koehler; Kenneth (“Sean”) Dozier; James Assalley
-
-### 27. Vuk Vukovic
-- key: `cb95e5cf674951a1`
-- source: SEC litigation releases (primary), beat Courts & Filings, published 2026-12-14T18:27:17Z
-- carried by: SEC litigation releases
-- link: https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26717
-- photo: none
-- rule score: 6 (tier +3, few outlets +2, fresh +1)
-- status: Unconfirmed until checked
-- text: Vuk Vukovic
-
-### 28. EFF Launches Tool to Help People Take Control of AI
+### 30. EFF Launches Tool to Help People Take Control of AI
 - key: `6c45b89ec5d8d9ff`
 - source: EFF (independent), beat Science & Tech, published 2026-12-14T17:00:31Z
 - carried by: EFF
 - link: https://www.eff.org/press/releases/eff-launches-tool-help-people-take-control-ai
 - photo: https://www.eff.org/files/banner_library/just-the-lynx-banner-2.png
-- rule score: 6 (tier +2, few outlets +2, fresh +1, photo +1)
+- rule score: 5 (tier +2, few outlets +2, photo +1)
 - status: Unconfirmed until checked
 - text: New Browser Extension Provides the Power of Choice Over AI Search Summaries SAN FRANCISCO – The Electronic Frontier Foundation (EFF) today introduced “ Just the Links ,” a free, simple browser extension that gives people control over whether they see AI search summaries. “Just the Links, in true EFF fashion, puts you in control while respecting your privacy,” s aid Rory Mir, EFF’s Director of Open Access and Tech Community Engagement. “The extension simply changes Google’s or Bing’s URL as you search in a way that prevents AI overviews from appearing, without altering the rest of your search experience. It’s a simple fix delivered in open-source code written by humans.” Just the Links makes sure people have an easy way to turn off AI search summaries and be in control of how they use AI. People should be able to choose whether they see AI search summaries – which sometimes provide...
-
-### 29. Theodore P. Woo
-- key: `4023650e9f671738`
-- source: SEC litigation releases (primary), beat Courts & Filings, published 2026-12-14T18:10:13Z
-- carried by: SEC litigation releases
-- link: https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26716
-- photo: none
-- rule score: 6 (tier +3, few outlets +2, fresh +1)
-- status: Unconfirmed until checked
-- text: Theodore P. Woo
-
-### 30. Just the Links: Giving you Control Over AI Overviews
-- key: `fac77a88686583fd`
-- source: EFF (independent), beat Science & Tech, published 2026-12-14T17:00:00Z
-- carried by: EFF
-- link: https://www.eff.org/deeplinks/2026/12/just-links-giving-you-control-over-ai-overviews
-- photo: https://www.eff.org/files/banner_library/just-the-lynx-banner-2.png
-- rule score: 6 (tier +2, few outlets +2, fresh +1, photo +1)
-- status: Unconfirmed until checked
-- text: You deserve to use search on your own terms. Today, EFF is launching Just the Links - a free browser extension that puts you in control of your search results by blocking AI Overviews on Google and Bing. Install Now Take back control of Your search Your Browser, Your Choice AI search summaries aren’t for everyone. Yes, you might know not to eat rocks when AI tells you to, but everyone is susceptible to more subtle inaccuracies , pieces of misinformation , and malicious links . If you want to avoid bad info, get the full context, or support the people behind the citation, it makes sense to go straight to the source. It would be great if Google and Bing had just implemented this opt-out setting themselves. But since they didn’t, we did. Introducing Just the Links Just the Links, in true EFF fashion, puts you in control while respecting your privacy. The extension simply changes Google's...
 

@@ -1,6 +1,6 @@
-# Unhidden News shortlist 2026-12-16T07:38Z
+# Unhidden News shortlist 2026-12-16T08:56Z
 
-Made 2026-12-16T07:38:53Z by the rules in `pipeline/rules.json` (no AI). 30 of 198 new finds. Full instructions: `PICKS.md` on the `main` branch.
+Made 2026-12-16T08:56:42Z by the rules in `pipeline/rules.json` (no AI). 30 of 203 new finds. Full instructions: `PICKS.md` on the `main` branch.
 
 ## Your job: pick up to 12 stories, best first
 
@@ -55,15 +55,15 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 
 ## Candidates (rule rank order, most hidden first)
 
-### 1. NBA sets up committee to ensure effective justice system
-- key: `cac1a554a062fc05`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-16T06:29:17Z
+### 1. Court jails ex-INEC official five years over N163.9m election funds
+- key: `3b64231b43934dad`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-16T07:08:45Z
 - carried by: Premium Times
-- link: https://www.premiumtimesng.com/news/more-news/932808-nba-sets-up-committee-to-ensure-effective-justice-system.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2026/07/556870974_17895580965321480_5942233197191698050_n-e1784527396960.jpg
-- rule score: 11 (tier +4, controversy words +2, few outlets +2, fresh +2, photo +1)
+- link: https://www.premiumtimesng.com/news/top-news/932822-court-jails-ex-inec-official-five-years-over-n163-9m-election-funds.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2026/03/INEC-1062x598-1.jpg
+- rule score: 11 (tier +4, hidden words +1, controversy words +1, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
-- text: She said the NBA committee is tasked with monitoring court proceedings, especially the conduct of judges. The post NBA sets up committee to ensure effective justice system appeared first on Premium Times Nigeria .
+- text: The Economic and Financial Crimes Commission (EFCC) had arraigned Nyako alongside Usman Bukar, the late administrative secretary of INEC in Plateau State, over their alleged involvement in the transactions The post Court jails ex-INEC official five years over N163.9m election funds appeared first on Premium Times Nigeria .
 
 ### 2. Killers, Kidnappers, and War Criminals: Inside the Mercenary Pipeline from Colombia to Sudan
 - key: `a8dcf36443128ef8`
@@ -75,7 +75,17 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Leaked Somali travel records and Colombian judicial documents show how dozens of Colombian men with violent criminal records or facing prosecution for serious crimes — including for extrajudicial killings and other war crimes — ended up at a key staging post for mercenaries en route to fight in Sudan’s bloody civil war.
 
-### 3. “I Lost So Much” - Killings and Abuses of Ethiopian Migrants Across the Eastern Route [EN/AR]
+### 3. NBA sets up committee to ensure effective justice system
+- key: `cac1a554a062fc05`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-16T06:29:17Z
+- carried by: Premium Times
+- link: https://www.premiumtimesng.com/news/more-news/932808-nba-sets-up-committee-to-ensure-effective-justice-system.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2026/07/556870974_17895580965321480_5942233197191698050_n-e1784527396960.jpg
+- rule score: 11 (tier +4, controversy words +2, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: She said the NBA committee is tasked with monitoring court proceedings, especially the conduct of judges. The post NBA sets up committee to ensure effective justice system appeared first on Premium Times Nigeria .
+
+### 4. “I Lost So Much” - Killings and Abuses of Ethiopian Migrants Across the Eastern Route [EN/AR]
 - key: `4ff3b95d42f108c6`
 - source: ReliefWeb (primary), beat World & Underreported, published 2026-12-16T06:12:56Z
 - carried by: ReliefWeb
@@ -85,7 +95,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Countries: Ethiopia, Djibouti, Saudi Arabia, Yemen Source: Human Rights Watch Please refer to the attached files. Ethiopian Migrants Abused at Every Border Trafficking, Torture, Unlawful Expulsions on ‘Eastern Route:’ Djibouti, Yemen, Saudi Arabia Ethiopian migrants and asylum seekers traveling the “Eastern Route” to Saudi Arabia face killings, torture, trafficking, arbitrary detention, or unlawful expulsion in every country they pass through. The Eastern Route runs from the Horn of Africa across Djibouti and Yemen into Saudi Arabia and is one of the world’s busiest and most dangerous migration corridors, causing migrants to depend on smuggling and trafficking networks that profit from and abuse them at every stage. The authorities in Saudi Arabia, Yemen, and Djibouti should end unlawful pushbacks and collective expulsions, allow people to seek international protection, and respect due...
 
-### 4. Sara Duterte challenges SC ruling on impeachment conviction threshold
+### 5. Sara Duterte challenges SC ruling on impeachment conviction threshold
 - key: `fcf2bee3fa6d3b91`
 - source: Rappler (ground), beat World & Underreported, published 2026-12-16T04:49:19Z
 - carried by: Rappler
@@ -95,7 +105,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The Vice President and two senators renew their call for a status quo ante order and/or temporary restraining order against the Senate impeachment court’s voting threshold ruling
 
-### 5. Four Additional Medical Practices in Florida and Louisiana Agree to Pay More Than $5M to Resolve Allegations of Fraudulent Claims for Cranial Ultrasounds
+### 6. Four Additional Medical Practices in Florida and Louisiana Agree to Pay More Than $5M to Resolve Allegations of Fraudulent Claims for Cranial Ultrasounds
 - key: `1a5ac1754892336e`
 - source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-15T12:00:00Z
 - carried by: U.S. Department of Justice
@@ -105,7 +115,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Florida ophthalmology practice Boynton Eye Institute, P.A., Louisiana ophthalmology practice Alexandria Eye and Laser Center LLC doing business as Louisiana Eye & Laser Center, and two affiliated Florida radiology practices, iCare Radiology LLC and Insight Radiology LLC, have agreed to pay a total of more than $5 million to resolve alleged violations of the False Claims Act arising from their billing for trans-cranial doppler ultrasounds (TCDs) through a kickback arrangement with a third-party testing company. All four practices have agreed to cooperate with the Justice Department’s ongoing investigations of other participants in the alleged scheme. To date, the United States has reached civil resolutions with thirteen medical practices, which have agreed to pay a total of more than $15.4 million, in connection with the alleged scheme.
 
-### 6. Cyprus Clears Russian Lobby Group of Swaying 2016 Sanctions Vote
+### 7. Cyprus Clears Russian Lobby Group of Swaying 2016 Sanctions Vote
 - key: `6c1b989245d8a6db`
 - source: OCCRP (investigative), beat Money & Power, published 2026-12-15T19:05:00Z
 - carried by: OCCRP
@@ -115,7 +125,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: An anti-corruption investigation found no evidence linking a 15,000 euro donation or Russian lobbying to Cyprus’s 2016 parliamentary vote to lift Moscow sanctions, despite leaked emails and OCCRP reporting raising red flags.
 
-### 7. Nevada and Texas Defendants Charged with Distributing Toxic Food Products Called “Diamond Shruumz”
+### 8. Nevada and Texas Defendants Charged with Distributing Toxic Food Products Called “Diamond Shruumz”
 - key: `7235120813aa23bf`
 - source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-15T12:00:00Z
 - carried by: U.S. Department of Justice
@@ -125,7 +135,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: In an indictment unsealed today, a federal grand jury in the Central District of California charged three individuals in connection with the sale of allegedly toxic “Diamond Shruumz” food products, including a line of chocolate bars, gummies, and “infused cones.” The indictment alleges the products contained harmful substances, including psilocin, a Schedule I controlled substance, psilacetin, a synthetic analogue of psilocin, as well as muscimol and ibotenic acid, poisonous neurotoxin components of the mushroom amanita muscaria that are capable of causing dizziness, delirium, convulsions, and comas.
 
-### 8. Croatian Economist, “Anti-Corruption Crusader” to Settle With US regulator
+### 9. Croatian Economist, “Anti-Corruption Crusader” to Settle With US regulator
 - key: `ea2f40160163fac1`
 - source: OCCRP (investigative), beat Money & Power, published 2026-12-15T15:38:00Z
 - carried by: OCCRP
@@ -135,7 +145,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The Croatian anti-graft advocate agreed to settle SEC allegations that he raised more than $48 million through a “fraudulent scheme” at his New York hedge fund, after a federal indictment on fraud charges.
 
-### 9. Landmark ruling in Ratu Naga challenge limits MACC's power to deny access to lawyers
+### 10. Landmark ruling in Ratu Naga challenge limits MACC's power to deny access to lawyers
 - key: `06d96301e51a84c8`
 - source: Malaysiakini (ground), beat World & Underreported, published 2026-12-16T07:26:46Z
 - carried by: Malaysiakini
@@ -144,16 +154,6 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
 - text: Victory reinforces constitutional safeguards for those arrested, say lawyers.
-
-### 10. Court jails ex-INEC official five years over N163.9m election funds
-- key: `3b64231b43934dad`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-16T07:08:45Z
-- carried by: Premium Times
-- link: https://www.premiumtimesng.com/news/top-news/932822-court-jails-ex-inec-official-five-years-over-n163-9m-election-funds.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2026/03/INEC-1062x598-1.jpg
-- rule score: 11 (tier +4, hidden words +1, controversy words +1, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: The Economic and Financial Crimes Commission (EFCC) had arraigned Nyako alongside Usman Bukar, the late administrative secretary of INEC in Plateau State, over their alleged involvement in the transactions The post Court jails ex-INEC official five years over N163.9m election funds appeared first on Premium Times Nigeria .
 
 ### 11. Court allows ex-rep Husam to be declared bankrupt
 - key: `8b7e5df9e7d0bbf4`

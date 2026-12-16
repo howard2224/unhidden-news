@@ -1,27 +1,28 @@
 {
-  "shortlist_id": "2026-12-16T07:38Z",
-  "made_at": "2026-12-16T07:38:53Z",
+  "shortlist_id": "2026-12-16T08:56Z",
+  "made_at": "2026-12-16T08:56:42Z",
   "pick_count": 12,
   "how_to_pick": "Read PICKS.md on the main branch. Pick up to pick_count stories, best first, write picks.json on the news-picks branch, add a line to PICKS-LOG.md there, push.",
-  "candidate_count": 198,
+  "candidate_count": 203,
   "candidates": [
     {
-      "key": "cac1a554a062fc05",
-      "title": "NBA sets up committee to ensure effective justice system",
-      "text": "She said the NBA committee is tasked with monitoring court proceedings, especially the conduct of judges. The post NBA sets up committee to ensure effective justice system appeared first on Premium Times Nigeria .",
+      "key": "3b64231b43934dad",
+      "title": "Court jails ex-INEC official five years over N163.9m election funds",
+      "text": "The Economic and Financial Crimes Commission (EFCC) had arraigned Nyako alongside Usman Bukar, the late administrative secretary of INEC in Plateau State, over their alleged involvement in the transactions The post Court jails ex-INEC official five years over N163.9m election funds appeared first on Premium Times Nigeria .",
       "source": "Premium Times",
       "source_kind": "ground",
       "beat": "World & Underreported",
-      "published": "2026-12-16T06:29:17Z",
-      "url": "https://www.premiumtimesng.com/news/more-news/932808-nba-sets-up-committee-to-ensure-effective-justice-system.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/07/556870974_17895580965321480_5942233197191698050_n-e1784527396960.jpg",
+      "published": "2026-12-16T07:08:45Z",
+      "url": "https://www.premiumtimesng.com/news/top-news/932822-court-jails-ex-inec-official-five-years-over-n163-9m-election-funds.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/03/INEC-1062x598-1.jpg",
       "carried_by": [
         "Premium Times"
       ],
       "rule_score": 11,
       "why_ranked": {
         "tier": 4,
-        "controversy words": 2,
+        "hidden words": 1,
+        "controversy words": 1,
         "few outlets": 2,
         "fresh": 2,
         "photo": 1
@@ -53,6 +54,34 @@
         "controversy words": 3,
         "few outlets": 2,
         "fresh": 1,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "cac1a554a062fc05",
+      "title": "NBA sets up committee to ensure effective justice system",
+      "text": "She said the NBA committee is tasked with monitoring court proceedings, especially the conduct of judges. The post NBA sets up committee to ensure effective justice system appeared first on Premium Times Nigeria .",
+      "source": "Premium Times",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-16T06:29:17Z",
+      "url": "https://www.premiumtimesng.com/news/more-news/932808-nba-sets-up-committee-to-ensure-effective-justice-system.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/07/556870974_17895580965321480_5942233197191698050_n-e1784527396960.jpg",
+      "carried_by": [
+        "Premium Times"
+      ],
+      "rule_score": 11,
+      "why_ranked": {
+        "tier": 4,
+        "controversy words": 2,
+        "few outlets": 2,
+        "fresh": 2,
         "photo": 1
       },
       "found_by": "feed",
@@ -246,35 +275,6 @@
       "rule_score": 10,
       "why_ranked": {
         "tier": 4,
-        "controversy words": 1,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "3b64231b43934dad",
-      "title": "Court jails ex-INEC official five years over N163.9m election funds",
-      "text": "The Economic and Financial Crimes Commission (EFCC) had arraigned Nyako alongside Usman Bukar, the late administrative secretary of INEC in Plateau State, over their alleged involvement in the transactions The post Court jails ex-INEC official five years over N163.9m election funds appeared first on Premium Times Nigeria .",
-      "source": "Premium Times",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-16T07:08:45Z",
-      "url": "https://www.premiumtimesng.com/news/top-news/932822-court-jails-ex-inec-official-five-years-over-n163-9m-election-funds.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/03/INEC-1062x598-1.jpg",
-      "carried_by": [
-        "Premium Times"
-      ],
-      "rule_score": 11,
-      "why_ranked": {
-        "tier": 4,
-        "hidden words": 1,
         "controversy words": 1,
         "few outlets": 2,
         "fresh": 2,

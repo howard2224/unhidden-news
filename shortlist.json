@@ -1,10 +1,38 @@
 {
-  "shortlist_id": "2026-12-16T21:46Z",
-  "made_at": "2026-12-16T21:46:45Z",
+  "shortlist_id": "2026-12-16T23:58Z",
+  "made_at": "2026-12-16T23:58:07Z",
   "pick_count": 12,
   "how_to_pick": "Read PICKS.md on the main branch. Pick up to pick_count stories, best first, write picks.json on the news-picks branch, add a line to PICKS-LOG.md there, push.",
-  "candidate_count": 247,
+  "candidate_count": 252,
   "candidates": [
+    {
+      "key": "06a6f96f98d114fc",
+      "title": "Court gives lawyers five days to argue fate of Jimmy Odukoya’s bench warrant",
+      "text": "The judge wants the parties to determine whether the unexecuted warrant would remain valid if the suit from which it arose were struck out. The post Court gives lawyers five days to argue fate of Jimmy Odukoya’s bench warrant appeared first on Premium Times Nigeria .",
+      "source": "Premium Times",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-16T20:58:15Z",
+      "url": "https://www.premiumtimesng.com/entertainment/naija-fashion/933019-court-gives-lawyers-five-days-to-argue-fate-of-jimmy-odukoyas-bench-warrant.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/12/Jimmy-Odukoya-.png",
+      "carried_by": [
+        "Premium Times"
+      ],
+      "rule_score": 12,
+      "why_ranked": {
+        "tier": 4,
+        "controversy words": 3,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
     {
       "key": "e3c6eeadafbe1964",
       "title": "SC ruling paves way for Junjun Binay’s political comeback",
@@ -62,21 +90,21 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "06a6f96f98d114fc",
-      "title": "Court gives lawyers five days to argue fate of Jimmy Odukoya’s bench warrant",
-      "text": "The judge wants the parties to determine whether the unexecuted warrant would remain valid if the suit from which it arose were struck out. The post Court gives lawyers five days to argue fate of Jimmy Odukoya’s bench warrant appeared first on Premium Times Nigeria .",
-      "source": "Premium Times",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-16T20:58:15Z",
-      "url": "https://www.premiumtimesng.com/entertainment/naija-fashion/933019-court-gives-lawyers-five-days-to-argue-fate-of-jimmy-odukoyas-bench-warrant.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/12/Jimmy-Odukoya-.png",
+      "key": "645a078ff080b472",
+      "title": "Justice Department Sues the City of Houston for Refusing to Notify Federal Immigration Enforcement About Illegal Aliens",
+      "text": "The Justice Department has filed a lawsuit against the City of Houston over its Executive Order No. 1-74, which forbids Houston police officers from contacting Immigration and Customs Enforcement about illegal aliens with outstanding federal immigration warrants.",
+      "source": "U.S. Department of Justice",
+      "source_kind": "primary",
+      "beat": "Courts & Filings",
+      "published": "2026-12-16T12:00:00Z",
+      "url": "https://www.justice.gov/opa/pr/justice-department-sues-city-houston-refusing-notify-federal-immigration-enforcement-about",
+      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
       "carried_by": [
-        "Premium Times"
+        "U.S. Department of Justice"
       ],
-      "rule_score": 12,
+      "rule_score": 11,
       "why_ranked": {
-        "tier": 4,
+        "tier": 3,
         "controversy words": 3,
         "few outlets": 2,
         "fresh": 2,
@@ -90,14 +118,42 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "645a078ff080b472",
-      "title": "Justice Department Sues the City of Houston for Refusing to Notify Federal Immigration Enforcement About Illegal Aliens",
-      "text": "The Justice Department has filed a lawsuit against the City of Houston over its Executive Order No. 1-74, which forbids Houston police officers from contacting Immigration and Customs Enforcement about illegal aliens with outstanding federal immigration warrants.",
+      "key": "06b8d34447288765",
+      "title": "Sowore loses chance to testify as court forecloses defence in trial over calling Tinubu ‘criminal’",
+      "text": "The judge granted an application by the prosecution to close the defence after the agency argued that Mr Sowore had exceeded the five adjournments granted him to present his case in a criminal trial. The post Sowore loses chance to testify as court forecloses defence in trial over calling Tinubu ‘criminal’ appeared first on Premium Times Nigeria .",
+      "source": "Premium Times",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-16T19:41:25Z",
+      "url": "https://www.premiumtimesng.com/news/top-news/933009-sowore-loses-chance-to-testify-as-court-forecloses-defence-in-trial-over-calling-tinubu-criminal.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/04/admin-ajax-4-e1777215481523.jpg",
+      "carried_by": [
+        "Premium Times"
+      ],
+      "rule_score": 11,
+      "why_ranked": {
+        "tier": 4,
+        "controversy words": 2,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "227762c8fd05f840",
+      "title": "3 Illegal Alien MS-13 Members Sentenced to Life in Prison for Murder Spree Across California and Nevada Following Homeland Security Task Force Investigation",
+      "text": "Today, a federal District Court judge in the District of Nevada sentenced the third of three illegal aliens convicted by a federal jury earlier this year of conspiracy to participate in a racketeering enterprise involving murders and attempted murder, as well as murder in aid of racketeering, kidnapping in aid of racketeering, attempted murder in aid of racketeering, and related gun offenses. Each of the three men, Luis Reynaldo Reyes-Castillo, 30, also known as “Molesto,” of El Salvador; David Arturo Perez-Manchame, 27, also known as “Herbi,” of Honduras; and Joel Vargas-Escobar, 30, also known as “Momia,” of El Salvador, received life sentences.",
       "source": "U.S. Department of Justice",
       "source_kind": "primary",
       "beat": "Courts & Filings",
       "published": "2026-12-16T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/justice-department-sues-city-houston-refusing-notify-federal-immigration-enforcement-about",
+      "url": "https://www.justice.gov/opa/pr/3-illegal-alien-ms-13-members-sentenced-life-prison-murder-spree-across-california-and",
       "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
       "carried_by": [
         "U.S. Department of Justice"
@@ -146,14 +202,14 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "227762c8fd05f840",
-      "title": "3 Illegal Alien MS-13 Members Sentenced to Life in Prison for Murder Spree Across California and Nevada Following Homeland Security Task Force Investigation",
-      "text": "Today, a federal District Court judge in the District of Nevada sentenced the third of three illegal aliens convicted by a federal jury earlier this year of conspiracy to participate in a racketeering enterprise involving murders and attempted murder, as well as murder in aid of racketeering, kidnapping in aid of racketeering, attempted murder in aid of racketeering, and related gun offenses. Each of the three men, Luis Reynaldo Reyes-Castillo, 30, also known as “Molesto,” of El Salvador; David Arturo Perez-Manchame, 27, also known as “Herbi,” of Honduras; and Joel Vargas-Escobar, 30, also known as “Momia,” of El Salvador, received life sentences.",
+      "key": "dca06e39bf93b8d3",
+      "title": "MacDill Air Force Base Bomber Arrested",
+      "text": "A Florida resident who fled to China after being charged with planting an explosive device at MacDill Air Force Base in March has been arrested by the FBI and appeared in federal court in Tampa to face charges.",
       "source": "U.S. Department of Justice",
       "source_kind": "primary",
       "beat": "Courts & Filings",
       "published": "2026-12-16T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/3-illegal-alien-ms-13-members-sentenced-life-prison-murder-spree-across-california-and",
+      "url": "https://www.justice.gov/opa/pr/macdill-air-force-base-bomber-arrested",
       "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
       "carried_by": [
         "U.S. Department of Justice"
@@ -230,34 +286,6 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "946832d61bd40576",
-      "title": "Supreme Court Opened the Door for Huge Numbers of Lawsuits Against Private ICE Jails",
-      "text": "GEO Group lost a $23 million judgment for back pay to ICE detainees for minimum wage violations. The Supreme Court let it stand. The post Supreme Court Opened the Door for Huge Numbers of Lawsuits Against Private ICE Jails appeared first on The Intercept .",
-      "source": "The Intercept",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-16T11:00:00Z",
-      "url": "https://theintercept.com/2026/12/16/ice-private-prisons-lawsuit-wages/",
-      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/AP19282772676138_c61be2-e1797287928482.jpg?fit=4987%2C2493",
-      "carried_by": [
-        "The Intercept"
-      ],
-      "rule_score": 10,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 2,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
       "key": "a8dcf36443128ef8",
       "title": "Killers, Kidnappers, and War Criminals: Inside the Mercenary Pipeline from Colombia to Sudan",
       "text": "Leaked Somali travel records and Colombian judicial documents show how dozens of Colombian men with violent criminal records or facing prosecution for serious crimes — including for extrajudicial killings and other war crimes — ended up at a key staging post for mercenaries en route to fight in Sudan’s bloody civil war.",
@@ -286,22 +314,22 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "dca06e39bf93b8d3",
-      "title": "MacDill Air Force Base Bomber Arrested",
-      "text": "A Florida resident who fled to China after being charged with planting an explosive device at MacDill Air Force Base in March has been arrested by the FBI and appeared in federal court in Tampa to face charges.",
+      "key": "d71e879755a0e811",
+      "title": "Cuban National Sentenced for International Alien Smuggling and Money Laundering Conspiracy",
+      "text": "Yuniel Lima-Santos, 32, a Cuban national and U.S. lawful permanent resident living in Tampa, Florida, was sentenced today to 66 months in prison and three years of supervised release for his role in an international conspiracy involving alien smuggling, asylum fraud, and money laundering.",
       "source": "U.S. Department of Justice",
       "source_kind": "primary",
       "beat": "Courts & Filings",
       "published": "2026-12-16T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/macdill-air-force-base-bomber-arrested",
+      "url": "https://www.justice.gov/opa/pr/cuban-national-sentenced-international-alien-smuggling-and-money-laundering-conspiracy",
       "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
       "carried_by": [
         "U.S. Department of Justice"
       ],
-      "rule_score": 11,
+      "rule_score": 10,
       "why_ranked": {
         "tier": 3,
-        "controversy words": 3,
+        "controversy words": 2,
         "few outlets": 2,
         "fresh": 2,
         "photo": 1
@@ -314,15 +342,44 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "06b8d34447288765",
-      "title": "Sowore loses chance to testify as court forecloses defence in trial over calling Tinubu ‘criminal’",
-      "text": "The judge granted an application by the prosecution to close the defence after the agency argued that Mr Sowore had exceeded the five adjournments granted him to present his case in a criminal trial. The post Sowore loses chance to testify as court forecloses defence in trial over calling Tinubu ‘criminal’ appeared first on Premium Times Nigeria .",
+      "key": "21560d9f8bd473aa",
+      "title": "World: UN Secretary-General expresses condolences for Nepalese peacekeepers killed in the Golan on 16 December - Remarks at Press Conference",
+      "text": "Countries: World, South Sudan, Syrian Arab Republic Source: UN Interim Force in Lebanon THE SECRETARY-GENERAL REMARKS AT PRESS CONFERENCE New York, 16 December 2026 [opening remarks; Q&A to follow] Before I start, I want to express my profound sorrow and my deep condolences to the families of the two Nepalese peacekeepers who were killed earlier this morning when their position in the Golan was struck by fire from the Israeli Defence Forces. Twelve other Nepalese peacekeepers were wounded in this incident, and I want to express to them my solidarity and my wishes for a full recovery. Israel have acknowledged that their fire struck their position and it was unintended. They've announced an investigation. We will share more details as we have them.\" I also want to note that on the same day, we lost two Rwandan peacekeepers serving in our mission in South Sudan in a road accident while on...",
+      "source": "ReliefWeb",
+      "source_kind": "primary",
+      "beat": "World & Underreported",
+      "published": "2026-12-16T23:56:38Z",
+      "url": "https://reliefweb.int/report/world/un-secretary-general-expresses-condolences-nepalese-peacekeepers-killed-golan-16-december-remarks-press-conference",
+      "image_url": "https://reliefweb.int/modules/custom/reliefweb_meta/images/default.png",
+      "carried_by": [
+        "ReliefWeb"
+      ],
+      "rule_score": 11,
+      "why_ranked": {
+        "tier": 3,
+        "hidden words": 1,
+        "controversy words": 2,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "e5b4661882d581be",
+      "title": "Appeal court dismisses Osun APC-elected LG chairmen’s tenure dispute case",
+      "text": "The allellate court's decision is a setback for the APC-elected officials, whose tenure the Federal High Court in Osogbo declared ended on 22 October 2025, in a judgement delivered in June. The post Appeal court dismisses Osun APC-elected LG chairmen’s tenure dispute case appeared first on Premium Times Nigeria .",
       "source": "Premium Times",
       "source_kind": "ground",
       "beat": "World & Underreported",
-      "published": "2026-12-16T19:41:25Z",
-      "url": "https://www.premiumtimesng.com/news/top-news/933009-sowore-loses-chance-to-testify-as-court-forecloses-defence-in-trial-over-calling-tinubu-criminal.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/04/admin-ajax-4-e1777215481523.jpg",
+      "published": "2026-12-16T22:44:28Z",
+      "url": "https://www.premiumtimesng.com/news/top-news/933041-appeal-court-dismisses-osun-apc-elected-lg-chairmens-tenure-dispute-case.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/08/HP18jaHXYAATuDQ-e1787148627277.jpg",
       "carried_by": [
         "Premium Times"
       ],
@@ -358,34 +415,6 @@
       "why_ranked": {
         "tier": 4,
         "hidden words": 1,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "d5db8033345ceac6",
-      "title": "Diokno channels Alan Cayetano, quotes his 2012 Corona conviction speech",
-      "text": "\"Many remember a statement of a senator-judge in the past. 'If you did not disclose, we have to depose. If you are not fit, you cannot sit,'\" Diokno says",
-      "source": "Rappler",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-16T10:33:56Z",
-      "url": "https://www.rappler.com/philippines/chel-diokno-quotes-alan-cayetano-corona-conviction-speech/",
-      "image_url": "https://www.youtube.com/embed/z8fu9nmanfU",
-      "carried_by": [
-        "Rappler"
-      ],
-      "rule_score": 10,
-      "why_ranked": {
-        "tier": 4,
-        "controversy words": 1,
         "few outlets": 2,
         "fresh": 2,
         "photo": 1
@@ -484,22 +513,77 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "d71e879755a0e811",
-      "title": "Cuban National Sentenced for International Alien Smuggling and Money Laundering Conspiracy",
-      "text": "Yuniel Lima-Santos, 32, a Cuban national and U.S. lawful permanent resident living in Tampa, Florida, was sentenced today to 66 months in prison and three years of supervised release for his role in an international conspiracy involving alien smuggling, asylum fraud, and money laundering.",
+      "key": "946832d61bd40576",
+      "title": "Supreme Court Opened the Door for Huge Numbers of Lawsuits Against Private ICE Jails",
+      "text": "GEO Group lost a $23 million judgment for back pay to ICE detainees for minimum wage violations. The Supreme Court let it stand. The post Supreme Court Opened the Door for Huge Numbers of Lawsuits Against Private ICE Jails appeared first on The Intercept .",
+      "source": "The Intercept",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2026-12-16T11:00:00Z",
+      "url": "https://theintercept.com/2026/12/16/ice-private-prisons-lawsuit-wages/",
+      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/AP19282772676138_c61be2-e1797287928482.jpg?fit=4987%2C2493",
+      "carried_by": [
+        "The Intercept"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 2,
+        "few outlets": 2,
+        "fresh": 1,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "6c1b989245d8a6db",
+      "title": "Cyprus Clears Russian Lobby Group of Swaying 2016 Sanctions Vote",
+      "text": "An anti-corruption investigation found no evidence linking a 15,000 euro donation or Russian lobbying to Cyprus’s 2016 parliamentary vote to lift Moscow sanctions, despite leaked emails and OCCRP reporting raising red flags.",
+      "source": "OCCRP",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2026-12-15T19:05:00Z",
+      "url": "https://www.occrp.org/en/news/cyprus-clears-russian-lobby-group-of-swaying-2016-sanctions-vote",
+      "image_url": "https://www.occrp.org/processed/containers/assets/scoops/nicosia-cyprus-view---medium-(1).jpg/5f5adb5c0816044926687b08ae8fed16/nicosia-cyprus-view---medium-(1).jpg",
+      "carried_by": [
+        "OCCRP"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 3,
+        "few outlets": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "961b2db6e233fc7c",
+      "title": "Licensed Psychotherapist Pleads Guilty to Making False Statements in Connection with Medicaid Fraud Scheme",
+      "text": "A New Jersey psychotherapist pleaded guilty today in the District of Vermont for making false statements in connection with the submission of approximately $895,479 in fraudulent claims to Medicaid.",
       "source": "U.S. Department of Justice",
       "source_kind": "primary",
       "beat": "Courts & Filings",
       "published": "2026-12-16T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/cuban-national-sentenced-international-alien-smuggling-and-money-laundering-conspiracy",
+      "url": "https://www.justice.gov/opa/pr/licensed-psychotherapist-pleads-guilty-making-false-statements-connection-medicaid-fraud",
       "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
       "carried_by": [
         "U.S. Department of Justice"
       ],
-      "rule_score": 10,
+      "rule_score": 9,
       "why_ranked": {
         "tier": 3,
-        "controversy words": 2,
+        "controversy words": 1,
         "few outlets": 2,
         "fresh": 2,
         "photo": 1
@@ -512,24 +596,23 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "f52b60d550400734",
-      "title": "Defense Contractor Told FBI He Illegally Bankrolled Top Senate Democrat’s Campaign",
-      "text": "The post Defense Contractor Told FBI He Illegally Bankrolled Top Senate Democrat’s Campaign appeared first on ProPublica .",
-      "source": "ProPublica",
+      "key": "ea2f40160163fac1",
+      "title": "Croatian Economist, “Anti-Corruption Crusader” to Settle With US regulator",
+      "text": "The Croatian anti-graft advocate agreed to settle SEC allegations that he raised more than $48 million through a “fraudulent scheme” at his New York hedge fund, after a federal indictment on fraud charges.",
+      "source": "OCCRP",
       "source_kind": "investigative",
       "beat": "Money & Power",
-      "published": "2026-12-16T11:30:00Z",
-      "url": "https://www.propublica.org/article/brian-schatz-campaign-contributions-martin-kao-navatek",
-      "image_url": "https://www.propublica.org/wp-content/uploads/2026/12/Final-PP3-Beatrice-Caciotti-1.jpg?resize=2000,1050",
+      "published": "2026-12-15T15:38:00Z",
+      "url": "https://www.occrp.org/en/news/croatian-economist-anti-corruption-crusader-to-settle-with-us-regulator",
+      "image_url": "https://www.occrp.org/processed/containers/assets/news/usa-securities-exchange.jpg/d7800ccbbbb2dab3f2e5081379081286/usa-securities-exchange.jpg",
       "carried_by": [
-        "ProPublica"
+        "OCCRP"
       ],
       "rule_score": 9,
       "why_ranked": {
         "tier": 3,
-        "controversy words": 1,
+        "controversy words": 3,
         "few outlets": 2,
-        "fresh": 2,
         "photo": 1
       },
       "found_by": "feed",
@@ -567,34 +650,6 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "a502c349137c64ee",
-      "title": "How A 'Shadow Fleet' Of Tankers Faked Their Location — and Moved Sanctioned Oil Products for Iran, Russia and Venezuela",
-      "text": "A groundbreaking new analysis of satellite and ship tracking data by the nonprofit environmental watchdog SkyTruth identified 245 commercial tankers that have been “spoofing” location data, obscuring what appear to be sanctioned cargoes.",
-      "source": "OCCRP",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-16T10:44:00Z",
-      "url": "https://www.occrp.org/en/investigation/how-a-shadow-fleet-of-tankers-faked-their-location-and-moved-sanctioned-oil-for-iran-russia-and-venezuela",
-      "image_url": "https://www.occrp.org/processed/containers/assets/investigations/ship-spoofing-shadow-fleet/ship-spoofing-shadow-fleet-banner.jpg/bf42a1be04c03ccda2a8f57b372336bd/ship-spoofing-shadow-fleet-banner.jpg",
-      "carried_by": [
-        "OCCRP"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 1,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
       "key": "7235120813aa23bf",
       "title": "Nevada and Texas Defendants Charged with Distributing Toxic Food Products Called “Diamond Shruumz”",
       "text": "In an indictment unsealed today, a federal grand jury in the Central District of California charged three individuals in connection with the sale of allegedly toxic “Diamond Shruumz” food products, including a line of chocolate bars, gummies, and “infused cones.” The indictment alleges the products contained harmful substances, including psilocin, a Schedule I controlled substance, psilacetin, a synthetic analogue of psilocin, as well as muscimol and ibotenic acid, poisonous neurotoxin components of the mushroom amanita muscaria that are capable of causing dizziness, delirium, convulsions, and comas.",
@@ -612,34 +667,6 @@
         "tier": 3,
         "controversy words": 3,
         "few outlets": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "cfd6aacf522badc6",
-      "title": "Bombing of Minab, Iran, School Drove This Air Force Officer to Become a Conscientious Objector",
-      "text": "Second Lt. Alejandro Muniz said he could not countenance Trump’s “cavalier” rhetoric and promises of war crimes against Iranians. The post Bombing of Minab, Iran, School Drove This Air Force Officer to Become a Conscientious Objector appeared first on The Intercept .",
-      "source": "The Intercept",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-16T10:00:00Z",
-      "url": "https://theintercept.com/2026/12/16/minab-iran-military-air-force-conscientious-objector/",
-      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2294124737-e1797374598751.jpg?fit=4000%2C2000",
-      "carried_by": [
-        "The Intercept"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 1,
-        "few outlets": 2,
-        "fresh": 2,
         "photo": 1
       },
       "found_by": "feed",
@@ -704,22 +731,48 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "961b2db6e233fc7c",
-      "title": "Licensed Psychotherapist Pleads Guilty to Making False Statements in Connection with Medicaid Fraud Scheme",
-      "text": "A New Jersey psychotherapist pleaded guilty today in the District of Vermont for making false statements in connection with the submission of approximately $895,479 in fraudulent claims to Medicaid.",
-      "source": "U.S. Department of Justice",
-      "source_kind": "primary",
-      "beat": "Courts & Filings",
-      "published": "2026-12-16T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/licensed-psychotherapist-pleads-guilty-making-false-statements-connection-medicaid-fraud",
-      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
+      "key": "536859cbd0f4d6da",
+      "title": "Iraq Seizes 800 Tonnes of Fake Fertilizer Made of Soil, Gypsum and Tire Waste",
+      "text": "Roughly 800 tonnes of purported fertilizer seized from two unlicensed factories in northern Iraq earlier this month turned out to be little more than soil, gypsum, salt, industrial dyes and waste from vehicle tires—putting farmers who bought the fake product at risk of heavy losses.",
+      "source": "OCCRP",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2026-12-16T18:23:00Z",
+      "url": "https://www.occrp.org/en/news/iraq-seizes-800-tonnes-of-fake-fertilizer-made-of-soil-gypsum-and-tire-waste",
+      "image_url": "https://www.occrp.org/processed/containers/assets/news/iraq-crops-tractor.jpg/62275dc0ad77e98210edcd9cd5eeaf57/iraq-crops-tractor.jpg",
       "carried_by": [
-        "U.S. Department of Justice"
+        "OCCRP"
       ],
-      "rule_score": 9,
+      "rule_score": 8,
       "why_ranked": {
         "tier": 3,
-        "controversy words": 1,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "67c1625a9a5c9777",
+      "title": "Leading Abortion Group Rejects Democrats’ Plan to Restore Roe “Status Quo”",
+      "text": "A group of abortion providers argues that the Democrats’ signature effort to enshrine the protections of Roe v. Wade doesn’t go far enough. The post Leading Abortion Group Rejects Democrats’ Plan to Restore Roe “Status Quo” appeared first on The Intercept .",
+      "source": "The Intercept",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2026-12-16T16:30:00Z",
+      "url": "https://theintercept.com/2026/12/16/abortion-democrats-roe-wade-womens-health/",
+      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2208139114-e1797431585817.jpg?fit=7967%2C3983",
+      "carried_by": [
+        "The Intercept"
+      ],
+      "rule_score": 8,
+      "why_ranked": {
+        "tier": 3,
         "few outlets": 2,
         "fresh": 2,
         "photo": 1
@@ -747,59 +800,6 @@
       "rule_score": 6,
       "why_ranked": {
         "tier": 3,
-        "few outlets": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "c09cfd4ecc4684da",
-      "title": "‘JUST BECAUSE:’ Cops Explain Why They Searched Thousands of Flock Cameras",
-      "text": "Police tell Flock they are allowed to search the license plate system \"BECAUSE I SAID SO.\"",
-      "source": "404 Media",
-      "source_kind": "investigative",
-      "beat": "Science & Tech",
-      "published": "2026-12-14T22:06:31Z",
-      "url": "https://www.404media.co/just-because-cops-explain-why-they-searched-thousands-of-flock-cameras/",
-      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/CleanShot-2026-12-14-at-2.02.10-PM@2x.png",
-      "carried_by": [
-        "404 Media"
-      ],
-      "rule_score": 6,
-      "why_ranked": {
-        "tier": 3,
-        "few outlets": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "15a9ee0f167efc66",
-      "title": "Why Did the Cop Search the Flock ALPR Data? \"Because.\"",
-      "text": "\"BECAUSE.\" That's the one-word reason a San Joaquin County deputy sheriff cited to justify 28 searches of automated license plate reader (ALPR) data through the Flock network in 2025. The deputy ran six other searches using the misspelling \"becasue.\" When a cop searches Flock ALPR data, they are generally required to leave a description of the reason for the search. Over the last year, EFF has analyzed search logs from thousands of agencies, uncovering reasons related to protests and racist language . The logs also revealed a widespread lack of accountability, with officers entering \"LOL,\" \" LMAO ,\" or even just mashing their keyboards when asked for justification. These findings come from the same kind of Network Audit Logs that have also revealed searches related to immigration enforcement and abortion . But perhaps nothing better captures the recklessness and hubris of these searches...",
-      "source": "EFF",
-      "source_kind": "independent",
-      "beat": "Science & Tech",
-      "published": "2026-12-14T22:01:02Z",
-      "url": "https://www.eff.org/deeplinks/2026/12/why-did-cop-search-flock-alpr-data-because",
-      "image_url": "https://www.eff.org/files/banner_library/flock-vector-2b.png",
-      "carried_by": [
-        "EFF"
-      ],
-      "rule_score": 6,
-      "why_ranked": {
-        "tier": 2,
-        "hidden words": 1,
         "few outlets": 2,
         "photo": 1
       },

@@ -1,9 +1,9 @@
 {
-  "shortlist_id": "2026-12-16T19:42Z",
-  "made_at": "2026-12-16T19:42:15Z",
+  "shortlist_id": "2026-12-16T21:46Z",
+  "made_at": "2026-12-16T21:46:45Z",
   "pick_count": 12,
   "how_to_pick": "Read PICKS.md on the main branch. Pick up to pick_count stories, best first, write picks.json on the news-picks branch, add a line to PICKS-LOG.md there, push.",
-  "candidate_count": 236,
+  "candidate_count": 247,
   "candidates": [
     {
       "key": "e3c6eeadafbe1964",
@@ -62,6 +62,62 @@
       "confirmation": "Unconfirmed"
     },
     {
+      "key": "06a6f96f98d114fc",
+      "title": "Court gives lawyers five days to argue fate of Jimmy Odukoya’s bench warrant",
+      "text": "The judge wants the parties to determine whether the unexecuted warrant would remain valid if the suit from which it arose were struck out. The post Court gives lawyers five days to argue fate of Jimmy Odukoya’s bench warrant appeared first on Premium Times Nigeria .",
+      "source": "Premium Times",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-16T20:58:15Z",
+      "url": "https://www.premiumtimesng.com/entertainment/naija-fashion/933019-court-gives-lawyers-five-days-to-argue-fate-of-jimmy-odukoyas-bench-warrant.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/12/Jimmy-Odukoya-.png",
+      "carried_by": [
+        "Premium Times"
+      ],
+      "rule_score": 12,
+      "why_ranked": {
+        "tier": 4,
+        "controversy words": 3,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "645a078ff080b472",
+      "title": "Justice Department Sues the City of Houston for Refusing to Notify Federal Immigration Enforcement About Illegal Aliens",
+      "text": "The Justice Department has filed a lawsuit against the City of Houston over its Executive Order No. 1-74, which forbids Houston police officers from contacting Immigration and Customs Enforcement about illegal aliens with outstanding federal immigration warrants.",
+      "source": "U.S. Department of Justice",
+      "source_kind": "primary",
+      "beat": "Courts & Filings",
+      "published": "2026-12-16T12:00:00Z",
+      "url": "https://www.justice.gov/opa/pr/justice-department-sues-city-houston-refusing-notify-federal-immigration-enforcement-about",
+      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
+      "carried_by": [
+        "U.S. Department of Justice"
+      ],
+      "rule_score": 11,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 3,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
       "key": "bf6895ce2dcd141f",
       "title": "2027 Politics Watch: New voterless polling units, Uzodimma wins back ticket, Chinese refinery deal",
       "text": "INEC explains the creation of hundreds of polling units without voters, as the Court of Appeal restores Hope Uzodimma’s senatorial nomination and NNPC outlines plans to transfer majority stakes in two refineries to a Chinese consortium. The post 2027 Politics Watch: New voterless polling units, Uzodimma wins back ticket, Chinese refinery deal appeared first on Premium Times Nigeria .",
@@ -90,14 +146,14 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "645a078ff080b472",
-      "title": "Justice Department Sues the City of Houston for Refusing to Notify Federal Immigration Enforcement About Illegal Aliens",
-      "text": "The Justice Department has filed a lawsuit against the City of Houston over its Executive Order No. 1-74, which forbids Houston police officers from contacting Immigration and Customs Enforcement about illegal aliens with outstanding federal immigration warrants.",
+      "key": "227762c8fd05f840",
+      "title": "3 Illegal Alien MS-13 Members Sentenced to Life in Prison for Murder Spree Across California and Nevada Following Homeland Security Task Force Investigation",
+      "text": "Today, a federal District Court judge in the District of Nevada sentenced the third of three illegal aliens convicted by a federal jury earlier this year of conspiracy to participate in a racketeering enterprise involving murders and attempted murder, as well as murder in aid of racketeering, kidnapping in aid of racketeering, attempted murder in aid of racketeering, and related gun offenses. Each of the three men, Luis Reynaldo Reyes-Castillo, 30, also known as “Molesto,” of El Salvador; David Arturo Perez-Manchame, 27, also known as “Herbi,” of Honduras; and Joel Vargas-Escobar, 30, also known as “Momia,” of El Salvador, received life sentences.",
       "source": "U.S. Department of Justice",
       "source_kind": "primary",
       "beat": "Courts & Filings",
       "published": "2026-12-16T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/justice-department-sues-city-houston-refusing-notify-federal-immigration-enforcement-about",
+      "url": "https://www.justice.gov/opa/pr/3-illegal-alien-ms-13-members-sentenced-life-prison-murder-spree-across-california-and",
       "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
       "carried_by": [
         "U.S. Department of Justice"
@@ -202,14 +258,42 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "227762c8fd05f840",
-      "title": "3 Illegal Alien MS-13 Members Sentenced to Life in Prison for Murder Spree Across California and Nevada Following Homeland Security Task Force Investigation",
-      "text": "Today, a federal District Court judge in the District of Nevada sentenced the third of three illegal aliens convicted by a federal jury earlier this year of conspiracy to participate in a racketeering enterprise involving murders and attempted murder, as well as murder in aid of racketeering, kidnapping in aid of racketeering, attempted murder in aid of racketeering, and related gun offenses. Each of the three men, Luis Reynaldo Reyes-Castillo, 30, also known as “Molesto,” of El Salvador; David Arturo Perez-Manchame, 27, also known as “Herbi,” of Honduras; and Joel Vargas-Escobar, 30, also known as “Momia,” of El Salvador, received life sentences.",
+      "key": "a8dcf36443128ef8",
+      "title": "Killers, Kidnappers, and War Criminals: Inside the Mercenary Pipeline from Colombia to Sudan",
+      "text": "Leaked Somali travel records and Colombian judicial documents show how dozens of Colombian men with violent criminal records or facing prosecution for serious crimes — including for extrajudicial killings and other war crimes — ended up at a key staging post for mercenaries en route to fight in Sudan’s bloody civil war.",
+      "source": "OCCRP",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2026-12-15T13:00:00Z",
+      "url": "https://www.occrp.org/en/investigation/killers-kidnappers-and-war-criminals-inside-the-mercenary-pipeline-from-colombia-to-sudan",
+      "image_url": "https://www.occrp.org/processed/containers/assets/investigations/colombia-sudan/merceries_header_final.jpg/128cd610edf0512f6ba6caa0aa3615d7/merceries_header_final.jpg",
+      "carried_by": [
+        "OCCRP"
+      ],
+      "rule_score": 10,
+      "why_ranked": {
+        "tier": 3,
+        "hidden words": 1,
+        "controversy words": 3,
+        "few outlets": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "dca06e39bf93b8d3",
+      "title": "MacDill Air Force Base Bomber Arrested",
+      "text": "A Florida resident who fled to China after being charged with planting an explosive device at MacDill Air Force Base in March has been arrested by the FBI and appeared in federal court in Tampa to face charges.",
       "source": "U.S. Department of Justice",
       "source_kind": "primary",
       "beat": "Courts & Filings",
       "published": "2026-12-16T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/3-illegal-alien-ms-13-members-sentenced-life-prison-murder-spree-across-california-and",
+      "url": "https://www.justice.gov/opa/pr/macdill-air-force-base-bomber-arrested",
       "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
       "carried_by": [
         "U.S. Department of Justice"
@@ -230,24 +314,24 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "a8dcf36443128ef8",
-      "title": "Killers, Kidnappers, and War Criminals: Inside the Mercenary Pipeline from Colombia to Sudan",
-      "text": "Leaked Somali travel records and Colombian judicial documents show how dozens of Colombian men with violent criminal records or facing prosecution for serious crimes — including for extrajudicial killings and other war crimes — ended up at a key staging post for mercenaries en route to fight in Sudan’s bloody civil war.",
-      "source": "OCCRP",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-15T13:00:00Z",
-      "url": "https://www.occrp.org/en/investigation/killers-kidnappers-and-war-criminals-inside-the-mercenary-pipeline-from-colombia-to-sudan",
-      "image_url": "https://www.occrp.org/processed/containers/assets/investigations/colombia-sudan/merceries_header_final.jpg/128cd610edf0512f6ba6caa0aa3615d7/merceries_header_final.jpg",
+      "key": "06b8d34447288765",
+      "title": "Sowore loses chance to testify as court forecloses defence in trial over calling Tinubu ‘criminal’",
+      "text": "The judge granted an application by the prosecution to close the defence after the agency argued that Mr Sowore had exceeded the five adjournments granted him to present his case in a criminal trial. The post Sowore loses chance to testify as court forecloses defence in trial over calling Tinubu ‘criminal’ appeared first on Premium Times Nigeria .",
+      "source": "Premium Times",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-16T19:41:25Z",
+      "url": "https://www.premiumtimesng.com/news/top-news/933009-sowore-loses-chance-to-testify-as-court-forecloses-defence-in-trial-over-calling-tinubu-criminal.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/04/admin-ajax-4-e1777215481523.jpg",
       "carried_by": [
-        "OCCRP"
+        "Premium Times"
       ],
-      "rule_score": 10,
+      "rule_score": 11,
       "why_ranked": {
-        "tier": 3,
-        "hidden words": 1,
-        "controversy words": 3,
+        "tier": 4,
+        "controversy words": 2,
         "few outlets": 2,
+        "fresh": 2,
         "photo": 1
       },
       "found_by": "feed",
@@ -343,24 +427,25 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "cac1a554a062fc05",
-      "title": "NBA sets up committee to ensure effective justice system",
-      "text": "She said the NBA committee is tasked with monitoring court proceedings, especially the conduct of judges. The post NBA sets up committee to ensure effective justice system appeared first on Premium Times Nigeria .",
-      "source": "Premium Times",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-16T06:29:17Z",
-      "url": "https://www.premiumtimesng.com/news/more-news/932808-nba-sets-up-committee-to-ensure-effective-justice-system.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/07/556870974_17895580965321480_5942233197191698050_n-e1784527396960.jpg",
+      "key": "7bb8044e0335cb4a",
+      "title": "Cryptography Research Ban from OpenAI and Anthropic Doesn’t Make Us Safer",
+      "text": "Recently news broke about cryptographic weaknesses , discovered independently by OpenAI and Anthropic. The details of the weaknesses are still a secret, but those who secure the internet ( including EFF and Let’s Encrypt ) have been hastening to upgrade to newer, stronger algorithms. Meanwhile, the two AI companies involved have issued a joint statement that they are “increasing safeguards around our commercial and internal models to prevent them from helping to develop new attacks on widely used cryptography.” In computer security, finding weaknesses isn’t just a means to attack systems, it’s also a means to make them stronger. A cryptographer who develops a new attack on a cryptosystem and publishes it makes the world safer, both because the attack may inspire future, better systems, and because users and deployers will upgrade to those new systems faster. At the same time, it’s true...",
+      "source": "EFF",
+      "source_kind": "independent",
+      "beat": "Science & Tech",
+      "published": "2026-12-16T20:20:49Z",
+      "url": "https://www.eff.org/deeplinks/2026/12/cryptography-research-ban-openai-and-anthropic-doesnt-make-us-safer",
+      "image_url": "https://www.eff.org/files/banner_library/encryption-OG.png",
       "carried_by": [
-        "Premium Times"
+        "EFF"
       ],
-      "rule_score": 10,
+      "rule_score": 9,
       "why_ranked": {
-        "tier": 4,
-        "controversy words": 2,
+        "tier": 2,
+        "hidden words": 1,
+        "controversy words": 1,
         "few outlets": 2,
-        "fresh": 1,
+        "fresh": 2,
         "photo": 1
       },
       "found_by": "feed",
@@ -371,51 +456,52 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "4ff3b95d42f108c6",
-      "title": "“I Lost So Much” - Killings and Abuses of Ethiopian Migrants Across the Eastern Route [EN/AR]",
-      "text": "Countries: Ethiopia, Djibouti, Saudi Arabia, Yemen Source: Human Rights Watch Please refer to the attached files. Ethiopian Migrants Abused at Every Border Trafficking, Torture, Unlawful Expulsions on ‘Eastern Route:’ Djibouti, Yemen, Saudi Arabia Ethiopian migrants and asylum seekers traveling the “Eastern Route” to Saudi Arabia face killings, torture, trafficking, arbitrary detention, or unlawful expulsion in every country they pass through. The Eastern Route runs from the Horn of Africa across Djibouti and Yemen into Saudi Arabia and is one of the world’s busiest and most dangerous migration corridors, causing migrants to depend on smuggling and trafficking networks that profit from and abuse them at every stage. The authorities in Saudi Arabia, Yemen, and Djibouti should end unlawful pushbacks and collective expulsions, allow people to seek international protection, and respect due...",
-      "source": "ReliefWeb",
-      "source_kind": "primary",
-      "beat": "World & Underreported",
-      "published": "2026-12-16T06:12:56Z",
-      "url": "https://reliefweb.int/report/ethiopia/i-lost-so-much-killings-and-abuses-ethiopian-migrants-across-eastern-route-enar",
-      "image_url": "https://reliefweb.int/sites/default/files/styles/large/public/previews/96/1f/961f8b9f-3dde-4d61-8a3a-e9f7cea1515d.png",
+      "key": "a97a7546e5d28421",
+      "title": "Accused South American Drug Kingpin Refuses All Pretrial Deals, Drawing Judge’s Warning",
+      "text": "Less than a month before the scheduled start of trial, accused drug trafficker Sebastián Marset and prosecutors say they’re at an impasse. It signals a long, messy trial in January.",
+      "source": "OCCRP",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2026-12-16T20:39:00Z",
+      "url": "https://www.occrp.org/en/news/accused-south-american-drug-kingpin-refuses-all-pretrial-deals-drawing-judges-warning",
+      "image_url": "https://www.occrp.org/processed/containers/assets/news/sebastian-marset-reward-poster.jpg/7af9b376d52e978445e8d20883600f9d/sebastian-marset-reward-poster.jpg",
       "carried_by": [
-        "ReliefWeb"
-      ],
-      "rule_score": 10,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 3,
-        "few outlets": 2,
-        "fresh": 1,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "1a5ac1754892336e",
-      "title": "Four Additional Medical Practices in Florida and Louisiana Agree to Pay More Than $5M to Resolve Allegations of Fraudulent Claims for Cranial Ultrasounds",
-      "text": "Florida ophthalmology practice Boynton Eye Institute, P.A., Louisiana ophthalmology practice Alexandria Eye and Laser Center LLC doing business as Louisiana Eye & Laser Center, and two affiliated Florida radiology practices, iCare Radiology LLC and Insight Radiology LLC, have agreed to pay a total of more than $5 million to resolve alleged violations of the False Claims Act arising from their billing for trans-cranial doppler ultrasounds (TCDs) through a kickback arrangement with a third-party testing company. All four practices have agreed to cooperate with the Justice Department’s ongoing investigations of other participants in the alleged scheme. To date, the United States has reached civil resolutions with thirteen medical practices, which have agreed to pay a total of more than $15.4 million, in connection with the alleged scheme.",
-      "source": "U.S. Department of Justice",
-      "source_kind": "primary",
-      "beat": "Courts & Filings",
-      "published": "2026-12-15T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/four-additional-medical-practices-florida-and-louisiana-agree-pay-more-5m-resolve",
-      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
-      "carried_by": [
-        "U.S. Department of Justice"
+        "OCCRP"
       ],
       "rule_score": 9,
       "why_ranked": {
         "tier": 3,
-        "controversy words": 3,
+        "controversy words": 1,
         "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "d71e879755a0e811",
+      "title": "Cuban National Sentenced for International Alien Smuggling and Money Laundering Conspiracy",
+      "text": "Yuniel Lima-Santos, 32, a Cuban national and U.S. lawful permanent resident living in Tampa, Florida, was sentenced today to 66 months in prison and three years of supervised release for his role in an international conspiracy involving alien smuggling, asylum fraud, and money laundering.",
+      "source": "U.S. Department of Justice",
+      "source_kind": "primary",
+      "beat": "Courts & Filings",
+      "published": "2026-12-16T12:00:00Z",
+      "url": "https://www.justice.gov/opa/pr/cuban-national-sentenced-international-alien-smuggling-and-money-laundering-conspiracy",
+      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
+      "carried_by": [
+        "U.S. Department of Justice"
+      ],
+      "rule_score": 10,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 2,
+        "few outlets": 2,
+        "fresh": 2,
         "photo": 1
       },
       "found_by": "feed",
@@ -454,14 +540,14 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "7235120813aa23bf",
-      "title": "Nevada and Texas Defendants Charged with Distributing Toxic Food Products Called “Diamond Shruumz”",
-      "text": "In an indictment unsealed today, a federal grand jury in the Central District of California charged three individuals in connection with the sale of allegedly toxic “Diamond Shruumz” food products, including a line of chocolate bars, gummies, and “infused cones.” The indictment alleges the products contained harmful substances, including psilocin, a Schedule I controlled substance, psilacetin, a synthetic analogue of psilocin, as well as muscimol and ibotenic acid, poisonous neurotoxin components of the mushroom amanita muscaria that are capable of causing dizziness, delirium, convulsions, and comas.",
+      "key": "1a5ac1754892336e",
+      "title": "Four Additional Medical Practices in Florida and Louisiana Agree to Pay More Than $5M to Resolve Allegations of Fraudulent Claims for Cranial Ultrasounds",
+      "text": "Florida ophthalmology practice Boynton Eye Institute, P.A., Louisiana ophthalmology practice Alexandria Eye and Laser Center LLC doing business as Louisiana Eye & Laser Center, and two affiliated Florida radiology practices, iCare Radiology LLC and Insight Radiology LLC, have agreed to pay a total of more than $5 million to resolve alleged violations of the False Claims Act arising from their billing for trans-cranial doppler ultrasounds (TCDs) through a kickback arrangement with a third-party testing company. All four practices have agreed to cooperate with the Justice Department’s ongoing investigations of other participants in the alleged scheme. To date, the United States has reached civil resolutions with thirteen medical practices, which have agreed to pay a total of more than $15.4 million, in connection with the alleged scheme.",
       "source": "U.S. Department of Justice",
       "source_kind": "primary",
       "beat": "Courts & Filings",
       "published": "2026-12-15T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/nevada-and-texas-defendants-charged-distributing-toxic-food-products-called-diamond-shruumz",
+      "url": "https://www.justice.gov/opa/pr/four-additional-medical-practices-florida-and-louisiana-agree-pay-more-5m-resolve",
       "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
       "carried_by": [
         "U.S. Department of Justice"
@@ -509,6 +595,33 @@
       "confirmation": "Unconfirmed"
     },
     {
+      "key": "7235120813aa23bf",
+      "title": "Nevada and Texas Defendants Charged with Distributing Toxic Food Products Called “Diamond Shruumz”",
+      "text": "In an indictment unsealed today, a federal grand jury in the Central District of California charged three individuals in connection with the sale of allegedly toxic “Diamond Shruumz” food products, including a line of chocolate bars, gummies, and “infused cones.” The indictment alleges the products contained harmful substances, including psilocin, a Schedule I controlled substance, psilacetin, a synthetic analogue of psilocin, as well as muscimol and ibotenic acid, poisonous neurotoxin components of the mushroom amanita muscaria that are capable of causing dizziness, delirium, convulsions, and comas.",
+      "source": "U.S. Department of Justice",
+      "source_kind": "primary",
+      "beat": "Courts & Filings",
+      "published": "2026-12-15T12:00:00Z",
+      "url": "https://www.justice.gov/opa/pr/nevada-and-texas-defendants-charged-distributing-toxic-food-products-called-diamond-shruumz",
+      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
+      "carried_by": [
+        "U.S. Department of Justice"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 3,
+        "few outlets": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
       "key": "cfd6aacf522badc6",
       "title": "Bombing of Minab, Iran, School Drove This Air Force Officer to Become a Conscientious Objector",
       "text": "Second Lt. Alejandro Muniz said he could not countenance Trump’s “cavalier” rhetoric and promises of war crimes against Iranians. The post Bombing of Minab, Iran, School Drove This Air Force Officer to Become a Conscientious Objector appeared first on The Intercept .",
@@ -527,60 +640,6 @@
         "controversy words": 1,
         "few outlets": 2,
         "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "6c1b989245d8a6db",
-      "title": "Cyprus Clears Russian Lobby Group of Swaying 2016 Sanctions Vote",
-      "text": "An anti-corruption investigation found no evidence linking a 15,000 euro donation or Russian lobbying to Cyprus’s 2016 parliamentary vote to lift Moscow sanctions, despite leaked emails and OCCRP reporting raising red flags.",
-      "source": "OCCRP",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-15T19:05:00Z",
-      "url": "https://www.occrp.org/en/news/cyprus-clears-russian-lobby-group-of-swaying-2016-sanctions-vote",
-      "image_url": "https://www.occrp.org/processed/containers/assets/scoops/nicosia-cyprus-view---medium-(1).jpg/5f5adb5c0816044926687b08ae8fed16/nicosia-cyprus-view---medium-(1).jpg",
-      "carried_by": [
-        "OCCRP"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 3,
-        "few outlets": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "ea2f40160163fac1",
-      "title": "Croatian Economist, “Anti-Corruption Crusader” to Settle With US regulator",
-      "text": "The Croatian anti-graft advocate agreed to settle SEC allegations that he raised more than $48 million through a “fraudulent scheme” at his New York hedge fund, after a federal indictment on fraud charges.",
-      "source": "OCCRP",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-15T15:38:00Z",
-      "url": "https://www.occrp.org/en/news/croatian-economist-anti-corruption-crusader-to-settle-with-us-regulator",
-      "image_url": "https://www.occrp.org/processed/containers/assets/news/usa-securities-exchange.jpg/d7800ccbbbb2dab3f2e5081379081286/usa-securities-exchange.jpg",
-      "carried_by": [
-        "OCCRP"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 3,
-        "few outlets": 2,
         "photo": 1
       },
       "found_by": "feed",
@@ -645,77 +704,24 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "32d478111fa85a61",
-      "title": "Maryland Union Leader Sentenced for Defrauding Union to Enrich Herself",
-      "text": "The former president of a union chapter that represented federal employees at the National Institutes of Health (NIH) was sentenced today to 42 months in prison for her participation in a wire fraud conspiracy and eight counts of money laundering.",
+      "key": "961b2db6e233fc7c",
+      "title": "Licensed Psychotherapist Pleads Guilty to Making False Statements in Connection with Medicaid Fraud Scheme",
+      "text": "A New Jersey psychotherapist pleaded guilty today in the District of Vermont for making false statements in connection with the submission of approximately $895,479 in fraudulent claims to Medicaid.",
       "source": "U.S. Department of Justice",
       "source_kind": "primary",
       "beat": "Courts & Filings",
-      "published": "2026-12-15T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/maryland-union-leader-sentenced-defrauding-union-enrich-herself",
+      "published": "2026-12-16T12:00:00Z",
+      "url": "https://www.justice.gov/opa/pr/licensed-psychotherapist-pleads-guilty-making-false-statements-connection-medicaid-fraud",
       "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
       "carried_by": [
         "U.S. Department of Justice"
       ],
-      "rule_score": 8,
+      "rule_score": 9,
       "why_ranked": {
         "tier": 3,
-        "controversy words": 2,
+        "controversy words": 1,
         "few outlets": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "b37bcd5ced99a557",
-      "title": "Extradited Nigerian National Sentenced for Money Laundering in Connection with Sextortion and Other Fraud Schemes",
-      "text": "Olamide Shanu, 35, a Nigerian national, was sentenced today to eight years in prison for his role in several cyber-enabled sextortion schemes that defrauded approximately 150 American victims and caused millions of dollars in losses.",
-      "source": "U.S. Department of Justice",
-      "source_kind": "primary",
-      "beat": "Courts & Filings",
-      "published": "2026-12-15T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/extradited-nigerian-national-sentenced-money-laundering-connection-sextortion-and-other",
-      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
-      "carried_by": [
-        "U.S. Department of Justice"
-      ],
-      "rule_score": 8,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 2,
-        "few outlets": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "5079fe6c5598e110",
-      "title": "Former Goldman Sachs Banker Sentenced in Scheme to Bribe Ghanaian Officials",
-      "text": "Asante Kwako Berko, 53, a dual U.S.-Ghanaian citizen and former investment banker, was sentenced today in Brooklyn, New York, to 10 years in prison and to pay a $50,000 fine and $2.5 million in forfeiture for his role in a scheme to bribe Ghanaian government officials in connection with the development and financing of a power plant in Ghana.",
-      "source": "U.S. Department of Justice",
-      "source_kind": "primary",
-      "beat": "Courts & Filings",
-      "published": "2026-12-15T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/former-goldman-sachs-banker-sentenced-scheme-bribe-ghanaian-officials",
-      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
-      "carried_by": [
-        "U.S. Department of Justice"
-      ],
-      "rule_score": 8,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 2,
-        "few outlets": 2,
+        "fresh": 2,
         "photo": 1
       },
       "found_by": "feed",

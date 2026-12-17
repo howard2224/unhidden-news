@@ -1,6 +1,6 @@
-# Unhidden News shortlist 2026-12-17T18:21Z
+# Unhidden News shortlist 2026-12-17T19:39Z
 
-Made 2026-12-17T18:21:16Z by the rules in `pipeline/rules.json` (no AI). 30 of 342 new finds. Full instructions: `PICKS.md` on the `main` branch.
+Made 2026-12-17T19:39:16Z by the rules in `pipeline/rules.json` (no AI). 30 of 345 new finds. Full instructions: `PICKS.md` on the `main` branch.
 
 ## Your job: pick up to 12 stories, best first
 
@@ -55,67 +55,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 
 ## Candidates (rule rank order, most hidden first)
 
-### 1. Pentagon Awarded Fuel Contract to Businessman Implicated in Alleged Fuel Bribery Scheme in Kurdistan
-- key: `2f63268265f64460`
-- source: OCCRP (investigative), beat Money & Power, published 2026-12-17T17:40:00Z
-- carried by: OCCRP
-- link: https://www.occrp.org/en/investigation/pentagon-awarded-fuel-contract-to-businessman-implicated-in-alleged-fuel-bribery-scheme-in-kurdistan
-- photo: https://www.occrp.org/processed/containers/assets/investigations/us-defense-contracts-barzani/banner-us-defence-contracts-barzani-brothers.jpg/a8f32ba49f48f4fc42b68a5b83924866/banner-us-defence-contracts-barzani-brothers.jpg
-- rule score: 11 (tier +3, controversy words +3, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: The Pentagon awarded major contracts in Iraqi Kurdistan to a company cofounded and led by a businessman closely intertwined with the region’s ruling Barzani family. Reporters identified the businessman as a broker for millions of dollars of alleged bribes, which the U.S. Justice Department civil forfeiture claims were paid to one of the Barzanis in a separate deal. He has not been charged with a crime.
-
-### 2. UNMISS documents increase in civilian harm in South Sudan
-- key: `c0d37c849cf36238`
-- source: ReliefWeb (primary), beat World & Underreported, published 2026-12-17T12:26:31Z
-- carried by: ReliefWeb
-- link: https://reliefweb.int/report/south-sudan/unmiss-documents-increase-civilian-harm-south-sudan
-- photo: https://reliefweb.int/sites/default/files/styles/large/public/previews/81/44/81446ef4-4065-4bbf-b581-1b650772cd07.png
-- rule score: 11 (tier +3, controversy words +3, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: Country: South Sudan Source: UN Mission in South Sudan Please refer to the attached file. JUBA - The number of civilians affected by conflict-related violence in South Sudan rose by 33 per cent between July and September 2026 compared with the previous quarter, according to a new human rights brief issued by the United Nations Mission in South Sudan (UNMISS). During the reporting period, the Mission documented 140 incidents affecting 1,162 civilians: 515 were killed, 489 injured, 105 abducted and 53 subjected to conflict-related sexual violence. While abductions declined by 13 per cent, killings increased by 37 per cent, injuries by 45 per cent and conflict-related sexual violence by 36 per cent. Warrap recorded the highest number of victims, with 510, or 44 per cent of the national total. This was driven largely by attacks on cattle camps and settlements in Tonj North County. Jonglei...
-
-### 3. Serbian Singer Jelena Karleuša Received $2.8M From State Company, Leaked Documents Show
-- key: `f26a214b75aac511`
-- source: OCCRP (investigative), beat Money & Power, published 2026-12-17T09:15:00Z
-- carried by: OCCRP
-- link: https://www.occrp.org/en/scoop/serbian-singer-jelena-karleusa-received-28m-from-state-company-leaked-documents-show
-- photo: https://www.occrp.org/processed/containers/assets/news/jelena-karleusa.jpg/62f0c62143805fa60fcc2dcf4a4e2783/jelena-karleusa.jpg
-- rule score: 11 (tier +3, hidden words +1, controversy words +2, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: Serbian pop star Jelena Karleuša was once a vocal critic of her country’s former president, Aleksandar Vučić, who was voted out this October after 14 years in power. After Karleuša started publicly supporting the government in 2022, she began receiving millions in sponsorship and production deals from a state-owned telecom company.
-
-### 4. Alan Cayetano votes for ‘mistrial’ in Sara Duterte trial, gets counted as abstention
-- key: `7a952d68232b0747`
-- source: Rappler (ground), beat World & Underreported, published 2026-12-17T07:07:44Z
-- carried by: Rappler
-- link: https://www.rappler.com/philippines/alan-peter-cayetano-votes-mistrial-sara-duterte-counted-abstention/
-- photo: https://www.youtube.com/embed/dKFrZU4vMvo
-- rule score: 11 (tier +4, controversy words +2, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: 'The environment, acts, and circumstances from May 11 to present made me conclude that the court is not fit to judge fairly,' says Alan Cayetano
-
-### 5. Court gives lawyers five days to argue fate of Jimmy Odukoya’s bench warrant
-- key: `06a6f96f98d114fc`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-16T20:58:15Z
-- carried by: Premium Times
-- link: https://www.premiumtimesng.com/entertainment/naija-fashion/933019-court-gives-lawyers-five-days-to-argue-fate-of-jimmy-odukoyas-bench-warrant.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2026/12/Jimmy-Odukoya-.png
-- rule score: 11 (tier +4, controversy words +3, few outlets +2, fresh +1, photo +1)
-- status: Unconfirmed until checked
-- text: The judge wants the parties to determine whether the unexecuted warrant would remain valid if the suit from which it arose were struck out. The post Court gives lawyers five days to argue fate of Jimmy Odukoya’s bench warrant appeared first on Premium Times Nigeria .
-
-### 6. The Feds Are Forcing Immigrant Teens Into Indefinite Detention Even After Their Charges Are Dropped
-- key: `aaf741876aa9563e`
-- source: The Intercept (investigative), beat Money & Power, published 2026-12-17T10:00:00Z
-- carried by: The Intercept
-- link: https://theintercept.com/2026/12/17/ice-orr-teen-custody-indefinite-detention-trump/
-- photo: https://theintercept.com/wp-content/uploads/2026/12/habeas-for-kids_TI-edit.jpg?fit=2184%2C1092
-- rule score: 10 (tier +3, controversy words +2, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: ICE shuttled kids living in the U.S. into shelters for unaccompanied minors — which kept them there long after they could have been released. The post The Feds Are Forcing Immigrant Teens Into Indefinite Detention Even After Their Charges Are Dropped appeared first on The Intercept .
-
-### 7. SERAP, editors to challenge Cybercrimes Act as CPJ documents 18 journalists detained or charged
+### 1. SERAP, editors to challenge Cybercrimes Act as CPJ documents 18 journalists detained or charged
 - key: `ea05d8821381a7df`
 - source: Premium Times (ground), beat World & Underreported, published 2026-12-17T18:09:46Z
 - carried by: Premium Times
@@ -125,7 +65,17 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: “The Cybercrimes Act must not become a tool or pretext for silencing dissenting and independent voices or suppressing freedom of expression,” they said. The post SERAP, editors to challenge Cybercrimes Act as CPJ documents 18 journalists detained or charged appeared first on Premium Times Nigeria .
 
-### 8. How appeal court rejected industry practices defence, contract agreements to nail Omokore, former oil officials
+### 2. Pentagon Awarded Fuel Contract to Businessman Implicated in Alleged Fuel Bribery Scheme in Kurdistan
+- key: `2f63268265f64460`
+- source: OCCRP (investigative), beat Money & Power, published 2026-12-17T17:40:00Z
+- carried by: OCCRP
+- link: https://www.occrp.org/en/investigation/pentagon-awarded-fuel-contract-to-businessman-implicated-in-alleged-fuel-bribery-scheme-in-kurdistan
+- photo: https://www.occrp.org/processed/containers/assets/investigations/us-defense-contracts-barzani/banner-us-defence-contracts-barzani-brothers.jpg/a8f32ba49f48f4fc42b68a5b83924866/banner-us-defence-contracts-barzani-brothers.jpg
+- rule score: 11 (tier +3, controversy words +3, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: The Pentagon awarded major contracts in Iraqi Kurdistan to a company cofounded and led by a businessman closely intertwined with the region’s ruling Barzani family. Reporters identified the businessman as a broker for millions of dollars of alleged bribes, which the U.S. Justice Department civil forfeiture claims were paid to one of the Barzanis in a separate deal. He has not been charged with a crime.
+
+### 3. How appeal court rejected industry practices defence, contract agreements to nail Omokore, former oil officials
 - key: `441e920df7e514e9`
 - source: Premium Times (ground), beat World & Underreported, published 2026-12-17T18:02:17Z
 - carried by: Premium Times
@@ -134,6 +84,56 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - rule score: 11 (tier +4, controversy words +2, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
 - text: PREMIUM TIMES found that a crucial part of the appellate court’s reasoning was its rejection of the trial judge’s treatment of the companies’ earlier agreement with NPDC. The post How appeal court rejected industry practices defence, contract agreements to nail Omokore, former oil officials appeared first on Premium Times Nigeria .
+
+### 4. Serbian Singer Jelena Karleuša Received $2.8M From State Company, Leaked Documents Show
+- key: `f26a214b75aac511`
+- source: OCCRP (investigative), beat Money & Power, published 2026-12-17T09:15:00Z
+- carried by: OCCRP
+- link: https://www.occrp.org/en/scoop/serbian-singer-jelena-karleusa-received-28m-from-state-company-leaked-documents-show
+- photo: https://www.occrp.org/processed/containers/assets/news/jelena-karleusa.jpg/62f0c62143805fa60fcc2dcf4a4e2783/jelena-karleusa.jpg
+- rule score: 11 (tier +3, hidden words +1, controversy words +2, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Serbian pop star Jelena Karleuša was once a vocal critic of her country’s former president, Aleksandar Vučić, who was voted out this October after 14 years in power. After Karleuša started publicly supporting the government in 2022, she began receiving millions in sponsorship and production deals from a state-owned telecom company.
+
+### 5. UNMISS documents increase in civilian harm in South Sudan
+- key: `c0d37c849cf36238`
+- source: ReliefWeb (primary), beat World & Underreported, published 2026-12-17T12:26:31Z
+- carried by: ReliefWeb
+- link: https://reliefweb.int/report/south-sudan/unmiss-documents-increase-civilian-harm-south-sudan
+- photo: https://reliefweb.int/sites/default/files/styles/large/public/previews/81/44/81446ef4-4065-4bbf-b581-1b650772cd07.png
+- rule score: 11 (tier +3, controversy words +3, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Country: South Sudan Source: UN Mission in South Sudan Please refer to the attached file. JUBA - The number of civilians affected by conflict-related violence in South Sudan rose by 33 per cent between July and September 2026 compared with the previous quarter, according to a new human rights brief issued by the United Nations Mission in South Sudan (UNMISS). During the reporting period, the Mission documented 140 incidents affecting 1,162 civilians: 515 were killed, 489 injured, 105 abducted and 53 subjected to conflict-related sexual violence. While abductions declined by 13 per cent, killings increased by 37 per cent, injuries by 45 per cent and conflict-related sexual violence by 36 per cent. Warrap recorded the highest number of victims, with 510, or 44 per cent of the national total. This was driven largely by attacks on cattle camps and settlements in Tonj North County. Jonglei...
+
+### 6. Court gives lawyers five days to argue fate of Jimmy Odukoya’s bench warrant
+- key: `06a6f96f98d114fc`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-16T20:58:15Z
+- carried by: Premium Times
+- link: https://www.premiumtimesng.com/entertainment/naija-fashion/933019-court-gives-lawyers-five-days-to-argue-fate-of-jimmy-odukoyas-bench-warrant.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2026/12/Jimmy-Odukoya-.png
+- rule score: 11 (tier +4, controversy words +3, few outlets +2, fresh +1, photo +1)
+- status: Unconfirmed until checked
+- text: The judge wants the parties to determine whether the unexecuted warrant would remain valid if the suit from which it arose were struck out. The post Court gives lawyers five days to argue fate of Jimmy Odukoya’s bench warrant appeared first on Premium Times Nigeria .
+
+### 7. Former Operator of Minnesota-Based Money Transmitter Pleads Guilty to Laundering Drug Proceeds for Notorious Mexican Cartel Following Homeland Security Task Force Investigation
+- key: `d2cf46242f51b2ee`
+- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-17T12:00:00Z
+- carried by: U.S. Department of Justice
+- link: https://www.justice.gov/opa/pr/former-operator-minnesota-based-money-transmitter-pleads-guilty-laundering-drug-proceeds
+- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
+- rule score: 10 (tier +3, controversy words +2, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: A former operator of a Minnesota-based money transmitting business pleaded guilty today for conspiring to launder more than $750,000 in drug proceeds on behalf of the Cártel de Jalisco Nueva Generación (CJNG).
+
+### 8. The Feds Are Forcing Immigrant Teens Into Indefinite Detention Even After Their Charges Are Dropped
+- key: `aaf741876aa9563e`
+- source: The Intercept (investigative), beat Money & Power, published 2026-12-17T10:00:00Z
+- carried by: The Intercept
+- link: https://theintercept.com/2026/12/17/ice-orr-teen-custody-indefinite-detention-trump/
+- photo: https://theintercept.com/wp-content/uploads/2026/12/habeas-for-kids_TI-edit.jpg?fit=2184%2C1092
+- rule score: 10 (tier +3, controversy words +2, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: ICE shuttled kids living in the U.S. into shelters for unaccompanied minors — which kept them there long after they could have been released. The post The Feds Are Forcing Immigrant Teens Into Indefinite Detention Even After Their Charges Are Dropped appeared first on The Intercept .
 
 ### 9. Wisma Putra probing diplomatic officials in Nepal over unlawful collection of bio-medical charges
 - key: `6b29487027cd4436`
@@ -165,7 +165,17 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Senator-judge Migz Zubiri also reiterates his plan to retire from politics after his term ends in 2028
 
-### 12. ‘Avengers Doomsday’ Aesthetic Feels like AI Slop
+### 12. FACT CHECK: Malou Tiquia not CEO of Pulse Asia, contrary to claim
+- key: `ee4470fee59db780`
+- source: Rappler (ground), beat World & Underreported, published 2026-12-17T08:29:33Z
+- carried by: Rappler
+- link: https://www.rappler.com/newsbreak/fact-check/malou-tiquia-not-ceo-pulse-asia/
+- photo: https://www.rappler.com/tachyon/2026/12/fact-check-full-post-25.jpg
+- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Tiquia is not listed among the current officers of Pulse Asia. Instead, she is the founder and chairperson of lobbying and political campaigning firm Publicus Asia Incorporated
+
+### 13. ‘Avengers Doomsday’ Aesthetic Feels like AI Slop
 - key: `0db83a8ff928d66c`
 - source: 404 Media (investigative), beat Science & Tech, published 2026-12-17T14:52:44Z
 - carried by: 404 Media
@@ -174,16 +184,6 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - rule score: 9 (tier +3, controversy words +1, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
 - text: I can't tell the difference between the leaks and the AI-generated slop.
-
-### 13. Former Operator of Minnesota-Based Money Transmitter Pleads Guilty to Laundering Drug Proceeds for Notorious Mexican Cartel Following Homeland Security Task Force Investigation
-- key: `d2cf46242f51b2ee`
-- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-17T12:00:00Z
-- carried by: U.S. Department of Justice
-- link: https://www.justice.gov/opa/pr/former-operator-minnesota-based-money-transmitter-pleads-guilty-laundering-drug-proceeds
-- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
-- rule score: 10 (tier +3, controversy words +2, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: A former operator of a Minnesota-based money transmitting business pleaded guilty today for conspiring to launder more than $750,000 in drug proceeds on behalf of the Cártel de Jalisco Nueva Generación (CJNG).
 
 ### 14. Nevada Man Charged in $56M Medicare Wound Care Fraud Scheme
 - key: `5a92ba5afd79bf66`
@@ -315,17 +315,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: We’re running a big discount on gift subscriptions to 404 Media, for the insatiably curious person in your life.
 
-### 27. Dozens of data brokers broke California’s privacy law
-- key: `35d9adbebbc4c1c4`
-- source: The Markup (investigative), beat Science & Tech, published 2026-12-17T13:00:00Z
-- carried by: The Markup
-- link: https://themarkup.org/privacy/2026/12/17/dozens-of-data-brokers-broke-californias-privacy-law
-- photo: https://mrkp-static-production.themarkup.org/uploads/2026/12/120926-Office-Worker-Istock-MU-01.jpg
-- rule score: 8 (tier +3, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: You told data brokers to delete your personal information. We found out which ones complied.
-
-### 28. Cuban National Sentenced for International Alien Smuggling and Money Laundering Conspiracy
+### 27. Cuban National Sentenced for International Alien Smuggling and Money Laundering Conspiracy
 - key: `d71e879755a0e811`
 - source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-16T12:00:00Z
 - carried by: U.S. Department of Justice
@@ -334,6 +324,16 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - rule score: 8 (tier +3, controversy words +2, few outlets +2, photo +1)
 - status: Unconfirmed until checked
 - text: Yuniel Lima-Santos, 32, a Cuban national and U.S. lawful permanent resident living in Tampa, Florida, was sentenced today to 66 months in prison and three years of supervised release for his role in an international conspiracy involving alien smuggling, asylum fraud, and money laundering.
+
+### 28. Dozens of data brokers broke California’s privacy law
+- key: `35d9adbebbc4c1c4`
+- source: The Markup (investigative), beat Science & Tech, published 2026-12-17T13:00:00Z
+- carried by: The Markup
+- link: https://themarkup.org/privacy/2026/12/17/dozens-of-data-brokers-broke-californias-privacy-law
+- photo: https://mrkp-static-production.themarkup.org/uploads/2026/12/120926-Office-Worker-Istock-MU-01.jpg
+- rule score: 8 (tier +3, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: You told data brokers to delete your personal information. We found out which ones complied.
 
 ### 29. How we tested California's data deletion request tool to see how data brokers responded
 - key: `a0d9d81e2c74fbd5`

@@ -1,9 +1,9 @@
 {
-  "shortlist_id": "2026-12-17T12:52Z",
-  "made_at": "2026-12-17T12:52:16Z",
+  "shortlist_id": "2026-12-17T13:34Z",
+  "made_at": "2026-12-17T13:34:18Z",
   "pick_count": 12,
   "how_to_pick": "Read PICKS.md on the main branch. Pick up to pick_count stories, best first, write picks.json on the news-picks branch, add a line to PICKS-LOG.md there, push.",
-  "candidate_count": 309,
+  "candidate_count": 316,
   "candidates": [
     {
       "key": "f26a214b75aac511",
@@ -147,34 +147,6 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "e3c6eeadafbe1964",
-      "title": "SC ruling paves way for Junjun Binay’s political comeback",
-      "text": "The Supreme Court reverses the Court of Appeals ruling that found the former Makati mayor guilty of administrative charges stemming from the Makati Science High School building project",
-      "source": "Rappler",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-16T12:54:33Z",
-      "url": "https://www.rappler.com/philippines/metro-manila/supreme-court-clears-junjun-binay-administrative-charges-makati-school-building/",
-      "image_url": "https://www.rappler.com/tachyon/2026/08/supreme-court.jpeg",
-      "carried_by": [
-        "Rappler"
-      ],
-      "rule_score": 11,
-      "why_ranked": {
-        "tier": 4,
-        "controversy words": 3,
-        "few outlets": 2,
-        "fresh": 1,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
       "key": "aaf741876aa9563e",
       "title": "The Feds Are Forcing Immigrant Teens Into Indefinite Detention Even After Their Charges Are Dropped",
       "text": "ICE shuttled kids living in the U.S. into shelters for unaccompanied minors — which kept them there long after they could have been released. The post The Feds Are Forcing Immigrant Teens Into Indefinite Detention Even After Their Charges Are Dropped appeared first on The Intercept .",
@@ -203,24 +175,24 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "a8dcf36443128ef8",
-      "title": "Killers, Kidnappers, and War Criminals: Inside the Mercenary Pipeline from Colombia to Sudan",
-      "text": "Leaked Somali travel records and Colombian judicial documents show how dozens of Colombian men with violent criminal records or facing prosecution for serious crimes — including for extrajudicial killings and other war crimes — ended up at a key staging post for mercenaries en route to fight in Sudan’s bloody civil war.",
-      "source": "OCCRP",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-15T13:00:00Z",
-      "url": "https://www.occrp.org/en/investigation/killers-kidnappers-and-war-criminals-inside-the-mercenary-pipeline-from-colombia-to-sudan",
-      "image_url": "https://www.occrp.org/processed/containers/assets/investigations/colombia-sudan/merceries_header_final.jpg/128cd610edf0512f6ba6caa0aa3615d7/merceries_header_final.jpg",
+      "key": "c0d37c849cf36238",
+      "title": "UNMISS documents increase in civilian harm in South Sudan",
+      "text": "Country: South Sudan Source: UN Mission in South Sudan Please refer to the attached file. JUBA - The number of civilians affected by conflict-related violence in South Sudan rose by 33 per cent between July and September 2026 compared with the previous quarter, according to a new human rights brief issued by the United Nations Mission in South Sudan (UNMISS). During the reporting period, the Mission documented 140 incidents affecting 1,162 civilians: 515 were killed, 489 injured, 105 abducted and 53 subjected to conflict-related sexual violence. While abductions declined by 13 per cent, killings increased by 37 per cent, injuries by 45 per cent and conflict-related sexual violence by 36 per cent. Warrap recorded the highest number of victims, with 510, or 44 per cent of the national total. This was driven largely by attacks on cattle camps and settlements in Tonj North County. Jonglei...",
+      "source": "ReliefWeb",
+      "source_kind": "primary",
+      "beat": "World & Underreported",
+      "published": "2026-12-17T12:26:31Z",
+      "url": "https://reliefweb.int/report/south-sudan/unmiss-documents-increase-civilian-harm-south-sudan",
+      "image_url": "https://reliefweb.int/sites/default/files/styles/large/public/previews/81/44/81446ef4-4065-4bbf-b581-1b650772cd07.png",
       "carried_by": [
-        "OCCRP"
+        "ReliefWeb"
       ],
-      "rule_score": 10,
+      "rule_score": 11,
       "why_ranked": {
         "tier": 3,
-        "hidden words": 1,
         "controversy words": 3,
         "few outlets": 2,
+        "fresh": 2,
         "photo": 1
       },
       "found_by": "feed",
@@ -369,33 +341,6 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "227762c8fd05f840",
-      "title": "3 Illegal Alien MS-13 Members Sentenced to Life in Prison for Murder Spree Across California and Nevada Following Homeland Security Task Force Investigation",
-      "text": "Today, a federal District Court judge in the District of Nevada sentenced the third of three illegal aliens convicted by a federal jury earlier this year of conspiracy to participate in a racketeering enterprise involving murders and attempted murder, as well as murder in aid of racketeering, kidnapping in aid of racketeering, attempted murder in aid of racketeering, and related gun offenses. Each of the three men, Luis Reynaldo Reyes-Castillo, 30, also known as “Molesto,” of El Salvador; David Arturo Perez-Manchame, 27, also known as “Herbi,” of Honduras; and Joel Vargas-Escobar, 30, also known as “Momia,” of El Salvador, received life sentences.",
-      "source": "U.S. Department of Justice",
-      "source_kind": "primary",
-      "beat": "Courts & Filings",
-      "published": "2026-12-16T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/3-illegal-alien-ms-13-members-sentenced-life-prison-murder-spree-across-california-and",
-      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
-      "carried_by": [
-        "U.S. Department of Justice"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 3,
-        "few outlets": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
       "key": "5afb4ff13299269e",
       "title": "The New York Times Is Eagerly Laundering a Post-Netanyahu Israel",
       "text": "Top Democrats, joined by elite media, are exploiting Eisenkot’s victory to blunt calls for a real change in U.S.–Israel policy. The post The New York Times Is Eagerly Laundering a Post-Netanyahu Israel appeared first on The Intercept .",
@@ -424,14 +369,14 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "dca06e39bf93b8d3",
-      "title": "MacDill Air Force Base Bomber Arrested",
-      "text": "A Florida resident who fled to China after being charged with planting an explosive device at MacDill Air Force Base in March has been arrested by the FBI and appeared in federal court in Tampa to face charges.",
+      "key": "227762c8fd05f840",
+      "title": "3 Illegal Alien MS-13 Members Sentenced to Life in Prison for Murder Spree Across California and Nevada Following Homeland Security Task Force Investigation",
+      "text": "Today, a federal District Court judge in the District of Nevada sentenced the third of three illegal aliens convicted by a federal jury earlier this year of conspiracy to participate in a racketeering enterprise involving murders and attempted murder, as well as murder in aid of racketeering, kidnapping in aid of racketeering, attempted murder in aid of racketeering, and related gun offenses. Each of the three men, Luis Reynaldo Reyes-Castillo, 30, also known as “Molesto,” of El Salvador; David Arturo Perez-Manchame, 27, also known as “Herbi,” of Honduras; and Joel Vargas-Escobar, 30, also known as “Momia,” of El Salvador, received life sentences.",
       "source": "U.S. Department of Justice",
       "source_kind": "primary",
       "beat": "Courts & Filings",
       "published": "2026-12-16T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/macdill-air-force-base-bomber-arrested",
+      "url": "https://www.justice.gov/opa/pr/3-illegal-alien-ms-13-members-sentenced-life-prison-murder-spree-across-california-and",
       "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
       "carried_by": [
         "U.S. Department of Justice"
@@ -469,6 +414,33 @@
         "controversy words": 1,
         "few outlets": 2,
         "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "dca06e39bf93b8d3",
+      "title": "MacDill Air Force Base Bomber Arrested",
+      "text": "A Florida resident who fled to China after being charged with planting an explosive device at MacDill Air Force Base in March has been arrested by the FBI and appeared in federal court in Tampa to face charges.",
+      "source": "U.S. Department of Justice",
+      "source_kind": "primary",
+      "beat": "Courts & Filings",
+      "published": "2026-12-16T12:00:00Z",
+      "url": "https://www.justice.gov/opa/pr/macdill-air-force-base-bomber-arrested",
+      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
+      "carried_by": [
+        "U.S. Department of Justice"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 3,
+        "few outlets": 2,
         "photo": 1
       },
       "found_by": "feed",
@@ -561,6 +533,60 @@
       "confirmation": "Unconfirmed"
     },
     {
+      "key": "35d9adbebbc4c1c4",
+      "title": "Dozens of data brokers broke California’s privacy law",
+      "text": "You told data brokers to delete your personal information. We found out which ones complied.",
+      "source": "The Markup",
+      "source_kind": "investigative",
+      "beat": "Science & Tech",
+      "published": "2026-12-17T13:00:00Z",
+      "url": "https://themarkup.org/privacy/2026/12/17/dozens-of-data-brokers-broke-californias-privacy-law",
+      "image_url": "https://mrkp-static-production.themarkup.org/uploads/2026/12/120926-Office-Worker-Istock-MU-01.jpg",
+      "carried_by": [
+        "The Markup"
+      ],
+      "rule_score": 8,
+      "why_ranked": {
+        "tier": 3,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "a0d9d81e2c74fbd5",
+      "title": "How we tested California's data deletion request tool to see how data brokers responded",
+      "text": "CalMatters led a group of volunteers in an effort to test the state's data deletion request tool and gauge how data brokers responded. We found that not all data brokers took action with those requests.",
+      "source": "The Markup",
+      "source_kind": "investigative",
+      "beat": "Science & Tech",
+      "published": "2026-12-17T13:00:00Z",
+      "url": "https://themarkup.org/show-your-work/2026/12/17/how-we-tested-californias-data-deletion-request-tool-to-see-how-data-brokers-responded",
+      "image_url": "https://mrkp-static-production.themarkup.org/uploads/2026/12/120926-Office-Worker-Istock-SYW-MU-01.jpg",
+      "carried_by": [
+        "The Markup"
+      ],
+      "rule_score": 8,
+      "why_ranked": {
+        "tier": 3,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
       "key": "7bb8044e0335cb4a",
       "title": "Cryptography Research Ban from OpenAI and Anthropic Doesn’t Make Us Safer",
       "text": "Recently news broke about cryptographic weaknesses , discovered independently by OpenAI and Anthropic. The details of the weaknesses are still a secret, but those who secure the internet ( including EFF and Let’s Encrypt ) have been hastening to upgrade to newer, stronger algorithms. Meanwhile, the two AI companies involved have issued a joint statement that they are “increasing safeguards around our commercial and internal models to prevent them from helping to develop new attacks on widely used cryptography.” In computer security, finding weaknesses isn’t just a means to attack systems, it’s also a means to make them stronger. A cryptographer who develops a new attack on a cryptosystem and publishes it makes the world safer, both because the attack may inspire future, better systems, and because users and deployers will upgrade to those new systems faster. At the same time, it’s true...",
@@ -607,6 +633,33 @@
         "tier": 3,
         "controversy words": 2,
         "few outlets": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "fc0fe7a7803025bf",
+      "title": "Update following Nicqui Galaktiou complaint to the Press Ombud",
+      "text": "AmaBhungane apologises to Nicqui Galaktiou Inc Attorneys and Nicqui Galaktiou. The Press Council of South Africa has directed the amaBhungane Centre for Investigative Journalism to apologise to Nicqui Galaktiou Inc and Nicqui Galaktiou, for stating in an article published on... The post Update following Nicqui Galaktiou complaint to the Press Ombud appeared first on AmaBhungane Centre for Investigative Journalism .",
+      "source": "amaBhungane",
+      "source_kind": "ground",
+      "beat": "Money & Power",
+      "published": "2026-12-17T12:35:02Z",
+      "url": "https://amabhungane.org/update-following-nicqui-galaktiou-complaint-to-the-press-ombud/",
+      "image_url": "https://i0.wp.com/amabhungane.org/wp-content/uploads/2025/05/Untitled-design-9.png?fit=940%2C788&#038;quality=80&#038;ssl=1",
+      "carried_by": [
+        "amaBhungane"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 4,
+        "few outlets": 2,
+        "fresh": 2,
         "photo": 1
       },
       "found_by": "feed",
@@ -671,34 +724,6 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "85d3f0fbba1fc016",
-      "title": "An ‘erosion of science’? Editor resigned after journal published paper authored by river",
-      "text": "H-index, or H2O-index? A 2023 paper in PLOS Water lists a river in Australia as its first author. When Constantino Carlos Reyes-Aldasoro found this out a few months ago, he resigned from his position on the editorial of PLOS ONE, a related publication. “This is an erosion of science,” he told Retraction Watch in an … Continue reading An ‘erosion of science’? Editor resigned after journal published paper authored by river",
-      "source": "Retraction Watch",
-      "source_kind": "independent",
-      "beat": "Science & Tech",
-      "published": "2026-12-16T13:00:00Z",
-      "url": "https://retractionwatch.com/2026/12/16/editor-resigned-after-journal-published-paper-authored-by-river/",
-      "image_url": "https://retractionwatch.com/wp-content/uploads/2026/12/Martuwarra-River-edited.jpg",
-      "carried_by": [
-        "Retraction Watch"
-      ],
-      "rule_score": 7,
-      "why_ranked": {
-        "tier": 2,
-        "controversy words": 1,
-        "few outlets": 2,
-        "fresh": 1,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
       "key": "961b2db6e233fc7c",
       "title": "Licensed Psychotherapist Pleads Guilty to Making False Statements in Connection with Medicaid Fraud Scheme",
       "text": "A New Jersey psychotherapist pleaded guilty today in the District of Vermont for making false statements in connection with the submission of approximately $895,479 in fraudulent claims to Medicaid.",
@@ -726,21 +751,22 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "a56352917bac781b",
-      "title": "Impact: Apple Delays AI Always Listening Features",
-      "text": "Apple delays its AI listening features after 404 Media's reporting; the wild reason cops use Flock; and ICE's heart emojis.",
-      "source": "404 Media",
-      "source_kind": "investigative",
+      "key": "85d3f0fbba1fc016",
+      "title": "An ‘erosion of science’? Editor resigned after journal published paper authored by river",
+      "text": "H-index, or H2O-index? A 2023 paper in PLOS Water lists a river in Australia as its first author. When Constantino Carlos Reyes-Aldasoro found this out a few months ago, he resigned from his position on the editorial of PLOS ONE, a related publication. “This is an erosion of science,” he told Retraction Watch in an … Continue reading An ‘erosion of science’? Editor resigned after journal published paper authored by river",
+      "source": "Retraction Watch",
+      "source_kind": "independent",
       "beat": "Science & Tech",
-      "published": "2026-12-15T14:47:00Z",
-      "url": "https://www.404media.co/impact-apple-delays-ai-always-listening-features/",
-      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/06.jpg",
+      "published": "2026-12-16T13:00:00Z",
+      "url": "https://retractionwatch.com/2026/12/16/editor-resigned-after-journal-published-paper-authored-by-river/",
+      "image_url": "https://retractionwatch.com/wp-content/uploads/2026/12/Martuwarra-River-edited.jpg",
       "carried_by": [
-        "404 Media"
+        "Retraction Watch"
       ],
       "rule_score": 6,
       "why_ranked": {
-        "tier": 3,
+        "tier": 2,
+        "controversy words": 1,
         "few outlets": 2,
         "photo": 1
       },
@@ -778,47 +804,21 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "c5a49f89ee9311f5",
-      "title": "CryptoFX: Ismael Zarco Sanchez et al.",
-      "text": "CryptoFX: Ismael Zarco Sanchez et al.",
-      "source": "SEC litigation releases",
-      "source_kind": "primary",
-      "beat": "Courts & Filings",
-      "published": "2026-12-16T21:34:07Z",
-      "url": "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26719",
-      "image_url": null,
+      "key": "a56352917bac781b",
+      "title": "Impact: Apple Delays AI Always Listening Features",
+      "text": "Apple delays its AI listening features after 404 Media's reporting; the wild reason cops use Flock; and ICE's heart emojis.",
+      "source": "404 Media",
+      "source_kind": "investigative",
+      "beat": "Science & Tech",
+      "published": "2026-12-15T14:47:00Z",
+      "url": "https://www.404media.co/impact-apple-delays-ai-always-listening-features/",
+      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/06.jpg",
       "carried_by": [
-        "SEC litigation releases"
+        "404 Media"
       ],
       "rule_score": 6,
       "why_ranked": {
         "tier": 3,
-        "few outlets": 2,
-        "fresh": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "86ebb19867285ca6",
-      "title": "Journal editors launch ‘soft strike,’ citing lack of editorial independence from Springer Nature",
-      "text": "The editorial board of the Journal of International Relations and Development has announced a “soft strike” because the journal “can no longer guarantee the independent conduct of its editorial work” from its publisher, Springer Nature. In a December 14 letter, the editorial board — three co-editors-in-chief, seven associate editors and a managing editor — expressed … Continue reading Journal editors launch ‘soft strike,’ citing lack of editorial independence from Springer Nature",
-      "source": "Retraction Watch",
-      "source_kind": "independent",
-      "beat": "Science & Tech",
-      "published": "2026-12-15T18:24:04Z",
-      "url": "https://retractionwatch.com/2026/12/15/journal-international-relations-development-editors-soft-strike-editorial-independence-springer-nature/",
-      "image_url": "https://retractionwatch.com/wp-content/uploads/2026/12/Journal-of-International-Relations-and-Development-cover.jpeg",
-      "carried_by": [
-        "Retraction Watch"
-      ],
-      "rule_score": 5,
-      "why_ranked": {
-        "tier": 2,
         "few outlets": 2,
         "photo": 1
       },

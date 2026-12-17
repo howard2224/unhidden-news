@@ -1,6 +1,6 @@
-# Unhidden News shortlist 2026-12-17T12:52Z
+# Unhidden News shortlist 2026-12-17T13:34Z
 
-Made 2026-12-17T12:52:16Z by the rules in `pipeline/rules.json` (no AI). 30 of 309 new finds. Full instructions: `PICKS.md` on the `main` branch.
+Made 2026-12-17T13:34:18Z by the rules in `pipeline/rules.json` (no AI). 30 of 316 new finds. Full instructions: `PICKS.md` on the `main` branch.
 
 ## Your job: pick up to 12 stories, best first
 
@@ -105,17 +105,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The judge wants the parties to determine whether the unexecuted warrant would remain valid if the suit from which it arose were struck out. The post Court gives lawyers five days to argue fate of Jimmy Odukoya’s bench warrant appeared first on Premium Times Nigeria .
 
-### 6. SC ruling paves way for Junjun Binay’s political comeback
-- key: `e3c6eeadafbe1964`
-- source: Rappler (ground), beat World & Underreported, published 2026-12-16T12:54:33Z
-- carried by: Rappler
-- link: https://www.rappler.com/philippines/metro-manila/supreme-court-clears-junjun-binay-administrative-charges-makati-school-building/
-- photo: https://www.rappler.com/tachyon/2026/08/supreme-court.jpeg
-- rule score: 11 (tier +4, controversy words +3, few outlets +2, fresh +1, photo +1)
-- status: Unconfirmed until checked
-- text: The Supreme Court reverses the Court of Appeals ruling that found the former Makati mayor guilty of administrative charges stemming from the Makati Science High School building project
-
-### 7. The Feds Are Forcing Immigrant Teens Into Indefinite Detention Even After Their Charges Are Dropped
+### 6. The Feds Are Forcing Immigrant Teens Into Indefinite Detention Even After Their Charges Are Dropped
 - key: `aaf741876aa9563e`
 - source: The Intercept (investigative), beat Money & Power, published 2026-12-17T10:00:00Z
 - carried by: The Intercept
@@ -125,17 +115,17 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: ICE shuttled kids living in the U.S. into shelters for unaccompanied minors — which kept them there long after they could have been released. The post The Feds Are Forcing Immigrant Teens Into Indefinite Detention Even After Their Charges Are Dropped appeared first on The Intercept .
 
-### 8. Killers, Kidnappers, and War Criminals: Inside the Mercenary Pipeline from Colombia to Sudan
-- key: `a8dcf36443128ef8`
-- source: OCCRP (investigative), beat Money & Power, published 2026-12-15T13:00:00Z
-- carried by: OCCRP
-- link: https://www.occrp.org/en/investigation/killers-kidnappers-and-war-criminals-inside-the-mercenary-pipeline-from-colombia-to-sudan
-- photo: https://www.occrp.org/processed/containers/assets/investigations/colombia-sudan/merceries_header_final.jpg/128cd610edf0512f6ba6caa0aa3615d7/merceries_header_final.jpg
-- rule score: 10 (tier +3, hidden words +1, controversy words +3, few outlets +2, photo +1)
+### 7. UNMISS documents increase in civilian harm in South Sudan
+- key: `c0d37c849cf36238`
+- source: ReliefWeb (primary), beat World & Underreported, published 2026-12-17T12:26:31Z
+- carried by: ReliefWeb
+- link: https://reliefweb.int/report/south-sudan/unmiss-documents-increase-civilian-harm-south-sudan
+- photo: https://reliefweb.int/sites/default/files/styles/large/public/previews/81/44/81446ef4-4065-4bbf-b581-1b650772cd07.png
+- rule score: 11 (tier +3, controversy words +3, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
-- text: Leaked Somali travel records and Colombian judicial documents show how dozens of Colombian men with violent criminal records or facing prosecution for serious crimes — including for extrajudicial killings and other war crimes — ended up at a key staging post for mercenaries en route to fight in Sudan’s bloody civil war.
+- text: Country: South Sudan Source: UN Mission in South Sudan Please refer to the attached file. JUBA - The number of civilians affected by conflict-related violence in South Sudan rose by 33 per cent between July and September 2026 compared with the previous quarter, according to a new human rights brief issued by the United Nations Mission in South Sudan (UNMISS). During the reporting period, the Mission documented 140 incidents affecting 1,162 civilians: 515 were killed, 489 injured, 105 abducted and 53 subjected to conflict-related sexual violence. While abductions declined by 13 per cent, killings increased by 37 per cent, injuries by 45 per cent and conflict-related sexual violence by 36 per cent. Warrap recorded the highest number of victims, with 510, or 44 per cent of the national total. This was driven largely by attacks on cattle camps and settlements in Tonj North County. Jonglei...
 
-### 9. Expose, sack and charge plotters - even if one is DPM, says DAP MP
+### 8. Expose, sack and charge plotters - even if one is DPM, says DAP MP
 - key: `82995975bac2d13d`
 - source: Malaysiakini (ground), beat World & Underreported, published 2026-12-17T10:27:54Z
 - carried by: Malaysiakini
@@ -145,7 +135,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Rayer calls for disclosure of identities, probe under Section 124B of Penal Code.
 
-### 10. Emotional Zubiri casts crucial 14th vote in Sara Duterte trial
+### 9. Emotional Zubiri casts crucial 14th vote in Sara Duterte trial
 - key: `91bc77c1fffde252`
 - source: Rappler (ground), beat World & Underreported, published 2026-12-17T09:51:48Z
 - carried by: Rappler
@@ -155,7 +145,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Senator-judge Migz Zubiri also reiterates his plan to retire from politics after his term ends in 2028
 
-### 11. FACT CHECK: Malou Tiquia not CEO of Pulse Asia, contrary to claim
+### 10. FACT CHECK: Malou Tiquia not CEO of Pulse Asia, contrary to claim
 - key: `ee4470fee59db780`
 - source: Rappler (ground), beat World & Underreported, published 2026-12-17T08:29:33Z
 - carried by: Rappler
@@ -165,7 +155,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Tiquia is not listed among the current officers of Pulse Asia. Instead, she is the founder and chairperson of lobbying and political campaigning firm Publicus Asia Incorporated
 
-### 12. Nevada Man Charged in $56M Medicare Wound Care Fraud Scheme
+### 11. Nevada Man Charged in $56M Medicare Wound Care Fraud Scheme
 - key: `5a92ba5afd79bf66`
 - source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-16T12:00:00Z
 - carried by: U.S. Department of Justice
@@ -175,7 +165,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: A federal grand jury in the Northern District of Illinois returned an indictment yesterday charging Dell John Navata, 54, of Las Vegas, Nevada, with a $56 million scheme to defraud Medicare by billing for expensive amniotic wound allografts that were either never applied to patients or were applied to patients by people posing as medical professionals.
 
-### 13. Justice Department Sues the City of Houston for Refusing to Notify Federal Immigration Enforcement About Illegal Aliens
+### 12. Justice Department Sues the City of Houston for Refusing to Notify Federal Immigration Enforcement About Illegal Aliens
 - key: `645a078ff080b472`
 - source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-16T12:00:00Z
 - carried by: U.S. Department of Justice
@@ -184,6 +174,16 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - rule score: 9 (tier +3, controversy words +3, few outlets +2, photo +1)
 - status: Unconfirmed until checked
 - text: The Justice Department has filed a lawsuit against the City of Houston over its Executive Order No. 1-74, which forbids Houston police officers from contacting Immigration and Customs Enforcement about illegal aliens with outstanding federal immigration warrants.
+
+### 13. The New York Times Is Eagerly Laundering a Post-Netanyahu Israel
+- key: `5afb4ff13299269e`
+- source: The Intercept (investigative), beat Money & Power, published 2026-12-17T11:00:00Z
+- carried by: The Intercept
+- link: https://theintercept.com/2026/12/17/eisenkot-netanyahu-israel-change-democrats/
+- photo: https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2309214146-e1797364307848.jpg?fit=4414%2C2207
+- rule score: 9 (tier +3, controversy words +1, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Top Democrats, joined by elite media, are exploiting Eisenkot’s victory to blunt calls for a real change in U.S.–Israel policy. The post The New York Times Is Eagerly Laundering a Post-Netanyahu Israel appeared first on The Intercept .
 
 ### 14. 3 Illegal Alien MS-13 Members Sentenced to Life in Prison for Murder Spree Across California and Nevada Following Homeland Security Task Force Investigation
 - key: `227762c8fd05f840`
@@ -195,15 +195,15 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Today, a federal District Court judge in the District of Nevada sentenced the third of three illegal aliens convicted by a federal jury earlier this year of conspiracy to participate in a racketeering enterprise involving murders and attempted murder, as well as murder in aid of racketeering, kidnapping in aid of racketeering, attempted murder in aid of racketeering, and related gun offenses. Each of the three men, Luis Reynaldo Reyes-Castillo, 30, also known as “Molesto,” of El Salvador; David Arturo Perez-Manchame, 27, also known as “Herbi,” of Honduras; and Joel Vargas-Escobar, 30, also known as “Momia,” of El Salvador, received life sentences.
 
-### 15. The New York Times Is Eagerly Laundering a Post-Netanyahu Israel
-- key: `5afb4ff13299269e`
-- source: The Intercept (investigative), beat Money & Power, published 2026-12-17T11:00:00Z
+### 15. Second Pretti Shooter Dodged Charges Because Feds Refused to Hand Over Docs to Minnesota
+- key: `78d0ff549c7adba9`
+- source: The Intercept (investigative), beat Money & Power, published 2026-12-17T09:30:00Z
 - carried by: The Intercept
-- link: https://theintercept.com/2026/12/17/eisenkot-netanyahu-israel-change-democrats/
-- photo: https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2309214146-e1797364307848.jpg?fit=4414%2C2207
+- link: https://theintercept.com/2026/12/17/alex-pretti-charges-raymundo-gutierrez/
+- photo: https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2263567033-e1797465475203.jpg?fit=6725%2C3362
 - rule score: 9 (tier +3, controversy words +1, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
-- text: Top Democrats, joined by elite media, are exploiting Eisenkot’s victory to blunt calls for a real change in U.S.–Israel policy. The post The New York Times Is Eagerly Laundering a Post-Netanyahu Israel appeared first on The Intercept .
+- text: Local authorities couldn’t make a decision on charging Raymundo Gutierrez because the feds didn’t share information. A new bill in Congress would make them. The post Second Pretti Shooter Dodged Charges Because Feds Refused to Hand Over Docs to Minnesota appeared first on The Intercept .
 
 ### 16. MacDill Air Force Base Bomber Arrested
 - key: `dca06e39bf93b8d3`
@@ -215,17 +215,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: A Florida resident who fled to China after being charged with planting an explosive device at MacDill Air Force Base in March has been arrested by the FBI and appeared in federal court in Tampa to face charges.
 
-### 17. Second Pretti Shooter Dodged Charges Because Feds Refused to Hand Over Docs to Minnesota
-- key: `78d0ff549c7adba9`
-- source: The Intercept (investigative), beat Money & Power, published 2026-12-17T09:30:00Z
-- carried by: The Intercept
-- link: https://theintercept.com/2026/12/17/alex-pretti-charges-raymundo-gutierrez/
-- photo: https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2263567033-e1797465475203.jpg?fit=6725%2C3362
-- rule score: 9 (tier +3, controversy words +1, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: Local authorities couldn’t make a decision on charging Raymundo Gutierrez because the feds didn’t share information. A new bill in Congress would make them. The post Second Pretti Shooter Dodged Charges Because Feds Refused to Hand Over Docs to Minnesota appeared first on The Intercept .
-
-### 18. SEC Charges Investment Adviser RTW with Repeat Beneficial Ownership Reporting Violations During Contested Director Election
+### 17. SEC Charges Investment Adviser RTW with Repeat Beneficial Ownership Reporting Violations During Contested Director Election
 - key: `5576d54b5e25b8ab`
 - source: SEC (primary), beat Money & Power, published 2026-12-16T14:30:24Z
 - carried by: SEC
@@ -235,7 +225,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The Securities and Exchange Commission today announced settled charges against RTW Investments LP, a registered investment adviser, for failing to disclose significant beneficial ownership positions in Masimo Corporation that it acquired for the purpose…
 
-### 19. Cyprus Clears Russian Lobby Group of Swaying 2016 Sanctions Vote
+### 18. Cyprus Clears Russian Lobby Group of Swaying 2016 Sanctions Vote
 - key: `6c1b989245d8a6db`
 - source: OCCRP (investigative), beat Money & Power, published 2026-12-15T19:05:00Z
 - carried by: OCCRP
@@ -245,7 +235,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: An anti-corruption investigation found no evidence linking a 15,000 euro donation or Russian lobbying to Cyprus’s 2016 parliamentary vote to lift Moscow sanctions, despite leaked emails and OCCRP reporting raising red flags.
 
-### 20. Croatian Economist, “Anti-Corruption Crusader” to Settle With US regulator
+### 19. Croatian Economist, “Anti-Corruption Crusader” to Settle With US regulator
 - key: `ea2f40160163fac1`
 - source: OCCRP (investigative), beat Money & Power, published 2026-12-15T15:38:00Z
 - carried by: OCCRP
@@ -255,7 +245,27 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The Croatian anti-graft advocate agreed to settle SEC allegations that he raised more than $48 million through a “fraudulent scheme” at his New York hedge fund, after a federal indictment on fraud charges.
 
-### 21. Cryptography Research Ban from OpenAI and Anthropic Doesn’t Make Us Safer
+### 20. Dozens of data brokers broke California’s privacy law
+- key: `35d9adbebbc4c1c4`
+- source: The Markup (investigative), beat Science & Tech, published 2026-12-17T13:00:00Z
+- carried by: The Markup
+- link: https://themarkup.org/privacy/2026/12/17/dozens-of-data-brokers-broke-californias-privacy-law
+- photo: https://mrkp-static-production.themarkup.org/uploads/2026/12/120926-Office-Worker-Istock-MU-01.jpg
+- rule score: 8 (tier +3, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: You told data brokers to delete your personal information. We found out which ones complied.
+
+### 21. How we tested California's data deletion request tool to see how data brokers responded
+- key: `a0d9d81e2c74fbd5`
+- source: The Markup (investigative), beat Science & Tech, published 2026-12-17T13:00:00Z
+- carried by: The Markup
+- link: https://themarkup.org/show-your-work/2026/12/17/how-we-tested-californias-data-deletion-request-tool-to-see-how-data-brokers-responded
+- photo: https://mrkp-static-production.themarkup.org/uploads/2026/12/120926-Office-Worker-Istock-SYW-MU-01.jpg
+- rule score: 8 (tier +3, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: CalMatters led a group of volunteers in an effort to test the state's data deletion request tool and gauge how data brokers responded. We found that not all data brokers took action with those requests.
+
+### 22. Cryptography Research Ban from OpenAI and Anthropic Doesn’t Make Us Safer
 - key: `7bb8044e0335cb4a`
 - source: EFF (independent), beat Science & Tech, published 2026-12-16T20:20:49Z
 - carried by: EFF
@@ -265,7 +275,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Recently news broke about cryptographic weaknesses , discovered independently by OpenAI and Anthropic. The details of the weaknesses are still a secret, but those who secure the internet ( including EFF and Let’s Encrypt ) have been hastening to upgrade to newer, stronger algorithms. Meanwhile, the two AI companies involved have issued a joint statement that they are “increasing safeguards around our commercial and internal models to prevent them from helping to develop new attacks on widely used cryptography.” In computer security, finding weaknesses isn’t just a means to attack systems, it’s also a means to make them stronger. A cryptographer who develops a new attack on a cryptosystem and publishes it makes the world safer, both because the attack may inspire future, better systems, and because users and deployers will upgrade to those new systems faster. At the same time, it’s true...
 
-### 22. Cuban National Sentenced for International Alien Smuggling and Money Laundering Conspiracy
+### 23. Cuban National Sentenced for International Alien Smuggling and Money Laundering Conspiracy
 - key: `d71e879755a0e811`
 - source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-16T12:00:00Z
 - carried by: U.S. Department of Justice
@@ -275,7 +285,17 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Yuniel Lima-Santos, 32, a Cuban national and U.S. lawful permanent resident living in Tampa, Florida, was sentenced today to 66 months in prison and three years of supervised release for his role in an international conspiracy involving alien smuggling, asylum fraud, and money laundering.
 
-### 23. Take a picture, it lasts longer
+### 24. Update following Nicqui Galaktiou complaint to the Press Ombud
+- key: `fc0fe7a7803025bf`
+- source: amaBhungane (ground), beat Money & Power, published 2026-12-17T12:35:02Z
+- carried by: amaBhungane
+- link: https://amabhungane.org/update-following-nicqui-galaktiou-complaint-to-the-press-ombud/
+- photo: https://i0.wp.com/amabhungane.org/wp-content/uploads/2025/05/Untitled-design-9.png?fit=940%2C788&#038;quality=80&#038;ssl=1
+- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: AmaBhungane apologises to Nicqui Galaktiou Inc Attorneys and Nicqui Galaktiou. The Press Council of South Africa has directed the amaBhungane Centre for Investigative Journalism to apologise to Nicqui Galaktiou Inc and Nicqui Galaktiou, for stating in an article published on... The post Update following Nicqui Galaktiou complaint to the Press Ombud appeared first on AmaBhungane Centre for Investigative Journalism .
+
+### 25. Take a picture, it lasts longer
 - key: `1239bbdf7b4acd25`
 - source: 404 Media (investigative), beat Science & Tech, published 2026-12-16T16:20:19Z
 - carried by: 404 Media
@@ -285,7 +305,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: A big announcement from Kodak, this week's pod, cool news out of Toronto and more.
 
-### 24. ‘No One Can Hack Microfilm:’ Kodak Resurrects 500-Year Analog Archival Format Amid AI Threat
+### 26. ‘No One Can Hack Microfilm:’ Kodak Resurrects 500-Year Analog Archival Format Amid AI Threat
 - key: `4f0baff1ba357130`
 - source: 404 Media (investigative), beat Science & Tech, published 2026-12-16T14:45:02Z
 - carried by: 404 Media
@@ -295,17 +315,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: New scanning techniques and machines are making microfilm archives more accessible.
 
-### 25. An ‘erosion of science’? Editor resigned after journal published paper authored by river
-- key: `85d3f0fbba1fc016`
-- source: Retraction Watch (independent), beat Science & Tech, published 2026-12-16T13:00:00Z
-- carried by: Retraction Watch
-- link: https://retractionwatch.com/2026/12/16/editor-resigned-after-journal-published-paper-authored-by-river/
-- photo: https://retractionwatch.com/wp-content/uploads/2026/12/Martuwarra-River-edited.jpg
-- rule score: 7 (tier +2, controversy words +1, few outlets +2, fresh +1, photo +1)
-- status: Unconfirmed until checked
-- text: H-index, or H2O-index? A 2023 paper in PLOS Water lists a river in Australia as its first author. When Constantino Carlos Reyes-Aldasoro found this out a few months ago, he resigned from his position on the editorial of PLOS ONE, a related publication. “This is an erosion of science,” he told Retraction Watch in an … Continue reading An ‘erosion of science’? Editor resigned after journal published paper authored by river
-
-### 26. Licensed Psychotherapist Pleads Guilty to Making False Statements in Connection with Medicaid Fraud Scheme
+### 27. Licensed Psychotherapist Pleads Guilty to Making False Statements in Connection with Medicaid Fraud Scheme
 - key: `961b2db6e233fc7c`
 - source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-16T12:00:00Z
 - carried by: U.S. Department of Justice
@@ -315,17 +325,17 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: A New Jersey psychotherapist pleaded guilty today in the District of Vermont for making false statements in connection with the submission of approximately $895,479 in fraudulent claims to Medicaid.
 
-### 27. Impact: Apple Delays AI Always Listening Features
-- key: `a56352917bac781b`
-- source: 404 Media (investigative), beat Science & Tech, published 2026-12-15T14:47:00Z
-- carried by: 404 Media
-- link: https://www.404media.co/impact-apple-delays-ai-always-listening-features/
-- photo: https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/06.jpg
-- rule score: 6 (tier +3, few outlets +2, photo +1)
+### 28. An ‘erosion of science’? Editor resigned after journal published paper authored by river
+- key: `85d3f0fbba1fc016`
+- source: Retraction Watch (independent), beat Science & Tech, published 2026-12-16T13:00:00Z
+- carried by: Retraction Watch
+- link: https://retractionwatch.com/2026/12/16/editor-resigned-after-journal-published-paper-authored-by-river/
+- photo: https://retractionwatch.com/wp-content/uploads/2026/12/Martuwarra-River-edited.jpg
+- rule score: 6 (tier +2, controversy words +1, few outlets +2, photo +1)
 - status: Unconfirmed until checked
-- text: Apple delays its AI listening features after 404 Media's reporting; the wild reason cops use Flock; and ICE's heart emojis.
+- text: H-index, or H2O-index? A 2023 paper in PLOS Water lists a river in Australia as its first author. When Constantino Carlos Reyes-Aldasoro found this out a few months ago, he resigned from his position on the editorial of PLOS ONE, a related publication. “This is an erosion of science,” he told Retraction Watch in an … Continue reading An ‘erosion of science’? Editor resigned after journal published paper authored by river
 
-### 28. Preston Earl Byrd and Horizon Companies, LLC
+### 29. Preston Earl Byrd and Horizon Companies, LLC
 - key: `febf1a9330149197`
 - source: SEC litigation releases (primary), beat Courts & Filings, published 2026-12-16T21:35:24Z
 - carried by: SEC litigation releases
@@ -335,23 +345,13 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Preston Earl Byrd and Horizon Companies, LLC
 
-### 29. CryptoFX: Ismael Zarco Sanchez et al.
-- key: `c5a49f89ee9311f5`
-- source: SEC litigation releases (primary), beat Courts & Filings, published 2026-12-16T21:34:07Z
-- carried by: SEC litigation releases
-- link: https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26719
-- photo: none
-- rule score: 6 (tier +3, few outlets +2, fresh +1)
+### 30. Impact: Apple Delays AI Always Listening Features
+- key: `a56352917bac781b`
+- source: 404 Media (investigative), beat Science & Tech, published 2026-12-15T14:47:00Z
+- carried by: 404 Media
+- link: https://www.404media.co/impact-apple-delays-ai-always-listening-features/
+- photo: https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/06.jpg
+- rule score: 6 (tier +3, few outlets +2, photo +1)
 - status: Unconfirmed until checked
-- text: CryptoFX: Ismael Zarco Sanchez et al.
-
-### 30. Journal editors launch ‘soft strike,’ citing lack of editorial independence from Springer Nature
-- key: `86ebb19867285ca6`
-- source: Retraction Watch (independent), beat Science & Tech, published 2026-12-15T18:24:04Z
-- carried by: Retraction Watch
-- link: https://retractionwatch.com/2026/12/15/journal-international-relations-development-editors-soft-strike-editorial-independence-springer-nature/
-- photo: https://retractionwatch.com/wp-content/uploads/2026/12/Journal-of-International-Relations-and-Development-cover.jpeg
-- rule score: 5 (tier +2, few outlets +2, photo +1)
-- status: Unconfirmed until checked
-- text: The editorial board of the Journal of International Relations and Development has announced a “soft strike” because the journal “can no longer guarantee the independent conduct of its editorial work” from its publisher, Springer Nature. In a December 14 letter, the editorial board — three co-editors-in-chief, seven associate editors and a managing editor — expressed … Continue reading Journal editors launch ‘soft strike,’ citing lack of editorial independence from Springer Nature
+- text: Apple delays its AI listening features after 404 Media's reporting; the wild reason cops use Flock; and ICE's heart emojis.
 

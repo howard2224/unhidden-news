@@ -1,27 +1,28 @@
 {
-  "shortlist_id": "2026-12-17T07:37Z",
-  "made_at": "2026-12-17T07:37:16Z",
+  "shortlist_id": "2026-12-17T12:52Z",
+  "made_at": "2026-12-17T12:52:16Z",
   "pick_count": 12,
   "how_to_pick": "Read PICKS.md on the main branch. Pick up to pick_count stories, best first, write picks.json on the news-picks branch, add a line to PICKS-LOG.md there, push.",
-  "candidate_count": 304,
+  "candidate_count": 309,
   "candidates": [
     {
-      "key": "06a6f96f98d114fc",
-      "title": "Court gives lawyers five days to argue fate of Jimmy Odukoya’s bench warrant",
-      "text": "The judge wants the parties to determine whether the unexecuted warrant would remain valid if the suit from which it arose were struck out. The post Court gives lawyers five days to argue fate of Jimmy Odukoya’s bench warrant appeared first on Premium Times Nigeria .",
-      "source": "Premium Times",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-16T20:58:15Z",
-      "url": "https://www.premiumtimesng.com/entertainment/naija-fashion/933019-court-gives-lawyers-five-days-to-argue-fate-of-jimmy-odukoyas-bench-warrant.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/12/Jimmy-Odukoya-.png",
+      "key": "f26a214b75aac511",
+      "title": "Serbian Singer Jelena Karleuša Received $2.8M From State Company, Leaked Documents Show",
+      "text": "Serbian pop star Jelena Karleuša was once a vocal critic of her country’s former president, Aleksandar Vučić, who was voted out this October after 14 years in power. After Karleuša started publicly supporting the government in 2022, she began receiving millions in sponsorship and production deals from a state-owned telecom company.",
+      "source": "OCCRP",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2026-12-17T09:15:00Z",
+      "url": "https://www.occrp.org/en/scoop/serbian-singer-jelena-karleusa-received-28m-from-state-company-leaked-documents-show",
+      "image_url": "https://www.occrp.org/processed/containers/assets/news/jelena-karleusa.jpg/62f0c62143805fa60fcc2dcf4a4e2783/jelena-karleusa.jpg",
       "carried_by": [
-        "Premium Times"
+        "OCCRP"
       ],
-      "rule_score": 12,
+      "rule_score": 11,
       "why_ranked": {
-        "tier": 4,
-        "controversy words": 3,
+        "tier": 3,
+        "hidden words": 1,
+        "controversy words": 2,
         "few outlets": 2,
         "fresh": 2,
         "photo": 1
@@ -118,81 +119,24 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "21560d9f8bd473aa",
-      "title": "World: UN Secretary-General expresses condolences for Nepalese peacekeepers killed in the Golan on 16 December - Remarks at Press Conference",
-      "text": "Countries: World, South Sudan, Syrian Arab Republic Source: UN Interim Force in Lebanon THE SECRETARY-GENERAL REMARKS AT PRESS CONFERENCE New York, 16 December 2026 [opening remarks; Q&A to follow] Before I start, I want to express my profound sorrow and my deep condolences to the families of the two Nepalese peacekeepers who were killed earlier this morning when their position in the Golan was struck by fire from the Israeli Defence Forces. Twelve other Nepalese peacekeepers were wounded in this incident, and I want to express to them my solidarity and my wishes for a full recovery. Israel have acknowledged that their fire struck their position and it was unintended. They've announced an investigation. We will share more details as we have them.\" I also want to note that on the same day, we lost two Rwandan peacekeepers serving in our mission in South Sudan in a road accident while on...",
-      "source": "ReliefWeb",
-      "source_kind": "primary",
-      "beat": "World & Underreported",
-      "published": "2026-12-16T23:56:38Z",
-      "url": "https://reliefweb.int/report/world/un-secretary-general-expresses-condolences-nepalese-peacekeepers-killed-golan-16-december-remarks-press-conference",
-      "image_url": "https://reliefweb.int/modules/custom/reliefweb_meta/images/default.png",
-      "carried_by": [
-        "ReliefWeb"
-      ],
-      "rule_score": 11,
-      "why_ranked": {
-        "tier": 3,
-        "hidden words": 1,
-        "controversy words": 2,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "e5b4661882d581be",
-      "title": "Appeal court dismisses Osun APC-elected LG chairmen’s tenure dispute case",
-      "text": "The allellate court's decision is a setback for the APC-elected officials, whose tenure the Federal High Court in Osogbo declared ended on 22 October 2025, in a judgement delivered in June. The post Appeal court dismisses Osun APC-elected LG chairmen’s tenure dispute case appeared first on Premium Times Nigeria .",
+      "key": "06a6f96f98d114fc",
+      "title": "Court gives lawyers five days to argue fate of Jimmy Odukoya’s bench warrant",
+      "text": "The judge wants the parties to determine whether the unexecuted warrant would remain valid if the suit from which it arose were struck out. The post Court gives lawyers five days to argue fate of Jimmy Odukoya’s bench warrant appeared first on Premium Times Nigeria .",
       "source": "Premium Times",
       "source_kind": "ground",
       "beat": "World & Underreported",
-      "published": "2026-12-16T22:44:28Z",
-      "url": "https://www.premiumtimesng.com/news/top-news/933041-appeal-court-dismisses-osun-apc-elected-lg-chairmens-tenure-dispute-case.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/08/HP18jaHXYAATuDQ-e1787148627277.jpg",
+      "published": "2026-12-16T20:58:15Z",
+      "url": "https://www.premiumtimesng.com/entertainment/naija-fashion/933019-court-gives-lawyers-five-days-to-argue-fate-of-jimmy-odukoyas-bench-warrant.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/12/Jimmy-Odukoya-.png",
       "carried_by": [
         "Premium Times"
       ],
       "rule_score": 11,
       "why_ranked": {
         "tier": 4,
-        "controversy words": 2,
+        "controversy words": 3,
         "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "06b8d34447288765",
-      "title": "Sowore loses chance to testify as court forecloses defence in trial over calling Tinubu ‘criminal’",
-      "text": "The judge granted an application by the prosecution to close the defence after the agency argued that Mr Sowore had exceeded the five adjournments granted him to present his case in a criminal trial. The post Sowore loses chance to testify as court forecloses defence in trial over calling Tinubu ‘criminal’ appeared first on Premium Times Nigeria .",
-      "source": "Premium Times",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-16T19:41:25Z",
-      "url": "https://www.premiumtimesng.com/news/top-news/933009-sowore-loses-chance-to-testify-as-court-forecloses-defence-in-trial-over-calling-tinubu-criminal.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/04/admin-ajax-4-e1777215481523.jpg",
-      "carried_by": [
-        "Premium Times"
-      ],
-      "rule_score": 11,
-      "why_ranked": {
-        "tier": 4,
-        "controversy words": 2,
-        "few outlets": 2,
-        "fresh": 2,
+        "fresh": 1,
         "photo": 1
       },
       "found_by": "feed",
@@ -231,24 +175,24 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "5a92ba5afd79bf66",
-      "title": "Nevada Man Charged in $56M Medicare Wound Care Fraud Scheme",
-      "text": "A federal grand jury in the Northern District of Illinois returned an indictment yesterday charging Dell John Navata, 54, of Las Vegas, Nevada, with a $56 million scheme to defraud Medicare by billing for expensive amniotic wound allografts that were either never applied to patients or were applied to patients by people posing as medical professionals.",
-      "source": "U.S. Department of Justice",
-      "source_kind": "primary",
-      "beat": "Courts & Filings",
-      "published": "2026-12-16T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/nevada-man-charged-56m-medicare-wound-care-fraud-scheme",
-      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
+      "key": "aaf741876aa9563e",
+      "title": "The Feds Are Forcing Immigrant Teens Into Indefinite Detention Even After Their Charges Are Dropped",
+      "text": "ICE shuttled kids living in the U.S. into shelters for unaccompanied minors — which kept them there long after they could have been released. The post The Feds Are Forcing Immigrant Teens Into Indefinite Detention Even After Their Charges Are Dropped appeared first on The Intercept .",
+      "source": "The Intercept",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2026-12-17T10:00:00Z",
+      "url": "https://theintercept.com/2026/12/17/ice-orr-teen-custody-indefinite-detention-trump/",
+      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/habeas-for-kids_TI-edit.jpg?fit=2184%2C1092",
       "carried_by": [
-        "U.S. Department of Justice"
+        "The Intercept"
       ],
       "rule_score": 10,
       "why_ranked": {
         "tier": 3,
-        "controversy words": 3,
+        "controversy words": 2,
         "few outlets": 2,
-        "fresh": 1,
+        "fresh": 2,
         "photo": 1
       },
       "found_by": "feed",
@@ -287,6 +231,117 @@
       "confirmation": "Unconfirmed"
     },
     {
+      "key": "82995975bac2d13d",
+      "title": "Expose, sack and charge plotters - even if one is DPM, says DAP MP",
+      "text": "Rayer calls for disclosure of identities, probe under Section 124B of Penal Code.",
+      "source": "Malaysiakini",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-17T10:27:54Z",
+      "url": "https://www.malaysiakini.com/news/916727-expose-sack-and-charge-plotters-even-if-one-is-dpm-says-dap-mp",
+      "image_url": "https://s.malaysiakini.com/i/FJi0VD_TH0_Ubb-HwIVuigcSsco=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/8fa0ad3fea973cfb7fb5ef615183049b.jpg",
+      "carried_by": [
+        "Malaysiakini"
+      ],
+      "rule_score": 10,
+      "why_ranked": {
+        "tier": 4,
+        "controversy words": 1,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "91bc77c1fffde252",
+      "title": "Emotional Zubiri casts crucial 14th vote in Sara Duterte trial",
+      "text": "Senator-judge Migz Zubiri also reiterates his plan to retire from politics after his term ends in 2028",
+      "source": "Rappler",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-17T09:51:48Z",
+      "url": "https://www.rappler.com/philippines/emotional-migz-zubiri-vote-convict-sara-duterte-impeachment-trial/",
+      "image_url": "https://www.youtube.com/embed/AH-Im4f34Ek",
+      "carried_by": [
+        "Rappler"
+      ],
+      "rule_score": 10,
+      "why_ranked": {
+        "tier": 4,
+        "controversy words": 1,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "ee4470fee59db780",
+      "title": "FACT CHECK: Malou Tiquia not CEO of Pulse Asia, contrary to claim",
+      "text": "Tiquia is not listed among the current officers of Pulse Asia. Instead, she is the founder and chairperson of lobbying and political campaigning firm Publicus Asia Incorporated",
+      "source": "Rappler",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-17T08:29:33Z",
+      "url": "https://www.rappler.com/newsbreak/fact-check/malou-tiquia-not-ceo-pulse-asia/",
+      "image_url": "https://www.rappler.com/tachyon/2026/12/fact-check-full-post-25.jpg",
+      "carried_by": [
+        "Rappler"
+      ],
+      "rule_score": 10,
+      "why_ranked": {
+        "tier": 4,
+        "controversy words": 1,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "5a92ba5afd79bf66",
+      "title": "Nevada Man Charged in $56M Medicare Wound Care Fraud Scheme",
+      "text": "A federal grand jury in the Northern District of Illinois returned an indictment yesterday charging Dell John Navata, 54, of Las Vegas, Nevada, with a $56 million scheme to defraud Medicare by billing for expensive amniotic wound allografts that were either never applied to patients or were applied to patients by people posing as medical professionals.",
+      "source": "U.S. Department of Justice",
+      "source_kind": "primary",
+      "beat": "Courts & Filings",
+      "published": "2026-12-16T12:00:00Z",
+      "url": "https://www.justice.gov/opa/pr/nevada-man-charged-56m-medicare-wound-care-fraud-scheme",
+      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
+      "carried_by": [
+        "U.S. Department of Justice"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 3,
+        "few outlets": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
       "key": "645a078ff080b472",
       "title": "Justice Department Sues the City of Houston for Refusing to Notify Federal Immigration Enforcement About Illegal Aliens",
       "text": "The Justice Department has filed a lawsuit against the City of Houston over its Executive Order No. 1-74, which forbids Houston police officers from contacting Immigration and Customs Enforcement about illegal aliens with outstanding federal immigration warrants.",
@@ -299,12 +354,11 @@
       "carried_by": [
         "U.S. Department of Justice"
       ],
-      "rule_score": 10,
+      "rule_score": 9,
       "why_ranked": {
         "tier": 3,
         "controversy words": 3,
         "few outlets": 2,
-        "fresh": 1,
         "photo": 1
       },
       "found_by": "feed",
@@ -327,12 +381,39 @@
       "carried_by": [
         "U.S. Department of Justice"
       ],
-      "rule_score": 10,
+      "rule_score": 9,
       "why_ranked": {
         "tier": 3,
         "controversy words": 3,
         "few outlets": 2,
-        "fresh": 1,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "5afb4ff13299269e",
+      "title": "The New York Times Is Eagerly Laundering a Post-Netanyahu Israel",
+      "text": "Top Democrats, joined by elite media, are exploiting Eisenkot’s victory to blunt calls for a real change in U.S.–Israel policy. The post The New York Times Is Eagerly Laundering a Post-Netanyahu Israel appeared first on The Intercept .",
+      "source": "The Intercept",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2026-12-17T11:00:00Z",
+      "url": "https://theintercept.com/2026/12/17/eisenkot-netanyahu-israel-change-democrats/",
+      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2309214146-e1797364307848.jpg?fit=4414%2C2207",
+      "carried_by": [
+        "The Intercept"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 1,
+        "few outlets": 2,
+        "fresh": 2,
         "photo": 1
       },
       "found_by": "feed",
@@ -355,12 +436,11 @@
       "carried_by": [
         "U.S. Department of Justice"
       ],
-      "rule_score": 10,
+      "rule_score": 9,
       "why_ranked": {
         "tier": 3,
         "controversy words": 3,
         "few outlets": 2,
-        "fresh": 1,
         "photo": 1
       },
       "found_by": "feed",
@@ -371,74 +451,17 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "7bb8044e0335cb4a",
-      "title": "Cryptography Research Ban from OpenAI and Anthropic Doesn’t Make Us Safer",
-      "text": "Recently news broke about cryptographic weaknesses , discovered independently by OpenAI and Anthropic. The details of the weaknesses are still a secret, but those who secure the internet ( including EFF and Let’s Encrypt ) have been hastening to upgrade to newer, stronger algorithms. Meanwhile, the two AI companies involved have issued a joint statement that they are “increasing safeguards around our commercial and internal models to prevent them from helping to develop new attacks on widely used cryptography.” In computer security, finding weaknesses isn’t just a means to attack systems, it’s also a means to make them stronger. A cryptographer who develops a new attack on a cryptosystem and publishes it makes the world safer, both because the attack may inspire future, better systems, and because users and deployers will upgrade to those new systems faster. At the same time, it’s true...",
-      "source": "EFF",
-      "source_kind": "independent",
-      "beat": "Science & Tech",
-      "published": "2026-12-16T20:20:49Z",
-      "url": "https://www.eff.org/deeplinks/2026/12/cryptography-research-ban-openai-and-anthropic-doesnt-make-us-safer",
-      "image_url": "https://www.eff.org/files/banner_library/encryption-OG.png",
-      "carried_by": [
-        "EFF"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 2,
-        "hidden words": 1,
-        "controversy words": 1,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "3810db221fa58a66",
-      "title": "U.S. Military May Have Used Civilians as Human Shields During Iran War",
-      "text": "A report details a “new doctrine” of hiding U.S. personnel in hotels and office buildings, exposing locals to grave danger. The post U.S. Military May Have Used Civilians as Human Shields During Iran War appeared first on The Intercept .",
+      "key": "78d0ff549c7adba9",
+      "title": "Second Pretti Shooter Dodged Charges Because Feds Refused to Hand Over Docs to Minnesota",
+      "text": "Local authorities couldn’t make a decision on charging Raymundo Gutierrez because the feds didn’t share information. A new bill in Congress would make them. The post Second Pretti Shooter Dodged Charges Because Feds Refused to Hand Over Docs to Minnesota appeared first on The Intercept .",
       "source": "The Intercept",
       "source_kind": "investigative",
       "beat": "Money & Power",
-      "published": "2026-12-17T00:01:00Z",
-      "url": "https://theintercept.com/2026/12/16/iran-us-military-civilian-human-shields/",
-      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/AP26073374600937-e1797377801992.jpg?fit=6000%2C3000",
+      "published": "2026-12-17T09:30:00Z",
+      "url": "https://theintercept.com/2026/12/17/alex-pretti-charges-raymundo-gutierrez/",
+      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2263567033-e1797465475203.jpg?fit=6725%2C3362",
       "carried_by": [
         "The Intercept"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 1,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "a97a7546e5d28421",
-      "title": "Accused South American Drug Kingpin Refuses All Pretrial Deals, Drawing Judge’s Warning",
-      "text": "Less than a month before the scheduled start of trial, accused drug trafficker Sebastián Marset and prosecutors say they’re at an impasse. It signals a long, messy trial in January.",
-      "source": "OCCRP",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-16T20:39:00Z",
-      "url": "https://www.occrp.org/en/news/accused-south-american-drug-kingpin-refuses-all-pretrial-deals-drawing-judges-warning",
-      "image_url": "https://www.occrp.org/processed/containers/assets/news/sebastian-marset-reward-poster.jpg/7af9b376d52e978445e8d20883600f9d/sebastian-marset-reward-poster.jpg",
-      "carried_by": [
-        "OCCRP"
       ],
       "rule_score": 9,
       "why_ranked": {
@@ -484,89 +507,6 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "d71e879755a0e811",
-      "title": "Cuban National Sentenced for International Alien Smuggling and Money Laundering Conspiracy",
-      "text": "Yuniel Lima-Santos, 32, a Cuban national and U.S. lawful permanent resident living in Tampa, Florida, was sentenced today to 66 months in prison and three years of supervised release for his role in an international conspiracy involving alien smuggling, asylum fraud, and money laundering.",
-      "source": "U.S. Department of Justice",
-      "source_kind": "primary",
-      "beat": "Courts & Filings",
-      "published": "2026-12-16T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/cuban-national-sentenced-international-alien-smuggling-and-money-laundering-conspiracy",
-      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
-      "carried_by": [
-        "U.S. Department of Justice"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 2,
-        "few outlets": 2,
-        "fresh": 1,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "946832d61bd40576",
-      "title": "Supreme Court Opened the Door for Huge Numbers of Lawsuits Against Private ICE Jails",
-      "text": "GEO Group lost a $23 million judgment for back pay to ICE detainees for minimum wage violations. The Supreme Court let it stand. The post Supreme Court Opened the Door for Huge Numbers of Lawsuits Against Private ICE Jails appeared first on The Intercept .",
-      "source": "The Intercept",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-16T11:00:00Z",
-      "url": "https://theintercept.com/2026/12/16/ice-private-prisons-lawsuit-wages/",
-      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/AP19282772676138_c61be2-e1797287928482.jpg?fit=4987%2C2493",
-      "carried_by": [
-        "The Intercept"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 2,
-        "few outlets": 2,
-        "fresh": 1,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "1a5ac1754892336e",
-      "title": "Four Additional Medical Practices in Florida and Louisiana Agree to Pay More Than $5M to Resolve Allegations of Fraudulent Claims for Cranial Ultrasounds",
-      "text": "Florida ophthalmology practice Boynton Eye Institute, P.A., Louisiana ophthalmology practice Alexandria Eye and Laser Center LLC doing business as Louisiana Eye & Laser Center, and two affiliated Florida radiology practices, iCare Radiology LLC and Insight Radiology LLC, have agreed to pay a total of more than $5 million to resolve alleged violations of the False Claims Act arising from their billing for trans-cranial doppler ultrasounds (TCDs) through a kickback arrangement with a third-party testing company. All four practices have agreed to cooperate with the Justice Department’s ongoing investigations of other participants in the alleged scheme. To date, the United States has reached civil resolutions with thirteen medical practices, which have agreed to pay a total of more than $15.4 million, in connection with the alleged scheme.",
-      "source": "U.S. Department of Justice",
-      "source_kind": "primary",
-      "beat": "Courts & Filings",
-      "published": "2026-12-15T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/four-additional-medical-practices-florida-and-louisiana-agree-pay-more-5m-resolve",
-      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
-      "carried_by": [
-        "U.S. Department of Justice"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 3,
-        "few outlets": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
       "key": "6c1b989245d8a6db",
       "title": "Cyprus Clears Russian Lobby Group of Swaying 2016 Sanctions Vote",
       "text": "An anti-corruption investigation found no evidence linking a 15,000 euro donation or Russian lobbying to Cyprus’s 2016 parliamentary vote to lift Moscow sanctions, despite leaked emails and OCCRP reporting raising red flags.",
@@ -578,33 +518,6 @@
       "image_url": "https://www.occrp.org/processed/containers/assets/scoops/nicosia-cyprus-view---medium-(1).jpg/5f5adb5c0816044926687b08ae8fed16/nicosia-cyprus-view---medium-(1).jpg",
       "carried_by": [
         "OCCRP"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 3,
-        "few outlets": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "7235120813aa23bf",
-      "title": "Nevada and Texas Defendants Charged with Distributing Toxic Food Products Called “Diamond Shruumz”",
-      "text": "In an indictment unsealed today, a federal grand jury in the Central District of California charged three individuals in connection with the sale of allegedly toxic “Diamond Shruumz” food products, including a line of chocolate bars, gummies, and “infused cones.” The indictment alleges the products contained harmful substances, including psilocin, a Schedule I controlled substance, psilacetin, a synthetic analogue of psilocin, as well as muscimol and ibotenic acid, poisonous neurotoxin components of the mushroom amanita muscaria that are capable of causing dizziness, delirium, convulsions, and comas.",
-      "source": "U.S. Department of Justice",
-      "source_kind": "primary",
-      "beat": "Courts & Filings",
-      "published": "2026-12-15T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/nevada-and-texas-defendants-charged-distributing-toxic-food-products-called-diamond-shruumz",
-      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
-      "carried_by": [
-        "U.S. Department of Justice"
       ],
       "rule_score": 9,
       "why_ranked": {
@@ -648,21 +561,22 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "961b2db6e233fc7c",
-      "title": "Licensed Psychotherapist Pleads Guilty to Making False Statements in Connection with Medicaid Fraud Scheme",
-      "text": "A New Jersey psychotherapist pleaded guilty today in the District of Vermont for making false statements in connection with the submission of approximately $895,479 in fraudulent claims to Medicaid.",
-      "source": "U.S. Department of Justice",
-      "source_kind": "primary",
-      "beat": "Courts & Filings",
-      "published": "2026-12-16T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/licensed-psychotherapist-pleads-guilty-making-false-statements-connection-medicaid-fraud",
-      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
+      "key": "7bb8044e0335cb4a",
+      "title": "Cryptography Research Ban from OpenAI and Anthropic Doesn’t Make Us Safer",
+      "text": "Recently news broke about cryptographic weaknesses , discovered independently by OpenAI and Anthropic. The details of the weaknesses are still a secret, but those who secure the internet ( including EFF and Let’s Encrypt ) have been hastening to upgrade to newer, stronger algorithms. Meanwhile, the two AI companies involved have issued a joint statement that they are “increasing safeguards around our commercial and internal models to prevent them from helping to develop new attacks on widely used cryptography.” In computer security, finding weaknesses isn’t just a means to attack systems, it’s also a means to make them stronger. A cryptographer who develops a new attack on a cryptosystem and publishes it makes the world safer, both because the attack may inspire future, better systems, and because users and deployers will upgrade to those new systems faster. At the same time, it’s true...",
+      "source": "EFF",
+      "source_kind": "independent",
+      "beat": "Science & Tech",
+      "published": "2026-12-16T20:20:49Z",
+      "url": "https://www.eff.org/deeplinks/2026/12/cryptography-research-ban-openai-and-anthropic-doesnt-make-us-safer",
+      "image_url": "https://www.eff.org/files/banner_library/encryption-OG.png",
       "carried_by": [
-        "U.S. Department of Justice"
+        "EFF"
       ],
       "rule_score": 8,
       "why_ranked": {
-        "tier": 3,
+        "tier": 2,
+        "hidden words": 1,
         "controversy words": 1,
         "few outlets": 2,
         "fresh": 1,
@@ -676,24 +590,23 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "f52b60d550400734",
-      "title": "Defense Contractor Told FBI He Illegally Bankrolled Top Senate Democrat’s Campaign",
-      "text": "The post Defense Contractor Told FBI He Illegally Bankrolled Top Senate Democrat’s Campaign appeared first on ProPublica .",
-      "source": "ProPublica",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-16T11:30:00Z",
-      "url": "https://www.propublica.org/article/brian-schatz-campaign-contributions-martin-kao-navatek",
-      "image_url": "https://www.propublica.org/wp-content/uploads/2026/12/Final-PP3-Beatrice-Caciotti-1.jpg?resize=2000,1050",
+      "key": "d71e879755a0e811",
+      "title": "Cuban National Sentenced for International Alien Smuggling and Money Laundering Conspiracy",
+      "text": "Yuniel Lima-Santos, 32, a Cuban national and U.S. lawful permanent resident living in Tampa, Florida, was sentenced today to 66 months in prison and three years of supervised release for his role in an international conspiracy involving alien smuggling, asylum fraud, and money laundering.",
+      "source": "U.S. Department of Justice",
+      "source_kind": "primary",
+      "beat": "Courts & Filings",
+      "published": "2026-12-16T12:00:00Z",
+      "url": "https://www.justice.gov/opa/pr/cuban-national-sentenced-international-alien-smuggling-and-money-laundering-conspiracy",
+      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
       "carried_by": [
-        "ProPublica"
+        "U.S. Department of Justice"
       ],
       "rule_score": 8,
       "why_ranked": {
         "tier": 3,
-        "controversy words": 1,
+        "controversy words": 2,
         "few outlets": 2,
-        "fresh": 1,
         "photo": 1
       },
       "found_by": "feed",
@@ -786,6 +699,33 @@
       "confirmation": "Unconfirmed"
     },
     {
+      "key": "961b2db6e233fc7c",
+      "title": "Licensed Psychotherapist Pleads Guilty to Making False Statements in Connection with Medicaid Fraud Scheme",
+      "text": "A New Jersey psychotherapist pleaded guilty today in the District of Vermont for making false statements in connection with the submission of approximately $895,479 in fraudulent claims to Medicaid.",
+      "source": "U.S. Department of Justice",
+      "source_kind": "primary",
+      "beat": "Courts & Filings",
+      "published": "2026-12-16T12:00:00Z",
+      "url": "https://www.justice.gov/opa/pr/licensed-psychotherapist-pleads-guilty-making-false-statements-connection-medicaid-fraud",
+      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
+      "carried_by": [
+        "U.S. Department of Justice"
+      ],
+      "rule_score": 7,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 1,
+        "few outlets": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
       "key": "a56352917bac781b",
       "title": "Impact: Apple Delays AI Always Listening Features",
       "text": "Apple delays its AI listening features after 404 Media's reporting; the wild reason cops use Flock; and ICE's heart emojis.",
@@ -803,6 +743,58 @@
         "tier": 3,
         "few outlets": 2,
         "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "febf1a9330149197",
+      "title": "Preston Earl Byrd and Horizon Companies, LLC",
+      "text": "Preston Earl Byrd and Horizon Companies, LLC",
+      "source": "SEC litigation releases",
+      "source_kind": "primary",
+      "beat": "Courts & Filings",
+      "published": "2026-12-16T21:35:24Z",
+      "url": "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26720",
+      "image_url": null,
+      "carried_by": [
+        "SEC litigation releases"
+      ],
+      "rule_score": 6,
+      "why_ranked": {
+        "tier": 3,
+        "few outlets": 2,
+        "fresh": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "c5a49f89ee9311f5",
+      "title": "CryptoFX: Ismael Zarco Sanchez et al.",
+      "text": "CryptoFX: Ismael Zarco Sanchez et al.",
+      "source": "SEC litigation releases",
+      "source_kind": "primary",
+      "beat": "Courts & Filings",
+      "published": "2026-12-16T21:34:07Z",
+      "url": "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26719",
+      "image_url": null,
+      "carried_by": [
+        "SEC litigation releases"
+      ],
+      "rule_score": 6,
+      "why_ranked": {
+        "tier": 3,
+        "few outlets": 2,
+        "fresh": 1
       },
       "found_by": "feed",
       "scout": null,

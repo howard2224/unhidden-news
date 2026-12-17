@@ -1,6 +1,6 @@
-# Unhidden News shortlist 2026-12-17T13:34Z
+# Unhidden News shortlist 2026-12-17T14:28Z
 
-Made 2026-12-17T13:34:18Z by the rules in `pipeline/rules.json` (no AI). 30 of 316 new finds. Full instructions: `PICKS.md` on the `main` branch.
+Made 2026-12-17T14:28:51Z by the rules in `pipeline/rules.json` (no AI). 30 of 313 new finds. Full instructions: `PICKS.md` on the `main` branch.
 
 ## Your job: pick up to 12 stories, best first
 
@@ -55,67 +55,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 
 ## Candidates (rule rank order, most hidden first)
 
-### 1. Serbian Singer Jelena Karleuša Received $2.8M From State Company, Leaked Documents Show
-- key: `f26a214b75aac511`
-- source: OCCRP (investigative), beat Money & Power, published 2026-12-17T09:15:00Z
-- carried by: OCCRP
-- link: https://www.occrp.org/en/scoop/serbian-singer-jelena-karleusa-received-28m-from-state-company-leaked-documents-show
-- photo: https://www.occrp.org/processed/containers/assets/news/jelena-karleusa.jpg/62f0c62143805fa60fcc2dcf4a4e2783/jelena-karleusa.jpg
-- rule score: 11 (tier +3, hidden words +1, controversy words +2, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: Serbian pop star Jelena Karleuša was once a vocal critic of her country’s former president, Aleksandar Vučić, who was voted out this October after 14 years in power. After Karleuša started publicly supporting the government in 2022, she began receiving millions in sponsorship and production deals from a state-owned telecom company.
-
-### 2. Alan Cayetano votes for ‘mistrial’ in Sara Duterte trial, gets counted as abstention
-- key: `7a952d68232b0747`
-- source: Rappler (ground), beat World & Underreported, published 2026-12-17T07:07:44Z
-- carried by: Rappler
-- link: https://www.rappler.com/philippines/alan-peter-cayetano-votes-mistrial-sara-duterte-counted-abstention/
-- photo: https://www.youtube.com/embed/dKFrZU4vMvo
-- rule score: 11 (tier +4, controversy words +2, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: 'The environment, acts, and circumstances from May 11 to present made me conclude that the court is not fit to judge fairly,' says Alan Cayetano
-
-### 3. How senator-judges voted in Sara Duterte impeachment trial
-- key: `596b25322525148f`
-- source: Rappler (ground), beat World & Underreported, published 2026-12-17T05:33:50Z
-- carried by: Rappler
-- link: https://www.rappler.com/philippines/how-senator-judges-voted-sara-duterte-impeachment-trial/
-- photo: https://www.rappler.com/tachyon/2026/12/senate.jpeg
-- rule score: 11 (tier +4, controversy words +2, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: The Senate impeachment court ends Sara Duterte's impeachment trial with its verdict on December 17, 2026. This page will be updated as the votes are cast.
-
-### 4. FACT CHECK: Escudero’s July ruling on 16-vote threshold reframed as new clip
-- key: `4c52826c28621977`
-- source: Rappler (ground), beat World & Underreported, published 2026-12-17T02:31:59Z
-- carried by: Rappler
-- link: https://www.rappler.com/newsbreak/fact-check/chiz-escudero-july-ruling-conviction-threshold-reframed-new-clip/
-- photo: https://www.rappler.com/tachyon/2026/12/fact-check-inline-01-3.jpg
-- rule score: 11 (tier +4, controversy words +2, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: On September 23, the impeachment court overruled the July 6 ruling and lowered the conviction voting threshold for Vice President Sara Duterte’s impeachment trial
-
-### 5. Court gives lawyers five days to argue fate of Jimmy Odukoya’s bench warrant
-- key: `06a6f96f98d114fc`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-16T20:58:15Z
-- carried by: Premium Times
-- link: https://www.premiumtimesng.com/entertainment/naija-fashion/933019-court-gives-lawyers-five-days-to-argue-fate-of-jimmy-odukoyas-bench-warrant.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2026/12/Jimmy-Odukoya-.png
-- rule score: 11 (tier +4, controversy words +3, few outlets +2, fresh +1, photo +1)
-- status: Unconfirmed until checked
-- text: The judge wants the parties to determine whether the unexecuted warrant would remain valid if the suit from which it arose were struck out. The post Court gives lawyers five days to argue fate of Jimmy Odukoya’s bench warrant appeared first on Premium Times Nigeria .
-
-### 6. The Feds Are Forcing Immigrant Teens Into Indefinite Detention Even After Their Charges Are Dropped
-- key: `aaf741876aa9563e`
-- source: The Intercept (investigative), beat Money & Power, published 2026-12-17T10:00:00Z
-- carried by: The Intercept
-- link: https://theintercept.com/2026/12/17/ice-orr-teen-custody-indefinite-detention-trump/
-- photo: https://theintercept.com/wp-content/uploads/2026/12/habeas-for-kids_TI-edit.jpg?fit=2184%2C1092
-- rule score: 10 (tier +3, controversy words +2, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: ICE shuttled kids living in the U.S. into shelters for unaccompanied minors — which kept them there long after they could have been released. The post The Feds Are Forcing Immigrant Teens Into Indefinite Detention Even After Their Charges Are Dropped appeared first on The Intercept .
-
-### 7. UNMISS documents increase in civilian harm in South Sudan
+### 1. UNMISS documents increase in civilian harm in South Sudan
 - key: `c0d37c849cf36238`
 - source: ReliefWeb (primary), beat World & Underreported, published 2026-12-17T12:26:31Z
 - carried by: ReliefWeb
@@ -125,7 +65,77 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Country: South Sudan Source: UN Mission in South Sudan Please refer to the attached file. JUBA - The number of civilians affected by conflict-related violence in South Sudan rose by 33 per cent between July and September 2026 compared with the previous quarter, according to a new human rights brief issued by the United Nations Mission in South Sudan (UNMISS). During the reporting period, the Mission documented 140 incidents affecting 1,162 civilians: 515 were killed, 489 injured, 105 abducted and 53 subjected to conflict-related sexual violence. While abductions declined by 13 per cent, killings increased by 37 per cent, injuries by 45 per cent and conflict-related sexual violence by 36 per cent. Warrap recorded the highest number of victims, with 510, or 44 per cent of the national total. This was driven largely by attacks on cattle camps and settlements in Tonj North County. Jonglei...
 
-### 8. Expose, sack and charge plotters - even if one is DPM, says DAP MP
+### 2. Serbian Singer Jelena Karleuša Received $2.8M From State Company, Leaked Documents Show
+- key: `f26a214b75aac511`
+- source: OCCRP (investigative), beat Money & Power, published 2026-12-17T09:15:00Z
+- carried by: OCCRP
+- link: https://www.occrp.org/en/scoop/serbian-singer-jelena-karleusa-received-28m-from-state-company-leaked-documents-show
+- photo: https://www.occrp.org/processed/containers/assets/news/jelena-karleusa.jpg/62f0c62143805fa60fcc2dcf4a4e2783/jelena-karleusa.jpg
+- rule score: 11 (tier +3, hidden words +1, controversy words +2, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Serbian pop star Jelena Karleuša was once a vocal critic of her country’s former president, Aleksandar Vučić, who was voted out this October after 14 years in power. After Karleuša started publicly supporting the government in 2022, she began receiving millions in sponsorship and production deals from a state-owned telecom company.
+
+### 3. Alan Cayetano votes for ‘mistrial’ in Sara Duterte trial, gets counted as abstention
+- key: `7a952d68232b0747`
+- source: Rappler (ground), beat World & Underreported, published 2026-12-17T07:07:44Z
+- carried by: Rappler
+- link: https://www.rappler.com/philippines/alan-peter-cayetano-votes-mistrial-sara-duterte-counted-abstention/
+- photo: https://www.youtube.com/embed/dKFrZU4vMvo
+- rule score: 11 (tier +4, controversy words +2, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: 'The environment, acts, and circumstances from May 11 to present made me conclude that the court is not fit to judge fairly,' says Alan Cayetano
+
+### 4. How senator-judges voted in Sara Duterte impeachment trial
+- key: `596b25322525148f`
+- source: Rappler (ground), beat World & Underreported, published 2026-12-17T05:33:50Z
+- carried by: Rappler
+- link: https://www.rappler.com/philippines/how-senator-judges-voted-sara-duterte-impeachment-trial/
+- photo: https://www.rappler.com/tachyon/2026/12/senate.jpeg
+- rule score: 11 (tier +4, controversy words +2, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: The Senate impeachment court ends Sara Duterte's impeachment trial with its verdict on December 17, 2026. This page will be updated as the votes are cast.
+
+### 5. FACT CHECK: Escudero’s July ruling on 16-vote threshold reframed as new clip
+- key: `4c52826c28621977`
+- source: Rappler (ground), beat World & Underreported, published 2026-12-17T02:31:59Z
+- carried by: Rappler
+- link: https://www.rappler.com/newsbreak/fact-check/chiz-escudero-july-ruling-conviction-threshold-reframed-new-clip/
+- photo: https://www.rappler.com/tachyon/2026/12/fact-check-inline-01-3.jpg
+- rule score: 11 (tier +4, controversy words +2, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: On September 23, the impeachment court overruled the July 6 ruling and lowered the conviction voting threshold for Vice President Sara Duterte’s impeachment trial
+
+### 6. Court gives lawyers five days to argue fate of Jimmy Odukoya’s bench warrant
+- key: `06a6f96f98d114fc`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-16T20:58:15Z
+- carried by: Premium Times
+- link: https://www.premiumtimesng.com/entertainment/naija-fashion/933019-court-gives-lawyers-five-days-to-argue-fate-of-jimmy-odukoyas-bench-warrant.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2026/12/Jimmy-Odukoya-.png
+- rule score: 11 (tier +4, controversy words +3, few outlets +2, fresh +1, photo +1)
+- status: Unconfirmed until checked
+- text: The judge wants the parties to determine whether the unexecuted warrant would remain valid if the suit from which it arose were struck out. The post Court gives lawyers five days to argue fate of Jimmy Odukoya’s bench warrant appeared first on Premium Times Nigeria .
+
+### 7. The Feds Are Forcing Immigrant Teens Into Indefinite Detention Even After Their Charges Are Dropped
+- key: `aaf741876aa9563e`
+- source: The Intercept (investigative), beat Money & Power, published 2026-12-17T10:00:00Z
+- carried by: The Intercept
+- link: https://theintercept.com/2026/12/17/ice-orr-teen-custody-indefinite-detention-trump/
+- photo: https://theintercept.com/wp-content/uploads/2026/12/habeas-for-kids_TI-edit.jpg?fit=2184%2C1092
+- rule score: 10 (tier +3, controversy words +2, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: ICE shuttled kids living in the U.S. into shelters for unaccompanied minors — which kept them there long after they could have been released. The post The Feds Are Forcing Immigrant Teens Into Indefinite Detention Even After Their Charges Are Dropped appeared first on The Intercept .
+
+### 8. Wisma Putra probing diplomatic officials in Nepal over unlawful collection of bio-medical charges
+- key: `6b29487027cd4436`
+- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-17T13:46:07Z
+- carried by: Malaysiakini
+- link: https://www.malaysiakini.com/news/916742-wisma-putra-probing-diplomatic-officials-in-nepal-over-unlawful-collection-of-bio-medical-charges
+- photo: https://s.malaysiakini.com/i/V5MwXJMMazD0UasP4SJ1d6P9N14=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2024/07/90d339ad6f112fd99b8cb1b5abef3eaa.jpg
+- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Ministry has set up a special committee to investigate.
+
+### 9. Expose, sack and charge plotters - even if one is DPM, says DAP MP
 - key: `82995975bac2d13d`
 - source: Malaysiakini (ground), beat World & Underreported, published 2026-12-17T10:27:54Z
 - carried by: Malaysiakini
@@ -135,7 +145,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Rayer calls for disclosure of identities, probe under Section 124B of Penal Code.
 
-### 9. Emotional Zubiri casts crucial 14th vote in Sara Duterte trial
+### 10. Emotional Zubiri casts crucial 14th vote in Sara Duterte trial
 - key: `91bc77c1fffde252`
 - source: Rappler (ground), beat World & Underreported, published 2026-12-17T09:51:48Z
 - carried by: Rappler
@@ -144,16 +154,6 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
 - text: Senator-judge Migz Zubiri also reiterates his plan to retire from politics after his term ends in 2028
-
-### 10. FACT CHECK: Malou Tiquia not CEO of Pulse Asia, contrary to claim
-- key: `ee4470fee59db780`
-- source: Rappler (ground), beat World & Underreported, published 2026-12-17T08:29:33Z
-- carried by: Rappler
-- link: https://www.rappler.com/newsbreak/fact-check/malou-tiquia-not-ceo-pulse-asia/
-- photo: https://www.rappler.com/tachyon/2026/12/fact-check-full-post-25.jpg
-- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: Tiquia is not listed among the current officers of Pulse Asia. Instead, she is the founder and chairperson of lobbying and political campaigning firm Publicus Asia Incorporated
 
 ### 11. Nevada Man Charged in $56M Medicare Wound Care Fraud Scheme
 - key: `5a92ba5afd79bf66`
@@ -175,15 +175,15 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The Justice Department has filed a lawsuit against the City of Houston over its Executive Order No. 1-74, which forbids Houston police officers from contacting Immigration and Customs Enforcement about illegal aliens with outstanding federal immigration warrants.
 
-### 13. The New York Times Is Eagerly Laundering a Post-Netanyahu Israel
-- key: `5afb4ff13299269e`
-- source: The Intercept (investigative), beat Money & Power, published 2026-12-17T11:00:00Z
-- carried by: The Intercept
-- link: https://theintercept.com/2026/12/17/eisenkot-netanyahu-israel-change-democrats/
-- photo: https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2309214146-e1797364307848.jpg?fit=4414%2C2207
-- rule score: 9 (tier +3, controversy words +1, few outlets +2, fresh +2, photo +1)
+### 13. Report: Russia Recruited ‘Fake’ Election Observers
+- key: `b2ca868f73337b63`
+- source: OCCRP (investigative), beat Money & Power, published 2026-12-17T14:08:00Z
+- carried by: OCCRP
+- link: https://www.occrp.org/en/news/report-russia-recruited-fake-election-observers
+- photo: https://www.occrp.org/processed/containers/assets/news-brief-generic-europe.jpg/9c6210d87caa0af5f31c4c957b754685/news-brief-generic-europe.jpg
+- rule score: 9 (tier +3, hidden words +1, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
-- text: Top Democrats, joined by elite media, are exploiting Eisenkot’s victory to blunt calls for a real change in U.S.–Israel policy. The post The New York Times Is Eagerly Laundering a Post-Netanyahu Israel appeared first on The Intercept .
+- text: A network of Kremlin-linked think tanks, media outlets and youth programs recruited foreign nationals to lend legitimacy to Russia’s September parliamentary elections, according to a report released Wednesday by the European Platform for Democratic Elections. Researchers identified 112 “fake observers” among 1,100 foreign guests, including 24 from European Union countries. Many publicly praised the elections while voting was still underway, and their statements were presented as independent assessments. Some foreign participants in a youth festival were invited to visit polling stations and later described in Russian media as international election observers. In Russia’s northwestern Murmansk region, procurement documents showed that authorities had budgeted 1.7 million rubles for a youth festival program that included visits to election commissions and a polling station. Researchers...
 
 ### 14. 3 Illegal Alien MS-13 Members Sentenced to Life in Prison for Murder Spree Across California and Nevada Following Homeland Security Task Force Investigation
 - key: `227762c8fd05f840`
@@ -195,15 +195,15 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Today, a federal District Court judge in the District of Nevada sentenced the third of three illegal aliens convicted by a federal jury earlier this year of conspiracy to participate in a racketeering enterprise involving murders and attempted murder, as well as murder in aid of racketeering, kidnapping in aid of racketeering, attempted murder in aid of racketeering, and related gun offenses. Each of the three men, Luis Reynaldo Reyes-Castillo, 30, also known as “Molesto,” of El Salvador; David Arturo Perez-Manchame, 27, also known as “Herbi,” of Honduras; and Joel Vargas-Escobar, 30, also known as “Momia,” of El Salvador, received life sentences.
 
-### 15. Second Pretti Shooter Dodged Charges Because Feds Refused to Hand Over Docs to Minnesota
-- key: `78d0ff549c7adba9`
-- source: The Intercept (investigative), beat Money & Power, published 2026-12-17T09:30:00Z
-- carried by: The Intercept
-- link: https://theintercept.com/2026/12/17/alex-pretti-charges-raymundo-gutierrez/
-- photo: https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2263567033-e1797465475203.jpg?fit=6725%2C3362
-- rule score: 9 (tier +3, controversy words +1, few outlets +2, fresh +2, photo +1)
+### 15. Update following Nicqui Galaktiou complaint to the Press Ombud
+- key: `fc0fe7a7803025bf`
+- source: amaBhungane (ground), beat Money & Power, published 2026-12-17T12:35:02Z
+- carried by: amaBhungane
+- link: https://amabhungane.org/update-following-nicqui-galaktiou-complaint-to-the-press-ombud/
+- photo: https://i0.wp.com/amabhungane.org/wp-content/uploads/2025/05/Untitled-design-9.png?fit=940%2C788&#038;quality=80&#038;ssl=1
+- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
-- text: Local authorities couldn’t make a decision on charging Raymundo Gutierrez because the feds didn’t share information. A new bill in Congress would make them. The post Second Pretti Shooter Dodged Charges Because Feds Refused to Hand Over Docs to Minnesota appeared first on The Intercept .
+- text: AmaBhungane apologises to Nicqui Galaktiou Inc Attorneys and Nicqui Galaktiou. The Press Council of South Africa has directed the amaBhungane Centre for Investigative Journalism to apologise to Nicqui Galaktiou Inc and Nicqui Galaktiou, for stating in an article published on... The post Update following Nicqui Galaktiou complaint to the Press Ombud appeared first on AmaBhungane Centre for Investigative Journalism .
 
 ### 16. MacDill Air Force Base Bomber Arrested
 - key: `dca06e39bf93b8d3`
@@ -215,7 +215,27 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: A Florida resident who fled to China after being charged with planting an explosive device at MacDill Air Force Base in March has been arrested by the FBI and appeared in federal court in Tampa to face charges.
 
-### 17. SEC Charges Investment Adviser RTW with Repeat Beneficial Ownership Reporting Violations During Contested Director Election
+### 17. The New York Times Is Eagerly Laundering a Post-Netanyahu Israel
+- key: `5afb4ff13299269e`
+- source: The Intercept (investigative), beat Money & Power, published 2026-12-17T11:00:00Z
+- carried by: The Intercept
+- link: https://theintercept.com/2026/12/17/eisenkot-netanyahu-israel-change-democrats/
+- photo: https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2309214146-e1797364307848.jpg?fit=4414%2C2207
+- rule score: 9 (tier +3, controversy words +1, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Top Democrats, joined by elite media, are exploiting Eisenkot’s victory to blunt calls for a real change in U.S.–Israel policy. The post The New York Times Is Eagerly Laundering a Post-Netanyahu Israel appeared first on The Intercept .
+
+### 18. Second Pretti Shooter Dodged Charges Because Feds Refused to Hand Over Docs to Minnesota
+- key: `78d0ff549c7adba9`
+- source: The Intercept (investigative), beat Money & Power, published 2026-12-17T09:30:00Z
+- carried by: The Intercept
+- link: https://theintercept.com/2026/12/17/alex-pretti-charges-raymundo-gutierrez/
+- photo: https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2263567033-e1797465475203.jpg?fit=6725%2C3362
+- rule score: 9 (tier +3, controversy words +1, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Local authorities couldn’t make a decision on charging Raymundo Gutierrez because the feds didn’t share information. A new bill in Congress would make them. The post Second Pretti Shooter Dodged Charges Because Feds Refused to Hand Over Docs to Minnesota appeared first on The Intercept .
+
+### 19. SEC Charges Investment Adviser RTW with Repeat Beneficial Ownership Reporting Violations During Contested Director Election
 - key: `5576d54b5e25b8ab`
 - source: SEC (primary), beat Money & Power, published 2026-12-16T14:30:24Z
 - carried by: SEC
@@ -225,7 +245,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The Securities and Exchange Commission today announced settled charges against RTW Investments LP, a registered investment adviser, for failing to disclose significant beneficial ownership positions in Masimo Corporation that it acquired for the purpose…
 
-### 18. Cyprus Clears Russian Lobby Group of Swaying 2016 Sanctions Vote
+### 20. Cyprus Clears Russian Lobby Group of Swaying 2016 Sanctions Vote
 - key: `6c1b989245d8a6db`
 - source: OCCRP (investigative), beat Money & Power, published 2026-12-15T19:05:00Z
 - carried by: OCCRP
@@ -235,17 +255,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: An anti-corruption investigation found no evidence linking a 15,000 euro donation or Russian lobbying to Cyprus’s 2016 parliamentary vote to lift Moscow sanctions, despite leaked emails and OCCRP reporting raising red flags.
 
-### 19. Croatian Economist, “Anti-Corruption Crusader” to Settle With US regulator
-- key: `ea2f40160163fac1`
-- source: OCCRP (investigative), beat Money & Power, published 2026-12-15T15:38:00Z
-- carried by: OCCRP
-- link: https://www.occrp.org/en/news/croatian-economist-anti-corruption-crusader-to-settle-with-us-regulator
-- photo: https://www.occrp.org/processed/containers/assets/news/usa-securities-exchange.jpg/d7800ccbbbb2dab3f2e5081379081286/usa-securities-exchange.jpg
-- rule score: 9 (tier +3, controversy words +3, few outlets +2, photo +1)
-- status: Unconfirmed until checked
-- text: The Croatian anti-graft advocate agreed to settle SEC allegations that he raised more than $48 million through a “fraudulent scheme” at his New York hedge fund, after a federal indictment on fraud charges.
-
-### 20. Dozens of data brokers broke California’s privacy law
+### 21. Dozens of data brokers broke California’s privacy law
 - key: `35d9adbebbc4c1c4`
 - source: The Markup (investigative), beat Science & Tech, published 2026-12-17T13:00:00Z
 - carried by: The Markup
@@ -255,7 +265,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: You told data brokers to delete your personal information. We found out which ones complied.
 
-### 21. How we tested California's data deletion request tool to see how data brokers responded
+### 22. How we tested California's data deletion request tool to see how data brokers responded
 - key: `a0d9d81e2c74fbd5`
 - source: The Markup (investigative), beat Science & Tech, published 2026-12-17T13:00:00Z
 - carried by: The Markup
@@ -265,7 +275,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: CalMatters led a group of volunteers in an effort to test the state's data deletion request tool and gauge how data brokers responded. We found that not all data brokers took action with those requests.
 
-### 22. Cryptography Research Ban from OpenAI and Anthropic Doesn’t Make Us Safer
+### 23. Cryptography Research Ban from OpenAI and Anthropic Doesn’t Make Us Safer
 - key: `7bb8044e0335cb4a`
 - source: EFF (independent), beat Science & Tech, published 2026-12-16T20:20:49Z
 - carried by: EFF
@@ -275,7 +285,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Recently news broke about cryptographic weaknesses , discovered independently by OpenAI and Anthropic. The details of the weaknesses are still a secret, but those who secure the internet ( including EFF and Let’s Encrypt ) have been hastening to upgrade to newer, stronger algorithms. Meanwhile, the two AI companies involved have issued a joint statement that they are “increasing safeguards around our commercial and internal models to prevent them from helping to develop new attacks on widely used cryptography.” In computer security, finding weaknesses isn’t just a means to attack systems, it’s also a means to make them stronger. A cryptographer who develops a new attack on a cryptosystem and publishes it makes the world safer, both because the attack may inspire future, better systems, and because users and deployers will upgrade to those new systems faster. At the same time, it’s true...
 
-### 23. Cuban National Sentenced for International Alien Smuggling and Money Laundering Conspiracy
+### 24. Cuban National Sentenced for International Alien Smuggling and Money Laundering Conspiracy
 - key: `d71e879755a0e811`
 - source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-16T12:00:00Z
 - carried by: U.S. Department of Justice
@@ -284,16 +294,6 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - rule score: 8 (tier +3, controversy words +2, few outlets +2, photo +1)
 - status: Unconfirmed until checked
 - text: Yuniel Lima-Santos, 32, a Cuban national and U.S. lawful permanent resident living in Tampa, Florida, was sentenced today to 66 months in prison and three years of supervised release for his role in an international conspiracy involving alien smuggling, asylum fraud, and money laundering.
-
-### 24. Update following Nicqui Galaktiou complaint to the Press Ombud
-- key: `fc0fe7a7803025bf`
-- source: amaBhungane (ground), beat Money & Power, published 2026-12-17T12:35:02Z
-- carried by: amaBhungane
-- link: https://amabhungane.org/update-following-nicqui-galaktiou-complaint-to-the-press-ombud/
-- photo: https://i0.wp.com/amabhungane.org/wp-content/uploads/2025/05/Untitled-design-9.png?fit=940%2C788&#038;quality=80&#038;ssl=1
-- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: AmaBhungane apologises to Nicqui Galaktiou Inc Attorneys and Nicqui Galaktiou. The Press Council of South Africa has directed the amaBhungane Centre for Investigative Journalism to apologise to Nicqui Galaktiou Inc and Nicqui Galaktiou, for stating in an article published on... The post Update following Nicqui Galaktiou complaint to the Press Ombud appeared first on AmaBhungane Centre for Investigative Journalism .
 
 ### 25. Take a picture, it lasts longer
 - key: `1239bbdf7b4acd25`

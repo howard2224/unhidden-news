@@ -131,6 +131,15 @@ stories as the dataset stands at the run, article entries riding
 it beside their stories inside the same window, and the standard
 sitemap carries every standing article beside its story.
 
+The two-step verification cure (Will's order, 2026-12-17):
+where a story's check note was overwritten by the fallback
+boilerplate, the cure runs in two steps, in order. First,
+the real verification note written by the desk stands in
+place of the boilerplate. Then the Proven label on the
+article is corrected to match it, so the label and the
+explanation agree in public and neither one calls the other
+a lie.
+
 The script then runs the census: every standing story's source link
 stands in its story page and in its article page, every standing story is
 linked from the index and from its beat hub, every story page's

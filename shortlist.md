@@ -1,6 +1,6 @@
-# Unhidden News shortlist 2026-12-16T23:58Z
+# Unhidden News shortlist 2026-12-17T01:39Z
 
-Made 2026-12-16T23:58:07Z by the rules in `pipeline/rules.json` (no AI). 30 of 252 new finds. Full instructions: `PICKS.md` on the `main` branch.
+Made 2026-12-17T01:39:58Z by the rules in `pipeline/rules.json` (no AI). 30 of 260 new finds. Full instructions: `PICKS.md` on the `main` branch.
 
 ## Your job: pick up to 12 stories, best first
 
@@ -65,117 +65,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The judge wants the parties to determine whether the unexecuted warrant would remain valid if the suit from which it arose were struck out. The post Court gives lawyers five days to argue fate of Jimmy Odukoya’s bench warrant appeared first on Premium Times Nigeria .
 
-### 2. SC ruling paves way for Junjun Binay’s political comeback
-- key: `e3c6eeadafbe1964`
-- source: Rappler (ground), beat World & Underreported, published 2026-12-16T12:54:33Z
-- carried by: Rappler
-- link: https://www.rappler.com/philippines/metro-manila/supreme-court-clears-junjun-binay-administrative-charges-makati-school-building/
-- photo: https://www.rappler.com/tachyon/2026/08/supreme-court.jpeg
-- rule score: 12 (tier +4, controversy words +3, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: The Supreme Court reverses the Court of Appeals ruling that found the former Makati mayor guilty of administrative charges stemming from the Makati Science High School building project
-
-### 3. Nevada Man Charged in $56M Medicare Wound Care Fraud Scheme
-- key: `5a92ba5afd79bf66`
-- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-16T12:00:00Z
-- carried by: U.S. Department of Justice
-- link: https://www.justice.gov/opa/pr/nevada-man-charged-56m-medicare-wound-care-fraud-scheme
-- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
-- rule score: 11 (tier +3, controversy words +3, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: A federal grand jury in the Northern District of Illinois returned an indictment yesterday charging Dell John Navata, 54, of Las Vegas, Nevada, with a $56 million scheme to defraud Medicare by billing for expensive amniotic wound allografts that were either never applied to patients or were applied to patients by people posing as medical professionals.
-
-### 4. Justice Department Sues the City of Houston for Refusing to Notify Federal Immigration Enforcement About Illegal Aliens
-- key: `645a078ff080b472`
-- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-16T12:00:00Z
-- carried by: U.S. Department of Justice
-- link: https://www.justice.gov/opa/pr/justice-department-sues-city-houston-refusing-notify-federal-immigration-enforcement-about
-- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
-- rule score: 11 (tier +3, controversy words +3, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: The Justice Department has filed a lawsuit against the City of Houston over its Executive Order No. 1-74, which forbids Houston police officers from contacting Immigration and Customs Enforcement about illegal aliens with outstanding federal immigration warrants.
-
-### 5. Sowore loses chance to testify as court forecloses defence in trial over calling Tinubu ‘criminal’
-- key: `06b8d34447288765`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-16T19:41:25Z
-- carried by: Premium Times
-- link: https://www.premiumtimesng.com/news/top-news/933009-sowore-loses-chance-to-testify-as-court-forecloses-defence-in-trial-over-calling-tinubu-criminal.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2026/04/admin-ajax-4-e1777215481523.jpg
-- rule score: 11 (tier +4, controversy words +2, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: The judge granted an application by the prosecution to close the defence after the agency argued that Mr Sowore had exceeded the five adjournments granted him to present his case in a criminal trial. The post Sowore loses chance to testify as court forecloses defence in trial over calling Tinubu ‘criminal’ appeared first on Premium Times Nigeria .
-
-### 6. 3 Illegal Alien MS-13 Members Sentenced to Life in Prison for Murder Spree Across California and Nevada Following Homeland Security Task Force Investigation
-- key: `227762c8fd05f840`
-- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-16T12:00:00Z
-- carried by: U.S. Department of Justice
-- link: https://www.justice.gov/opa/pr/3-illegal-alien-ms-13-members-sentenced-life-prison-murder-spree-across-california-and
-- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
-- rule score: 11 (tier +3, controversy words +3, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: Today, a federal District Court judge in the District of Nevada sentenced the third of three illegal aliens convicted by a federal jury earlier this year of conspiracy to participate in a racketeering enterprise involving murders and attempted murder, as well as murder in aid of racketeering, kidnapping in aid of racketeering, attempted murder in aid of racketeering, and related gun offenses. Each of the three men, Luis Reynaldo Reyes-Castillo, 30, also known as “Molesto,” of El Salvador; David Arturo Perez-Manchame, 27, also known as “Herbi,” of Honduras; and Joel Vargas-Escobar, 30, also known as “Momia,” of El Salvador, received life sentences.
-
-### 7. 2027 Politics Watch: New voterless polling units, Uzodimma wins back ticket, Chinese refinery deal
-- key: `bf6895ce2dcd141f`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-16T15:27:45Z
-- carried by: Premium Times
-- link: https://www.premiumtimesng.com/news/headlines/932950-2027-politics-watch-new-voterless-polling-units-uzodimma-wins-back-ticket-chinese-refinery-deal.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2026/10/HS6GbrSXQAAVO7r-e1791292319271.jpg
-- rule score: 11 (tier +4, controversy words +2, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: INEC explains the creation of hundreds of polling units without voters, as the Court of Appeal restores Hope Uzodimma’s senatorial nomination and NNPC outlines plans to transfer majority stakes in two refineries to a Chinese consortium. The post 2027 Politics Watch: New voterless polling units, Uzodimma wins back ticket, Chinese refinery deal appeared first on Premium Times Nigeria .
-
-### 8. MacDill Air Force Base Bomber Arrested
-- key: `dca06e39bf93b8d3`
-- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-16T12:00:00Z
-- carried by: U.S. Department of Justice
-- link: https://www.justice.gov/opa/pr/macdill-air-force-base-bomber-arrested
-- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
-- rule score: 11 (tier +3, controversy words +3, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: A Florida resident who fled to China after being charged with planting an explosive device at MacDill Air Force Base in March has been arrested by the FBI and appeared in federal court in Tampa to face charges.
-
-### 9. 2027: PDP sues Gombe APC governorship candidate over certificates
-- key: `02d0457718346ee7`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-16T14:54:31Z
-- carried by: Premium Times
-- link: https://www.premiumtimesng.com/regional/nnorth-east/932941-2027-pdp-sues-gombe-apc-governorship-candidate-over-certificates.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2026/12/1003359096.jpg
-- rule score: 11 (tier +4, controversy words +2, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: The Peoples Democratic Party (PDP) asks the Federal High Court to disqualify the All Progressives Congress (APC) governorship candidate in Gombe State, Jamilu Gwamna, for alleged discrepancies in his certificates. The post 2027: PDP sues Gombe APC governorship candidate over certificates appeared first on Premium Times Nigeria .
-
-### 10. SEC Charges Investment Adviser RTW with Repeat Beneficial Ownership Reporting Violations During Contested Director Election
-- key: `5576d54b5e25b8ab`
-- source: SEC (primary), beat Money & Power, published 2026-12-16T14:30:24Z
-- carried by: SEC
-- link: https://www.sec.gov/newsroom/press-releases/2026-134-sec-charges-investment-adviser-rtw-repeat-beneficial-ownership-reporting-violations-during-contested
-- photo: https://www.sec.gov/files/styles/open_graph/public/images/social-media-card-press-release.png?itok=1Ho6-daG
-- rule score: 10 (tier +3, controversy words +2, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: The Securities and Exchange Commission today announced settled charges against RTW Investments LP, a registered investment adviser, for failing to disclose significant beneficial ownership positions in Masimo Corporation that it acquired for the purpose…
-
-### 11. Killers, Kidnappers, and War Criminals: Inside the Mercenary Pipeline from Colombia to Sudan
-- key: `a8dcf36443128ef8`
-- source: OCCRP (investigative), beat Money & Power, published 2026-12-15T13:00:00Z
-- carried by: OCCRP
-- link: https://www.occrp.org/en/investigation/killers-kidnappers-and-war-criminals-inside-the-mercenary-pipeline-from-colombia-to-sudan
-- photo: https://www.occrp.org/processed/containers/assets/investigations/colombia-sudan/merceries_header_final.jpg/128cd610edf0512f6ba6caa0aa3615d7/merceries_header_final.jpg
-- rule score: 10 (tier +3, hidden words +1, controversy words +3, few outlets +2, photo +1)
-- status: Unconfirmed until checked
-- text: Leaked Somali travel records and Colombian judicial documents show how dozens of Colombian men with violent criminal records or facing prosecution for serious crimes — including for extrajudicial killings and other war crimes — ended up at a key staging post for mercenaries en route to fight in Sudan’s bloody civil war.
-
-### 12. Cuban National Sentenced for International Alien Smuggling and Money Laundering Conspiracy
-- key: `d71e879755a0e811`
-- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-16T12:00:00Z
-- carried by: U.S. Department of Justice
-- link: https://www.justice.gov/opa/pr/cuban-national-sentenced-international-alien-smuggling-and-money-laundering-conspiracy
-- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
-- rule score: 10 (tier +3, controversy words +2, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: Yuniel Lima-Santos, 32, a Cuban national and U.S. lawful permanent resident living in Tampa, Florida, was sentenced today to 66 months in prison and three years of supervised release for his role in an international conspiracy involving alien smuggling, asylum fraud, and money laundering.
-
-### 13. World: UN Secretary-General expresses condolences for Nepalese peacekeepers killed in the Golan on 16 December - Remarks at Press Conference
+### 2. World: UN Secretary-General expresses condolences for Nepalese peacekeepers killed in the Golan on 16 December - Remarks at Press Conference
 - key: `21560d9f8bd473aa`
 - source: ReliefWeb (primary), beat World & Underreported, published 2026-12-16T23:56:38Z
 - carried by: ReliefWeb
@@ -185,7 +75,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Countries: World, South Sudan, Syrian Arab Republic Source: UN Interim Force in Lebanon THE SECRETARY-GENERAL REMARKS AT PRESS CONFERENCE New York, 16 December 2026 [opening remarks; Q&A to follow] Before I start, I want to express my profound sorrow and my deep condolences to the families of the two Nepalese peacekeepers who were killed earlier this morning when their position in the Golan was struck by fire from the Israeli Defence Forces. Twelve other Nepalese peacekeepers were wounded in this incident, and I want to express to them my solidarity and my wishes for a full recovery. Israel have acknowledged that their fire struck their position and it was unintended. They've announced an investigation. We will share more details as we have them." I also want to note that on the same day, we lost two Rwandan peacekeepers serving in our mission in South Sudan in a road accident while on...
 
-### 14. Appeal court dismisses Osun APC-elected LG chairmen’s tenure dispute case
+### 3. Appeal court dismisses Osun APC-elected LG chairmen’s tenure dispute case
 - key: `e5b4661882d581be`
 - source: Premium Times (ground), beat World & Underreported, published 2026-12-16T22:44:28Z
 - carried by: Premium Times
@@ -195,17 +85,107 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The allellate court's decision is a setback for the APC-elected officials, whose tenure the Federal High Court in Osogbo declared ended on 22 October 2025, in a judgement delivered in June. The post Appeal court dismisses Osun APC-elected LG chairmen’s tenure dispute case appeared first on Premium Times Nigeria .
 
-### 15. N Sembilan royal council, secretary seek to cite six plaintiffs for contempt
-- key: `5f27df2a6c7b8aaa`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-16T12:41:32Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/916657-n-sembilan-royal-council-secretary-seek-to-cite-six-plaintiffs-for-contempt
-- photo: https://s.malaysiakini.com/i/WgRYCwd1bmTBu0pXy3Vn1PG103c=/900x0/filters:strip_exif()/file/attachments/orphans/3453453453453_838299.png
-- rule score: 10 (tier +4, hidden words +1, few outlets +2, fresh +2, photo +1)
+### 4. Sowore loses chance to testify as court forecloses defence in trial over calling Tinubu ‘criminal’
+- key: `06b8d34447288765`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-16T19:41:25Z
+- carried by: Premium Times
+- link: https://www.premiumtimesng.com/news/top-news/933009-sowore-loses-chance-to-testify-as-court-forecloses-defence-in-trial-over-calling-tinubu-criminal.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2026/04/admin-ajax-4-e1777215481523.jpg
+- rule score: 11 (tier +4, controversy words +2, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
-- text: This is over their alleged deliberate evasion of personal service of committal papers.
+- text: The judge granted an application by the prosecution to close the defence after the agency argued that Mr Sowore had exceeded the five adjournments granted him to present his case in a criminal trial. The post Sowore loses chance to testify as court forecloses defence in trial over calling Tinubu ‘criminal’ appeared first on Premium Times Nigeria .
 
-### 16. Court jails ex-INEC official five years over N163.9m election funds
+### 5. 2027 Politics Watch: New voterless polling units, Uzodimma wins back ticket, Chinese refinery deal
+- key: `bf6895ce2dcd141f`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-16T15:27:45Z
+- carried by: Premium Times
+- link: https://www.premiumtimesng.com/news/headlines/932950-2027-politics-watch-new-voterless-polling-units-uzodimma-wins-back-ticket-chinese-refinery-deal.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2026/10/HS6GbrSXQAAVO7r-e1791292319271.jpg
+- rule score: 11 (tier +4, controversy words +2, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: INEC explains the creation of hundreds of polling units without voters, as the Court of Appeal restores Hope Uzodimma’s senatorial nomination and NNPC outlines plans to transfer majority stakes in two refineries to a Chinese consortium. The post 2027 Politics Watch: New voterless polling units, Uzodimma wins back ticket, Chinese refinery deal appeared first on Premium Times Nigeria .
+
+### 6. 2027: PDP sues Gombe APC governorship candidate over certificates
+- key: `02d0457718346ee7`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-16T14:54:31Z
+- carried by: Premium Times
+- link: https://www.premiumtimesng.com/regional/nnorth-east/932941-2027-pdp-sues-gombe-apc-governorship-candidate-over-certificates.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2026/12/1003359096.jpg
+- rule score: 11 (tier +4, controversy words +2, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: The Peoples Democratic Party (PDP) asks the Federal High Court to disqualify the All Progressives Congress (APC) governorship candidate in Gombe State, Jamilu Gwamna, for alleged discrepancies in his certificates. The post 2027: PDP sues Gombe APC governorship candidate over certificates appeared first on Premium Times Nigeria .
+
+### 7. SC ruling paves way for Junjun Binay’s political comeback
+- key: `e3c6eeadafbe1964`
+- source: Rappler (ground), beat World & Underreported, published 2026-12-16T12:54:33Z
+- carried by: Rappler
+- link: https://www.rappler.com/philippines/metro-manila/supreme-court-clears-junjun-binay-administrative-charges-makati-school-building/
+- photo: https://www.rappler.com/tachyon/2026/08/supreme-court.jpeg
+- rule score: 11 (tier +4, controversy words +3, few outlets +2, fresh +1, photo +1)
+- status: Unconfirmed until checked
+- text: The Supreme Court reverses the Court of Appeals ruling that found the former Makati mayor guilty of administrative charges stemming from the Makati Science High School building project
+
+### 8. SEC Charges Investment Adviser RTW with Repeat Beneficial Ownership Reporting Violations During Contested Director Election
+- key: `5576d54b5e25b8ab`
+- source: SEC (primary), beat Money & Power, published 2026-12-16T14:30:24Z
+- carried by: SEC
+- link: https://www.sec.gov/newsroom/press-releases/2026-134-sec-charges-investment-adviser-rtw-repeat-beneficial-ownership-reporting-violations-during-contested
+- photo: https://www.sec.gov/files/styles/open_graph/public/images/social-media-card-press-release.png?itok=1Ho6-daG
+- rule score: 10 (tier +3, controversy words +2, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: The Securities and Exchange Commission today announced settled charges against RTW Investments LP, a registered investment adviser, for failing to disclose significant beneficial ownership positions in Masimo Corporation that it acquired for the purpose…
+
+### 9. Nevada Man Charged in $56M Medicare Wound Care Fraud Scheme
+- key: `5a92ba5afd79bf66`
+- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-16T12:00:00Z
+- carried by: U.S. Department of Justice
+- link: https://www.justice.gov/opa/pr/nevada-man-charged-56m-medicare-wound-care-fraud-scheme
+- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
+- rule score: 10 (tier +3, controversy words +3, few outlets +2, fresh +1, photo +1)
+- status: Unconfirmed until checked
+- text: A federal grand jury in the Northern District of Illinois returned an indictment yesterday charging Dell John Navata, 54, of Las Vegas, Nevada, with a $56 million scheme to defraud Medicare by billing for expensive amniotic wound allografts that were either never applied to patients or were applied to patients by people posing as medical professionals.
+
+### 10. Killers, Kidnappers, and War Criminals: Inside the Mercenary Pipeline from Colombia to Sudan
+- key: `a8dcf36443128ef8`
+- source: OCCRP (investigative), beat Money & Power, published 2026-12-15T13:00:00Z
+- carried by: OCCRP
+- link: https://www.occrp.org/en/investigation/killers-kidnappers-and-war-criminals-inside-the-mercenary-pipeline-from-colombia-to-sudan
+- photo: https://www.occrp.org/processed/containers/assets/investigations/colombia-sudan/merceries_header_final.jpg/128cd610edf0512f6ba6caa0aa3615d7/merceries_header_final.jpg
+- rule score: 10 (tier +3, hidden words +1, controversy words +3, few outlets +2, photo +1)
+- status: Unconfirmed until checked
+- text: Leaked Somali travel records and Colombian judicial documents show how dozens of Colombian men with violent criminal records or facing prosecution for serious crimes — including for extrajudicial killings and other war crimes — ended up at a key staging post for mercenaries en route to fight in Sudan’s bloody civil war.
+
+### 11. Justice Department Sues the City of Houston for Refusing to Notify Federal Immigration Enforcement About Illegal Aliens
+- key: `645a078ff080b472`
+- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-16T12:00:00Z
+- carried by: U.S. Department of Justice
+- link: https://www.justice.gov/opa/pr/justice-department-sues-city-houston-refusing-notify-federal-immigration-enforcement-about
+- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
+- rule score: 10 (tier +3, controversy words +3, few outlets +2, fresh +1, photo +1)
+- status: Unconfirmed until checked
+- text: The Justice Department has filed a lawsuit against the City of Houston over its Executive Order No. 1-74, which forbids Houston police officers from contacting Immigration and Customs Enforcement about illegal aliens with outstanding federal immigration warrants.
+
+### 12. 3 Illegal Alien MS-13 Members Sentenced to Life in Prison for Murder Spree Across California and Nevada Following Homeland Security Task Force Investigation
+- key: `227762c8fd05f840`
+- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-16T12:00:00Z
+- carried by: U.S. Department of Justice
+- link: https://www.justice.gov/opa/pr/3-illegal-alien-ms-13-members-sentenced-life-prison-murder-spree-across-california-and
+- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
+- rule score: 10 (tier +3, controversy words +3, few outlets +2, fresh +1, photo +1)
+- status: Unconfirmed until checked
+- text: Today, a federal District Court judge in the District of Nevada sentenced the third of three illegal aliens convicted by a federal jury earlier this year of conspiracy to participate in a racketeering enterprise involving murders and attempted murder, as well as murder in aid of racketeering, kidnapping in aid of racketeering, attempted murder in aid of racketeering, and related gun offenses. Each of the three men, Luis Reynaldo Reyes-Castillo, 30, also known as “Molesto,” of El Salvador; David Arturo Perez-Manchame, 27, also known as “Herbi,” of Honduras; and Joel Vargas-Escobar, 30, also known as “Momia,” of El Salvador, received life sentences.
+
+### 13. MacDill Air Force Base Bomber Arrested
+- key: `dca06e39bf93b8d3`
+- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-16T12:00:00Z
+- carried by: U.S. Department of Justice
+- link: https://www.justice.gov/opa/pr/macdill-air-force-base-bomber-arrested
+- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
+- rule score: 10 (tier +3, controversy words +3, few outlets +2, fresh +1, photo +1)
+- status: Unconfirmed until checked
+- text: A Florida resident who fled to China after being charged with planting an explosive device at MacDill Air Force Base in March has been arrested by the FBI and appeared in federal court in Tampa to face charges.
+
+### 14. Court jails ex-INEC official five years over N163.9m election funds
 - key: `3b64231b43934dad`
 - source: Premium Times (ground), beat World & Underreported, published 2026-12-16T07:08:45Z
 - carried by: Premium Times
@@ -215,7 +195,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The Economic and Financial Crimes Commission (EFCC) had arraigned Nyako alongside Usman Bukar, the late administrative secretary of INEC in Plateau State, over their alleged involvement in the transactions The post Court jails ex-INEC official five years over N163.9m election funds appeared first on Premium Times Nigeria .
 
-### 17. Cryptography Research Ban from OpenAI and Anthropic Doesn’t Make Us Safer
+### 15. Cryptography Research Ban from OpenAI and Anthropic Doesn’t Make Us Safer
 - key: `7bb8044e0335cb4a`
 - source: EFF (independent), beat Science & Tech, published 2026-12-16T20:20:49Z
 - carried by: EFF
@@ -225,7 +205,17 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Recently news broke about cryptographic weaknesses , discovered independently by OpenAI and Anthropic. The details of the weaknesses are still a secret, but those who secure the internet ( including EFF and Let’s Encrypt ) have been hastening to upgrade to newer, stronger algorithms. Meanwhile, the two AI companies involved have issued a joint statement that they are “increasing safeguards around our commercial and internal models to prevent them from helping to develop new attacks on widely used cryptography.” In computer security, finding weaknesses isn’t just a means to attack systems, it’s also a means to make them stronger. A cryptographer who develops a new attack on a cryptosystem and publishes it makes the world safer, both because the attack may inspire future, better systems, and because users and deployers will upgrade to those new systems faster. At the same time, it’s true...
 
-### 18. Accused South American Drug Kingpin Refuses All Pretrial Deals, Drawing Judge’s Warning
+### 16. U.S. Military May Have Used Civilians as Human Shields During Iran War
+- key: `3810db221fa58a66`
+- source: The Intercept (investigative), beat Money & Power, published 2026-12-17T00:01:00Z
+- carried by: The Intercept
+- link: https://theintercept.com/2026/12/16/iran-us-military-civilian-human-shields/
+- photo: https://theintercept.com/wp-content/uploads/2026/12/AP26073374600937-e1797377801992.jpg?fit=6000%2C3000
+- rule score: 9 (tier +3, controversy words +1, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: A report details a “new doctrine” of hiding U.S. personnel in hotels and office buildings, exposing locals to grave danger. The post U.S. Military May Have Used Civilians as Human Shields During Iran War appeared first on The Intercept .
+
+### 17. Accused South American Drug Kingpin Refuses All Pretrial Deals, Drawing Judge’s Warning
 - key: `a97a7546e5d28421`
 - source: OCCRP (investigative), beat Money & Power, published 2026-12-16T20:39:00Z
 - carried by: OCCRP
@@ -235,7 +225,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Less than a month before the scheduled start of trial, accused drug trafficker Sebastián Marset and prosecutors say they’re at an impasse. It signals a long, messy trial in January.
 
-### 19. Supreme Court Opened the Door for Huge Numbers of Lawsuits Against Private ICE Jails
+### 18. Supreme Court Opened the Door for Huge Numbers of Lawsuits Against Private ICE Jails
 - key: `946832d61bd40576`
 - source: The Intercept (investigative), beat Money & Power, published 2026-12-16T11:00:00Z
 - carried by: The Intercept
@@ -244,6 +234,16 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - rule score: 9 (tier +3, controversy words +2, few outlets +2, fresh +1, photo +1)
 - status: Unconfirmed until checked
 - text: GEO Group lost a $23 million judgment for back pay to ICE detainees for minimum wage violations. The Supreme Court let it stand. The post Supreme Court Opened the Door for Huge Numbers of Lawsuits Against Private ICE Jails appeared first on The Intercept .
+
+### 19. Cuban National Sentenced for International Alien Smuggling and Money Laundering Conspiracy
+- key: `d71e879755a0e811`
+- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-16T12:00:00Z
+- carried by: U.S. Department of Justice
+- link: https://www.justice.gov/opa/pr/cuban-national-sentenced-international-alien-smuggling-and-money-laundering-conspiracy
+- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
+- rule score: 9 (tier +3, controversy words +2, few outlets +2, fresh +1, photo +1)
+- status: Unconfirmed until checked
+- text: Yuniel Lima-Santos, 32, a Cuban national and U.S. lawful permanent resident living in Tampa, Florida, was sentenced today to 66 months in prison and three years of supervised release for his role in an international conspiracy involving alien smuggling, asylum fraud, and money laundering.
 
 ### 20. Cyprus Clears Russian Lobby Group of Swaying 2016 Sanctions Vote
 - key: `6c1b989245d8a6db`
@@ -255,15 +255,15 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: An anti-corruption investigation found no evidence linking a 15,000 euro donation or Russian lobbying to Cyprus’s 2016 parliamentary vote to lift Moscow sanctions, despite leaked emails and OCCRP reporting raising red flags.
 
-### 21. Licensed Psychotherapist Pleads Guilty to Making False Statements in Connection with Medicaid Fraud Scheme
-- key: `961b2db6e233fc7c`
-- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-16T12:00:00Z
+### 21. Four Additional Medical Practices in Florida and Louisiana Agree to Pay More Than $5M to Resolve Allegations of Fraudulent Claims for Cranial Ultrasounds
+- key: `1a5ac1754892336e`
+- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-15T12:00:00Z
 - carried by: U.S. Department of Justice
-- link: https://www.justice.gov/opa/pr/licensed-psychotherapist-pleads-guilty-making-false-statements-connection-medicaid-fraud
+- link: https://www.justice.gov/opa/pr/four-additional-medical-practices-florida-and-louisiana-agree-pay-more-5m-resolve
 - photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
-- rule score: 9 (tier +3, controversy words +1, few outlets +2, fresh +2, photo +1)
+- rule score: 9 (tier +3, controversy words +3, few outlets +2, photo +1)
 - status: Unconfirmed until checked
-- text: A New Jersey psychotherapist pleaded guilty today in the District of Vermont for making false statements in connection with the submission of approximately $895,479 in fraudulent claims to Medicaid.
+- text: Florida ophthalmology practice Boynton Eye Institute, P.A., Louisiana ophthalmology practice Alexandria Eye and Laser Center LLC doing business as Louisiana Eye & Laser Center, and two affiliated Florida radiology practices, iCare Radiology LLC and Insight Radiology LLC, have agreed to pay a total of more than $5 million to resolve alleged violations of the False Claims Act arising from their billing for trans-cranial doppler ultrasounds (TCDs) through a kickback arrangement with a third-party testing company. All four practices have agreed to cooperate with the Justice Department’s ongoing investigations of other participants in the alleged scheme. To date, the United States has reached civil resolutions with thirteen medical practices, which have agreed to pay a total of more than $15.4 million, in connection with the alleged scheme.
 
 ### 22. Croatian Economist, “Anti-Corruption Crusader” to Settle With US regulator
 - key: `ea2f40160163fac1`
@@ -275,17 +275,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The Croatian anti-graft advocate agreed to settle SEC allegations that he raised more than $48 million through a “fraudulent scheme” at his New York hedge fund, after a federal indictment on fraud charges.
 
-### 23. Four Additional Medical Practices in Florida and Louisiana Agree to Pay More Than $5M to Resolve Allegations of Fraudulent Claims for Cranial Ultrasounds
-- key: `1a5ac1754892336e`
-- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-15T12:00:00Z
-- carried by: U.S. Department of Justice
-- link: https://www.justice.gov/opa/pr/four-additional-medical-practices-florida-and-louisiana-agree-pay-more-5m-resolve
-- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
-- rule score: 9 (tier +3, controversy words +3, few outlets +2, photo +1)
-- status: Unconfirmed until checked
-- text: Florida ophthalmology practice Boynton Eye Institute, P.A., Louisiana ophthalmology practice Alexandria Eye and Laser Center LLC doing business as Louisiana Eye & Laser Center, and two affiliated Florida radiology practices, iCare Radiology LLC and Insight Radiology LLC, have agreed to pay a total of more than $5 million to resolve alleged violations of the False Claims Act arising from their billing for trans-cranial doppler ultrasounds (TCDs) through a kickback arrangement with a third-party testing company. All four practices have agreed to cooperate with the Justice Department’s ongoing investigations of other participants in the alleged scheme. To date, the United States has reached civil resolutions with thirteen medical practices, which have agreed to pay a total of more than $15.4 million, in connection with the alleged scheme.
-
-### 24. Nevada and Texas Defendants Charged with Distributing Toxic Food Products Called “Diamond Shruumz”
+### 23. Nevada and Texas Defendants Charged with Distributing Toxic Food Products Called “Diamond Shruumz”
 - key: `7235120813aa23bf`
 - source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-15T12:00:00Z
 - carried by: U.S. Department of Justice
@@ -295,7 +285,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: In an indictment unsealed today, a federal grand jury in the Central District of California charged three individuals in connection with the sale of allegedly toxic “Diamond Shruumz” food products, including a line of chocolate bars, gummies, and “infused cones.” The indictment alleges the products contained harmful substances, including psilocin, a Schedule I controlled substance, psilacetin, a synthetic analogue of psilocin, as well as muscimol and ibotenic acid, poisonous neurotoxin components of the mushroom amanita muscaria that are capable of causing dizziness, delirium, convulsions, and comas.
 
-### 25. Take a picture, it lasts longer
+### 24. Take a picture, it lasts longer
 - key: `1239bbdf7b4acd25`
 - source: 404 Media (investigative), beat Science & Tech, published 2026-12-16T16:20:19Z
 - carried by: 404 Media
@@ -305,7 +295,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: A big announcement from Kodak, this week's pod, cool news out of Toronto and more.
 
-### 26. ‘No One Can Hack Microfilm:’ Kodak Resurrects 500-Year Analog Archival Format Amid AI Threat
+### 25. ‘No One Can Hack Microfilm:’ Kodak Resurrects 500-Year Analog Archival Format Amid AI Threat
 - key: `4f0baff1ba357130`
 - source: 404 Media (investigative), beat Science & Tech, published 2026-12-16T14:45:02Z
 - carried by: 404 Media
@@ -315,7 +305,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: New scanning techniques and machines are making microfilm archives more accessible.
 
-### 27. Iraq Seizes 800 Tonnes of Fake Fertilizer Made of Soil, Gypsum and Tire Waste
+### 26. Iraq Seizes 800 Tonnes of Fake Fertilizer Made of Soil, Gypsum and Tire Waste
 - key: `536859cbd0f4d6da`
 - source: OCCRP (investigative), beat Money & Power, published 2026-12-16T18:23:00Z
 - carried by: OCCRP
@@ -325,15 +315,25 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Roughly 800 tonnes of purported fertilizer seized from two unlicensed factories in northern Iraq earlier this month turned out to be little more than soil, gypsum, salt, industrial dyes and waste from vehicle tires—putting farmers who bought the fake product at risk of heavy losses.
 
-### 28. Leading Abortion Group Rejects Democrats’ Plan to Restore Roe “Status Quo”
-- key: `67c1625a9a5c9777`
-- source: The Intercept (investigative), beat Money & Power, published 2026-12-16T16:30:00Z
-- carried by: The Intercept
-- link: https://theintercept.com/2026/12/16/abortion-democrats-roe-wade-womens-health/
-- photo: https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2208139114-e1797431585817.jpg?fit=7967%2C3983
-- rule score: 8 (tier +3, few outlets +2, fresh +2, photo +1)
+### 27. Licensed Psychotherapist Pleads Guilty to Making False Statements in Connection with Medicaid Fraud Scheme
+- key: `961b2db6e233fc7c`
+- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-16T12:00:00Z
+- carried by: U.S. Department of Justice
+- link: https://www.justice.gov/opa/pr/licensed-psychotherapist-pleads-guilty-making-false-statements-connection-medicaid-fraud
+- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
+- rule score: 8 (tier +3, controversy words +1, few outlets +2, fresh +1, photo +1)
 - status: Unconfirmed until checked
-- text: A group of abortion providers argues that the Democrats’ signature effort to enshrine the protections of Roe v. Wade doesn’t go far enough. The post Leading Abortion Group Rejects Democrats’ Plan to Restore Roe “Status Quo” appeared first on The Intercept .
+- text: A New Jersey psychotherapist pleaded guilty today in the District of Vermont for making false statements in connection with the submission of approximately $895,479 in fraudulent claims to Medicaid.
+
+### 28. An ‘erosion of science’? Editor resigned after journal published paper authored by river
+- key: `85d3f0fbba1fc016`
+- source: Retraction Watch (independent), beat Science & Tech, published 2026-12-16T13:00:00Z
+- carried by: Retraction Watch
+- link: https://retractionwatch.com/2026/12/16/editor-resigned-after-journal-published-paper-authored-by-river/
+- photo: https://retractionwatch.com/wp-content/uploads/2026/12/Martuwarra-River-edited.jpg
+- rule score: 7 (tier +2, controversy words +1, few outlets +2, fresh +1, photo +1)
+- status: Unconfirmed until checked
+- text: H-index, or H2O-index? A 2023 paper in PLOS Water lists a river in Australia as its first author. When Constantino Carlos Reyes-Aldasoro found this out a few months ago, he resigned from his position on the editorial of PLOS ONE, a related publication. “This is an erosion of science,” he told Retraction Watch in an … Continue reading An ‘erosion of science’? Editor resigned after journal published paper authored by river
 
 ### 29. Impact: Apple Delays AI Always Listening Features
 - key: `a56352917bac781b`

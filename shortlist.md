@@ -1,6 +1,6 @@
-# Unhidden News shortlist 2026-12-17T07:20Z
+# Unhidden News shortlist 2026-12-17T07:37Z
 
-Made 2026-12-17T07:20:20Z by the rules in `pipeline/rules.json` (no AI). 30 of 296 new finds. Full instructions: `PICKS.md` on the `main` branch.
+Made 2026-12-17T07:37:16Z by the rules in `pipeline/rules.json` (no AI). 30 of 304 new finds. Full instructions: `PICKS.md` on the `main` branch.
 
 ## Your job: pick up to 12 stories, best first
 
@@ -65,7 +65,17 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The judge wants the parties to determine whether the unexecuted warrant would remain valid if the suit from which it arose were struck out. The post Court gives lawyers five days to argue fate of Jimmy Odukoya’s bench warrant appeared first on Premium Times Nigeria .
 
-### 2. How senator-judges voted in Sara Duterte impeachment trial
+### 2. Alan Cayetano votes for ‘mistrial’ in Sara Duterte trial, gets counted as abstention
+- key: `7a952d68232b0747`
+- source: Rappler (ground), beat World & Underreported, published 2026-12-17T07:07:44Z
+- carried by: Rappler
+- link: https://www.rappler.com/philippines/alan-peter-cayetano-votes-mistrial-sara-duterte-counted-abstention/
+- photo: https://www.youtube.com/embed/dKFrZU4vMvo
+- rule score: 11 (tier +4, controversy words +2, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: 'The environment, acts, and circumstances from May 11 to present made me conclude that the court is not fit to judge fairly,' says Alan Cayetano
+
+### 3. How senator-judges voted in Sara Duterte impeachment trial
 - key: `596b25322525148f`
 - source: Rappler (ground), beat World & Underreported, published 2026-12-17T05:33:50Z
 - carried by: Rappler
@@ -75,7 +85,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The Senate impeachment court ends Sara Duterte's impeachment trial with its verdict on December 17, 2026. This page will be updated as the votes are cast.
 
-### 3. FACT CHECK: Escudero’s July ruling on 16-vote threshold reframed as new clip
+### 4. FACT CHECK: Escudero’s July ruling on 16-vote threshold reframed as new clip
 - key: `4c52826c28621977`
 - source: Rappler (ground), beat World & Underreported, published 2026-12-17T02:31:59Z
 - carried by: Rappler
@@ -85,7 +95,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: On September 23, the impeachment court overruled the July 6 ruling and lowered the conviction voting threshold for Vice President Sara Duterte’s impeachment trial
 
-### 4. World: UN Secretary-General expresses condolences for Nepalese peacekeepers killed in the Golan on 16 December - Remarks at Press Conference
+### 5. World: UN Secretary-General expresses condolences for Nepalese peacekeepers killed in the Golan on 16 December - Remarks at Press Conference
 - key: `21560d9f8bd473aa`
 - source: ReliefWeb (primary), beat World & Underreported, published 2026-12-16T23:56:38Z
 - carried by: ReliefWeb
@@ -95,7 +105,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Countries: World, South Sudan, Syrian Arab Republic Source: UN Interim Force in Lebanon THE SECRETARY-GENERAL REMARKS AT PRESS CONFERENCE New York, 16 December 2026 [opening remarks; Q&A to follow] Before I start, I want to express my profound sorrow and my deep condolences to the families of the two Nepalese peacekeepers who were killed earlier this morning when their position in the Golan was struck by fire from the Israeli Defence Forces. Twelve other Nepalese peacekeepers were wounded in this incident, and I want to express to them my solidarity and my wishes for a full recovery. Israel have acknowledged that their fire struck their position and it was unintended. They've announced an investigation. We will share more details as we have them." I also want to note that on the same day, we lost two Rwandan peacekeepers serving in our mission in South Sudan in a road accident while on...
 
-### 5. Appeal court dismisses Osun APC-elected LG chairmen’s tenure dispute case
+### 6. Appeal court dismisses Osun APC-elected LG chairmen’s tenure dispute case
 - key: `e5b4661882d581be`
 - source: Premium Times (ground), beat World & Underreported, published 2026-12-16T22:44:28Z
 - carried by: Premium Times
@@ -105,7 +115,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The allellate court's decision is a setback for the APC-elected officials, whose tenure the Federal High Court in Osogbo declared ended on 22 October 2025, in a judgement delivered in June. The post Appeal court dismisses Osun APC-elected LG chairmen’s tenure dispute case appeared first on Premium Times Nigeria .
 
-### 6. Sowore loses chance to testify as court forecloses defence in trial over calling Tinubu ‘criminal’
+### 7. Sowore loses chance to testify as court forecloses defence in trial over calling Tinubu ‘criminal’
 - key: `06b8d34447288765`
 - source: Premium Times (ground), beat World & Underreported, published 2026-12-16T19:41:25Z
 - carried by: Premium Times
@@ -115,7 +125,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The judge granted an application by the prosecution to close the defence after the agency argued that Mr Sowore had exceeded the five adjournments granted him to present his case in a criminal trial. The post Sowore loses chance to testify as court forecloses defence in trial over calling Tinubu ‘criminal’ appeared first on Premium Times Nigeria .
 
-### 7. SC ruling paves way for Junjun Binay’s political comeback
+### 8. SC ruling paves way for Junjun Binay’s political comeback
 - key: `e3c6eeadafbe1964`
 - source: Rappler (ground), beat World & Underreported, published 2026-12-16T12:54:33Z
 - carried by: Rappler
@@ -125,7 +135,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The Supreme Court reverses the Court of Appeals ruling that found the former Makati mayor guilty of administrative charges stemming from the Makati Science High School building project
 
-### 8. Nevada Man Charged in $56M Medicare Wound Care Fraud Scheme
+### 9. Nevada Man Charged in $56M Medicare Wound Care Fraud Scheme
 - key: `5a92ba5afd79bf66`
 - source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-16T12:00:00Z
 - carried by: U.S. Department of Justice
@@ -135,7 +145,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: A federal grand jury in the Northern District of Illinois returned an indictment yesterday charging Dell John Navata, 54, of Las Vegas, Nevada, with a $56 million scheme to defraud Medicare by billing for expensive amniotic wound allografts that were either never applied to patients or were applied to patients by people posing as medical professionals.
 
-### 9. Killers, Kidnappers, and War Criminals: Inside the Mercenary Pipeline from Colombia to Sudan
+### 10. Killers, Kidnappers, and War Criminals: Inside the Mercenary Pipeline from Colombia to Sudan
 - key: `a8dcf36443128ef8`
 - source: OCCRP (investigative), beat Money & Power, published 2026-12-15T13:00:00Z
 - carried by: OCCRP
@@ -145,7 +155,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Leaked Somali travel records and Colombian judicial documents show how dozens of Colombian men with violent criminal records or facing prosecution for serious crimes — including for extrajudicial killings and other war crimes — ended up at a key staging post for mercenaries en route to fight in Sudan’s bloody civil war.
 
-### 10. Justice Department Sues the City of Houston for Refusing to Notify Federal Immigration Enforcement About Illegal Aliens
+### 11. Justice Department Sues the City of Houston for Refusing to Notify Federal Immigration Enforcement About Illegal Aliens
 - key: `645a078ff080b472`
 - source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-16T12:00:00Z
 - carried by: U.S. Department of Justice
@@ -155,7 +165,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The Justice Department has filed a lawsuit against the City of Houston over its Executive Order No. 1-74, which forbids Houston police officers from contacting Immigration and Customs Enforcement about illegal aliens with outstanding federal immigration warrants.
 
-### 11. 3 Illegal Alien MS-13 Members Sentenced to Life in Prison for Murder Spree Across California and Nevada Following Homeland Security Task Force Investigation
+### 12. 3 Illegal Alien MS-13 Members Sentenced to Life in Prison for Murder Spree Across California and Nevada Following Homeland Security Task Force Investigation
 - key: `227762c8fd05f840`
 - source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-16T12:00:00Z
 - carried by: U.S. Department of Justice
@@ -165,7 +175,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Today, a federal District Court judge in the District of Nevada sentenced the third of three illegal aliens convicted by a federal jury earlier this year of conspiracy to participate in a racketeering enterprise involving murders and attempted murder, as well as murder in aid of racketeering, kidnapping in aid of racketeering, attempted murder in aid of racketeering, and related gun offenses. Each of the three men, Luis Reynaldo Reyes-Castillo, 30, also known as “Molesto,” of El Salvador; David Arturo Perez-Manchame, 27, also known as “Herbi,” of Honduras; and Joel Vargas-Escobar, 30, also known as “Momia,” of El Salvador, received life sentences.
 
-### 12. MacDill Air Force Base Bomber Arrested
+### 13. MacDill Air Force Base Bomber Arrested
 - key: `dca06e39bf93b8d3`
 - source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-16T12:00:00Z
 - carried by: U.S. Department of Justice
@@ -174,16 +184,6 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - rule score: 10 (tier +3, controversy words +3, few outlets +2, fresh +1, photo +1)
 - status: Unconfirmed until checked
 - text: A Florida resident who fled to China after being charged with planting an explosive device at MacDill Air Force Base in March has been arrested by the FBI and appeared in federal court in Tampa to face charges.
-
-### 13. 'Corporate mafia': Rafizi asks how financial crime body can be part of probe with Azam as adviser
-- key: `dc98c9134a4ea412`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-17T05:23:04Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/916689-corporate-mafia-rafizi-asks-how-financial-crime-body-can-be-part-of-probe-with-azam-as-adviser
-- photo: https://s.malaysiakini.com/i/5oldOyom7AqakAkYwU22G3pmE50=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/02/48b61947b99a14e8c858664cf3f383e9.jpg
-- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: Former minister says the NFCC's involvement 'makes no sense'.
 
 ### 14. Cryptography Research Ban from OpenAI and Anthropic Doesn’t Make Us Safer
 - key: `7bb8044e0335cb4a`

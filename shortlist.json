@@ -1,9 +1,9 @@
 {
-  "shortlist_id": "2026-12-17T07:20Z",
-  "made_at": "2026-12-17T07:20:20Z",
+  "shortlist_id": "2026-12-17T07:37Z",
+  "made_at": "2026-12-17T07:37:16Z",
   "pick_count": 12,
   "how_to_pick": "Read PICKS.md on the main branch. Pick up to pick_count stories, best first, write picks.json on the news-picks branch, add a line to PICKS-LOG.md there, push.",
-  "candidate_count": 296,
+  "candidate_count": 304,
   "candidates": [
     {
       "key": "06a6f96f98d114fc",
@@ -22,6 +22,34 @@
       "why_ranked": {
         "tier": 4,
         "controversy words": 3,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "7a952d68232b0747",
+      "title": "Alan Cayetano votes for ‘mistrial’ in Sara Duterte trial, gets counted as abstention",
+      "text": "'The environment, acts, and circumstances from May 11 to present made me conclude that the court is not fit to judge fairly,' says Alan Cayetano",
+      "source": "Rappler",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-17T07:07:44Z",
+      "url": "https://www.rappler.com/philippines/alan-peter-cayetano-votes-mistrial-sara-duterte-counted-abstention/",
+      "image_url": "https://www.youtube.com/embed/dKFrZU4vMvo",
+      "carried_by": [
+        "Rappler"
+      ],
+      "rule_score": 11,
+      "why_ranked": {
+        "tier": 4,
+        "controversy words": 2,
         "few outlets": 2,
         "fresh": 2,
         "photo": 1
@@ -333,34 +361,6 @@
         "controversy words": 3,
         "few outlets": 2,
         "fresh": 1,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "dc98c9134a4ea412",
-      "title": "'Corporate mafia': Rafizi asks how financial crime body can be part of probe with Azam as adviser",
-      "text": "Former minister says the NFCC's involvement 'makes no sense'.",
-      "source": "Malaysiakini",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-17T05:23:04Z",
-      "url": "https://www.malaysiakini.com/news/916689-corporate-mafia-rafizi-asks-how-financial-crime-body-can-be-part-of-probe-with-azam-as-adviser",
-      "image_url": "https://s.malaysiakini.com/i/5oldOyom7AqakAkYwU22G3pmE50=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/02/48b61947b99a14e8c858664cf3f383e9.jpg",
-      "carried_by": [
-        "Malaysiakini"
-      ],
-      "rule_score": 10,
-      "why_ranked": {
-        "tier": 4,
-        "controversy words": 1,
-        "few outlets": 2,
-        "fresh": 2,
         "photo": 1
       },
       "found_by": "feed",

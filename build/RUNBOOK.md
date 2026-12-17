@@ -138,7 +138,14 @@ the real verification note written by the desk stands in
 place of the boilerplate. Then the Proven label on the
 article is corrected to match it, so the label and the
 explanation agree in public and neither one calls the other
-a lie.
+a lie. The plain-words order lands on this cure too: every
+real verification note written under this cure uses plain
+down to earth words a reader understands at a glance, what
+was checked and what the proof shows, in short plain
+sentences. The word "receipts" is out everywhere; proof,
+evidence, and facts stand in its place. The boilerplate's
+own wording, "check the receipt yourself", dies with the
+boilerplate.
 
 The script then runs the census: every standing story's source link
 stands in its story page and in its article page, every standing story is

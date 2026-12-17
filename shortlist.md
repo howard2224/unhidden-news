@@ -1,6 +1,6 @@
-# Unhidden News shortlist 2026-12-17T19:39Z
+# Unhidden News shortlist 2026-12-17T22:45Z
 
-Made 2026-12-17T19:39:16Z by the rules in `pipeline/rules.json` (no AI). 30 of 345 new finds. Full instructions: `PICKS.md` on the `main` branch.
+Made 2026-12-17T22:45:16Z by the rules in `pipeline/rules.json` (no AI). 30 of 354 new finds. Full instructions: `PICKS.md` on the `main` branch.
 
 ## Your job: pick up to 12 stories, best first
 
@@ -85,17 +85,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: PREMIUM TIMES found that a crucial part of the appellate court’s reasoning was its rejection of the trial judge’s treatment of the companies’ earlier agreement with NPDC. The post How appeal court rejected industry practices defence, contract agreements to nail Omokore, former oil officials appeared first on Premium Times Nigeria .
 
-### 4. Serbian Singer Jelena Karleuša Received $2.8M From State Company, Leaked Documents Show
-- key: `f26a214b75aac511`
-- source: OCCRP (investigative), beat Money & Power, published 2026-12-17T09:15:00Z
-- carried by: OCCRP
-- link: https://www.occrp.org/en/scoop/serbian-singer-jelena-karleusa-received-28m-from-state-company-leaked-documents-show
-- photo: https://www.occrp.org/processed/containers/assets/news/jelena-karleusa.jpg/62f0c62143805fa60fcc2dcf4a4e2783/jelena-karleusa.jpg
-- rule score: 11 (tier +3, hidden words +1, controversy words +2, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: Serbian pop star Jelena Karleuša was once a vocal critic of her country’s former president, Aleksandar Vučić, who was voted out this October after 14 years in power. After Karleuša started publicly supporting the government in 2022, she began receiving millions in sponsorship and production deals from a state-owned telecom company.
-
-### 5. UNMISS documents increase in civilian harm in South Sudan
+### 4. UNMISS documents increase in civilian harm in South Sudan
 - key: `c0d37c849cf36238`
 - source: ReliefWeb (primary), beat World & Underreported, published 2026-12-17T12:26:31Z
 - carried by: ReliefWeb
@@ -105,17 +95,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Country: South Sudan Source: UN Mission in South Sudan Please refer to the attached file. JUBA - The number of civilians affected by conflict-related violence in South Sudan rose by 33 per cent between July and September 2026 compared with the previous quarter, according to a new human rights brief issued by the United Nations Mission in South Sudan (UNMISS). During the reporting period, the Mission documented 140 incidents affecting 1,162 civilians: 515 were killed, 489 injured, 105 abducted and 53 subjected to conflict-related sexual violence. While abductions declined by 13 per cent, killings increased by 37 per cent, injuries by 45 per cent and conflict-related sexual violence by 36 per cent. Warrap recorded the highest number of victims, with 510, or 44 per cent of the national total. This was driven largely by attacks on cattle camps and settlements in Tonj North County. Jonglei...
 
-### 6. Court gives lawyers five days to argue fate of Jimmy Odukoya’s bench warrant
-- key: `06a6f96f98d114fc`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-16T20:58:15Z
-- carried by: Premium Times
-- link: https://www.premiumtimesng.com/entertainment/naija-fashion/933019-court-gives-lawyers-five-days-to-argue-fate-of-jimmy-odukoyas-bench-warrant.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2026/12/Jimmy-Odukoya-.png
-- rule score: 11 (tier +4, controversy words +3, few outlets +2, fresh +1, photo +1)
-- status: Unconfirmed until checked
-- text: The judge wants the parties to determine whether the unexecuted warrant would remain valid if the suit from which it arose were struck out. The post Court gives lawyers five days to argue fate of Jimmy Odukoya’s bench warrant appeared first on Premium Times Nigeria .
-
-### 7. Former Operator of Minnesota-Based Money Transmitter Pleads Guilty to Laundering Drug Proceeds for Notorious Mexican Cartel Following Homeland Security Task Force Investigation
+### 5. Former Operator of Minnesota-Based Money Transmitter Pleads Guilty to Laundering Drug Proceeds for Notorious Mexican Cartel Following Homeland Security Task Force Investigation
 - key: `d2cf46242f51b2ee`
 - source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-17T12:00:00Z
 - carried by: U.S. Department of Justice
@@ -125,15 +105,35 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: A former operator of a Minnesota-based money transmitting business pleaded guilty today for conspiring to launder more than $750,000 in drug proceeds on behalf of the Cártel de Jalisco Nueva Generación (CJNG).
 
-### 8. The Feds Are Forcing Immigrant Teens Into Indefinite Detention Even After Their Charges Are Dropped
-- key: `aaf741876aa9563e`
-- source: The Intercept (investigative), beat Money & Power, published 2026-12-17T10:00:00Z
-- carried by: The Intercept
-- link: https://theintercept.com/2026/12/17/ice-orr-teen-custody-indefinite-detention-trump/
-- photo: https://theintercept.com/wp-content/uploads/2026/12/habeas-for-kids_TI-edit.jpg?fit=2184%2C1092
-- rule score: 10 (tier +3, controversy words +2, few outlets +2, fresh +2, photo +1)
+### 6. Serbian Singer Jelena Karleuša Received $2.8M From State Company, Leaked Documents Show
+- key: `f26a214b75aac511`
+- source: OCCRP (investigative), beat Money & Power, published 2026-12-17T09:15:00Z
+- carried by: OCCRP
+- link: https://www.occrp.org/en/scoop/serbian-singer-jelena-karleusa-received-28m-from-state-company-leaked-documents-show
+- photo: https://www.occrp.org/processed/containers/assets/news/jelena-karleusa.jpg/62f0c62143805fa60fcc2dcf4a4e2783/jelena-karleusa.jpg
+- rule score: 10 (tier +3, hidden words +1, controversy words +2, few outlets +2, fresh +1, photo +1)
 - status: Unconfirmed until checked
-- text: ICE shuttled kids living in the U.S. into shelters for unaccompanied minors — which kept them there long after they could have been released. The post The Feds Are Forcing Immigrant Teens Into Indefinite Detention Even After Their Charges Are Dropped appeared first on The Intercept .
+- text: Serbian pop star Jelena Karleuša was once a vocal critic of her country’s former president, Aleksandar Vučić, who was voted out this October after 14 years in power. After Karleuša started publicly supporting the government in 2022, she began receiving millions in sponsorship and production deals from a state-owned telecom company.
+
+### 7. Agreement Reached Addressing Unlawful Detention in Louisiana
+- key: `2a1a7e7e7875fe66`
+- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-17T12:00:00Z
+- carried by: U.S. Department of Justice
+- link: https://www.justice.gov/opa/pr/agreement-reached-addressing-unlawful-detention-louisiana
+- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
+- rule score: 11 (tier +3, controversy words +3, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: The Department of Justice has successfully negotiated a settlement agreement with Louisiana and the Louisiana Department of Public Safety and Corrections (LDPSC) concerning unlawful detention in Louisiana. The agreement resolves the United States’ December 2024 lawsuit, brought under the Civil Rights of Institutionalized Persons Act (CRIPA) concerning allegations that LDPSC did not timely release prisoners from incarceration in violation of their due process rights. In response to the Department’s efforts, LDPSC has updated systems for the tracking and computing of periods of detention.
+
+### 8. Greek Shipping Company Sentenced to Pay $2 Million Fine for Concealing Discharges of Oily Waste into Ocean
+- key: `aaef91b79473d549`
+- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-17T12:00:00Z
+- carried by: U.S. Department of Justice
+- link: https://www.justice.gov/opa/pr/greek-shipping-company-sentenced-pay-2-million-fine-concealing-discharges-oily-waste-ocean
+- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
+- rule score: 11 (tier +3, controversy words +3, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: A vessel operating company pleaded guilty today in the Eastern District of Pennsylvania to charges stemming from the discharge of oily waste into the sea. Interunity Management Company, a Greek vessel management and operations company, pleaded guilty to one count of violating the Act to Prevent Pollution from Ships (APPS) for conduct that occurred on the tanker vessel, M/V Symi, in May 2026 through early July 2026. Immediately after the guilty plea, the company was sentenced to pay a $2 million criminal fine and serve four years of probation.
 
 ### 9. Wisma Putra probing diplomatic officials in Nepal over unlawful collection of bio-medical charges
 - key: `6b29487027cd4436`
@@ -145,37 +145,47 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Ministry has set up a special committee to investigate.
 
-### 10. Expose, sack and charge plotters - even if one is DPM, says DAP MP
-- key: `82995975bac2d13d`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-17T10:27:54Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/916727-expose-sack-and-charge-plotters-even-if-one-is-dpm-says-dap-mp
-- photo: https://s.malaysiakini.com/i/FJi0VD_TH0_Ubb-HwIVuigcSsco=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/8fa0ad3fea973cfb7fb5ef615183049b.jpg
-- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: Rayer calls for disclosure of identities, probe under Section 124B of Penal Code.
-
-### 11. Emotional Zubiri casts crucial 14th vote in Sara Duterte trial
-- key: `91bc77c1fffde252`
-- source: Rappler (ground), beat World & Underreported, published 2026-12-17T09:51:48Z
+### 10. Alan Cayetano votes for ‘mistrial’ in Sara Duterte trial, gets counted as abstention
+- key: `7a952d68232b0747`
+- source: Rappler (ground), beat World & Underreported, published 2026-12-17T07:07:44Z
 - carried by: Rappler
-- link: https://www.rappler.com/philippines/emotional-migz-zubiri-vote-convict-sara-duterte-impeachment-trial/
-- photo: https://www.youtube.com/embed/AH-Im4f34Ek
-- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
+- link: https://www.rappler.com/philippines/alan-peter-cayetano-votes-mistrial-sara-duterte-counted-abstention/
+- photo: https://www.youtube.com/embed/dKFrZU4vMvo
+- rule score: 10 (tier +4, controversy words +2, few outlets +2, fresh +1, photo +1)
 - status: Unconfirmed until checked
-- text: Senator-judge Migz Zubiri also reiterates his plan to retire from politics after his term ends in 2028
+- text: 'The environment, acts, and circumstances from May 11 to present made me conclude that the court is not fit to judge fairly,' says Alan Cayetano
 
-### 12. FACT CHECK: Malou Tiquia not CEO of Pulse Asia, contrary to claim
-- key: `ee4470fee59db780`
-- source: Rappler (ground), beat World & Underreported, published 2026-12-17T08:29:33Z
+### 11. How senator-judges voted in Sara Duterte impeachment trial
+- key: `596b25322525148f`
+- source: Rappler (ground), beat World & Underreported, published 2026-12-17T05:33:50Z
 - carried by: Rappler
-- link: https://www.rappler.com/newsbreak/fact-check/malou-tiquia-not-ceo-pulse-asia/
-- photo: https://www.rappler.com/tachyon/2026/12/fact-check-full-post-25.jpg
-- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
+- link: https://www.rappler.com/philippines/how-senator-judges-voted-sara-duterte-impeachment-trial/
+- photo: https://www.rappler.com/tachyon/2026/12/senate.jpeg
+- rule score: 10 (tier +4, controversy words +2, few outlets +2, fresh +1, photo +1)
 - status: Unconfirmed until checked
-- text: Tiquia is not listed among the current officers of Pulse Asia. Instead, she is the founder and chairperson of lobbying and political campaigning firm Publicus Asia Incorporated
+- text: The Senate impeachment court ends Sara Duterte's impeachment trial with its verdict on December 17, 2026. This page will be updated as the votes are cast.
 
-### 13. ‘Avengers Doomsday’ Aesthetic Feels like AI Slop
+### 12. FACT CHECK: Escudero’s July ruling on 16-vote threshold reframed as new clip
+- key: `4c52826c28621977`
+- source: Rappler (ground), beat World & Underreported, published 2026-12-17T02:31:59Z
+- carried by: Rappler
+- link: https://www.rappler.com/newsbreak/fact-check/chiz-escudero-july-ruling-conviction-threshold-reframed-new-clip/
+- photo: https://www.rappler.com/tachyon/2026/12/fact-check-inline-01-3.jpg
+- rule score: 10 (tier +4, controversy words +2, few outlets +2, fresh +1, photo +1)
+- status: Unconfirmed until checked
+- text: On September 23, the impeachment court overruled the July 6 ruling and lowered the conviction voting threshold for Vice President Sara Duterte’s impeachment trial
+
+### 13. World: UN Secretary-General expresses condolences for Nepalese peacekeepers killed in the Golan on 16 December - Remarks at Press Conference
+- key: `21560d9f8bd473aa`
+- source: ReliefWeb (primary), beat World & Underreported, published 2026-12-16T23:56:38Z
+- carried by: ReliefWeb
+- link: https://reliefweb.int/report/world/un-secretary-general-expresses-condolences-nepalese-peacekeepers-killed-golan-16-december-remarks-press-conference
+- photo: https://reliefweb.int/modules/custom/reliefweb_meta/images/default.png
+- rule score: 10 (tier +3, hidden words +1, controversy words +2, few outlets +2, fresh +1, photo +1)
+- status: Unconfirmed until checked
+- text: Countries: World, South Sudan, Syrian Arab Republic Source: UN Interim Force in Lebanon THE SECRETARY-GENERAL REMARKS AT PRESS CONFERENCE New York, 16 December 2026 [opening remarks; Q&A to follow] Before I start, I want to express my profound sorrow and my deep condolences to the families of the two Nepalese peacekeepers who were killed earlier this morning when their position in the Golan was struck by fire from the Israeli Defence Forces. Twelve other Nepalese peacekeepers were wounded in this incident, and I want to express to them my solidarity and my wishes for a full recovery. Israel have acknowledged that their fire struck their position and it was unintended. They've announced an investigation. We will share more details as we have them." I also want to note that on the same day, we lost two Rwandan peacekeepers serving in our mission in South Sudan in a road accident while on...
+
+### 14. ‘Avengers Doomsday’ Aesthetic Feels like AI Slop
 - key: `0db83a8ff928d66c`
 - source: 404 Media (investigative), beat Science & Tech, published 2026-12-17T14:52:44Z
 - carried by: 404 Media
@@ -185,27 +195,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: I can't tell the difference between the leaks and the AI-generated slop.
 
-### 14. Nevada Man Charged in $56M Medicare Wound Care Fraud Scheme
-- key: `5a92ba5afd79bf66`
-- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-16T12:00:00Z
-- carried by: U.S. Department of Justice
-- link: https://www.justice.gov/opa/pr/nevada-man-charged-56m-medicare-wound-care-fraud-scheme
-- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
-- rule score: 9 (tier +3, controversy words +3, few outlets +2, photo +1)
-- status: Unconfirmed until checked
-- text: A federal grand jury in the Northern District of Illinois returned an indictment yesterday charging Dell John Navata, 54, of Las Vegas, Nevada, with a $56 million scheme to defraud Medicare by billing for expensive amniotic wound allografts that were either never applied to patients or were applied to patients by people posing as medical professionals.
-
-### 15. Justice Department Sues the City of Houston for Refusing to Notify Federal Immigration Enforcement About Illegal Aliens
-- key: `645a078ff080b472`
-- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-16T12:00:00Z
-- carried by: U.S. Department of Justice
-- link: https://www.justice.gov/opa/pr/justice-department-sues-city-houston-refusing-notify-federal-immigration-enforcement-about
-- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
-- rule score: 9 (tier +3, controversy words +3, few outlets +2, photo +1)
-- status: Unconfirmed until checked
-- text: The Justice Department has filed a lawsuit against the City of Houston over its Executive Order No. 1-74, which forbids Houston police officers from contacting Immigration and Customs Enforcement about illegal aliens with outstanding federal immigration warrants.
-
-### 16. Brussels Bans Kyrgyzstan’s Entire Crypto Sector in Major Crackdown on Russian Sanctions Evasion
+### 15. Brussels Bans Kyrgyzstan’s Entire Crypto Sector in Major Crackdown on Russian Sanctions Evasion
 - key: `d692b6c73a7fd817`
 - source: OCCRP (investigative), beat Money & Power, published 2026-12-17T17:44:00Z
 - carried by: OCCRP
@@ -215,17 +205,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: For the first time, the EU has blacklisted an entire country’s crypto sector as well as major banks, Russian oil tankers and a Kazakh payment firm linked to a Russian businessman.
 
-### 17. 3 Illegal Alien MS-13 Members Sentenced to Life in Prison for Murder Spree Across California and Nevada Following Homeland Security Task Force Investigation
-- key: `227762c8fd05f840`
-- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-16T12:00:00Z
-- carried by: U.S. Department of Justice
-- link: https://www.justice.gov/opa/pr/3-illegal-alien-ms-13-members-sentenced-life-prison-murder-spree-across-california-and
-- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
-- rule score: 9 (tier +3, controversy words +3, few outlets +2, photo +1)
-- status: Unconfirmed until checked
-- text: Today, a federal District Court judge in the District of Nevada sentenced the third of three illegal aliens convicted by a federal jury earlier this year of conspiracy to participate in a racketeering enterprise involving murders and attempted murder, as well as murder in aid of racketeering, kidnapping in aid of racketeering, attempted murder in aid of racketeering, and related gun offenses. Each of the three men, Luis Reynaldo Reyes-Castillo, 30, also known as “Molesto,” of El Salvador; David Arturo Perez-Manchame, 27, also known as “Herbi,” of Honduras; and Joel Vargas-Escobar, 30, also known as “Momia,” of El Salvador, received life sentences.
-
-### 18. Report: Russia Recruited ‘Fake’ Election Observers
+### 16. Report: Russia Recruited ‘Fake’ Election Observers
 - key: `b2ca868f73337b63`
 - source: OCCRP (investigative), beat Money & Power, published 2026-12-17T14:08:00Z
 - carried by: OCCRP
@@ -235,17 +215,17 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: A network of Kremlin-linked think tanks, media outlets and youth programs recruited foreign nationals to lend legitimacy to Russia’s September parliamentary elections, according to a report released Wednesday by the European Platform for Democratic Elections. Researchers identified 112 “fake observers” among 1,100 foreign guests, including 24 from European Union countries. Many publicly praised the elections while voting was still underway, and their statements were presented as independent assessments. Some foreign participants in a youth festival were invited to visit polling stations and later described in Russian media as international election observers. In Russia’s northwestern Murmansk region, procurement documents showed that authorities had budgeted 1.7 million rubles for a youth festival program that included visits to election commissions and a polling station. Researchers...
 
-### 19. MacDill Air Force Base Bomber Arrested
-- key: `dca06e39bf93b8d3`
-- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-16T12:00:00Z
+### 17. North Carolina Man Sentenced to 4 Years in Prison for Distributing Videos Depicting Monkey Torture and Mutilation
+- key: `d9af634c42ccac1d`
+- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-17T12:00:00Z
 - carried by: U.S. Department of Justice
-- link: https://www.justice.gov/opa/pr/macdill-air-force-base-bomber-arrested
+- link: https://www.justice.gov/opa/pr/north-carolina-man-sentenced-4-years-prison-distributing-videos-depicting-monkey-torture-and
 - photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
-- rule score: 9 (tier +3, controversy words +3, few outlets +2, photo +1)
+- rule score: 10 (tier +3, controversy words +2, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
-- text: A Florida resident who fled to China after being charged with planting an explosive device at MacDill Air Force Base in March has been arrested by the FBI and appeared in federal court in Tampa to face charges.
+- text: A North Carolina man was sentenced to prison today in connection with his involvement with online groups dedicated to creating and distributing videos depicting acts of extreme violence and sexual abuse against monkeys.
 
-### 20. Update following Nicqui Galaktiou complaint to the Press Ombud
+### 18. Update following Nicqui Galaktiou complaint to the Press Ombud
 - key: `fc0fe7a7803025bf`
 - source: amaBhungane (ground), beat Money & Power, published 2026-12-17T12:35:02Z
 - carried by: amaBhungane
@@ -255,7 +235,17 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: AmaBhungane apologises to Nicqui Galaktiou Inc Attorneys and Nicqui Galaktiou. The Press Council of South Africa has directed the amaBhungane Centre for Investigative Journalism to apologise to Nicqui Galaktiou Inc and Nicqui Galaktiou, for stating in an article published on... The post Update following Nicqui Galaktiou complaint to the Press Ombud appeared first on AmaBhungane Centre for Investigative Journalism .
 
-### 21. The New York Times Is Eagerly Laundering a Post-Netanyahu Israel
+### 19. Marathon Pipe Line Agrees to Pay More Than $7M Penalty for Pipeline Ruptures in Illinois and Indiana and Take Action to Prevent Future Discharges
+- key: `91aec3c56eec95de`
+- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-17T12:00:00Z
+- carried by: U.S. Department of Justice
+- link: https://www.justice.gov/opa/pr/marathon-pipe-line-agrees-pay-more-7m-penalty-pipeline-ruptures-illinois-and-indiana-and
+- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
+- rule score: 10 (tier +3, controversy words +2, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: The Justice Department, Environmental Protection Agency (EPA), and State of Illinois announced a settlement agreement today with Marathon Pipe Line LLC to resolve a complaint alleging Clean Water Act violations resulting from ruptured pipelines in Illinois and Indiana. Between March 2018 and September 2022, four separate ruptures of pipelines owned or operated by Marathon Pipe Line resulted in the discharge of approximately 5,800 barrels of oil. Each rupture resulted from a different cause.
+
+### 20. The New York Times Is Eagerly Laundering a Post-Netanyahu Israel
 - key: `5afb4ff13299269e`
 - source: The Intercept (investigative), beat Money & Power, published 2026-12-17T11:00:00Z
 - carried by: The Intercept
@@ -265,17 +255,37 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Top Democrats, joined by elite media, are exploiting Eisenkot’s victory to blunt calls for a real change in U.S.–Israel policy. The post The New York Times Is Eagerly Laundering a Post-Netanyahu Israel appeared first on The Intercept .
 
-### 22. Second Pretti Shooter Dodged Charges Because Feds Refused to Hand Over Docs to Minnesota
-- key: `78d0ff549c7adba9`
-- source: The Intercept (investigative), beat Money & Power, published 2026-12-17T09:30:00Z
-- carried by: The Intercept
-- link: https://theintercept.com/2026/12/17/alex-pretti-charges-raymundo-gutierrez/
-- photo: https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2263567033-e1797465475203.jpg?fit=6725%2C3362
-- rule score: 9 (tier +3, controversy words +1, few outlets +2, fresh +2, photo +1)
+### 21. Block Inc. Agrees to $964M Penalty Following Anti-Money Laundering Compliance Failures That Resulted in Widespread Illicit Activity on Cash App
+- key: `4862c38b54df394c`
+- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-17T12:00:00Z
+- carried by: U.S. Department of Justice
+- link: https://www.justice.gov/opa/pr/block-inc-agrees-964m-penalty-following-anti-money-laundering-compliance-failures-resulted
+- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
+- rule score: 10 (tier +3, controversy words +2, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
-- text: Local authorities couldn’t make a decision on charging Raymundo Gutierrez because the feds didn’t share information. A new bill in Congress would make them. The post Second Pretti Shooter Dodged Charges Because Feds Refused to Hand Over Docs to Minnesota appeared first on The Intercept .
+- text: Today, the Department of Justice charged Block Inc., (formerly Square Inc.) operator of Cash App, one of the world’s largest mobile payment platforms, with violations of the Bank Secrecy Act (BSA) by willfully failing to maintain an effective anti-money laundering (AML) program reasonably designed to prevent Cash App from being used to facilitate money laundering. Block’s violations resulted in bad actors conducting widespread illicit activity on Cash App.
 
-### 23. A Physicist Investigated the Christmas Story by Simulating Millions of Astronomical Objects. This Is What He Found.
+### 22. The Feds Are Forcing Immigrant Teens Into Indefinite Detention Even After Their Charges Are Dropped
+- key: `aaf741876aa9563e`
+- source: The Intercept (investigative), beat Money & Power, published 2026-12-17T10:00:00Z
+- carried by: The Intercept
+- link: https://theintercept.com/2026/12/17/ice-orr-teen-custody-indefinite-detention-trump/
+- photo: https://theintercept.com/wp-content/uploads/2026/12/habeas-for-kids_TI-edit.jpg?fit=2184%2C1092
+- rule score: 9 (tier +3, controversy words +2, few outlets +2, fresh +1, photo +1)
+- status: Unconfirmed until checked
+- text: ICE shuttled kids living in the U.S. into shelters for unaccompanied minors — which kept them there long after they could have been released. The post The Feds Are Forcing Immigrant Teens Into Indefinite Detention Even After Their Charges Are Dropped appeared first on The Intercept .
+
+### 23. Nevada Man Charged in $56M Medicare Wound Care Fraud Scheme
+- key: `5a92ba5afd79bf66`
+- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-16T12:00:00Z
+- carried by: U.S. Department of Justice
+- link: https://www.justice.gov/opa/pr/nevada-man-charged-56m-medicare-wound-care-fraud-scheme
+- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
+- rule score: 9 (tier +3, controversy words +3, few outlets +2, photo +1)
+- status: Unconfirmed until checked
+- text: A federal grand jury in the Northern District of Illinois returned an indictment yesterday charging Dell John Navata, 54, of Las Vegas, Nevada, with a $56 million scheme to defraud Medicare by billing for expensive amniotic wound allografts that were either never applied to patients or were applied to patients by people posing as medical professionals.
+
+### 24. A Physicist Investigated the Christmas Story by Simulating Millions of Astronomical Objects. This Is What He Found.
 - key: `f303993611ab4640`
 - source: 404 Media (investigative), beat Science & Tech, published 2026-12-17T17:58:48Z
 - carried by: 404 Media
@@ -285,7 +295,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: For centuries, scholars have tried to link the famous Christmas star to comets, planetary alignments, novae, and other natural phenomena. Now, one physicist says he’s figured it out.
 
-### 24. Gift Subscription Discount and a Very Sloppy Doomsday
+### 25. Gift Subscription Discount and a Very Sloppy Doomsday
 - key: `43bc7f7fea952c5d`
 - source: 404 Media (investigative), beat Science & Tech, published 2026-12-17T16:13:22Z
 - carried by: 404 Media
@@ -295,7 +305,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Gift 404 Media to your friends and family!
 
-### 25. Family Claims Their Relatives Blew $6 Million on Fake AI Sexbot Empire
+### 26. Family Claims Their Relatives Blew $6 Million on Fake AI Sexbot Empire
 - key: `8de042f8e36b583e`
 - source: 404 Media (investigative), beat Science & Tech, published 2026-12-17T15:12:49Z
 - carried by: 404 Media
@@ -305,7 +315,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: They used the money to “pay personal expenses; take luxury vacations overseas; rent mansions in Bel Air and Malibu, California; purchase luxury clothing, jewelry, watches, and other goods," the complaint claims.
 
-### 26. Give the Gift of Independent Tech Journalism
+### 27. Give the Gift of Independent Tech Journalism
 - key: `62f8f2bd31880773`
 - source: 404 Media (investigative), beat Science & Tech, published 2026-12-17T14:34:54Z
 - carried by: 404 Media
@@ -314,16 +324,6 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - rule score: 8 (tier +3, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
 - text: We’re running a big discount on gift subscriptions to 404 Media, for the insatiably curious person in your life.
-
-### 27. Cuban National Sentenced for International Alien Smuggling and Money Laundering Conspiracy
-- key: `d71e879755a0e811`
-- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-16T12:00:00Z
-- carried by: U.S. Department of Justice
-- link: https://www.justice.gov/opa/pr/cuban-national-sentenced-international-alien-smuggling-and-money-laundering-conspiracy
-- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
-- rule score: 8 (tier +3, controversy words +2, few outlets +2, photo +1)
-- status: Unconfirmed until checked
-- text: Yuniel Lima-Santos, 32, a Cuban national and U.S. lawful permanent resident living in Tampa, Florida, was sentenced today to 66 months in prison and three years of supervised release for his role in an international conspiracy involving alien smuggling, asylum fraud, and money laundering.
 
 ### 28. Dozens of data brokers broke California’s privacy law
 - key: `35d9adbebbc4c1c4`
@@ -345,13 +345,13 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: CalMatters led a group of volunteers in an effort to test the state's data deletion request tool and gauge how data brokers responded. We found that not all data brokers took action with those requests.
 
-### 30. Michael Senzaki
-- key: `532f87b285accfd7`
-- source: SEC litigation releases (primary), beat Courts & Filings, published 2026-12-17T16:29:55Z
-- carried by: SEC litigation releases
-- link: https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26723
-- photo: none
-- rule score: 7 (tier +3, few outlets +2, fresh +2)
+### 30. Germany Sentences Darknet Drug Market Operator to 9 Years
+- key: `c7134d8ae4fb01bd`
+- source: OCCRP (investigative), beat Money & Power, published 2026-12-17T18:53:00Z
+- carried by: OCCRP
+- link: https://www.occrp.org/en/news/germany-sentences-darknet-drug-market-operator-to-9-years
+- photo: https://www.occrp.org/processed/containers/assets/landgericht_frankfurt_am_main_(037).jpg/48ea1da1387134dcfa3b22864c575101/landgericht_frankfurt_am_main_(037).jpg
+- rule score: 8 (tier +3, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
-- text: Michael Senzaki
+- text: A single login without a masked IP address in 2022 helped investigators track down the man behind what prosecutors described as the world’s largest darknet drug marketplace.
 

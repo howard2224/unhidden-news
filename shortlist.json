@@ -1,26 +1,27 @@
 {
-  "shortlist_id": "2026-12-18T02:09Z",
-  "made_at": "2026-12-18T02:09:45Z",
+  "shortlist_id": "2026-12-18T06:39Z",
+  "made_at": "2026-12-18T06:39:52Z",
   "pick_count": 12,
   "how_to_pick": "Read PICKS.md on the main branch. Pick up to pick_count stories, best first, write picks.json on the news-picks branch, add a line to PICKS-LOG.md there, push.",
-  "candidate_count": 364,
+  "candidate_count": 362,
   "candidates": [
     {
-      "key": "ea05d8821381a7df",
-      "title": "SERAP, editors to challenge Cybercrimes Act as CPJ documents 18 journalists detained or charged",
-      "text": "“The Cybercrimes Act must not become a tool or pretext for silencing dissenting and independent voices or suppressing freedom of expression,” they said. The post SERAP, editors to challenge Cybercrimes Act as CPJ documents 18 journalists detained or charged appeared first on Premium Times Nigeria .",
+      "key": "13add701a219faac",
+      "title": "EXCLUSIVE: How Peter Obi declared fake bank account to Code of Conduct Bureau",
+      "text": "PREMIUM TIMES first became aware of the fake Peter Obi Account during its 2021 Pandora Papers investigation, which exposed the politician's secret multi-million offshore assets. The post EXCLUSIVE: How Peter Obi declared fake bank account to Code of Conduct Bureau appeared first on Premium Times Nigeria .",
       "source": "Premium Times",
       "source_kind": "ground",
       "beat": "World & Underreported",
-      "published": "2026-12-17T18:09:46Z",
-      "url": "https://www.premiumtimesng.com/news/headlines/933227-serap-editors-to-challenge-cybercrimes-act-as-cpj-documents-18-journalists-detained-or-charged.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/12/pexels-kindelmedia-7773266-scaled-e1797530925203.jpg",
+      "published": "2026-12-18T06:30:53Z",
+      "url": "https://www.premiumtimesng.com/news/headlines/933313-exclusive-how-peter-obi-declared-fake-bank-account-to-code-of-conduct-bureau.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/12/733195291_1441527984692903_2068128411519013385_n.jpg",
       "carried_by": [
         "Premium Times"
       ],
-      "rule_score": 11,
+      "rule_score": 13,
       "why_ranked": {
         "tier": 4,
+        "hidden words": 2,
         "controversy words": 2,
         "few outlets": 2,
         "fresh": 2,
@@ -46,40 +47,12 @@
       "carried_by": [
         "OCCRP"
       ],
-      "rule_score": 11,
+      "rule_score": 10,
       "why_ranked": {
         "tier": 3,
         "controversy words": 3,
         "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "441e920df7e514e9",
-      "title": "How appeal court rejected industry practices defence, contract agreements to nail Omokore, former oil officials",
-      "text": "PREMIUM TIMES found that a crucial part of the appellate court’s reasoning was its rejection of the trial judge’s treatment of the companies’ earlier agreement with NPDC. The post How appeal court rejected industry practices defence, contract agreements to nail Omokore, former oil officials appeared first on Premium Times Nigeria .",
-      "source": "Premium Times",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-17T18:02:17Z",
-      "url": "https://www.premiumtimesng.com/news/top-news/933225-how-appeal-court-rejected-industry-practices-defence-contract-agreements-to-nail-omokore-former-oil-officials.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2023/02/Jide-Omokore.png",
-      "carried_by": [
-        "Premium Times"
-      ],
-      "rule_score": 11,
-      "why_ranked": {
-        "tier": 4,
-        "controversy words": 2,
-        "few outlets": 2,
-        "fresh": 2,
+        "fresh": 1,
         "photo": 1
       },
       "found_by": "feed",
@@ -108,6 +81,34 @@
         "controversy words": 3,
         "few outlets": 2,
         "fresh": 1,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "052e208d587c1e85",
+      "title": "UNHCR-IOM Pakistan Flash update # 124 on Arrest and Detention/Flow Monitoring, 15 Sep 2023 to 12 Dec 2026",
+      "text": "Countries: Pakistan, Afghanistan Source: UN High Commissioner for Refugees Please refer to the attached file. INTRODUCTION In response to the Ministry of Interior's (MoI) decision of 26 September 2023 to enact an “Illegal Foreigners' Repatriation Plan”, UNHCR, the UN Refugee Agency and IOM, the UN Migration Agency, have collated their data on the arrest, detention, and deportation of Proof of Registration (PoR) holders, Afghan Citizen Card (ACC) holders, and undocumented Afghan nationals as well as on the outflows of Afghan nationals at the Torkham, Ghulam Khan, Chaman, Badini and Bahramcha border crossing points, to better understand the protection environment and movements of Afghan nationals returning to Afghanistan from Pakistan. In 2025, the Government of Pakistan (GoP) issued several directives impacting Afghan nationals. In January, the GoP announced that Afghan nationals should...",
+      "source": "ReliefWeb",
+      "source_kind": "primary",
+      "beat": "World & Underreported",
+      "published": "2026-12-18T06:03:10Z",
+      "url": "https://reliefweb.int/report/pakistan/unhcr-iom-pakistan-flash-update-124-arrest-and-detentionflow-monitoring-15-sep-2023-12-dec-2026",
+      "image_url": "https://reliefweb.int/sites/default/files/styles/large/public/previews/c7/c4/c7c460ed-83c1-5e7a-9ffd-eb89ee371bed.png",
+      "carried_by": [
+        "ReliefWeb"
+      ],
+      "rule_score": 11,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 3,
+        "few outlets": 2,
+        "fresh": 2,
         "photo": 1
       },
       "found_by": "feed",
@@ -175,6 +176,62 @@
       "confirmation": "Unconfirmed"
     },
     {
+      "key": "b36db5c5a6458329",
+      "title": "Among Senate siblings, only Tulfo brothers voted alike in Sara Duterte trial",
+      "text": "There are three pairs of senator-siblings in the impeachment court: Alan Peter and Pia Cayetano, Erwin and Raffy Tulfo, and Camille and Mark Villar",
+      "source": "Rappler",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-18T03:03:00Z",
+      "url": "https://www.rappler.com/newsbreak/inside-track/how-senator-siblings-voted-sara-duterte-impeachment-trial/",
+      "image_url": "https://www.youtube.com/embed/GW6PESiWRSo",
+      "carried_by": [
+        "Rappler"
+      ],
+      "rule_score": 10,
+      "why_ranked": {
+        "tier": 4,
+        "controversy words": 1,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "31ea5c2155cb6fe0",
+      "title": "PM wants 'corporate mafia' probe to continue, progress reported to cabinet",
+      "text": "He says enforcement agencies need not seek his approval before taking action against suspected wrongdoing.",
+      "source": "Malaysiakini",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-18T02:42:25Z",
+      "url": "https://www.malaysiakini.com/news/916753-anwar-wants-corporate-mafia-probe-to-continue-progress-reported-to-cabinet",
+      "image_url": "https://s.malaysiakini.com/i/M-fl8gRh5aM3VIc86KJ02iIsb3E=/900x0/filters:strip_exif()/file/attachments/orphans/media1dfgf_495883.jpg",
+      "carried_by": [
+        "Malaysiakini"
+      ],
+      "rule_score": 10,
+      "why_ranked": {
+        "tier": 4,
+        "controversy words": 1,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
       "key": "0f3dc41e40bcdcb3",
       "title": "Prosecution basks in Sara conviction win, but new challenges arise",
       "text": "New obstacles include a Supreme Court question that Sara is expected to drag out, and finding a common candidate against other Duterte forces in 2028",
@@ -203,6 +260,62 @@
       "confirmation": "Unconfirmed"
     },
     {
+      "key": "ea05d8821381a7df",
+      "title": "SERAP, editors to challenge Cybercrimes Act as CPJ documents 18 journalists detained or charged",
+      "text": "“The Cybercrimes Act must not become a tool or pretext for silencing dissenting and independent voices or suppressing freedom of expression,” they said. The post SERAP, editors to challenge Cybercrimes Act as CPJ documents 18 journalists detained or charged appeared first on Premium Times Nigeria .",
+      "source": "Premium Times",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-17T18:09:46Z",
+      "url": "https://www.premiumtimesng.com/news/headlines/933227-serap-editors-to-challenge-cybercrimes-act-as-cpj-documents-18-journalists-detained-or-charged.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/12/pexels-kindelmedia-7773266-scaled-e1797530925203.jpg",
+      "carried_by": [
+        "Premium Times"
+      ],
+      "rule_score": 10,
+      "why_ranked": {
+        "tier": 4,
+        "controversy words": 2,
+        "few outlets": 2,
+        "fresh": 1,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "441e920df7e514e9",
+      "title": "How appeal court rejected industry practices defence, contract agreements to nail Omokore, former oil officials",
+      "text": "PREMIUM TIMES found that a crucial part of the appellate court’s reasoning was its rejection of the trial judge’s treatment of the companies’ earlier agreement with NPDC. The post How appeal court rejected industry practices defence, contract agreements to nail Omokore, former oil officials appeared first on Premium Times Nigeria .",
+      "source": "Premium Times",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-17T18:02:17Z",
+      "url": "https://www.premiumtimesng.com/news/top-news/933225-how-appeal-court-rejected-industry-practices-defence-contract-agreements-to-nail-omokore-former-oil-officials.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2023/02/Jide-Omokore.png",
+      "carried_by": [
+        "Premium Times"
+      ],
+      "rule_score": 10,
+      "why_ranked": {
+        "tier": 4,
+        "controversy words": 2,
+        "few outlets": 2,
+        "fresh": 1,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
       "key": "c0d37c849cf36238",
       "title": "UNMISS documents increase in civilian harm in South Sudan",
       "text": "Country: South Sudan Source: UN Mission in South Sudan Please refer to the attached file. JUBA - The number of civilians affected by conflict-related violence in South Sudan rose by 33 per cent between July and September 2026 compared with the previous quarter, according to a new human rights brief issued by the United Nations Mission in South Sudan (UNMISS). During the reporting period, the Mission documented 140 incidents affecting 1,162 civilians: 515 were killed, 489 injured, 105 abducted and 53 subjected to conflict-related sexual violence. While abductions declined by 13 per cent, killings increased by 37 per cent, injuries by 45 per cent and conflict-related sexual violence by 36 per cent. Warrap recorded the highest number of victims, with 510, or 44 per cent of the national total. This was driven largely by attacks on cattle camps and settlements in Tonj North County. Jonglei...",
@@ -221,145 +334,6 @@
         "controversy words": 3,
         "few outlets": 2,
         "fresh": 1,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "7a952d68232b0747",
-      "title": "Alan Cayetano votes for ‘mistrial’ in Sara Duterte trial, gets counted as abstention",
-      "text": "'The environment, acts, and circumstances from May 11 to present made me conclude that the court is not fit to judge fairly,' says Alan Cayetano",
-      "source": "Rappler",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-17T07:07:44Z",
-      "url": "https://www.rappler.com/philippines/alan-peter-cayetano-votes-mistrial-sara-duterte-counted-abstention/",
-      "image_url": "https://www.youtube.com/embed/dKFrZU4vMvo",
-      "carried_by": [
-        "Rappler"
-      ],
-      "rule_score": 10,
-      "why_ranked": {
-        "tier": 4,
-        "controversy words": 2,
-        "few outlets": 2,
-        "fresh": 1,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "596b25322525148f",
-      "title": "How senator-judges voted in Sara Duterte impeachment trial",
-      "text": "The Senate impeachment court ends Sara Duterte's impeachment trial with its verdict on December 17, 2026. This page will be updated as the votes are cast.",
-      "source": "Rappler",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-17T05:33:50Z",
-      "url": "https://www.rappler.com/philippines/how-senator-judges-voted-sara-duterte-impeachment-trial/",
-      "image_url": "https://www.rappler.com/tachyon/2026/12/senate.jpeg",
-      "carried_by": [
-        "Rappler"
-      ],
-      "rule_score": 10,
-      "why_ranked": {
-        "tier": 4,
-        "controversy words": 2,
-        "few outlets": 2,
-        "fresh": 1,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "4c52826c28621977",
-      "title": "FACT CHECK: Escudero’s July ruling on 16-vote threshold reframed as new clip",
-      "text": "On September 23, the impeachment court overruled the July 6 ruling and lowered the conviction voting threshold for Vice President Sara Duterte’s impeachment trial",
-      "source": "Rappler",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-17T02:31:59Z",
-      "url": "https://www.rappler.com/newsbreak/fact-check/chiz-escudero-july-ruling-conviction-threshold-reframed-new-clip/",
-      "image_url": "https://www.rappler.com/tachyon/2026/12/fact-check-inline-01-3.jpg",
-      "carried_by": [
-        "Rappler"
-      ],
-      "rule_score": 10,
-      "why_ranked": {
-        "tier": 4,
-        "controversy words": 2,
-        "few outlets": 2,
-        "fresh": 1,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "06a6f96f98d114fc",
-      "title": "Court gives lawyers five days to argue fate of Jimmy Odukoya’s bench warrant",
-      "text": "The judge wants the parties to determine whether the unexecuted warrant would remain valid if the suit from which it arose were struck out. The post Court gives lawyers five days to argue fate of Jimmy Odukoya’s bench warrant appeared first on Premium Times Nigeria .",
-      "source": "Premium Times",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-16T20:58:15Z",
-      "url": "https://www.premiumtimesng.com/entertainment/naija-fashion/933019-court-gives-lawyers-five-days-to-argue-fate-of-jimmy-odukoyas-bench-warrant.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/12/Jimmy-Odukoya-.png",
-      "carried_by": [
-        "Premium Times"
-      ],
-      "rule_score": 10,
-      "why_ranked": {
-        "tier": 4,
-        "controversy words": 3,
-        "few outlets": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "0db83a8ff928d66c",
-      "title": "‘Avengers Doomsday’ Aesthetic Feels like AI Slop",
-      "text": "I can't tell the difference between the leaks and the AI-generated slop.",
-      "source": "404 Media",
-      "source_kind": "investigative",
-      "beat": "Science & Tech",
-      "published": "2026-12-17T14:52:44Z",
-      "url": "https://www.404media.co/avengers-doomsday-aesthetic-feels-like-ai-slop/",
-      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/Screenshot-2026-12-16-132747.png",
-      "carried_by": [
-        "404 Media"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 1,
-        "few outlets": 2,
-        "fresh": 2,
         "photo": 1
       },
       "found_by": "feed",
@@ -482,24 +456,24 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "d692b6c73a7fd817",
-      "title": "Brussels Bans Kyrgyzstan’s Entire Crypto Sector in Major Crackdown on Russian Sanctions Evasion",
-      "text": "For the first time, the EU has blacklisted an entire country’s crypto sector as well as major banks, Russian oil tankers and a Kazakh payment firm linked to a Russian businessman.",
-      "source": "OCCRP",
+      "key": "aaf741876aa9563e",
+      "title": "The Feds Are Forcing Immigrant Teens Into Indefinite Detention Even After Their Charges Are Dropped",
+      "text": "ICE shuttled kids living in the U.S. into shelters for unaccompanied minors — which kept them there long after they could have been released. The post The Feds Are Forcing Immigrant Teens Into Indefinite Detention Even After Their Charges Are Dropped appeared first on The Intercept .",
+      "source": "The Intercept",
       "source_kind": "investigative",
       "beat": "Money & Power",
-      "published": "2026-12-17T17:44:00Z",
-      "url": "https://www.occrp.org/en/news/brussels-bans-kyrgyzstans-entire-crypto-sector-in-major-crackdown-on-russian-sanctions-evasion",
-      "image_url": "https://www.occrp.org/processed/containers/assets/bishkek-chuy-ave.jpg/cb54cc8b6830ed8cef2811d62425dfb3/bishkek-chuy-ave.jpg",
+      "published": "2026-12-17T10:00:00Z",
+      "url": "https://theintercept.com/2026/12/17/ice-orr-teen-custody-indefinite-detention-trump/",
+      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/habeas-for-kids_TI-edit.jpg?fit=2184%2C1092",
       "carried_by": [
-        "OCCRP"
+        "The Intercept"
       ],
       "rule_score": 9,
       "why_ranked": {
         "tier": 3,
-        "controversy words": 1,
+        "controversy words": 2,
         "few outlets": 2,
-        "fresh": 2,
+        "fresh": 1,
         "photo": 1
       },
       "found_by": "feed",
@@ -521,34 +495,6 @@
       "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
       "carried_by": [
         "U.S. Department of Justice"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 2,
-        "few outlets": 2,
-        "fresh": 1,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "aaf741876aa9563e",
-      "title": "The Feds Are Forcing Immigrant Teens Into Indefinite Detention Even After Their Charges Are Dropped",
-      "text": "ICE shuttled kids living in the U.S. into shelters for unaccompanied minors — which kept them there long after they could have been released. The post The Feds Are Forcing Immigrant Teens Into Indefinite Detention Even After Their Charges Are Dropped appeared first on The Intercept .",
-      "source": "The Intercept",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-17T10:00:00Z",
-      "url": "https://theintercept.com/2026/12/17/ice-orr-teen-custody-indefinite-detention-trump/",
-      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/habeas-for-kids_TI-edit.jpg?fit=2184%2C1092",
-      "carried_by": [
-        "The Intercept"
       ],
       "rule_score": 9,
       "why_ranked": {
@@ -649,21 +595,22 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "f303993611ab4640",
-      "title": "A Physicist Investigated the Christmas Story by Simulating Millions of Astronomical Objects. This Is What He Found.",
-      "text": "For centuries, scholars have tried to link the famous Christmas star to comets, planetary alignments, novae, and other natural phenomena. Now, one physicist says he’s figured it out.",
-      "source": "404 Media",
-      "source_kind": "investigative",
+      "key": "49b06c2758a70242",
+      "title": "Science retracts high-profile paper from Sabatini lab after MIT investigation",
+      "text": "Science has retracted a 2018 paper from the former lab of David Sabatini, a prominent physician-scientist previously at MIT and the Whitehead Institute who resigned in 2021 amid allegations of sexual harassment, and won a $6 million defamation case against his accuser. The retraction comes after a three-year investigation by the institutions. The study found … Continue reading Science retracts high-profile paper from Sabatini lab after MIT investigation",
+      "source": "Retraction Watch",
+      "source_kind": "independent",
       "beat": "Science & Tech",
-      "published": "2026-12-17T17:58:48Z",
-      "url": "https://www.404media.co/christmas-story-astronomical-objects-study/",
-      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/data-src-image-0444181b-870f-4b4a-a349-d48060c95b09-1.jpeg",
+      "published": "2026-12-17T19:00:00Z",
+      "url": "https://retractionwatch.com/2026/12/17/science-retraction-gregory-wyant-david-sabatini-mit-whitehead-ribophagy/",
+      "image_url": "https://retractionwatch.com/wp-content/uploads/2026/12/Science-cover-Volume-360-Issue-6390-18-May-2018-.jpg",
       "carried_by": [
-        "404 Media"
+        "Retraction Watch"
       ],
-      "rule_score": 8,
+      "rule_score": 9,
       "why_ranked": {
-        "tier": 3,
+        "tier": 2,
+        "controversy words": 2,
         "few outlets": 2,
         "fresh": 2,
         "photo": 1
@@ -676,77 +623,24 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "43bc7f7fea952c5d",
-      "title": "Gift Subscription Discount and a Very Sloppy Doomsday",
-      "text": "Gift 404 Media to your friends and family!",
+      "key": "0db83a8ff928d66c",
+      "title": "‘Avengers Doomsday’ Aesthetic Feels like AI Slop",
+      "text": "I can't tell the difference between the leaks and the AI-generated slop.",
       "source": "404 Media",
       "source_kind": "investigative",
       "beat": "Science & Tech",
-      "published": "2026-12-17T16:13:22Z",
-      "url": "https://www.404media.co/gift-subscription-discount-and-a-very-sloppy-doomsday/",
-      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/CleanShot-2026-12-17-at-8.10.27-AM@2x.png",
+      "published": "2026-12-17T14:52:44Z",
+      "url": "https://www.404media.co/avengers-doomsday-aesthetic-feels-like-ai-slop/",
+      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/Screenshot-2026-12-16-132747.png",
       "carried_by": [
         "404 Media"
       ],
       "rule_score": 8,
       "why_ranked": {
         "tier": 3,
+        "controversy words": 1,
         "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "8de042f8e36b583e",
-      "title": "Family Claims Their Relatives Blew $6 Million on Fake AI Sexbot Empire",
-      "text": "They used the money to “pay personal expenses; take luxury vacations overseas; rent mansions in Bel Air and Malibu, California; purchase luxury clothing, jewelry, watches, and other goods,\" the complaint claims.",
-      "source": "404 Media",
-      "source_kind": "investigative",
-      "beat": "Science & Tech",
-      "published": "2026-12-17T15:12:49Z",
-      "url": "https://www.404media.co/family-claims-their-relatives-blew-6-million-on-fake-ai-sexbot-empire/",
-      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/Screenshot-2026-12-17-at-10.10.18---AM.png",
-      "carried_by": [
-        "404 Media"
-      ],
-      "rule_score": 8,
-      "why_ranked": {
-        "tier": 3,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "62f8f2bd31880773",
-      "title": "Give the Gift of Independent Tech Journalism",
-      "text": "We’re running a big discount on gift subscriptions to 404 Media, for the insatiably curious person in your life.",
-      "source": "404 Media",
-      "source_kind": "investigative",
-      "beat": "Science & Tech",
-      "published": "2026-12-17T14:34:54Z",
-      "url": "https://www.404media.co/give-the-gift-of-independent-tech-journalism/",
-      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/404year2-33-2.jpg",
-      "carried_by": [
-        "404 Media"
-      ],
-      "rule_score": 8,
-      "why_ranked": {
-        "tier": 3,
-        "few outlets": 2,
-        "fresh": 2,
+        "fresh": 1,
         "photo": 1
       },
       "found_by": "feed",
@@ -774,6 +668,34 @@
         "tier": 3,
         "few outlets": 2,
         "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "d692b6c73a7fd817",
+      "title": "Brussels Bans Kyrgyzstan’s Entire Crypto Sector in Major Crackdown on Russian Sanctions Evasion",
+      "text": "For the first time, the EU has blacklisted an entire country’s crypto sector as well as major banks, Russian oil tankers and a Kazakh payment firm linked to a Russian businessman.",
+      "source": "OCCRP",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2026-12-17T17:44:00Z",
+      "url": "https://www.occrp.org/en/news/brussels-bans-kyrgyzstans-entire-crypto-sector-in-major-crackdown-on-russian-sanctions-evasion",
+      "image_url": "https://www.occrp.org/processed/containers/assets/bishkek-chuy-ave.jpg/cb54cc8b6830ed8cef2811d62425dfb3/bishkek-chuy-ave.jpg",
+      "carried_by": [
+        "OCCRP"
+      ],
+      "rule_score": 8,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 1,
+        "few outlets": 2,
+        "fresh": 1,
         "photo": 1
       },
       "found_by": "feed",
@@ -812,23 +734,104 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "b504a67ae9469fcd",
-      "title": "Brazil Passes Crucial Law Stepping Up Digital Competition",
-      "text": "Brazil has just passed a powerful new Digital Markets law to rein in Big Tech ( PL 4675/2025 ). The new law will help ensure that digital markets are competitive, with more options for consumers and more space for innovation, we said in a joint statement this week urging approval of the bill in the Brazilian Senate. The new law strengthens the instruments that Brazil’s competition authority, Cade, has to tackle concentration, market dominance, and anticompetitive practices in digital ecosystems. It amends Brazil's antitrust law with key changes for that purpose. The law creates a new special unit within Cade to analyze and monitor competition in digital markets in Brazil, looking at their interrelations and complexities. This new unit is responsible for leading two proceedings the new law introduces. One is to designate “economic agents systemically relevant in digital markets”—mostly...",
-      "source": "EFF",
-      "source_kind": "independent",
+      "key": "f303993611ab4640",
+      "title": "A Physicist Investigated the Christmas Story by Simulating Millions of Astronomical Objects. This Is What He Found.",
+      "text": "For centuries, scholars have tried to link the famous Christmas star to comets, planetary alignments, novae, and other natural phenomena. Now, one physicist says he’s figured it out.",
+      "source": "404 Media",
+      "source_kind": "investigative",
       "beat": "Science & Tech",
-      "published": "2026-12-17T14:36:13Z",
-      "url": "https://www.eff.org/deeplinks/2026/12/brazil-passes-crucial-law-stepping-digital-competition",
-      "image_url": "https://www.eff.org/files/banner_library/decentralization-banner.png",
+      "published": "2026-12-17T17:58:48Z",
+      "url": "https://www.404media.co/christmas-story-astronomical-objects-study/",
+      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/data-src-image-0444181b-870f-4b4a-a349-d48060c95b09-1.jpeg",
       "carried_by": [
-        "EFF"
+        "404 Media"
       ],
       "rule_score": 7,
       "why_ranked": {
-        "tier": 2,
+        "tier": 3,
         "few outlets": 2,
-        "fresh": 2,
+        "fresh": 1,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "43bc7f7fea952c5d",
+      "title": "Gift Subscription Discount and a Very Sloppy Doomsday",
+      "text": "Gift 404 Media to your friends and family!",
+      "source": "404 Media",
+      "source_kind": "investigative",
+      "beat": "Science & Tech",
+      "published": "2026-12-17T16:13:22Z",
+      "url": "https://www.404media.co/gift-subscription-discount-and-a-very-sloppy-doomsday/",
+      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/CleanShot-2026-12-17-at-8.10.27-AM@2x.png",
+      "carried_by": [
+        "404 Media"
+      ],
+      "rule_score": 7,
+      "why_ranked": {
+        "tier": 3,
+        "few outlets": 2,
+        "fresh": 1,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "8de042f8e36b583e",
+      "title": "Family Claims Their Relatives Blew $6 Million on Fake AI Sexbot Empire",
+      "text": "They used the money to “pay personal expenses; take luxury vacations overseas; rent mansions in Bel Air and Malibu, California; purchase luxury clothing, jewelry, watches, and other goods,\" the complaint claims.",
+      "source": "404 Media",
+      "source_kind": "investigative",
+      "beat": "Science & Tech",
+      "published": "2026-12-17T15:12:49Z",
+      "url": "https://www.404media.co/family-claims-their-relatives-blew-6-million-on-fake-ai-sexbot-empire/",
+      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/Screenshot-2026-12-17-at-10.10.18---AM.png",
+      "carried_by": [
+        "404 Media"
+      ],
+      "rule_score": 7,
+      "why_ranked": {
+        "tier": 3,
+        "few outlets": 2,
+        "fresh": 1,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "62f8f2bd31880773",
+      "title": "Give the Gift of Independent Tech Journalism",
+      "text": "We’re running a big discount on gift subscriptions to 404 Media, for the insatiably curious person in your life.",
+      "source": "404 Media",
+      "source_kind": "investigative",
+      "beat": "Science & Tech",
+      "published": "2026-12-17T14:34:54Z",
+      "url": "https://www.404media.co/give-the-gift-of-independent-tech-journalism/",
+      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/404year2-33-2.jpg",
+      "carried_by": [
+        "404 Media"
+      ],
+      "rule_score": 7,
+      "why_ranked": {
+        "tier": 3,
+        "few outlets": 2,
+        "fresh": 1,
         "photo": 1
       },
       "found_by": "feed",

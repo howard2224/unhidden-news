@@ -1,6 +1,6 @@
-# Unhidden News shortlist 2026-12-18T02:09Z
+# Unhidden News shortlist 2026-12-18T06:39Z
 
-Made 2026-12-18T02:09:45Z by the rules in `pipeline/rules.json` (no AI). 30 of 364 new finds. Full instructions: `PICKS.md` on the `main` branch.
+Made 2026-12-18T06:39:52Z by the rules in `pipeline/rules.json` (no AI). 30 of 362 new finds. Full instructions: `PICKS.md` on the `main` branch.
 
 ## Your job: pick up to 12 stories, best first
 
@@ -55,15 +55,15 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 
 ## Candidates (rule rank order, most hidden first)
 
-### 1. SERAP, editors to challenge Cybercrimes Act as CPJ documents 18 journalists detained or charged
-- key: `ea05d8821381a7df`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-17T18:09:46Z
+### 1. EXCLUSIVE: How Peter Obi declared fake bank account to Code of Conduct Bureau
+- key: `13add701a219faac`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-18T06:30:53Z
 - carried by: Premium Times
-- link: https://www.premiumtimesng.com/news/headlines/933227-serap-editors-to-challenge-cybercrimes-act-as-cpj-documents-18-journalists-detained-or-charged.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2026/12/pexels-kindelmedia-7773266-scaled-e1797530925203.jpg
-- rule score: 11 (tier +4, controversy words +2, few outlets +2, fresh +2, photo +1)
+- link: https://www.premiumtimesng.com/news/headlines/933313-exclusive-how-peter-obi-declared-fake-bank-account-to-code-of-conduct-bureau.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2026/12/733195291_1441527984692903_2068128411519013385_n.jpg
+- rule score: 13 (tier +4, hidden words +2, controversy words +2, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
-- text: “The Cybercrimes Act must not become a tool or pretext for silencing dissenting and independent voices or suppressing freedom of expression,” they said. The post SERAP, editors to challenge Cybercrimes Act as CPJ documents 18 journalists detained or charged appeared first on Premium Times Nigeria .
+- text: PREMIUM TIMES first became aware of the fake Peter Obi Account during its 2021 Pandora Papers investigation, which exposed the politician's secret multi-million offshore assets. The post EXCLUSIVE: How Peter Obi declared fake bank account to Code of Conduct Bureau appeared first on Premium Times Nigeria .
 
 ### 2. Pentagon Awarded Fuel Contract to Businessman Implicated in Alleged Fuel Bribery Scheme in Kurdistan
 - key: `2f63268265f64460`
@@ -71,21 +71,11 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - carried by: OCCRP
 - link: https://www.occrp.org/en/investigation/pentagon-awarded-fuel-contract-to-businessman-implicated-in-alleged-fuel-bribery-scheme-in-kurdistan
 - photo: https://www.occrp.org/processed/containers/assets/investigations/us-defense-contracts-barzani/banner-us-defence-contracts-barzani-brothers.jpg/a8f32ba49f48f4fc42b68a5b83924866/banner-us-defence-contracts-barzani-brothers.jpg
-- rule score: 11 (tier +3, controversy words +3, few outlets +2, fresh +2, photo +1)
+- rule score: 10 (tier +3, controversy words +3, few outlets +2, fresh +1, photo +1)
 - status: Unconfirmed until checked
 - text: The Pentagon awarded major contracts in Iraqi Kurdistan to a company cofounded and led by a businessman closely intertwined with the region’s ruling Barzani family. Reporters identified the businessman as a broker for millions of dollars of alleged bribes, which the U.S. Justice Department civil forfeiture claims were paid to one of the Barzanis in a separate deal. He has not been charged with a crime.
 
-### 3. How appeal court rejected industry practices defence, contract agreements to nail Omokore, former oil officials
-- key: `441e920df7e514e9`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-17T18:02:17Z
-- carried by: Premium Times
-- link: https://www.premiumtimesng.com/news/top-news/933225-how-appeal-court-rejected-industry-practices-defence-contract-agreements-to-nail-omokore-former-oil-officials.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2023/02/Jide-Omokore.png
-- rule score: 11 (tier +4, controversy words +2, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: PREMIUM TIMES found that a crucial part of the appellate court’s reasoning was its rejection of the trial judge’s treatment of the companies’ earlier agreement with NPDC. The post How appeal court rejected industry practices defence, contract agreements to nail Omokore, former oil officials appeared first on Premium Times Nigeria .
-
-### 4. Agreement Reached Addressing Unlawful Detention in Louisiana
+### 3. Agreement Reached Addressing Unlawful Detention in Louisiana
 - key: `2a1a7e7e7875fe66`
 - source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-17T12:00:00Z
 - carried by: U.S. Department of Justice
@@ -94,6 +84,16 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - rule score: 10 (tier +3, controversy words +3, few outlets +2, fresh +1, photo +1)
 - status: Unconfirmed until checked
 - text: The Department of Justice has successfully negotiated a settlement agreement with Louisiana and the Louisiana Department of Public Safety and Corrections (LDPSC) concerning unlawful detention in Louisiana. The agreement resolves the United States’ December 2024 lawsuit, brought under the Civil Rights of Institutionalized Persons Act (CRIPA) concerning allegations that LDPSC did not timely release prisoners from incarceration in violation of their due process rights. In response to the Department’s efforts, LDPSC has updated systems for the tracking and computing of periods of detention.
+
+### 4. UNHCR-IOM Pakistan Flash update # 124 on Arrest and Detention/Flow Monitoring, 15 Sep 2023 to 12 Dec 2026
+- key: `052e208d587c1e85`
+- source: ReliefWeb (primary), beat World & Underreported, published 2026-12-18T06:03:10Z
+- carried by: ReliefWeb
+- link: https://reliefweb.int/report/pakistan/unhcr-iom-pakistan-flash-update-124-arrest-and-detentionflow-monitoring-15-sep-2023-12-dec-2026
+- photo: https://reliefweb.int/sites/default/files/styles/large/public/previews/c7/c4/c7c460ed-83c1-5e7a-9ffd-eb89ee371bed.png
+- rule score: 11 (tier +3, controversy words +3, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Countries: Pakistan, Afghanistan Source: UN High Commissioner for Refugees Please refer to the attached file. INTRODUCTION In response to the Ministry of Interior's (MoI) decision of 26 September 2023 to enact an “Illegal Foreigners' Repatriation Plan”, UNHCR, the UN Refugee Agency and IOM, the UN Migration Agency, have collated their data on the arrest, detention, and deportation of Proof of Registration (PoR) holders, Afghan Citizen Card (ACC) holders, and undocumented Afghan nationals as well as on the outflows of Afghan nationals at the Torkham, Ghulam Khan, Chaman, Badini and Bahramcha border crossing points, to better understand the protection environment and movements of Afghan nationals returning to Afghanistan from Pakistan. In 2025, the Government of Pakistan (GoP) issued several directives impacting Afghan nationals. In January, the GoP announced that Afghan nationals should...
 
 ### 5. Serbian Singer Jelena Karleuša Received $2.8M From State Company, Leaked Documents Show
 - key: `f26a214b75aac511`
@@ -115,7 +115,27 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: A vessel operating company pleaded guilty today in the Eastern District of Pennsylvania to charges stemming from the discharge of oily waste into the sea. Interunity Management Company, a Greek vessel management and operations company, pleaded guilty to one count of violating the Act to Prevent Pollution from Ships (APPS) for conduct that occurred on the tanker vessel, M/V Symi, in May 2026 through early July 2026. Immediately after the guilty plea, the company was sentenced to pay a $2 million criminal fine and serve four years of probation.
 
-### 7. Prosecution basks in Sara conviction win, but new challenges arise
+### 7. Among Senate siblings, only Tulfo brothers voted alike in Sara Duterte trial
+- key: `b36db5c5a6458329`
+- source: Rappler (ground), beat World & Underreported, published 2026-12-18T03:03:00Z
+- carried by: Rappler
+- link: https://www.rappler.com/newsbreak/inside-track/how-senator-siblings-voted-sara-duterte-impeachment-trial/
+- photo: https://www.youtube.com/embed/GW6PESiWRSo
+- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: There are three pairs of senator-siblings in the impeachment court: Alan Peter and Pia Cayetano, Erwin and Raffy Tulfo, and Camille and Mark Villar
+
+### 8. PM wants 'corporate mafia' probe to continue, progress reported to cabinet
+- key: `31ea5c2155cb6fe0`
+- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-18T02:42:25Z
+- carried by: Malaysiakini
+- link: https://www.malaysiakini.com/news/916753-anwar-wants-corporate-mafia-probe-to-continue-progress-reported-to-cabinet
+- photo: https://s.malaysiakini.com/i/M-fl8gRh5aM3VIc86KJ02iIsb3E=/900x0/filters:strip_exif()/file/attachments/orphans/media1dfgf_495883.jpg
+- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: He says enforcement agencies need not seek his approval before taking action against suspected wrongdoing.
+
+### 9. Prosecution basks in Sara conviction win, but new challenges arise
 - key: `0f3dc41e40bcdcb3`
 - source: Rappler (ground), beat World & Underreported, published 2026-12-17T23:30:00Z
 - carried by: Rappler
@@ -125,7 +145,27 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: New obstacles include a Supreme Court question that Sara is expected to drag out, and finding a common candidate against other Duterte forces in 2028
 
-### 8. UNMISS documents increase in civilian harm in South Sudan
+### 10. SERAP, editors to challenge Cybercrimes Act as CPJ documents 18 journalists detained or charged
+- key: `ea05d8821381a7df`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-17T18:09:46Z
+- carried by: Premium Times
+- link: https://www.premiumtimesng.com/news/headlines/933227-serap-editors-to-challenge-cybercrimes-act-as-cpj-documents-18-journalists-detained-or-charged.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2026/12/pexels-kindelmedia-7773266-scaled-e1797530925203.jpg
+- rule score: 10 (tier +4, controversy words +2, few outlets +2, fresh +1, photo +1)
+- status: Unconfirmed until checked
+- text: “The Cybercrimes Act must not become a tool or pretext for silencing dissenting and independent voices or suppressing freedom of expression,” they said. The post SERAP, editors to challenge Cybercrimes Act as CPJ documents 18 journalists detained or charged appeared first on Premium Times Nigeria .
+
+### 11. How appeal court rejected industry practices defence, contract agreements to nail Omokore, former oil officials
+- key: `441e920df7e514e9`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-17T18:02:17Z
+- carried by: Premium Times
+- link: https://www.premiumtimesng.com/news/top-news/933225-how-appeal-court-rejected-industry-practices-defence-contract-agreements-to-nail-omokore-former-oil-officials.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2023/02/Jide-Omokore.png
+- rule score: 10 (tier +4, controversy words +2, few outlets +2, fresh +1, photo +1)
+- status: Unconfirmed until checked
+- text: PREMIUM TIMES found that a crucial part of the appellate court’s reasoning was its rejection of the trial judge’s treatment of the companies’ earlier agreement with NPDC. The post How appeal court rejected industry practices defence, contract agreements to nail Omokore, former oil officials appeared first on Premium Times Nigeria .
+
+### 12. UNMISS documents increase in civilian harm in South Sudan
 - key: `c0d37c849cf36238`
 - source: ReliefWeb (primary), beat World & Underreported, published 2026-12-17T12:26:31Z
 - carried by: ReliefWeb
@@ -135,57 +175,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Country: South Sudan Source: UN Mission in South Sudan Please refer to the attached file. JUBA - The number of civilians affected by conflict-related violence in South Sudan rose by 33 per cent between July and September 2026 compared with the previous quarter, according to a new human rights brief issued by the United Nations Mission in South Sudan (UNMISS). During the reporting period, the Mission documented 140 incidents affecting 1,162 civilians: 515 were killed, 489 injured, 105 abducted and 53 subjected to conflict-related sexual violence. While abductions declined by 13 per cent, killings increased by 37 per cent, injuries by 45 per cent and conflict-related sexual violence by 36 per cent. Warrap recorded the highest number of victims, with 510, or 44 per cent of the national total. This was driven largely by attacks on cattle camps and settlements in Tonj North County. Jonglei...
 
-### 9. Alan Cayetano votes for ‘mistrial’ in Sara Duterte trial, gets counted as abstention
-- key: `7a952d68232b0747`
-- source: Rappler (ground), beat World & Underreported, published 2026-12-17T07:07:44Z
-- carried by: Rappler
-- link: https://www.rappler.com/philippines/alan-peter-cayetano-votes-mistrial-sara-duterte-counted-abstention/
-- photo: https://www.youtube.com/embed/dKFrZU4vMvo
-- rule score: 10 (tier +4, controversy words +2, few outlets +2, fresh +1, photo +1)
-- status: Unconfirmed until checked
-- text: 'The environment, acts, and circumstances from May 11 to present made me conclude that the court is not fit to judge fairly,' says Alan Cayetano
-
-### 10. How senator-judges voted in Sara Duterte impeachment trial
-- key: `596b25322525148f`
-- source: Rappler (ground), beat World & Underreported, published 2026-12-17T05:33:50Z
-- carried by: Rappler
-- link: https://www.rappler.com/philippines/how-senator-judges-voted-sara-duterte-impeachment-trial/
-- photo: https://www.rappler.com/tachyon/2026/12/senate.jpeg
-- rule score: 10 (tier +4, controversy words +2, few outlets +2, fresh +1, photo +1)
-- status: Unconfirmed until checked
-- text: The Senate impeachment court ends Sara Duterte's impeachment trial with its verdict on December 17, 2026. This page will be updated as the votes are cast.
-
-### 11. FACT CHECK: Escudero’s July ruling on 16-vote threshold reframed as new clip
-- key: `4c52826c28621977`
-- source: Rappler (ground), beat World & Underreported, published 2026-12-17T02:31:59Z
-- carried by: Rappler
-- link: https://www.rappler.com/newsbreak/fact-check/chiz-escudero-july-ruling-conviction-threshold-reframed-new-clip/
-- photo: https://www.rappler.com/tachyon/2026/12/fact-check-inline-01-3.jpg
-- rule score: 10 (tier +4, controversy words +2, few outlets +2, fresh +1, photo +1)
-- status: Unconfirmed until checked
-- text: On September 23, the impeachment court overruled the July 6 ruling and lowered the conviction voting threshold for Vice President Sara Duterte’s impeachment trial
-
-### 12. Court gives lawyers five days to argue fate of Jimmy Odukoya’s bench warrant
-- key: `06a6f96f98d114fc`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-16T20:58:15Z
-- carried by: Premium Times
-- link: https://www.premiumtimesng.com/entertainment/naija-fashion/933019-court-gives-lawyers-five-days-to-argue-fate-of-jimmy-odukoyas-bench-warrant.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2026/12/Jimmy-Odukoya-.png
-- rule score: 10 (tier +4, controversy words +3, few outlets +2, photo +1)
-- status: Unconfirmed until checked
-- text: The judge wants the parties to determine whether the unexecuted warrant would remain valid if the suit from which it arose were struck out. The post Court gives lawyers five days to argue fate of Jimmy Odukoya’s bench warrant appeared first on Premium Times Nigeria .
-
-### 13. ‘Avengers Doomsday’ Aesthetic Feels like AI Slop
-- key: `0db83a8ff928d66c`
-- source: 404 Media (investigative), beat Science & Tech, published 2026-12-17T14:52:44Z
-- carried by: 404 Media
-- link: https://www.404media.co/avengers-doomsday-aesthetic-feels-like-ai-slop/
-- photo: https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/Screenshot-2026-12-16-132747.png
-- rule score: 9 (tier +3, controversy words +1, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: I can't tell the difference between the leaks and the AI-generated slop.
-
-### 14. Millions of Renters Could Benefit From $360M in Settlements Over Alleged Price-Fixing Scheme
+### 13. Millions of Renters Could Benefit From $360M in Settlements Over Alleged Price-Fixing Scheme
 - key: `6bfebbe05c6f2155`
 - source: ProPublica (investigative), beat Money & Power, published 2026-12-17T23:00:00Z
 - carried by: ProPublica
@@ -195,7 +185,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The post Millions of Renters Could Benefit From $360M in Settlements Over Alleged Price-Fixing Scheme appeared first on ProPublica .
 
-### 15. Former Operator of Minnesota-Based Money Transmitter Pleads Guilty to Laundering Drug Proceeds for Notorious Mexican Cartel Following Homeland Security Task Force Investigation
+### 14. Former Operator of Minnesota-Based Money Transmitter Pleads Guilty to Laundering Drug Proceeds for Notorious Mexican Cartel Following Homeland Security Task Force Investigation
 - key: `d2cf46242f51b2ee`
 - source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-17T12:00:00Z
 - carried by: U.S. Department of Justice
@@ -205,7 +195,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: A former operator of a Minnesota-based money transmitting business pleaded guilty today for conspiring to launder more than $750,000 in drug proceeds on behalf of the Cártel de Jalisco Nueva Generación (CJNG).
 
-### 16. European Union Hits Donald Trump Jr.’s Wedding Benefactor With Sanctions
+### 15. European Union Hits Donald Trump Jr.’s Wedding Benefactor With Sanctions
 - key: `11a289566128094a`
 - source: ProPublica (investigative), beat Money & Power, published 2026-12-17T18:50:00Z
 - carried by: ProPublica
@@ -215,7 +205,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The post European Union Hits Donald Trump Jr.’s Wedding Benefactor With Sanctions appeared first on ProPublica .
 
-### 17. North Carolina Man Sentenced to 4 Years in Prison for Distributing Videos Depicting Monkey Torture and Mutilation
+### 16. North Carolina Man Sentenced to 4 Years in Prison for Distributing Videos Depicting Monkey Torture and Mutilation
 - key: `d9af634c42ccac1d`
 - source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-17T12:00:00Z
 - carried by: U.S. Department of Justice
@@ -225,27 +215,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: A North Carolina man was sentenced to prison today in connection with his involvement with online groups dedicated to creating and distributing videos depicting acts of extreme violence and sexual abuse against monkeys.
 
-### 18. Brussels Bans Kyrgyzstan’s Entire Crypto Sector in Major Crackdown on Russian Sanctions Evasion
-- key: `d692b6c73a7fd817`
-- source: OCCRP (investigative), beat Money & Power, published 2026-12-17T17:44:00Z
-- carried by: OCCRP
-- link: https://www.occrp.org/en/news/brussels-bans-kyrgyzstans-entire-crypto-sector-in-major-crackdown-on-russian-sanctions-evasion
-- photo: https://www.occrp.org/processed/containers/assets/bishkek-chuy-ave.jpg/cb54cc8b6830ed8cef2811d62425dfb3/bishkek-chuy-ave.jpg
-- rule score: 9 (tier +3, controversy words +1, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: For the first time, the EU has blacklisted an entire country’s crypto sector as well as major banks, Russian oil tankers and a Kazakh payment firm linked to a Russian businessman.
-
-### 19. Marathon Pipe Line Agrees to Pay More Than $7M Penalty for Pipeline Ruptures in Illinois and Indiana and Take Action to Prevent Future Discharges
-- key: `91aec3c56eec95de`
-- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-17T12:00:00Z
-- carried by: U.S. Department of Justice
-- link: https://www.justice.gov/opa/pr/marathon-pipe-line-agrees-pay-more-7m-penalty-pipeline-ruptures-illinois-and-indiana-and
-- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
-- rule score: 9 (tier +3, controversy words +2, few outlets +2, fresh +1, photo +1)
-- status: Unconfirmed until checked
-- text: The Justice Department, Environmental Protection Agency (EPA), and State of Illinois announced a settlement agreement today with Marathon Pipe Line LLC to resolve a complaint alleging Clean Water Act violations resulting from ruptured pipelines in Illinois and Indiana. Between March 2018 and September 2022, four separate ruptures of pipelines owned or operated by Marathon Pipe Line resulted in the discharge of approximately 5,800 barrels of oil. Each rupture resulted from a different cause.
-
-### 20. The Feds Are Forcing Immigrant Teens Into Indefinite Detention Even After Their Charges Are Dropped
+### 17. The Feds Are Forcing Immigrant Teens Into Indefinite Detention Even After Their Charges Are Dropped
 - key: `aaf741876aa9563e`
 - source: The Intercept (investigative), beat Money & Power, published 2026-12-17T10:00:00Z
 - carried by: The Intercept
@@ -255,7 +225,17 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: ICE shuttled kids living in the U.S. into shelters for unaccompanied minors — which kept them there long after they could have been released. The post The Feds Are Forcing Immigrant Teens Into Indefinite Detention Even After Their Charges Are Dropped appeared first on The Intercept .
 
-### 21. Block Inc. Agrees to $964M Penalty Following Anti-Money Laundering Compliance Failures That Resulted in Widespread Illicit Activity on Cash App
+### 18. Marathon Pipe Line Agrees to Pay More Than $7M Penalty for Pipeline Ruptures in Illinois and Indiana and Take Action to Prevent Future Discharges
+- key: `91aec3c56eec95de`
+- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-17T12:00:00Z
+- carried by: U.S. Department of Justice
+- link: https://www.justice.gov/opa/pr/marathon-pipe-line-agrees-pay-more-7m-penalty-pipeline-ruptures-illinois-and-indiana-and
+- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
+- rule score: 9 (tier +3, controversy words +2, few outlets +2, fresh +1, photo +1)
+- status: Unconfirmed until checked
+- text: The Justice Department, Environmental Protection Agency (EPA), and State of Illinois announced a settlement agreement today with Marathon Pipe Line LLC to resolve a complaint alleging Clean Water Act violations resulting from ruptured pipelines in Illinois and Indiana. Between March 2018 and September 2022, four separate ruptures of pipelines owned or operated by Marathon Pipe Line resulted in the discharge of approximately 5,800 barrels of oil. Each rupture resulted from a different cause.
+
+### 19. Block Inc. Agrees to $964M Penalty Following Anti-Money Laundering Compliance Failures That Resulted in Widespread Illicit Activity on Cash App
 - key: `4862c38b54df394c`
 - source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-17T12:00:00Z
 - carried by: U.S. Department of Justice
@@ -265,7 +245,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Today, the Department of Justice charged Block Inc., (formerly Square Inc.) operator of Cash App, one of the world’s largest mobile payment platforms, with violations of the Bank Secrecy Act (BSA) by willfully failing to maintain an effective anti-money laundering (AML) program reasonably designed to prevent Cash App from being used to facilitate money laundering. Block’s violations resulted in bad actors conducting widespread illicit activity on Cash App.
 
-### 22. Nevada Man Charged in $56M Medicare Wound Care Fraud Scheme
+### 20. Nevada Man Charged in $56M Medicare Wound Care Fraud Scheme
 - key: `5a92ba5afd79bf66`
 - source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-16T12:00:00Z
 - carried by: U.S. Department of Justice
@@ -275,7 +255,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: A federal grand jury in the Northern District of Illinois returned an indictment yesterday charging Dell John Navata, 54, of Las Vegas, Nevada, with a $56 million scheme to defraud Medicare by billing for expensive amniotic wound allografts that were either never applied to patients or were applied to patients by people posing as medical professionals.
 
-### 23. Google, Don’t Stop with Schools. Give Everyone a Choice Over AI in Search.
+### 21. Google, Don’t Stop with Schools. Give Everyone a Choice Over AI in Search.
 - key: `5b605687a4e6290e`
 - source: EFF (independent), beat Science & Tech, published 2026-12-17T21:52:28Z
 - carried by: EFF
@@ -285,47 +265,27 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Google announced that as part of an FTC settlement , it will let schools choose a version of its search tools without AI features. This is a big win for the growing movement of parents and educators demanding more control over the use of AI in schools. But as a trillion-dollar monopolist Google must go further to ensure all users have control over AI tools. EFF has been clear : Google tying AI Overviews to search—pushing this often-unwanted feature on its billions of users without an off-switch—is clumsy self-preferencing from a monopolist . AI Overviews are part of the search engine’s long trail of enshittification by implementing features which discourage people from leaving the site where they can be surveilled and advertised to. With a topic as sensitive as AI in schools , you and your community should decide how to access knowledge online. That is why EFF recently launched Just The...
 
-### 24. A Physicist Investigated the Christmas Story by Simulating Millions of Astronomical Objects. This Is What He Found.
-- key: `f303993611ab4640`
-- source: 404 Media (investigative), beat Science & Tech, published 2026-12-17T17:58:48Z
-- carried by: 404 Media
-- link: https://www.404media.co/christmas-story-astronomical-objects-study/
-- photo: https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/data-src-image-0444181b-870f-4b4a-a349-d48060c95b09-1.jpeg
-- rule score: 8 (tier +3, few outlets +2, fresh +2, photo +1)
+### 22. Science retracts high-profile paper from Sabatini lab after MIT investigation
+- key: `49b06c2758a70242`
+- source: Retraction Watch (independent), beat Science & Tech, published 2026-12-17T19:00:00Z
+- carried by: Retraction Watch
+- link: https://retractionwatch.com/2026/12/17/science-retraction-gregory-wyant-david-sabatini-mit-whitehead-ribophagy/
+- photo: https://retractionwatch.com/wp-content/uploads/2026/12/Science-cover-Volume-360-Issue-6390-18-May-2018-.jpg
+- rule score: 9 (tier +2, controversy words +2, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
-- text: For centuries, scholars have tried to link the famous Christmas star to comets, planetary alignments, novae, and other natural phenomena. Now, one physicist says he’s figured it out.
+- text: Science has retracted a 2018 paper from the former lab of David Sabatini, a prominent physician-scientist previously at MIT and the Whitehead Institute who resigned in 2021 amid allegations of sexual harassment, and won a $6 million defamation case against his accuser. The retraction comes after a three-year investigation by the institutions. The study found … Continue reading Science retracts high-profile paper from Sabatini lab after MIT investigation
 
-### 25. Gift Subscription Discount and a Very Sloppy Doomsday
-- key: `43bc7f7fea952c5d`
-- source: 404 Media (investigative), beat Science & Tech, published 2026-12-17T16:13:22Z
+### 23. ‘Avengers Doomsday’ Aesthetic Feels like AI Slop
+- key: `0db83a8ff928d66c`
+- source: 404 Media (investigative), beat Science & Tech, published 2026-12-17T14:52:44Z
 - carried by: 404 Media
-- link: https://www.404media.co/gift-subscription-discount-and-a-very-sloppy-doomsday/
-- photo: https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/CleanShot-2026-12-17-at-8.10.27-AM@2x.png
-- rule score: 8 (tier +3, few outlets +2, fresh +2, photo +1)
+- link: https://www.404media.co/avengers-doomsday-aesthetic-feels-like-ai-slop/
+- photo: https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/Screenshot-2026-12-16-132747.png
+- rule score: 8 (tier +3, controversy words +1, few outlets +2, fresh +1, photo +1)
 - status: Unconfirmed until checked
-- text: Gift 404 Media to your friends and family!
+- text: I can't tell the difference between the leaks and the AI-generated slop.
 
-### 26. Family Claims Their Relatives Blew $6 Million on Fake AI Sexbot Empire
-- key: `8de042f8e36b583e`
-- source: 404 Media (investigative), beat Science & Tech, published 2026-12-17T15:12:49Z
-- carried by: 404 Media
-- link: https://www.404media.co/family-claims-their-relatives-blew-6-million-on-fake-ai-sexbot-empire/
-- photo: https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/Screenshot-2026-12-17-at-10.10.18---AM.png
-- rule score: 8 (tier +3, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: They used the money to “pay personal expenses; take luxury vacations overseas; rent mansions in Bel Air and Malibu, California; purchase luxury clothing, jewelry, watches, and other goods," the complaint claims.
-
-### 27. Give the Gift of Independent Tech Journalism
-- key: `62f8f2bd31880773`
-- source: 404 Media (investigative), beat Science & Tech, published 2026-12-17T14:34:54Z
-- carried by: 404 Media
-- link: https://www.404media.co/give-the-gift-of-independent-tech-journalism/
-- photo: https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/404year2-33-2.jpg
-- rule score: 8 (tier +3, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: We’re running a big discount on gift subscriptions to 404 Media, for the insatiably curious person in your life.
-
-### 28. Germany Sentences Darknet Drug Market Operator to 9 Years
+### 24. Germany Sentences Darknet Drug Market Operator to 9 Years
 - key: `c7134d8ae4fb01bd`
 - source: OCCRP (investigative), beat Money & Power, published 2026-12-17T18:53:00Z
 - carried by: OCCRP
@@ -335,7 +295,17 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: A single login without a masked IP address in 2022 helped investigators track down the man behind what prosecutors described as the world’s largest darknet drug marketplace.
 
-### 29. Report: Russia Recruited ‘Fake’ Election Observers
+### 25. Brussels Bans Kyrgyzstan’s Entire Crypto Sector in Major Crackdown on Russian Sanctions Evasion
+- key: `d692b6c73a7fd817`
+- source: OCCRP (investigative), beat Money & Power, published 2026-12-17T17:44:00Z
+- carried by: OCCRP
+- link: https://www.occrp.org/en/news/brussels-bans-kyrgyzstans-entire-crypto-sector-in-major-crackdown-on-russian-sanctions-evasion
+- photo: https://www.occrp.org/processed/containers/assets/bishkek-chuy-ave.jpg/cb54cc8b6830ed8cef2811d62425dfb3/bishkek-chuy-ave.jpg
+- rule score: 8 (tier +3, controversy words +1, few outlets +2, fresh +1, photo +1)
+- status: Unconfirmed until checked
+- text: For the first time, the EU has blacklisted an entire country’s crypto sector as well as major banks, Russian oil tankers and a Kazakh payment firm linked to a Russian businessman.
+
+### 26. Report: Russia Recruited ‘Fake’ Election Observers
 - key: `b2ca868f73337b63`
 - source: OCCRP (investigative), beat Money & Power, published 2026-12-17T14:08:00Z
 - carried by: OCCRP
@@ -345,13 +315,43 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: A network of Kremlin-linked think tanks, media outlets and youth programs recruited foreign nationals to lend legitimacy to Russia’s September parliamentary elections, according to a report released Wednesday by the European Platform for Democratic Elections. Researchers identified 112 “fake observers” among 1,100 foreign guests, including 24 from European Union countries. Many publicly praised the elections while voting was still underway, and their statements were presented as independent assessments. Some foreign participants in a youth festival were invited to visit polling stations and later described in Russian media as international election observers. In Russia’s northwestern Murmansk region, procurement documents showed that authorities had budgeted 1.7 million rubles for a youth festival program that included visits to election commissions and a polling station. Researchers...
 
-### 30. Brazil Passes Crucial Law Stepping Up Digital Competition
-- key: `b504a67ae9469fcd`
-- source: EFF (independent), beat Science & Tech, published 2026-12-17T14:36:13Z
-- carried by: EFF
-- link: https://www.eff.org/deeplinks/2026/12/brazil-passes-crucial-law-stepping-digital-competition
-- photo: https://www.eff.org/files/banner_library/decentralization-banner.png
-- rule score: 7 (tier +2, few outlets +2, fresh +2, photo +1)
+### 27. A Physicist Investigated the Christmas Story by Simulating Millions of Astronomical Objects. This Is What He Found.
+- key: `f303993611ab4640`
+- source: 404 Media (investigative), beat Science & Tech, published 2026-12-17T17:58:48Z
+- carried by: 404 Media
+- link: https://www.404media.co/christmas-story-astronomical-objects-study/
+- photo: https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/data-src-image-0444181b-870f-4b4a-a349-d48060c95b09-1.jpeg
+- rule score: 7 (tier +3, few outlets +2, fresh +1, photo +1)
 - status: Unconfirmed until checked
-- text: Brazil has just passed a powerful new Digital Markets law to rein in Big Tech ( PL 4675/2025 ). The new law will help ensure that digital markets are competitive, with more options for consumers and more space for innovation, we said in a joint statement this week urging approval of the bill in the Brazilian Senate. The new law strengthens the instruments that Brazil’s competition authority, Cade, has to tackle concentration, market dominance, and anticompetitive practices in digital ecosystems. It amends Brazil's antitrust law with key changes for that purpose. The law creates a new special unit within Cade to analyze and monitor competition in digital markets in Brazil, looking at their interrelations and complexities. This new unit is responsible for leading two proceedings the new law introduces. One is to designate “economic agents systemically relevant in digital markets”—mostly...
+- text: For centuries, scholars have tried to link the famous Christmas star to comets, planetary alignments, novae, and other natural phenomena. Now, one physicist says he’s figured it out.
+
+### 28. Gift Subscription Discount and a Very Sloppy Doomsday
+- key: `43bc7f7fea952c5d`
+- source: 404 Media (investigative), beat Science & Tech, published 2026-12-17T16:13:22Z
+- carried by: 404 Media
+- link: https://www.404media.co/gift-subscription-discount-and-a-very-sloppy-doomsday/
+- photo: https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/CleanShot-2026-12-17-at-8.10.27-AM@2x.png
+- rule score: 7 (tier +3, few outlets +2, fresh +1, photo +1)
+- status: Unconfirmed until checked
+- text: Gift 404 Media to your friends and family!
+
+### 29. Family Claims Their Relatives Blew $6 Million on Fake AI Sexbot Empire
+- key: `8de042f8e36b583e`
+- source: 404 Media (investigative), beat Science & Tech, published 2026-12-17T15:12:49Z
+- carried by: 404 Media
+- link: https://www.404media.co/family-claims-their-relatives-blew-6-million-on-fake-ai-sexbot-empire/
+- photo: https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/Screenshot-2026-12-17-at-10.10.18---AM.png
+- rule score: 7 (tier +3, few outlets +2, fresh +1, photo +1)
+- status: Unconfirmed until checked
+- text: They used the money to “pay personal expenses; take luxury vacations overseas; rent mansions in Bel Air and Malibu, California; purchase luxury clothing, jewelry, watches, and other goods," the complaint claims.
+
+### 30. Give the Gift of Independent Tech Journalism
+- key: `62f8f2bd31880773`
+- source: 404 Media (investigative), beat Science & Tech, published 2026-12-17T14:34:54Z
+- carried by: 404 Media
+- link: https://www.404media.co/give-the-gift-of-independent-tech-journalism/
+- photo: https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/404year2-33-2.jpg
+- rule score: 7 (tier +3, few outlets +2, fresh +1, photo +1)
+- status: Unconfirmed until checked
+- text: We’re running a big discount on gift subscriptions to 404 Media, for the insatiably curious person in your life.
 

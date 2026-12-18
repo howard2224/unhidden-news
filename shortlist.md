@@ -1,6 +1,6 @@
-# Unhidden News shortlist 2026-12-18T21:05Z
+# Unhidden News shortlist 2026-12-18T22:50Z
 
-Made 2026-12-18T21:05:34Z by the rules in `pipeline/rules.json` (no AI). 30 of 381 new finds. Full instructions: `PICKS.md` on the `main` branch.
+Made 2026-12-18T22:50:17Z by the rules in `pipeline/rules.json` (no AI). 30 of 380 new finds. Full instructions: `PICKS.md` on the `main` branch.
 
 ## Your job: pick up to 12 stories, best first
 
@@ -95,7 +95,17 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: A federal grand jury in the Eastern District of New York charged Ninti El-Bey, of Charlotte, North Carolina, and Dexter Nigel Glasgow, of East Orange, New Jersey, with crimes related to their conspiracy to defraud the United States by seeking fraudulent tax refunds, according to an indictment that was unsealed today.
 
-### 5. Supreme Court affirms NDC’s registration as political party
+### 5. Katsina APC regrets reported death at campaign rally, says it’s unfortunate
+- key: `17912351d3c0ec80`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-18T20:17:54Z
+- carried by: Premium Times
+- link: https://www.premiumtimesng.com/regional/nwest/933472-katsina-apc-regrets-reported-death-at-campaign-rally-says-its-unfortunate.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2026/12/972103363_1731248155012697_8830107032168937145_n.jpg
+- rule score: 11 (tier +4, hidden words +1, controversy words +1, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Mr Inuwa, a former secretary to the Katsina State government, spoke in Hausa on Thursday at a press conference marking the end of the party’s mobilisation tour of the state’s 34 local government areas. He also issued a written address praying for the deceased and the recovery of those injured. The post Katsina APC regrets reported death at campaign rally, says it’s unfortunate appeared first on Premium Times Nigeria .
+
+### 6. Supreme Court affirms NDC’s registration as political party
 - key: `28b372021c106366`
 - source: Premium Times (ground), beat World & Underreported, published 2026-12-18T14:22:36Z
 - carried by: Premium Times
@@ -105,7 +115,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The Supreme Court judgement, which is the last judicial say on the matter, rested all doubts regarding the status of the NDC and its eligibility to filed candidate for the upcoming 2027 general elections. The post Supreme Court affirms NDC’s registration as political party appeared first on Premium Times Nigeria .
 
-### 6. Haiti: 30,000 flee homes in 2 days as violence spreads beyond Port-au-Prince
+### 7. Haiti: 30,000 flee homes in 2 days as violence spreads beyond Port-au-Prince
 - key: `5a6c5c890cc119aa`
 - source: ReliefWeb (primary), beat World & Underreported, published 2026-12-18T14:03:06Z
 - carried by: ReliefWeb
@@ -115,7 +125,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Country: Haiti Source: International Rescue Committee Port-au-Prince, Haiti, December 18, 2026 — More than 30,000 people have fled their homes in Carrefour, a gang-controlled neighborhood south of Port-au-Prince, a number that has nearly doubled between December 13-15. At least 297 people have been killed in clashes between gangs and security forces since November 30. Meanwhile on Monday, December 14, over 100 miles away, a local gang killed more than a dozen people in Gros-Morne, a rural community in the Artibonite department, following anti-gang operations in the area over the weekend. “Stuck between bullets, fires and drones, nowhere in Carrefour is safe for civilians as life in the gang-controlled community takes an even deadlier turn,” said Allie Pasieka, deputy director of programs for the International Rescue Committee (IRC) in Haiti. “Buried below the news, the violence extends...
 
-### 7. Appeal court upholds judgement barring Ondo governor from seeking second term
+### 8. Appeal court upholds judgement barring Ondo governor from seeking second term
 - key: `134ab67662002faf`
 - source: Premium Times (ground), beat World & Underreported, published 2026-12-18T12:26:16Z
 - carried by: Premium Times
@@ -124,16 +134,6 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - rule score: 11 (tier +4, controversy words +2, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
 - text: The appellate court upheld a Federal High Court judgement that another four-year term would take the governor’s total time in office beyond the eight-year constitutional limit. The post Appeal court upholds judgement barring Ondo governor from seeking second term appeared first on Premium Times Nigeria .
-
-### 8. Katsina APC regrets reported death at campaign rally, says it’s unfortunate
-- key: `17912351d3c0ec80`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-18T20:17:54Z
-- carried by: Premium Times
-- link: https://www.premiumtimesng.com/regional/nwest/933472-katsina-apc-regrets-reported-death-at-campaign-rally-says-its-unfortunate.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2026/12/972103363_1731248155012697_8830107032168937145_n.jpg
-- rule score: 11 (tier +4, hidden words +1, controversy words +1, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: Mr Inuwa, a former secretary to the Katsina State government, spoke in Hausa on Thursday at a press conference marking the end of the party’s mobilisation tour of the state’s 34 local government areas. He also issued a written address praying for the deceased and the recovery of those injured. The post Katsina APC regrets reported death at campaign rally, says it’s unfortunate appeared first on Premium Times Nigeria .
 
 ### 9. UN succession shambles, Yemen’s worsening war, and a massacre in Mozambique: The Cheat Sheet
 - key: `407cb54d865ed195`
@@ -225,7 +225,17 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Hussein Fadl Osman, 66, formerly of Falls Church, Virginia, and a naturalized U.S. citizen pleaded guilty to a money laundering conspiracy involving the theft of health care funds managed by the State of Kuwait Embassy to the United States in Washington, D.C.
 
-### 18. Agreement Reached Addressing Unlawful Detention in Louisiana
+### 18. Los Angeles Woman Pleads Guilty to $9M Laboratory Testing Fraud Targeting Medicare
+- key: `bb287e6b65e73d2c`
+- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-18T12:00:00Z
+- carried by: U.S. Department of Justice
+- link: https://www.justice.gov/opa/pr/los-angeles-woman-pleads-guilty-9m-laboratory-testing-fraud-targeting-medicare
+- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
+- rule score: 10 (tier +3, controversy words +2, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: A Los Angeles woman pleaded guilty today to engaging in a $9 million laboratory testing fraud in which she falsified medical professionals’ signatures to facilitate a laboratory’s false claims to Medicare.
+
+### 19. Agreement Reached Addressing Unlawful Detention in Louisiana
 - key: `2a1a7e7e7875fe66`
 - source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-17T12:00:00Z
 - carried by: U.S. Department of Justice
@@ -235,7 +245,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The Department of Justice has successfully negotiated a settlement agreement with Louisiana and the Louisiana Department of Public Safety and Corrections (LDPSC) concerning unlawful detention in Louisiana. The agreement resolves the United States’ December 2024 lawsuit, brought under the Civil Rights of Institutionalized Persons Act (CRIPA) concerning allegations that LDPSC did not timely release prisoners from incarceration in violation of their due process rights. In response to the Department’s efforts, LDPSC has updated systems for the tracking and computing of periods of detention.
 
-### 19. Greek Shipping Company Sentenced to Pay $2 Million Fine for Concealing Discharges of Oily Waste into Ocean
+### 20. Greek Shipping Company Sentenced to Pay $2 Million Fine for Concealing Discharges of Oily Waste into Ocean
 - key: `aaef91b79473d549`
 - source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-17T12:00:00Z
 - carried by: U.S. Department of Justice
@@ -245,7 +255,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: A vessel operating company pleaded guilty today in the Eastern District of Pennsylvania to charges stemming from the discharge of oily waste into the sea. Interunity Management Company, a Greek vessel management and operations company, pleaded guilty to one count of violating the Act to Prevent Pollution from Ships (APPS) for conduct that occurred on the tanker vessel, M/V Symi, in May 2026 through early July 2026. Immediately after the guilty plea, the company was sentenced to pay a $2 million criminal fine and serve four years of probation.
 
-### 20. Flock To Delete Records That Show What Cops Use Flock For
+### 21. Flock To Delete Records That Show What Cops Use Flock For
 - key: `f26c40d5f9c88ec9`
 - source: 404 Media (investigative), beat Science & Tech, published 2026-12-18T19:57:34Z
 - carried by: 404 Media
@@ -255,7 +265,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The move is to comply with individual state law, but the deletion will impact all records held by Flock which show communities what cops are using the ALPR cameras for.
 
-### 21. Behind the Blog: Internet Road Rage
+### 22. Behind the Blog: Internet Road Rage
 - key: `403707ebf5f69863`
 - source: 404 Media (investigative), beat Science & Tech, published 2026-12-18T17:50:58Z
 - carried by: 404 Media
@@ -265,7 +275,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Who gets invited to the White House, and who gets raided by the FBI?
 
-### 22. South Carolina County Bypasses Moratorium, Approves 3 New Data Centers
+### 23. South Carolina County Bypasses Moratorium, Approves 3 New Data Centers
 - key: `20d8596f27f94738`
 - source: 404 Media (investigative), beat Science & Tech, published 2026-12-18T14:41:11Z
 - carried by: 404 Media
@@ -275,7 +285,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Citizens turned out wearing Santa hats in Spartanburg to demand the county council stop three data canter projects.
 
-### 23. Hegseth Orders Military Officers to Invoke God in Their Oaths — Even If They Don’t Believe in One
+### 24. Hegseth Orders Military Officers to Invoke God in Their Oaths — Even If They Don’t Believe in One
 - key: `b9766d0f0c8ca3aa`
 - source: The Intercept (investigative), beat Money & Power, published 2026-12-18T19:39:46Z
 - carried by: The Intercept
@@ -285,7 +295,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Christians and nonbelievers alike opposed a new requirement for military oaths to include “so help me God,” a directive that reverses long established military practice. The post Hegseth Orders Military Officers to Invoke God in Their Oaths — Even If They Don’t Believe in One appeared first on The Intercept .
 
-### 24. Council of Europe Flags Weak Oversight in Georgia’s Surrogacy Boom
+### 25. Council of Europe Flags Weak Oversight in Georgia’s Surrogacy Boom
 - key: `5a1cd8f9c647876d`
 - source: OCCRP (investigative), beat Money & Power, published 2026-12-18T17:38:00Z
 - carried by: OCCRP
@@ -295,7 +305,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Days after Georgia moved to ban surrogacy, a Council of Europe report details unchecked agencies, coercive contracts and a lack of criminal-record checks for intended parents.
 
-### 25. These Russian Pilots Bomb Ukraine — and Post Selfies From the Cockpit
+### 26. These Russian Pilots Bomb Ukraine — and Post Selfies From the Cockpit
 - key: `96963c766f35da20`
 - source: OCCRP (investigative), beat Money & Power, published 2026-12-18T12:46:00Z
 - carried by: OCCRP
@@ -304,16 +314,6 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - rule score: 8 (tier +3, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
 - text: Two Russian bomber pilots have become popular online influencers, posting videos from their bombing runs and even selling merchandise. But despite taking care to hide their real identities, they left some clues — including a cat video from the cockpit — that helped journalists track them down.
-
-### 26. Former Operator of Minnesota-Based Money Transmitter Pleads Guilty to Laundering Drug Proceeds for Notorious Mexican Cartel Following Homeland Security Task Force Investigation
-- key: `d2cf46242f51b2ee`
-- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-17T12:00:00Z
-- carried by: U.S. Department of Justice
-- link: https://www.justice.gov/opa/pr/former-operator-minnesota-based-money-transmitter-pleads-guilty-laundering-drug-proceeds
-- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
-- rule score: 8 (tier +3, controversy words +2, few outlets +2, photo +1)
-- status: Unconfirmed until checked
-- text: A former operator of a Minnesota-based money transmitting business pleaded guilty today for conspiring to launder more than $750,000 in drug proceeds on behalf of the Cártel de Jalisco Nueva Generación (CJNG).
 
 ### 27. The Left Doesn’t Have a Presidential Candidate. Yet.
 - key: `41be6702d62cc898`
@@ -335,17 +335,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Congress has handed the president control over the U.S. Copyright Office, a change that big entertainment and publishing companies have been pushing for more than a decade, and that EFF has opposed just as long . The change was included in a last-minute funding bill passed last week and signed by President Trump on Dec. 12 . Getting the Copyright Office away from its current overseer, the Library of Congress, has been on the wishlist of big content companies for a long time. That’s because the Library of Congress doesn’t work for them—it works for the people. The Library’s stated mission is “to further the progress of knowledge and creativity for the benefit of the American people.” Since the purpose of copyright set out in the Constitution is “to promote the Progress of Science and useful Arts,” having it part of the Library is sensible. It’s been there for 156 years . In 2015, the...
 
-### 29. Google, Don’t Stop with Schools. Give Everyone a Choice Over AI in Search.
-- key: `5b605687a4e6290e`
-- source: EFF (independent), beat Science & Tech, published 2026-12-17T21:52:28Z
-- carried by: EFF
-- link: https://www.eff.org/deeplinks/2026/12/google-dont-stop-schools-give-everyone-choice-over-ai-search
-- photo: https://www.eff.org/files/banner_library/competition_robot.png
-- rule score: 7 (tier +2, controversy words +1, few outlets +2, fresh +1, photo +1)
-- status: Unconfirmed until checked
-- text: Google announced that as part of an FTC settlement , it will let schools choose a version of its search tools without AI features. This is a big win for the growing movement of parents and educators demanding more control over the use of AI in schools. But as a trillion-dollar monopolist Google must go further to ensure all users have control over AI tools. EFF has been clear : Google tying AI Overviews to search—pushing this often-unwanted feature on its billions of users without an off-switch—is clumsy self-preferencing from a monopolist . AI Overviews are part of the search engine’s long trail of enshittification by implementing features which discourage people from leaving the site where they can be surveilled and advertised to. With a topic as sensitive as AI in schools , you and your community should decide how to access knowledge online. That is why EFF recently launched Just The...
-
-### 30. Science retracts high-profile paper from Sabatini lab after MIT investigation
+### 29. Science retracts high-profile paper from Sabatini lab after MIT investigation
 - key: `49b06c2758a70242`
 - source: Retraction Watch (independent), beat Science & Tech, published 2026-12-17T19:00:00Z
 - carried by: Retraction Watch
@@ -354,4 +344,14 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - rule score: 7 (tier +2, controversy words +2, few outlets +2, photo +1)
 - status: Unconfirmed until checked
 - text: Science has retracted a 2018 paper from the former lab of David Sabatini, a prominent physician-scientist previously at MIT and the Whitehead Institute who resigned in 2021 amid allegations of sexual harassment, and won a $6 million defamation case against his accuser. The retraction comes after a three-year investigation by the institutions. The study found … Continue reading Science retracts high-profile paper from Sabatini lab after MIT investigation
+
+### 30. ‘Avengers Doomsday’ Aesthetic Feels like AI Slop
+- key: `0db83a8ff928d66c`
+- source: 404 Media (investigative), beat Science & Tech, published 2026-12-17T14:52:44Z
+- carried by: 404 Media
+- link: https://www.404media.co/avengers-doomsday-aesthetic-feels-like-ai-slop/
+- photo: https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/Screenshot-2026-12-16-132747.png
+- rule score: 7 (tier +3, controversy words +1, few outlets +2, photo +1)
+- status: Unconfirmed until checked
+- text: I can't tell the difference between the leaks and the AI-generated slop.
 

@@ -1,6 +1,6 @@
-# Unhidden News shortlist 2026-12-18T07:37Z
+# Unhidden News shortlist 2026-12-18T09:26Z
 
-Made 2026-12-18T07:37:27Z by the rules in `pipeline/rules.json` (no AI). 30 of 362 new finds. Full instructions: `PICKS.md` on the `main` branch.
+Made 2026-12-18T09:26:41Z by the rules in `pipeline/rules.json` (no AI). 30 of 378 new finds. Full instructions: `PICKS.md` on the `main` branch.
 
 ## Your job: pick up to 12 stories, best first
 
@@ -95,17 +95,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The Department of Justice has successfully negotiated a settlement agreement with Louisiana and the Louisiana Department of Public Safety and Corrections (LDPSC) concerning unlawful detention in Louisiana. The agreement resolves the United States’ December 2024 lawsuit, brought under the Civil Rights of Institutionalized Persons Act (CRIPA) concerning allegations that LDPSC did not timely release prisoners from incarceration in violation of their due process rights. In response to the Department’s efforts, LDPSC has updated systems for the tracking and computing of periods of detention.
 
-### 5. Serbian Singer Jelena Karleuša Received $2.8M From State Company, Leaked Documents Show
-- key: `f26a214b75aac511`
-- source: OCCRP (investigative), beat Money & Power, published 2026-12-17T09:15:00Z
-- carried by: OCCRP
-- link: https://www.occrp.org/en/scoop/serbian-singer-jelena-karleusa-received-28m-from-state-company-leaked-documents-show
-- photo: https://www.occrp.org/processed/containers/assets/news/jelena-karleusa.jpg/62f0c62143805fa60fcc2dcf4a4e2783/jelena-karleusa.jpg
-- rule score: 10 (tier +3, hidden words +1, controversy words +2, few outlets +2, fresh +1, photo +1)
-- status: Unconfirmed until checked
-- text: Serbian pop star Jelena Karleuša was once a vocal critic of her country’s former president, Aleksandar Vučić, who was voted out this October after 14 years in power. After Karleuša started publicly supporting the government in 2022, she began receiving millions in sponsorship and production deals from a state-owned telecom company.
-
-### 6. Greek Shipping Company Sentenced to Pay $2 Million Fine for Concealing Discharges of Oily Waste into Ocean
+### 5. Greek Shipping Company Sentenced to Pay $2 Million Fine for Concealing Discharges of Oily Waste into Ocean
 - key: `aaef91b79473d549`
 - source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-17T12:00:00Z
 - carried by: U.S. Department of Justice
@@ -114,6 +104,16 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - rule score: 10 (tier +3, controversy words +3, few outlets +2, fresh +1, photo +1)
 - status: Unconfirmed until checked
 - text: A vessel operating company pleaded guilty today in the Eastern District of Pennsylvania to charges stemming from the discharge of oily waste into the sea. Interunity Management Company, a Greek vessel management and operations company, pleaded guilty to one count of violating the Act to Prevent Pollution from Ships (APPS) for conduct that occurred on the tanker vessel, M/V Symi, in May 2026 through early July 2026. Immediately after the guilty plea, the company was sentenced to pay a $2 million criminal fine and serve four years of probation.
+
+### 6. FACT CHECK: ICC Judge did not close Lerma’s testimony over lack of evidence
+- key: `90477f1a654b7d4d`
+- source: Rappler (ground), beat World & Underreported, published 2026-12-18T08:40:53Z
+- carried by: Rappler
+- link: https://www.rappler.com/newsbreak/fact-check/icc-judge-did-not-close-raffy-lerma-testimony-lack-evidence/
+- photo: https://www.rappler.com/tachyon/2026/12/fact-check-full-post-icc-judge-did-not-close-raffy-lerma-testimony-over-lack-evidence.jpg
+- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Official transcripts show that ICC Judge Joanna Korner did not close photojournalist Raffy Lerma’s testimony over lack of evidence
 
 ### 7. Among Senate siblings, only Tulfo brothers voted alike in Sara Duterte trial
 - key: `b36db5c5a6458329`
@@ -165,17 +165,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: PREMIUM TIMES found that a crucial part of the appellate court’s reasoning was its rejection of the trial judge’s treatment of the companies’ earlier agreement with NPDC. The post How appeal court rejected industry practices defence, contract agreements to nail Omokore, former oil officials appeared first on Premium Times Nigeria .
 
-### 12. UNMISS documents increase in civilian harm in South Sudan
-- key: `c0d37c849cf36238`
-- source: ReliefWeb (primary), beat World & Underreported, published 2026-12-17T12:26:31Z
-- carried by: ReliefWeb
-- link: https://reliefweb.int/report/south-sudan/unmiss-documents-increase-civilian-harm-south-sudan
-- photo: https://reliefweb.int/sites/default/files/styles/large/public/previews/81/44/81446ef4-4065-4bbf-b581-1b650772cd07.png
-- rule score: 10 (tier +3, controversy words +3, few outlets +2, fresh +1, photo +1)
-- status: Unconfirmed until checked
-- text: Country: South Sudan Source: UN Mission in South Sudan Please refer to the attached file. JUBA - The number of civilians affected by conflict-related violence in South Sudan rose by 33 per cent between July and September 2026 compared with the previous quarter, according to a new human rights brief issued by the United Nations Mission in South Sudan (UNMISS). During the reporting period, the Mission documented 140 incidents affecting 1,162 civilians: 515 were killed, 489 injured, 105 abducted and 53 subjected to conflict-related sexual violence. While abductions declined by 13 per cent, killings increased by 37 per cent, injuries by 45 per cent and conflict-related sexual violence by 36 per cent. Warrap recorded the highest number of victims, with 510, or 44 per cent of the national total. This was driven largely by attacks on cattle camps and settlements in Tonj North County. Jonglei...
-
-### 13. Millions of Renters Could Benefit From $360M in Settlements Over Alleged Price-Fixing Scheme
+### 12. Millions of Renters Could Benefit From $360M in Settlements Over Alleged Price-Fixing Scheme
 - key: `6bfebbe05c6f2155`
 - source: ProPublica (investigative), beat Money & Power, published 2026-12-17T23:00:00Z
 - carried by: ProPublica
@@ -184,6 +174,16 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - rule score: 9 (tier +3, controversy words +1, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
 - text: The post Millions of Renters Could Benefit From $360M in Settlements Over Alleged Price-Fixing Scheme appeared first on ProPublica .
+
+### 13. The Feds Are Forcing Immigrant Teens Into Indefinite Detention Even After Their Charges Are Dropped
+- key: `aaf741876aa9563e`
+- source: The Intercept (investigative), beat Money & Power, published 2026-12-17T10:00:00Z
+- carried by: The Intercept
+- link: https://theintercept.com/2026/12/17/ice-orr-teen-custody-indefinite-detention-trump/
+- photo: https://theintercept.com/wp-content/uploads/2026/12/habeas-for-kids_TI-edit.jpg?fit=2184%2C1092
+- rule score: 9 (tier +3, controversy words +2, few outlets +2, fresh +1, photo +1)
+- status: Unconfirmed until checked
+- text: ICE shuttled kids living in the U.S. into shelters for unaccompanied minors — which kept them there long after they could have been released. The post The Feds Are Forcing Immigrant Teens Into Indefinite Detention Even After Their Charges Are Dropped appeared first on The Intercept .
 
 ### 14. Former Operator of Minnesota-Based Money Transmitter Pleads Guilty to Laundering Drug Proceeds for Notorious Mexican Cartel Following Homeland Security Task Force Investigation
 - key: `d2cf46242f51b2ee`
@@ -195,15 +195,15 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: A former operator of a Minnesota-based money transmitting business pleaded guilty today for conspiring to launder more than $750,000 in drug proceeds on behalf of the Cártel de Jalisco Nueva Generación (CJNG).
 
-### 15. The Feds Are Forcing Immigrant Teens Into Indefinite Detention Even After Their Charges Are Dropped
-- key: `aaf741876aa9563e`
-- source: The Intercept (investigative), beat Money & Power, published 2026-12-17T10:00:00Z
-- carried by: The Intercept
-- link: https://theintercept.com/2026/12/17/ice-orr-teen-custody-indefinite-detention-trump/
-- photo: https://theintercept.com/wp-content/uploads/2026/12/habeas-for-kids_TI-edit.jpg?fit=2184%2C1092
-- rule score: 9 (tier +3, controversy words +2, few outlets +2, fresh +1, photo +1)
+### 15. Serbian Singer Jelena Karleuša Received $2.8M From State Company, Leaked Documents Show
+- key: `f26a214b75aac511`
+- source: OCCRP (investigative), beat Money & Power, published 2026-12-17T09:15:00Z
+- carried by: OCCRP
+- link: https://www.occrp.org/en/scoop/serbian-singer-jelena-karleusa-received-28m-from-state-company-leaked-documents-show
+- photo: https://www.occrp.org/processed/containers/assets/news/jelena-karleusa.jpg/62f0c62143805fa60fcc2dcf4a4e2783/jelena-karleusa.jpg
+- rule score: 9 (tier +3, hidden words +1, controversy words +2, few outlets +2, photo +1)
 - status: Unconfirmed until checked
-- text: ICE shuttled kids living in the U.S. into shelters for unaccompanied minors — which kept them there long after they could have been released. The post The Feds Are Forcing Immigrant Teens Into Indefinite Detention Even After Their Charges Are Dropped appeared first on The Intercept .
+- text: Serbian pop star Jelena Karleuša was once a vocal critic of her country’s former president, Aleksandar Vučić, who was voted out this October after 14 years in power. After Karleuša started publicly supporting the government in 2022, she began receiving millions in sponsorship and production deals from a state-owned telecom company.
 
 ### 16. North Carolina Man Sentenced to 4 Years in Prison for Distributing Videos Depicting Monkey Torture and Mutilation
 - key: `d9af634c42ccac1d`

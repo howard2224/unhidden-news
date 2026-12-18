@@ -1,9 +1,9 @@
 {
-  "shortlist_id": "2026-12-18T13:56Z",
-  "made_at": "2026-12-18T13:56:17Z",
+  "shortlist_id": "2026-12-18T16:11Z",
+  "made_at": "2026-12-18T16:11:21Z",
   "pick_count": 12,
   "how_to_pick": "Read PICKS.md on the main branch. Pick up to pick_count stories, best first, write picks.json on the news-picks branch, add a line to PICKS-LOG.md there, push.",
-  "candidate_count": 370,
+  "candidate_count": 371,
   "candidates": [
     {
       "key": "13add701a219faac",
@@ -50,6 +50,34 @@
       "rule_score": 12,
       "why_ranked": {
         "tier": 4,
+        "controversy words": 3,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "6b1f8074eec13a21",
+      "title": "French Prosecutors Seek Four-Year Suspended Sentence for Vincent Bolloré in Bribery Trial",
+      "text": "Tried in Paris 13 years after a judicial investigation opened, Bolloré and two former executives faced allegations tied to electoral campaign services and a favorable port concession in Togo, plus related breach-of-trust allegations in Guinea.",
+      "source": "OCCRP",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2026-12-18T14:46:00Z",
+      "url": "https://www.occrp.org/en/news/french-prosecutors-seek-four-year-suspended-sentence-for-vincent-bollore-in-bribery-trial",
+      "image_url": "https://www.occrp.org/processed/containers/assets/news/france-bollore-trial.jpg/e33b4f3f4c15090905cce9a623db33d5/france-bollore-trial.jpg",
+      "carried_by": [
+        "OCCRP"
+      ],
+      "rule_score": 11,
+      "why_ranked": {
+        "tier": 3,
         "controversy words": 3,
         "few outlets": 2,
         "fresh": 2,
@@ -147,6 +175,63 @@
       "confirmation": "Unconfirmed"
     },
     {
+      "key": "28b372021c106366",
+      "title": "Supreme Court affirms NDC’s registration as political party",
+      "text": "The Supreme Court judgement, which is the last judicial say on the matter, rested all doubts regarding the status of the NDC and its eligibility to filed candidate for the upcoming 2027 general elections. The post Supreme Court affirms NDC’s registration as political party appeared first on Premium Times Nigeria .",
+      "source": "Premium Times",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-18T14:22:36Z",
+      "url": "https://www.premiumtimesng.com/news/headlines/933399-supreme-court-affirms-ndcs-registration-as-political-party.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/05/Nigeria-Democratic-Congress-NDC.jpeg",
+      "carried_by": [
+        "Premium Times"
+      ],
+      "rule_score": 11,
+      "why_ranked": {
+        "tier": 4,
+        "controversy words": 2,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "5a6c5c890cc119aa",
+      "title": "Haiti: 30,000 flee homes in 2 days as violence spreads beyond Port-au-Prince",
+      "text": "Country: Haiti Source: International Rescue Committee Port-au-Prince, Haiti, December 18, 2026 — More than 30,000 people have fled their homes in Carrefour, a gang-controlled neighborhood south of Port-au-Prince, a number that has nearly doubled between December 13-15. At least 297 people have been killed in clashes between gangs and security forces since November 30. Meanwhile on Monday, December 14, over 100 miles away, a local gang killed more than a dozen people in Gros-Morne, a rural community in the Artibonite department, following anti-gang operations in the area over the weekend. “Stuck between bullets, fires and drones, nowhere in Carrefour is safe for civilians as life in the gang-controlled community takes an even deadlier turn,” said Allie Pasieka, deputy director of programs for the International Rescue Committee (IRC) in Haiti. “Buried below the news, the violence extends...",
+      "source": "ReliefWeb",
+      "source_kind": "primary",
+      "beat": "World & Underreported",
+      "published": "2026-12-18T14:03:06Z",
+      "url": "https://reliefweb.int/report/haiti/haiti-30000-flee-homes-2-days-violence-spreads-beyond-port-au-prince",
+      "image_url": "https://reliefweb.int/modules/custom/reliefweb_meta/images/icons/Haiti_HTI.png",
+      "carried_by": [
+        "ReliefWeb"
+      ],
+      "rule_score": 11,
+      "why_ranked": {
+        "tier": 3,
+        "hidden words": 1,
+        "controversy words": 2,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
       "key": "1a1c85384d2869b5",
       "title": "DAP MP wants Umno meeting minutes revealed, PKR Youth asks if party speaks with one voice",
       "text": "Rayer says public has a right to know what the 'real agenda'.",
@@ -203,62 +288,6 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "758347f3f4283b3d",
-      "title": "Ramkarpal wants 'tebuk atap' plot probed, Azalina says not so fast",
-      "text": "Umno leader says expressing a desire to see govt fall is not an offence.",
-      "source": "Malaysiakini",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-18T09:27:31Z",
-      "url": "https://www.malaysiakini.com/news/916789-ramkarpal-wants-tebuk-atap-plot-probed-azalina-says-not-so-fast",
-      "image_url": "https://s.malaysiakini.com/i/-FC3GAjBfb1SB5sfDq6chCSgY1Q=/900x0/filters:strip_exif()/file/attachments/orphans/234532423423324_687929.jpg",
-      "carried_by": [
-        "Malaysiakini"
-      ],
-      "rule_score": 10,
-      "why_ranked": {
-        "tier": 4,
-        "controversy words": 1,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "90477f1a654b7d4d",
-      "title": "FACT CHECK: ICC Judge did not close Lerma’s testimony over lack of evidence",
-      "text": "Official transcripts show that ICC Judge Joanna Korner did not close photojournalist Raffy Lerma’s testimony over lack of evidence",
-      "source": "Rappler",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-18T08:40:53Z",
-      "url": "https://www.rappler.com/newsbreak/fact-check/icc-judge-did-not-close-raffy-lerma-testimony-lack-evidence/",
-      "image_url": "https://www.rappler.com/tachyon/2026/12/fact-check-full-post-icc-judge-did-not-close-raffy-lerma-testimony-over-lack-evidence.jpg",
-      "carried_by": [
-        "Rappler"
-      ],
-      "rule_score": 10,
-      "why_ranked": {
-        "tier": 4,
-        "controversy words": 1,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
       "key": "2a1a7e7e7875fe66",
       "title": "Agreement Reached Addressing Unlawful Detention in Louisiana",
       "text": "The Department of Justice has successfully negotiated a settlement agreement with Louisiana and the Louisiana Department of Public Safety and Corrections (LDPSC) concerning unlawful detention in Louisiana. The agreement resolves the United States’ December 2024 lawsuit, brought under the Civil Rights of Institutionalized Persons Act (CRIPA) concerning allegations that LDPSC did not timely release prisoners from incarceration in violation of their due process rights. In response to the Department’s efforts, LDPSC has updated systems for the tracking and computing of periods of detention.",
@@ -275,34 +304,6 @@
       "why_ranked": {
         "tier": 3,
         "controversy words": 3,
-        "few outlets": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "f26a214b75aac511",
-      "title": "Serbian Singer Jelena Karleuša Received $2.8M From State Company, Leaked Documents Show",
-      "text": "Serbian pop star Jelena Karleuša was once a vocal critic of her country’s former president, Aleksandar Vučić, who was voted out this October after 14 years in power. After Karleuša started publicly supporting the government in 2022, she began receiving millions in sponsorship and production deals from a state-owned telecom company.",
-      "source": "OCCRP",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-17T09:15:00Z",
-      "url": "https://www.occrp.org/en/scoop/serbian-singer-jelena-karleusa-received-28m-from-state-company-leaked-documents-show",
-      "image_url": "https://www.occrp.org/processed/containers/assets/news/jelena-karleusa.jpg/62f0c62143805fa60fcc2dcf4a4e2783/jelena-karleusa.jpg",
-      "carried_by": [
-        "OCCRP"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 3,
-        "hidden words": 1,
-        "controversy words": 2,
         "few outlets": 2,
         "photo": 1
       },
@@ -341,6 +342,89 @@
       "confirmation": "Unconfirmed"
     },
     {
+      "key": "b84320332c113c2c",
+      "title": "Belgium Seizes Up to 6,500 Artworks in Forgery Probe",
+      "text": "Experts examining a Picasso exhibition in northwestern France found that nearly every piece they inspected was fake, prompting raids in Belgium that uncovered thousands of artworks and blank certificates of authenticity.",
+      "source": "OCCRP",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2026-12-18T15:30:00Z",
+      "url": "https://www.occrp.org/en/news/belgium-seizes-up-to-6500-artworks-in-forgery-probe",
+      "image_url": "https://www.occrp.org/processed/containers/assets/belgian-police.jpg/67063bd75e29271efdef5d5126dabba0/belgian-police.jpg",
+      "carried_by": [
+        "OCCRP"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 1,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "f26a214b75aac511",
+      "title": "Serbian Singer Jelena Karleuša Received $2.8M From State Company, Leaked Documents Show",
+      "text": "Serbian pop star Jelena Karleuša was once a vocal critic of her country’s former president, Aleksandar Vučić, who was voted out this October after 14 years in power. After Karleuša started publicly supporting the government in 2022, she began receiving millions in sponsorship and production deals from a state-owned telecom company.",
+      "source": "OCCRP",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2026-12-17T09:15:00Z",
+      "url": "https://www.occrp.org/en/scoop/serbian-singer-jelena-karleusa-received-28m-from-state-company-leaked-documents-show",
+      "image_url": "https://www.occrp.org/processed/containers/assets/news/jelena-karleusa.jpg/62f0c62143805fa60fcc2dcf4a4e2783/jelena-karleusa.jpg",
+      "carried_by": [
+        "OCCRP"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 3,
+        "hidden words": 1,
+        "controversy words": 2,
+        "few outlets": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "20d8596f27f94738",
+      "title": "South Carolina County Bypasses Moratorium, Approves 3 New Data Centers",
+      "text": "Citizens turned out wearing Santa hats in Spartanburg to demand the county council stop three data canter projects.",
+      "source": "404 Media",
+      "source_kind": "investigative",
+      "beat": "Science & Tech",
+      "published": "2026-12-18T14:41:11Z",
+      "url": "https://www.404media.co/south-carolina-county-bypasses-moratorium-approves-3-new-data-centers/",
+      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/Screenshot-2026-12-18-093814-1.png",
+      "carried_by": [
+        "404 Media"
+      ],
+      "rule_score": 8,
+      "why_ranked": {
+        "tier": 3,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
       "key": "49b06c2758a70242",
       "title": "Science retracts high-profile paper from Sabatini lab after MIT investigation",
       "text": "Science has retracted a 2018 paper from the former lab of David Sabatini, a prominent physician-scientist previously at MIT and the Whitehead Institute who resigned in 2021 amid allegations of sexual harassment, and won a $6 million defamation case against his accuser. The retraction comes after a three-year investigation by the institutions. The study found … Continue reading Science retracts high-profile paper from Sabatini lab after MIT investigation",
@@ -369,24 +453,51 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "0db83a8ff928d66c",
-      "title": "‘Avengers Doomsday’ Aesthetic Feels like AI Slop",
-      "text": "I can't tell the difference between the leaks and the AI-generated slop.",
-      "source": "404 Media",
-      "source_kind": "investigative",
-      "beat": "Science & Tech",
-      "published": "2026-12-17T14:52:44Z",
-      "url": "https://www.404media.co/avengers-doomsday-aesthetic-feels-like-ai-slop/",
-      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/Screenshot-2026-12-16-132747.png",
+      "key": "85f0c62d0806a6ea",
+      "title": "Washington State Man Sentenced for Receipt and Distribution of Child Sexual Abuse Material",
+      "text": "Jay W. Finch, 59, was sentenced to 17 years in prison and lifetime supervised release for distribution, receipt, and possession of child sexual abuse material (CSAM).",
+      "source": "U.S. Department of Justice",
+      "source_kind": "primary",
+      "beat": "Courts & Filings",
+      "published": "2026-12-18T12:00:00Z",
+      "url": "https://www.justice.gov/opa/pr/washington-state-man-sentenced-receipt-and-distribution-child-sexual-abuse-material",
+      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
       "carried_by": [
-        "404 Media"
+        "U.S. Department of Justice"
       ],
-      "rule_score": 8,
+      "rule_score": 9,
       "why_ranked": {
         "tier": 3,
         "controversy words": 1,
         "few outlets": 2,
-        "fresh": 1,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "d2cf46242f51b2ee",
+      "title": "Former Operator of Minnesota-Based Money Transmitter Pleads Guilty to Laundering Drug Proceeds for Notorious Mexican Cartel Following Homeland Security Task Force Investigation",
+      "text": "A former operator of a Minnesota-based money transmitting business pleaded guilty today for conspiring to launder more than $750,000 in drug proceeds on behalf of the Cártel de Jalisco Nueva Generación (CJNG).",
+      "source": "U.S. Department of Justice",
+      "source_kind": "primary",
+      "beat": "Courts & Filings",
+      "published": "2026-12-17T12:00:00Z",
+      "url": "https://www.justice.gov/opa/pr/former-operator-minnesota-based-money-transmitter-pleads-guilty-laundering-drug-proceeds",
+      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
+      "carried_by": [
+        "U.S. Department of Justice"
+      ],
+      "rule_score": 8,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 2,
+        "few outlets": 2,
         "photo": 1
       },
       "found_by": "feed",
@@ -424,14 +535,14 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "d2cf46242f51b2ee",
-      "title": "Former Operator of Minnesota-Based Money Transmitter Pleads Guilty to Laundering Drug Proceeds for Notorious Mexican Cartel Following Homeland Security Task Force Investigation",
-      "text": "A former operator of a Minnesota-based money transmitting business pleaded guilty today for conspiring to launder more than $750,000 in drug proceeds on behalf of the Cártel de Jalisco Nueva Generación (CJNG).",
+      "key": "d9af634c42ccac1d",
+      "title": "North Carolina Man Sentenced to 4 Years in Prison for Distributing Videos Depicting Monkey Torture and Mutilation",
+      "text": "A North Carolina man was sentenced to prison today in connection with his involvement with online groups dedicated to creating and distributing videos depicting acts of extreme violence and sexual abuse against monkeys.",
       "source": "U.S. Department of Justice",
       "source_kind": "primary",
       "beat": "Courts & Filings",
       "published": "2026-12-17T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/former-operator-minnesota-based-money-transmitter-pleads-guilty-laundering-drug-proceeds",
+      "url": "https://www.justice.gov/opa/pr/north-carolina-man-sentenced-4-years-prison-distributing-videos-depicting-monkey-torture-and",
       "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
       "carried_by": [
         "U.S. Department of Justice"
@@ -478,14 +589,14 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "d9af634c42ccac1d",
-      "title": "North Carolina Man Sentenced to 4 Years in Prison for Distributing Videos Depicting Monkey Torture and Mutilation",
-      "text": "A North Carolina man was sentenced to prison today in connection with his involvement with online groups dedicated to creating and distributing videos depicting acts of extreme violence and sexual abuse against monkeys.",
+      "key": "91aec3c56eec95de",
+      "title": "Marathon Pipe Line Agrees to Pay More Than $7M Penalty for Pipeline Ruptures in Illinois and Indiana and Take Action to Prevent Future Discharges",
+      "text": "The Justice Department, Environmental Protection Agency (EPA), and State of Illinois announced a settlement agreement today with Marathon Pipe Line LLC to resolve a complaint alleging Clean Water Act violations resulting from ruptured pipelines in Illinois and Indiana. Between March 2018 and September 2022, four separate ruptures of pipelines owned or operated by Marathon Pipe Line resulted in the discharge of approximately 5,800 barrels of oil. Each rupture resulted from a different cause.",
       "source": "U.S. Department of Justice",
       "source_kind": "primary",
       "beat": "Courts & Filings",
       "published": "2026-12-17T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/north-carolina-man-sentenced-4-years-prison-distributing-videos-depicting-monkey-torture-and",
+      "url": "https://www.justice.gov/opa/pr/marathon-pipe-line-agrees-pay-more-7m-penalty-pipeline-ruptures-illinois-and-indiana-and",
       "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
       "carried_by": [
         "U.S. Department of Justice"
@@ -532,14 +643,14 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "91aec3c56eec95de",
-      "title": "Marathon Pipe Line Agrees to Pay More Than $7M Penalty for Pipeline Ruptures in Illinois and Indiana and Take Action to Prevent Future Discharges",
-      "text": "The Justice Department, Environmental Protection Agency (EPA), and State of Illinois announced a settlement agreement today with Marathon Pipe Line LLC to resolve a complaint alleging Clean Water Act violations resulting from ruptured pipelines in Illinois and Indiana. Between March 2018 and September 2022, four separate ruptures of pipelines owned or operated by Marathon Pipe Line resulted in the discharge of approximately 5,800 barrels of oil. Each rupture resulted from a different cause.",
+      "key": "4862c38b54df394c",
+      "title": "Block Inc. Agrees to $964M Penalty Following Anti-Money Laundering Compliance Failures That Resulted in Widespread Illicit Activity on Cash App",
+      "text": "Today, the Department of Justice charged Block Inc., (formerly Square Inc.) operator of Cash App, one of the world’s largest mobile payment platforms, with violations of the Bank Secrecy Act (BSA) by willfully failing to maintain an effective anti-money laundering (AML) program reasonably designed to prevent Cash App from being used to facilitate money laundering. Block’s violations resulted in bad actors conducting widespread illicit activity on Cash App.",
       "source": "U.S. Department of Justice",
       "source_kind": "primary",
       "beat": "Courts & Filings",
       "published": "2026-12-17T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/marathon-pipe-line-agrees-pay-more-7m-penalty-pipeline-ruptures-illinois-and-indiana-and",
+      "url": "https://www.justice.gov/opa/pr/block-inc-agrees-964m-penalty-following-anti-money-laundering-compliance-failures-resulted",
       "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
       "carried_by": [
         "U.S. Department of Justice"
@@ -570,89 +681,6 @@
       "image_url": "https://www.propublica.org/wp-content/uploads/2026/12/AP17153711035627_maxHeight_3000_maxWidth_3000.jpg?resize=2000,1333",
       "carried_by": [
         "ProPublica"
-      ],
-      "rule_score": 8,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 1,
-        "few outlets": 2,
-        "fresh": 1,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "4862c38b54df394c",
-      "title": "Block Inc. Agrees to $964M Penalty Following Anti-Money Laundering Compliance Failures That Resulted in Widespread Illicit Activity on Cash App",
-      "text": "Today, the Department of Justice charged Block Inc., (formerly Square Inc.) operator of Cash App, one of the world’s largest mobile payment platforms, with violations of the Bank Secrecy Act (BSA) by willfully failing to maintain an effective anti-money laundering (AML) program reasonably designed to prevent Cash App from being used to facilitate money laundering. Block’s violations resulted in bad actors conducting widespread illicit activity on Cash App.",
-      "source": "U.S. Department of Justice",
-      "source_kind": "primary",
-      "beat": "Courts & Filings",
-      "published": "2026-12-17T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/block-inc-agrees-964m-penalty-following-anti-money-laundering-compliance-failures-resulted",
-      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
-      "carried_by": [
-        "U.S. Department of Justice"
-      ],
-      "rule_score": 8,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 2,
-        "few outlets": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "11a289566128094a",
-      "title": "European Union Hits Donald Trump Jr.’s Wedding Benefactor With Sanctions",
-      "text": "The post European Union Hits Donald Trump Jr.’s Wedding Benefactor With Sanctions appeared first on ProPublica .",
-      "source": "ProPublica",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-17T18:50:00Z",
-      "url": "https://www.propublica.org/article/kremlev-banned-european-union-sanctions",
-      "image_url": "https://www.propublica.org/wp-content/uploads/2026/12/2022-09-10T125032Z_714935090_RC2CEW9LEJ7D_RTRMADP_3_RUSSIA-PUTIN-MARTIAL-ARTS_maxHeight_3000_maxWidth_3000.jpg?resize=2000,1285",
-      "carried_by": [
-        "ProPublica"
-      ],
-      "rule_score": 8,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 1,
-        "few outlets": 2,
-        "fresh": 1,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "d692b6c73a7fd817",
-      "title": "Brussels Bans Kyrgyzstan’s Entire Crypto Sector in Major Crackdown on Russian Sanctions Evasion",
-      "text": "For the first time, the EU has blacklisted an entire country’s crypto sector as well as major banks, Russian oil tankers and a Kazakh payment firm linked to a Russian businessman.",
-      "source": "OCCRP",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-17T17:44:00Z",
-      "url": "https://www.occrp.org/en/news/brussels-bans-kyrgyzstans-entire-crypto-sector-in-major-crackdown-on-russian-sanctions-evasion",
-      "image_url": "https://www.occrp.org/processed/containers/assets/bishkek-chuy-ave.jpg/cb54cc8b6830ed8cef2811d62425dfb3/bishkek-chuy-ave.jpg",
-      "carried_by": [
-        "OCCRP"
       ],
       "rule_score": 8,
       "why_ranked": {
@@ -752,23 +780,23 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "8de042f8e36b583e",
-      "title": "Family Claims Their Relatives Blew $6 Million on Fake AI Sexbot Empire",
-      "text": "They used the money to “pay personal expenses; take luxury vacations overseas; rent mansions in Bel Air and Malibu, California; purchase luxury clothing, jewelry, watches, and other goods,\" the complaint claims.",
+      "key": "0db83a8ff928d66c",
+      "title": "‘Avengers Doomsday’ Aesthetic Feels like AI Slop",
+      "text": "I can't tell the difference between the leaks and the AI-generated slop.",
       "source": "404 Media",
       "source_kind": "investigative",
       "beat": "Science & Tech",
-      "published": "2026-12-17T15:12:49Z",
-      "url": "https://www.404media.co/family-claims-their-relatives-blew-6-million-on-fake-ai-sexbot-empire/",
-      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/Screenshot-2026-12-17-at-10.10.18---AM.png",
+      "published": "2026-12-17T14:52:44Z",
+      "url": "https://www.404media.co/avengers-doomsday-aesthetic-feels-like-ai-slop/",
+      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/Screenshot-2026-12-16-132747.png",
       "carried_by": [
         "404 Media"
       ],
       "rule_score": 7,
       "why_ranked": {
         "tier": 3,
+        "controversy words": 1,
         "few outlets": 2,
-        "fresh": 1,
         "photo": 1
       },
       "found_by": "feed",
@@ -779,50 +807,25 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "62f8f2bd31880773",
-      "title": "Give the Gift of Independent Tech Journalism",
-      "text": "We’re running a big discount on gift subscriptions to 404 Media, for the insatiably curious person in your life.",
-      "source": "404 Media",
-      "source_kind": "investigative",
+      "key": "7bb8044e0335cb4a",
+      "title": "Cryptography Research Ban from OpenAI and Anthropic Doesn’t Make Us Safer",
+      "text": "Recently news broke about cryptographic weaknesses , discovered independently by OpenAI and Anthropic. The details of the weaknesses are still a secret, but those who secure the internet ( including EFF and Let’s Encrypt ) have been hastening to upgrade to newer, stronger algorithms. Meanwhile, the two AI companies involved have issued a joint statement that they are “increasing safeguards around our commercial and internal models to prevent them from helping to develop new attacks on widely used cryptography.” In computer security, finding weaknesses isn’t just a means to attack systems, it’s also a means to make them stronger. A cryptographer who develops a new attack on a cryptosystem and publishes it makes the world safer, both because the attack may inspire future, better systems, and because users and deployers will upgrade to those new systems faster. At the same time, it’s true...",
+      "source": "EFF",
+      "source_kind": "independent",
       "beat": "Science & Tech",
-      "published": "2026-12-17T14:34:54Z",
-      "url": "https://www.404media.co/give-the-gift-of-independent-tech-journalism/",
-      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/404year2-33-2.jpg",
+      "published": "2026-12-16T20:20:49Z",
+      "url": "https://www.eff.org/deeplinks/2026/12/cryptography-research-ban-openai-and-anthropic-doesnt-make-us-safer",
+      "image_url": "https://www.eff.org/files/banner_library/encryption-OG.png",
       "carried_by": [
-        "404 Media"
+        "EFF"
       ],
       "rule_score": 7,
       "why_ranked": {
-        "tier": 3,
+        "tier": 2,
+        "hidden words": 1,
+        "controversy words": 1,
         "few outlets": 2,
-        "fresh": 1,
         "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "532f87b285accfd7",
-      "title": "Michael Senzaki",
-      "text": "Michael Senzaki",
-      "source": "SEC litigation releases",
-      "source_kind": "primary",
-      "beat": "Courts & Filings",
-      "published": "2026-12-17T16:29:55Z",
-      "url": "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26723",
-      "image_url": null,
-      "carried_by": [
-        "SEC litigation releases"
-      ],
-      "rule_score": 6,
-      "why_ranked": {
-        "tier": 3,
-        "few outlets": 2,
-        "fresh": 1
       },
       "found_by": "feed",
       "scout": null,

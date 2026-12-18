@@ -1,6 +1,6 @@
-# Unhidden News shortlist 2026-12-18T06:39Z
+# Unhidden News shortlist 2026-12-18T07:37Z
 
-Made 2026-12-18T06:39:52Z by the rules in `pipeline/rules.json` (no AI). 30 of 362 new finds. Full instructions: `PICKS.md` on the `main` branch.
+Made 2026-12-18T07:37:27Z by the rules in `pipeline/rules.json` (no AI). 30 of 362 new finds. Full instructions: `PICKS.md` on the `main` branch.
 
 ## Your job: pick up to 12 stories, best first
 
@@ -65,7 +65,17 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: PREMIUM TIMES first became aware of the fake Peter Obi Account during its 2021 Pandora Papers investigation, which exposed the politician's secret multi-million offshore assets. The post EXCLUSIVE: How Peter Obi declared fake bank account to Code of Conduct Bureau appeared first on Premium Times Nigeria .
 
-### 2. Pentagon Awarded Fuel Contract to Businessman Implicated in Alleged Fuel Bribery Scheme in Kurdistan
+### 2. UNHCR-IOM Pakistan Flash update # 124 on Arrest and Detention/Flow Monitoring, 15 Sep 2023 to 12 Dec 2026
+- key: `052e208d587c1e85`
+- source: ReliefWeb (primary), beat World & Underreported, published 2026-12-18T06:03:10Z
+- carried by: ReliefWeb
+- link: https://reliefweb.int/report/pakistan/unhcr-iom-pakistan-flash-update-124-arrest-and-detentionflow-monitoring-15-sep-2023-12-dec-2026
+- photo: https://reliefweb.int/sites/default/files/styles/large/public/previews/c7/c4/c7c460ed-83c1-5e7a-9ffd-eb89ee371bed.png
+- rule score: 11 (tier +3, controversy words +3, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Countries: Pakistan, Afghanistan Source: UN High Commissioner for Refugees Please refer to the attached file. INTRODUCTION In response to the Ministry of Interior's (MoI) decision of 26 September 2023 to enact an “Illegal Foreigners' Repatriation Plan”, UNHCR, the UN Refugee Agency and IOM, the UN Migration Agency, have collated their data on the arrest, detention, and deportation of Proof of Registration (PoR) holders, Afghan Citizen Card (ACC) holders, and undocumented Afghan nationals as well as on the outflows of Afghan nationals at the Torkham, Ghulam Khan, Chaman, Badini and Bahramcha border crossing points, to better understand the protection environment and movements of Afghan nationals returning to Afghanistan from Pakistan. In 2025, the Government of Pakistan (GoP) issued several directives impacting Afghan nationals. In January, the GoP announced that Afghan nationals should...
+
+### 3. Pentagon Awarded Fuel Contract to Businessman Implicated in Alleged Fuel Bribery Scheme in Kurdistan
 - key: `2f63268265f64460`
 - source: OCCRP (investigative), beat Money & Power, published 2026-12-17T17:40:00Z
 - carried by: OCCRP
@@ -75,7 +85,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The Pentagon awarded major contracts in Iraqi Kurdistan to a company cofounded and led by a businessman closely intertwined with the region’s ruling Barzani family. Reporters identified the businessman as a broker for millions of dollars of alleged bribes, which the U.S. Justice Department civil forfeiture claims were paid to one of the Barzanis in a separate deal. He has not been charged with a crime.
 
-### 3. Agreement Reached Addressing Unlawful Detention in Louisiana
+### 4. Agreement Reached Addressing Unlawful Detention in Louisiana
 - key: `2a1a7e7e7875fe66`
 - source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-17T12:00:00Z
 - carried by: U.S. Department of Justice
@@ -84,16 +94,6 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - rule score: 10 (tier +3, controversy words +3, few outlets +2, fresh +1, photo +1)
 - status: Unconfirmed until checked
 - text: The Department of Justice has successfully negotiated a settlement agreement with Louisiana and the Louisiana Department of Public Safety and Corrections (LDPSC) concerning unlawful detention in Louisiana. The agreement resolves the United States’ December 2024 lawsuit, brought under the Civil Rights of Institutionalized Persons Act (CRIPA) concerning allegations that LDPSC did not timely release prisoners from incarceration in violation of their due process rights. In response to the Department’s efforts, LDPSC has updated systems for the tracking and computing of periods of detention.
-
-### 4. UNHCR-IOM Pakistan Flash update # 124 on Arrest and Detention/Flow Monitoring, 15 Sep 2023 to 12 Dec 2026
-- key: `052e208d587c1e85`
-- source: ReliefWeb (primary), beat World & Underreported, published 2026-12-18T06:03:10Z
-- carried by: ReliefWeb
-- link: https://reliefweb.int/report/pakistan/unhcr-iom-pakistan-flash-update-124-arrest-and-detentionflow-monitoring-15-sep-2023-12-dec-2026
-- photo: https://reliefweb.int/sites/default/files/styles/large/public/previews/c7/c4/c7c460ed-83c1-5e7a-9ffd-eb89ee371bed.png
-- rule score: 11 (tier +3, controversy words +3, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: Countries: Pakistan, Afghanistan Source: UN High Commissioner for Refugees Please refer to the attached file. INTRODUCTION In response to the Ministry of Interior's (MoI) decision of 26 September 2023 to enact an “Illegal Foreigners' Repatriation Plan”, UNHCR, the UN Refugee Agency and IOM, the UN Migration Agency, have collated their data on the arrest, detention, and deportation of Proof of Registration (PoR) holders, Afghan Citizen Card (ACC) holders, and undocumented Afghan nationals as well as on the outflows of Afghan nationals at the Torkham, Ghulam Khan, Chaman, Badini and Bahramcha border crossing points, to better understand the protection environment and movements of Afghan nationals returning to Afghanistan from Pakistan. In 2025, the Government of Pakistan (GoP) issued several directives impacting Afghan nationals. In January, the GoP announced that Afghan nationals should...
 
 ### 5. Serbian Singer Jelena Karleuša Received $2.8M From State Company, Leaked Documents Show
 - key: `f26a214b75aac511`
@@ -195,15 +195,15 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: A former operator of a Minnesota-based money transmitting business pleaded guilty today for conspiring to launder more than $750,000 in drug proceeds on behalf of the Cártel de Jalisco Nueva Generación (CJNG).
 
-### 15. European Union Hits Donald Trump Jr.’s Wedding Benefactor With Sanctions
-- key: `11a289566128094a`
-- source: ProPublica (investigative), beat Money & Power, published 2026-12-17T18:50:00Z
-- carried by: ProPublica
-- link: https://www.propublica.org/article/kremlev-banned-european-union-sanctions
-- photo: https://www.propublica.org/wp-content/uploads/2026/12/2022-09-10T125032Z_714935090_RC2CEW9LEJ7D_RTRMADP_3_RUSSIA-PUTIN-MARTIAL-ARTS_maxHeight_3000_maxWidth_3000.jpg?resize=2000,1285
-- rule score: 9 (tier +3, controversy words +1, few outlets +2, fresh +2, photo +1)
+### 15. The Feds Are Forcing Immigrant Teens Into Indefinite Detention Even After Their Charges Are Dropped
+- key: `aaf741876aa9563e`
+- source: The Intercept (investigative), beat Money & Power, published 2026-12-17T10:00:00Z
+- carried by: The Intercept
+- link: https://theintercept.com/2026/12/17/ice-orr-teen-custody-indefinite-detention-trump/
+- photo: https://theintercept.com/wp-content/uploads/2026/12/habeas-for-kids_TI-edit.jpg?fit=2184%2C1092
+- rule score: 9 (tier +3, controversy words +2, few outlets +2, fresh +1, photo +1)
 - status: Unconfirmed until checked
-- text: The post European Union Hits Donald Trump Jr.’s Wedding Benefactor With Sanctions appeared first on ProPublica .
+- text: ICE shuttled kids living in the U.S. into shelters for unaccompanied minors — which kept them there long after they could have been released. The post The Feds Are Forcing Immigrant Teens Into Indefinite Detention Even After Their Charges Are Dropped appeared first on The Intercept .
 
 ### 16. North Carolina Man Sentenced to 4 Years in Prison for Distributing Videos Depicting Monkey Torture and Mutilation
 - key: `d9af634c42ccac1d`
@@ -215,17 +215,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: A North Carolina man was sentenced to prison today in connection with his involvement with online groups dedicated to creating and distributing videos depicting acts of extreme violence and sexual abuse against monkeys.
 
-### 17. The Feds Are Forcing Immigrant Teens Into Indefinite Detention Even After Their Charges Are Dropped
-- key: `aaf741876aa9563e`
-- source: The Intercept (investigative), beat Money & Power, published 2026-12-17T10:00:00Z
-- carried by: The Intercept
-- link: https://theintercept.com/2026/12/17/ice-orr-teen-custody-indefinite-detention-trump/
-- photo: https://theintercept.com/wp-content/uploads/2026/12/habeas-for-kids_TI-edit.jpg?fit=2184%2C1092
-- rule score: 9 (tier +3, controversy words +2, few outlets +2, fresh +1, photo +1)
-- status: Unconfirmed until checked
-- text: ICE shuttled kids living in the U.S. into shelters for unaccompanied minors — which kept them there long after they could have been released. The post The Feds Are Forcing Immigrant Teens Into Indefinite Detention Even After Their Charges Are Dropped appeared first on The Intercept .
-
-### 18. Marathon Pipe Line Agrees to Pay More Than $7M Penalty for Pipeline Ruptures in Illinois and Indiana and Take Action to Prevent Future Discharges
+### 17. Marathon Pipe Line Agrees to Pay More Than $7M Penalty for Pipeline Ruptures in Illinois and Indiana and Take Action to Prevent Future Discharges
 - key: `91aec3c56eec95de`
 - source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-17T12:00:00Z
 - carried by: U.S. Department of Justice
@@ -235,7 +225,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The Justice Department, Environmental Protection Agency (EPA), and State of Illinois announced a settlement agreement today with Marathon Pipe Line LLC to resolve a complaint alleging Clean Water Act violations resulting from ruptured pipelines in Illinois and Indiana. Between March 2018 and September 2022, four separate ruptures of pipelines owned or operated by Marathon Pipe Line resulted in the discharge of approximately 5,800 barrels of oil. Each rupture resulted from a different cause.
 
-### 19. Block Inc. Agrees to $964M Penalty Following Anti-Money Laundering Compliance Failures That Resulted in Widespread Illicit Activity on Cash App
+### 18. Block Inc. Agrees to $964M Penalty Following Anti-Money Laundering Compliance Failures That Resulted in Widespread Illicit Activity on Cash App
 - key: `4862c38b54df394c`
 - source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-17T12:00:00Z
 - carried by: U.S. Department of Justice
@@ -245,7 +235,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Today, the Department of Justice charged Block Inc., (formerly Square Inc.) operator of Cash App, one of the world’s largest mobile payment platforms, with violations of the Bank Secrecy Act (BSA) by willfully failing to maintain an effective anti-money laundering (AML) program reasonably designed to prevent Cash App from being used to facilitate money laundering. Block’s violations resulted in bad actors conducting widespread illicit activity on Cash App.
 
-### 20. Nevada Man Charged in $56M Medicare Wound Care Fraud Scheme
+### 19. Nevada Man Charged in $56M Medicare Wound Care Fraud Scheme
 - key: `5a92ba5afd79bf66`
 - source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-16T12:00:00Z
 - carried by: U.S. Department of Justice
@@ -255,7 +245,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: A federal grand jury in the Northern District of Illinois returned an indictment yesterday charging Dell John Navata, 54, of Las Vegas, Nevada, with a $56 million scheme to defraud Medicare by billing for expensive amniotic wound allografts that were either never applied to patients or were applied to patients by people posing as medical professionals.
 
-### 21. Google, Don’t Stop with Schools. Give Everyone a Choice Over AI in Search.
+### 20. Google, Don’t Stop with Schools. Give Everyone a Choice Over AI in Search.
 - key: `5b605687a4e6290e`
 - source: EFF (independent), beat Science & Tech, published 2026-12-17T21:52:28Z
 - carried by: EFF
@@ -265,17 +255,17 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Google announced that as part of an FTC settlement , it will let schools choose a version of its search tools without AI features. This is a big win for the growing movement of parents and educators demanding more control over the use of AI in schools. But as a trillion-dollar monopolist Google must go further to ensure all users have control over AI tools. EFF has been clear : Google tying AI Overviews to search—pushing this often-unwanted feature on its billions of users without an off-switch—is clumsy self-preferencing from a monopolist . AI Overviews are part of the search engine’s long trail of enshittification by implementing features which discourage people from leaving the site where they can be surveilled and advertised to. With a topic as sensitive as AI in schools , you and your community should decide how to access knowledge online. That is why EFF recently launched Just The...
 
-### 22. Science retracts high-profile paper from Sabatini lab after MIT investigation
+### 21. Science retracts high-profile paper from Sabatini lab after MIT investigation
 - key: `49b06c2758a70242`
 - source: Retraction Watch (independent), beat Science & Tech, published 2026-12-17T19:00:00Z
 - carried by: Retraction Watch
 - link: https://retractionwatch.com/2026/12/17/science-retraction-gregory-wyant-david-sabatini-mit-whitehead-ribophagy/
 - photo: https://retractionwatch.com/wp-content/uploads/2026/12/Science-cover-Volume-360-Issue-6390-18-May-2018-.jpg
-- rule score: 9 (tier +2, controversy words +2, few outlets +2, fresh +2, photo +1)
+- rule score: 8 (tier +2, controversy words +2, few outlets +2, fresh +1, photo +1)
 - status: Unconfirmed until checked
 - text: Science has retracted a 2018 paper from the former lab of David Sabatini, a prominent physician-scientist previously at MIT and the Whitehead Institute who resigned in 2021 amid allegations of sexual harassment, and won a $6 million defamation case against his accuser. The retraction comes after a three-year investigation by the institutions. The study found … Continue reading Science retracts high-profile paper from Sabatini lab after MIT investigation
 
-### 23. ‘Avengers Doomsday’ Aesthetic Feels like AI Slop
+### 22. ‘Avengers Doomsday’ Aesthetic Feels like AI Slop
 - key: `0db83a8ff928d66c`
 - source: 404 Media (investigative), beat Science & Tech, published 2026-12-17T14:52:44Z
 - carried by: 404 Media
@@ -285,17 +275,17 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: I can't tell the difference between the leaks and the AI-generated slop.
 
-### 24. Germany Sentences Darknet Drug Market Operator to 9 Years
-- key: `c7134d8ae4fb01bd`
-- source: OCCRP (investigative), beat Money & Power, published 2026-12-17T18:53:00Z
-- carried by: OCCRP
-- link: https://www.occrp.org/en/news/germany-sentences-darknet-drug-market-operator-to-9-years
-- photo: https://www.occrp.org/processed/containers/assets/landgericht_frankfurt_am_main_(037).jpg/48ea1da1387134dcfa3b22864c575101/landgericht_frankfurt_am_main_(037).jpg
-- rule score: 8 (tier +3, few outlets +2, fresh +2, photo +1)
+### 23. European Union Hits Donald Trump Jr.’s Wedding Benefactor With Sanctions
+- key: `11a289566128094a`
+- source: ProPublica (investigative), beat Money & Power, published 2026-12-17T18:50:00Z
+- carried by: ProPublica
+- link: https://www.propublica.org/article/kremlev-banned-european-union-sanctions
+- photo: https://www.propublica.org/wp-content/uploads/2026/12/2022-09-10T125032Z_714935090_RC2CEW9LEJ7D_RTRMADP_3_RUSSIA-PUTIN-MARTIAL-ARTS_maxHeight_3000_maxWidth_3000.jpg?resize=2000,1285
+- rule score: 8 (tier +3, controversy words +1, few outlets +2, fresh +1, photo +1)
 - status: Unconfirmed until checked
-- text: A single login without a masked IP address in 2022 helped investigators track down the man behind what prosecutors described as the world’s largest darknet drug marketplace.
+- text: The post European Union Hits Donald Trump Jr.’s Wedding Benefactor With Sanctions appeared first on ProPublica .
 
-### 25. Brussels Bans Kyrgyzstan’s Entire Crypto Sector in Major Crackdown on Russian Sanctions Evasion
+### 24. Brussels Bans Kyrgyzstan’s Entire Crypto Sector in Major Crackdown on Russian Sanctions Evasion
 - key: `d692b6c73a7fd817`
 - source: OCCRP (investigative), beat Money & Power, published 2026-12-17T17:44:00Z
 - carried by: OCCRP
@@ -305,7 +295,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: For the first time, the EU has blacklisted an entire country’s crypto sector as well as major banks, Russian oil tankers and a Kazakh payment firm linked to a Russian businessman.
 
-### 26. Report: Russia Recruited ‘Fake’ Election Observers
+### 25. Report: Russia Recruited ‘Fake’ Election Observers
 - key: `b2ca868f73337b63`
 - source: OCCRP (investigative), beat Money & Power, published 2026-12-17T14:08:00Z
 - carried by: OCCRP
@@ -314,6 +304,16 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - rule score: 8 (tier +3, hidden words +1, few outlets +2, fresh +1, photo +1)
 - status: Unconfirmed until checked
 - text: A network of Kremlin-linked think tanks, media outlets and youth programs recruited foreign nationals to lend legitimacy to Russia’s September parliamentary elections, according to a report released Wednesday by the European Platform for Democratic Elections. Researchers identified 112 “fake observers” among 1,100 foreign guests, including 24 from European Union countries. Many publicly praised the elections while voting was still underway, and their statements were presented as independent assessments. Some foreign participants in a youth festival were invited to visit polling stations and later described in Russian media as international election observers. In Russia’s northwestern Murmansk region, procurement documents showed that authorities had budgeted 1.7 million rubles for a youth festival program that included visits to election commissions and a polling station. Researchers...
+
+### 26. Update following Nicqui Galaktiou complaint to the Press Ombud
+- key: `fc0fe7a7803025bf`
+- source: amaBhungane (ground), beat Money & Power, published 2026-12-17T12:35:02Z
+- carried by: amaBhungane
+- link: https://amabhungane.org/update-following-nicqui-galaktiou-complaint-to-the-press-ombud/
+- photo: https://i0.wp.com/amabhungane.org/wp-content/uploads/2025/05/Untitled-design-9.png?fit=940%2C788&#038;quality=80&#038;ssl=1
+- rule score: 8 (tier +4, few outlets +2, fresh +1, photo +1)
+- status: Unconfirmed until checked
+- text: AmaBhungane apologises to Nicqui Galaktiou Inc Attorneys and Nicqui Galaktiou. The Press Council of South Africa has directed the amaBhungane Centre for Investigative Journalism to apologise to Nicqui Galaktiou Inc and Nicqui Galaktiou, for stating in an article published on... The post Update following Nicqui Galaktiou complaint to the Press Ombud appeared first on AmaBhungane Centre for Investigative Journalism .
 
 ### 27. A Physicist Investigated the Christmas Story by Simulating Millions of Astronomical Objects. This Is What He Found.
 - key: `f303993611ab4640`

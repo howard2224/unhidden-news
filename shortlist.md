@@ -1,6 +1,6 @@
-# Unhidden News shortlist 2026-12-18T13:43Z
+# Unhidden News shortlist 2026-12-18T13:56Z
 
-Made 2026-12-18T13:43:19Z by the rules in `pipeline/rules.json` (no AI). 30 of 368 new finds. Full instructions: `PICKS.md` on the `main` branch.
+Made 2026-12-18T13:56:17Z by the rules in `pipeline/rules.json` (no AI). 30 of 370 new finds. Full instructions: `PICKS.md` on the `main` branch.
 
 ## Your job: pick up to 12 stories, best first
 
@@ -75,27 +75,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: No merit in plaintiffs' fraud claims against Vinod and Yap, judge rules.
 
-### 3. UNHCR-IOM Pakistan Flash update # 124 on Arrest and Detention/Flow Monitoring, 15 Sep 2023 to 12 Dec 2026
-- key: `052e208d587c1e85`
-- source: ReliefWeb (primary), beat World & Underreported, published 2026-12-18T06:03:10Z
-- carried by: ReliefWeb
-- link: https://reliefweb.int/report/pakistan/unhcr-iom-pakistan-flash-update-124-arrest-and-detentionflow-monitoring-15-sep-2023-12-dec-2026
-- photo: https://reliefweb.int/sites/default/files/styles/large/public/previews/c7/c4/c7c460ed-83c1-5e7a-9ffd-eb89ee371bed.png
-- rule score: 11 (tier +3, controversy words +3, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: Countries: Pakistan, Afghanistan Source: UN High Commissioner for Refugees Please refer to the attached file. INTRODUCTION In response to the Ministry of Interior's (MoI) decision of 26 September 2023 to enact an “Illegal Foreigners' Repatriation Plan”, UNHCR, the UN Refugee Agency and IOM, the UN Migration Agency, have collated their data on the arrest, detention, and deportation of Proof of Registration (PoR) holders, Afghan Citizen Card (ACC) holders, and undocumented Afghan nationals as well as on the outflows of Afghan nationals at the Torkham, Ghulam Khan, Chaman, Badini and Bahramcha border crossing points, to better understand the protection environment and movements of Afghan nationals returning to Afghanistan from Pakistan. In 2025, the Government of Pakistan (GoP) issued several directives impacting Afghan nationals. In January, the GoP announced that Afghan nationals should...
-
-### 4. Pentagon Awarded Fuel Contract to Businessman Implicated in Alleged Fuel Bribery Scheme in Kurdistan
-- key: `2f63268265f64460`
-- source: OCCRP (investigative), beat Money & Power, published 2026-12-17T17:40:00Z
-- carried by: OCCRP
-- link: https://www.occrp.org/en/investigation/pentagon-awarded-fuel-contract-to-businessman-implicated-in-alleged-fuel-bribery-scheme-in-kurdistan
-- photo: https://www.occrp.org/processed/containers/assets/investigations/us-defense-contracts-barzani/banner-us-defence-contracts-barzani-brothers.jpg/a8f32ba49f48f4fc42b68a5b83924866/banner-us-defence-contracts-barzani-brothers.jpg
-- rule score: 10 (tier +3, controversy words +3, few outlets +2, fresh +1, photo +1)
-- status: Unconfirmed until checked
-- text: The Pentagon awarded major contracts in Iraqi Kurdistan to a company cofounded and led by a businessman closely intertwined with the region’s ruling Barzani family. Reporters identified the businessman as a broker for millions of dollars of alleged bribes, which the U.S. Justice Department civil forfeiture claims were paid to one of the Barzanis in a separate deal. He has not been charged with a crime.
-
-### 5. Appeal court upholds judgement barring Ondo governor from seeking second term
+### 3. Appeal court upholds judgement barring Ondo governor from seeking second term
 - key: `134ab67662002faf`
 - source: Premium Times (ground), beat World & Underreported, published 2026-12-18T12:26:16Z
 - carried by: Premium Times
@@ -105,7 +85,37 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The appellate court upheld a Federal High Court judgement that another four-year term would take the governor’s total time in office beyond the eight-year constitutional limit. The post Appeal court upholds judgement barring Ondo governor from seeking second term appeared first on Premium Times Nigeria .
 
-### 6. FACT CHECK: 15-vote conviction in Sara Duterte’s impeachment trial is legal
+### 4. UNHCR-IOM Pakistan Flash update # 124 on Arrest and Detention/Flow Monitoring, 15 Sep 2023 to 12 Dec 2026
+- key: `052e208d587c1e85`
+- source: ReliefWeb (primary), beat World & Underreported, published 2026-12-18T06:03:10Z
+- carried by: ReliefWeb
+- link: https://reliefweb.int/report/pakistan/unhcr-iom-pakistan-flash-update-124-arrest-and-detentionflow-monitoring-15-sep-2023-12-dec-2026
+- photo: https://reliefweb.int/sites/default/files/styles/large/public/previews/c7/c4/c7c460ed-83c1-5e7a-9ffd-eb89ee371bed.png
+- rule score: 11 (tier +3, controversy words +3, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Countries: Pakistan, Afghanistan Source: UN High Commissioner for Refugees Please refer to the attached file. INTRODUCTION In response to the Ministry of Interior's (MoI) decision of 26 September 2023 to enact an “Illegal Foreigners' Repatriation Plan”, UNHCR, the UN Refugee Agency and IOM, the UN Migration Agency, have collated their data on the arrest, detention, and deportation of Proof of Registration (PoR) holders, Afghan Citizen Card (ACC) holders, and undocumented Afghan nationals as well as on the outflows of Afghan nationals at the Torkham, Ghulam Khan, Chaman, Badini and Bahramcha border crossing points, to better understand the protection environment and movements of Afghan nationals returning to Afghanistan from Pakistan. In 2025, the Government of Pakistan (GoP) issued several directives impacting Afghan nationals. In January, the GoP announced that Afghan nationals should...
+
+### 5. Pentagon Awarded Fuel Contract to Businessman Implicated in Alleged Fuel Bribery Scheme in Kurdistan
+- key: `2f63268265f64460`
+- source: OCCRP (investigative), beat Money & Power, published 2026-12-17T17:40:00Z
+- carried by: OCCRP
+- link: https://www.occrp.org/en/investigation/pentagon-awarded-fuel-contract-to-businessman-implicated-in-alleged-fuel-bribery-scheme-in-kurdistan
+- photo: https://www.occrp.org/processed/containers/assets/investigations/us-defense-contracts-barzani/banner-us-defence-contracts-barzani-brothers.jpg/a8f32ba49f48f4fc42b68a5b83924866/banner-us-defence-contracts-barzani-brothers.jpg
+- rule score: 10 (tier +3, controversy words +3, few outlets +2, fresh +1, photo +1)
+- status: Unconfirmed until checked
+- text: The Pentagon awarded major contracts in Iraqi Kurdistan to a company cofounded and led by a businessman closely intertwined with the region’s ruling Barzani family. Reporters identified the businessman as a broker for millions of dollars of alleged bribes, which the U.S. Justice Department civil forfeiture claims were paid to one of the Barzanis in a separate deal. He has not been charged with a crime.
+
+### 6. DAP MP wants Umno meeting minutes revealed, PKR Youth asks if party speaks with one voice
+- key: `1a1c85384d2869b5`
+- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-18T13:41:05Z
+- carried by: Malaysiakini
+- link: https://www.malaysiakini.com/news/916807-dap-mp-wants-umno-meeting-minutes-revealed-pkr-youth-asks-if-party-speaks-with-one-voice
+- photo: https://s.malaysiakini.com/i/rP4-ZynS2NdQ960HTibUSHrxmZU=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/09/49f94d766043e1496d397a574286ab5d.jpg
+- rule score: 10 (tier +4, hidden words +1, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Rayer says public has a right to know what the 'real agenda'.
+
+### 7. FACT CHECK: 15-vote conviction in Sara Duterte’s impeachment trial is legal
 - key: `deff27f23949bbb7`
 - source: Rappler (ground), beat World & Underreported, published 2026-12-18T12:16:32Z
 - carried by: Rappler
@@ -115,7 +125,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: On September 23, the impeachment court lowered the conviction voting threshold to at least 14 votes
 
-### 7. Ramkarpal wants 'tebuk atap' plot probed, Azalina says not so fast
+### 8. Ramkarpal wants 'tebuk atap' plot probed, Azalina says not so fast
 - key: `758347f3f4283b3d`
 - source: Malaysiakini (ground), beat World & Underreported, published 2026-12-18T09:27:31Z
 - carried by: Malaysiakini
@@ -125,7 +135,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Umno leader says expressing a desire to see govt fall is not an offence.
 
-### 8. FACT CHECK: ICC Judge did not close Lerma’s testimony over lack of evidence
+### 9. FACT CHECK: ICC Judge did not close Lerma’s testimony over lack of evidence
 - key: `90477f1a654b7d4d`
 - source: Rappler (ground), beat World & Underreported, published 2026-12-18T08:40:53Z
 - carried by: Rappler
@@ -134,16 +144,6 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
 - text: Official transcripts show that ICC Judge Joanna Korner did not close photojournalist Raffy Lerma’s testimony over lack of evidence
-
-### 9. Among Senate siblings, only Tulfo brothers voted alike in Sara Duterte trial
-- key: `b36db5c5a6458329`
-- source: Rappler (ground), beat World & Underreported, published 2026-12-18T03:03:00Z
-- carried by: Rappler
-- link: https://www.rappler.com/newsbreak/inside-track/how-senator-siblings-voted-sara-duterte-impeachment-trial/
-- photo: https://www.youtube.com/embed/GW6PESiWRSo
-- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: There are three pairs of senator-siblings in the impeachment court: Alan Peter and Pia Cayetano, Erwin and Raffy Tulfo, and Camille and Mark Villar
 
 ### 10. Agreement Reached Addressing Unlawful Detention in Louisiana
 - key: `2a1a7e7e7875fe66`

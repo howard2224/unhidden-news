@@ -1,9 +1,9 @@
 {
-  "shortlist_id": "2026-12-18T13:43Z",
-  "made_at": "2026-12-18T13:43:19Z",
+  "shortlist_id": "2026-12-18T13:56Z",
+  "made_at": "2026-12-18T13:56:17Z",
   "pick_count": 12,
   "how_to_pick": "Read PICKS.md on the main branch. Pick up to pick_count stories, best first, write picks.json on the news-picks branch, add a line to PICKS-LOG.md there, push.",
-  "candidate_count": 368,
+  "candidate_count": 370,
   "candidates": [
     {
       "key": "13add701a219faac",
@@ -51,6 +51,34 @@
       "why_ranked": {
         "tier": 4,
         "controversy words": 3,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "134ab67662002faf",
+      "title": "Appeal court upholds judgement barring Ondo governor from seeking second term",
+      "text": "The appellate court upheld a Federal High Court judgement that another four-year term would take the governor’s total time in office beyond the eight-year constitutional limit. The post Appeal court upholds judgement barring Ondo governor from seeking second term appeared first on Premium Times Nigeria .",
+      "source": "Premium Times",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-18T12:26:16Z",
+      "url": "https://www.premiumtimesng.com/news/headlines/933358-appeal-court-upholds-judgement-barring-ondo-governor-from-seeking-second-term.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/12/938734125_1834178075375857_4105474966671078809_n-e1797596312671.jpg",
+      "carried_by": [
+        "Premium Times"
+      ],
+      "rule_score": 11,
+      "why_ranked": {
+        "tier": 4,
+        "controversy words": 2,
         "few outlets": 2,
         "fresh": 2,
         "photo": 1
@@ -119,22 +147,22 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "134ab67662002faf",
-      "title": "Appeal court upholds judgement barring Ondo governor from seeking second term",
-      "text": "The appellate court upheld a Federal High Court judgement that another four-year term would take the governor’s total time in office beyond the eight-year constitutional limit. The post Appeal court upholds judgement barring Ondo governor from seeking second term appeared first on Premium Times Nigeria .",
-      "source": "Premium Times",
+      "key": "1a1c85384d2869b5",
+      "title": "DAP MP wants Umno meeting minutes revealed, PKR Youth asks if party speaks with one voice",
+      "text": "Rayer says public has a right to know what the 'real agenda'.",
+      "source": "Malaysiakini",
       "source_kind": "ground",
       "beat": "World & Underreported",
-      "published": "2026-12-18T12:26:16Z",
-      "url": "https://www.premiumtimesng.com/news/headlines/933358-appeal-court-upholds-judgement-barring-ondo-governor-from-seeking-second-term.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/12/938734125_1834178075375857_4105474966671078809_n-e1797596312671.jpg",
+      "published": "2026-12-18T13:41:05Z",
+      "url": "https://www.malaysiakini.com/news/916807-dap-mp-wants-umno-meeting-minutes-revealed-pkr-youth-asks-if-party-speaks-with-one-voice",
+      "image_url": "https://s.malaysiakini.com/i/rP4-ZynS2NdQ960HTibUSHrxmZU=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/09/49f94d766043e1496d397a574286ab5d.jpg",
       "carried_by": [
-        "Premium Times"
+        "Malaysiakini"
       ],
-      "rule_score": 11,
+      "rule_score": 10,
       "why_ranked": {
         "tier": 4,
-        "controversy words": 2,
+        "hidden words": 1,
         "few outlets": 2,
         "fresh": 2,
         "photo": 1
@@ -212,34 +240,6 @@
       "published": "2026-12-18T08:40:53Z",
       "url": "https://www.rappler.com/newsbreak/fact-check/icc-judge-did-not-close-raffy-lerma-testimony-lack-evidence/",
       "image_url": "https://www.rappler.com/tachyon/2026/12/fact-check-full-post-icc-judge-did-not-close-raffy-lerma-testimony-over-lack-evidence.jpg",
-      "carried_by": [
-        "Rappler"
-      ],
-      "rule_score": 10,
-      "why_ranked": {
-        "tier": 4,
-        "controversy words": 1,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "b36db5c5a6458329",
-      "title": "Among Senate siblings, only Tulfo brothers voted alike in Sara Duterte trial",
-      "text": "There are three pairs of senator-siblings in the impeachment court: Alan Peter and Pia Cayetano, Erwin and Raffy Tulfo, and Camille and Mark Villar",
-      "source": "Rappler",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-18T03:03:00Z",
-      "url": "https://www.rappler.com/newsbreak/inside-track/how-senator-siblings-voted-sara-duterte-impeachment-trial/",
-      "image_url": "https://www.youtube.com/embed/GW6PESiWRSo",
       "carried_by": [
         "Rappler"
       ],

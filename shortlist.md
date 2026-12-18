@@ -1,6 +1,6 @@
-# Unhidden News shortlist 2026-12-18T16:11Z
+# Unhidden News shortlist 2026-12-18T19:38Z
 
-Made 2026-12-18T16:11:21Z by the rules in `pipeline/rules.json` (no AI). 30 of 371 new finds. Full instructions: `PICKS.md` on the `main` branch.
+Made 2026-12-18T19:38:09Z by the rules in `pipeline/rules.json` (no AI). 30 of 376 new finds. Full instructions: `PICKS.md` on the `main` branch.
 
 ## Your job: pick up to 12 stories, best first
 
@@ -55,17 +55,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 
 ## Candidates (rule rank order, most hidden first)
 
-### 1. EXCLUSIVE: How Peter Obi declared fake bank account to Code of Conduct Bureau
-- key: `13add701a219faac`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-18T06:30:53Z
-- carried by: Premium Times
-- link: https://www.premiumtimesng.com/news/headlines/933313-exclusive-how-peter-obi-declared-fake-bank-account-to-code-of-conduct-bureau.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2026/12/733195291_1441527984692903_2068128411519013385_n.jpg
-- rule score: 13 (tier +4, hidden words +2, controversy words +2, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: PREMIUM TIMES first became aware of the fake Peter Obi Account during its 2021 Pandora Papers investigation, which exposed the politician's secret multi-million offshore assets. The post EXCLUSIVE: How Peter Obi declared fake bank account to Code of Conduct Bureau appeared first on Premium Times Nigeria .
-
-### 2. High Court dismisses RM30m suit against businessperson, wife
+### 1. High Court dismisses RM30m suit against businessperson, wife
 - key: `d3f954a8ae02ac8e`
 - source: Malaysiakini (ground), beat World & Underreported, published 2026-12-18T12:26:03Z
 - carried by: Malaysiakini
@@ -74,6 +64,16 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - rule score: 12 (tier +4, controversy words +3, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
 - text: No merit in plaintiffs' fraud claims against Vinod and Yap, judge rules.
+
+### 2. EXCLUSIVE: How Peter Obi declared fake bank account to Code of Conduct Bureau
+- key: `13add701a219faac`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-18T06:30:53Z
+- carried by: Premium Times
+- link: https://www.premiumtimesng.com/news/headlines/933313-exclusive-how-peter-obi-declared-fake-bank-account-to-code-of-conduct-bureau.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2026/12/733195291_1441527984692903_2068128411519013385_n.jpg
+- rule score: 12 (tier +4, hidden words +2, controversy words +2, few outlets +2, fresh +1, photo +1)
+- status: Unconfirmed until checked
+- text: PREMIUM TIMES first became aware of the fake Peter Obi Account during its 2021 Pandora Papers investigation, which exposed the politician's secret multi-million offshore assets. The post EXCLUSIVE: How Peter Obi declared fake bank account to Code of Conduct Bureau appeared first on Premium Times Nigeria .
 
 ### 3. French Prosecutors Seek Four-Year Suspended Sentence for Vincent Bolloré in Bribery Trial
 - key: `6b1f8074eec13a21`
@@ -85,37 +85,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Tried in Paris 13 years after a judicial investigation opened, Bolloré and two former executives faced allegations tied to electoral campaign services and a favorable port concession in Togo, plus related breach-of-trust allegations in Guinea.
 
-### 4. Appeal court upholds judgement barring Ondo governor from seeking second term
-- key: `134ab67662002faf`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-18T12:26:16Z
-- carried by: Premium Times
-- link: https://www.premiumtimesng.com/news/headlines/933358-appeal-court-upholds-judgement-barring-ondo-governor-from-seeking-second-term.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2026/12/938734125_1834178075375857_4105474966671078809_n-e1797596312671.jpg
-- rule score: 11 (tier +4, controversy words +2, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: The appellate court upheld a Federal High Court judgement that another four-year term would take the governor’s total time in office beyond the eight-year constitutional limit. The post Appeal court upholds judgement barring Ondo governor from seeking second term appeared first on Premium Times Nigeria .
-
-### 5. UNHCR-IOM Pakistan Flash update # 124 on Arrest and Detention/Flow Monitoring, 15 Sep 2023 to 12 Dec 2026
-- key: `052e208d587c1e85`
-- source: ReliefWeb (primary), beat World & Underreported, published 2026-12-18T06:03:10Z
-- carried by: ReliefWeb
-- link: https://reliefweb.int/report/pakistan/unhcr-iom-pakistan-flash-update-124-arrest-and-detentionflow-monitoring-15-sep-2023-12-dec-2026
-- photo: https://reliefweb.int/sites/default/files/styles/large/public/previews/c7/c4/c7c460ed-83c1-5e7a-9ffd-eb89ee371bed.png
-- rule score: 11 (tier +3, controversy words +3, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: Countries: Pakistan, Afghanistan Source: UN High Commissioner for Refugees Please refer to the attached file. INTRODUCTION In response to the Ministry of Interior's (MoI) decision of 26 September 2023 to enact an “Illegal Foreigners' Repatriation Plan”, UNHCR, the UN Refugee Agency and IOM, the UN Migration Agency, have collated their data on the arrest, detention, and deportation of Proof of Registration (PoR) holders, Afghan Citizen Card (ACC) holders, and undocumented Afghan nationals as well as on the outflows of Afghan nationals at the Torkham, Ghulam Khan, Chaman, Badini and Bahramcha border crossing points, to better understand the protection environment and movements of Afghan nationals returning to Afghanistan from Pakistan. In 2025, the Government of Pakistan (GoP) issued several directives impacting Afghan nationals. In January, the GoP announced that Afghan nationals should...
-
-### 6. Pentagon Awarded Fuel Contract to Businessman Implicated in Alleged Fuel Bribery Scheme in Kurdistan
-- key: `2f63268265f64460`
-- source: OCCRP (investigative), beat Money & Power, published 2026-12-17T17:40:00Z
-- carried by: OCCRP
-- link: https://www.occrp.org/en/investigation/pentagon-awarded-fuel-contract-to-businessman-implicated-in-alleged-fuel-bribery-scheme-in-kurdistan
-- photo: https://www.occrp.org/processed/containers/assets/investigations/us-defense-contracts-barzani/banner-us-defence-contracts-barzani-brothers.jpg/a8f32ba49f48f4fc42b68a5b83924866/banner-us-defence-contracts-barzani-brothers.jpg
-- rule score: 10 (tier +3, controversy words +3, few outlets +2, fresh +1, photo +1)
-- status: Unconfirmed until checked
-- text: The Pentagon awarded major contracts in Iraqi Kurdistan to a company cofounded and led by a businessman closely intertwined with the region’s ruling Barzani family. Reporters identified the businessman as a broker for millions of dollars of alleged bribes, which the U.S. Justice Department civil forfeiture claims were paid to one of the Barzanis in a separate deal. He has not been charged with a crime.
-
-### 7. Supreme Court affirms NDC’s registration as political party
+### 4. Supreme Court affirms NDC’s registration as political party
 - key: `28b372021c106366`
 - source: Premium Times (ground), beat World & Underreported, published 2026-12-18T14:22:36Z
 - carried by: Premium Times
@@ -125,7 +95,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The Supreme Court judgement, which is the last judicial say on the matter, rested all doubts regarding the status of the NDC and its eligibility to filed candidate for the upcoming 2027 general elections. The post Supreme Court affirms NDC’s registration as political party appeared first on Premium Times Nigeria .
 
-### 8. Haiti: 30,000 flee homes in 2 days as violence spreads beyond Port-au-Prince
+### 5. Haiti: 30,000 flee homes in 2 days as violence spreads beyond Port-au-Prince
 - key: `5a6c5c890cc119aa`
 - source: ReliefWeb (primary), beat World & Underreported, published 2026-12-18T14:03:06Z
 - carried by: ReliefWeb
@@ -134,6 +104,36 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - rule score: 11 (tier +3, hidden words +1, controversy words +2, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
 - text: Country: Haiti Source: International Rescue Committee Port-au-Prince, Haiti, December 18, 2026 — More than 30,000 people have fled their homes in Carrefour, a gang-controlled neighborhood south of Port-au-Prince, a number that has nearly doubled between December 13-15. At least 297 people have been killed in clashes between gangs and security forces since November 30. Meanwhile on Monday, December 14, over 100 miles away, a local gang killed more than a dozen people in Gros-Morne, a rural community in the Artibonite department, following anti-gang operations in the area over the weekend. “Stuck between bullets, fires and drones, nowhere in Carrefour is safe for civilians as life in the gang-controlled community takes an even deadlier turn,” said Allie Pasieka, deputy director of programs for the International Rescue Committee (IRC) in Haiti. “Buried below the news, the violence extends...
+
+### 6. Appeal court upholds judgement barring Ondo governor from seeking second term
+- key: `134ab67662002faf`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-18T12:26:16Z
+- carried by: Premium Times
+- link: https://www.premiumtimesng.com/news/headlines/933358-appeal-court-upholds-judgement-barring-ondo-governor-from-seeking-second-term.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2026/12/938734125_1834178075375857_4105474966671078809_n-e1797596312671.jpg
+- rule score: 11 (tier +4, controversy words +2, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: The appellate court upheld a Federal High Court judgement that another four-year term would take the governor’s total time in office beyond the eight-year constitutional limit. The post Appeal court upholds judgement barring Ondo governor from seeking second term appeared first on Premium Times Nigeria .
+
+### 7. Two Charged in $21M Tax Refund Fraud Scheme
+- key: `f56d5acae8f3d655`
+- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-18T12:00:00Z
+- carried by: U.S. Department of Justice
+- link: https://www.justice.gov/opa/pr/two-charged-21m-tax-refund-fraud-scheme
+- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
+- rule score: 11 (tier +3, controversy words +3, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: A federal grand jury in the Eastern District of New York charged Ninti El-Bey, of Charlotte, North Carolina, and Dexter Nigel Glasgow, of East Orange, New Jersey, with crimes related to their conspiracy to defraud the United States by seeking fraudulent tax refunds, according to an indictment that was unsealed today.
+
+### 8. UN succession shambles, Yemen’s worsening war, and a massacre in Mozambique: The Cheat Sheet
+- key: `407cb54d865ed195`
+- source: The New Humanitarian (ground), beat World & Underreported, published 2026-12-18T16:44:43Z
+- carried by: The New Humanitarian
+- link: https://www.thenewhumanitarian.org/news/2026/12/18/un-succession-yemen-war-massacre-mozambique-cheat-sheet
+- photo: none
+- rule score: 10 (tier +4, controversy words +2, few outlets +2, fresh +2)
+- status: Unconfirmed until checked
+- text: A weekly read to keep you in the loop on humanitarian issues.
 
 ### 9. DAP MP wants Umno meeting minutes revealed, PKR Youth asks if party speaks with one voice
 - key: `1a1c85384d2869b5`
@@ -155,27 +155,17 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: On September 23, the impeachment court lowered the conviction voting threshold to at least 14 votes
 
-### 11. Agreement Reached Addressing Unlawful Detention in Louisiana
-- key: `2a1a7e7e7875fe66`
-- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-17T12:00:00Z
-- carried by: U.S. Department of Justice
-- link: https://www.justice.gov/opa/pr/agreement-reached-addressing-unlawful-detention-louisiana
-- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
-- rule score: 9 (tier +3, controversy words +3, few outlets +2, photo +1)
+### 11. Reclaiming Control: We’ve Launched a Zine!
+- key: `c8d56e893947b8a0`
+- source: EFF (independent), beat Science & Tech, published 2026-12-18T16:46:21Z
+- carried by: EFF
+- link: https://www.eff.org/deeplinks/2026/12/reclaiming-control-weve-launched-zine
+- photo: https://www.eff.org/files/banner_library/takebackctrlzine-banner.jpg
+- rule score: 9 (tier +2, controversy words +2, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
-- text: The Department of Justice has successfully negotiated a settlement agreement with Louisiana and the Louisiana Department of Public Safety and Corrections (LDPSC) concerning unlawful detention in Louisiana. The agreement resolves the United States’ December 2024 lawsuit, brought under the Civil Rights of Institutionalized Persons Act (CRIPA) concerning allegations that LDPSC did not timely release prisoners from incarceration in violation of their due process rights. In response to the Department’s efforts, LDPSC has updated systems for the tracking and computing of periods of detention.
+- text: We’ve launched a zine ! That might sound like an anachronism at a time when all our essential services are being moved online—but this is exactly why we’re doing it. The zine was first presented earlier this year in collaboration with LUkmA at the " Privacy Index " exhibition in London, which tracked surveillance from lens-based observations to its contemporary form. The exhibition asked those attending to recognize patterns of self-censorship in the surveillance-heavy world, and explored what refusal will look like. Within that context, we created a zine to help walk you through a few simple steps that can go a long way in refusing these systems, protecting your privacy, and building an online space that feels as free and safe as speaking with people close to you in real life. The zine walks you through taking back control when: Sending messages online Posting on social media Online...
 
-### 12. Greek Shipping Company Sentenced to Pay $2 Million Fine for Concealing Discharges of Oily Waste into Ocean
-- key: `aaef91b79473d549`
-- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-17T12:00:00Z
-- carried by: U.S. Department of Justice
-- link: https://www.justice.gov/opa/pr/greek-shipping-company-sentenced-pay-2-million-fine-concealing-discharges-oily-waste-ocean
-- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
-- rule score: 9 (tier +3, controversy words +3, few outlets +2, photo +1)
-- status: Unconfirmed until checked
-- text: A vessel operating company pleaded guilty today in the Eastern District of Pennsylvania to charges stemming from the discharge of oily waste into the sea. Interunity Management Company, a Greek vessel management and operations company, pleaded guilty to one count of violating the Act to Prevent Pollution from Ships (APPS) for conduct that occurred on the tanker vessel, M/V Symi, in May 2026 through early July 2026. Immediately after the guilty plea, the company was sentenced to pay a $2 million criminal fine and serve four years of probation.
-
-### 13. Belgium Seizes Up to 6,500 Artworks in Forgery Probe
+### 12. Belgium Seizes Up to 6,500 Artworks in Forgery Probe
 - key: `b84320332c113c2c`
 - source: OCCRP (investigative), beat Money & Power, published 2026-12-18T15:30:00Z
 - carried by: OCCRP
@@ -185,37 +175,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Experts examining a Picasso exhibition in northwestern France found that nearly every piece they inspected was fake, prompting raids in Belgium that uncovered thousands of artworks and blank certificates of authenticity.
 
-### 14. Serbian Singer Jelena Karleuša Received $2.8M From State Company, Leaked Documents Show
-- key: `f26a214b75aac511`
-- source: OCCRP (investigative), beat Money & Power, published 2026-12-17T09:15:00Z
-- carried by: OCCRP
-- link: https://www.occrp.org/en/scoop/serbian-singer-jelena-karleusa-received-28m-from-state-company-leaked-documents-show
-- photo: https://www.occrp.org/processed/containers/assets/news/jelena-karleusa.jpg/62f0c62143805fa60fcc2dcf4a4e2783/jelena-karleusa.jpg
-- rule score: 9 (tier +3, hidden words +1, controversy words +2, few outlets +2, photo +1)
-- status: Unconfirmed until checked
-- text: Serbian pop star Jelena Karleuša was once a vocal critic of her country’s former president, Aleksandar Vučić, who was voted out this October after 14 years in power. After Karleuša started publicly supporting the government in 2022, she began receiving millions in sponsorship and production deals from a state-owned telecom company.
-
-### 15. South Carolina County Bypasses Moratorium, Approves 3 New Data Centers
-- key: `20d8596f27f94738`
-- source: 404 Media (investigative), beat Science & Tech, published 2026-12-18T14:41:11Z
-- carried by: 404 Media
-- link: https://www.404media.co/south-carolina-county-bypasses-moratorium-approves-3-new-data-centers/
-- photo: https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/Screenshot-2026-12-18-093814-1.png
-- rule score: 8 (tier +3, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: Citizens turned out wearing Santa hats in Spartanburg to demand the county council stop three data canter projects.
-
-### 16. Science retracts high-profile paper from Sabatini lab after MIT investigation
-- key: `49b06c2758a70242`
-- source: Retraction Watch (independent), beat Science & Tech, published 2026-12-17T19:00:00Z
-- carried by: Retraction Watch
-- link: https://retractionwatch.com/2026/12/17/science-retraction-gregory-wyant-david-sabatini-mit-whitehead-ribophagy/
-- photo: https://retractionwatch.com/wp-content/uploads/2026/12/Science-cover-Volume-360-Issue-6390-18-May-2018-.jpg
-- rule score: 8 (tier +2, controversy words +2, few outlets +2, fresh +1, photo +1)
-- status: Unconfirmed until checked
-- text: Science has retracted a 2018 paper from the former lab of David Sabatini, a prominent physician-scientist previously at MIT and the Whitehead Institute who resigned in 2021 amid allegations of sexual harassment, and won a $6 million defamation case against his accuser. The retraction comes after a three-year investigation by the institutions. The study found … Continue reading Science retracts high-profile paper from Sabatini lab after MIT investigation
-
-### 17. Washington State Man Sentenced for Receipt and Distribution of Child Sexual Abuse Material
+### 13. Washington State Man Sentenced for Receipt and Distribution of Child Sexual Abuse Material
 - key: `85f0c62d0806a6ea`
 - source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-18T12:00:00Z
 - carried by: U.S. Department of Justice
@@ -225,17 +185,87 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Jay W. Finch, 59, was sentenced to 17 years in prison and lifetime supervised release for distribution, receipt, and possession of child sexual abuse material (CSAM).
 
-### 18. Former Operator of Minnesota-Based Money Transmitter Pleads Guilty to Laundering Drug Proceeds for Notorious Mexican Cartel Following Homeland Security Task Force Investigation
-- key: `d2cf46242f51b2ee`
+### 14. Pentagon Awarded Fuel Contract to Businessman Implicated in Alleged Fuel Bribery Scheme in Kurdistan
+- key: `2f63268265f64460`
+- source: OCCRP (investigative), beat Money & Power, published 2026-12-17T17:40:00Z
+- carried by: OCCRP
+- link: https://www.occrp.org/en/investigation/pentagon-awarded-fuel-contract-to-businessman-implicated-in-alleged-fuel-bribery-scheme-in-kurdistan
+- photo: https://www.occrp.org/processed/containers/assets/investigations/us-defense-contracts-barzani/banner-us-defence-contracts-barzani-brothers.jpg/a8f32ba49f48f4fc42b68a5b83924866/banner-us-defence-contracts-barzani-brothers.jpg
+- rule score: 9 (tier +3, controversy words +3, few outlets +2, photo +1)
+- status: Unconfirmed until checked
+- text: The Pentagon awarded major contracts in Iraqi Kurdistan to a company cofounded and led by a businessman closely intertwined with the region’s ruling Barzani family. Reporters identified the businessman as a broker for millions of dollars of alleged bribes, which the U.S. Justice Department civil forfeiture claims were paid to one of the Barzanis in a separate deal. He has not been charged with a crime.
+
+### 15. Agreement Reached Addressing Unlawful Detention in Louisiana
+- key: `2a1a7e7e7875fe66`
 - source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-17T12:00:00Z
 - carried by: U.S. Department of Justice
-- link: https://www.justice.gov/opa/pr/former-operator-minnesota-based-money-transmitter-pleads-guilty-laundering-drug-proceeds
+- link: https://www.justice.gov/opa/pr/agreement-reached-addressing-unlawful-detention-louisiana
 - photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
-- rule score: 8 (tier +3, controversy words +2, few outlets +2, photo +1)
+- rule score: 9 (tier +3, controversy words +3, few outlets +2, photo +1)
 - status: Unconfirmed until checked
-- text: A former operator of a Minnesota-based money transmitting business pleaded guilty today for conspiring to launder more than $750,000 in drug proceeds on behalf of the Cártel de Jalisco Nueva Generación (CJNG).
+- text: The Department of Justice has successfully negotiated a settlement agreement with Louisiana and the Louisiana Department of Public Safety and Corrections (LDPSC) concerning unlawful detention in Louisiana. The agreement resolves the United States’ December 2024 lawsuit, brought under the Civil Rights of Institutionalized Persons Act (CRIPA) concerning allegations that LDPSC did not timely release prisoners from incarceration in violation of their due process rights. In response to the Department’s efforts, LDPSC has updated systems for the tracking and computing of periods of detention.
 
-### 19. These Russian Pilots Bomb Ukraine — and Post Selfies From the Cockpit
+### 16. Serbian Singer Jelena Karleuša Received $2.8M From State Company, Leaked Documents Show
+- key: `f26a214b75aac511`
+- source: OCCRP (investigative), beat Money & Power, published 2026-12-17T09:15:00Z
+- carried by: OCCRP
+- link: https://www.occrp.org/en/scoop/serbian-singer-jelena-karleusa-received-28m-from-state-company-leaked-documents-show
+- photo: https://www.occrp.org/processed/containers/assets/news/jelena-karleusa.jpg/62f0c62143805fa60fcc2dcf4a4e2783/jelena-karleusa.jpg
+- rule score: 9 (tier +3, hidden words +1, controversy words +2, few outlets +2, photo +1)
+- status: Unconfirmed until checked
+- text: Serbian pop star Jelena Karleuša was once a vocal critic of her country’s former president, Aleksandar Vučić, who was voted out this October after 14 years in power. After Karleuša started publicly supporting the government in 2022, she began receiving millions in sponsorship and production deals from a state-owned telecom company.
+
+### 17. Greek Shipping Company Sentenced to Pay $2 Million Fine for Concealing Discharges of Oily Waste into Ocean
+- key: `aaef91b79473d549`
+- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-17T12:00:00Z
+- carried by: U.S. Department of Justice
+- link: https://www.justice.gov/opa/pr/greek-shipping-company-sentenced-pay-2-million-fine-concealing-discharges-oily-waste-ocean
+- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
+- rule score: 9 (tier +3, controversy words +3, few outlets +2, photo +1)
+- status: Unconfirmed until checked
+- text: A vessel operating company pleaded guilty today in the Eastern District of Pennsylvania to charges stemming from the discharge of oily waste into the sea. Interunity Management Company, a Greek vessel management and operations company, pleaded guilty to one count of violating the Act to Prevent Pollution from Ships (APPS) for conduct that occurred on the tanker vessel, M/V Symi, in May 2026 through early July 2026. Immediately after the guilty plea, the company was sentenced to pay a $2 million criminal fine and serve four years of probation.
+
+### 18. Behind the Blog: Internet Road Rage
+- key: `403707ebf5f69863`
+- source: 404 Media (investigative), beat Science & Tech, published 2026-12-18T17:50:58Z
+- carried by: 404 Media
+- link: https://www.404media.co/behind-the-blog-internet-road-rage/
+- photo: https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/flocknl-1.png
+- rule score: 8 (tier +3, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Who gets invited to the White House, and who gets raided by the FBI?
+
+### 19. South Carolina County Bypasses Moratorium, Approves 3 New Data Centers
+- key: `20d8596f27f94738`
+- source: 404 Media (investigative), beat Science & Tech, published 2026-12-18T14:41:11Z
+- carried by: 404 Media
+- link: https://www.404media.co/south-carolina-county-bypasses-moratorium-approves-3-new-data-centers/
+- photo: https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/Screenshot-2026-12-18-093814-1.png
+- rule score: 8 (tier +3, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Citizens turned out wearing Santa hats in Spartanburg to demand the county council stop three data canter projects.
+
+### 20. Council of Europe Flags Weak Oversight in Georgia’s Surrogacy Boom
+- key: `5a1cd8f9c647876d`
+- source: OCCRP (investigative), beat Money & Power, published 2026-12-18T17:38:00Z
+- carried by: OCCRP
+- link: https://www.occrp.org/en/news/council-of-europe-flags-weak-oversight-in-georgias-surrogacy-boom
+- photo: https://www.occrp.org/processed/containers/assets/news/council-of-europe-strasbourg.jpg/8d2bb5cf32d8648e03e025f7141b1da4/council-of-europe-strasbourg.jpg
+- rule score: 8 (tier +3, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Days after Georgia moved to ban surrogacy, a Council of Europe report details unchecked agencies, coercive contracts and a lack of criminal-record checks for intended parents.
+
+### 21. Senegalese Businessman Pleads Guilty to Bribing Foreign Government Official for Lucrative Land Grant
+- key: `04988d409d4f2839`
+- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-18T12:00:00Z
+- carried by: U.S. Department of Justice
+- link: https://www.justice.gov/opa/pr/senegalese-businessman-pleads-guilty-bribing-foreign-government-official-lucrative-land
+- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
+- rule score: 9 (tier +3, controversy words +1, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Amadou Kane Diallo, 47, a national of Senegal and former resident of Orange County, California, pleaded guilty to one count of violating the Foreign Corrupt Practices Act (FCPA) for paying bribes to Senegalese government officials to obtain a grant of land in Senegal worth millions of dollars.
+
+### 22. These Russian Pilots Bomb Ukraine — and Post Selfies From the Cockpit
 - key: `96963c766f35da20`
 - source: OCCRP (investigative), beat Money & Power, published 2026-12-18T12:46:00Z
 - carried by: OCCRP
@@ -245,17 +275,17 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Two Russian bomber pilots have become popular online influencers, posting videos from their bombing runs and even selling merchandise. But despite taking care to hide their real identities, they left some clues — including a cat video from the cockpit — that helped journalists track them down.
 
-### 20. North Carolina Man Sentenced to 4 Years in Prison for Distributing Videos Depicting Monkey Torture and Mutilation
-- key: `d9af634c42ccac1d`
-- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-17T12:00:00Z
+### 23. Virginia Man Pleads Guilty to Helping Steal Kuwaiti Government Health Care Funds
+- key: `de21ad447896900c`
+- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-18T12:00:00Z
 - carried by: U.S. Department of Justice
-- link: https://www.justice.gov/opa/pr/north-carolina-man-sentenced-4-years-prison-distributing-videos-depicting-monkey-torture-and
+- link: https://www.justice.gov/opa/pr/virginia-man-pleads-guilty-helping-steal-kuwaiti-government-health-care-funds
 - photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
-- rule score: 8 (tier +3, controversy words +2, few outlets +2, photo +1)
+- rule score: 9 (tier +3, controversy words +1, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
-- text: A North Carolina man was sentenced to prison today in connection with his involvement with online groups dedicated to creating and distributing videos depicting acts of extreme violence and sexual abuse against monkeys.
+- text: Hussein Fadl Osman, 66, formerly of Falls Church, Virginia, and a naturalized U.S. citizen pleaded guilty to a money laundering conspiracy involving the theft of health care funds managed by the State of Kuwait Embassy to the United States in Washington, D.C.
 
-### 21. The Left Doesn’t Have a Presidential Candidate. Yet.
+### 24. The Left Doesn’t Have a Presidential Candidate. Yet.
 - key: `41be6702d62cc898`
 - source: The Intercept (investigative), beat Money & Power, published 2026-12-18T11:00:00Z
 - carried by: The Intercept
@@ -265,17 +295,17 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Who will carry progressive momentum into the 2028 Democratic presidential primary? For now, it depends on who you ask. The post The Left Doesn’t Have a Presidential Candidate. Yet. appeared first on The Intercept .
 
-### 22. Marathon Pipe Line Agrees to Pay More Than $7M Penalty for Pipeline Ruptures in Illinois and Indiana and Take Action to Prevent Future Discharges
-- key: `91aec3c56eec95de`
+### 25. Former Operator of Minnesota-Based Money Transmitter Pleads Guilty to Laundering Drug Proceeds for Notorious Mexican Cartel Following Homeland Security Task Force Investigation
+- key: `d2cf46242f51b2ee`
 - source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-17T12:00:00Z
 - carried by: U.S. Department of Justice
-- link: https://www.justice.gov/opa/pr/marathon-pipe-line-agrees-pay-more-7m-penalty-pipeline-ruptures-illinois-and-indiana-and
+- link: https://www.justice.gov/opa/pr/former-operator-minnesota-based-money-transmitter-pleads-guilty-laundering-drug-proceeds
 - photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
 - rule score: 8 (tier +3, controversy words +2, few outlets +2, photo +1)
 - status: Unconfirmed until checked
-- text: The Justice Department, Environmental Protection Agency (EPA), and State of Illinois announced a settlement agreement today with Marathon Pipe Line LLC to resolve a complaint alleging Clean Water Act violations resulting from ruptured pipelines in Illinois and Indiana. Between March 2018 and September 2022, four separate ruptures of pipelines owned or operated by Marathon Pipe Line resulted in the discharge of approximately 5,800 barrels of oil. Each rupture resulted from a different cause.
+- text: A former operator of a Minnesota-based money transmitting business pleaded guilty today for conspiring to launder more than $750,000 in drug proceeds on behalf of the Cártel de Jalisco Nueva Generación (CJNG).
 
-### 23. “We Are Killing Kids”: Air Force Member Died by Suicide After Coming Home From Iran War
+### 26. “We Are Killing Kids”: Air Force Member Died by Suicide After Coming Home From Iran War
 - key: `0e8c5599479ae959`
 - source: The Intercept (investigative), beat Money & Power, published 2026-12-18T10:00:00Z
 - carried by: The Intercept
@@ -285,27 +315,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The military won’t give his father the suicide note, but the airman had shown signs of profound moral distress. The post “We Are Killing Kids”: Air Force Member Died by Suicide After Coming Home From Iran War appeared first on The Intercept .
 
-### 24. Block Inc. Agrees to $964M Penalty Following Anti-Money Laundering Compliance Failures That Resulted in Widespread Illicit Activity on Cash App
-- key: `4862c38b54df394c`
-- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-17T12:00:00Z
-- carried by: U.S. Department of Justice
-- link: https://www.justice.gov/opa/pr/block-inc-agrees-964m-penalty-following-anti-money-laundering-compliance-failures-resulted
-- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
-- rule score: 8 (tier +3, controversy words +2, few outlets +2, photo +1)
-- status: Unconfirmed until checked
-- text: Today, the Department of Justice charged Block Inc., (formerly Square Inc.) operator of Cash App, one of the world’s largest mobile payment platforms, with violations of the Bank Secrecy Act (BSA) by willfully failing to maintain an effective anti-money laundering (AML) program reasonably designed to prevent Cash App from being used to facilitate money laundering. Block’s violations resulted in bad actors conducting widespread illicit activity on Cash App.
-
-### 25. Millions of Renters Could Benefit From $360M in Settlements Over Alleged Price-Fixing Scheme
-- key: `6bfebbe05c6f2155`
-- source: ProPublica (investigative), beat Money & Power, published 2026-12-17T23:00:00Z
-- carried by: ProPublica
-- link: https://www.propublica.org/article/realpage-yieldstar-rent-landlord-price-fixing-settlement
-- photo: https://www.propublica.org/wp-content/uploads/2026/12/AP17153711035627_maxHeight_3000_maxWidth_3000.jpg?resize=2000,1333
-- rule score: 8 (tier +3, controversy words +1, few outlets +2, fresh +1, photo +1)
-- status: Unconfirmed until checked
-- text: The post Millions of Renters Could Benefit From $360M in Settlements Over Alleged Price-Fixing Scheme appeared first on ProPublica .
-
-### 26. Google, Don’t Stop with Schools. Give Everyone a Choice Over AI in Search.
+### 27. Google, Don’t Stop with Schools. Give Everyone a Choice Over AI in Search.
 - key: `5b605687a4e6290e`
 - source: EFF (independent), beat Science & Tech, published 2026-12-17T21:52:28Z
 - carried by: EFF
@@ -315,25 +325,15 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Google announced that as part of an FTC settlement , it will let schools choose a version of its search tools without AI features. This is a big win for the growing movement of parents and educators demanding more control over the use of AI in schools. But as a trillion-dollar monopolist Google must go further to ensure all users have control over AI tools. EFF has been clear : Google tying AI Overviews to search—pushing this often-unwanted feature on its billions of users without an off-switch—is clumsy self-preferencing from a monopolist . AI Overviews are part of the search engine’s long trail of enshittification by implementing features which discourage people from leaving the site where they can be surveilled and advertised to. With a topic as sensitive as AI in schools , you and your community should decide how to access knowledge online. That is why EFF recently launched Just The...
 
-### 27. A Physicist Investigated the Christmas Story by Simulating Millions of Astronomical Objects. This Is What He Found.
-- key: `f303993611ab4640`
-- source: 404 Media (investigative), beat Science & Tech, published 2026-12-17T17:58:48Z
-- carried by: 404 Media
-- link: https://www.404media.co/christmas-story-astronomical-objects-study/
-- photo: https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/data-src-image-0444181b-870f-4b4a-a349-d48060c95b09-1.jpeg
-- rule score: 7 (tier +3, few outlets +2, fresh +1, photo +1)
+### 28. Science retracts high-profile paper from Sabatini lab after MIT investigation
+- key: `49b06c2758a70242`
+- source: Retraction Watch (independent), beat Science & Tech, published 2026-12-17T19:00:00Z
+- carried by: Retraction Watch
+- link: https://retractionwatch.com/2026/12/17/science-retraction-gregory-wyant-david-sabatini-mit-whitehead-ribophagy/
+- photo: https://retractionwatch.com/wp-content/uploads/2026/12/Science-cover-Volume-360-Issue-6390-18-May-2018-.jpg
+- rule score: 7 (tier +2, controversy words +2, few outlets +2, photo +1)
 - status: Unconfirmed until checked
-- text: For centuries, scholars have tried to link the famous Christmas star to comets, planetary alignments, novae, and other natural phenomena. Now, one physicist says he’s figured it out.
-
-### 28. Gift Subscription Discount and a Very Sloppy Doomsday
-- key: `43bc7f7fea952c5d`
-- source: 404 Media (investigative), beat Science & Tech, published 2026-12-17T16:13:22Z
-- carried by: 404 Media
-- link: https://www.404media.co/gift-subscription-discount-and-a-very-sloppy-doomsday/
-- photo: https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/CleanShot-2026-12-17-at-8.10.27-AM@2x.png
-- rule score: 7 (tier +3, few outlets +2, fresh +1, photo +1)
-- status: Unconfirmed until checked
-- text: Gift 404 Media to your friends and family!
+- text: Science has retracted a 2018 paper from the former lab of David Sabatini, a prominent physician-scientist previously at MIT and the Whitehead Institute who resigned in 2021 amid allegations of sexual harassment, and won a $6 million defamation case against his accuser. The retraction comes after a three-year investigation by the institutions. The study found … Continue reading Science retracts high-profile paper from Sabatini lab after MIT investigation
 
 ### 29. ‘Avengers Doomsday’ Aesthetic Feels like AI Slop
 - key: `0db83a8ff928d66c`

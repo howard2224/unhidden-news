@@ -1,6 +1,6 @@
-# Unhidden News shortlist 2026-12-18T01:35Z
+# Unhidden News shortlist 2026-12-18T02:09Z
 
-Made 2026-12-18T01:35:44Z by the rules in `pipeline/rules.json` (no AI). 30 of 358 new finds. Full instructions: `PICKS.md` on the `main` branch.
+Made 2026-12-18T02:09:45Z by the rules in `pipeline/rules.json` (no AI). 30 of 364 new finds. Full instructions: `PICKS.md` on the `main` branch.
 
 ## Your job: pick up to 12 stories, best first
 
@@ -125,17 +125,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: New obstacles include a Supreme Court question that Sara is expected to drag out, and finding a common candidate against other Duterte forces in 2028
 
-### 8. Wisma Putra probing diplomatic officials in Nepal over unlawful collection of bio-medical charges
-- key: `6b29487027cd4436`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-17T13:46:07Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/916742-wisma-putra-probing-diplomatic-officials-in-nepal-over-unlawful-collection-of-bio-medical-charges
-- photo: https://s.malaysiakini.com/i/V5MwXJMMazD0UasP4SJ1d6P9N14=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2024/07/90d339ad6f112fd99b8cb1b5abef3eaa.jpg
-- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: Ministry has set up a special committee to investigate.
-
-### 9. UNMISS documents increase in civilian harm in South Sudan
+### 8. UNMISS documents increase in civilian harm in South Sudan
 - key: `c0d37c849cf36238`
 - source: ReliefWeb (primary), beat World & Underreported, published 2026-12-17T12:26:31Z
 - carried by: ReliefWeb
@@ -145,7 +135,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Country: South Sudan Source: UN Mission in South Sudan Please refer to the attached file. JUBA - The number of civilians affected by conflict-related violence in South Sudan rose by 33 per cent between July and September 2026 compared with the previous quarter, according to a new human rights brief issued by the United Nations Mission in South Sudan (UNMISS). During the reporting period, the Mission documented 140 incidents affecting 1,162 civilians: 515 were killed, 489 injured, 105 abducted and 53 subjected to conflict-related sexual violence. While abductions declined by 13 per cent, killings increased by 37 per cent, injuries by 45 per cent and conflict-related sexual violence by 36 per cent. Warrap recorded the highest number of victims, with 510, or 44 per cent of the national total. This was driven largely by attacks on cattle camps and settlements in Tonj North County. Jonglei...
 
-### 10. Alan Cayetano votes for ‘mistrial’ in Sara Duterte trial, gets counted as abstention
+### 9. Alan Cayetano votes for ‘mistrial’ in Sara Duterte trial, gets counted as abstention
 - key: `7a952d68232b0747`
 - source: Rappler (ground), beat World & Underreported, published 2026-12-17T07:07:44Z
 - carried by: Rappler
@@ -155,7 +145,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: 'The environment, acts, and circumstances from May 11 to present made me conclude that the court is not fit to judge fairly,' says Alan Cayetano
 
-### 11. How senator-judges voted in Sara Duterte impeachment trial
+### 10. How senator-judges voted in Sara Duterte impeachment trial
 - key: `596b25322525148f`
 - source: Rappler (ground), beat World & Underreported, published 2026-12-17T05:33:50Z
 - carried by: Rappler
@@ -165,7 +155,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The Senate impeachment court ends Sara Duterte's impeachment trial with its verdict on December 17, 2026. This page will be updated as the votes are cast.
 
-### 12. FACT CHECK: Escudero’s July ruling on 16-vote threshold reframed as new clip
+### 11. FACT CHECK: Escudero’s July ruling on 16-vote threshold reframed as new clip
 - key: `4c52826c28621977`
 - source: Rappler (ground), beat World & Underreported, published 2026-12-17T02:31:59Z
 - carried by: Rappler
@@ -174,6 +164,16 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - rule score: 10 (tier +4, controversy words +2, few outlets +2, fresh +1, photo +1)
 - status: Unconfirmed until checked
 - text: On September 23, the impeachment court overruled the July 6 ruling and lowered the conviction voting threshold for Vice President Sara Duterte’s impeachment trial
+
+### 12. Court gives lawyers five days to argue fate of Jimmy Odukoya’s bench warrant
+- key: `06a6f96f98d114fc`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-16T20:58:15Z
+- carried by: Premium Times
+- link: https://www.premiumtimesng.com/entertainment/naija-fashion/933019-court-gives-lawyers-five-days-to-argue-fate-of-jimmy-odukoyas-bench-warrant.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2026/12/Jimmy-Odukoya-.png
+- rule score: 10 (tier +4, controversy words +3, few outlets +2, photo +1)
+- status: Unconfirmed until checked
+- text: The judge wants the parties to determine whether the unexecuted warrant would remain valid if the suit from which it arose were struck out. The post Court gives lawyers five days to argue fate of Jimmy Odukoya’s bench warrant appeared first on Premium Times Nigeria .
 
 ### 13. ‘Avengers Doomsday’ Aesthetic Feels like AI Slop
 - key: `0db83a8ff928d66c`
@@ -185,15 +185,15 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: I can't tell the difference between the leaks and the AI-generated slop.
 
-### 14. Brussels Bans Kyrgyzstan’s Entire Crypto Sector in Major Crackdown on Russian Sanctions Evasion
-- key: `d692b6c73a7fd817`
-- source: OCCRP (investigative), beat Money & Power, published 2026-12-17T17:44:00Z
-- carried by: OCCRP
-- link: https://www.occrp.org/en/news/brussels-bans-kyrgyzstans-entire-crypto-sector-in-major-crackdown-on-russian-sanctions-evasion
-- photo: https://www.occrp.org/processed/containers/assets/bishkek-chuy-ave.jpg/cb54cc8b6830ed8cef2811d62425dfb3/bishkek-chuy-ave.jpg
+### 14. Millions of Renters Could Benefit From $360M in Settlements Over Alleged Price-Fixing Scheme
+- key: `6bfebbe05c6f2155`
+- source: ProPublica (investigative), beat Money & Power, published 2026-12-17T23:00:00Z
+- carried by: ProPublica
+- link: https://www.propublica.org/article/realpage-yieldstar-rent-landlord-price-fixing-settlement
+- photo: https://www.propublica.org/wp-content/uploads/2026/12/AP17153711035627_maxHeight_3000_maxWidth_3000.jpg?resize=2000,1333
 - rule score: 9 (tier +3, controversy words +1, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
-- text: For the first time, the EU has blacklisted an entire country’s crypto sector as well as major banks, Russian oil tankers and a Kazakh payment firm linked to a Russian businessman.
+- text: The post Millions of Renters Could Benefit From $360M in Settlements Over Alleged Price-Fixing Scheme appeared first on ProPublica .
 
 ### 15. Former Operator of Minnesota-Based Money Transmitter Pleads Guilty to Laundering Drug Proceeds for Notorious Mexican Cartel Following Homeland Security Task Force Investigation
 - key: `d2cf46242f51b2ee`
@@ -205,15 +205,15 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: A former operator of a Minnesota-based money transmitting business pleaded guilty today for conspiring to launder more than $750,000 in drug proceeds on behalf of the Cártel de Jalisco Nueva Generación (CJNG).
 
-### 16. Report: Russia Recruited ‘Fake’ Election Observers
-- key: `b2ca868f73337b63`
-- source: OCCRP (investigative), beat Money & Power, published 2026-12-17T14:08:00Z
-- carried by: OCCRP
-- link: https://www.occrp.org/en/news/report-russia-recruited-fake-election-observers
-- photo: https://www.occrp.org/processed/containers/assets/news-brief-generic-europe.jpg/9c6210d87caa0af5f31c4c957b754685/news-brief-generic-europe.jpg
-- rule score: 9 (tier +3, hidden words +1, few outlets +2, fresh +2, photo +1)
+### 16. European Union Hits Donald Trump Jr.’s Wedding Benefactor With Sanctions
+- key: `11a289566128094a`
+- source: ProPublica (investigative), beat Money & Power, published 2026-12-17T18:50:00Z
+- carried by: ProPublica
+- link: https://www.propublica.org/article/kremlev-banned-european-union-sanctions
+- photo: https://www.propublica.org/wp-content/uploads/2026/12/2022-09-10T125032Z_714935090_RC2CEW9LEJ7D_RTRMADP_3_RUSSIA-PUTIN-MARTIAL-ARTS_maxHeight_3000_maxWidth_3000.jpg?resize=2000,1285
+- rule score: 9 (tier +3, controversy words +1, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
-- text: A network of Kremlin-linked think tanks, media outlets and youth programs recruited foreign nationals to lend legitimacy to Russia’s September parliamentary elections, according to a report released Wednesday by the European Platform for Democratic Elections. Researchers identified 112 “fake observers” among 1,100 foreign guests, including 24 from European Union countries. Many publicly praised the elections while voting was still underway, and their statements were presented as independent assessments. Some foreign participants in a youth festival were invited to visit polling stations and later described in Russian media as international election observers. In Russia’s northwestern Murmansk region, procurement documents showed that authorities had budgeted 1.7 million rubles for a youth festival program that included visits to election commissions and a polling station. Researchers...
+- text: The post European Union Hits Donald Trump Jr.’s Wedding Benefactor With Sanctions appeared first on ProPublica .
 
 ### 17. North Carolina Man Sentenced to 4 Years in Prison for Distributing Videos Depicting Monkey Torture and Mutilation
 - key: `d9af634c42ccac1d`
@@ -225,15 +225,15 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: A North Carolina man was sentenced to prison today in connection with his involvement with online groups dedicated to creating and distributing videos depicting acts of extreme violence and sexual abuse against monkeys.
 
-### 18. The Feds Are Forcing Immigrant Teens Into Indefinite Detention Even After Their Charges Are Dropped
-- key: `aaf741876aa9563e`
-- source: The Intercept (investigative), beat Money & Power, published 2026-12-17T10:00:00Z
-- carried by: The Intercept
-- link: https://theintercept.com/2026/12/17/ice-orr-teen-custody-indefinite-detention-trump/
-- photo: https://theintercept.com/wp-content/uploads/2026/12/habeas-for-kids_TI-edit.jpg?fit=2184%2C1092
-- rule score: 9 (tier +3, controversy words +2, few outlets +2, fresh +1, photo +1)
+### 18. Brussels Bans Kyrgyzstan’s Entire Crypto Sector in Major Crackdown on Russian Sanctions Evasion
+- key: `d692b6c73a7fd817`
+- source: OCCRP (investigative), beat Money & Power, published 2026-12-17T17:44:00Z
+- carried by: OCCRP
+- link: https://www.occrp.org/en/news/brussels-bans-kyrgyzstans-entire-crypto-sector-in-major-crackdown-on-russian-sanctions-evasion
+- photo: https://www.occrp.org/processed/containers/assets/bishkek-chuy-ave.jpg/cb54cc8b6830ed8cef2811d62425dfb3/bishkek-chuy-ave.jpg
+- rule score: 9 (tier +3, controversy words +1, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
-- text: ICE shuttled kids living in the U.S. into shelters for unaccompanied minors — which kept them there long after they could have been released. The post The Feds Are Forcing Immigrant Teens Into Indefinite Detention Even After Their Charges Are Dropped appeared first on The Intercept .
+- text: For the first time, the EU has blacklisted an entire country’s crypto sector as well as major banks, Russian oil tankers and a Kazakh payment firm linked to a Russian businessman.
 
 ### 19. Marathon Pipe Line Agrees to Pay More Than $7M Penalty for Pipeline Ruptures in Illinois and Indiana and Take Action to Prevent Future Discharges
 - key: `91aec3c56eec95de`
@@ -245,7 +245,17 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The Justice Department, Environmental Protection Agency (EPA), and State of Illinois announced a settlement agreement today with Marathon Pipe Line LLC to resolve a complaint alleging Clean Water Act violations resulting from ruptured pipelines in Illinois and Indiana. Between March 2018 and September 2022, four separate ruptures of pipelines owned or operated by Marathon Pipe Line resulted in the discharge of approximately 5,800 barrels of oil. Each rupture resulted from a different cause.
 
-### 20. Block Inc. Agrees to $964M Penalty Following Anti-Money Laundering Compliance Failures That Resulted in Widespread Illicit Activity on Cash App
+### 20. The Feds Are Forcing Immigrant Teens Into Indefinite Detention Even After Their Charges Are Dropped
+- key: `aaf741876aa9563e`
+- source: The Intercept (investigative), beat Money & Power, published 2026-12-17T10:00:00Z
+- carried by: The Intercept
+- link: https://theintercept.com/2026/12/17/ice-orr-teen-custody-indefinite-detention-trump/
+- photo: https://theintercept.com/wp-content/uploads/2026/12/habeas-for-kids_TI-edit.jpg?fit=2184%2C1092
+- rule score: 9 (tier +3, controversy words +2, few outlets +2, fresh +1, photo +1)
+- status: Unconfirmed until checked
+- text: ICE shuttled kids living in the U.S. into shelters for unaccompanied minors — which kept them there long after they could have been released. The post The Feds Are Forcing Immigrant Teens Into Indefinite Detention Even After Their Charges Are Dropped appeared first on The Intercept .
+
+### 21. Block Inc. Agrees to $964M Penalty Following Anti-Money Laundering Compliance Failures That Resulted in Widespread Illicit Activity on Cash App
 - key: `4862c38b54df394c`
 - source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-17T12:00:00Z
 - carried by: U.S. Department of Justice
@@ -255,7 +265,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Today, the Department of Justice charged Block Inc., (formerly Square Inc.) operator of Cash App, one of the world’s largest mobile payment platforms, with violations of the Bank Secrecy Act (BSA) by willfully failing to maintain an effective anti-money laundering (AML) program reasonably designed to prevent Cash App from being used to facilitate money laundering. Block’s violations resulted in bad actors conducting widespread illicit activity on Cash App.
 
-### 21. Nevada Man Charged in $56M Medicare Wound Care Fraud Scheme
+### 22. Nevada Man Charged in $56M Medicare Wound Care Fraud Scheme
 - key: `5a92ba5afd79bf66`
 - source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-16T12:00:00Z
 - carried by: U.S. Department of Justice
@@ -265,7 +275,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: A federal grand jury in the Northern District of Illinois returned an indictment yesterday charging Dell John Navata, 54, of Las Vegas, Nevada, with a $56 million scheme to defraud Medicare by billing for expensive amniotic wound allografts that were either never applied to patients or were applied to patients by people posing as medical professionals.
 
-### 22. Google, Don’t Stop with Schools. Give Everyone a Choice Over AI in Search.
+### 23. Google, Don’t Stop with Schools. Give Everyone a Choice Over AI in Search.
 - key: `5b605687a4e6290e`
 - source: EFF (independent), beat Science & Tech, published 2026-12-17T21:52:28Z
 - carried by: EFF
@@ -275,7 +285,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Google announced that as part of an FTC settlement , it will let schools choose a version of its search tools without AI features. This is a big win for the growing movement of parents and educators demanding more control over the use of AI in schools. But as a trillion-dollar monopolist Google must go further to ensure all users have control over AI tools. EFF has been clear : Google tying AI Overviews to search—pushing this often-unwanted feature on its billions of users without an off-switch—is clumsy self-preferencing from a monopolist . AI Overviews are part of the search engine’s long trail of enshittification by implementing features which discourage people from leaving the site where they can be surveilled and advertised to. With a topic as sensitive as AI in schools , you and your community should decide how to access knowledge online. That is why EFF recently launched Just The...
 
-### 23. A Physicist Investigated the Christmas Story by Simulating Millions of Astronomical Objects. This Is What He Found.
+### 24. A Physicist Investigated the Christmas Story by Simulating Millions of Astronomical Objects. This Is What He Found.
 - key: `f303993611ab4640`
 - source: 404 Media (investigative), beat Science & Tech, published 2026-12-17T17:58:48Z
 - carried by: 404 Media
@@ -285,7 +295,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: For centuries, scholars have tried to link the famous Christmas star to comets, planetary alignments, novae, and other natural phenomena. Now, one physicist says he’s figured it out.
 
-### 24. Gift Subscription Discount and a Very Sloppy Doomsday
+### 25. Gift Subscription Discount and a Very Sloppy Doomsday
 - key: `43bc7f7fea952c5d`
 - source: 404 Media (investigative), beat Science & Tech, published 2026-12-17T16:13:22Z
 - carried by: 404 Media
@@ -295,7 +305,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Gift 404 Media to your friends and family!
 
-### 25. Family Claims Their Relatives Blew $6 Million on Fake AI Sexbot Empire
+### 26. Family Claims Their Relatives Blew $6 Million on Fake AI Sexbot Empire
 - key: `8de042f8e36b583e`
 - source: 404 Media (investigative), beat Science & Tech, published 2026-12-17T15:12:49Z
 - carried by: 404 Media
@@ -304,16 +314,6 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - rule score: 8 (tier +3, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
 - text: They used the money to “pay personal expenses; take luxury vacations overseas; rent mansions in Bel Air and Malibu, California; purchase luxury clothing, jewelry, watches, and other goods," the complaint claims.
-
-### 26. Millions of Renters Could Benefit From $360M in Settlements Over Alleged Price-Fixing Scheme
-- key: `6bfebbe05c6f2155`
-- source: ProPublica (investigative), beat Money & Power, published 2026-12-17T23:00:00Z
-- carried by: ProPublica
-- link: https://www.propublica.org/article/realpage-yieldstar-rent-landlord-price-fixing-settlement
-- photo: https://www.propublica.org/wp-content/uploads/2026/12/AP17153711035627_maxHeight_3000_maxWidth_3000.jpg?resize=2000,1333
-- rule score: 9 (tier +3, controversy words +1, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: The post Millions of Renters Could Benefit From $360M in Settlements Over Alleged Price-Fixing Scheme appeared first on ProPublica .
 
 ### 27. Give the Gift of Independent Tech Journalism
 - key: `62f8f2bd31880773`
@@ -335,15 +335,15 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: A single login without a masked IP address in 2022 helped investigators track down the man behind what prosecutors described as the world’s largest darknet drug marketplace.
 
-### 29. European Union Hits Donald Trump Jr.’s Wedding Benefactor With Sanctions
-- key: `11a289566128094a`
-- source: ProPublica (investigative), beat Money & Power, published 2026-12-17T18:50:00Z
-- carried by: ProPublica
-- link: https://www.propublica.org/article/kremlev-banned-european-union-sanctions
-- photo: https://www.propublica.org/wp-content/uploads/2026/12/2022-09-10T125032Z_714935090_RC2CEW9LEJ7D_RTRMADP_3_RUSSIA-PUTIN-MARTIAL-ARTS_maxHeight_3000_maxWidth_3000.jpg?resize=2000,1285
-- rule score: 9 (tier +3, controversy words +1, few outlets +2, fresh +2, photo +1)
+### 29. Report: Russia Recruited ‘Fake’ Election Observers
+- key: `b2ca868f73337b63`
+- source: OCCRP (investigative), beat Money & Power, published 2026-12-17T14:08:00Z
+- carried by: OCCRP
+- link: https://www.occrp.org/en/news/report-russia-recruited-fake-election-observers
+- photo: https://www.occrp.org/processed/containers/assets/news-brief-generic-europe.jpg/9c6210d87caa0af5f31c4c957b754685/news-brief-generic-europe.jpg
+- rule score: 8 (tier +3, hidden words +1, few outlets +2, fresh +1, photo +1)
 - status: Unconfirmed until checked
-- text: The post European Union Hits Donald Trump Jr.’s Wedding Benefactor With Sanctions appeared first on ProPublica .
+- text: A network of Kremlin-linked think tanks, media outlets and youth programs recruited foreign nationals to lend legitimacy to Russia’s September parliamentary elections, according to a report released Wednesday by the European Platform for Democratic Elections. Researchers identified 112 “fake observers” among 1,100 foreign guests, including 24 from European Union countries. Many publicly praised the elections while voting was still underway, and their statements were presented as independent assessments. Some foreign participants in a youth festival were invited to visit polling stations and later described in Russian media as international election observers. In Russia’s northwestern Murmansk region, procurement documents showed that authorities had budgeted 1.7 million rubles for a youth festival program that included visits to election commissions and a polling station. Researchers...
 
 ### 30. Brazil Passes Crucial Law Stepping Up Digital Competition
 - key: `b504a67ae9469fcd`

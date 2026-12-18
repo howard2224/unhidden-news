@@ -1,9 +1,9 @@
 {
-  "shortlist_id": "2026-12-18T01:35Z",
-  "made_at": "2026-12-18T01:35:44Z",
+  "shortlist_id": "2026-12-18T02:09Z",
+  "made_at": "2026-12-18T02:09:45Z",
   "pick_count": 12,
   "how_to_pick": "Read PICKS.md on the main branch. Pick up to pick_count stories, best first, write picks.json on the news-picks branch, add a line to PICKS-LOG.md there, push.",
-  "candidate_count": 358,
+  "candidate_count": 364,
   "candidates": [
     {
       "key": "ea05d8821381a7df",
@@ -203,34 +203,6 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "6b29487027cd4436",
-      "title": "Wisma Putra probing diplomatic officials in Nepal over unlawful collection of bio-medical charges",
-      "text": "Ministry has set up a special committee to investigate.",
-      "source": "Malaysiakini",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-17T13:46:07Z",
-      "url": "https://www.malaysiakini.com/news/916742-wisma-putra-probing-diplomatic-officials-in-nepal-over-unlawful-collection-of-bio-medical-charges",
-      "image_url": "https://s.malaysiakini.com/i/V5MwXJMMazD0UasP4SJ1d6P9N14=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2024/07/90d339ad6f112fd99b8cb1b5abef3eaa.jpg",
-      "carried_by": [
-        "Malaysiakini"
-      ],
-      "rule_score": 10,
-      "why_ranked": {
-        "tier": 4,
-        "controversy words": 1,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
       "key": "c0d37c849cf36238",
       "title": "UNMISS documents increase in civilian harm in South Sudan",
       "text": "Country: South Sudan Source: UN Mission in South Sudan Please refer to the attached file. JUBA - The number of civilians affected by conflict-related violence in South Sudan rose by 33 per cent between July and September 2026 compared with the previous quarter, according to a new human rights brief issued by the United Nations Mission in South Sudan (UNMISS). During the reporting period, the Mission documented 140 incidents affecting 1,162 civilians: 515 were killed, 489 injured, 105 abducted and 53 subjected to conflict-related sexual violence. While abductions declined by 13 per cent, killings increased by 37 per cent, injuries by 45 per cent and conflict-related sexual violence by 36 per cent. Warrap recorded the highest number of victims, with 510, or 44 per cent of the national total. This was driven largely by attacks on cattle camps and settlements in Tonj North County. Jonglei...",
@@ -343,6 +315,33 @@
       "confirmation": "Unconfirmed"
     },
     {
+      "key": "06a6f96f98d114fc",
+      "title": "Court gives lawyers five days to argue fate of Jimmy Odukoya’s bench warrant",
+      "text": "The judge wants the parties to determine whether the unexecuted warrant would remain valid if the suit from which it arose were struck out. The post Court gives lawyers five days to argue fate of Jimmy Odukoya’s bench warrant appeared first on Premium Times Nigeria .",
+      "source": "Premium Times",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-16T20:58:15Z",
+      "url": "https://www.premiumtimesng.com/entertainment/naija-fashion/933019-court-gives-lawyers-five-days-to-argue-fate-of-jimmy-odukoyas-bench-warrant.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/12/Jimmy-Odukoya-.png",
+      "carried_by": [
+        "Premium Times"
+      ],
+      "rule_score": 10,
+      "why_ranked": {
+        "tier": 4,
+        "controversy words": 3,
+        "few outlets": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
       "key": "0db83a8ff928d66c",
       "title": "‘Avengers Doomsday’ Aesthetic Feels like AI Slop",
       "text": "I can't tell the difference between the leaks and the AI-generated slop.",
@@ -371,17 +370,17 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "d692b6c73a7fd817",
-      "title": "Brussels Bans Kyrgyzstan’s Entire Crypto Sector in Major Crackdown on Russian Sanctions Evasion",
-      "text": "For the first time, the EU has blacklisted an entire country’s crypto sector as well as major banks, Russian oil tankers and a Kazakh payment firm linked to a Russian businessman.",
-      "source": "OCCRP",
+      "key": "6bfebbe05c6f2155",
+      "title": "Millions of Renters Could Benefit From $360M in Settlements Over Alleged Price-Fixing Scheme",
+      "text": "The post Millions of Renters Could Benefit From $360M in Settlements Over Alleged Price-Fixing Scheme appeared first on ProPublica .",
+      "source": "ProPublica",
       "source_kind": "investigative",
       "beat": "Money & Power",
-      "published": "2026-12-17T17:44:00Z",
-      "url": "https://www.occrp.org/en/news/brussels-bans-kyrgyzstans-entire-crypto-sector-in-major-crackdown-on-russian-sanctions-evasion",
-      "image_url": "https://www.occrp.org/processed/containers/assets/bishkek-chuy-ave.jpg/cb54cc8b6830ed8cef2811d62425dfb3/bishkek-chuy-ave.jpg",
+      "published": "2026-12-17T23:00:00Z",
+      "url": "https://www.propublica.org/article/realpage-yieldstar-rent-landlord-price-fixing-settlement",
+      "image_url": "https://www.propublica.org/wp-content/uploads/2026/12/AP17153711035627_maxHeight_3000_maxWidth_3000.jpg?resize=2000,1333",
       "carried_by": [
-        "OCCRP"
+        "ProPublica"
       ],
       "rule_score": 9,
       "why_ranked": {
@@ -427,22 +426,22 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "b2ca868f73337b63",
-      "title": "Report: Russia Recruited ‘Fake’ Election Observers",
-      "text": "A network of Kremlin-linked think tanks, media outlets and youth programs recruited foreign nationals to lend legitimacy to Russia’s September parliamentary elections, according to a report released Wednesday by the European Platform for Democratic Elections. Researchers identified 112 “fake observers” among 1,100 foreign guests, including 24 from European Union countries. Many publicly praised the elections while voting was still underway, and their statements were presented as independent assessments. Some foreign participants in a youth festival were invited to visit polling stations and later described in Russian media as international election observers. In Russia’s northwestern Murmansk region, procurement documents showed that authorities had budgeted 1.7 million rubles for a youth festival program that included visits to election commissions and a polling station. Researchers...",
-      "source": "OCCRP",
+      "key": "11a289566128094a",
+      "title": "European Union Hits Donald Trump Jr.’s Wedding Benefactor With Sanctions",
+      "text": "The post European Union Hits Donald Trump Jr.’s Wedding Benefactor With Sanctions appeared first on ProPublica .",
+      "source": "ProPublica",
       "source_kind": "investigative",
       "beat": "Money & Power",
-      "published": "2026-12-17T14:08:00Z",
-      "url": "https://www.occrp.org/en/news/report-russia-recruited-fake-election-observers",
-      "image_url": "https://www.occrp.org/processed/containers/assets/news-brief-generic-europe.jpg/9c6210d87caa0af5f31c4c957b754685/news-brief-generic-europe.jpg",
+      "published": "2026-12-17T18:50:00Z",
+      "url": "https://www.propublica.org/article/kremlev-banned-european-union-sanctions",
+      "image_url": "https://www.propublica.org/wp-content/uploads/2026/12/2022-09-10T125032Z_714935090_RC2CEW9LEJ7D_RTRMADP_3_RUSSIA-PUTIN-MARTIAL-ARTS_maxHeight_3000_maxWidth_3000.jpg?resize=2000,1285",
       "carried_by": [
-        "OCCRP"
+        "ProPublica"
       ],
       "rule_score": 9,
       "why_ranked": {
         "tier": 3,
-        "hidden words": 1,
+        "controversy words": 1,
         "few outlets": 2,
         "fresh": 2,
         "photo": 1
@@ -483,24 +482,24 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "aaf741876aa9563e",
-      "title": "The Feds Are Forcing Immigrant Teens Into Indefinite Detention Even After Their Charges Are Dropped",
-      "text": "ICE shuttled kids living in the U.S. into shelters for unaccompanied minors — which kept them there long after they could have been released. The post The Feds Are Forcing Immigrant Teens Into Indefinite Detention Even After Their Charges Are Dropped appeared first on The Intercept .",
-      "source": "The Intercept",
+      "key": "d692b6c73a7fd817",
+      "title": "Brussels Bans Kyrgyzstan’s Entire Crypto Sector in Major Crackdown on Russian Sanctions Evasion",
+      "text": "For the first time, the EU has blacklisted an entire country’s crypto sector as well as major banks, Russian oil tankers and a Kazakh payment firm linked to a Russian businessman.",
+      "source": "OCCRP",
       "source_kind": "investigative",
       "beat": "Money & Power",
-      "published": "2026-12-17T10:00:00Z",
-      "url": "https://theintercept.com/2026/12/17/ice-orr-teen-custody-indefinite-detention-trump/",
-      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/habeas-for-kids_TI-edit.jpg?fit=2184%2C1092",
+      "published": "2026-12-17T17:44:00Z",
+      "url": "https://www.occrp.org/en/news/brussels-bans-kyrgyzstans-entire-crypto-sector-in-major-crackdown-on-russian-sanctions-evasion",
+      "image_url": "https://www.occrp.org/processed/containers/assets/bishkek-chuy-ave.jpg/cb54cc8b6830ed8cef2811d62425dfb3/bishkek-chuy-ave.jpg",
       "carried_by": [
-        "The Intercept"
+        "OCCRP"
       ],
       "rule_score": 9,
       "why_ranked": {
         "tier": 3,
-        "controversy words": 2,
+        "controversy words": 1,
         "few outlets": 2,
-        "fresh": 1,
+        "fresh": 2,
         "photo": 1
       },
       "found_by": "feed",
@@ -522,6 +521,34 @@
       "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
       "carried_by": [
         "U.S. Department of Justice"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 2,
+        "few outlets": 2,
+        "fresh": 1,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "aaf741876aa9563e",
+      "title": "The Feds Are Forcing Immigrant Teens Into Indefinite Detention Even After Their Charges Are Dropped",
+      "text": "ICE shuttled kids living in the U.S. into shelters for unaccompanied minors — which kept them there long after they could have been released. The post The Feds Are Forcing Immigrant Teens Into Indefinite Detention Even After Their Charges Are Dropped appeared first on The Intercept .",
+      "source": "The Intercept",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2026-12-17T10:00:00Z",
+      "url": "https://theintercept.com/2026/12/17/ice-orr-teen-custody-indefinite-detention-trump/",
+      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/habeas-for-kids_TI-edit.jpg?fit=2184%2C1092",
+      "carried_by": [
+        "The Intercept"
       ],
       "rule_score": 9,
       "why_ranked": {
@@ -703,34 +730,6 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "6bfebbe05c6f2155",
-      "title": "Millions of Renters Could Benefit From $360M in Settlements Over Alleged Price-Fixing Scheme",
-      "text": "The post Millions of Renters Could Benefit From $360M in Settlements Over Alleged Price-Fixing Scheme appeared first on ProPublica .",
-      "source": "ProPublica",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-17T23:00:00Z",
-      "url": "https://www.propublica.org/article/realpage-yieldstar-rent-landlord-price-fixing-settlement",
-      "image_url": "https://www.propublica.org/wp-content/uploads/2026/12/AP17153711035627_maxHeight_3000_maxWidth_3000.jpg?resize=2000,1333",
-      "carried_by": [
-        "ProPublica"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 1,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
       "key": "62f8f2bd31880773",
       "title": "Give the Gift of Independent Tech Journalism",
       "text": "We’re running a big discount on gift subscriptions to 404 Media, for the insatiably curious person in your life.",
@@ -785,24 +784,24 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "11a289566128094a",
-      "title": "European Union Hits Donald Trump Jr.’s Wedding Benefactor With Sanctions",
-      "text": "The post European Union Hits Donald Trump Jr.’s Wedding Benefactor With Sanctions appeared first on ProPublica .",
-      "source": "ProPublica",
+      "key": "b2ca868f73337b63",
+      "title": "Report: Russia Recruited ‘Fake’ Election Observers",
+      "text": "A network of Kremlin-linked think tanks, media outlets and youth programs recruited foreign nationals to lend legitimacy to Russia’s September parliamentary elections, according to a report released Wednesday by the European Platform for Democratic Elections. Researchers identified 112 “fake observers” among 1,100 foreign guests, including 24 from European Union countries. Many publicly praised the elections while voting was still underway, and their statements were presented as independent assessments. Some foreign participants in a youth festival were invited to visit polling stations and later described in Russian media as international election observers. In Russia’s northwestern Murmansk region, procurement documents showed that authorities had budgeted 1.7 million rubles for a youth festival program that included visits to election commissions and a polling station. Researchers...",
+      "source": "OCCRP",
       "source_kind": "investigative",
       "beat": "Money & Power",
-      "published": "2026-12-17T18:50:00Z",
-      "url": "https://www.propublica.org/article/kremlev-banned-european-union-sanctions",
-      "image_url": "https://www.propublica.org/wp-content/uploads/2026/12/2022-09-10T125032Z_714935090_RC2CEW9LEJ7D_RTRMADP_3_RUSSIA-PUTIN-MARTIAL-ARTS_maxHeight_3000_maxWidth_3000.jpg?resize=2000,1285",
+      "published": "2026-12-17T14:08:00Z",
+      "url": "https://www.occrp.org/en/news/report-russia-recruited-fake-election-observers",
+      "image_url": "https://www.occrp.org/processed/containers/assets/news-brief-generic-europe.jpg/9c6210d87caa0af5f31c4c957b754685/news-brief-generic-europe.jpg",
       "carried_by": [
-        "ProPublica"
+        "OCCRP"
       ],
-      "rule_score": 9,
+      "rule_score": 8,
       "why_ranked": {
         "tier": 3,
-        "controversy words": 1,
+        "hidden words": 1,
         "few outlets": 2,
-        "fresh": 2,
+        "fresh": 1,
         "photo": 1
       },
       "found_by": "feed",

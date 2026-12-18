@@ -1361,12 +1361,12 @@
       "story_stretch": null
     },
     "519": {
-      "article_basis": null,
-      "article_published": null,
+      "article_basis": "admitted by named catch-up, riding with its story",
+      "article_published": "2026-12-16",
       "pick_day": "2026-12-15",
       "pick_day_basis": "record picked_date",
-      "story_basis": null,
-      "story_published": null,
+      "story_basis": "admitted by named catch-up",
+      "story_published": "2026-12-16",
       "story_stretch": null
     },
     "531": {
@@ -1379,12 +1379,12 @@
       "story_stretch": null
     },
     "538": {
-      "article_basis": null,
-      "article_published": null,
+      "article_basis": "admitted by named catch-up, riding with its story",
+      "article_published": "2026-12-16",
       "pick_day": "2026-12-15",
       "pick_day_basis": "record picked_date",
-      "story_basis": null,
-      "story_published": null,
+      "story_basis": "admitted by named catch-up",
+      "story_published": "2026-12-16",
       "story_stretch": null
     },
     "541": {
@@ -1404,6 +1404,15 @@
       "story_basis": "admitted by cycle",
       "story_published": "2026-12-15",
       "story_stretch": "daytime"
+    },
+    "554": {
+      "article_basis": null,
+      "article_published": null,
+      "pick_day": "2026-12-17",
+      "pick_day_basis": "record picked_date",
+      "story_basis": null,
+      "story_published": null,
+      "story_stretch": null
     },
     "560": {
       "article_basis": "admitted by named catch-up, catalogue completion",
@@ -1433,12 +1442,12 @@
       "story_stretch": "daytime"
     },
     "567": {
-      "article_basis": null,
-      "article_published": null,
+      "article_basis": "admitted by named catch-up, riding with its story",
+      "article_published": "2026-12-16",
       "pick_day": "2026-12-15",
       "pick_day_basis": "record picked_date",
-      "story_basis": null,
-      "story_published": null,
+      "story_basis": "admitted by named catch-up",
+      "story_published": "2026-12-16",
       "story_stretch": null
     },
     "569": {
@@ -1460,12 +1469,12 @@
       "story_stretch": null
     },
     "581": {
-      "article_basis": null,
-      "article_published": null,
+      "article_basis": "admitted by named catch-up, riding with its story",
+      "article_published": "2026-12-16",
       "pick_day": "2026-12-16",
       "pick_day_basis": "record picked_date",
-      "story_basis": null,
-      "story_published": null,
+      "story_basis": "admitted by named catch-up",
+      "story_published": "2026-12-16",
       "story_stretch": null
     },
     "593": {
@@ -1478,21 +1487,21 @@
       "story_stretch": null
     },
     "596": {
-      "article_basis": null,
-      "article_published": null,
+      "article_basis": "admitted by named catch-up, riding with its story",
+      "article_published": "2026-12-16",
       "pick_day": "2026-12-16",
       "pick_day_basis": "record picked_date",
-      "story_basis": null,
-      "story_published": null,
+      "story_basis": "admitted by named catch-up",
+      "story_published": "2026-12-16",
       "story_stretch": null
     },
     "597": {
-      "article_basis": null,
-      "article_published": null,
+      "article_basis": "admitted by named catch-up, riding with its story",
+      "article_published": "2026-12-16",
       "pick_day": "2026-12-16",
       "pick_day_basis": "record picked_date",
-      "story_basis": null,
-      "story_published": null,
+      "story_basis": "admitted by named catch-up",
+      "story_published": "2026-12-16",
       "story_stretch": null
     },
     "601": {
@@ -1505,22 +1514,22 @@
       "story_stretch": null
     },
     "603": {
-      "article_basis": null,
-      "article_published": null,
+      "article_basis": "admitted by named catch-up, catalogue completion",
+      "article_published": "2026-12-16",
       "pick_day": "2026-12-16",
       "pick_day_basis": "record picked_date",
-      "story_basis": null,
-      "story_published": null,
-      "story_stretch": null
+      "story_basis": "admitted by cycle",
+      "story_published": "2026-12-16",
+      "story_stretch": "overnight"
     },
     "604": {
-      "article_basis": null,
-      "article_published": null,
+      "article_basis": "admitted by named catch-up, catalogue completion",
+      "article_published": "2026-12-16",
       "pick_day": "2026-12-16",
       "pick_day_basis": "record picked_date",
-      "story_basis": null,
-      "story_published": null,
-      "story_stretch": null
+      "story_basis": "admitted by cycle",
+      "story_published": "2026-12-16",
+      "story_stretch": "overnight"
     },
     "605": {
       "article_basis": "admitted by named catch-up, riding with its story",
@@ -1567,6 +1576,24 @@
       "story_published": "2026-12-15",
       "story_stretch": null
     },
+    "622": {
+      "article_basis": null,
+      "article_published": null,
+      "pick_day": "2026-12-18",
+      "pick_day_basis": "record picked_date",
+      "story_basis": null,
+      "story_published": null,
+      "story_stretch": null
+    },
+    "623": {
+      "article_basis": null,
+      "article_published": null,
+      "pick_day": "2026-12-17",
+      "pick_day_basis": "record picked_date",
+      "story_basis": null,
+      "story_published": null,
+      "story_stretch": null
+    },
     "625": {
       "article_basis": "admitted by named catch-up, riding with its story",
       "article_published": "2026-12-16",
@@ -1574,6 +1601,213 @@
       "pick_day_basis": "record picked_date",
       "story_basis": "admitted by named catch-up",
       "story_published": "2026-12-16",
+      "story_stretch": null
+    },
+    "626": {
+      "article_basis": "admitted by named catch-up, riding with its story",
+      "article_published": "2026-12-17",
+      "pick_day": "2026-12-17",
+      "pick_day_basis": "record picked_date",
+      "story_basis": "admitted by named catch-up",
+      "story_published": "2026-12-17",
+      "story_stretch": null
+    },
+    "629": {
+      "article_basis": "admitted by named catch-up, riding with its story",
+      "article_published": "2026-12-17",
+      "pick_day": "2026-12-17",
+      "pick_day_basis": "record picked_date",
+      "story_basis": "admitted by named catch-up",
+      "story_published": "2026-12-17",
+      "story_stretch": null
+    },
+    "630": {
+      "article_basis": "admitted by named catch-up, riding with its story",
+      "article_published": "2026-12-17",
+      "pick_day": "2026-12-17",
+      "pick_day_basis": "record picked_date",
+      "story_basis": "admitted by named catch-up",
+      "story_published": "2026-12-17",
+      "story_stretch": null
+    },
+    "633": {
+      "article_basis": "admitted by named catch-up, riding with its story",
+      "article_published": "2026-12-17",
+      "pick_day": "2026-12-17",
+      "pick_day_basis": "record picked_date",
+      "story_basis": "admitted by named catch-up",
+      "story_published": "2026-12-17",
+      "story_stretch": null
+    },
+    "634": {
+      "article_basis": null,
+      "article_published": null,
+      "pick_day": "2026-12-17",
+      "pick_day_basis": "record picked_date",
+      "story_basis": "admitted by named catch-up",
+      "story_published": "2026-12-17",
+      "story_stretch": null
+    },
+    "639": {
+      "article_basis": "admitted by named catch-up, riding with its story",
+      "article_published": "2026-12-17",
+      "pick_day": "2026-12-17",
+      "pick_day_basis": "record picked_date",
+      "story_basis": "admitted by named catch-up",
+      "story_published": "2026-12-17",
+      "story_stretch": null
+    },
+    "641": {
+      "article_basis": "admitted by named catch-up, riding with its story",
+      "article_published": "2026-12-16",
+      "pick_day": "2026-12-17",
+      "pick_day_basis": "record picked_date",
+      "story_basis": "admitted by named catch-up",
+      "story_published": "2026-12-16",
+      "story_stretch": null
+    },
+    "651": {
+      "article_basis": "admitted by named catch-up, riding with its story",
+      "article_published": "2026-12-16",
+      "pick_day": "2026-12-17",
+      "pick_day_basis": "record picked_date",
+      "story_basis": "admitted by named catch-up",
+      "story_published": "2026-12-16",
+      "story_stretch": null
+    },
+    "654": {
+      "article_basis": "admitted by named catch-up, riding with its story",
+      "article_published": "2026-12-16",
+      "pick_day": "2026-12-17",
+      "pick_day_basis": "record picked_date",
+      "story_basis": "admitted by named catch-up",
+      "story_published": "2026-12-16",
+      "story_stretch": null
+    },
+    "655": {
+      "article_basis": "admitted by named catch-up, riding with its story",
+      "article_published": "2026-12-16",
+      "pick_day": "2026-12-17",
+      "pick_day_basis": "record picked_date",
+      "story_basis": "admitted by named catch-up",
+      "story_published": "2026-12-16",
+      "story_stretch": null
+    },
+    "660": {
+      "article_basis": null,
+      "article_published": null,
+      "pick_day": "2026-12-18",
+      "pick_day_basis": "record picked_date",
+      "story_basis": null,
+      "story_published": null,
+      "story_stretch": null
+    },
+    "662": {
+      "article_basis": null,
+      "article_published": null,
+      "pick_day": "2026-12-18",
+      "pick_day_basis": "record picked_date",
+      "story_basis": null,
+      "story_published": null,
+      "story_stretch": null
+    },
+    "667": {
+      "article_basis": null,
+      "article_published": null,
+      "pick_day": "2026-12-18",
+      "pick_day_basis": "record picked_date",
+      "story_basis": null,
+      "story_published": null,
+      "story_stretch": null
+    },
+    "668": {
+      "article_basis": "admitted by named catch-up, riding with its story",
+      "article_published": "2026-12-17",
+      "pick_day": "2026-12-17",
+      "pick_day_basis": "record picked_date",
+      "story_basis": "admitted by named catch-up",
+      "story_published": "2026-12-17",
+      "story_stretch": null
+    },
+    "675": {
+      "article_basis": null,
+      "article_published": null,
+      "pick_day": "2026-12-18",
+      "pick_day_basis": "record picked_date",
+      "story_basis": null,
+      "story_published": null,
+      "story_stretch": null
+    },
+    "677": {
+      "article_basis": "admitted by named catch-up, riding with its story",
+      "article_published": "2026-12-17",
+      "pick_day": "2026-12-17",
+      "pick_day_basis": "record picked_date",
+      "story_basis": "admitted by named catch-up",
+      "story_published": "2026-12-17",
+      "story_stretch": null
+    },
+    "679": {
+      "article_basis": "admitted by named catch-up, riding with its story",
+      "article_published": "2026-12-18",
+      "pick_day": "2026-12-18",
+      "pick_day_basis": "record picked_date",
+      "story_basis": "admitted by named catch-up",
+      "story_published": "2026-12-18",
+      "story_stretch": null
+    },
+    "681": {
+      "article_basis": "admitted by named catch-up, riding with its story",
+      "article_published": "2026-12-18",
+      "pick_day": "2026-12-18",
+      "pick_day_basis": "record picked_date",
+      "story_basis": "admitted by named catch-up",
+      "story_published": "2026-12-18",
+      "story_stretch": null
+    },
+    "684": {
+      "article_basis": "admitted by named catch-up, riding with its story",
+      "article_published": "2026-12-17",
+      "pick_day": "2026-12-18",
+      "pick_day_basis": "record picked_date",
+      "story_basis": "admitted by named catch-up",
+      "story_published": "2026-12-17",
+      "story_stretch": null
+    },
+    "687": {
+      "article_basis": "admitted by named catch-up, riding with its story",
+      "article_published": "2026-12-17",
+      "pick_day": "2026-12-18",
+      "pick_day_basis": "record picked_date",
+      "story_basis": "admitted by named catch-up",
+      "story_published": "2026-12-17",
+      "story_stretch": null
+    },
+    "696": {
+      "article_basis": "admitted by named catch-up, riding with its story",
+      "article_published": "2026-12-18",
+      "pick_day": "2026-12-18",
+      "pick_day_basis": "record picked_date",
+      "story_basis": "admitted by named catch-up",
+      "story_published": "2026-12-18",
+      "story_stretch": null
+    },
+    "708": {
+      "article_basis": "admitted by named catch-up, riding with its story",
+      "article_published": "2026-12-18",
+      "pick_day": "2026-12-18",
+      "pick_day_basis": "record picked_date",
+      "story_basis": "admitted by named catch-up",
+      "story_published": "2026-12-18",
+      "story_stretch": null
+    },
+    "721": {
+      "article_basis": "admitted by named catch-up, riding with its story",
+      "article_published": "2026-12-18",
+      "pick_day": "2026-12-18",
+      "pick_day_basis": "record picked_date",
+      "story_basis": "admitted by named catch-up",
+      "story_published": "2026-12-18",
       "story_stretch": null
     },
     "81": {

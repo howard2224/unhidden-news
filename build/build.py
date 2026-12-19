@@ -2805,7 +2805,7 @@ figure.story-img figcaption{margin-top:6px;font-size:12px;color:var(--dim)}
 .grid{display:grid;column-gap:40px;row-gap:16px}
 @media (min-width:768px){.grid{grid-template-columns:repeat(2,1fr)}}
 @media (min-width:1280px){.grid.xl3{grid-template-columns:repeat(3,1fr)}}
-.card{border-bottom:1px solid var(--border);padding:36px 0}
+.card{border-bottom:1px solid var(--border);padding:36px 0;position:relative}
 @media (min-width:640px){.card{padding:40px 0}}
 .card h3,.card h4{font-size:20px;line-height:24px;font-weight:700;
   color:var(--text);margin:12px 0 0}
@@ -2814,6 +2814,16 @@ figure.story-img figcaption{margin-top:6px;font-size:12px;color:var(--dim)}
 .card .coverage{margin-top:16px}
 .card .take-feed{margin-top:16px}
 .card .receipt{margin-top:16px}
+/* The whole-card link (the card-link cure, 2026-12-19): the
+   headline link's hit area stretches over the whole card, so a
+   tap anywhere on the card, the photo included, follows the
+   headline's road to the story. The card stands positioned so
+   the stretch stops at the card's own edge. The one link a
+   card carries that is not the headline's road, the receipt
+   line's source link, stands raised above the stretch and
+   keeps its own road. */
+.card h3 a::after,.card h4 a::after{content:"";position:absolute;inset:0}
+.card .receipt a{position:relative;z-index:1}
 .leadzone .metaline{margin-top:10px}
 .leadzone .take-lead{margin-top:16px}
 .leadzone .receipt{margin-top:12px}
@@ -3581,7 +3591,13 @@ def card_html(art, house_idx, good_news=False, headline_href=None,
     headline, the summary, and the metaline only -- the full
     take and the full check note stand on the story's own
     pages -- and a blindspot card carries the one-line blind
-    spot statement in place of the repeating lane list."""
+    spot statement in place of the repeating lane list. The
+    whole card is the headline's link (the card-link cure,
+    2026-12-19): the CSS stretches the headline link's hit area
+    over the whole card, the photo included, so a tap anywhere
+    on the card follows the headline's road; the receipt line's
+    source link stands raised above the stretch and keeps its
+    own road. The census asserts the stretch stands."""
     href = headline_href or f'/stories/{art["slug"]}/'
     if good_news:
         extra = date_span(art)
@@ -5152,6 +5168,16 @@ def main():
         failures.append("fit-cardfit-ground-missing")
     if "aspect-ratio:3/2;background:var(--band)" not in css_now:
         failures.append("fit-slot-band-ground-missing")
+    # The whole-card link census (the card-link cure,
+    # 2026-12-19): the headline link's hit area stretches over
+    # the whole card, the photo included, and the receipt
+    # line's source link stands raised above the stretch, so
+    # every card a reader meets is one tap road to its story
+    # and no card's own source link is swallowed by it.
+    if ".card h3 a::after,.card h4 a::after" not in css_now:
+        failures.append("card-link-stretch-missing")
+    if ".card .receipt a{position:relative;z-index:1}" not in css_now:
+        failures.append("card-link-receipt-raise-missing")
     from PIL import Image as _PilImage
     for art in articles:
         if image_kind(art) == "card":

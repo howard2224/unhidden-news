@@ -1,6 +1,6 @@
-# Unhidden News shortlist 2026-12-19T01:34Z
+# Unhidden News shortlist 2026-12-19T06:16Z
 
-Made 2026-12-19T01:34:30Z by the rules in `pipeline/rules.json` (no AI). 30 of 372 new finds. Full instructions: `PICKS.md` on the `main` branch.
+Made 2026-12-19T06:16:04Z by the rules in `pipeline/rules.json` (no AI). 30 of 354 new finds. Full instructions: `PICKS.md` on the `main` branch.
 
 ## Your job: pick up to 12 stories, best first
 
@@ -65,17 +65,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: PREMIUM TIMES first became aware of the fake Peter Obi Account during its 2021 Pandora Papers investigation, which exposed the politician's secret multi-million offshore assets. The post EXCLUSIVE: How Peter Obi declared fake bank account to Code of Conduct Bureau appeared first on Premium Times Nigeria .
 
-### 2. French Prosecutors Seek Four-Year Suspended Sentence for Vincent Bolloré in Bribery Trial
-- key: `6b1f8074eec13a21`
-- source: OCCRP (investigative), beat Money & Power, published 2026-12-18T14:46:00Z
-- carried by: OCCRP
-- link: https://www.occrp.org/en/news/french-prosecutors-seek-four-year-suspended-sentence-for-vincent-bollore-in-bribery-trial
-- photo: https://www.occrp.org/processed/containers/assets/news/france-bollore-trial.jpg/e33b4f3f4c15090905cce9a623db33d5/france-bollore-trial.jpg
-- rule score: 11 (tier +3, controversy words +3, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: Tried in Paris 13 years after a judicial investigation opened, Bolloré and two former executives faced allegations tied to electoral campaign services and a favorable port concession in Togo, plus related breach-of-trust allegations in Guinea.
-
-### 3. Journalist's latest book revisits 1MDB, China's alleged influence
+### 2. Journalist's latest book revisits 1MDB, China's alleged influence
 - key: `64210445fc3cd6c2`
 - source: Malaysiakini (ground), beat World & Underreported, published 2026-12-18T23:00:00Z
 - carried by: Malaysiakini
@@ -85,7 +75,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Rewcastle-Brown revisits the scandal with additional information from investigations and court proceedings.
 
-### 4. Katsina APC regrets reported death at campaign rally, says it’s unfortunate
+### 3. Katsina APC regrets reported death at campaign rally, says it’s unfortunate
 - key: `17912351d3c0ec80`
 - source: Premium Times (ground), beat World & Underreported, published 2026-12-18T20:17:54Z
 - carried by: Premium Times
@@ -95,27 +85,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Mr Inuwa, a former secretary to the Katsina State government, spoke in Hausa on Thursday at a press conference marking the end of the party’s mobilisation tour of the state’s 34 local government areas. He also issued a written address praying for the deceased and the recovery of those injured. The post Katsina APC regrets reported death at campaign rally, says it’s unfortunate appeared first on Premium Times Nigeria .
 
-### 5. Supreme Court affirms NDC’s registration as political party
-- key: `28b372021c106366`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-18T14:22:36Z
-- carried by: Premium Times
-- link: https://www.premiumtimesng.com/news/headlines/933399-supreme-court-affirms-ndcs-registration-as-political-party.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2026/05/Nigeria-Democratic-Congress-NDC.jpeg
-- rule score: 11 (tier +4, controversy words +2, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: The Supreme Court judgement, which is the last judicial say on the matter, rested all doubts regarding the status of the NDC and its eligibility to filed candidate for the upcoming 2027 general elections. The post Supreme Court affirms NDC’s registration as political party appeared first on Premium Times Nigeria .
-
-### 6. Haiti: 30,000 flee homes in 2 days as violence spreads beyond Port-au-Prince
-- key: `5a6c5c890cc119aa`
-- source: ReliefWeb (primary), beat World & Underreported, published 2026-12-18T14:03:06Z
-- carried by: ReliefWeb
-- link: https://reliefweb.int/report/haiti/haiti-30000-flee-homes-2-days-violence-spreads-beyond-port-au-prince
-- photo: https://reliefweb.int/modules/custom/reliefweb_meta/images/icons/Haiti_HTI.png
-- rule score: 11 (tier +3, hidden words +1, controversy words +2, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: Country: Haiti Source: International Rescue Committee Port-au-Prince, Haiti, December 18, 2026 — More than 30,000 people have fled their homes in Carrefour, a gang-controlled neighborhood south of Port-au-Prince, a number that has nearly doubled between December 13-15. At least 297 people have been killed in clashes between gangs and security forces since November 30. Meanwhile on Monday, December 14, over 100 miles away, a local gang killed more than a dozen people in Gros-Morne, a rural community in the Artibonite department, following anti-gang operations in the area over the weekend. “Stuck between bullets, fires and drones, nowhere in Carrefour is safe for civilians as life in the gang-controlled community takes an even deadlier turn,” said Allie Pasieka, deputy director of programs for the International Rescue Committee (IRC) in Haiti. “Buried below the news, the violence extends...
-
-### 7. High Court dismisses RM30m suit against businessperson, wife
+### 4. High Court dismisses RM30m suit against businessperson, wife
 - key: `d3f954a8ae02ac8e`
 - source: Malaysiakini (ground), beat World & Underreported, published 2026-12-18T12:26:03Z
 - carried by: Malaysiakini
@@ -125,7 +95,17 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: No merit in plaintiffs' fraud claims against Vinod and Yap, judge rules.
 
-### 8. Two Charged in $21M Tax Refund Fraud Scheme
+### 5. French Prosecutors Seek Four-Year Suspended Sentence for Vincent Bolloré in Bribery Trial
+- key: `6b1f8074eec13a21`
+- source: OCCRP (investigative), beat Money & Power, published 2026-12-18T14:46:00Z
+- carried by: OCCRP
+- link: https://www.occrp.org/en/news/french-prosecutors-seek-four-year-suspended-sentence-for-vincent-bollore-in-bribery-trial
+- photo: https://www.occrp.org/processed/containers/assets/news/france-bollore-trial.jpg/e33b4f3f4c15090905cce9a623db33d5/france-bollore-trial.jpg
+- rule score: 10 (tier +3, controversy words +3, few outlets +2, fresh +1, photo +1)
+- status: Unconfirmed until checked
+- text: Tried in Paris 13 years after a judicial investigation opened, Bolloré and two former executives faced allegations tied to electoral campaign services and a favorable port concession in Togo, plus related breach-of-trust allegations in Guinea.
+
+### 6. Two Charged in $21M Tax Refund Fraud Scheme
 - key: `f56d5acae8f3d655`
 - source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-18T12:00:00Z
 - carried by: U.S. Department of Justice
@@ -135,7 +115,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: A federal grand jury in the Eastern District of New York charged Ninti El-Bey, of Charlotte, North Carolina, and Dexter Nigel Glasgow, of East Orange, New Jersey, with crimes related to their conspiracy to defraud the United States by seeking fraudulent tax refunds, according to an indictment that was unsealed today.
 
-### 9. 'Even if premium was 50 sen, I wouldn't mind,' says activist on KLSCAH
+### 7. 'Even if premium was 50 sen, I wouldn't mind,' says activist on KLSCAH
 - key: `5e19a6f959325cbd`
 - source: Malaysiakini (ground), beat World & Underreported, published 2026-12-19T00:38:00Z
 - carried by: Malaysiakini
@@ -145,47 +125,37 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Hishamuddin says historical and cultural significance far outweighs the premium charged.
 
-### 10. UN succession shambles, Yemen’s worsening war, and a massacre in Mozambique: The Cheat Sheet
-- key: `407cb54d865ed195`
-- source: The New Humanitarian (ground), beat World & Underreported, published 2026-12-18T16:44:43Z
-- carried by: The New Humanitarian
-- link: https://www.thenewhumanitarian.org/news/2026/12/18/un-succession-yemen-war-massacre-mozambique-cheat-sheet
-- photo: none
-- rule score: 10 (tier +4, controversy words +2, few outlets +2, fresh +2)
+### 8. Supreme Court affirms NDC’s registration as political party
+- key: `28b372021c106366`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-18T14:22:36Z
+- carried by: Premium Times
+- link: https://www.premiumtimesng.com/news/headlines/933399-supreme-court-affirms-ndcs-registration-as-political-party.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2026/05/Nigeria-Democratic-Congress-NDC.jpeg
+- rule score: 10 (tier +4, controversy words +2, few outlets +2, fresh +1, photo +1)
 - status: Unconfirmed until checked
-- text: A weekly read to keep you in the loop on humanitarian issues.
+- text: The Supreme Court judgement, which is the last judicial say on the matter, rested all doubts regarding the status of the NDC and its eligibility to filed candidate for the upcoming 2027 general elections. The post Supreme Court affirms NDC’s registration as political party appeared first on Premium Times Nigeria .
 
-### 11. Reclaiming Control: We’ve Launched a Zine!
-- key: `c8d56e893947b8a0`
-- source: EFF (independent), beat Science & Tech, published 2026-12-18T16:46:21Z
-- carried by: EFF
-- link: https://www.eff.org/deeplinks/2026/12/reclaiming-control-weve-launched-zine
-- photo: https://www.eff.org/files/banner_library/takebackctrlzine-banner.jpg
-- rule score: 9 (tier +2, controversy words +2, few outlets +2, fresh +2, photo +1)
+### 9. Haiti: 30,000 flee homes in 2 days as violence spreads beyond Port-au-Prince
+- key: `5a6c5c890cc119aa`
+- source: ReliefWeb (primary), beat World & Underreported, published 2026-12-18T14:03:06Z
+- carried by: ReliefWeb
+- link: https://reliefweb.int/report/haiti/haiti-30000-flee-homes-2-days-violence-spreads-beyond-port-au-prince
+- photo: https://reliefweb.int/modules/custom/reliefweb_meta/images/icons/Haiti_HTI.png
+- rule score: 10 (tier +3, hidden words +1, controversy words +2, few outlets +2, fresh +1, photo +1)
 - status: Unconfirmed until checked
-- text: We’ve launched a zine ! That might sound like an anachronism at a time when all our essential services are being moved online—but this is exactly why we’re doing it. The zine was first presented earlier this year in collaboration with LUkmA at the " Privacy Index " exhibition in London, which tracked surveillance from lens-based observations to its contemporary form. The exhibition asked those attending to recognize patterns of self-censorship in the surveillance-heavy world, and explored what refusal will look like. Within that context, we created a zine to help walk you through a few simple steps that can go a long way in refusing these systems, protecting your privacy, and building an online space that feels as free and safe as speaking with people close to you in real life. The zine walks you through taking back control when: Sending messages online Posting on social media Online...
+- text: Country: Haiti Source: International Rescue Committee Port-au-Prince, Haiti, December 18, 2026 — More than 30,000 people have fled their homes in Carrefour, a gang-controlled neighborhood south of Port-au-Prince, a number that has nearly doubled between December 13-15. At least 297 people have been killed in clashes between gangs and security forces since November 30. Meanwhile on Monday, December 14, over 100 miles away, a local gang killed more than a dozen people in Gros-Morne, a rural community in the Artibonite department, following anti-gang operations in the area over the weekend. “Stuck between bullets, fires and drones, nowhere in Carrefour is safe for civilians as life in the gang-controlled community takes an even deadlier turn,” said Allie Pasieka, deputy director of programs for the International Rescue Committee (IRC) in Haiti. “Buried below the news, the violence extends...
 
-### 12. Belgium Seizes Up to 6,500 Artworks in Forgery Probe
-- key: `b84320332c113c2c`
-- source: OCCRP (investigative), beat Money & Power, published 2026-12-18T15:30:00Z
-- carried by: OCCRP
-- link: https://www.occrp.org/en/news/belgium-seizes-up-to-6500-artworks-in-forgery-probe
-- photo: https://www.occrp.org/processed/containers/assets/belgian-police.jpg/67063bd75e29271efdef5d5126dabba0/belgian-police.jpg
-- rule score: 9 (tier +3, controversy words +1, few outlets +2, fresh +2, photo +1)
+### 10. Appeal court upholds judgement barring Ondo governor from seeking second term
+- key: `134ab67662002faf`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-18T12:26:16Z
+- carried by: Premium Times
+- link: https://www.premiumtimesng.com/news/headlines/933358-appeal-court-upholds-judgement-barring-ondo-governor-from-seeking-second-term.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2026/12/938734125_1834178075375857_4105474966671078809_n-e1797596312671.jpg
+- rule score: 10 (tier +4, controversy words +2, few outlets +2, fresh +1, photo +1)
 - status: Unconfirmed until checked
-- text: Experts examining a Picasso exhibition in northwestern France found that nearly every piece they inspected was fake, prompting raids in Belgium that uncovered thousands of artworks and blank certificates of authenticity.
+- text: The appellate court upheld a Federal High Court judgement that another four-year term would take the governor’s total time in office beyond the eight-year constitutional limit. The post Appeal court upholds judgement barring Ondo governor from seeking second term appeared first on Premium Times Nigeria .
 
-### 13. Los Angeles Woman Pleads Guilty to $9M Laboratory Testing Fraud Targeting Medicare
-- key: `bb287e6b65e73d2c`
-- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-18T12:00:00Z
-- carried by: U.S. Department of Justice
-- link: https://www.justice.gov/opa/pr/los-angeles-woman-pleads-guilty-9m-laboratory-testing-fraud-targeting-medicare
-- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
-- rule score: 9 (tier +3, controversy words +2, few outlets +2, fresh +1, photo +1)
-- status: Unconfirmed until checked
-- text: A Los Angeles woman pleaded guilty today to engaging in a $9 million laboratory testing fraud in which she falsified medical professionals’ signatures to facilitate a laboratory’s false claims to Medicare.
-
-### 14. Pentagon Awarded Fuel Contract to Businessman Implicated in Alleged Fuel Bribery Scheme in Kurdistan
+### 11. Pentagon Awarded Fuel Contract to Businessman Implicated in Alleged Fuel Bribery Scheme in Kurdistan
 - key: `2f63268265f64460`
 - source: OCCRP (investigative), beat Money & Power, published 2026-12-17T17:40:00Z
 - carried by: OCCRP
@@ -195,17 +165,17 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The Pentagon awarded major contracts in Iraqi Kurdistan to a company cofounded and led by a businessman closely intertwined with the region’s ruling Barzani family. Reporters identified the businessman as a broker for millions of dollars of alleged bribes, which the U.S. Justice Department civil forfeiture claims were paid to one of the Barzanis in a separate deal. He has not been charged with a crime.
 
-### 15. Agreement Reached Addressing Unlawful Detention in Louisiana
-- key: `2a1a7e7e7875fe66`
-- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-17T12:00:00Z
+### 12. Los Angeles Woman Pleads Guilty to $9M Laboratory Testing Fraud Targeting Medicare
+- key: `bb287e6b65e73d2c`
+- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-18T12:00:00Z
 - carried by: U.S. Department of Justice
-- link: https://www.justice.gov/opa/pr/agreement-reached-addressing-unlawful-detention-louisiana
+- link: https://www.justice.gov/opa/pr/los-angeles-woman-pleads-guilty-9m-laboratory-testing-fraud-targeting-medicare
 - photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
-- rule score: 9 (tier +3, controversy words +3, few outlets +2, photo +1)
+- rule score: 9 (tier +3, controversy words +2, few outlets +2, fresh +1, photo +1)
 - status: Unconfirmed until checked
-- text: The Department of Justice has successfully negotiated a settlement agreement with Louisiana and the Louisiana Department of Public Safety and Corrections (LDPSC) concerning unlawful detention in Louisiana. The agreement resolves the United States’ December 2024 lawsuit, brought under the Civil Rights of Institutionalized Persons Act (CRIPA) concerning allegations that LDPSC did not timely release prisoners from incarceration in violation of their due process rights. In response to the Department’s efforts, LDPSC has updated systems for the tracking and computing of periods of detention.
+- text: A Los Angeles woman pleaded guilty today to engaging in a $9 million laboratory testing fraud in which she falsified medical professionals’ signatures to facilitate a laboratory’s false claims to Medicare.
 
-### 16. Serbian Singer Jelena Karleuša Received $2.8M From State Company, Leaked Documents Show
+### 13. Serbian Singer Jelena Karleuša Received $2.8M From State Company, Leaked Documents Show
 - key: `f26a214b75aac511`
 - source: OCCRP (investigative), beat Money & Power, published 2026-12-17T09:15:00Z
 - carried by: OCCRP
@@ -215,7 +185,17 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Serbian pop star Jelena Karleuša was once a vocal critic of her country’s former president, Aleksandar Vučić, who was voted out this October after 14 years in power. After Karleuša started publicly supporting the government in 2022, she began receiving millions in sponsorship and production deals from a state-owned telecom company.
 
-### 17. Greek Shipping Company Sentenced to Pay $2 Million Fine for Concealing Discharges of Oily Waste into Ocean
+### 14. Agreement Reached Addressing Unlawful Detention in Louisiana
+- key: `2a1a7e7e7875fe66`
+- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-17T12:00:00Z
+- carried by: U.S. Department of Justice
+- link: https://www.justice.gov/opa/pr/agreement-reached-addressing-unlawful-detention-louisiana
+- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
+- rule score: 9 (tier +3, controversy words +3, few outlets +2, photo +1)
+- status: Unconfirmed until checked
+- text: The Department of Justice has successfully negotiated a settlement agreement with Louisiana and the Louisiana Department of Public Safety and Corrections (LDPSC) concerning unlawful detention in Louisiana. The agreement resolves the United States’ December 2024 lawsuit, brought under the Civil Rights of Institutionalized Persons Act (CRIPA) concerning allegations that LDPSC did not timely release prisoners from incarceration in violation of their due process rights. In response to the Department’s efforts, LDPSC has updated systems for the tracking and computing of periods of detention.
+
+### 15. Greek Shipping Company Sentenced to Pay $2 Million Fine for Concealing Discharges of Oily Waste into Ocean
 - key: `aaef91b79473d549`
 - source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-17T12:00:00Z
 - carried by: U.S. Department of Justice
@@ -225,7 +205,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: A vessel operating company pleaded guilty today in the Eastern District of Pennsylvania to charges stemming from the discharge of oily waste into the sea. Interunity Management Company, a Greek vessel management and operations company, pleaded guilty to one count of violating the Act to Prevent Pollution from Ships (APPS) for conduct that occurred on the tanker vessel, M/V Symi, in May 2026 through early July 2026. Immediately after the guilty plea, the company was sentenced to pay a $2 million criminal fine and serve four years of probation.
 
-### 18. Flock To Delete Records That Show What Cops Use Flock For
+### 16. Flock To Delete Records That Show What Cops Use Flock For
 - key: `f26c40d5f9c88ec9`
 - source: 404 Media (investigative), beat Science & Tech, published 2026-12-18T19:57:34Z
 - carried by: 404 Media
@@ -235,27 +215,17 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The move is to comply with individual state law, but the deletion will impact all records held by Flock which show communities what cops are using the ALPR cameras for.
 
-### 19. Behind the Blog: Internet Road Rage
-- key: `403707ebf5f69863`
-- source: 404 Media (investigative), beat Science & Tech, published 2026-12-18T17:50:58Z
-- carried by: 404 Media
-- link: https://www.404media.co/behind-the-blog-internet-road-rage/
-- photo: https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/flocknl-1.png
-- rule score: 8 (tier +3, few outlets +2, fresh +2, photo +1)
+### 17. Reclaiming Control: We’ve Launched a Zine!
+- key: `c8d56e893947b8a0`
+- source: EFF (independent), beat Science & Tech, published 2026-12-18T16:46:21Z
+- carried by: EFF
+- link: https://www.eff.org/deeplinks/2026/12/reclaiming-control-weve-launched-zine
+- photo: https://www.eff.org/files/banner_library/takebackctrlzine-banner.jpg
+- rule score: 8 (tier +2, controversy words +2, few outlets +2, fresh +1, photo +1)
 - status: Unconfirmed until checked
-- text: Who gets invited to the White House, and who gets raided by the FBI?
+- text: We’ve launched a zine ! That might sound like an anachronism at a time when all our essential services are being moved online—but this is exactly why we’re doing it. The zine was first presented earlier this year in collaboration with LUkmA at the " Privacy Index " exhibition in London, which tracked surveillance from lens-based observations to its contemporary form. The exhibition asked those attending to recognize patterns of self-censorship in the surveillance-heavy world, and explored what refusal will look like. Within that context, we created a zine to help walk you through a few simple steps that can go a long way in refusing these systems, protecting your privacy, and building an online space that feels as free and safe as speaking with people close to you in real life. The zine walks you through taking back control when: Sending messages online Posting on social media Online...
 
-### 20. South Carolina County Bypasses Moratorium, Approves 3 New Data Centers
-- key: `20d8596f27f94738`
-- source: 404 Media (investigative), beat Science & Tech, published 2026-12-18T14:41:11Z
-- carried by: 404 Media
-- link: https://www.404media.co/south-carolina-county-bypasses-moratorium-approves-3-new-data-centers/
-- photo: https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/Screenshot-2026-12-18-093814-1.png
-- rule score: 8 (tier +3, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: Citizens turned out wearing Santa hats in Spartanburg to demand the county council stop three data canter projects.
-
-### 21. SEC Rescinds Regulation NMS Rules 611 and 610(e)
+### 18. SEC Rescinds Regulation NMS Rules 611 and 610(e)
 - key: `23c315e3cbccb649`
 - source: SEC (primary), beat Money & Power, published 2026-12-18T21:12:39Z
 - carried by: SEC
@@ -265,17 +235,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The Securities and Exchange Commission today adopted amendments to rescind Rules 611 and 610(e) of Regulation NMS.Rule 611 of Regulation NMS restricted trade-throughs for all national market system stocks. Rule 610(e) contains restrictions on locking and…
 
-### 22. Washington State Man Sentenced for Receipt and Distribution of Child Sexual Abuse Material
-- key: `85f0c62d0806a6ea`
-- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-18T12:00:00Z
-- carried by: U.S. Department of Justice
-- link: https://www.justice.gov/opa/pr/washington-state-man-sentenced-receipt-and-distribution-child-sexual-abuse-material
-- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
-- rule score: 8 (tier +3, controversy words +1, few outlets +2, fresh +1, photo +1)
-- status: Unconfirmed until checked
-- text: Jay W. Finch, 59, was sentenced to 17 years in prison and lifetime supervised release for distribution, receipt, and possession of child sexual abuse material (CSAM).
-
-### 23. Hegseth Orders Military Officers to Invoke God in Their Oaths — Even If They Don’t Believe in One
+### 19. Hegseth Orders Military Officers to Invoke God in Their Oaths — Even If They Don’t Believe in One
 - key: `b9766d0f0c8ca3aa`
 - source: The Intercept (investigative), beat Money & Power, published 2026-12-18T19:39:46Z
 - carried by: The Intercept
@@ -285,7 +245,27 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Christians and nonbelievers alike opposed a new requirement for military oaths to include “so help me God,” a directive that reverses long established military practice. The post Hegseth Orders Military Officers to Invoke God in Their Oaths — Even If They Don’t Believe in One appeared first on The Intercept .
 
-### 24. Senegalese Businessman Pleads Guilty to Bribing Foreign Government Official for Lucrative Land Grant
+### 20. Washington State Man Sentenced for Receipt and Distribution of Child Sexual Abuse Material
+- key: `85f0c62d0806a6ea`
+- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-18T12:00:00Z
+- carried by: U.S. Department of Justice
+- link: https://www.justice.gov/opa/pr/washington-state-man-sentenced-receipt-and-distribution-child-sexual-abuse-material
+- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
+- rule score: 8 (tier +3, controversy words +1, few outlets +2, fresh +1, photo +1)
+- status: Unconfirmed until checked
+- text: Jay W. Finch, 59, was sentenced to 17 years in prison and lifetime supervised release for distribution, receipt, and possession of child sexual abuse material (CSAM).
+
+### 21. Belgium Seizes Up to 6,500 Artworks in Forgery Probe
+- key: `b84320332c113c2c`
+- source: OCCRP (investigative), beat Money & Power, published 2026-12-18T15:30:00Z
+- carried by: OCCRP
+- link: https://www.occrp.org/en/news/belgium-seizes-up-to-6500-artworks-in-forgery-probe
+- photo: https://www.occrp.org/processed/containers/assets/belgian-police.jpg/67063bd75e29271efdef5d5126dabba0/belgian-police.jpg
+- rule score: 8 (tier +3, controversy words +1, few outlets +2, fresh +1, photo +1)
+- status: Unconfirmed until checked
+- text: Experts examining a Picasso exhibition in northwestern France found that nearly every piece they inspected was fake, prompting raids in Belgium that uncovered thousands of artworks and blank certificates of authenticity.
+
+### 22. Senegalese Businessman Pleads Guilty to Bribing Foreign Government Official for Lucrative Land Grant
 - key: `04988d409d4f2839`
 - source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-18T12:00:00Z
 - carried by: U.S. Department of Justice
@@ -295,27 +275,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Amadou Kane Diallo, 47, a national of Senegal and former resident of Orange County, California, pleaded guilty to one count of violating the Foreign Corrupt Practices Act (FCPA) for paying bribes to Senegalese government officials to obtain a grant of land in Senegal worth millions of dollars.
 
-### 25. Council of Europe Flags Weak Oversight in Georgia’s Surrogacy Boom
-- key: `5a1cd8f9c647876d`
-- source: OCCRP (investigative), beat Money & Power, published 2026-12-18T17:38:00Z
-- carried by: OCCRP
-- link: https://www.occrp.org/en/news/council-of-europe-flags-weak-oversight-in-georgias-surrogacy-boom
-- photo: https://www.occrp.org/processed/containers/assets/news/council-of-europe-strasbourg.jpg/8d2bb5cf32d8648e03e025f7141b1da4/council-of-europe-strasbourg.jpg
-- rule score: 8 (tier +3, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: Days after Georgia moved to ban surrogacy, a Council of Europe report details unchecked agencies, coercive contracts and a lack of criminal-record checks for intended parents.
-
-### 26. Virginia Man Pleads Guilty to Helping Steal Kuwaiti Government Health Care Funds
-- key: `de21ad447896900c`
-- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-18T12:00:00Z
-- carried by: U.S. Department of Justice
-- link: https://www.justice.gov/opa/pr/virginia-man-pleads-guilty-helping-steal-kuwaiti-government-health-care-funds
-- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
-- rule score: 8 (tier +3, controversy words +1, few outlets +2, fresh +1, photo +1)
-- status: Unconfirmed until checked
-- text: Hussein Fadl Osman, 66, formerly of Falls Church, Virginia, and a naturalized U.S. citizen pleaded guilty to a money laundering conspiracy involving the theft of health care funds managed by the State of Kuwait Embassy to the United States in Washington, D.C.
-
-### 27. The Feds Are Forcing Immigrant Teens Into Indefinite Detention Even After Their Charges Are Dropped
+### 23. The Feds Are Forcing Immigrant Teens Into Indefinite Detention Even After Their Charges Are Dropped
 - key: `aaf741876aa9563e`
 - source: The Intercept (investigative), beat Money & Power, published 2026-12-17T10:00:00Z
 - carried by: The Intercept
@@ -325,7 +285,27 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: ICE shuttled kids living in the U.S. into shelters for unaccompanied minors — which kept them there long after they could have been released. The post The Feds Are Forcing Immigrant Teens Into Indefinite Detention Even After Their Charges Are Dropped appeared first on The Intercept .
 
-### 28. The Copyright Office Belongs in a Library, Not in the President’s Hands
+### 24. Virginia Man Pleads Guilty to Helping Steal Kuwaiti Government Health Care Funds
+- key: `de21ad447896900c`
+- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-18T12:00:00Z
+- carried by: U.S. Department of Justice
+- link: https://www.justice.gov/opa/pr/virginia-man-pleads-guilty-helping-steal-kuwaiti-government-health-care-funds
+- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
+- rule score: 8 (tier +3, controversy words +1, few outlets +2, fresh +1, photo +1)
+- status: Unconfirmed until checked
+- text: Hussein Fadl Osman, 66, formerly of Falls Church, Virginia, and a naturalized U.S. citizen pleaded guilty to a money laundering conspiracy involving the theft of health care funds managed by the State of Kuwait Embassy to the United States in Washington, D.C.
+
+### 25. Heart researcher who won retraction reversal continues legal fight against university
+- key: `8efc2b0ec4d231b2`
+- source: Retraction Watch (independent), beat Science & Tech, published 2026-12-18T21:22:21Z
+- carried by: Retraction Watch
+- link: https://retractionwatch.com/2026/12/18/norman-wang-journal-american-heart-association-dei-affirmative-action-retraction-reversal/
+- photo: https://retractionwatch.com/wp-content/uploads/2026/12/wang-jaha-2020-retracted.png
+- rule score: 8 (tier +2, controversy words +1, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: A University of Pittsburgh researcher who fought to have his retraction overturned — and prevailed — says the nearly 7-year legal battle to clear his name is far from over. The university stripped cardiologist Norman Wang of his role as a fellowship director and restricted his teaching roles following backlash from a 2020 article he … Continue reading Heart researcher who won retraction reversal continues legal fight against university
+
+### 26. The Copyright Office Belongs in a Library, Not in the President’s Hands
 - key: `f7a533a1f273037e`
 - source: EFF (independent), beat Science & Tech, published 2026-12-18T20:11:08Z
 - carried by: EFF
@@ -334,6 +314,26 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - rule score: 7 (tier +2, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
 - text: Congress has handed the president control over the U.S. Copyright Office, a change that big entertainment and publishing companies have been pushing for more than a decade, and that EFF has opposed just as long . The change was included in a last-minute funding bill passed last week and signed by President Trump on Dec. 12 . Getting the Copyright Office away from its current overseer, the Library of Congress, has been on the wishlist of big content companies for a long time. That’s because the Library of Congress doesn’t work for them—it works for the people. The Library’s stated mission is “to further the progress of knowledge and creativity for the benefit of the American people.” Since the purpose of copyright set out in the Constitution is “to promote the Progress of Science and useful Arts,” having it part of the Library is sensible. It’s been there for 156 years . In 2015, the...
+
+### 27. Behind the Blog: Internet Road Rage
+- key: `403707ebf5f69863`
+- source: 404 Media (investigative), beat Science & Tech, published 2026-12-18T17:50:58Z
+- carried by: 404 Media
+- link: https://www.404media.co/behind-the-blog-internet-road-rage/
+- photo: https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/flocknl-1.png
+- rule score: 7 (tier +3, few outlets +2, fresh +1, photo +1)
+- status: Unconfirmed until checked
+- text: Who gets invited to the White House, and who gets raided by the FBI?
+
+### 28. South Carolina County Bypasses Moratorium, Approves 3 New Data Centers
+- key: `20d8596f27f94738`
+- source: 404 Media (investigative), beat Science & Tech, published 2026-12-18T14:41:11Z
+- carried by: 404 Media
+- link: https://www.404media.co/south-carolina-county-bypasses-moratorium-approves-3-new-data-centers/
+- photo: https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/Screenshot-2026-12-18-093814-1.png
+- rule score: 7 (tier +3, few outlets +2, fresh +1, photo +1)
+- status: Unconfirmed until checked
+- text: Citizens turned out wearing Santa hats in Spartanburg to demand the county council stop three data canter projects.
 
 ### 29. Science retracts high-profile paper from Sabatini lab after MIT investigation
 - key: `49b06c2758a70242`
@@ -345,13 +345,13 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Science has retracted a 2018 paper from the former lab of David Sabatini, a prominent physician-scientist previously at MIT and the Whitehead Institute who resigned in 2021 amid allegations of sexual harassment, and won a $6 million defamation case against his accuser. The retraction comes after a three-year investigation by the institutions. The study found … Continue reading Science retracts high-profile paper from Sabatini lab after MIT investigation
 
-### 30. ‘Avengers Doomsday’ Aesthetic Feels like AI Slop
-- key: `0db83a8ff928d66c`
-- source: 404 Media (investigative), beat Science & Tech, published 2026-12-17T14:52:44Z
-- carried by: 404 Media
-- link: https://www.404media.co/avengers-doomsday-aesthetic-feels-like-ai-slop/
-- photo: https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/Screenshot-2026-12-16-132747.png
-- rule score: 7 (tier +3, controversy words +1, few outlets +2, photo +1)
+### 30. Massachusetts Regulators Consider Reforms to Sports Betting VIP Programs
+- key: `440b65b57b6f52ee`
+- source: ProPublica (investigative), beat Money & Power, published 2026-12-18T20:50:00Z
+- carried by: ProPublica
+- link: https://www.propublica.org/article/massachusetts-gaming-commission-reform-proposal-sports-betting
+- photo: https://www.propublica.org/wp-content/uploads/2026/12/toned260528_Park_Tennis_Spurs.01_57_37_04.Still002.jpg?resize=2000,1333
+- rule score: 8 (tier +3, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
-- text: I can't tell the difference between the leaks and the AI-generated slop.
+- text: The post Massachusetts Regulators Consider Reforms to Sports Betting VIP Programs appeared first on ProPublica .
 

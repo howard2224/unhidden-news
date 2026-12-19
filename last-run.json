@@ -1,6 +1,7 @@
 {
-  "ran_at": "2026-12-19T22:02:11Z",
+  "ran_at": "2026-12-19T22:13:10Z",
   "picked_ids": [],
   "last_applied_batch": "2026-12-13T12:50Z",
-  "note": "no new picks batch (batch 2026-12-13T12:50Z was already entered)"
+  "note": "no new picks batch (batch 2026-12-13T12:50Z was already entered)",
+  "error": "no new picks batch (batch 2026-12-13T12:50Z was already entered); last batch entered 2026-12-13T22:54:25Z. The picking AI missed its run: see PICKS.md"
 }

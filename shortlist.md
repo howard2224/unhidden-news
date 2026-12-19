@@ -1,6 +1,6 @@
-# Unhidden News shortlist 2026-12-19T17:40Z
+# Unhidden News shortlist 2026-12-19T18:21Z
 
-Made 2026-12-19T17:40:42Z by the rules in `pipeline/rules.json` (no AI). 30 of 277 new finds. Full instructions: `PICKS.md` on the `main` branch.
+Made 2026-12-19T18:21:13Z by the rules in `pipeline/rules.json` (no AI). 30 of 272 new finds. Full instructions: `PICKS.md` on the `main` branch.
 
 ## Your job: pick up to 12 stories, best first
 
@@ -55,7 +55,17 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 
 ## Candidates (rule rank order, most hidden first)
 
-### 1. MACC probes diplomat over RM45m Nepal scandal, status of two businesspersons unclear
+### 1. 2027 Politics Watch: NDC survives court challenge as INEC, parties face fresh election concerns
+- key: `2d89a52b8dd620ca`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-19T17:20:30Z
+- carried by: Premium Times
+- link: https://www.premiumtimesng.com/news/headlines/933624-2027-politics-watch-ndc-survives-court-challenge-as-inec-parties-face-fresh-election-concerns.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2026/10/Mapping_Herbert_Wigwe_compressed-768x429.png
+- rule score: 11 (tier +4, controversy words +2, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: The top political stories include the APC’s call for an investigation into Mr Obi following a PREMIUM TIMES report on his asset declarations. Other developments include President Bola Tinubu’s cancellation of his scheduled Kano visit due to adverse weather, a planned petition by Yiaga Africa over campaign fundraising pledges, and concerns over the low representation of women in major parties’ presidential campaign structures The post 2027 Politics Watch: NDC survives court challenge as INEC, parties face fresh election concerns appeared first on Premium Times Nigeria .
+
+### 2. MACC probes diplomat over RM45m Nepal scandal, status of two businesspersons unclear
 - key: `92e6ed9211dde5e9`
 - source: Malaysiakini (ground), beat World & Underreported, published 2026-12-19T12:00:00Z
 - carried by: Malaysiakini
@@ -65,7 +75,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: A court case in Nepal implicates the diplomat in alleged unlawful fee collection from migrant workers.
 
-### 2. EXCLUSIVE: How Peter Obi declared fake bank account to Code of Conduct Bureau
+### 3. EXCLUSIVE: How Peter Obi declared fake bank account to Code of Conduct Bureau
 - key: `13add701a219faac`
 - source: Premium Times (ground), beat World & Underreported, published 2026-12-18T06:30:53Z
 - carried by: Premium Times
@@ -74,16 +84,6 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - rule score: 11 (tier +4, hidden words +2, controversy words +2, few outlets +2, photo +1)
 - status: Unconfirmed until checked
 - text: PREMIUM TIMES first became aware of the fake Peter Obi Account during its 2021 Pandora Papers investigation, which exposed the politician's secret multi-million offshore assets. The post EXCLUSIVE: How Peter Obi declared fake bank account to Code of Conduct Bureau appeared first on Premium Times Nigeria .
-
-### 3. 2027 Politics Watch: NDC survives court challenge as INEC, parties face fresh election concerns
-- key: `2d89a52b8dd620ca`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-19T17:20:30Z
-- carried by: Premium Times
-- link: https://www.premiumtimesng.com/news/headlines/933624-2027-politics-watch-ndc-survives-court-challenge-as-inec-parties-face-fresh-election-concerns.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2026/10/Mapping_Herbert_Wigwe_compressed-768x429.png
-- rule score: 11 (tier +4, controversy words +2, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: The top political stories include the APC’s call for an investigation into Mr Obi following a PREMIUM TIMES report on his asset declarations. Other developments include President Bola Tinubu’s cancellation of his scheduled Kano visit due to adverse weather, a planned petition by Yiaga Africa over campaign fundraising pledges, and concerns over the low representation of women in major parties’ presidential campaign structures The post 2027 Politics Watch: NDC survives court challenge as INEC, parties face fresh election concerns appeared first on Premium Times Nigeria .
 
 ### 4. Peter Obi concocted, declared 10-digit account to CCB years before banks adopted NUBAN
 - key: `271e17525a6fd9f4`
@@ -245,15 +245,15 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Amadou Kane Diallo, 47, a national of Senegal and former resident of Orange County, California, pleaded guilty to one count of violating the Foreign Corrupt Practices Act (FCPA) for paying bribes to Senegalese government officials to obtain a grant of land in Senegal worth millions of dollars.
 
-### 20. Behind the Blog: Internet Road Rage
-- key: `403707ebf5f69863`
-- source: 404 Media (investigative), beat Science & Tech, published 2026-12-18T17:50:58Z
-- carried by: 404 Media
-- link: https://www.404media.co/behind-the-blog-internet-road-rage/
-- photo: https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/flocknl-1.png
-- rule score: 7 (tier +3, few outlets +2, fresh +1, photo +1)
+### 20. Reclaiming Control: We’ve Launched a Zine!
+- key: `c8d56e893947b8a0`
+- source: EFF (independent), beat Science & Tech, published 2026-12-18T16:46:21Z
+- carried by: EFF
+- link: https://www.eff.org/deeplinks/2026/12/reclaiming-control-weve-launched-zine
+- photo: https://www.eff.org/files/banner_library/takebackctrlzine-banner.jpg
+- rule score: 7 (tier +2, controversy words +2, few outlets +2, photo +1)
 - status: Unconfirmed until checked
-- text: Who gets invited to the White House, and who gets raided by the FBI?
+- text: We’ve launched a zine ! That might sound like an anachronism at a time when all our essential services are being moved online—but this is exactly why we’re doing it. The zine was first presented earlier this year in collaboration with LUkmA at the " Privacy Index " exhibition in London, which tracked surveillance from lens-based observations to its contemporary form. The exhibition asked those attending to recognize patterns of self-censorship in the surveillance-heavy world, and explored what refusal will look like. Within that context, we created a zine to help walk you through a few simple steps that can go a long way in refusing these systems, protecting your privacy, and building an online space that feels as free and safe as speaking with people close to you in real life. The zine walks you through taking back control when: Sending messages online Posting on social media Online...
 
 ### 21. SEC Rescinds Regulation NMS Rules 611 and 610(e)
 - key: `23c315e3cbccb649`
@@ -275,15 +275,15 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Hussein Fadl Osman, 66, formerly of Falls Church, Virginia, and a naturalized U.S. citizen pleaded guilty to a money laundering conspiracy involving the theft of health care funds managed by the State of Kuwait Embassy to the United States in Washington, D.C.
 
-### 23. Reclaiming Control: We’ve Launched a Zine!
-- key: `c8d56e893947b8a0`
-- source: EFF (independent), beat Science & Tech, published 2026-12-18T16:46:21Z
-- carried by: EFF
-- link: https://www.eff.org/deeplinks/2026/12/reclaiming-control-weve-launched-zine
-- photo: https://www.eff.org/files/banner_library/takebackctrlzine-banner.jpg
+### 23. Science retracts high-profile paper from Sabatini lab after MIT investigation
+- key: `49b06c2758a70242`
+- source: Retraction Watch (independent), beat Science & Tech, published 2026-12-17T19:00:00Z
+- carried by: Retraction Watch
+- link: https://retractionwatch.com/2026/12/17/science-retraction-gregory-wyant-david-sabatini-mit-whitehead-ribophagy/
+- photo: https://retractionwatch.com/wp-content/uploads/2026/12/Science-cover-Volume-360-Issue-6390-18-May-2018-.jpg
 - rule score: 7 (tier +2, controversy words +2, few outlets +2, photo +1)
 - status: Unconfirmed until checked
-- text: We’ve launched a zine ! That might sound like an anachronism at a time when all our essential services are being moved online—but this is exactly why we’re doing it. The zine was first presented earlier this year in collaboration with LUkmA at the " Privacy Index " exhibition in London, which tracked surveillance from lens-based observations to its contemporary form. The exhibition asked those attending to recognize patterns of self-censorship in the surveillance-heavy world, and explored what refusal will look like. Within that context, we created a zine to help walk you through a few simple steps that can go a long way in refusing these systems, protecting your privacy, and building an online space that feels as free and safe as speaking with people close to you in real life. The zine walks you through taking back control when: Sending messages online Posting on social media Online...
+- text: Science has retracted a 2018 paper from the former lab of David Sabatini, a prominent physician-scientist previously at MIT and the Whitehead Institute who resigned in 2021 amid allegations of sexual harassment, and won a $6 million defamation case against his accuser. The retraction comes after a three-year investigation by the institutions. The study found … Continue reading Science retracts high-profile paper from Sabatini lab after MIT investigation
 
 ### 24. Massachusetts Regulators Consider Reforms to Sports Betting VIP Programs
 - key: `440b65b57b6f52ee`
@@ -295,17 +295,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The post Massachusetts Regulators Consider Reforms to Sports Betting VIP Programs appeared first on ProPublica .
 
-### 25. Science retracts high-profile paper from Sabatini lab after MIT investigation
-- key: `49b06c2758a70242`
-- source: Retraction Watch (independent), beat Science & Tech, published 2026-12-17T19:00:00Z
-- carried by: Retraction Watch
-- link: https://retractionwatch.com/2026/12/17/science-retraction-gregory-wyant-david-sabatini-mit-whitehead-ribophagy/
-- photo: https://retractionwatch.com/wp-content/uploads/2026/12/Science-cover-Volume-360-Issue-6390-18-May-2018-.jpg
-- rule score: 7 (tier +2, controversy words +2, few outlets +2, photo +1)
-- status: Unconfirmed until checked
-- text: Science has retracted a 2018 paper from the former lab of David Sabatini, a prominent physician-scientist previously at MIT and the Whitehead Institute who resigned in 2021 amid allegations of sexual harassment, and won a $6 million defamation case against his accuser. The retraction comes after a three-year investigation by the institutions. The study found … Continue reading Science retracts high-profile paper from Sabatini lab after MIT investigation
-
-### 26. Hegseth Orders Military Officers to Invoke God in Their Oaths — Even If They Don’t Believe in One
+### 25. Hegseth Orders Military Officers to Invoke God in Their Oaths — Even If They Don’t Believe in One
 - key: `b9766d0f0c8ca3aa`
 - source: The Intercept (investigative), beat Money & Power, published 2026-12-18T19:39:46Z
 - carried by: The Intercept
@@ -315,7 +305,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Christians and nonbelievers alike opposed a new requirement for military oaths to include “so help me God,” a directive that reverses long established military practice. The post Hegseth Orders Military Officers to Invoke God in Their Oaths — Even If They Don’t Believe in One appeared first on The Intercept .
 
-### 27. Belgium Seizes Up to 6,500 Artworks in Forgery Probe
+### 26. Belgium Seizes Up to 6,500 Artworks in Forgery Probe
 - key: `b84320332c113c2c`
 - source: OCCRP (investigative), beat Money & Power, published 2026-12-18T15:30:00Z
 - carried by: OCCRP
@@ -325,7 +315,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Experts examining a Picasso exhibition in northwestern France found that nearly every piece they inspected was fake, prompting raids in Belgium that uncovered thousands of artworks and blank certificates of authenticity.
 
-### 28. Jaime Castle and Patricia Mentas
+### 27. Jaime Castle and Patricia Mentas
 - key: `df039b355cd535b0`
 - source: SEC litigation releases (primary), beat Courts & Filings, published 2026-12-18T20:34:28Z
 - carried by: SEC litigation releases
@@ -334,6 +324,16 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - rule score: 6 (tier +3, few outlets +2, fresh +1)
 - status: Unconfirmed until checked
 - text: Jaime Castle and Patricia Mentas
+
+### 28. The Copyright Office Belongs in a Library, Not in the President’s Hands
+- key: `f7a533a1f273037e`
+- source: EFF (independent), beat Science & Tech, published 2026-12-18T20:11:08Z
+- carried by: EFF
+- link: https://www.eff.org/deeplinks/2026/12/copyright-office-belongs-library-not-presidents-hands
+- photo: https://www.eff.org/files/banner_library/copyright-orange_0.png
+- rule score: 6 (tier +2, few outlets +2, fresh +1, photo +1)
+- status: Unconfirmed until checked
+- text: Congress has handed the president control over the U.S. Copyright Office, a change that big entertainment and publishing companies have been pushing for more than a decade, and that EFF has opposed just as long . The change was included in a last-minute funding bill passed last week and signed by President Trump on Dec. 12 . Getting the Copyright Office away from its current overseer, the Library of Congress, has been on the wishlist of big content companies for a long time. That’s because the Library of Congress doesn’t work for them—it works for the people. The Library’s stated mission is “to further the progress of knowledge and creativity for the benefit of the American people.” Since the purpose of copyright set out in the Constitution is “to promote the Progress of Science and useful Arts,” having it part of the Library is sensible. It’s been there for 156 years . In 2015, the...
 
 ### 29. Kenneth Thom
 - key: `b5f7e4007aba2e53`
@@ -345,13 +345,13 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Kenneth Thom
 
-### 30. The Copyright Office Belongs in a Library, Not in the President’s Hands
-- key: `f7a533a1f273037e`
-- source: EFF (independent), beat Science & Tech, published 2026-12-18T20:11:08Z
-- carried by: EFF
-- link: https://www.eff.org/deeplinks/2026/12/copyright-office-belongs-library-not-presidents-hands
-- photo: https://www.eff.org/files/banner_library/copyright-orange_0.png
-- rule score: 6 (tier +2, few outlets +2, fresh +1, photo +1)
+### 30. Behind the Blog: Internet Road Rage
+- key: `403707ebf5f69863`
+- source: 404 Media (investigative), beat Science & Tech, published 2026-12-18T17:50:58Z
+- carried by: 404 Media
+- link: https://www.404media.co/behind-the-blog-internet-road-rage/
+- photo: https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/flocknl-1.png
+- rule score: 6 (tier +3, few outlets +2, photo +1)
 - status: Unconfirmed until checked
-- text: Congress has handed the president control over the U.S. Copyright Office, a change that big entertainment and publishing companies have been pushing for more than a decade, and that EFF has opposed just as long . The change was included in a last-minute funding bill passed last week and signed by President Trump on Dec. 12 . Getting the Copyright Office away from its current overseer, the Library of Congress, has been on the wishlist of big content companies for a long time. That’s because the Library of Congress doesn’t work for them—it works for the people. The Library’s stated mission is “to further the progress of knowledge and creativity for the benefit of the American people.” Since the purpose of copyright set out in the Constitution is “to promote the Progress of Science and useful Arts,” having it part of the Library is sensible. It’s been there for 156 years . In 2015, the...
+- text: Who gets invited to the White House, and who gets raided by the FBI?
 

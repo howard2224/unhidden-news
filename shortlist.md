@@ -1,6 +1,6 @@
-# Unhidden News shortlist 2026-12-19T22:02Z
+# Unhidden News shortlist 2026-12-19T22:13Z
 
-Made 2026-12-19T22:02:05Z by the rules in `pipeline/rules.json` (no AI). 30 of 266 new finds. Full instructions: `PICKS.md` on the `main` branch.
+Made 2026-12-19T22:13:04Z by the rules in `pipeline/rules.json` (no AI). 30 of 266 new finds. Full instructions: `PICKS.md` on the `main` branch.
 
 ## Your job: pick up to 12 stories, best first
 
@@ -65,7 +65,17 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The top political stories include the APC’s call for an investigation into Mr Obi following a PREMIUM TIMES report on his asset declarations. Other developments include President Bola Tinubu’s cancellation of his scheduled Kano visit due to adverse weather, a planned petition by Yiaga Africa over campaign fundraising pledges, and concerns over the low representation of women in major parties’ presidential campaign structures The post 2027 Politics Watch: NDC survives court challenge as INEC, parties face fresh election concerns appeared first on Premium Times Nigeria .
 
-### 2. MACC probes diplomat over RM45m Nepal scandal, status of two businesspersons unclear
+### 2. Nigerian National Charged with Three Counts of Naturalization Fraud
+- key: `4c95df050cd5eaa6`
+- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-19T12:00:00Z
+- carried by: U.S. Department of Justice
+- link: https://www.justice.gov/opa/pr/nigerian-national-charged-three-counts-naturalization-fraud
+- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
+- rule score: 11 (tier +3, controversy words +3, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: A federal grand jury in the Northern District of Georgia returned a three-count criminal indictment charging Oluwole Dominic Olomo, a Nigerian National, with one count of unlawful procurement of naturalization and two counts of unlawful procurement of naturalization by an ineligible person, announced the Justice Department.
+
+### 3. MACC probes diplomat over RM45m Nepal scandal, status of two businesspersons unclear
 - key: `92e6ed9211dde5e9`
 - source: Malaysiakini (ground), beat World & Underreported, published 2026-12-19T12:00:00Z
 - carried by: Malaysiakini
@@ -75,7 +85,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: A court case in Nepal implicates the diplomat in alleged unlawful fee collection from migrant workers.
 
-### 3. EXCLUSIVE: How Peter Obi declared fake bank account to Code of Conduct Bureau
+### 4. EXCLUSIVE: How Peter Obi declared fake bank account to Code of Conduct Bureau
 - key: `13add701a219faac`
 - source: Premium Times (ground), beat World & Underreported, published 2026-12-18T06:30:53Z
 - carried by: Premium Times
@@ -84,16 +94,6 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - rule score: 11 (tier +4, hidden words +2, controversy words +2, few outlets +2, photo +1)
 - status: Unconfirmed until checked
 - text: PREMIUM TIMES first became aware of the fake Peter Obi Account during its 2021 Pandora Papers investigation, which exposed the politician's secret multi-million offshore assets. The post EXCLUSIVE: How Peter Obi declared fake bank account to Code of Conduct Bureau appeared first on Premium Times Nigeria .
-
-### 4. Nigerian National Charged with Three Counts of Naturalization Fraud
-- key: `4c95df050cd5eaa6`
-- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-19T12:00:00Z
-- carried by: U.S. Department of Justice
-- link: https://www.justice.gov/opa/pr/nigerian-national-charged-three-counts-naturalization-fraud
-- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
-- rule score: 11 (tier +3, controversy words +3, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: A federal grand jury in the Northern District of Georgia returned a three-count criminal indictment charging Oluwole Dominic Olomo, a Nigerian National, with one count of unlawful procurement of naturalization and two counts of unlawful procurement of naturalization by an ineligible person, announced the Justice Department.
 
 ### 5. Peter Obi concocted, declared 10-digit account to CCB years before banks adopted NUBAN
 - key: `271e17525a6fd9f4`

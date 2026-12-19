@@ -1,6 +1,6 @@
-# Unhidden News shortlist 2026-12-19T18:21Z
+# Unhidden News shortlist 2026-12-19T22:02Z
 
-Made 2026-12-19T18:21:13Z by the rules in `pipeline/rules.json` (no AI). 30 of 272 new finds. Full instructions: `PICKS.md` on the `main` branch.
+Made 2026-12-19T22:02:05Z by the rules in `pipeline/rules.json` (no AI). 30 of 266 new finds. Full instructions: `PICKS.md` on the `main` branch.
 
 ## Your job: pick up to 12 stories, best first
 
@@ -85,7 +85,17 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: PREMIUM TIMES first became aware of the fake Peter Obi Account during its 2021 Pandora Papers investigation, which exposed the politician's secret multi-million offshore assets. The post EXCLUSIVE: How Peter Obi declared fake bank account to Code of Conduct Bureau appeared first on Premium Times Nigeria .
 
-### 4. Peter Obi concocted, declared 10-digit account to CCB years before banks adopted NUBAN
+### 4. Nigerian National Charged with Three Counts of Naturalization Fraud
+- key: `4c95df050cd5eaa6`
+- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-19T12:00:00Z
+- carried by: U.S. Department of Justice
+- link: https://www.justice.gov/opa/pr/nigerian-national-charged-three-counts-naturalization-fraud
+- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
+- rule score: 11 (tier +3, controversy words +3, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: A federal grand jury in the Northern District of Georgia returned a three-count criminal indictment charging Oluwole Dominic Olomo, a Nigerian National, with one count of unlawful procurement of naturalization and two counts of unlawful procurement of naturalization by an ineligible person, announced the Justice Department.
+
+### 5. Peter Obi concocted, declared 10-digit account to CCB years before banks adopted NUBAN
 - key: `271e17525a6fd9f4`
 - source: Premium Times (ground), beat World & Underreported, published 2026-12-19T11:58:40Z
 - carried by: Premium Times
@@ -95,7 +105,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Peter Obi declared account number 2280700013 in Fidelity Bank. An investigation shows the account never existed. The post Peter Obi concocted, declared 10-digit account to CCB years before banks adopted NUBAN appeared first on Premium Times Nigeria .
 
-### 5. Journalist's latest book revisits 1MDB, China's alleged influence
+### 6. Journalist's latest book revisits 1MDB, China's alleged influence
 - key: `64210445fc3cd6c2`
 - source: Malaysiakini (ground), beat World & Underreported, published 2026-12-18T23:00:00Z
 - carried by: Malaysiakini
@@ -104,16 +114,6 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - rule score: 10 (tier +4, controversy words +2, few outlets +2, fresh +1, photo +1)
 - status: Unconfirmed until checked
 - text: Rewcastle-Brown revisits the scandal with additional information from investigations and court proceedings.
-
-### 6. Katsina APC regrets reported death at campaign rally, says it’s unfortunate
-- key: `17912351d3c0ec80`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-18T20:17:54Z
-- carried by: Premium Times
-- link: https://www.premiumtimesng.com/regional/nwest/933472-katsina-apc-regrets-reported-death-at-campaign-rally-says-its-unfortunate.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2026/12/972103363_1731248155012697_8830107032168937145_n.jpg
-- rule score: 10 (tier +4, hidden words +1, controversy words +1, few outlets +2, fresh +1, photo +1)
-- status: Unconfirmed until checked
-- text: Mr Inuwa, a former secretary to the Katsina State government, spoke in Hausa on Thursday at a press conference marking the end of the party’s mobilisation tour of the state’s 34 local government areas. He also issued a written address praying for the deceased and the recovery of those injured. The post Katsina APC regrets reported death at campaign rally, says it’s unfortunate appeared first on Premium Times Nigeria .
 
 ### 7. High Court dismisses RM30m suit against businessperson, wife
 - key: `d3f954a8ae02ac8e`
@@ -155,7 +155,17 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Drop Site Latin America: December 19, 2026
 
-### 11. Dog and Human Behavior Come From the Same Genes, Scientists Discover
+### 11. 'Speech-restricting' laws used 302 times this year, says press group
+- key: `555392130dfd79a0`
+- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-19T10:59:26Z
+- carried by: Malaysiakini
+- link: https://www.malaysiakini.com/news/916846-speech-restricting-laws-used-302-times-this-year-says-press-group
+- photo: https://s.malaysiakini.com/i/xsZdVFudsKPH9ZRhSZKYZIsK2W4=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2021/05/4e262636f999782922a9bbb076436c63.jpg
+- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: CIJ says the number was from its own monitoring as govt agencies refused to share data.
+
+### 12. Dog and Human Behavior Come From the Same Genes, Scientists Discover
 - key: `7f6831d14f2e0488`
 - source: 404 Media (investigative), beat Science & Tech, published 2026-12-19T12:00:00Z
 - carried by: 404 Media
@@ -165,7 +175,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Scientists observed the behavior of more than 1,000 retrievers, and then sequenced their genomes. The results reveal correlations between genes governing human and dog personality traits.
 
-### 12. “Hard to Put into Words”: Richard Glossip’s 30-Year Nightmare Is Over
+### 13. “Hard to Put into Words”: Richard Glossip’s 30-Year Nightmare Is Over
 - key: `e90292ca2dd5dbcd`
 - source: The Intercept (investigative), beat Money & Power, published 2026-12-19T16:47:22Z
 - carried by: The Intercept
@@ -175,7 +185,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: After an emotional hearing where he was given time served, Glossip described his plea deal as “an act of survival.” The post “Hard to Put into Words”: Richard Glossip’s 30-Year Nightmare Is Over appeared first on The Intercept .
 
-### 13. Los Angeles Woman Pleads Guilty to $9M Laboratory Testing Fraud Targeting Medicare
+### 14. Los Angeles Woman Pleads Guilty to $9M Laboratory Testing Fraud Targeting Medicare
 - key: `bb287e6b65e73d2c`
 - source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-18T12:00:00Z
 - carried by: U.S. Department of Justice
@@ -185,7 +195,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: A Los Angeles woman pleaded guilty today to engaging in a $9 million laboratory testing fraud in which she falsified medical professionals’ signatures to facilitate a laboratory’s false claims to Medicare.
 
-### 14. From AI to Imperial Decline, Infrastructure Tells the Story
+### 15. From AI to Imperial Decline, Infrastructure Tells the Story
 - key: `55b018927951eadf`
 - source: The Intercept (investigative), beat Money & Power, published 2026-12-19T11:00:00Z
 - carried by: The Intercept
@@ -195,25 +205,15 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Infrastructure is everything. It’s also the biggest elephant in the room. The post From AI to Imperial Decline, Infrastructure Tells the Story appeared first on The Intercept .
 
-### 15. “We’re Not Going to Lose Any Fight”: Inside the Mind of the Border Patrol Agent Who Shot a Chicago Woman
-- key: `a575f1bc96d9679e`
-- source: ProPublica (investigative), beat Money & Power, published 2026-12-19T10:00:00Z
-- carried by: ProPublica
-- link: https://www.propublica.org/article/border-patrol-agent-charles-exum-marimar-martinez-chicago
-- photo: https://www.propublica.org/wp-content/uploads/2026/12/AP26025564302490-SOCIAL_maxHeight_3000_maxWidth_3000.jpg?resize=2000,1050
-- rule score: 8 (tier +3, few outlets +2, fresh +2, photo +1)
+### 16. Reclaiming Control: We’ve Launched a Zine!
+- key: `c8d56e893947b8a0`
+- source: EFF (independent), beat Science & Tech, published 2026-12-18T16:46:21Z
+- carried by: EFF
+- link: https://www.eff.org/deeplinks/2026/12/reclaiming-control-weve-launched-zine
+- photo: https://www.eff.org/files/banner_library/takebackctrlzine-banner.jpg
+- rule score: 7 (tier +2, controversy words +2, few outlets +2, photo +1)
 - status: Unconfirmed until checked
-- text: The post “We’re Not Going to Lose Any Fight”: Inside the Mind of the Border Patrol Agent Who Shot a Chicago Woman appeared first on ProPublica .
-
-### 16. Heart researcher who won retraction reversal continues legal fight against university
-- key: `8efc2b0ec4d231b2`
-- source: Retraction Watch (independent), beat Science & Tech, published 2026-12-18T21:22:21Z
-- carried by: Retraction Watch
-- link: https://retractionwatch.com/2026/12/18/norman-wang-journal-american-heart-association-dei-affirmative-action-retraction-reversal/
-- photo: https://retractionwatch.com/wp-content/uploads/2026/12/wang-jaha-2020-retracted.png
-- rule score: 7 (tier +2, controversy words +1, few outlets +2, fresh +1, photo +1)
-- status: Unconfirmed until checked
-- text: A University of Pittsburgh researcher who fought to have his retraction overturned — and prevailed — says the nearly 7-year legal battle to clear his name is far from over. The university stripped cardiologist Norman Wang of his role as a fellowship director and restricted his teaching roles following backlash from a 2020 article he … Continue reading Heart researcher who won retraction reversal continues legal fight against university
+- text: We’ve launched a zine ! That might sound like an anachronism at a time when all our essential services are being moved online—but this is exactly why we’re doing it. The zine was first presented earlier this year in collaboration with LUkmA at the " Privacy Index " exhibition in London, which tracked surveillance from lens-based observations to its contemporary form. The exhibition asked those attending to recognize patterns of self-censorship in the surveillance-heavy world, and explored what refusal will look like. Within that context, we created a zine to help walk you through a few simple steps that can go a long way in refusing these systems, protecting your privacy, and building an online space that feels as free and safe as speaking with people close to you in real life. The zine walks you through taking back control when: Sending messages online Posting on social media Online...
 
 ### 17. Washington State Man Sentenced for Receipt and Distribution of Child Sexual Abuse Material
 - key: `85f0c62d0806a6ea`
@@ -225,15 +225,15 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Jay W. Finch, 59, was sentenced to 17 years in prison and lifetime supervised release for distribution, receipt, and possession of child sexual abuse material (CSAM).
 
-### 18. Flock To Delete Records That Show What Cops Use Flock For
-- key: `f26c40d5f9c88ec9`
-- source: 404 Media (investigative), beat Science & Tech, published 2026-12-18T19:57:34Z
-- carried by: 404 Media
-- link: https://www.404media.co/flock-to-delete-records-that-show-what-cops-use-flock-for/
-- photo: https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/FLOCK-04.jpg
+### 18. “We’re Not Going to Lose Any Fight”: Inside the Mind of the Border Patrol Agent Who Shot a Chicago Woman
+- key: `a575f1bc96d9679e`
+- source: ProPublica (investigative), beat Money & Power, published 2026-12-19T10:00:00Z
+- carried by: ProPublica
+- link: https://www.propublica.org/article/border-patrol-agent-charles-exum-marimar-martinez-chicago
+- photo: https://www.propublica.org/wp-content/uploads/2026/12/AP26025564302490-SOCIAL_maxHeight_3000_maxWidth_3000.jpg?resize=2000,1050
 - rule score: 7 (tier +3, few outlets +2, fresh +1, photo +1)
 - status: Unconfirmed until checked
-- text: The move is to comply with individual state law, but the deletion will impact all records held by Flock which show communities what cops are using the ALPR cameras for.
+- text: The post “We’re Not Going to Lose Any Fight”: Inside the Mind of the Border Patrol Agent Who Shot a Chicago Woman appeared first on ProPublica .
 
 ### 19. Senegalese Businessman Pleads Guilty to Bribing Foreign Government Official for Lucrative Land Grant
 - key: `04988d409d4f2839`
@@ -245,67 +245,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Amadou Kane Diallo, 47, a national of Senegal and former resident of Orange County, California, pleaded guilty to one count of violating the Foreign Corrupt Practices Act (FCPA) for paying bribes to Senegalese government officials to obtain a grant of land in Senegal worth millions of dollars.
 
-### 20. Reclaiming Control: We’ve Launched a Zine!
-- key: `c8d56e893947b8a0`
-- source: EFF (independent), beat Science & Tech, published 2026-12-18T16:46:21Z
-- carried by: EFF
-- link: https://www.eff.org/deeplinks/2026/12/reclaiming-control-weve-launched-zine
-- photo: https://www.eff.org/files/banner_library/takebackctrlzine-banner.jpg
-- rule score: 7 (tier +2, controversy words +2, few outlets +2, photo +1)
-- status: Unconfirmed until checked
-- text: We’ve launched a zine ! That might sound like an anachronism at a time when all our essential services are being moved online—but this is exactly why we’re doing it. The zine was first presented earlier this year in collaboration with LUkmA at the " Privacy Index " exhibition in London, which tracked surveillance from lens-based observations to its contemporary form. The exhibition asked those attending to recognize patterns of self-censorship in the surveillance-heavy world, and explored what refusal will look like. Within that context, we created a zine to help walk you through a few simple steps that can go a long way in refusing these systems, protecting your privacy, and building an online space that feels as free and safe as speaking with people close to you in real life. The zine walks you through taking back control when: Sending messages online Posting on social media Online...
-
-### 21. SEC Rescinds Regulation NMS Rules 611 and 610(e)
-- key: `23c315e3cbccb649`
-- source: SEC (primary), beat Money & Power, published 2026-12-18T21:12:39Z
-- carried by: SEC
-- link: https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e
-- photo: https://www.sec.gov/files/styles/open_graph/public/images/social-media-card-press-release.png?itok=1Ho6-daG
-- rule score: 7 (tier +3, few outlets +2, fresh +1, photo +1)
-- status: Unconfirmed until checked
-- text: The Securities and Exchange Commission today adopted amendments to rescind Rules 611 and 610(e) of Regulation NMS.Rule 611 of Regulation NMS restricted trade-throughs for all national market system stocks. Rule 610(e) contains restrictions on locking and…
-
-### 22. Virginia Man Pleads Guilty to Helping Steal Kuwaiti Government Health Care Funds
-- key: `de21ad447896900c`
-- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-18T12:00:00Z
-- carried by: U.S. Department of Justice
-- link: https://www.justice.gov/opa/pr/virginia-man-pleads-guilty-helping-steal-kuwaiti-government-health-care-funds
-- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
-- rule score: 7 (tier +3, controversy words +1, few outlets +2, photo +1)
-- status: Unconfirmed until checked
-- text: Hussein Fadl Osman, 66, formerly of Falls Church, Virginia, and a naturalized U.S. citizen pleaded guilty to a money laundering conspiracy involving the theft of health care funds managed by the State of Kuwait Embassy to the United States in Washington, D.C.
-
-### 23. Science retracts high-profile paper from Sabatini lab after MIT investigation
-- key: `49b06c2758a70242`
-- source: Retraction Watch (independent), beat Science & Tech, published 2026-12-17T19:00:00Z
-- carried by: Retraction Watch
-- link: https://retractionwatch.com/2026/12/17/science-retraction-gregory-wyant-david-sabatini-mit-whitehead-ribophagy/
-- photo: https://retractionwatch.com/wp-content/uploads/2026/12/Science-cover-Volume-360-Issue-6390-18-May-2018-.jpg
-- rule score: 7 (tier +2, controversy words +2, few outlets +2, photo +1)
-- status: Unconfirmed until checked
-- text: Science has retracted a 2018 paper from the former lab of David Sabatini, a prominent physician-scientist previously at MIT and the Whitehead Institute who resigned in 2021 amid allegations of sexual harassment, and won a $6 million defamation case against his accuser. The retraction comes after a three-year investigation by the institutions. The study found … Continue reading Science retracts high-profile paper from Sabatini lab after MIT investigation
-
-### 24. Massachusetts Regulators Consider Reforms to Sports Betting VIP Programs
-- key: `440b65b57b6f52ee`
-- source: ProPublica (investigative), beat Money & Power, published 2026-12-18T20:50:00Z
-- carried by: ProPublica
-- link: https://www.propublica.org/article/massachusetts-gaming-commission-reform-proposal-sports-betting
-- photo: https://www.propublica.org/wp-content/uploads/2026/12/toned260528_Park_Tennis_Spurs.01_57_37_04.Still002.jpg?resize=2000,1333
-- rule score: 7 (tier +3, few outlets +2, fresh +1, photo +1)
-- status: Unconfirmed until checked
-- text: The post Massachusetts Regulators Consider Reforms to Sports Betting VIP Programs appeared first on ProPublica .
-
-### 25. Hegseth Orders Military Officers to Invoke God in Their Oaths — Even If They Don’t Believe in One
-- key: `b9766d0f0c8ca3aa`
-- source: The Intercept (investigative), beat Money & Power, published 2026-12-18T19:39:46Z
-- carried by: The Intercept
-- link: https://theintercept.com/2026/12/18/hegseth-military-religious-god-oath/
-- photo: https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2304436276-e1797618056948.jpg?fit=6618%2C3310
-- rule score: 7 (tier +3, few outlets +2, fresh +1, photo +1)
-- status: Unconfirmed until checked
-- text: Christians and nonbelievers alike opposed a new requirement for military oaths to include “so help me God,” a directive that reverses long established military practice. The post Hegseth Orders Military Officers to Invoke God in Their Oaths — Even If They Don’t Believe in One appeared first on The Intercept .
-
-### 26. Belgium Seizes Up to 6,500 Artworks in Forgery Probe
+### 20. Belgium Seizes Up to 6,500 Artworks in Forgery Probe
 - key: `b84320332c113c2c`
 - source: OCCRP (investigative), beat Money & Power, published 2026-12-18T15:30:00Z
 - carried by: OCCRP
@@ -315,37 +255,47 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Experts examining a Picasso exhibition in northwestern France found that nearly every piece they inspected was fake, prompting raids in Belgium that uncovered thousands of artworks and blank certificates of authenticity.
 
-### 27. Jaime Castle and Patricia Mentas
-- key: `df039b355cd535b0`
-- source: SEC litigation releases (primary), beat Courts & Filings, published 2026-12-18T20:34:28Z
-- carried by: SEC litigation releases
-- link: https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26726
-- photo: none
-- rule score: 6 (tier +3, few outlets +2, fresh +1)
+### 21. Virginia Man Pleads Guilty to Helping Steal Kuwaiti Government Health Care Funds
+- key: `de21ad447896900c`
+- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-18T12:00:00Z
+- carried by: U.S. Department of Justice
+- link: https://www.justice.gov/opa/pr/virginia-man-pleads-guilty-helping-steal-kuwaiti-government-health-care-funds
+- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
+- rule score: 7 (tier +3, controversy words +1, few outlets +2, photo +1)
 - status: Unconfirmed until checked
-- text: Jaime Castle and Patricia Mentas
+- text: Hussein Fadl Osman, 66, formerly of Falls Church, Virginia, and a naturalized U.S. citizen pleaded guilty to a money laundering conspiracy involving the theft of health care funds managed by the State of Kuwait Embassy to the United States in Washington, D.C.
 
-### 28. The Copyright Office Belongs in a Library, Not in the President’s Hands
-- key: `f7a533a1f273037e`
-- source: EFF (independent), beat Science & Tech, published 2026-12-18T20:11:08Z
-- carried by: EFF
-- link: https://www.eff.org/deeplinks/2026/12/copyright-office-belongs-library-not-presidents-hands
-- photo: https://www.eff.org/files/banner_library/copyright-orange_0.png
-- rule score: 6 (tier +2, few outlets +2, fresh +1, photo +1)
+### 22. Millions of Renters Could Benefit From $360M in Settlements Over Alleged Price-Fixing Scheme
+- key: `6bfebbe05c6f2155`
+- source: ProPublica (investigative), beat Money & Power, published 2026-12-17T23:00:00Z
+- carried by: ProPublica
+- link: https://www.propublica.org/article/realpage-yieldstar-rent-landlord-price-fixing-settlement
+- photo: https://www.propublica.org/wp-content/uploads/2026/12/AP17153711035627_maxHeight_3000_maxWidth_3000.jpg?resize=2000,1333
+- rule score: 7 (tier +3, controversy words +1, few outlets +2, photo +1)
 - status: Unconfirmed until checked
-- text: Congress has handed the president control over the U.S. Copyright Office, a change that big entertainment and publishing companies have been pushing for more than a decade, and that EFF has opposed just as long . The change was included in a last-minute funding bill passed last week and signed by President Trump on Dec. 12 . Getting the Copyright Office away from its current overseer, the Library of Congress, has been on the wishlist of big content companies for a long time. That’s because the Library of Congress doesn’t work for them—it works for the people. The Library’s stated mission is “to further the progress of knowledge and creativity for the benefit of the American people.” Since the purpose of copyright set out in the Constitution is “to promote the Progress of Science and useful Arts,” having it part of the Library is sensible. It’s been there for 156 years . In 2015, the...
+- text: The post Millions of Renters Could Benefit From $360M in Settlements Over Alleged Price-Fixing Scheme appeared first on ProPublica .
 
-### 29. Kenneth Thom
-- key: `b5f7e4007aba2e53`
-- source: SEC litigation releases (primary), beat Courts & Filings, published 2026-12-18T20:29:36Z
-- carried by: SEC litigation releases
-- link: https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26725
-- photo: none
-- rule score: 6 (tier +3, few outlets +2, fresh +1)
+### 23. Heart researcher who won retraction reversal continues legal fight against university
+- key: `8efc2b0ec4d231b2`
+- source: Retraction Watch (independent), beat Science & Tech, published 2026-12-18T21:22:21Z
+- carried by: Retraction Watch
+- link: https://retractionwatch.com/2026/12/18/norman-wang-journal-american-heart-association-dei-affirmative-action-retraction-reversal/
+- photo: https://retractionwatch.com/wp-content/uploads/2026/12/wang-jaha-2020-retracted.png
+- rule score: 6 (tier +2, controversy words +1, few outlets +2, photo +1)
 - status: Unconfirmed until checked
-- text: Kenneth Thom
+- text: A University of Pittsburgh researcher who fought to have his retraction overturned — and prevailed — says the nearly 7-year legal battle to clear his name is far from over. The university stripped cardiologist Norman Wang of his role as a fellowship director and restricted his teaching roles following backlash from a 2020 article he … Continue reading Heart researcher who won retraction reversal continues legal fight against university
 
-### 30. Behind the Blog: Internet Road Rage
+### 24. Flock To Delete Records That Show What Cops Use Flock For
+- key: `f26c40d5f9c88ec9`
+- source: 404 Media (investigative), beat Science & Tech, published 2026-12-18T19:57:34Z
+- carried by: 404 Media
+- link: https://www.404media.co/flock-to-delete-records-that-show-what-cops-use-flock-for/
+- photo: https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/FLOCK-04.jpg
+- rule score: 6 (tier +3, few outlets +2, photo +1)
+- status: Unconfirmed until checked
+- text: The move is to comply with individual state law, but the deletion will impact all records held by Flock which show communities what cops are using the ALPR cameras for.
+
+### 25. Behind the Blog: Internet Road Rage
 - key: `403707ebf5f69863`
 - source: 404 Media (investigative), beat Science & Tech, published 2026-12-18T17:50:58Z
 - carried by: 404 Media
@@ -354,4 +304,54 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - rule score: 6 (tier +3, few outlets +2, photo +1)
 - status: Unconfirmed until checked
 - text: Who gets invited to the White House, and who gets raided by the FBI?
+
+### 26. South Carolina County Bypasses Moratorium, Approves 3 New Data Centers
+- key: `20d8596f27f94738`
+- source: 404 Media (investigative), beat Science & Tech, published 2026-12-18T14:41:11Z
+- carried by: 404 Media
+- link: https://www.404media.co/south-carolina-county-bypasses-moratorium-approves-3-new-data-centers/
+- photo: https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/Screenshot-2026-12-18-093814-1.png
+- rule score: 6 (tier +3, few outlets +2, photo +1)
+- status: Unconfirmed until checked
+- text: Citizens turned out wearing Santa hats in Spartanburg to demand the county council stop three data canter projects.
+
+### 27. SEC Rescinds Regulation NMS Rules 611 and 610(e)
+- key: `23c315e3cbccb649`
+- source: SEC (primary), beat Money & Power, published 2026-12-18T21:12:39Z
+- carried by: SEC
+- link: https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e
+- photo: https://www.sec.gov/files/styles/open_graph/public/images/social-media-card-press-release.png?itok=1Ho6-daG
+- rule score: 6 (tier +3, few outlets +2, photo +1)
+- status: Unconfirmed until checked
+- text: The Securities and Exchange Commission today adopted amendments to rescind Rules 611 and 610(e) of Regulation NMS.Rule 611 of Regulation NMS restricted trade-throughs for all national market system stocks. Rule 610(e) contains restrictions on locking and…
+
+### 28. Jaime Castle and Patricia Mentas
+- key: `df039b355cd535b0`
+- source: SEC litigation releases (primary), beat Courts & Filings, published 2026-12-18T20:34:28Z
+- carried by: SEC litigation releases
+- link: https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26726
+- photo: none
+- rule score: 5 (tier +3, few outlets +2)
+- status: Unconfirmed until checked
+- text: Jaime Castle and Patricia Mentas
+
+### 29. The Copyright Office Belongs in a Library, Not in the President’s Hands
+- key: `f7a533a1f273037e`
+- source: EFF (independent), beat Science & Tech, published 2026-12-18T20:11:08Z
+- carried by: EFF
+- link: https://www.eff.org/deeplinks/2026/12/copyright-office-belongs-library-not-presidents-hands
+- photo: https://www.eff.org/files/banner_library/copyright-orange_0.png
+- rule score: 5 (tier +2, few outlets +2, photo +1)
+- status: Unconfirmed until checked
+- text: Congress has handed the president control over the U.S. Copyright Office, a change that big entertainment and publishing companies have been pushing for more than a decade, and that EFF has opposed just as long . The change was included in a last-minute funding bill passed last week and signed by President Trump on Dec. 12 . Getting the Copyright Office away from its current overseer, the Library of Congress, has been on the wishlist of big content companies for a long time. That’s because the Library of Congress doesn’t work for them—it works for the people. The Library’s stated mission is “to further the progress of knowledge and creativity for the benefit of the American people.” Since the purpose of copyright set out in the Constitution is “to promote the Progress of Science and useful Arts,” having it part of the Library is sensible. It’s been there for 156 years . In 2015, the...
+
+### 30. Kenneth Thom
+- key: `b5f7e4007aba2e53`
+- source: SEC litigation releases (primary), beat Courts & Filings, published 2026-12-18T20:29:36Z
+- carried by: SEC litigation releases
+- link: https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26725
+- photo: none
+- rule score: 5 (tier +3, few outlets +2)
+- status: Unconfirmed until checked
+- text: Kenneth Thom
 

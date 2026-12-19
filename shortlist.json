@@ -1,9 +1,9 @@
 {
-  "shortlist_id": "2026-12-19T18:21Z",
-  "made_at": "2026-12-19T18:21:13Z",
+  "shortlist_id": "2026-12-19T22:02Z",
+  "made_at": "2026-12-19T22:02:05Z",
   "pick_count": 12,
   "how_to_pick": "Read PICKS.md on the main branch. Pick up to pick_count stories, best first, write picks.json on the news-picks branch, add a line to PICKS-LOG.md there, push.",
-  "candidate_count": 272,
+  "candidate_count": 266,
   "candidates": [
     {
       "key": "2d89a52b8dd620ca",
@@ -90,6 +90,34 @@
       "confirmation": "Unconfirmed"
     },
     {
+      "key": "4c95df050cd5eaa6",
+      "title": "Nigerian National Charged with Three Counts of Naturalization Fraud",
+      "text": "A federal grand jury in the Northern District of Georgia returned a three-count criminal indictment charging Oluwole Dominic Olomo, a Nigerian National, with one count of unlawful procurement of naturalization and two counts of unlawful procurement of naturalization by an ineligible person, announced the Justice Department.",
+      "source": "U.S. Department of Justice",
+      "source_kind": "primary",
+      "beat": "Courts & Filings",
+      "published": "2026-12-19T12:00:00Z",
+      "url": "https://www.justice.gov/opa/pr/nigerian-national-charged-three-counts-naturalization-fraud",
+      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
+      "carried_by": [
+        "U.S. Department of Justice"
+      ],
+      "rule_score": 11,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 3,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
       "key": "271e17525a6fd9f4",
       "title": "Peter Obi concocted, declared 10-digit account to CCB years before banks adopted NUBAN",
       "text": "Peter Obi declared account number 2280700013 in Fidelity Bank. An investigation shows the account never existed. The post Peter Obi concocted, declared 10-digit account to CCB years before banks adopted NUBAN appeared first on Premium Times Nigeria .",
@@ -134,35 +162,6 @@
       "why_ranked": {
         "tier": 4,
         "controversy words": 2,
-        "few outlets": 2,
-        "fresh": 1,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "17912351d3c0ec80",
-      "title": "Katsina APC regrets reported death at campaign rally, says it’s unfortunate",
-      "text": "Mr Inuwa, a former secretary to the Katsina State government, spoke in Hausa on Thursday at a press conference marking the end of the party’s mobilisation tour of the state’s 34 local government areas. He also issued a written address praying for the deceased and the recovery of those injured. The post Katsina APC regrets reported death at campaign rally, says it’s unfortunate appeared first on Premium Times Nigeria .",
-      "source": "Premium Times",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-18T20:17:54Z",
-      "url": "https://www.premiumtimesng.com/regional/nwest/933472-katsina-apc-regrets-reported-death-at-campaign-rally-says-its-unfortunate.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/12/972103363_1731248155012697_8830107032168937145_n.jpg",
-      "carried_by": [
-        "Premium Times"
-      ],
-      "rule_score": 10,
-      "why_ranked": {
-        "tier": 4,
-        "hidden words": 1,
-        "controversy words": 1,
         "few outlets": 2,
         "fresh": 1,
         "photo": 1
@@ -284,6 +283,33 @@
       "confirmation": "Unconfirmed"
     },
     {
+      "key": "555392130dfd79a0",
+      "title": "'Speech-restricting' laws used 302 times this year, says press group",
+      "text": "CIJ says the number was from its own monitoring as govt agencies refused to share data.",
+      "source": "Malaysiakini",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-19T10:59:26Z",
+      "url": "https://www.malaysiakini.com/news/916846-speech-restricting-laws-used-302-times-this-year-says-press-group",
+      "image_url": "https://s.malaysiakini.com/i/xsZdVFudsKPH9ZRhSZKYZIsK2W4=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2021/05/4e262636f999782922a9bbb076436c63.jpg",
+      "carried_by": [
+        "Malaysiakini"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 4,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
       "key": "7f6831d14f2e0488",
       "title": "Dog and Human Behavior Come From the Same Genes, Scientists Discover",
       "text": "Scientists observed the behavior of more than 1,000 retrievers, and then sequenced their genomes. The results reveal correlations between genes governing human and dog personality traits.",
@@ -392,51 +418,23 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "a575f1bc96d9679e",
-      "title": "“We’re Not Going to Lose Any Fight”: Inside the Mind of the Border Patrol Agent Who Shot a Chicago Woman",
-      "text": "The post “We’re Not Going to Lose Any Fight”: Inside the Mind of the Border Patrol Agent Who Shot a Chicago Woman appeared first on ProPublica .",
-      "source": "ProPublica",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-19T10:00:00Z",
-      "url": "https://www.propublica.org/article/border-patrol-agent-charles-exum-marimar-martinez-chicago",
-      "image_url": "https://www.propublica.org/wp-content/uploads/2026/12/AP26025564302490-SOCIAL_maxHeight_3000_maxWidth_3000.jpg?resize=2000,1050",
-      "carried_by": [
-        "ProPublica"
-      ],
-      "rule_score": 8,
-      "why_ranked": {
-        "tier": 3,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "8efc2b0ec4d231b2",
-      "title": "Heart researcher who won retraction reversal continues legal fight against university",
-      "text": "A University of Pittsburgh researcher who fought to have his retraction overturned — and prevailed — says the nearly 7-year legal battle to clear his name is far from over. The university stripped cardiologist Norman Wang of his role as a fellowship director and restricted his teaching roles following backlash from a 2020 article he … Continue reading Heart researcher who won retraction reversal continues legal fight against university",
-      "source": "Retraction Watch",
+      "key": "c8d56e893947b8a0",
+      "title": "Reclaiming Control: We’ve Launched a Zine!",
+      "text": "We’ve launched a zine ! That might sound like an anachronism at a time when all our essential services are being moved online—but this is exactly why we’re doing it. The zine was first presented earlier this year in collaboration with LUkmA at the \" Privacy Index \" exhibition in London, which tracked surveillance from lens-based observations to its contemporary form. The exhibition asked those attending to recognize patterns of self-censorship in the surveillance-heavy world, and explored what refusal will look like. Within that context, we created a zine to help walk you through a few simple steps that can go a long way in refusing these systems, protecting your privacy, and building an online space that feels as free and safe as speaking with people close to you in real life. The zine walks you through taking back control when: Sending messages online Posting on social media Online...",
+      "source": "EFF",
       "source_kind": "independent",
       "beat": "Science & Tech",
-      "published": "2026-12-18T21:22:21Z",
-      "url": "https://retractionwatch.com/2026/12/18/norman-wang-journal-american-heart-association-dei-affirmative-action-retraction-reversal/",
-      "image_url": "https://retractionwatch.com/wp-content/uploads/2026/12/wang-jaha-2020-retracted.png",
+      "published": "2026-12-18T16:46:21Z",
+      "url": "https://www.eff.org/deeplinks/2026/12/reclaiming-control-weve-launched-zine",
+      "image_url": "https://www.eff.org/files/banner_library/takebackctrlzine-banner.jpg",
       "carried_by": [
-        "Retraction Watch"
+        "EFF"
       ],
       "rule_score": 7,
       "why_ranked": {
         "tier": 2,
-        "controversy words": 1,
+        "controversy words": 2,
         "few outlets": 2,
-        "fresh": 1,
         "photo": 1
       },
       "found_by": "feed",
@@ -474,17 +472,17 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "f26c40d5f9c88ec9",
-      "title": "Flock To Delete Records That Show What Cops Use Flock For",
-      "text": "The move is to comply with individual state law, but the deletion will impact all records held by Flock which show communities what cops are using the ALPR cameras for.",
-      "source": "404 Media",
+      "key": "a575f1bc96d9679e",
+      "title": "“We’re Not Going to Lose Any Fight”: Inside the Mind of the Border Patrol Agent Who Shot a Chicago Woman",
+      "text": "The post “We’re Not Going to Lose Any Fight”: Inside the Mind of the Border Patrol Agent Who Shot a Chicago Woman appeared first on ProPublica .",
+      "source": "ProPublica",
       "source_kind": "investigative",
-      "beat": "Science & Tech",
-      "published": "2026-12-18T19:57:34Z",
-      "url": "https://www.404media.co/flock-to-delete-records-that-show-what-cops-use-flock-for/",
-      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/FLOCK-04.jpg",
+      "beat": "Money & Power",
+      "published": "2026-12-19T10:00:00Z",
+      "url": "https://www.propublica.org/article/border-patrol-agent-charles-exum-marimar-martinez-chicago",
+      "image_url": "https://www.propublica.org/wp-content/uploads/2026/12/AP26025564302490-SOCIAL_maxHeight_3000_maxWidth_3000.jpg?resize=2000,1050",
       "carried_by": [
-        "404 Media"
+        "ProPublica"
       ],
       "rule_score": 7,
       "why_ranked": {
@@ -528,50 +526,23 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "c8d56e893947b8a0",
-      "title": "Reclaiming Control: We’ve Launched a Zine!",
-      "text": "We’ve launched a zine ! That might sound like an anachronism at a time when all our essential services are being moved online—but this is exactly why we’re doing it. The zine was first presented earlier this year in collaboration with LUkmA at the \" Privacy Index \" exhibition in London, which tracked surveillance from lens-based observations to its contemporary form. The exhibition asked those attending to recognize patterns of self-censorship in the surveillance-heavy world, and explored what refusal will look like. Within that context, we created a zine to help walk you through a few simple steps that can go a long way in refusing these systems, protecting your privacy, and building an online space that feels as free and safe as speaking with people close to you in real life. The zine walks you through taking back control when: Sending messages online Posting on social media Online...",
-      "source": "EFF",
-      "source_kind": "independent",
-      "beat": "Science & Tech",
-      "published": "2026-12-18T16:46:21Z",
-      "url": "https://www.eff.org/deeplinks/2026/12/reclaiming-control-weve-launched-zine",
-      "image_url": "https://www.eff.org/files/banner_library/takebackctrlzine-banner.jpg",
-      "carried_by": [
-        "EFF"
-      ],
-      "rule_score": 7,
-      "why_ranked": {
-        "tier": 2,
-        "controversy words": 2,
-        "few outlets": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "23c315e3cbccb649",
-      "title": "SEC Rescinds Regulation NMS Rules 611 and 610(e)",
-      "text": "The Securities and Exchange Commission today adopted amendments to rescind Rules 611 and 610(e) of Regulation NMS.Rule 611 of Regulation NMS restricted trade-throughs for all national market system stocks. Rule 610(e) contains restrictions on locking and…",
-      "source": "SEC",
-      "source_kind": "primary",
+      "key": "b84320332c113c2c",
+      "title": "Belgium Seizes Up to 6,500 Artworks in Forgery Probe",
+      "text": "Experts examining a Picasso exhibition in northwestern France found that nearly every piece they inspected was fake, prompting raids in Belgium that uncovered thousands of artworks and blank certificates of authenticity.",
+      "source": "OCCRP",
+      "source_kind": "investigative",
       "beat": "Money & Power",
-      "published": "2026-12-18T21:12:39Z",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e",
-      "image_url": "https://www.sec.gov/files/styles/open_graph/public/images/social-media-card-press-release.png?itok=1Ho6-daG",
+      "published": "2026-12-18T15:30:00Z",
+      "url": "https://www.occrp.org/en/news/belgium-seizes-up-to-6500-artworks-in-forgery-probe",
+      "image_url": "https://www.occrp.org/processed/containers/assets/belgian-police.jpg/67063bd75e29271efdef5d5126dabba0/belgian-police.jpg",
       "carried_by": [
-        "SEC"
+        "OCCRP"
       ],
       "rule_score": 7,
       "why_ranked": {
         "tier": 3,
+        "controversy words": 1,
         "few outlets": 2,
-        "fresh": 1,
         "photo": 1
       },
       "found_by": "feed",
@@ -609,98 +580,17 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "49b06c2758a70242",
-      "title": "Science retracts high-profile paper from Sabatini lab after MIT investigation",
-      "text": "Science has retracted a 2018 paper from the former lab of David Sabatini, a prominent physician-scientist previously at MIT and the Whitehead Institute who resigned in 2021 amid allegations of sexual harassment, and won a $6 million defamation case against his accuser. The retraction comes after a three-year investigation by the institutions. The study found … Continue reading Science retracts high-profile paper from Sabatini lab after MIT investigation",
-      "source": "Retraction Watch",
-      "source_kind": "independent",
-      "beat": "Science & Tech",
-      "published": "2026-12-17T19:00:00Z",
-      "url": "https://retractionwatch.com/2026/12/17/science-retraction-gregory-wyant-david-sabatini-mit-whitehead-ribophagy/",
-      "image_url": "https://retractionwatch.com/wp-content/uploads/2026/12/Science-cover-Volume-360-Issue-6390-18-May-2018-.jpg",
-      "carried_by": [
-        "Retraction Watch"
-      ],
-      "rule_score": 7,
-      "why_ranked": {
-        "tier": 2,
-        "controversy words": 2,
-        "few outlets": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "440b65b57b6f52ee",
-      "title": "Massachusetts Regulators Consider Reforms to Sports Betting VIP Programs",
-      "text": "The post Massachusetts Regulators Consider Reforms to Sports Betting VIP Programs appeared first on ProPublica .",
+      "key": "6bfebbe05c6f2155",
+      "title": "Millions of Renters Could Benefit From $360M in Settlements Over Alleged Price-Fixing Scheme",
+      "text": "The post Millions of Renters Could Benefit From $360M in Settlements Over Alleged Price-Fixing Scheme appeared first on ProPublica .",
       "source": "ProPublica",
       "source_kind": "investigative",
       "beat": "Money & Power",
-      "published": "2026-12-18T20:50:00Z",
-      "url": "https://www.propublica.org/article/massachusetts-gaming-commission-reform-proposal-sports-betting",
-      "image_url": "https://www.propublica.org/wp-content/uploads/2026/12/toned260528_Park_Tennis_Spurs.01_57_37_04.Still002.jpg?resize=2000,1333",
+      "published": "2026-12-17T23:00:00Z",
+      "url": "https://www.propublica.org/article/realpage-yieldstar-rent-landlord-price-fixing-settlement",
+      "image_url": "https://www.propublica.org/wp-content/uploads/2026/12/AP17153711035627_maxHeight_3000_maxWidth_3000.jpg?resize=2000,1333",
       "carried_by": [
         "ProPublica"
-      ],
-      "rule_score": 7,
-      "why_ranked": {
-        "tier": 3,
-        "few outlets": 2,
-        "fresh": 1,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "b9766d0f0c8ca3aa",
-      "title": "Hegseth Orders Military Officers to Invoke God in Their Oaths — Even If They Don’t Believe in One",
-      "text": "Christians and nonbelievers alike opposed a new requirement for military oaths to include “so help me God,” a directive that reverses long established military practice. The post Hegseth Orders Military Officers to Invoke God in Their Oaths — Even If They Don’t Believe in One appeared first on The Intercept .",
-      "source": "The Intercept",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-18T19:39:46Z",
-      "url": "https://theintercept.com/2026/12/18/hegseth-military-religious-god-oath/",
-      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2304436276-e1797618056948.jpg?fit=6618%2C3310",
-      "carried_by": [
-        "The Intercept"
-      ],
-      "rule_score": 7,
-      "why_ranked": {
-        "tier": 3,
-        "few outlets": 2,
-        "fresh": 1,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "b84320332c113c2c",
-      "title": "Belgium Seizes Up to 6,500 Artworks in Forgery Probe",
-      "text": "Experts examining a Picasso exhibition in northwestern France found that nearly every piece they inspected was fake, prompting raids in Belgium that uncovered thousands of artworks and blank certificates of authenticity.",
-      "source": "OCCRP",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-18T15:30:00Z",
-      "url": "https://www.occrp.org/en/news/belgium-seizes-up-to-6500-artworks-in-forgery-probe",
-      "image_url": "https://www.occrp.org/processed/containers/assets/belgian-police.jpg/67063bd75e29271efdef5d5126dabba0/belgian-police.jpg",
-      "carried_by": [
-        "OCCRP"
       ],
       "rule_score": 7,
       "why_ranked": {
@@ -717,49 +607,23 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "df039b355cd535b0",
-      "title": "Jaime Castle and Patricia Mentas",
-      "text": "Jaime Castle and Patricia Mentas",
-      "source": "SEC litigation releases",
-      "source_kind": "primary",
-      "beat": "Courts & Filings",
-      "published": "2026-12-18T20:34:28Z",
-      "url": "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26726",
-      "image_url": null,
-      "carried_by": [
-        "SEC litigation releases"
-      ],
-      "rule_score": 6,
-      "why_ranked": {
-        "tier": 3,
-        "few outlets": 2,
-        "fresh": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "f7a533a1f273037e",
-      "title": "The Copyright Office Belongs in a Library, Not in the President’s Hands",
-      "text": "Congress has handed the president control over the U.S. Copyright Office, a change that big entertainment and publishing companies have been pushing for more than a decade, and that EFF has opposed just as long . The change was included in a last-minute funding bill passed last week and signed by President Trump on Dec. 12 . Getting the Copyright Office away from its current overseer, the Library of Congress, has been on the wishlist of big content companies for a long time. That’s because the Library of Congress doesn’t work for them—it works for the people. The Library’s stated mission is “to further the progress of knowledge and creativity for the benefit of the American people.” Since the purpose of copyright set out in the Constitution is “to promote the Progress of Science and useful Arts,” having it part of the Library is sensible. It’s been there for 156 years . In 2015, the...",
-      "source": "EFF",
+      "key": "8efc2b0ec4d231b2",
+      "title": "Heart researcher who won retraction reversal continues legal fight against university",
+      "text": "A University of Pittsburgh researcher who fought to have his retraction overturned — and prevailed — says the nearly 7-year legal battle to clear his name is far from over. The university stripped cardiologist Norman Wang of his role as a fellowship director and restricted his teaching roles following backlash from a 2020 article he … Continue reading Heart researcher who won retraction reversal continues legal fight against university",
+      "source": "Retraction Watch",
       "source_kind": "independent",
       "beat": "Science & Tech",
-      "published": "2026-12-18T20:11:08Z",
-      "url": "https://www.eff.org/deeplinks/2026/12/copyright-office-belongs-library-not-presidents-hands",
-      "image_url": "https://www.eff.org/files/banner_library/copyright-orange_0.png",
+      "published": "2026-12-18T21:22:21Z",
+      "url": "https://retractionwatch.com/2026/12/18/norman-wang-journal-american-heart-association-dei-affirmative-action-retraction-reversal/",
+      "image_url": "https://retractionwatch.com/wp-content/uploads/2026/12/wang-jaha-2020-retracted.png",
       "carried_by": [
-        "EFF"
+        "Retraction Watch"
       ],
       "rule_score": 6,
       "why_ranked": {
         "tier": 2,
+        "controversy words": 1,
         "few outlets": 2,
-        "fresh": 1,
         "photo": 1
       },
       "found_by": "feed",
@@ -770,23 +634,23 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "b5f7e4007aba2e53",
-      "title": "Kenneth Thom",
-      "text": "Kenneth Thom",
-      "source": "SEC litigation releases",
-      "source_kind": "primary",
-      "beat": "Courts & Filings",
-      "published": "2026-12-18T20:29:36Z",
-      "url": "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26725",
-      "image_url": null,
+      "key": "f26c40d5f9c88ec9",
+      "title": "Flock To Delete Records That Show What Cops Use Flock For",
+      "text": "The move is to comply with individual state law, but the deletion will impact all records held by Flock which show communities what cops are using the ALPR cameras for.",
+      "source": "404 Media",
+      "source_kind": "investigative",
+      "beat": "Science & Tech",
+      "published": "2026-12-18T19:57:34Z",
+      "url": "https://www.404media.co/flock-to-delete-records-that-show-what-cops-use-flock-for/",
+      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/FLOCK-04.jpg",
       "carried_by": [
-        "SEC litigation releases"
+        "404 Media"
       ],
       "rule_score": 6,
       "why_ranked": {
         "tier": 3,
         "few outlets": 2,
-        "fresh": 1
+        "photo": 1
       },
       "found_by": "feed",
       "scout": null,
@@ -813,6 +677,134 @@
         "tier": 3,
         "few outlets": 2,
         "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "20d8596f27f94738",
+      "title": "South Carolina County Bypasses Moratorium, Approves 3 New Data Centers",
+      "text": "Citizens turned out wearing Santa hats in Spartanburg to demand the county council stop three data canter projects.",
+      "source": "404 Media",
+      "source_kind": "investigative",
+      "beat": "Science & Tech",
+      "published": "2026-12-18T14:41:11Z",
+      "url": "https://www.404media.co/south-carolina-county-bypasses-moratorium-approves-3-new-data-centers/",
+      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/Screenshot-2026-12-18-093814-1.png",
+      "carried_by": [
+        "404 Media"
+      ],
+      "rule_score": 6,
+      "why_ranked": {
+        "tier": 3,
+        "few outlets": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "23c315e3cbccb649",
+      "title": "SEC Rescinds Regulation NMS Rules 611 and 610(e)",
+      "text": "The Securities and Exchange Commission today adopted amendments to rescind Rules 611 and 610(e) of Regulation NMS.Rule 611 of Regulation NMS restricted trade-throughs for all national market system stocks. Rule 610(e) contains restrictions on locking and…",
+      "source": "SEC",
+      "source_kind": "primary",
+      "beat": "Money & Power",
+      "published": "2026-12-18T21:12:39Z",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e",
+      "image_url": "https://www.sec.gov/files/styles/open_graph/public/images/social-media-card-press-release.png?itok=1Ho6-daG",
+      "carried_by": [
+        "SEC"
+      ],
+      "rule_score": 6,
+      "why_ranked": {
+        "tier": 3,
+        "few outlets": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "df039b355cd535b0",
+      "title": "Jaime Castle and Patricia Mentas",
+      "text": "Jaime Castle and Patricia Mentas",
+      "source": "SEC litigation releases",
+      "source_kind": "primary",
+      "beat": "Courts & Filings",
+      "published": "2026-12-18T20:34:28Z",
+      "url": "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26726",
+      "image_url": null,
+      "carried_by": [
+        "SEC litigation releases"
+      ],
+      "rule_score": 5,
+      "why_ranked": {
+        "tier": 3,
+        "few outlets": 2
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "f7a533a1f273037e",
+      "title": "The Copyright Office Belongs in a Library, Not in the President’s Hands",
+      "text": "Congress has handed the president control over the U.S. Copyright Office, a change that big entertainment and publishing companies have been pushing for more than a decade, and that EFF has opposed just as long . The change was included in a last-minute funding bill passed last week and signed by President Trump on Dec. 12 . Getting the Copyright Office away from its current overseer, the Library of Congress, has been on the wishlist of big content companies for a long time. That’s because the Library of Congress doesn’t work for them—it works for the people. The Library’s stated mission is “to further the progress of knowledge and creativity for the benefit of the American people.” Since the purpose of copyright set out in the Constitution is “to promote the Progress of Science and useful Arts,” having it part of the Library is sensible. It’s been there for 156 years . In 2015, the...",
+      "source": "EFF",
+      "source_kind": "independent",
+      "beat": "Science & Tech",
+      "published": "2026-12-18T20:11:08Z",
+      "url": "https://www.eff.org/deeplinks/2026/12/copyright-office-belongs-library-not-presidents-hands",
+      "image_url": "https://www.eff.org/files/banner_library/copyright-orange_0.png",
+      "carried_by": [
+        "EFF"
+      ],
+      "rule_score": 5,
+      "why_ranked": {
+        "tier": 2,
+        "few outlets": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "b5f7e4007aba2e53",
+      "title": "Kenneth Thom",
+      "text": "Kenneth Thom",
+      "source": "SEC litigation releases",
+      "source_kind": "primary",
+      "beat": "Courts & Filings",
+      "published": "2026-12-18T20:29:36Z",
+      "url": "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26725",
+      "image_url": null,
+      "carried_by": [
+        "SEC litigation releases"
+      ],
+      "rule_score": 5,
+      "why_ranked": {
+        "tier": 3,
+        "few outlets": 2
       },
       "found_by": "feed",
       "scout": null,

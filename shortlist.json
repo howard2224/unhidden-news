@@ -1,20 +1,20 @@
 {
-  "shortlist_id": "2026-12-19T07:47Z",
-  "made_at": "2026-12-19T07:47:36Z",
+  "shortlist_id": "2026-12-19T13:16Z",
+  "made_at": "2026-12-19T13:16:43Z",
   "pick_count": 12,
   "how_to_pick": "Read PICKS.md on the main branch. Pick up to pick_count stories, best first, write picks.json on the news-picks branch, add a line to PICKS-LOG.md there, push.",
-  "candidate_count": 349,
+  "candidate_count": 303,
   "candidates": [
     {
-      "key": "64210445fc3cd6c2",
-      "title": "Journalist's latest book revisits 1MDB, China's alleged influence",
-      "text": "Rewcastle-Brown revisits the scandal with additional information from investigations and court proceedings.",
+      "key": "92e6ed9211dde5e9",
+      "title": "MACC probes diplomat over RM45m Nepal scandal, status of two businesspersons unclear",
+      "text": "A court case in Nepal implicates the diplomat in alleged unlawful fee collection from migrant workers.",
       "source": "Malaysiakini",
       "source_kind": "ground",
       "beat": "World & Underreported",
-      "published": "2026-12-18T23:00:00Z",
-      "url": "https://www.malaysiakini.com/news/916754-journalists-latest-book-revisits-1mdb-chinas-alleged-influence",
-      "image_url": "https://s.malaysiakini.com/i/iHEHX3lXLybH67ZPdoBT25O6hd8=/900x0/filters:strip_exif()/file/attachments/orphans/34534534534_949400.jpg",
+      "published": "2026-12-19T12:00:00Z",
+      "url": "https://www.malaysiakini.com/news/916849-macc-probes-diplomat-over-rm45m-nepal-scandal-status-of-two-businesspersons-unclear",
+      "image_url": "https://s.malaysiakini.com/i/e2m3jg6XtpOLCvGThMD1QuXDt_w=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/06/dbeef5273d23e342712ff1044abd667e.jpg",
       "carried_by": [
         "Malaysiakini"
       ],
@@ -24,63 +24,6 @@
         "controversy words": 2,
         "few outlets": 2,
         "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "17912351d3c0ec80",
-      "title": "Katsina APC regrets reported death at campaign rally, says it’s unfortunate",
-      "text": "Mr Inuwa, a former secretary to the Katsina State government, spoke in Hausa on Thursday at a press conference marking the end of the party’s mobilisation tour of the state’s 34 local government areas. He also issued a written address praying for the deceased and the recovery of those injured. The post Katsina APC regrets reported death at campaign rally, says it’s unfortunate appeared first on Premium Times Nigeria .",
-      "source": "Premium Times",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-18T20:17:54Z",
-      "url": "https://www.premiumtimesng.com/regional/nwest/933472-katsina-apc-regrets-reported-death-at-campaign-rally-says-its-unfortunate.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/12/972103363_1731248155012697_8830107032168937145_n.jpg",
-      "carried_by": [
-        "Premium Times"
-      ],
-      "rule_score": 11,
-      "why_ranked": {
-        "tier": 4,
-        "hidden words": 1,
-        "controversy words": 1,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "d3f954a8ae02ac8e",
-      "title": "High Court dismisses RM30m suit against businessperson, wife",
-      "text": "No merit in plaintiffs' fraud claims against Vinod and Yap, judge rules.",
-      "source": "Malaysiakini",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-18T12:26:03Z",
-      "url": "https://www.malaysiakini.com/news/916800-high-court-dismisses-rm30m-suit-against-businessperson-wife",
-      "image_url": "https://s.malaysiakini.com/i/v3H4KmnpbdPuIQKpURvL5QB75s4=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2023/10/de6846947137ac440ce34889b8b84fb8.jpg",
-      "carried_by": [
-        "Malaysiakini"
-      ],
-      "rule_score": 11,
-      "why_ranked": {
-        "tier": 4,
-        "controversy words": 3,
-        "few outlets": 2,
-        "fresh": 1,
         "photo": 1
       },
       "found_by": "feed",
@@ -147,22 +90,22 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "f56d5acae8f3d655",
-      "title": "Two Charged in $21M Tax Refund Fraud Scheme",
-      "text": "A federal grand jury in the Eastern District of New York charged Ninti El-Bey, of Charlotte, North Carolina, and Dexter Nigel Glasgow, of East Orange, New Jersey, with crimes related to their conspiracy to defraud the United States by seeking fraudulent tax refunds, according to an indictment that was unsealed today.",
-      "source": "U.S. Department of Justice",
-      "source_kind": "primary",
-      "beat": "Courts & Filings",
-      "published": "2026-12-18T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/two-charged-21m-tax-refund-fraud-scheme",
-      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
+      "key": "64210445fc3cd6c2",
+      "title": "Journalist's latest book revisits 1MDB, China's alleged influence",
+      "text": "Rewcastle-Brown revisits the scandal with additional information from investigations and court proceedings.",
+      "source": "Malaysiakini",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-18T23:00:00Z",
+      "url": "https://www.malaysiakini.com/news/916754-journalists-latest-book-revisits-1mdb-chinas-alleged-influence",
+      "image_url": "https://s.malaysiakini.com/i/iHEHX3lXLybH67ZPdoBT25O6hd8=/900x0/filters:strip_exif()/file/attachments/orphans/34534534534_949400.jpg",
       "carried_by": [
-        "U.S. Department of Justice"
+        "Malaysiakini"
       ],
       "rule_score": 10,
       "why_ranked": {
-        "tier": 3,
-        "controversy words": 3,
+        "tier": 4,
+        "controversy words": 2,
         "few outlets": 2,
         "fresh": 1,
         "photo": 1
@@ -175,24 +118,25 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "5e19a6f959325cbd",
-      "title": "'Even if premium was 50 sen, I wouldn't mind,' says activist on KLSCAH",
-      "text": "Hishamuddin says historical and cultural significance far outweighs the premium charged.",
-      "source": "Malaysiakini",
+      "key": "17912351d3c0ec80",
+      "title": "Katsina APC regrets reported death at campaign rally, says it’s unfortunate",
+      "text": "Mr Inuwa, a former secretary to the Katsina State government, spoke in Hausa on Thursday at a press conference marking the end of the party’s mobilisation tour of the state’s 34 local government areas. He also issued a written address praying for the deceased and the recovery of those injured. The post Katsina APC regrets reported death at campaign rally, says it’s unfortunate appeared first on Premium Times Nigeria .",
+      "source": "Premium Times",
       "source_kind": "ground",
       "beat": "World & Underreported",
-      "published": "2026-12-19T00:38:00Z",
-      "url": "https://www.malaysiakini.com/news/916739-even-if-premium-was-50-sen-i-wouldnt-mind-says-hishamuddin-on-klscah",
-      "image_url": "https://s.malaysiakini.com/i/QOkV3pOJuCtClY3ZSJo7pM5VN1Q=/900x0/filters:strip_exif()/file/attachments/orphans/podcastexplainsikitklscah1_790137.jpg",
+      "published": "2026-12-18T20:17:54Z",
+      "url": "https://www.premiumtimesng.com/regional/nwest/933472-katsina-apc-regrets-reported-death-at-campaign-rally-says-its-unfortunate.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/12/972103363_1731248155012697_8830107032168937145_n.jpg",
       "carried_by": [
-        "Malaysiakini"
+        "Premium Times"
       ],
       "rule_score": 10,
       "why_ranked": {
         "tier": 4,
+        "hidden words": 1,
         "controversy words": 1,
         "few outlets": 2,
-        "fresh": 2,
+        "fresh": 1,
         "photo": 1
       },
       "found_by": "feed",
@@ -260,24 +204,50 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "134ab67662002faf",
-      "title": "Appeal court upholds judgement barring Ondo governor from seeking second term",
-      "text": "The appellate court upheld a Federal High Court judgement that another four-year term would take the governor’s total time in office beyond the eight-year constitutional limit. The post Appeal court upholds judgement barring Ondo governor from seeking second term appeared first on Premium Times Nigeria .",
-      "source": "Premium Times",
+      "key": "d3f954a8ae02ac8e",
+      "title": "High Court dismisses RM30m suit against businessperson, wife",
+      "text": "No merit in plaintiffs' fraud claims against Vinod and Yap, judge rules.",
+      "source": "Malaysiakini",
       "source_kind": "ground",
       "beat": "World & Underreported",
-      "published": "2026-12-18T12:26:16Z",
-      "url": "https://www.premiumtimesng.com/news/headlines/933358-appeal-court-upholds-judgement-barring-ondo-governor-from-seeking-second-term.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/12/938734125_1834178075375857_4105474966671078809_n-e1797596312671.jpg",
+      "published": "2026-12-18T12:26:03Z",
+      "url": "https://www.malaysiakini.com/news/916800-high-court-dismisses-rm30m-suit-against-businessperson-wife",
+      "image_url": "https://s.malaysiakini.com/i/v3H4KmnpbdPuIQKpURvL5QB75s4=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2023/10/de6846947137ac440ce34889b8b84fb8.jpg",
       "carried_by": [
-        "Premium Times"
+        "Malaysiakini"
       ],
       "rule_score": 10,
       "why_ranked": {
         "tier": 4,
-        "controversy words": 2,
+        "controversy words": 3,
         "few outlets": 2,
-        "fresh": 1,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "f56d5acae8f3d655",
+      "title": "Two Charged in $21M Tax Refund Fraud Scheme",
+      "text": "A federal grand jury in the Eastern District of New York charged Ninti El-Bey, of Charlotte, North Carolina, and Dexter Nigel Glasgow, of East Orange, New Jersey, with crimes related to their conspiracy to defraud the United States by seeking fraudulent tax refunds, according to an indictment that was unsealed today.",
+      "source": "U.S. Department of Justice",
+      "source_kind": "primary",
+      "beat": "Courts & Filings",
+      "published": "2026-12-18T12:00:00Z",
+      "url": "https://www.justice.gov/opa/pr/two-charged-21m-tax-refund-fraud-scheme",
+      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
+      "carried_by": [
+        "U.S. Department of Justice"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 3,
+        "few outlets": 2,
         "photo": 1
       },
       "found_by": "feed",
@@ -315,131 +285,21 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "bb287e6b65e73d2c",
-      "title": "Los Angeles Woman Pleads Guilty to $9M Laboratory Testing Fraud Targeting Medicare",
-      "text": "A Los Angeles woman pleaded guilty today to engaging in a $9 million laboratory testing fraud in which she falsified medical professionals’ signatures to facilitate a laboratory’s false claims to Medicare.",
-      "source": "U.S. Department of Justice",
-      "source_kind": "primary",
-      "beat": "Courts & Filings",
-      "published": "2026-12-18T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/los-angeles-woman-pleads-guilty-9m-laboratory-testing-fraud-targeting-medicare",
-      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
+      "key": "271e17525a6fd9f4",
+      "title": "Peter Obi concocted, declared 10-digit account to CCB years before banks adopted NUBAN",
+      "text": "Peter Obi declared account number 2280700013 in Fidelity Bank. An investigation shows the account never existed. The post Peter Obi concocted, declared 10-digit account to CCB years before banks adopted NUBAN appeared first on Premium Times Nigeria .",
+      "source": "Premium Times",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-19T11:58:40Z",
+      "url": "https://www.premiumtimesng.com/news/top-news/933567-peter-obi-concocted-declared-10-digit-account-to-ccb-years-before-banks-adopted-nuban.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/09/1004199605-e1790530084633.jpg",
       "carried_by": [
-        "U.S. Department of Justice"
+        "Premium Times"
       ],
-      "rule_score": 9,
+      "rule_score": 10,
       "why_ranked": {
-        "tier": 3,
-        "controversy words": 2,
-        "few outlets": 2,
-        "fresh": 1,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "f26a214b75aac511",
-      "title": "Serbian Singer Jelena Karleuša Received $2.8M From State Company, Leaked Documents Show",
-      "text": "Serbian pop star Jelena Karleuša was once a vocal critic of her country’s former president, Aleksandar Vučić, who was voted out this October after 14 years in power. After Karleuša started publicly supporting the government in 2022, she began receiving millions in sponsorship and production deals from a state-owned telecom company.",
-      "source": "OCCRP",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-17T09:15:00Z",
-      "url": "https://www.occrp.org/en/scoop/serbian-singer-jelena-karleusa-received-28m-from-state-company-leaked-documents-show",
-      "image_url": "https://www.occrp.org/processed/containers/assets/news/jelena-karleusa.jpg/62f0c62143805fa60fcc2dcf4a4e2783/jelena-karleusa.jpg",
-      "carried_by": [
-        "OCCRP"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 3,
-        "hidden words": 1,
-        "controversy words": 2,
-        "few outlets": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "2a1a7e7e7875fe66",
-      "title": "Agreement Reached Addressing Unlawful Detention in Louisiana",
-      "text": "The Department of Justice has successfully negotiated a settlement agreement with Louisiana and the Louisiana Department of Public Safety and Corrections (LDPSC) concerning unlawful detention in Louisiana. The agreement resolves the United States’ December 2024 lawsuit, brought under the Civil Rights of Institutionalized Persons Act (CRIPA) concerning allegations that LDPSC did not timely release prisoners from incarceration in violation of their due process rights. In response to the Department’s efforts, LDPSC has updated systems for the tracking and computing of periods of detention.",
-      "source": "U.S. Department of Justice",
-      "source_kind": "primary",
-      "beat": "Courts & Filings",
-      "published": "2026-12-17T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/agreement-reached-addressing-unlawful-detention-louisiana",
-      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
-      "carried_by": [
-        "U.S. Department of Justice"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 3,
-        "few outlets": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "aaef91b79473d549",
-      "title": "Greek Shipping Company Sentenced to Pay $2 Million Fine for Concealing Discharges of Oily Waste into Ocean",
-      "text": "A vessel operating company pleaded guilty today in the Eastern District of Pennsylvania to charges stemming from the discharge of oily waste into the sea. Interunity Management Company, a Greek vessel management and operations company, pleaded guilty to one count of violating the Act to Prevent Pollution from Ships (APPS) for conduct that occurred on the tanker vessel, M/V Symi, in May 2026 through early July 2026. Immediately after the guilty plea, the company was sentenced to pay a $2 million criminal fine and serve four years of probation.",
-      "source": "U.S. Department of Justice",
-      "source_kind": "primary",
-      "beat": "Courts & Filings",
-      "published": "2026-12-17T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/greek-shipping-company-sentenced-pay-2-million-fine-concealing-discharges-oily-waste-ocean",
-      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
-      "carried_by": [
-        "U.S. Department of Justice"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 3,
-        "few outlets": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "8efc2b0ec4d231b2",
-      "title": "Heart researcher who won retraction reversal continues legal fight against university",
-      "text": "A University of Pittsburgh researcher who fought to have his retraction overturned — and prevailed — says the nearly 7-year legal battle to clear his name is far from over. The university stripped cardiologist Norman Wang of his role as a fellowship director and restricted his teaching roles following backlash from a 2020 article he … Continue reading Heart researcher who won retraction reversal continues legal fight against university",
-      "source": "Retraction Watch",
-      "source_kind": "independent",
-      "beat": "Science & Tech",
-      "published": "2026-12-18T21:22:21Z",
-      "url": "https://retractionwatch.com/2026/12/18/norman-wang-journal-american-heart-association-dei-affirmative-action-retraction-reversal/",
-      "image_url": "https://retractionwatch.com/wp-content/uploads/2026/12/wang-jaha-2020-retracted.png",
-      "carried_by": [
-        "Retraction Watch"
-      ],
-      "rule_score": 8,
-      "why_ranked": {
-        "tier": 2,
+        "tier": 4,
         "controversy words": 1,
         "few outlets": 2,
         "fresh": 2,
@@ -453,15 +313,15 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "f26c40d5f9c88ec9",
-      "title": "Flock To Delete Records That Show What Cops Use Flock For",
-      "text": "The move is to comply with individual state law, but the deletion will impact all records held by Flock which show communities what cops are using the ALPR cameras for.",
+      "key": "7f6831d14f2e0488",
+      "title": "Dog and Human Behavior Come From the Same Genes, Scientists Discover",
+      "text": "Scientists observed the behavior of more than 1,000 retrievers, and then sequenced their genomes. The results reveal correlations between genes governing human and dog personality traits.",
       "source": "404 Media",
       "source_kind": "investigative",
       "beat": "Science & Tech",
-      "published": "2026-12-18T19:57:34Z",
-      "url": "https://www.404media.co/flock-to-delete-records-that-show-what-cops-use-flock-for/",
-      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/FLOCK-04.jpg",
+      "published": "2026-12-19T12:00:00Z",
+      "url": "https://www.404media.co/dog-and-human-behavior-come-from-the-same-genes-scientists-discover/",
+      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/data-src-image-0e0ab6e8-df0b-41a1-a02a-8eb06de391db-1.jpeg",
       "carried_by": [
         "404 Media"
       ],
@@ -470,6 +330,33 @@
         "tier": 3,
         "few outlets": 2,
         "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "bb287e6b65e73d2c",
+      "title": "Los Angeles Woman Pleads Guilty to $9M Laboratory Testing Fraud Targeting Medicare",
+      "text": "A Los Angeles woman pleaded guilty today to engaging in a $9 million laboratory testing fraud in which she falsified medical professionals’ signatures to facilitate a laboratory’s false claims to Medicare.",
+      "source": "U.S. Department of Justice",
+      "source_kind": "primary",
+      "beat": "Courts & Filings",
+      "published": "2026-12-18T12:00:00Z",
+      "url": "https://www.justice.gov/opa/pr/los-angeles-woman-pleads-guilty-9m-laboratory-testing-fraud-targeting-medicare",
+      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
+      "carried_by": [
+        "U.S. Department of Justice"
+      ],
+      "rule_score": 8,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 2,
+        "few outlets": 2,
         "photo": 1
       },
       "found_by": "feed",
@@ -508,78 +395,23 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "23c315e3cbccb649",
-      "title": "SEC Rescinds Regulation NMS Rules 611 and 610(e)",
-      "text": "The Securities and Exchange Commission today adopted amendments to rescind Rules 611 and 610(e) of Regulation NMS.Rule 611 of Regulation NMS restricted trade-throughs for all national market system stocks. Rule 610(e) contains restrictions on locking and…",
-      "source": "SEC",
-      "source_kind": "primary",
-      "beat": "Money & Power",
-      "published": "2026-12-18T21:12:39Z",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e",
-      "image_url": "https://www.sec.gov/files/styles/open_graph/public/images/social-media-card-press-release.png?itok=1Ho6-daG",
-      "carried_by": [
-        "SEC"
-      ],
-      "rule_score": 8,
-      "why_ranked": {
-        "tier": 3,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "440b65b57b6f52ee",
-      "title": "Massachusetts Regulators Consider Reforms to Sports Betting VIP Programs",
-      "text": "The post Massachusetts Regulators Consider Reforms to Sports Betting VIP Programs appeared first on ProPublica .",
-      "source": "ProPublica",
+      "key": "55b018927951eadf",
+      "title": "From AI to Imperial Decline, Infrastructure Tells the Story",
+      "text": "Infrastructure is everything. It’s also the biggest elephant in the room. The post From AI to Imperial Decline, Infrastructure Tells the Story appeared first on The Intercept .",
+      "source": "The Intercept",
       "source_kind": "investigative",
       "beat": "Money & Power",
-      "published": "2026-12-18T20:50:00Z",
-      "url": "https://www.propublica.org/article/massachusetts-gaming-commission-reform-proposal-sports-betting",
-      "image_url": "https://www.propublica.org/wp-content/uploads/2026/12/toned260528_Park_Tennis_Spurs.01_57_37_04.Still002.jpg?resize=2000,1333",
+      "published": "2026-12-19T11:00:00Z",
+      "url": "https://theintercept.com/2026/12/19/us-infrastructure-outages-ai-decline/",
+      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2308197587-e1797289226107.jpg?fit=5345%2C2673",
       "carried_by": [
-        "ProPublica"
+        "The Intercept"
       ],
       "rule_score": 8,
       "why_ranked": {
         "tier": 3,
         "few outlets": 2,
         "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "85f0c62d0806a6ea",
-      "title": "Washington State Man Sentenced for Receipt and Distribution of Child Sexual Abuse Material",
-      "text": "Jay W. Finch, 59, was sentenced to 17 years in prison and lifetime supervised release for distribution, receipt, and possession of child sexual abuse material (CSAM).",
-      "source": "U.S. Department of Justice",
-      "source_kind": "primary",
-      "beat": "Courts & Filings",
-      "published": "2026-12-18T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/washington-state-man-sentenced-receipt-and-distribution-child-sexual-abuse-material",
-      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
-      "carried_by": [
-        "U.S. Department of Justice"
-      ],
-      "rule_score": 8,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 1,
-        "few outlets": 2,
-        "fresh": 1,
         "photo": 1
       },
       "found_by": "feed",
@@ -618,21 +450,48 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "04988d409d4f2839",
-      "title": "Senegalese Businessman Pleads Guilty to Bribing Foreign Government Official for Lucrative Land Grant",
-      "text": "Amadou Kane Diallo, 47, a national of Senegal and former resident of Orange County, California, pleaded guilty to one count of violating the Foreign Corrupt Practices Act (FCPA) for paying bribes to Senegalese government officials to obtain a grant of land in Senegal worth millions of dollars.",
+      "key": "85f0c62d0806a6ea",
+      "title": "Washington State Man Sentenced for Receipt and Distribution of Child Sexual Abuse Material",
+      "text": "Jay W. Finch, 59, was sentenced to 17 years in prison and lifetime supervised release for distribution, receipt, and possession of child sexual abuse material (CSAM).",
       "source": "U.S. Department of Justice",
       "source_kind": "primary",
       "beat": "Courts & Filings",
       "published": "2026-12-18T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/senegalese-businessman-pleads-guilty-bribing-foreign-government-official-lucrative-land",
+      "url": "https://www.justice.gov/opa/pr/washington-state-man-sentenced-receipt-and-distribution-child-sexual-abuse-material",
       "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
       "carried_by": [
         "U.S. Department of Justice"
       ],
-      "rule_score": 8,
+      "rule_score": 7,
       "why_ranked": {
         "tier": 3,
+        "controversy words": 1,
+        "few outlets": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "8efc2b0ec4d231b2",
+      "title": "Heart researcher who won retraction reversal continues legal fight against university",
+      "text": "A University of Pittsburgh researcher who fought to have his retraction overturned — and prevailed — says the nearly 7-year legal battle to clear his name is far from over. The university stripped cardiologist Norman Wang of his role as a fellowship director and restricted his teaching roles following backlash from a 2020 article he … Continue reading Heart researcher who won retraction reversal continues legal fight against university",
+      "source": "Retraction Watch",
+      "source_kind": "independent",
+      "beat": "Science & Tech",
+      "published": "2026-12-18T21:22:21Z",
+      "url": "https://retractionwatch.com/2026/12/18/norman-wang-journal-american-heart-association-dei-affirmative-action-retraction-reversal/",
+      "image_url": "https://retractionwatch.com/wp-content/uploads/2026/12/wang-jaha-2020-retracted.png",
+      "carried_by": [
+        "Retraction Watch"
+      ],
+      "rule_score": 7,
+      "why_ranked": {
+        "tier": 2,
         "controversy words": 1,
         "few outlets": 2,
         "fresh": 1,
@@ -646,23 +505,77 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "aaf741876aa9563e",
-      "title": "The Feds Are Forcing Immigrant Teens Into Indefinite Detention Even After Their Charges Are Dropped",
-      "text": "ICE shuttled kids living in the U.S. into shelters for unaccompanied minors — which kept them there long after they could have been released. The post The Feds Are Forcing Immigrant Teens Into Indefinite Detention Even After Their Charges Are Dropped appeared first on The Intercept .",
-      "source": "The Intercept",
+      "key": "04988d409d4f2839",
+      "title": "Senegalese Businessman Pleads Guilty to Bribing Foreign Government Official for Lucrative Land Grant",
+      "text": "Amadou Kane Diallo, 47, a national of Senegal and former resident of Orange County, California, pleaded guilty to one count of violating the Foreign Corrupt Practices Act (FCPA) for paying bribes to Senegalese government officials to obtain a grant of land in Senegal worth millions of dollars.",
+      "source": "U.S. Department of Justice",
+      "source_kind": "primary",
+      "beat": "Courts & Filings",
+      "published": "2026-12-18T12:00:00Z",
+      "url": "https://www.justice.gov/opa/pr/senegalese-businessman-pleads-guilty-bribing-foreign-government-official-lucrative-land",
+      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
+      "carried_by": [
+        "U.S. Department of Justice"
+      ],
+      "rule_score": 7,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 1,
+        "few outlets": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "f26c40d5f9c88ec9",
+      "title": "Flock To Delete Records That Show What Cops Use Flock For",
+      "text": "The move is to comply with individual state law, but the deletion will impact all records held by Flock which show communities what cops are using the ALPR cameras for.",
+      "source": "404 Media",
+      "source_kind": "investigative",
+      "beat": "Science & Tech",
+      "published": "2026-12-18T19:57:34Z",
+      "url": "https://www.404media.co/flock-to-delete-records-that-show-what-cops-use-flock-for/",
+      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/FLOCK-04.jpg",
+      "carried_by": [
+        "404 Media"
+      ],
+      "rule_score": 7,
+      "why_ranked": {
+        "tier": 3,
+        "few outlets": 2,
+        "fresh": 1,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "a575f1bc96d9679e",
+      "title": "“We’re Not Going to Lose Any Fight”: Inside the Mind of the Border Patrol Agent Who Shot a Chicago Woman",
+      "text": "The post “We’re Not Going to Lose Any Fight”: Inside the Mind of the Border Patrol Agent Who Shot a Chicago Woman appeared first on ProPublica .",
+      "source": "ProPublica",
       "source_kind": "investigative",
       "beat": "Money & Power",
-      "published": "2026-12-17T10:00:00Z",
-      "url": "https://theintercept.com/2026/12/17/ice-orr-teen-custody-indefinite-detention-trump/",
-      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/habeas-for-kids_TI-edit.jpg?fit=2184%2C1092",
+      "published": "2026-12-19T10:00:00Z",
+      "url": "https://www.propublica.org/article/border-patrol-agent-charles-exum-marimar-martinez-chicago",
+      "image_url": "https://www.propublica.org/wp-content/uploads/2026/12/AP26025564302490-SOCIAL_maxHeight_3000_maxWidth_3000.jpg?resize=2000,1050",
       "carried_by": [
-        "The Intercept"
+        "ProPublica"
       ],
       "rule_score": 8,
       "why_ranked": {
         "tier": 3,
-        "controversy words": 2,
         "few outlets": 2,
+        "fresh": 2,
         "photo": 1
       },
       "found_by": "feed",
@@ -685,39 +598,11 @@
       "carried_by": [
         "U.S. Department of Justice"
       ],
-      "rule_score": 8,
+      "rule_score": 7,
       "why_ranked": {
         "tier": 3,
         "controversy words": 1,
         "few outlets": 2,
-        "fresh": 1,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "f7a533a1f273037e",
-      "title": "The Copyright Office Belongs in a Library, Not in the President’s Hands",
-      "text": "Congress has handed the president control over the U.S. Copyright Office, a change that big entertainment and publishing companies have been pushing for more than a decade, and that EFF has opposed just as long . The change was included in a last-minute funding bill passed last week and signed by President Trump on Dec. 12 . Getting the Copyright Office away from its current overseer, the Library of Congress, has been on the wishlist of big content companies for a long time. That’s because the Library of Congress doesn’t work for them—it works for the people. The Library’s stated mission is “to further the progress of knowledge and creativity for the benefit of the American people.” Since the purpose of copyright set out in the Constitution is “to promote the Progress of Science and useful Arts,” having it part of the Library is sensible. It’s been there for 156 years . In 2015, the...",
-      "source": "EFF",
-      "source_kind": "independent",
-      "beat": "Science & Tech",
-      "published": "2026-12-18T20:11:08Z",
-      "url": "https://www.eff.org/deeplinks/2026/12/copyright-office-belongs-library-not-presidents-hands",
-      "image_url": "https://www.eff.org/files/banner_library/copyright-orange_0.png",
-      "carried_by": [
-        "EFF"
-      ],
-      "rule_score": 7,
-      "why_ranked": {
-        "tier": 2,
-        "few outlets": 2,
-        "fresh": 2,
         "photo": 1
       },
       "found_by": "feed",
@@ -755,6 +640,33 @@
       "confirmation": "Unconfirmed"
     },
     {
+      "key": "23c315e3cbccb649",
+      "title": "SEC Rescinds Regulation NMS Rules 611 and 610(e)",
+      "text": "The Securities and Exchange Commission today adopted amendments to rescind Rules 611 and 610(e) of Regulation NMS.Rule 611 of Regulation NMS restricted trade-throughs for all national market system stocks. Rule 610(e) contains restrictions on locking and…",
+      "source": "SEC",
+      "source_kind": "primary",
+      "beat": "Money & Power",
+      "published": "2026-12-18T21:12:39Z",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e",
+      "image_url": "https://www.sec.gov/files/styles/open_graph/public/images/social-media-card-press-release.png?itok=1Ho6-daG",
+      "carried_by": [
+        "SEC"
+      ],
+      "rule_score": 7,
+      "why_ranked": {
+        "tier": 3,
+        "few outlets": 2,
+        "fresh": 1,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
       "key": "20d8596f27f94738",
       "title": "South Carolina County Bypasses Moratorium, Approves 3 New Data Centers",
       "text": "Citizens turned out wearing Santa hats in Spartanburg to demand the county council stop three data canter projects.",
@@ -766,6 +678,33 @@
       "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/Screenshot-2026-12-18-093814-1.png",
       "carried_by": [
         "404 Media"
+      ],
+      "rule_score": 7,
+      "why_ranked": {
+        "tier": 3,
+        "few outlets": 2,
+        "fresh": 1,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "440b65b57b6f52ee",
+      "title": "Massachusetts Regulators Consider Reforms to Sports Betting VIP Programs",
+      "text": "The post Massachusetts Regulators Consider Reforms to Sports Betting VIP Programs appeared first on ProPublica .",
+      "source": "ProPublica",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2026-12-18T20:50:00Z",
+      "url": "https://www.propublica.org/article/massachusetts-gaming-commission-reform-proposal-sports-betting",
+      "image_url": "https://www.propublica.org/wp-content/uploads/2026/12/toned260528_Park_Tennis_Spurs.01_57_37_04.Still002.jpg?resize=2000,1333",
+      "carried_by": [
+        "ProPublica"
       ],
       "rule_score": 7,
       "why_ranked": {
@@ -827,6 +766,58 @@
         "few outlets": 2,
         "fresh": 1,
         "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "df039b355cd535b0",
+      "title": "Jaime Castle and Patricia Mentas",
+      "text": "Jaime Castle and Patricia Mentas",
+      "source": "SEC litigation releases",
+      "source_kind": "primary",
+      "beat": "Courts & Filings",
+      "published": "2026-12-18T20:34:28Z",
+      "url": "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26726",
+      "image_url": null,
+      "carried_by": [
+        "SEC litigation releases"
+      ],
+      "rule_score": 6,
+      "why_ranked": {
+        "tier": 3,
+        "few outlets": 2,
+        "fresh": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "b5f7e4007aba2e53",
+      "title": "Kenneth Thom",
+      "text": "Kenneth Thom",
+      "source": "SEC litigation releases",
+      "source_kind": "primary",
+      "beat": "Courts & Filings",
+      "published": "2026-12-18T20:29:36Z",
+      "url": "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26725",
+      "image_url": null,
+      "carried_by": [
+        "SEC litigation releases"
+      ],
+      "rule_score": 6,
+      "why_ranked": {
+        "tier": 3,
+        "few outlets": 2,
+        "fresh": 1
       },
       "found_by": "feed",
       "scout": null,

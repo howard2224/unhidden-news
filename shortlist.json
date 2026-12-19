@@ -1,38 +1,10 @@
 {
-  "shortlist_id": "2026-12-18T22:50Z",
-  "made_at": "2026-12-18T22:50:17Z",
+  "shortlist_id": "2026-12-19T01:12Z",
+  "made_at": "2026-12-19T01:12:36Z",
   "pick_count": 12,
   "how_to_pick": "Read PICKS.md on the main branch. Pick up to pick_count stories, best first, write picks.json on the news-picks branch, add a line to PICKS-LOG.md there, push.",
-  "candidate_count": 380,
+  "candidate_count": 372,
   "candidates": [
-    {
-      "key": "d3f954a8ae02ac8e",
-      "title": "High Court dismisses RM30m suit against businessperson, wife",
-      "text": "No merit in plaintiffs' fraud claims against Vinod and Yap, judge rules.",
-      "source": "Malaysiakini",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-18T12:26:03Z",
-      "url": "https://www.malaysiakini.com/news/916800-high-court-dismisses-rm30m-suit-against-businessperson-wife",
-      "image_url": "https://s.malaysiakini.com/i/v3H4KmnpbdPuIQKpURvL5QB75s4=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2023/10/de6846947137ac440ce34889b8b84fb8.jpg",
-      "carried_by": [
-        "Malaysiakini"
-      ],
-      "rule_score": 12,
-      "why_ranked": {
-        "tier": 4,
-        "controversy words": 3,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
     {
       "key": "13add701a219faac",
       "title": "EXCLUSIVE: How Peter Obi declared fake bank account to Code of Conduct Bureau",
@@ -91,22 +63,22 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "f56d5acae8f3d655",
-      "title": "Two Charged in $21M Tax Refund Fraud Scheme",
-      "text": "A federal grand jury in the Eastern District of New York charged Ninti El-Bey, of Charlotte, North Carolina, and Dexter Nigel Glasgow, of East Orange, New Jersey, with crimes related to their conspiracy to defraud the United States by seeking fraudulent tax refunds, according to an indictment that was unsealed today.",
-      "source": "U.S. Department of Justice",
-      "source_kind": "primary",
-      "beat": "Courts & Filings",
-      "published": "2026-12-18T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/two-charged-21m-tax-refund-fraud-scheme",
-      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
+      "key": "64210445fc3cd6c2",
+      "title": "Journalist's latest book revisits 1MDB, China's alleged influence",
+      "text": "Rewcastle-Brown revisits the scandal with additional information from investigations and court proceedings.",
+      "source": "Malaysiakini",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-18T23:00:00Z",
+      "url": "https://www.malaysiakini.com/news/916754-journalists-latest-book-revisits-1mdb-chinas-alleged-influence",
+      "image_url": "https://s.malaysiakini.com/i/iHEHX3lXLybH67ZPdoBT25O6hd8=/900x0/filters:strip_exif()/file/attachments/orphans/34534534534_949400.jpg",
       "carried_by": [
-        "U.S. Department of Justice"
+        "Malaysiakini"
       ],
       "rule_score": 11,
       "why_ranked": {
-        "tier": 3,
-        "controversy words": 3,
+        "tier": 4,
+        "controversy words": 2,
         "few outlets": 2,
         "fresh": 2,
         "photo": 1
@@ -205,22 +177,78 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "134ab67662002faf",
-      "title": "Appeal court upholds judgement barring Ondo governor from seeking second term",
-      "text": "The appellate court upheld a Federal High Court judgement that another four-year term would take the governor’s total time in office beyond the eight-year constitutional limit. The post Appeal court upholds judgement barring Ondo governor from seeking second term appeared first on Premium Times Nigeria .",
-      "source": "Premium Times",
+      "key": "d3f954a8ae02ac8e",
+      "title": "High Court dismisses RM30m suit against businessperson, wife",
+      "text": "No merit in plaintiffs' fraud claims against Vinod and Yap, judge rules.",
+      "source": "Malaysiakini",
       "source_kind": "ground",
       "beat": "World & Underreported",
-      "published": "2026-12-18T12:26:16Z",
-      "url": "https://www.premiumtimesng.com/news/headlines/933358-appeal-court-upholds-judgement-barring-ondo-governor-from-seeking-second-term.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/12/938734125_1834178075375857_4105474966671078809_n-e1797596312671.jpg",
+      "published": "2026-12-18T12:26:03Z",
+      "url": "https://www.malaysiakini.com/news/916800-high-court-dismisses-rm30m-suit-against-businessperson-wife",
+      "image_url": "https://s.malaysiakini.com/i/v3H4KmnpbdPuIQKpURvL5QB75s4=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2023/10/de6846947137ac440ce34889b8b84fb8.jpg",
       "carried_by": [
-        "Premium Times"
+        "Malaysiakini"
       ],
       "rule_score": 11,
       "why_ranked": {
         "tier": 4,
-        "controversy words": 2,
+        "controversy words": 3,
+        "few outlets": 2,
+        "fresh": 1,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "f56d5acae8f3d655",
+      "title": "Two Charged in $21M Tax Refund Fraud Scheme",
+      "text": "A federal grand jury in the Eastern District of New York charged Ninti El-Bey, of Charlotte, North Carolina, and Dexter Nigel Glasgow, of East Orange, New Jersey, with crimes related to their conspiracy to defraud the United States by seeking fraudulent tax refunds, according to an indictment that was unsealed today.",
+      "source": "U.S. Department of Justice",
+      "source_kind": "primary",
+      "beat": "Courts & Filings",
+      "published": "2026-12-18T12:00:00Z",
+      "url": "https://www.justice.gov/opa/pr/two-charged-21m-tax-refund-fraud-scheme",
+      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
+      "carried_by": [
+        "U.S. Department of Justice"
+      ],
+      "rule_score": 10,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 3,
+        "few outlets": 2,
+        "fresh": 1,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "5e19a6f959325cbd",
+      "title": "'Even if premium was 50 sen, I wouldn't mind,' says activist on KLSCAH",
+      "text": "Hishamuddin says historical and cultural significance far outweighs the premium charged.",
+      "source": "Malaysiakini",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-19T00:38:00Z",
+      "url": "https://www.malaysiakini.com/news/916739-even-if-premium-was-50-sen-i-wouldnt-mind-says-hishamuddin-on-klscah",
+      "image_url": "https://s.malaysiakini.com/i/QOkV3pOJuCtClY3ZSJo7pM5VN1Q=/900x0/filters:strip_exif()/file/attachments/orphans/podcastexplainsikitklscah1_790137.jpg",
+      "carried_by": [
+        "Malaysiakini"
+      ],
+      "rule_score": 10,
+      "why_ranked": {
+        "tier": 4,
+        "controversy words": 1,
         "few outlets": 2,
         "fresh": 2,
         "photo": 1
@@ -251,34 +279,6 @@
         "controversy words": 2,
         "few outlets": 2,
         "fresh": 2
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "1a1c85384d2869b5",
-      "title": "DAP MP wants Umno meeting minutes revealed, PKR Youth asks if party speaks with one voice",
-      "text": "Rayer says public has a right to know what the 'real agenda'.",
-      "source": "Malaysiakini",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-18T13:41:05Z",
-      "url": "https://www.malaysiakini.com/news/916807-dap-mp-wants-umno-meeting-minutes-revealed-pkr-youth-asks-if-party-speaks-with-one-voice",
-      "image_url": "https://s.malaysiakini.com/i/rP4-ZynS2NdQ960HTibUSHrxmZU=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/09/49f94d766043e1496d397a574286ab5d.jpg",
-      "carried_by": [
-        "Malaysiakini"
-      ],
-      "rule_score": 10,
-      "why_ranked": {
-        "tier": 4,
-        "hidden words": 1,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
       },
       "found_by": "feed",
       "scout": null,
@@ -344,14 +344,14 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "85f0c62d0806a6ea",
-      "title": "Washington State Man Sentenced for Receipt and Distribution of Child Sexual Abuse Material",
-      "text": "Jay W. Finch, 59, was sentenced to 17 years in prison and lifetime supervised release for distribution, receipt, and possession of child sexual abuse material (CSAM).",
+      "key": "bb287e6b65e73d2c",
+      "title": "Los Angeles Woman Pleads Guilty to $9M Laboratory Testing Fraud Targeting Medicare",
+      "text": "A Los Angeles woman pleaded guilty today to engaging in a $9 million laboratory testing fraud in which she falsified medical professionals’ signatures to facilitate a laboratory’s false claims to Medicare.",
       "source": "U.S. Department of Justice",
       "source_kind": "primary",
       "beat": "Courts & Filings",
       "published": "2026-12-18T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/washington-state-man-sentenced-receipt-and-distribution-child-sexual-abuse-material",
+      "url": "https://www.justice.gov/opa/pr/los-angeles-woman-pleads-guilty-9m-laboratory-testing-fraud-targeting-medicare",
       "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
       "carried_by": [
         "U.S. Department of Justice"
@@ -359,9 +359,9 @@
       "rule_score": 9,
       "why_ranked": {
         "tier": 3,
-        "controversy words": 1,
+        "controversy words": 2,
         "few outlets": 2,
-        "fresh": 2,
+        "fresh": 1,
         "photo": 1
       },
       "found_by": "feed",
@@ -399,14 +399,14 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "04988d409d4f2839",
-      "title": "Senegalese Businessman Pleads Guilty to Bribing Foreign Government Official for Lucrative Land Grant",
-      "text": "Amadou Kane Diallo, 47, a national of Senegal and former resident of Orange County, California, pleaded guilty to one count of violating the Foreign Corrupt Practices Act (FCPA) for paying bribes to Senegalese government officials to obtain a grant of land in Senegal worth millions of dollars.",
+      "key": "2a1a7e7e7875fe66",
+      "title": "Agreement Reached Addressing Unlawful Detention in Louisiana",
+      "text": "The Department of Justice has successfully negotiated a settlement agreement with Louisiana and the Louisiana Department of Public Safety and Corrections (LDPSC) concerning unlawful detention in Louisiana. The agreement resolves the United States’ December 2024 lawsuit, brought under the Civil Rights of Institutionalized Persons Act (CRIPA) concerning allegations that LDPSC did not timely release prisoners from incarceration in violation of their due process rights. In response to the Department’s efforts, LDPSC has updated systems for the tracking and computing of periods of detention.",
       "source": "U.S. Department of Justice",
       "source_kind": "primary",
       "beat": "Courts & Filings",
-      "published": "2026-12-18T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/senegalese-businessman-pleads-guilty-bribing-foreign-government-official-lucrative-land",
+      "published": "2026-12-17T12:00:00Z",
+      "url": "https://www.justice.gov/opa/pr/agreement-reached-addressing-unlawful-detention-louisiana",
       "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
       "carried_by": [
         "U.S. Department of Justice"
@@ -414,9 +414,8 @@
       "rule_score": 9,
       "why_ranked": {
         "tier": 3,
-        "controversy words": 1,
+        "controversy words": 3,
         "few outlets": 2,
-        "fresh": 2,
         "photo": 1
       },
       "found_by": "feed",
@@ -444,89 +443,6 @@
         "tier": 3,
         "hidden words": 1,
         "controversy words": 2,
-        "few outlets": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "de21ad447896900c",
-      "title": "Virginia Man Pleads Guilty to Helping Steal Kuwaiti Government Health Care Funds",
-      "text": "Hussein Fadl Osman, 66, formerly of Falls Church, Virginia, and a naturalized U.S. citizen pleaded guilty to a money laundering conspiracy involving the theft of health care funds managed by the State of Kuwait Embassy to the United States in Washington, D.C.",
-      "source": "U.S. Department of Justice",
-      "source_kind": "primary",
-      "beat": "Courts & Filings",
-      "published": "2026-12-18T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/virginia-man-pleads-guilty-helping-steal-kuwaiti-government-health-care-funds",
-      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
-      "carried_by": [
-        "U.S. Department of Justice"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 1,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "bb287e6b65e73d2c",
-      "title": "Los Angeles Woman Pleads Guilty to $9M Laboratory Testing Fraud Targeting Medicare",
-      "text": "A Los Angeles woman pleaded guilty today to engaging in a $9 million laboratory testing fraud in which she falsified medical professionals’ signatures to facilitate a laboratory’s false claims to Medicare.",
-      "source": "U.S. Department of Justice",
-      "source_kind": "primary",
-      "beat": "Courts & Filings",
-      "published": "2026-12-18T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/los-angeles-woman-pleads-guilty-9m-laboratory-testing-fraud-targeting-medicare",
-      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
-      "carried_by": [
-        "U.S. Department of Justice"
-      ],
-      "rule_score": 10,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 2,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "2a1a7e7e7875fe66",
-      "title": "Agreement Reached Addressing Unlawful Detention in Louisiana",
-      "text": "The Department of Justice has successfully negotiated a settlement agreement with Louisiana and the Louisiana Department of Public Safety and Corrections (LDPSC) concerning unlawful detention in Louisiana. The agreement resolves the United States’ December 2024 lawsuit, brought under the Civil Rights of Institutionalized Persons Act (CRIPA) concerning allegations that LDPSC did not timely release prisoners from incarceration in violation of their due process rights. In response to the Department’s efforts, LDPSC has updated systems for the tracking and computing of periods of detention.",
-      "source": "U.S. Department of Justice",
-      "source_kind": "primary",
-      "beat": "Courts & Filings",
-      "published": "2026-12-17T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/agreement-reached-addressing-unlawful-detention-louisiana",
-      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
-      "carried_by": [
-        "U.S. Department of Justice"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 3,
         "few outlets": 2,
         "photo": 1
       },
@@ -673,6 +589,34 @@
       "confirmation": "Unconfirmed"
     },
     {
+      "key": "85f0c62d0806a6ea",
+      "title": "Washington State Man Sentenced for Receipt and Distribution of Child Sexual Abuse Material",
+      "text": "Jay W. Finch, 59, was sentenced to 17 years in prison and lifetime supervised release for distribution, receipt, and possession of child sexual abuse material (CSAM).",
+      "source": "U.S. Department of Justice",
+      "source_kind": "primary",
+      "beat": "Courts & Filings",
+      "published": "2026-12-18T12:00:00Z",
+      "url": "https://www.justice.gov/opa/pr/washington-state-man-sentenced-receipt-and-distribution-child-sexual-abuse-material",
+      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
+      "carried_by": [
+        "U.S. Department of Justice"
+      ],
+      "rule_score": 8,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 1,
+        "few outlets": 2,
+        "fresh": 1,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
       "key": "5a1cd8f9c647876d",
       "title": "Council of Europe Flags Weak Oversight in Georgia’s Surrogacy Boom",
       "text": "Days after Georgia moved to ban surrogacy, a Council of Europe report details unchecked agencies, coercive contracts and a lack of criminal-record checks for intended parents.",
@@ -700,23 +644,24 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "96963c766f35da20",
-      "title": "These Russian Pilots Bomb Ukraine — and Post Selfies From the Cockpit",
-      "text": "Two Russian bomber pilots have become popular online influencers, posting videos from their bombing runs and even selling merchandise. But despite taking care to hide their real identities, they left some clues — including a cat video from the cockpit — that helped journalists track them down.",
-      "source": "OCCRP",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-18T12:46:00Z",
-      "url": "https://www.occrp.org/en/investigation/these-russian-pilots-bomb-ukraine-and-post-selfies-from-the-cockpit",
-      "image_url": "https://www.occrp.org/processed/containers/assets/investigations/russian-pilot/rus-bomber-header-final1.jpg/50c29039a6d7972cf10ce61cd7ed333b/rus-bomber-header-final1.jpg",
+      "key": "04988d409d4f2839",
+      "title": "Senegalese Businessman Pleads Guilty to Bribing Foreign Government Official for Lucrative Land Grant",
+      "text": "Amadou Kane Diallo, 47, a national of Senegal and former resident of Orange County, California, pleaded guilty to one count of violating the Foreign Corrupt Practices Act (FCPA) for paying bribes to Senegalese government officials to obtain a grant of land in Senegal worth millions of dollars.",
+      "source": "U.S. Department of Justice",
+      "source_kind": "primary",
+      "beat": "Courts & Filings",
+      "published": "2026-12-18T12:00:00Z",
+      "url": "https://www.justice.gov/opa/pr/senegalese-businessman-pleads-guilty-bribing-foreign-government-official-lucrative-land",
+      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
       "carried_by": [
-        "OCCRP"
+        "U.S. Department of Justice"
       ],
       "rule_score": 8,
       "why_ranked": {
         "tier": 3,
+        "controversy words": 1,
         "few outlets": 2,
-        "fresh": 2,
+        "fresh": 1,
         "photo": 1
       },
       "found_by": "feed",
@@ -727,23 +672,51 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "41be6702d62cc898",
-      "title": "The Left Doesn’t Have a Presidential Candidate. Yet.",
-      "text": "Who will carry progressive momentum into the 2028 Democratic presidential primary? For now, it depends on who you ask. The post The Left Doesn’t Have a Presidential Candidate. Yet. appeared first on The Intercept .",
+      "key": "aaf741876aa9563e",
+      "title": "The Feds Are Forcing Immigrant Teens Into Indefinite Detention Even After Their Charges Are Dropped",
+      "text": "ICE shuttled kids living in the U.S. into shelters for unaccompanied minors — which kept them there long after they could have been released. The post The Feds Are Forcing Immigrant Teens Into Indefinite Detention Even After Their Charges Are Dropped appeared first on The Intercept .",
       "source": "The Intercept",
       "source_kind": "investigative",
       "beat": "Money & Power",
-      "published": "2026-12-18T11:00:00Z",
-      "url": "https://theintercept.com/2026/12/18/2028-democratic-presidential-candidate-progressives/",
-      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/Presidential-Web.jpg?fit=2000%2C1000",
+      "published": "2026-12-17T10:00:00Z",
+      "url": "https://theintercept.com/2026/12/17/ice-orr-teen-custody-indefinite-detention-trump/",
+      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/habeas-for-kids_TI-edit.jpg?fit=2184%2C1092",
       "carried_by": [
         "The Intercept"
       ],
       "rule_score": 8,
       "why_ranked": {
         "tier": 3,
+        "controversy words": 2,
         "few outlets": 2,
-        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "de21ad447896900c",
+      "title": "Virginia Man Pleads Guilty to Helping Steal Kuwaiti Government Health Care Funds",
+      "text": "Hussein Fadl Osman, 66, formerly of Falls Church, Virginia, and a naturalized U.S. citizen pleaded guilty to a money laundering conspiracy involving the theft of health care funds managed by the State of Kuwait Embassy to the United States in Washington, D.C.",
+      "source": "U.S. Department of Justice",
+      "source_kind": "primary",
+      "beat": "Courts & Filings",
+      "published": "2026-12-18T12:00:00Z",
+      "url": "https://www.justice.gov/opa/pr/virginia-man-pleads-guilty-helping-steal-kuwaiti-government-health-care-funds",
+      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
+      "carried_by": [
+        "U.S. Department of Justice"
+      ],
+      "rule_score": 8,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 1,
+        "few outlets": 2,
+        "fresh": 1,
         "photo": 1
       },
       "found_by": "feed",
@@ -825,6 +798,33 @@
         "tier": 3,
         "controversy words": 1,
         "few outlets": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "23c315e3cbccb649",
+      "title": "SEC Rescinds Regulation NMS Rules 611 and 610(e)",
+      "text": "The Securities and Exchange Commission today adopted amendments to rescind Rules 611 and 610(e) of Regulation NMS.Rule 611 of Regulation NMS restricted trade-throughs for all national market system stocks. Rule 610(e) contains restrictions on locking and…",
+      "source": "SEC",
+      "source_kind": "primary",
+      "beat": "Money & Power",
+      "published": "2026-12-18T21:12:39Z",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e",
+      "image_url": "https://www.sec.gov/files/styles/open_graph/public/images/social-media-card-press-release.png?itok=1Ho6-daG",
+      "carried_by": [
+        "SEC"
+      ],
+      "rule_score": 8,
+      "why_ranked": {
+        "tier": 3,
+        "few outlets": 2,
+        "fresh": 2,
         "photo": 1
       },
       "found_by": "feed",

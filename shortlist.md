@@ -1,6 +1,6 @@
-# Unhidden News shortlist 2026-12-19T13:16Z
+# Unhidden News shortlist 2026-12-19T13:35Z
 
-Made 2026-12-19T13:16:43Z by the rules in `pipeline/rules.json` (no AI). 30 of 303 new finds. Full instructions: `PICKS.md` on the `main` branch.
+Made 2026-12-19T13:35:45Z by the rules in `pipeline/rules.json` (no AI). 30 of 301 new finds. Full instructions: `PICKS.md` on the `main` branch.
 
 ## Your job: pick up to 12 stories, best first
 
@@ -85,7 +85,17 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Tried in Paris 13 years after a judicial investigation opened, Bolloré and two former executives faced allegations tied to electoral campaign services and a favorable port concession in Togo, plus related breach-of-trust allegations in Guinea.
 
-### 4. Journalist's latest book revisits 1MDB, China's alleged influence
+### 4. Peter Obi concocted, declared 10-digit account to CCB years before banks adopted NUBAN
+- key: `271e17525a6fd9f4`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-19T11:58:40Z
+- carried by: Premium Times
+- link: https://www.premiumtimesng.com/news/top-news/933567-peter-obi-concocted-declared-10-digit-account-to-ccb-years-before-banks-adopted-nuban.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2026/09/1004199605-e1790530084633.jpg
+- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Peter Obi declared account number 2280700013 in Fidelity Bank. An investigation shows the account never existed. The post Peter Obi concocted, declared 10-digit account to CCB years before banks adopted NUBAN appeared first on Premium Times Nigeria .
+
+### 5. Journalist's latest book revisits 1MDB, China's alleged influence
 - key: `64210445fc3cd6c2`
 - source: Malaysiakini (ground), beat World & Underreported, published 2026-12-18T23:00:00Z
 - carried by: Malaysiakini
@@ -95,7 +105,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Rewcastle-Brown revisits the scandal with additional information from investigations and court proceedings.
 
-### 5. Katsina APC regrets reported death at campaign rally, says it’s unfortunate
+### 6. Katsina APC regrets reported death at campaign rally, says it’s unfortunate
 - key: `17912351d3c0ec80`
 - source: Premium Times (ground), beat World & Underreported, published 2026-12-18T20:17:54Z
 - carried by: Premium Times
@@ -105,7 +115,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Mr Inuwa, a former secretary to the Katsina State government, spoke in Hausa on Thursday at a press conference marking the end of the party’s mobilisation tour of the state’s 34 local government areas. He also issued a written address praying for the deceased and the recovery of those injured. The post Katsina APC regrets reported death at campaign rally, says it’s unfortunate appeared first on Premium Times Nigeria .
 
-### 6. Supreme Court affirms NDC’s registration as political party
+### 7. Supreme Court affirms NDC’s registration as political party
 - key: `28b372021c106366`
 - source: Premium Times (ground), beat World & Underreported, published 2026-12-18T14:22:36Z
 - carried by: Premium Times
@@ -115,7 +125,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The Supreme Court judgement, which is the last judicial say on the matter, rested all doubts regarding the status of the NDC and its eligibility to filed candidate for the upcoming 2027 general elections. The post Supreme Court affirms NDC’s registration as political party appeared first on Premium Times Nigeria .
 
-### 7. Haiti: 30,000 flee homes in 2 days as violence spreads beyond Port-au-Prince
+### 8. Haiti: 30,000 flee homes in 2 days as violence spreads beyond Port-au-Prince
 - key: `5a6c5c890cc119aa`
 - source: ReliefWeb (primary), beat World & Underreported, published 2026-12-18T14:03:06Z
 - carried by: ReliefWeb
@@ -125,7 +135,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Country: Haiti Source: International Rescue Committee Port-au-Prince, Haiti, December 18, 2026 — More than 30,000 people have fled their homes in Carrefour, a gang-controlled neighborhood south of Port-au-Prince, a number that has nearly doubled between December 13-15. At least 297 people have been killed in clashes between gangs and security forces since November 30. Meanwhile on Monday, December 14, over 100 miles away, a local gang killed more than a dozen people in Gros-Morne, a rural community in the Artibonite department, following anti-gang operations in the area over the weekend. “Stuck between bullets, fires and drones, nowhere in Carrefour is safe for civilians as life in the gang-controlled community takes an even deadlier turn,” said Allie Pasieka, deputy director of programs for the International Rescue Committee (IRC) in Haiti. “Buried below the news, the violence extends...
 
-### 8. High Court dismisses RM30m suit against businessperson, wife
+### 9. High Court dismisses RM30m suit against businessperson, wife
 - key: `d3f954a8ae02ac8e`
 - source: Malaysiakini (ground), beat World & Underreported, published 2026-12-18T12:26:03Z
 - carried by: Malaysiakini
@@ -135,7 +145,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: No merit in plaintiffs' fraud claims against Vinod and Yap, judge rules.
 
-### 9. Two Charged in $21M Tax Refund Fraud Scheme
+### 10. Two Charged in $21M Tax Refund Fraud Scheme
 - key: `f56d5acae8f3d655`
 - source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-18T12:00:00Z
 - carried by: U.S. Department of Justice
@@ -145,7 +155,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: A federal grand jury in the Eastern District of New York charged Ninti El-Bey, of Charlotte, North Carolina, and Dexter Nigel Glasgow, of East Orange, New Jersey, with crimes related to their conspiracy to defraud the United States by seeking fraudulent tax refunds, according to an indictment that was unsealed today.
 
-### 10. Pentagon Awarded Fuel Contract to Businessman Implicated in Alleged Fuel Bribery Scheme in Kurdistan
+### 11. Pentagon Awarded Fuel Contract to Businessman Implicated in Alleged Fuel Bribery Scheme in Kurdistan
 - key: `2f63268265f64460`
 - source: OCCRP (investigative), beat Money & Power, published 2026-12-17T17:40:00Z
 - carried by: OCCRP
@@ -154,16 +164,6 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - rule score: 9 (tier +3, controversy words +3, few outlets +2, photo +1)
 - status: Unconfirmed until checked
 - text: The Pentagon awarded major contracts in Iraqi Kurdistan to a company cofounded and led by a businessman closely intertwined with the region’s ruling Barzani family. Reporters identified the businessman as a broker for millions of dollars of alleged bribes, which the U.S. Justice Department civil forfeiture claims were paid to one of the Barzanis in a separate deal. He has not been charged with a crime.
-
-### 11. Peter Obi concocted, declared 10-digit account to CCB years before banks adopted NUBAN
-- key: `271e17525a6fd9f4`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-19T11:58:40Z
-- carried by: Premium Times
-- link: https://www.premiumtimesng.com/news/top-news/933567-peter-obi-concocted-declared-10-digit-account-to-ccb-years-before-banks-adopted-nuban.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2026/09/1004199605-e1790530084633.jpg
-- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: Peter Obi declared account number 2280700013 in Fidelity Bank. An investigation shows the account never existed. The post Peter Obi concocted, declared 10-digit account to CCB years before banks adopted NUBAN appeared first on Premium Times Nigeria .
 
 ### 12. Dog and Human Behavior Come From the Same Genes, Scientists Discover
 - key: `7f6831d14f2e0488`
@@ -205,7 +205,17 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Infrastructure is everything. It’s also the biggest elephant in the room. The post From AI to Imperial Decline, Infrastructure Tells the Story appeared first on The Intercept .
 
-### 16. Belgium Seizes Up to 6,500 Artworks in Forgery Probe
+### 16. “We’re Not Going to Lose Any Fight”: Inside the Mind of the Border Patrol Agent Who Shot a Chicago Woman
+- key: `a575f1bc96d9679e`
+- source: ProPublica (investigative), beat Money & Power, published 2026-12-19T10:00:00Z
+- carried by: ProPublica
+- link: https://www.propublica.org/article/border-patrol-agent-charles-exum-marimar-martinez-chicago
+- photo: https://www.propublica.org/wp-content/uploads/2026/12/AP26025564302490-SOCIAL_maxHeight_3000_maxWidth_3000.jpg?resize=2000,1050
+- rule score: 8 (tier +3, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: The post “We’re Not Going to Lose Any Fight”: Inside the Mind of the Border Patrol Agent Who Shot a Chicago Woman appeared first on ProPublica .
+
+### 17. Belgium Seizes Up to 6,500 Artworks in Forgery Probe
 - key: `b84320332c113c2c`
 - source: OCCRP (investigative), beat Money & Power, published 2026-12-18T15:30:00Z
 - carried by: OCCRP
@@ -215,7 +225,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Experts examining a Picasso exhibition in northwestern France found that nearly every piece they inspected was fake, prompting raids in Belgium that uncovered thousands of artworks and blank certificates of authenticity.
 
-### 17. Washington State Man Sentenced for Receipt and Distribution of Child Sexual Abuse Material
+### 18. Washington State Man Sentenced for Receipt and Distribution of Child Sexual Abuse Material
 - key: `85f0c62d0806a6ea`
 - source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-18T12:00:00Z
 - carried by: U.S. Department of Justice
@@ -225,7 +235,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Jay W. Finch, 59, was sentenced to 17 years in prison and lifetime supervised release for distribution, receipt, and possession of child sexual abuse material (CSAM).
 
-### 18. Heart researcher who won retraction reversal continues legal fight against university
+### 19. Heart researcher who won retraction reversal continues legal fight against university
 - key: `8efc2b0ec4d231b2`
 - source: Retraction Watch (independent), beat Science & Tech, published 2026-12-18T21:22:21Z
 - carried by: Retraction Watch
@@ -235,7 +245,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: A University of Pittsburgh researcher who fought to have his retraction overturned — and prevailed — says the nearly 7-year legal battle to clear his name is far from over. The university stripped cardiologist Norman Wang of his role as a fellowship director and restricted his teaching roles following backlash from a 2020 article he … Continue reading Heart researcher who won retraction reversal continues legal fight against university
 
-### 19. Senegalese Businessman Pleads Guilty to Bribing Foreign Government Official for Lucrative Land Grant
+### 20. Senegalese Businessman Pleads Guilty to Bribing Foreign Government Official for Lucrative Land Grant
 - key: `04988d409d4f2839`
 - source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-18T12:00:00Z
 - carried by: U.S. Department of Justice
@@ -245,7 +255,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Amadou Kane Diallo, 47, a national of Senegal and former resident of Orange County, California, pleaded guilty to one count of violating the Foreign Corrupt Practices Act (FCPA) for paying bribes to Senegalese government officials to obtain a grant of land in Senegal worth millions of dollars.
 
-### 20. Flock To Delete Records That Show What Cops Use Flock For
+### 21. Flock To Delete Records That Show What Cops Use Flock For
 - key: `f26c40d5f9c88ec9`
 - source: 404 Media (investigative), beat Science & Tech, published 2026-12-18T19:57:34Z
 - carried by: 404 Media
@@ -254,16 +264,6 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - rule score: 7 (tier +3, few outlets +2, fresh +1, photo +1)
 - status: Unconfirmed until checked
 - text: The move is to comply with individual state law, but the deletion will impact all records held by Flock which show communities what cops are using the ALPR cameras for.
-
-### 21. “We’re Not Going to Lose Any Fight”: Inside the Mind of the Border Patrol Agent Who Shot a Chicago Woman
-- key: `a575f1bc96d9679e`
-- source: ProPublica (investigative), beat Money & Power, published 2026-12-19T10:00:00Z
-- carried by: ProPublica
-- link: https://www.propublica.org/article/border-patrol-agent-charles-exum-marimar-martinez-chicago
-- photo: https://www.propublica.org/wp-content/uploads/2026/12/AP26025564302490-SOCIAL_maxHeight_3000_maxWidth_3000.jpg?resize=2000,1050
-- rule score: 8 (tier +3, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: The post “We’re Not Going to Lose Any Fight”: Inside the Mind of the Border Patrol Agent Who Shot a Chicago Woman appeared first on ProPublica .
 
 ### 22. Virginia Man Pleads Guilty to Helping Steal Kuwaiti Government Health Care Funds
 - key: `de21ad447896900c`

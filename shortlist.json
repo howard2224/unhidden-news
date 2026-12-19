@@ -1,6 +1,6 @@
 {
-  "shortlist_id": "2026-12-19T01:12Z",
-  "made_at": "2026-12-19T01:12:36Z",
+  "shortlist_id": "2026-12-19T01:34Z",
+  "made_at": "2026-12-19T01:34:30Z",
   "pick_count": 12,
   "how_to_pick": "Read PICKS.md on the main branch. Pick up to pick_count stories, best first, write picks.json on the news-picks branch, add a line to PICKS-LOG.md there, push.",
   "candidate_count": 372,
@@ -562,6 +562,61 @@
       "confirmation": "Unconfirmed"
     },
     {
+      "key": "23c315e3cbccb649",
+      "title": "SEC Rescinds Regulation NMS Rules 611 and 610(e)",
+      "text": "The Securities and Exchange Commission today adopted amendments to rescind Rules 611 and 610(e) of Regulation NMS.Rule 611 of Regulation NMS restricted trade-throughs for all national market system stocks. Rule 610(e) contains restrictions on locking and…",
+      "source": "SEC",
+      "source_kind": "primary",
+      "beat": "Money & Power",
+      "published": "2026-12-18T21:12:39Z",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e",
+      "image_url": "https://www.sec.gov/files/styles/open_graph/public/images/social-media-card-press-release.png?itok=1Ho6-daG",
+      "carried_by": [
+        "SEC"
+      ],
+      "rule_score": 8,
+      "why_ranked": {
+        "tier": 3,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "85f0c62d0806a6ea",
+      "title": "Washington State Man Sentenced for Receipt and Distribution of Child Sexual Abuse Material",
+      "text": "Jay W. Finch, 59, was sentenced to 17 years in prison and lifetime supervised release for distribution, receipt, and possession of child sexual abuse material (CSAM).",
+      "source": "U.S. Department of Justice",
+      "source_kind": "primary",
+      "beat": "Courts & Filings",
+      "published": "2026-12-18T12:00:00Z",
+      "url": "https://www.justice.gov/opa/pr/washington-state-man-sentenced-receipt-and-distribution-child-sexual-abuse-material",
+      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
+      "carried_by": [
+        "U.S. Department of Justice"
+      ],
+      "rule_score": 8,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 1,
+        "few outlets": 2,
+        "fresh": 1,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
       "key": "b9766d0f0c8ca3aa",
       "title": "Hegseth Orders Military Officers to Invoke God in Their Oaths — Even If They Don’t Believe in One",
       "text": "Christians and nonbelievers alike opposed a new requirement for military oaths to include “so help me God,” a directive that reverses long established military practice. The post Hegseth Orders Military Officers to Invoke God in Their Oaths — Even If They Don’t Believe in One appeared first on The Intercept .",
@@ -589,14 +644,14 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "85f0c62d0806a6ea",
-      "title": "Washington State Man Sentenced for Receipt and Distribution of Child Sexual Abuse Material",
-      "text": "Jay W. Finch, 59, was sentenced to 17 years in prison and lifetime supervised release for distribution, receipt, and possession of child sexual abuse material (CSAM).",
+      "key": "04988d409d4f2839",
+      "title": "Senegalese Businessman Pleads Guilty to Bribing Foreign Government Official for Lucrative Land Grant",
+      "text": "Amadou Kane Diallo, 47, a national of Senegal and former resident of Orange County, California, pleaded guilty to one count of violating the Foreign Corrupt Practices Act (FCPA) for paying bribes to Senegalese government officials to obtain a grant of land in Senegal worth millions of dollars.",
       "source": "U.S. Department of Justice",
       "source_kind": "primary",
       "beat": "Courts & Filings",
       "published": "2026-12-18T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/washington-state-man-sentenced-receipt-and-distribution-child-sexual-abuse-material",
+      "url": "https://www.justice.gov/opa/pr/senegalese-businessman-pleads-guilty-bribing-foreign-government-official-lucrative-land",
       "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
       "carried_by": [
         "U.S. Department of Justice"
@@ -644,14 +699,14 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "04988d409d4f2839",
-      "title": "Senegalese Businessman Pleads Guilty to Bribing Foreign Government Official for Lucrative Land Grant",
-      "text": "Amadou Kane Diallo, 47, a national of Senegal and former resident of Orange County, California, pleaded guilty to one count of violating the Foreign Corrupt Practices Act (FCPA) for paying bribes to Senegalese government officials to obtain a grant of land in Senegal worth millions of dollars.",
+      "key": "de21ad447896900c",
+      "title": "Virginia Man Pleads Guilty to Helping Steal Kuwaiti Government Health Care Funds",
+      "text": "Hussein Fadl Osman, 66, formerly of Falls Church, Virginia, and a naturalized U.S. citizen pleaded guilty to a money laundering conspiracy involving the theft of health care funds managed by the State of Kuwait Embassy to the United States in Washington, D.C.",
       "source": "U.S. Department of Justice",
       "source_kind": "primary",
       "beat": "Courts & Filings",
       "published": "2026-12-18T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/senegalese-businessman-pleads-guilty-bribing-foreign-government-official-lucrative-land",
+      "url": "https://www.justice.gov/opa/pr/virginia-man-pleads-guilty-helping-steal-kuwaiti-government-health-care-funds",
       "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
       "carried_by": [
         "U.S. Department of Justice"
@@ -689,34 +744,6 @@
         "tier": 3,
         "controversy words": 2,
         "few outlets": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "de21ad447896900c",
-      "title": "Virginia Man Pleads Guilty to Helping Steal Kuwaiti Government Health Care Funds",
-      "text": "Hussein Fadl Osman, 66, formerly of Falls Church, Virginia, and a naturalized U.S. citizen pleaded guilty to a money laundering conspiracy involving the theft of health care funds managed by the State of Kuwait Embassy to the United States in Washington, D.C.",
-      "source": "U.S. Department of Justice",
-      "source_kind": "primary",
-      "beat": "Courts & Filings",
-      "published": "2026-12-18T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/virginia-man-pleads-guilty-helping-steal-kuwaiti-government-health-care-funds",
-      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
-      "carried_by": [
-        "U.S. Department of Justice"
-      ],
-      "rule_score": 8,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 1,
-        "few outlets": 2,
-        "fresh": 1,
         "photo": 1
       },
       "found_by": "feed",
@@ -798,33 +825,6 @@
         "tier": 3,
         "controversy words": 1,
         "few outlets": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "23c315e3cbccb649",
-      "title": "SEC Rescinds Regulation NMS Rules 611 and 610(e)",
-      "text": "The Securities and Exchange Commission today adopted amendments to rescind Rules 611 and 610(e) of Regulation NMS.Rule 611 of Regulation NMS restricted trade-throughs for all national market system stocks. Rule 610(e) contains restrictions on locking and…",
-      "source": "SEC",
-      "source_kind": "primary",
-      "beat": "Money & Power",
-      "published": "2026-12-18T21:12:39Z",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e",
-      "image_url": "https://www.sec.gov/files/styles/open_graph/public/images/social-media-card-press-release.png?itok=1Ho6-daG",
-      "carried_by": [
-        "SEC"
-      ],
-      "rule_score": 8,
-      "why_ranked": {
-        "tier": 3,
-        "few outlets": 2,
-        "fresh": 2,
         "photo": 1
       },
       "found_by": "feed",

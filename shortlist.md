@@ -1,6 +1,6 @@
-# Unhidden News shortlist 2026-12-19T01:12Z
+# Unhidden News shortlist 2026-12-19T01:34Z
 
-Made 2026-12-19T01:12:36Z by the rules in `pipeline/rules.json` (no AI). 30 of 372 new finds. Full instructions: `PICKS.md` on the `main` branch.
+Made 2026-12-19T01:34:30Z by the rules in `pipeline/rules.json` (no AI). 30 of 372 new finds. Full instructions: `PICKS.md` on the `main` branch.
 
 ## Your job: pick up to 12 stories, best first
 
@@ -255,15 +255,15 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Citizens turned out wearing Santa hats in Spartanburg to demand the county council stop three data canter projects.
 
-### 21. Hegseth Orders Military Officers to Invoke God in Their Oaths — Even If They Don’t Believe in One
-- key: `b9766d0f0c8ca3aa`
-- source: The Intercept (investigative), beat Money & Power, published 2026-12-18T19:39:46Z
-- carried by: The Intercept
-- link: https://theintercept.com/2026/12/18/hegseth-military-religious-god-oath/
-- photo: https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2304436276-e1797618056948.jpg?fit=6618%2C3310
+### 21. SEC Rescinds Regulation NMS Rules 611 and 610(e)
+- key: `23c315e3cbccb649`
+- source: SEC (primary), beat Money & Power, published 2026-12-18T21:12:39Z
+- carried by: SEC
+- link: https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e
+- photo: https://www.sec.gov/files/styles/open_graph/public/images/social-media-card-press-release.png?itok=1Ho6-daG
 - rule score: 8 (tier +3, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
-- text: Christians and nonbelievers alike opposed a new requirement for military oaths to include “so help me God,” a directive that reverses long established military practice. The post Hegseth Orders Military Officers to Invoke God in Their Oaths — Even If They Don’t Believe in One appeared first on The Intercept .
+- text: The Securities and Exchange Commission today adopted amendments to rescind Rules 611 and 610(e) of Regulation NMS.Rule 611 of Regulation NMS restricted trade-throughs for all national market system stocks. Rule 610(e) contains restrictions on locking and…
 
 ### 22. Washington State Man Sentenced for Receipt and Distribution of Child Sexual Abuse Material
 - key: `85f0c62d0806a6ea`
@@ -275,15 +275,15 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Jay W. Finch, 59, was sentenced to 17 years in prison and lifetime supervised release for distribution, receipt, and possession of child sexual abuse material (CSAM).
 
-### 23. Council of Europe Flags Weak Oversight in Georgia’s Surrogacy Boom
-- key: `5a1cd8f9c647876d`
-- source: OCCRP (investigative), beat Money & Power, published 2026-12-18T17:38:00Z
-- carried by: OCCRP
-- link: https://www.occrp.org/en/news/council-of-europe-flags-weak-oversight-in-georgias-surrogacy-boom
-- photo: https://www.occrp.org/processed/containers/assets/news/council-of-europe-strasbourg.jpg/8d2bb5cf32d8648e03e025f7141b1da4/council-of-europe-strasbourg.jpg
+### 23. Hegseth Orders Military Officers to Invoke God in Their Oaths — Even If They Don’t Believe in One
+- key: `b9766d0f0c8ca3aa`
+- source: The Intercept (investigative), beat Money & Power, published 2026-12-18T19:39:46Z
+- carried by: The Intercept
+- link: https://theintercept.com/2026/12/18/hegseth-military-religious-god-oath/
+- photo: https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2304436276-e1797618056948.jpg?fit=6618%2C3310
 - rule score: 8 (tier +3, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
-- text: Days after Georgia moved to ban surrogacy, a Council of Europe report details unchecked agencies, coercive contracts and a lack of criminal-record checks for intended parents.
+- text: Christians and nonbelievers alike opposed a new requirement for military oaths to include “so help me God,” a directive that reverses long established military practice. The post Hegseth Orders Military Officers to Invoke God in Their Oaths — Even If They Don’t Believe in One appeared first on The Intercept .
 
 ### 24. Senegalese Businessman Pleads Guilty to Bribing Foreign Government Official for Lucrative Land Grant
 - key: `04988d409d4f2839`
@@ -295,15 +295,15 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Amadou Kane Diallo, 47, a national of Senegal and former resident of Orange County, California, pleaded guilty to one count of violating the Foreign Corrupt Practices Act (FCPA) for paying bribes to Senegalese government officials to obtain a grant of land in Senegal worth millions of dollars.
 
-### 25. The Feds Are Forcing Immigrant Teens Into Indefinite Detention Even After Their Charges Are Dropped
-- key: `aaf741876aa9563e`
-- source: The Intercept (investigative), beat Money & Power, published 2026-12-17T10:00:00Z
-- carried by: The Intercept
-- link: https://theintercept.com/2026/12/17/ice-orr-teen-custody-indefinite-detention-trump/
-- photo: https://theintercept.com/wp-content/uploads/2026/12/habeas-for-kids_TI-edit.jpg?fit=2184%2C1092
-- rule score: 8 (tier +3, controversy words +2, few outlets +2, photo +1)
+### 25. Council of Europe Flags Weak Oversight in Georgia’s Surrogacy Boom
+- key: `5a1cd8f9c647876d`
+- source: OCCRP (investigative), beat Money & Power, published 2026-12-18T17:38:00Z
+- carried by: OCCRP
+- link: https://www.occrp.org/en/news/council-of-europe-flags-weak-oversight-in-georgias-surrogacy-boom
+- photo: https://www.occrp.org/processed/containers/assets/news/council-of-europe-strasbourg.jpg/8d2bb5cf32d8648e03e025f7141b1da4/council-of-europe-strasbourg.jpg
+- rule score: 8 (tier +3, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
-- text: ICE shuttled kids living in the U.S. into shelters for unaccompanied minors — which kept them there long after they could have been released. The post The Feds Are Forcing Immigrant Teens Into Indefinite Detention Even After Their Charges Are Dropped appeared first on The Intercept .
+- text: Days after Georgia moved to ban surrogacy, a Council of Europe report details unchecked agencies, coercive contracts and a lack of criminal-record checks for intended parents.
 
 ### 26. Virginia Man Pleads Guilty to Helping Steal Kuwaiti Government Health Care Funds
 - key: `de21ad447896900c`
@@ -315,7 +315,17 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Hussein Fadl Osman, 66, formerly of Falls Church, Virginia, and a naturalized U.S. citizen pleaded guilty to a money laundering conspiracy involving the theft of health care funds managed by the State of Kuwait Embassy to the United States in Washington, D.C.
 
-### 27. The Copyright Office Belongs in a Library, Not in the President’s Hands
+### 27. The Feds Are Forcing Immigrant Teens Into Indefinite Detention Even After Their Charges Are Dropped
+- key: `aaf741876aa9563e`
+- source: The Intercept (investigative), beat Money & Power, published 2026-12-17T10:00:00Z
+- carried by: The Intercept
+- link: https://theintercept.com/2026/12/17/ice-orr-teen-custody-indefinite-detention-trump/
+- photo: https://theintercept.com/wp-content/uploads/2026/12/habeas-for-kids_TI-edit.jpg?fit=2184%2C1092
+- rule score: 8 (tier +3, controversy words +2, few outlets +2, photo +1)
+- status: Unconfirmed until checked
+- text: ICE shuttled kids living in the U.S. into shelters for unaccompanied minors — which kept them there long after they could have been released. The post The Feds Are Forcing Immigrant Teens Into Indefinite Detention Even After Their Charges Are Dropped appeared first on The Intercept .
+
+### 28. The Copyright Office Belongs in a Library, Not in the President’s Hands
 - key: `f7a533a1f273037e`
 - source: EFF (independent), beat Science & Tech, published 2026-12-18T20:11:08Z
 - carried by: EFF
@@ -325,7 +335,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Congress has handed the president control over the U.S. Copyright Office, a change that big entertainment and publishing companies have been pushing for more than a decade, and that EFF has opposed just as long . The change was included in a last-minute funding bill passed last week and signed by President Trump on Dec. 12 . Getting the Copyright Office away from its current overseer, the Library of Congress, has been on the wishlist of big content companies for a long time. That’s because the Library of Congress doesn’t work for them—it works for the people. The Library’s stated mission is “to further the progress of knowledge and creativity for the benefit of the American people.” Since the purpose of copyright set out in the Constitution is “to promote the Progress of Science and useful Arts,” having it part of the Library is sensible. It’s been there for 156 years . In 2015, the...
 
-### 28. Science retracts high-profile paper from Sabatini lab after MIT investigation
+### 29. Science retracts high-profile paper from Sabatini lab after MIT investigation
 - key: `49b06c2758a70242`
 - source: Retraction Watch (independent), beat Science & Tech, published 2026-12-17T19:00:00Z
 - carried by: Retraction Watch
@@ -335,7 +345,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Science has retracted a 2018 paper from the former lab of David Sabatini, a prominent physician-scientist previously at MIT and the Whitehead Institute who resigned in 2021 amid allegations of sexual harassment, and won a $6 million defamation case against his accuser. The retraction comes after a three-year investigation by the institutions. The study found … Continue reading Science retracts high-profile paper from Sabatini lab after MIT investigation
 
-### 29. ‘Avengers Doomsday’ Aesthetic Feels like AI Slop
+### 30. ‘Avengers Doomsday’ Aesthetic Feels like AI Slop
 - key: `0db83a8ff928d66c`
 - source: 404 Media (investigative), beat Science & Tech, published 2026-12-17T14:52:44Z
 - carried by: 404 Media
@@ -344,14 +354,4 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - rule score: 7 (tier +3, controversy words +1, few outlets +2, photo +1)
 - status: Unconfirmed until checked
 - text: I can't tell the difference between the leaks and the AI-generated slop.
-
-### 30. SEC Rescinds Regulation NMS Rules 611 and 610(e)
-- key: `23c315e3cbccb649`
-- source: SEC (primary), beat Money & Power, published 2026-12-18T21:12:39Z
-- carried by: SEC
-- link: https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e
-- photo: https://www.sec.gov/files/styles/open_graph/public/images/social-media-card-press-release.png?itok=1Ho6-daG
-- rule score: 8 (tier +3, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: The Securities and Exchange Commission today adopted amendments to rescind Rules 611 and 610(e) of Regulation NMS.Rule 611 of Regulation NMS restricted trade-throughs for all national market system stocks. Rule 610(e) contains restrictions on locking and…
 

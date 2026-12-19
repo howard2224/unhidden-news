@@ -1,9 +1,9 @@
 {
-  "shortlist_id": "2026-12-19T14:03Z",
-  "made_at": "2026-12-19T14:03:00Z",
+  "shortlist_id": "2026-12-19T17:40Z",
+  "made_at": "2026-12-19T17:40:42Z",
   "pick_count": 12,
   "how_to_pick": "Read PICKS.md on the main branch. Pick up to pick_count stories, best first, write picks.json on the news-picks branch, add a line to PICKS-LOG.md there, push.",
-  "candidate_count": 299,
+  "candidate_count": 277,
   "candidates": [
     {
       "key": "92e6ed9211dde5e9",
@@ -62,24 +62,24 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "6b1f8074eec13a21",
-      "title": "French Prosecutors Seek Four-Year Suspended Sentence for Vincent Bolloré in Bribery Trial",
-      "text": "Tried in Paris 13 years after a judicial investigation opened, Bolloré and two former executives faced allegations tied to electoral campaign services and a favorable port concession in Togo, plus related breach-of-trust allegations in Guinea.",
-      "source": "OCCRP",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-18T14:46:00Z",
-      "url": "https://www.occrp.org/en/news/french-prosecutors-seek-four-year-suspended-sentence-for-vincent-bollore-in-bribery-trial",
-      "image_url": "https://www.occrp.org/processed/containers/assets/news/france-bollore-trial.jpg/e33b4f3f4c15090905cce9a623db33d5/france-bollore-trial.jpg",
+      "key": "2d89a52b8dd620ca",
+      "title": "2027 Politics Watch: NDC survives court challenge as INEC, parties face fresh election concerns",
+      "text": "The top political stories include the APC’s call for an investigation into Mr Obi following a PREMIUM TIMES report on his asset declarations. Other developments include President Bola Tinubu’s cancellation of his scheduled Kano visit due to adverse weather, a planned petition by Yiaga Africa over campaign fundraising pledges, and concerns over the low representation of women in major parties’ presidential campaign structures The post 2027 Politics Watch: NDC survives court challenge as INEC, parties face fresh election concerns appeared first on Premium Times Nigeria .",
+      "source": "Premium Times",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-19T17:20:30Z",
+      "url": "https://www.premiumtimesng.com/news/headlines/933624-2027-politics-watch-ndc-survives-court-challenge-as-inec-parties-face-fresh-election-concerns.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/10/Mapping_Herbert_Wigwe_compressed-768x429.png",
       "carried_by": [
-        "OCCRP"
+        "Premium Times"
       ],
-      "rule_score": 10,
+      "rule_score": 11,
       "why_ranked": {
-        "tier": 3,
-        "controversy words": 3,
+        "tier": 4,
+        "controversy words": 2,
         "few outlets": 2,
-        "fresh": 1,
+        "fresh": 2,
         "photo": 1
       },
       "found_by": "feed",
@@ -175,63 +175,6 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "28b372021c106366",
-      "title": "Supreme Court affirms NDC’s registration as political party",
-      "text": "The Supreme Court judgement, which is the last judicial say on the matter, rested all doubts regarding the status of the NDC and its eligibility to filed candidate for the upcoming 2027 general elections. The post Supreme Court affirms NDC’s registration as political party appeared first on Premium Times Nigeria .",
-      "source": "Premium Times",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-18T14:22:36Z",
-      "url": "https://www.premiumtimesng.com/news/headlines/933399-supreme-court-affirms-ndcs-registration-as-political-party.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/05/Nigeria-Democratic-Congress-NDC.jpeg",
-      "carried_by": [
-        "Premium Times"
-      ],
-      "rule_score": 10,
-      "why_ranked": {
-        "tier": 4,
-        "controversy words": 2,
-        "few outlets": 2,
-        "fresh": 1,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "5a6c5c890cc119aa",
-      "title": "Haiti: 30,000 flee homes in 2 days as violence spreads beyond Port-au-Prince",
-      "text": "Country: Haiti Source: International Rescue Committee Port-au-Prince, Haiti, December 18, 2026 — More than 30,000 people have fled their homes in Carrefour, a gang-controlled neighborhood south of Port-au-Prince, a number that has nearly doubled between December 13-15. At least 297 people have been killed in clashes between gangs and security forces since November 30. Meanwhile on Monday, December 14, over 100 miles away, a local gang killed more than a dozen people in Gros-Morne, a rural community in the Artibonite department, following anti-gang operations in the area over the weekend. “Stuck between bullets, fires and drones, nowhere in Carrefour is safe for civilians as life in the gang-controlled community takes an even deadlier turn,” said Allie Pasieka, deputy director of programs for the International Rescue Committee (IRC) in Haiti. “Buried below the news, the violence extends...",
-      "source": "ReliefWeb",
-      "source_kind": "primary",
-      "beat": "World & Underreported",
-      "published": "2026-12-18T14:03:06Z",
-      "url": "https://reliefweb.int/report/haiti/haiti-30000-flee-homes-2-days-violence-spreads-beyond-port-au-prince",
-      "image_url": "https://reliefweb.int/modules/custom/reliefweb_meta/images/icons/Haiti_HTI.png",
-      "carried_by": [
-        "ReliefWeb"
-      ],
-      "rule_score": 10,
-      "why_ranked": {
-        "tier": 3,
-        "hidden words": 1,
-        "controversy words": 2,
-        "few outlets": 2,
-        "fresh": 1,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
       "key": "d3f954a8ae02ac8e",
       "title": "High Court dismisses RM30m suit against businessperson, wife",
       "text": "No merit in plaintiffs' fraud claims against Vinod and Yap, judge rules.",
@@ -247,6 +190,33 @@
       "rule_score": 10,
       "why_ranked": {
         "tier": 4,
+        "controversy words": 3,
+        "few outlets": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "6b1f8074eec13a21",
+      "title": "French Prosecutors Seek Four-Year Suspended Sentence for Vincent Bolloré in Bribery Trial",
+      "text": "Tried in Paris 13 years after a judicial investigation opened, Bolloré and two former executives faced allegations tied to electoral campaign services and a favorable port concession in Togo, plus related breach-of-trust allegations in Guinea.",
+      "source": "OCCRP",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2026-12-18T14:46:00Z",
+      "url": "https://www.occrp.org/en/news/french-prosecutors-seek-four-year-suspended-sentence-for-vincent-bollore-in-bribery-trial",
+      "image_url": "https://www.occrp.org/processed/containers/assets/news/france-bollore-trial.jpg/e33b4f3f4c15090905cce9a623db33d5/france-bollore-trial.jpg",
+      "carried_by": [
+        "OCCRP"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 3,
         "controversy words": 3,
         "few outlets": 2,
         "photo": 1
@@ -286,23 +256,24 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "2f63268265f64460",
-      "title": "Pentagon Awarded Fuel Contract to Businessman Implicated in Alleged Fuel Bribery Scheme in Kurdistan",
-      "text": "The Pentagon awarded major contracts in Iraqi Kurdistan to a company cofounded and led by a businessman closely intertwined with the region’s ruling Barzani family. Reporters identified the businessman as a broker for millions of dollars of alleged bribes, which the U.S. Justice Department civil forfeiture claims were paid to one of the Barzanis in a separate deal. He has not been charged with a crime.",
-      "source": "OCCRP",
+      "key": "a08031fbe84acafc",
+      "title": "Cuba calls U.S. policy \"criminally aggressive\"; Salvadoran government buried bodies of prisoners in mass graves; Raoni Metuktire, Indigenous leader in Brazil, dies at 94",
+      "text": "Drop Site Latin America: December 19, 2026",
+      "source": "Drop Site News",
       "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-17T17:40:00Z",
-      "url": "https://www.occrp.org/en/investigation/pentagon-awarded-fuel-contract-to-businessman-implicated-in-alleged-fuel-bribery-scheme-in-kurdistan",
-      "image_url": "https://www.occrp.org/processed/containers/assets/investigations/us-defense-contracts-barzani/banner-us-defence-contracts-barzani-brothers.jpg/a8f32ba49f48f4fc42b68a5b83924866/banner-us-defence-contracts-barzani-brothers.jpg",
+      "beat": "World & Underreported",
+      "published": "2026-12-19T14:02:11Z",
+      "url": "https://www.dropsitenews.com/p/cuba-united-states-el-salvador-prisoners-mass-graves-raoni-metuktire",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!DQxp!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F815e04d7-d0c8-4ce6-a3d5-694c5bf59c73_5787x3858.jpeg",
       "carried_by": [
-        "OCCRP"
+        "Drop Site News"
       ],
       "rule_score": 9,
       "why_ranked": {
         "tier": 3,
-        "controversy words": 3,
+        "hidden words": 1,
         "few outlets": 2,
+        "fresh": 2,
         "photo": 1
       },
       "found_by": "feed",
@@ -340,6 +311,33 @@
       "confirmation": "Unconfirmed"
     },
     {
+      "key": "e90292ca2dd5dbcd",
+      "title": "“Hard to Put into Words”: Richard Glossip’s 30-Year Nightmare Is Over",
+      "text": "After an emotional hearing where he was given time served, Glossip described his plea deal as “an act of survival.” The post “Hard to Put into Words”: Richard Glossip’s 30-Year Nightmare Is Over appeared first on The Intercept .",
+      "source": "The Intercept",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2026-12-19T16:47:22Z",
+      "url": "https://theintercept.com/2026/12/19/death-penalty-richard-glossip-final-sentence/",
+      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/signal-2026-12-18-17-37-24-128-e1797633826151.jpg?fit=2048%2C1024",
+      "carried_by": [
+        "The Intercept"
+      ],
+      "rule_score": 8,
+      "why_ranked": {
+        "tier": 3,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
       "key": "bb287e6b65e73d2c",
       "title": "Los Angeles Woman Pleads Guilty to $9M Laboratory Testing Fraud Targeting Medicare",
       "text": "A Los Angeles woman pleaded guilty today to engaging in a $9 million laboratory testing fraud in which she falsified medical professionals’ signatures to facilitate a laboratory’s false claims to Medicare.",
@@ -357,34 +355,6 @@
         "tier": 3,
         "controversy words": 2,
         "few outlets": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "c8d56e893947b8a0",
-      "title": "Reclaiming Control: We’ve Launched a Zine!",
-      "text": "We’ve launched a zine ! That might sound like an anachronism at a time when all our essential services are being moved online—but this is exactly why we’re doing it. The zine was first presented earlier this year in collaboration with LUkmA at the \" Privacy Index \" exhibition in London, which tracked surveillance from lens-based observations to its contemporary form. The exhibition asked those attending to recognize patterns of self-censorship in the surveillance-heavy world, and explored what refusal will look like. Within that context, we created a zine to help walk you through a few simple steps that can go a long way in refusing these systems, protecting your privacy, and building an online space that feels as free and safe as speaking with people close to you in real life. The zine walks you through taking back control when: Sending messages online Posting on social media Online...",
-      "source": "EFF",
-      "source_kind": "independent",
-      "beat": "Science & Tech",
-      "published": "2026-12-18T16:46:21Z",
-      "url": "https://www.eff.org/deeplinks/2026/12/reclaiming-control-weve-launched-zine",
-      "image_url": "https://www.eff.org/files/banner_library/takebackctrlzine-banner.jpg",
-      "carried_by": [
-        "EFF"
-      ],
-      "rule_score": 8,
-      "why_ranked": {
-        "tier": 2,
-        "controversy words": 2,
-        "few outlets": 2,
-        "fresh": 1,
         "photo": 1
       },
       "found_by": "feed",
@@ -449,61 +419,6 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "b84320332c113c2c",
-      "title": "Belgium Seizes Up to 6,500 Artworks in Forgery Probe",
-      "text": "Experts examining a Picasso exhibition in northwestern France found that nearly every piece they inspected was fake, prompting raids in Belgium that uncovered thousands of artworks and blank certificates of authenticity.",
-      "source": "OCCRP",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-18T15:30:00Z",
-      "url": "https://www.occrp.org/en/news/belgium-seizes-up-to-6500-artworks-in-forgery-probe",
-      "image_url": "https://www.occrp.org/processed/containers/assets/belgian-police.jpg/67063bd75e29271efdef5d5126dabba0/belgian-police.jpg",
-      "carried_by": [
-        "OCCRP"
-      ],
-      "rule_score": 8,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 1,
-        "few outlets": 2,
-        "fresh": 1,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "85f0c62d0806a6ea",
-      "title": "Washington State Man Sentenced for Receipt and Distribution of Child Sexual Abuse Material",
-      "text": "Jay W. Finch, 59, was sentenced to 17 years in prison and lifetime supervised release for distribution, receipt, and possession of child sexual abuse material (CSAM).",
-      "source": "U.S. Department of Justice",
-      "source_kind": "primary",
-      "beat": "Courts & Filings",
-      "published": "2026-12-18T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/washington-state-man-sentenced-receipt-and-distribution-child-sexual-abuse-material",
-      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
-      "carried_by": [
-        "U.S. Department of Justice"
-      ],
-      "rule_score": 7,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 1,
-        "few outlets": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
       "key": "8efc2b0ec4d231b2",
       "title": "Heart researcher who won retraction reversal continues legal fight against university",
       "text": "A University of Pittsburgh researcher who fought to have his retraction overturned — and prevailed — says the nearly 7-year legal battle to clear his name is far from over. The university stripped cardiologist Norman Wang of his role as a fellowship director and restricted his teaching roles following backlash from a 2020 article he … Continue reading Heart researcher who won retraction reversal continues legal fight against university",
@@ -532,14 +447,14 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "04988d409d4f2839",
-      "title": "Senegalese Businessman Pleads Guilty to Bribing Foreign Government Official for Lucrative Land Grant",
-      "text": "Amadou Kane Diallo, 47, a national of Senegal and former resident of Orange County, California, pleaded guilty to one count of violating the Foreign Corrupt Practices Act (FCPA) for paying bribes to Senegalese government officials to obtain a grant of land in Senegal worth millions of dollars.",
+      "key": "85f0c62d0806a6ea",
+      "title": "Washington State Man Sentenced for Receipt and Distribution of Child Sexual Abuse Material",
+      "text": "Jay W. Finch, 59, was sentenced to 17 years in prison and lifetime supervised release for distribution, receipt, and possession of child sexual abuse material (CSAM).",
       "source": "U.S. Department of Justice",
       "source_kind": "primary",
       "beat": "Courts & Filings",
       "published": "2026-12-18T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/senegalese-businessman-pleads-guilty-bribing-foreign-government-official-lucrative-land",
+      "url": "https://www.justice.gov/opa/pr/washington-state-man-sentenced-receipt-and-distribution-child-sexual-abuse-material",
       "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
       "carried_by": [
         "U.S. Department of Justice"
@@ -586,14 +501,14 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "de21ad447896900c",
-      "title": "Virginia Man Pleads Guilty to Helping Steal Kuwaiti Government Health Care Funds",
-      "text": "Hussein Fadl Osman, 66, formerly of Falls Church, Virginia, and a naturalized U.S. citizen pleaded guilty to a money laundering conspiracy involving the theft of health care funds managed by the State of Kuwait Embassy to the United States in Washington, D.C.",
+      "key": "04988d409d4f2839",
+      "title": "Senegalese Businessman Pleads Guilty to Bribing Foreign Government Official for Lucrative Land Grant",
+      "text": "Amadou Kane Diallo, 47, a national of Senegal and former resident of Orange County, California, pleaded guilty to one count of violating the Foreign Corrupt Practices Act (FCPA) for paying bribes to Senegalese government officials to obtain a grant of land in Senegal worth millions of dollars.",
       "source": "U.S. Department of Justice",
       "source_kind": "primary",
       "beat": "Courts & Filings",
       "published": "2026-12-18T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/virginia-man-pleads-guilty-helping-steal-kuwaiti-government-health-care-funds",
+      "url": "https://www.justice.gov/opa/pr/senegalese-businessman-pleads-guilty-bribing-foreign-government-official-lucrative-land",
       "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
       "carried_by": [
         "U.S. Department of Justice"
@@ -667,23 +582,50 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "20d8596f27f94738",
-      "title": "South Carolina County Bypasses Moratorium, Approves 3 New Data Centers",
-      "text": "Citizens turned out wearing Santa hats in Spartanburg to demand the county council stop three data canter projects.",
-      "source": "404 Media",
-      "source_kind": "investigative",
-      "beat": "Science & Tech",
-      "published": "2026-12-18T14:41:11Z",
-      "url": "https://www.404media.co/south-carolina-county-bypasses-moratorium-approves-3-new-data-centers/",
-      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/Screenshot-2026-12-18-093814-1.png",
+      "key": "de21ad447896900c",
+      "title": "Virginia Man Pleads Guilty to Helping Steal Kuwaiti Government Health Care Funds",
+      "text": "Hussein Fadl Osman, 66, formerly of Falls Church, Virginia, and a naturalized U.S. citizen pleaded guilty to a money laundering conspiracy involving the theft of health care funds managed by the State of Kuwait Embassy to the United States in Washington, D.C.",
+      "source": "U.S. Department of Justice",
+      "source_kind": "primary",
+      "beat": "Courts & Filings",
+      "published": "2026-12-18T12:00:00Z",
+      "url": "https://www.justice.gov/opa/pr/virginia-man-pleads-guilty-helping-steal-kuwaiti-government-health-care-funds",
+      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
       "carried_by": [
-        "404 Media"
+        "U.S. Department of Justice"
       ],
       "rule_score": 7,
       "why_ranked": {
         "tier": 3,
+        "controversy words": 1,
         "few outlets": 2,
-        "fresh": 1,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "c8d56e893947b8a0",
+      "title": "Reclaiming Control: We’ve Launched a Zine!",
+      "text": "We’ve launched a zine ! That might sound like an anachronism at a time when all our essential services are being moved online—but this is exactly why we’re doing it. The zine was first presented earlier this year in collaboration with LUkmA at the \" Privacy Index \" exhibition in London, which tracked surveillance from lens-based observations to its contemporary form. The exhibition asked those attending to recognize patterns of self-censorship in the surveillance-heavy world, and explored what refusal will look like. Within that context, we created a zine to help walk you through a few simple steps that can go a long way in refusing these systems, protecting your privacy, and building an online space that feels as free and safe as speaking with people close to you in real life. The zine walks you through taking back control when: Sending messages online Posting on social media Online...",
+      "source": "EFF",
+      "source_kind": "independent",
+      "beat": "Science & Tech",
+      "published": "2026-12-18T16:46:21Z",
+      "url": "https://www.eff.org/deeplinks/2026/12/reclaiming-control-weve-launched-zine",
+      "image_url": "https://www.eff.org/files/banner_library/takebackctrlzine-banner.jpg",
+      "carried_by": [
+        "EFF"
+      ],
+      "rule_score": 7,
+      "why_ranked": {
+        "tier": 2,
+        "controversy words": 2,
+        "few outlets": 2,
         "photo": 1
       },
       "found_by": "feed",
@@ -775,6 +717,33 @@
       "confirmation": "Unconfirmed"
     },
     {
+      "key": "b84320332c113c2c",
+      "title": "Belgium Seizes Up to 6,500 Artworks in Forgery Probe",
+      "text": "Experts examining a Picasso exhibition in northwestern France found that nearly every piece they inspected was fake, prompting raids in Belgium that uncovered thousands of artworks and blank certificates of authenticity.",
+      "source": "OCCRP",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2026-12-18T15:30:00Z",
+      "url": "https://www.occrp.org/en/news/belgium-seizes-up-to-6500-artworks-in-forgery-probe",
+      "image_url": "https://www.occrp.org/processed/containers/assets/belgian-police.jpg/67063bd75e29271efdef5d5126dabba0/belgian-police.jpg",
+      "carried_by": [
+        "OCCRP"
+      ],
+      "rule_score": 7,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 1,
+        "few outlets": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
       "key": "df039b355cd535b0",
       "title": "Jaime Castle and Patricia Mentas",
       "text": "Jaime Castle and Patricia Mentas",
@@ -818,6 +787,33 @@
         "tier": 3,
         "few outlets": 2,
         "fresh": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "f7a533a1f273037e",
+      "title": "The Copyright Office Belongs in a Library, Not in the President’s Hands",
+      "text": "Congress has handed the president control over the U.S. Copyright Office, a change that big entertainment and publishing companies have been pushing for more than a decade, and that EFF has opposed just as long . The change was included in a last-minute funding bill passed last week and signed by President Trump on Dec. 12 . Getting the Copyright Office away from its current overseer, the Library of Congress, has been on the wishlist of big content companies for a long time. That’s because the Library of Congress doesn’t work for them—it works for the people. The Library’s stated mission is “to further the progress of knowledge and creativity for the benefit of the American people.” Since the purpose of copyright set out in the Constitution is “to promote the Progress of Science and useful Arts,” having it part of the Library is sensible. It’s been there for 156 years . In 2015, the...",
+      "source": "EFF",
+      "source_kind": "independent",
+      "beat": "Science & Tech",
+      "published": "2026-12-18T20:11:08Z",
+      "url": "https://www.eff.org/deeplinks/2026/12/copyright-office-belongs-library-not-presidents-hands",
+      "image_url": "https://www.eff.org/files/banner_library/copyright-orange_0.png",
+      "carried_by": [
+        "EFF"
+      ],
+      "rule_score": 6,
+      "why_ranked": {
+        "tier": 2,
+        "few outlets": 2,
+        "fresh": 1,
+        "photo": 1
       },
       "found_by": "feed",
       "scout": null,

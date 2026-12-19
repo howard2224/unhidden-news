@@ -1,6 +1,6 @@
-# Unhidden News shortlist 2026-12-19T06:16Z
+# Unhidden News shortlist 2026-12-19T07:33Z
 
-Made 2026-12-19T06:16:04Z by the rules in `pipeline/rules.json` (no AI). 30 of 354 new finds. Full instructions: `PICKS.md` on the `main` branch.
+Made 2026-12-19T07:33:39Z by the rules in `pipeline/rules.json` (no AI). 30 of 351 new finds. Full instructions: `PICKS.md` on the `main` branch.
 
 ## Your job: pick up to 12 stories, best first
 
@@ -55,17 +55,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 
 ## Candidates (rule rank order, most hidden first)
 
-### 1. EXCLUSIVE: How Peter Obi declared fake bank account to Code of Conduct Bureau
-- key: `13add701a219faac`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-18T06:30:53Z
-- carried by: Premium Times
-- link: https://www.premiumtimesng.com/news/headlines/933313-exclusive-how-peter-obi-declared-fake-bank-account-to-code-of-conduct-bureau.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2026/12/733195291_1441527984692903_2068128411519013385_n.jpg
-- rule score: 12 (tier +4, hidden words +2, controversy words +2, few outlets +2, fresh +1, photo +1)
-- status: Unconfirmed until checked
-- text: PREMIUM TIMES first became aware of the fake Peter Obi Account during its 2021 Pandora Papers investigation, which exposed the politician's secret multi-million offshore assets. The post EXCLUSIVE: How Peter Obi declared fake bank account to Code of Conduct Bureau appeared first on Premium Times Nigeria .
-
-### 2. Journalist's latest book revisits 1MDB, China's alleged influence
+### 1. Journalist's latest book revisits 1MDB, China's alleged influence
 - key: `64210445fc3cd6c2`
 - source: Malaysiakini (ground), beat World & Underreported, published 2026-12-18T23:00:00Z
 - carried by: Malaysiakini
@@ -75,7 +65,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Rewcastle-Brown revisits the scandal with additional information from investigations and court proceedings.
 
-### 3. Katsina APC regrets reported death at campaign rally, says it’s unfortunate
+### 2. Katsina APC regrets reported death at campaign rally, says it’s unfortunate
 - key: `17912351d3c0ec80`
 - source: Premium Times (ground), beat World & Underreported, published 2026-12-18T20:17:54Z
 - carried by: Premium Times
@@ -85,7 +75,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Mr Inuwa, a former secretary to the Katsina State government, spoke in Hausa on Thursday at a press conference marking the end of the party’s mobilisation tour of the state’s 34 local government areas. He also issued a written address praying for the deceased and the recovery of those injured. The post Katsina APC regrets reported death at campaign rally, says it’s unfortunate appeared first on Premium Times Nigeria .
 
-### 4. High Court dismisses RM30m suit against businessperson, wife
+### 3. High Court dismisses RM30m suit against businessperson, wife
 - key: `d3f954a8ae02ac8e`
 - source: Malaysiakini (ground), beat World & Underreported, published 2026-12-18T12:26:03Z
 - carried by: Malaysiakini
@@ -94,6 +84,16 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - rule score: 11 (tier +4, controversy words +3, few outlets +2, fresh +1, photo +1)
 - status: Unconfirmed until checked
 - text: No merit in plaintiffs' fraud claims against Vinod and Yap, judge rules.
+
+### 4. EXCLUSIVE: How Peter Obi declared fake bank account to Code of Conduct Bureau
+- key: `13add701a219faac`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-18T06:30:53Z
+- carried by: Premium Times
+- link: https://www.premiumtimesng.com/news/headlines/933313-exclusive-how-peter-obi-declared-fake-bank-account-to-code-of-conduct-bureau.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2026/12/733195291_1441527984692903_2068128411519013385_n.jpg
+- rule score: 11 (tier +4, hidden words +2, controversy words +2, few outlets +2, photo +1)
+- status: Unconfirmed until checked
+- text: PREMIUM TIMES first became aware of the fake Peter Obi Account during its 2021 Pandora Papers investigation, which exposed the politician's secret multi-million offshore assets. The post EXCLUSIVE: How Peter Obi declared fake bank account to Code of Conduct Bureau appeared first on Premium Times Nigeria .
 
 ### 5. French Prosecutors Seek Four-Year Suspended Sentence for Vincent Bolloré in Bribery Trial
 - key: `6b1f8074eec13a21`
@@ -205,97 +205,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: A vessel operating company pleaded guilty today in the Eastern District of Pennsylvania to charges stemming from the discharge of oily waste into the sea. Interunity Management Company, a Greek vessel management and operations company, pleaded guilty to one count of violating the Act to Prevent Pollution from Ships (APPS) for conduct that occurred on the tanker vessel, M/V Symi, in May 2026 through early July 2026. Immediately after the guilty plea, the company was sentenced to pay a $2 million criminal fine and serve four years of probation.
 
-### 16. Flock To Delete Records That Show What Cops Use Flock For
-- key: `f26c40d5f9c88ec9`
-- source: 404 Media (investigative), beat Science & Tech, published 2026-12-18T19:57:34Z
-- carried by: 404 Media
-- link: https://www.404media.co/flock-to-delete-records-that-show-what-cops-use-flock-for/
-- photo: https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/FLOCK-04.jpg
-- rule score: 8 (tier +3, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: The move is to comply with individual state law, but the deletion will impact all records held by Flock which show communities what cops are using the ALPR cameras for.
-
-### 17. Reclaiming Control: We’ve Launched a Zine!
-- key: `c8d56e893947b8a0`
-- source: EFF (independent), beat Science & Tech, published 2026-12-18T16:46:21Z
-- carried by: EFF
-- link: https://www.eff.org/deeplinks/2026/12/reclaiming-control-weve-launched-zine
-- photo: https://www.eff.org/files/banner_library/takebackctrlzine-banner.jpg
-- rule score: 8 (tier +2, controversy words +2, few outlets +2, fresh +1, photo +1)
-- status: Unconfirmed until checked
-- text: We’ve launched a zine ! That might sound like an anachronism at a time when all our essential services are being moved online—but this is exactly why we’re doing it. The zine was first presented earlier this year in collaboration with LUkmA at the " Privacy Index " exhibition in London, which tracked surveillance from lens-based observations to its contemporary form. The exhibition asked those attending to recognize patterns of self-censorship in the surveillance-heavy world, and explored what refusal will look like. Within that context, we created a zine to help walk you through a few simple steps that can go a long way in refusing these systems, protecting your privacy, and building an online space that feels as free and safe as speaking with people close to you in real life. The zine walks you through taking back control when: Sending messages online Posting on social media Online...
-
-### 18. SEC Rescinds Regulation NMS Rules 611 and 610(e)
-- key: `23c315e3cbccb649`
-- source: SEC (primary), beat Money & Power, published 2026-12-18T21:12:39Z
-- carried by: SEC
-- link: https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e
-- photo: https://www.sec.gov/files/styles/open_graph/public/images/social-media-card-press-release.png?itok=1Ho6-daG
-- rule score: 8 (tier +3, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: The Securities and Exchange Commission today adopted amendments to rescind Rules 611 and 610(e) of Regulation NMS.Rule 611 of Regulation NMS restricted trade-throughs for all national market system stocks. Rule 610(e) contains restrictions on locking and…
-
-### 19. Hegseth Orders Military Officers to Invoke God in Their Oaths — Even If They Don’t Believe in One
-- key: `b9766d0f0c8ca3aa`
-- source: The Intercept (investigative), beat Money & Power, published 2026-12-18T19:39:46Z
-- carried by: The Intercept
-- link: https://theintercept.com/2026/12/18/hegseth-military-religious-god-oath/
-- photo: https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2304436276-e1797618056948.jpg?fit=6618%2C3310
-- rule score: 8 (tier +3, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: Christians and nonbelievers alike opposed a new requirement for military oaths to include “so help me God,” a directive that reverses long established military practice. The post Hegseth Orders Military Officers to Invoke God in Their Oaths — Even If They Don’t Believe in One appeared first on The Intercept .
-
-### 20. Washington State Man Sentenced for Receipt and Distribution of Child Sexual Abuse Material
-- key: `85f0c62d0806a6ea`
-- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-18T12:00:00Z
-- carried by: U.S. Department of Justice
-- link: https://www.justice.gov/opa/pr/washington-state-man-sentenced-receipt-and-distribution-child-sexual-abuse-material
-- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
-- rule score: 8 (tier +3, controversy words +1, few outlets +2, fresh +1, photo +1)
-- status: Unconfirmed until checked
-- text: Jay W. Finch, 59, was sentenced to 17 years in prison and lifetime supervised release for distribution, receipt, and possession of child sexual abuse material (CSAM).
-
-### 21. Belgium Seizes Up to 6,500 Artworks in Forgery Probe
-- key: `b84320332c113c2c`
-- source: OCCRP (investigative), beat Money & Power, published 2026-12-18T15:30:00Z
-- carried by: OCCRP
-- link: https://www.occrp.org/en/news/belgium-seizes-up-to-6500-artworks-in-forgery-probe
-- photo: https://www.occrp.org/processed/containers/assets/belgian-police.jpg/67063bd75e29271efdef5d5126dabba0/belgian-police.jpg
-- rule score: 8 (tier +3, controversy words +1, few outlets +2, fresh +1, photo +1)
-- status: Unconfirmed until checked
-- text: Experts examining a Picasso exhibition in northwestern France found that nearly every piece they inspected was fake, prompting raids in Belgium that uncovered thousands of artworks and blank certificates of authenticity.
-
-### 22. Senegalese Businessman Pleads Guilty to Bribing Foreign Government Official for Lucrative Land Grant
-- key: `04988d409d4f2839`
-- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-18T12:00:00Z
-- carried by: U.S. Department of Justice
-- link: https://www.justice.gov/opa/pr/senegalese-businessman-pleads-guilty-bribing-foreign-government-official-lucrative-land
-- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
-- rule score: 8 (tier +3, controversy words +1, few outlets +2, fresh +1, photo +1)
-- status: Unconfirmed until checked
-- text: Amadou Kane Diallo, 47, a national of Senegal and former resident of Orange County, California, pleaded guilty to one count of violating the Foreign Corrupt Practices Act (FCPA) for paying bribes to Senegalese government officials to obtain a grant of land in Senegal worth millions of dollars.
-
-### 23. The Feds Are Forcing Immigrant Teens Into Indefinite Detention Even After Their Charges Are Dropped
-- key: `aaf741876aa9563e`
-- source: The Intercept (investigative), beat Money & Power, published 2026-12-17T10:00:00Z
-- carried by: The Intercept
-- link: https://theintercept.com/2026/12/17/ice-orr-teen-custody-indefinite-detention-trump/
-- photo: https://theintercept.com/wp-content/uploads/2026/12/habeas-for-kids_TI-edit.jpg?fit=2184%2C1092
-- rule score: 8 (tier +3, controversy words +2, few outlets +2, photo +1)
-- status: Unconfirmed until checked
-- text: ICE shuttled kids living in the U.S. into shelters for unaccompanied minors — which kept them there long after they could have been released. The post The Feds Are Forcing Immigrant Teens Into Indefinite Detention Even After Their Charges Are Dropped appeared first on The Intercept .
-
-### 24. Virginia Man Pleads Guilty to Helping Steal Kuwaiti Government Health Care Funds
-- key: `de21ad447896900c`
-- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-18T12:00:00Z
-- carried by: U.S. Department of Justice
-- link: https://www.justice.gov/opa/pr/virginia-man-pleads-guilty-helping-steal-kuwaiti-government-health-care-funds
-- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
-- rule score: 8 (tier +3, controversy words +1, few outlets +2, fresh +1, photo +1)
-- status: Unconfirmed until checked
-- text: Hussein Fadl Osman, 66, formerly of Falls Church, Virginia, and a naturalized U.S. citizen pleaded guilty to a money laundering conspiracy involving the theft of health care funds managed by the State of Kuwait Embassy to the United States in Washington, D.C.
-
-### 25. Heart researcher who won retraction reversal continues legal fight against university
+### 16. Heart researcher who won retraction reversal continues legal fight against university
 - key: `8efc2b0ec4d231b2`
 - source: Retraction Watch (independent), beat Science & Tech, published 2026-12-18T21:22:21Z
 - carried by: Retraction Watch
@@ -305,7 +215,107 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: A University of Pittsburgh researcher who fought to have his retraction overturned — and prevailed — says the nearly 7-year legal battle to clear his name is far from over. The university stripped cardiologist Norman Wang of his role as a fellowship director and restricted his teaching roles following backlash from a 2020 article he … Continue reading Heart researcher who won retraction reversal continues legal fight against university
 
-### 26. The Copyright Office Belongs in a Library, Not in the President’s Hands
+### 17. Flock To Delete Records That Show What Cops Use Flock For
+- key: `f26c40d5f9c88ec9`
+- source: 404 Media (investigative), beat Science & Tech, published 2026-12-18T19:57:34Z
+- carried by: 404 Media
+- link: https://www.404media.co/flock-to-delete-records-that-show-what-cops-use-flock-for/
+- photo: https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/FLOCK-04.jpg
+- rule score: 8 (tier +3, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: The move is to comply with individual state law, but the deletion will impact all records held by Flock which show communities what cops are using the ALPR cameras for.
+
+### 18. Reclaiming Control: We’ve Launched a Zine!
+- key: `c8d56e893947b8a0`
+- source: EFF (independent), beat Science & Tech, published 2026-12-18T16:46:21Z
+- carried by: EFF
+- link: https://www.eff.org/deeplinks/2026/12/reclaiming-control-weve-launched-zine
+- photo: https://www.eff.org/files/banner_library/takebackctrlzine-banner.jpg
+- rule score: 8 (tier +2, controversy words +2, few outlets +2, fresh +1, photo +1)
+- status: Unconfirmed until checked
+- text: We’ve launched a zine ! That might sound like an anachronism at a time when all our essential services are being moved online—but this is exactly why we’re doing it. The zine was first presented earlier this year in collaboration with LUkmA at the " Privacy Index " exhibition in London, which tracked surveillance from lens-based observations to its contemporary form. The exhibition asked those attending to recognize patterns of self-censorship in the surveillance-heavy world, and explored what refusal will look like. Within that context, we created a zine to help walk you through a few simple steps that can go a long way in refusing these systems, protecting your privacy, and building an online space that feels as free and safe as speaking with people close to you in real life. The zine walks you through taking back control when: Sending messages online Posting on social media Online...
+
+### 19. SEC Rescinds Regulation NMS Rules 611 and 610(e)
+- key: `23c315e3cbccb649`
+- source: SEC (primary), beat Money & Power, published 2026-12-18T21:12:39Z
+- carried by: SEC
+- link: https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e
+- photo: https://www.sec.gov/files/styles/open_graph/public/images/social-media-card-press-release.png?itok=1Ho6-daG
+- rule score: 8 (tier +3, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: The Securities and Exchange Commission today adopted amendments to rescind Rules 611 and 610(e) of Regulation NMS.Rule 611 of Regulation NMS restricted trade-throughs for all national market system stocks. Rule 610(e) contains restrictions on locking and…
+
+### 20. Massachusetts Regulators Consider Reforms to Sports Betting VIP Programs
+- key: `440b65b57b6f52ee`
+- source: ProPublica (investigative), beat Money & Power, published 2026-12-18T20:50:00Z
+- carried by: ProPublica
+- link: https://www.propublica.org/article/massachusetts-gaming-commission-reform-proposal-sports-betting
+- photo: https://www.propublica.org/wp-content/uploads/2026/12/toned260528_Park_Tennis_Spurs.01_57_37_04.Still002.jpg?resize=2000,1333
+- rule score: 8 (tier +3, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: The post Massachusetts Regulators Consider Reforms to Sports Betting VIP Programs appeared first on ProPublica .
+
+### 21. Washington State Man Sentenced for Receipt and Distribution of Child Sexual Abuse Material
+- key: `85f0c62d0806a6ea`
+- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-18T12:00:00Z
+- carried by: U.S. Department of Justice
+- link: https://www.justice.gov/opa/pr/washington-state-man-sentenced-receipt-and-distribution-child-sexual-abuse-material
+- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
+- rule score: 8 (tier +3, controversy words +1, few outlets +2, fresh +1, photo +1)
+- status: Unconfirmed until checked
+- text: Jay W. Finch, 59, was sentenced to 17 years in prison and lifetime supervised release for distribution, receipt, and possession of child sexual abuse material (CSAM).
+
+### 22. Hegseth Orders Military Officers to Invoke God in Their Oaths — Even If They Don’t Believe in One
+- key: `b9766d0f0c8ca3aa`
+- source: The Intercept (investigative), beat Money & Power, published 2026-12-18T19:39:46Z
+- carried by: The Intercept
+- link: https://theintercept.com/2026/12/18/hegseth-military-religious-god-oath/
+- photo: https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2304436276-e1797618056948.jpg?fit=6618%2C3310
+- rule score: 8 (tier +3, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Christians and nonbelievers alike opposed a new requirement for military oaths to include “so help me God,” a directive that reverses long established military practice. The post Hegseth Orders Military Officers to Invoke God in Their Oaths — Even If They Don’t Believe in One appeared first on The Intercept .
+
+### 23. Senegalese Businessman Pleads Guilty to Bribing Foreign Government Official for Lucrative Land Grant
+- key: `04988d409d4f2839`
+- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-18T12:00:00Z
+- carried by: U.S. Department of Justice
+- link: https://www.justice.gov/opa/pr/senegalese-businessman-pleads-guilty-bribing-foreign-government-official-lucrative-land
+- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
+- rule score: 8 (tier +3, controversy words +1, few outlets +2, fresh +1, photo +1)
+- status: Unconfirmed until checked
+- text: Amadou Kane Diallo, 47, a national of Senegal and former resident of Orange County, California, pleaded guilty to one count of violating the Foreign Corrupt Practices Act (FCPA) for paying bribes to Senegalese government officials to obtain a grant of land in Senegal worth millions of dollars.
+
+### 24. Belgium Seizes Up to 6,500 Artworks in Forgery Probe
+- key: `b84320332c113c2c`
+- source: OCCRP (investigative), beat Money & Power, published 2026-12-18T15:30:00Z
+- carried by: OCCRP
+- link: https://www.occrp.org/en/news/belgium-seizes-up-to-6500-artworks-in-forgery-probe
+- photo: https://www.occrp.org/processed/containers/assets/belgian-police.jpg/67063bd75e29271efdef5d5126dabba0/belgian-police.jpg
+- rule score: 8 (tier +3, controversy words +1, few outlets +2, fresh +1, photo +1)
+- status: Unconfirmed until checked
+- text: Experts examining a Picasso exhibition in northwestern France found that nearly every piece they inspected was fake, prompting raids in Belgium that uncovered thousands of artworks and blank certificates of authenticity.
+
+### 25. Virginia Man Pleads Guilty to Helping Steal Kuwaiti Government Health Care Funds
+- key: `de21ad447896900c`
+- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-18T12:00:00Z
+- carried by: U.S. Department of Justice
+- link: https://www.justice.gov/opa/pr/virginia-man-pleads-guilty-helping-steal-kuwaiti-government-health-care-funds
+- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
+- rule score: 8 (tier +3, controversy words +1, few outlets +2, fresh +1, photo +1)
+- status: Unconfirmed until checked
+- text: Hussein Fadl Osman, 66, formerly of Falls Church, Virginia, and a naturalized U.S. citizen pleaded guilty to a money laundering conspiracy involving the theft of health care funds managed by the State of Kuwait Embassy to the United States in Washington, D.C.
+
+### 26. The Feds Are Forcing Immigrant Teens Into Indefinite Detention Even After Their Charges Are Dropped
+- key: `aaf741876aa9563e`
+- source: The Intercept (investigative), beat Money & Power, published 2026-12-17T10:00:00Z
+- carried by: The Intercept
+- link: https://theintercept.com/2026/12/17/ice-orr-teen-custody-indefinite-detention-trump/
+- photo: https://theintercept.com/wp-content/uploads/2026/12/habeas-for-kids_TI-edit.jpg?fit=2184%2C1092
+- rule score: 8 (tier +3, controversy words +2, few outlets +2, photo +1)
+- status: Unconfirmed until checked
+- text: ICE shuttled kids living in the U.S. into shelters for unaccompanied minors — which kept them there long after they could have been released. The post The Feds Are Forcing Immigrant Teens Into Indefinite Detention Even After Their Charges Are Dropped appeared first on The Intercept .
+
+### 27. The Copyright Office Belongs in a Library, Not in the President’s Hands
 - key: `f7a533a1f273037e`
 - source: EFF (independent), beat Science & Tech, published 2026-12-18T20:11:08Z
 - carried by: EFF
@@ -315,7 +325,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Congress has handed the president control over the U.S. Copyright Office, a change that big entertainment and publishing companies have been pushing for more than a decade, and that EFF has opposed just as long . The change was included in a last-minute funding bill passed last week and signed by President Trump on Dec. 12 . Getting the Copyright Office away from its current overseer, the Library of Congress, has been on the wishlist of big content companies for a long time. That’s because the Library of Congress doesn’t work for them—it works for the people. The Library’s stated mission is “to further the progress of knowledge and creativity for the benefit of the American people.” Since the purpose of copyright set out in the Constitution is “to promote the Progress of Science and useful Arts,” having it part of the Library is sensible. It’s been there for 156 years . In 2015, the...
 
-### 27. Behind the Blog: Internet Road Rage
+### 28. Behind the Blog: Internet Road Rage
 - key: `403707ebf5f69863`
 - source: 404 Media (investigative), beat Science & Tech, published 2026-12-18T17:50:58Z
 - carried by: 404 Media
@@ -325,7 +335,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Who gets invited to the White House, and who gets raided by the FBI?
 
-### 28. South Carolina County Bypasses Moratorium, Approves 3 New Data Centers
+### 29. South Carolina County Bypasses Moratorium, Approves 3 New Data Centers
 - key: `20d8596f27f94738`
 - source: 404 Media (investigative), beat Science & Tech, published 2026-12-18T14:41:11Z
 - carried by: 404 Media
@@ -335,7 +345,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Citizens turned out wearing Santa hats in Spartanburg to demand the county council stop three data canter projects.
 
-### 29. Science retracts high-profile paper from Sabatini lab after MIT investigation
+### 30. Science retracts high-profile paper from Sabatini lab after MIT investigation
 - key: `49b06c2758a70242`
 - source: Retraction Watch (independent), beat Science & Tech, published 2026-12-17T19:00:00Z
 - carried by: Retraction Watch
@@ -344,14 +354,4 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - rule score: 7 (tier +2, controversy words +2, few outlets +2, photo +1)
 - status: Unconfirmed until checked
 - text: Science has retracted a 2018 paper from the former lab of David Sabatini, a prominent physician-scientist previously at MIT and the Whitehead Institute who resigned in 2021 amid allegations of sexual harassment, and won a $6 million defamation case against his accuser. The retraction comes after a three-year investigation by the institutions. The study found … Continue reading Science retracts high-profile paper from Sabatini lab after MIT investigation
-
-### 30. Massachusetts Regulators Consider Reforms to Sports Betting VIP Programs
-- key: `440b65b57b6f52ee`
-- source: ProPublica (investigative), beat Money & Power, published 2026-12-18T20:50:00Z
-- carried by: ProPublica
-- link: https://www.propublica.org/article/massachusetts-gaming-commission-reform-proposal-sports-betting
-- photo: https://www.propublica.org/wp-content/uploads/2026/12/toned260528_Park_Tennis_Spurs.01_57_37_04.Still002.jpg?resize=2000,1333
-- rule score: 8 (tier +3, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: The post Massachusetts Regulators Consider Reforms to Sports Betting VIP Programs appeared first on ProPublica .
 

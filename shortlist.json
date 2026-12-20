@@ -1,9 +1,9 @@
 {
-  "shortlist_id": "2026-12-20T18:16Z",
-  "made_at": "2026-12-20T18:16:02Z",
+  "shortlist_id": "2026-12-20T22:17Z",
+  "made_at": "2026-12-20T22:17:51Z",
   "pick_count": 12,
   "how_to_pick": "Read PICKS.md on the main branch. Pick up to pick_count stories, best first, write picks.json on the news-picks branch, add a line to PICKS-LOG.md there, push.",
-  "candidate_count": 152,
+  "candidate_count": 135,
   "candidates": [
     {
       "key": "710475a3040dc8fe",
@@ -91,117 +91,6 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "284cf6367606f6b0",
-      "title": "Statement by OCHA Sudan on deadly drone strikes in Nyala",
-      "text": "Country: Sudan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. (Khartoum, 20 December 2026) OCHA is deeply alarmed by reports of deadly drone strikes on 19 December in Nyala, South Darfur State, that reportedly killed dozens of civilians and injured hundreds more. A drone strike hit a market in Derig displacement camp, while another reportedly killed several young people playing football. These were civilians going about their daily lives in a place where many had sought safety after fleeing conflict, only to face further violence. The escalating use of drones across Sudan is taking an increasingly devastating toll on civilians. International humanitarian law must be respected. Civilians and civilian infrastructure must be protected at all times. People fleeing violence must be able to find safety, not face further threats to their...",
-      "source": "ReliefWeb",
-      "source_kind": "primary",
-      "beat": "World & Underreported",
-      "published": "2026-12-20T09:02:03Z",
-      "url": "https://reliefweb.int/report/sudan/statement-ocha-sudan-deadly-drone-strikes-nyala",
-      "image_url": "https://reliefweb.int/sites/default/files/styles/large/public/previews/53/aa/53aacefc-432c-422e-9df6-aa4214f8e224.png",
-      "carried_by": [
-        "ReliefWeb"
-      ],
-      "rule_score": 10,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 2,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "711ead6ee64f9270",
-      "title": "Whatever happened to Fr. Rudy Romano?",
-      "text": "'Romano' is essential viewing. It serves as an urgent reminder of Martial Law’s darkest abuses, and for those still haunted by the disappearance, it offers a step toward collective reckoning.",
-      "source": "Rappler",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-20T07:00:00Z",
-      "url": "https://www.rappler.com/people/newsmakers/movie-rudy-romano-missing-redemptorist-priest/",
-      "image_url": "https://www.rappler.com/tachyon/2026/11/rudy-romano-film-2026.jpg",
-      "carried_by": [
-        "Rappler"
-      ],
-      "rule_score": 10,
-      "why_ranked": {
-        "tier": 4,
-        "controversy words": 1,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "4c95df050cd5eaa6",
-      "title": "Nigerian National Charged with Three Counts of Naturalization Fraud",
-      "text": "A federal grand jury in the Northern District of Georgia returned a three-count criminal indictment charging Oluwole Dominic Olomo, a Nigerian National, with one count of unlawful procurement of naturalization and two counts of unlawful procurement of naturalization by an ineligible person, announced the Justice Department.",
-      "source": "U.S. Department of Justice",
-      "source_kind": "primary",
-      "beat": "Courts & Filings",
-      "published": "2026-12-19T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/nigerian-national-charged-three-counts-naturalization-fraud",
-      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
-      "carried_by": [
-        "U.S. Department of Justice"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 3,
-        "few outlets": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "da051d0c0fd74196",
-      "title": "74 Years Old, Shackled for Days: Jailhouse Journalist Tells Court He's Being Denied Medical Care",
-      "text": "Xinachtli, who exposed rights violations 50 years ago, is in failing health. I know because I'm incarcerated at the same prison. The post 74 Years Old, Shackled for Days: Jailhouse Journalist Tells Court He’s Being Denied Medical Care appeared first on The Intercept .",
-      "source": "The Intercept",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-20T11:00:00Z",
-      "url": "https://theintercept.com/2026/12/20/texas-prison-xinachtli-solitary-confinement-health/",
-      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/signal-2026-12-18-16-32-07-478-e1797629745546.jpg?fit=1003%2C502",
-      "carried_by": [
-        "The Intercept"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 1,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
       "key": "e1cdb26faa1e4364",
       "title": "Fountain of Life crisis rooted in Jimmy, Tolu’s disagreement, board secretary alleges",
       "text": "He alleged the senior trustees failed to address the disagreement between the late founder’s children before it developed into a leadership and legal battle. The post Fountain of Life crisis rooted in Jimmy, Tolu’s disagreement, board secretary alleges appeared first on Premium Times Nigeria .",
@@ -258,6 +147,61 @@
       "confirmation": "Unconfirmed"
     },
     {
+      "key": "4c95df050cd5eaa6",
+      "title": "Nigerian National Charged with Three Counts of Naturalization Fraud",
+      "text": "A federal grand jury in the Northern District of Georgia returned a three-count criminal indictment charging Oluwole Dominic Olomo, a Nigerian National, with one count of unlawful procurement of naturalization and two counts of unlawful procurement of naturalization by an ineligible person, announced the Justice Department.",
+      "source": "U.S. Department of Justice",
+      "source_kind": "primary",
+      "beat": "Courts & Filings",
+      "published": "2026-12-19T12:00:00Z",
+      "url": "https://www.justice.gov/opa/pr/nigerian-national-charged-three-counts-naturalization-fraud",
+      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
+      "carried_by": [
+        "U.S. Department of Justice"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 3,
+        "few outlets": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "af4a936d80aab18a",
+      "title": "Sanwo-Olu orders probe into FESTAC gas explosion",
+      "text": "Mr Sanwo-Olu expressed sympathy with the victims and business owners whose property was damaged, assuring them of government support. The post Sanwo-Olu orders probe into FESTAC gas explosion appeared first on Premium Times Nigeria .",
+      "source": "Premium Times",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-20T19:45:12Z",
+      "url": "https://www.premiumtimesng.com/regional/ssouth-west/933798-sanwo-olu-orders-probe-into-festac-gas-explosion.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/12/1001676970-1.jpg",
+      "carried_by": [
+        "Premium Times"
+      ],
+      "rule_score": 10,
+      "why_ranked": {
+        "tier": 4,
+        "controversy words": 1,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
       "key": "98bd23da46ec3ddb",
       "title": "PREMIUM TIMES challenges Peter Obi to publish his asset declaration filings",
       "text": "The challenge to Peter Obi followed a PREMIUM TIMES investigation showing that the former governor declared a fake Fidelity Bank account to the Code of Conduct Bureau in 2006 and 2010. The post PREMIUM TIMES challenges Peter Obi to publish his asset declaration filings appeared first on Premium Times Nigeria .",
@@ -266,16 +210,17 @@
       "beat": "World & Underreported",
       "published": "2026-12-20T13:49:36Z",
       "url": "https://www.premiumtimesng.com/news/headlines/933727-premium-times-challenges-peter-obi-to-publish-his-asset-declaration-filings.html",
-      "image_url": null,
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/12/MixCollage-20-Dec-2026-03-31-PM-9600.jpg",
       "carried_by": [
         "Premium Times"
       ],
-      "rule_score": 9,
+      "rule_score": 10,
       "why_ranked": {
         "tier": 4,
         "controversy words": 1,
         "few outlets": 2,
-        "fresh": 2
+        "fresh": 2,
+        "photo": 1
       },
       "found_by": "feed",
       "scout": null,
@@ -339,23 +284,52 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "7788103348834f7b",
-      "title": "[Inside the Newsroom] Investigative reporting does not stop after Sara Duterte’s conviction",
-      "text": "With your support and donation, bad actors in government will find it more difficult to hide because we will keep asking",
+      "key": "284cf6367606f6b0",
+      "title": "Statement by OCHA Sudan on deadly drone strikes in Nyala",
+      "text": "Country: Sudan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. (Khartoum, 20 December 2026) OCHA is deeply alarmed by reports of deadly drone strikes on 19 December in Nyala, South Darfur State, that reportedly killed dozens of civilians and injured hundreds more. A drone strike hit a market in Derig displacement camp, while another reportedly killed several young people playing football. These were civilians going about their daily lives in a place where many had sought safety after fleeing conflict, only to face further violence. The escalating use of drones across Sudan is taking an increasingly devastating toll on civilians. International humanitarian law must be respected. Civilians and civilian infrastructure must be protected at all times. People fleeing violence must be able to find safety, not face further threats to their...",
+      "source": "ReliefWeb",
+      "source_kind": "primary",
+      "beat": "World & Underreported",
+      "published": "2026-12-20T09:02:03Z",
+      "url": "https://reliefweb.int/report/sudan/statement-ocha-sudan-deadly-drone-strikes-nyala",
+      "image_url": "https://reliefweb.int/sites/default/files/styles/large/public/previews/53/aa/53aacefc-432c-422e-9df6-aa4214f8e224.png",
+      "carried_by": [
+        "ReliefWeb"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 2,
+        "few outlets": 2,
+        "fresh": 1,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "711ead6ee64f9270",
+      "title": "Whatever happened to Fr. Rudy Romano?",
+      "text": "'Romano' is essential viewing. It serves as an urgent reminder of Martial Law’s darkest abuses, and for those still haunted by the disappearance, it offers a step toward collective reckoning.",
       "source": "Rappler",
       "source_kind": "ground",
       "beat": "World & Underreported",
-      "published": "2026-12-20T10:00:00Z",
-      "url": "https://www.rappler.com/voices/newsletters/inside-the-newsroom-investigative-reporting-sara-duterte-conviction/",
-      "image_url": "https://www.rappler.com/tachyon/2026/12/image2-2.jpg",
+      "published": "2026-12-20T07:00:00Z",
+      "url": "https://www.rappler.com/people/newsmakers/movie-rudy-romano-missing-redemptorist-priest/",
+      "image_url": "https://www.rappler.com/tachyon/2026/11/rudy-romano-film-2026.jpg",
       "carried_by": [
         "Rappler"
       ],
       "rule_score": 9,
       "why_ranked": {
         "tier": 4,
+        "controversy words": 1,
         "few outlets": 2,
-        "fresh": 2,
+        "fresh": 1,
         "photo": 1
       },
       "found_by": "feed",
@@ -366,23 +340,24 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "54682d3c8612a78a",
-      "title": "Pahang BN, PAS brush off Harapan 'kingmaker' warning",
-      "text": "MB dares Harapan to try, PAS says it has no plans to discuss cooperation.",
+      "key": "7615cbd1fefc5fb8",
+      "title": "'Four hours and you're inside': Hamzah's remark amounts to political intimidation, says Mahfuz",
+      "text": "Punishment can only be handed down after guilt is proven in court - Amanah leader.",
       "source": "Malaysiakini",
       "source_kind": "ground",
       "beat": "World & Underreported",
-      "published": "2026-12-20T09:30:00Z",
-      "url": "https://www.malaysiakini.com/news/916881-pahang-bn-pas-brush-off-harapan-kingmaker-warning",
-      "image_url": "https://s.malaysiakini.com/i/qZ4DmgWLWgvQc8JBZRYAFkdYvOg=/900x0/filters:strip_exif()/file/attachments/orphans/puhung_589078.jpeg",
+      "published": "2026-12-20T05:42:01Z",
+      "url": "https://www.malaysiakini.com/news/916869-four-hours-and-youre-inside-hamzahs-remark-amounts-to-political-intimidation-says-mahfuz",
+      "image_url": "https://s.malaysiakini.com/i/LP1P9alXB0y911CwdT3NWRbzqHw=/900x0/filters:strip_exif()/file/attachments/orphans/B45324234_298457.jpg",
       "carried_by": [
         "Malaysiakini"
       ],
       "rule_score": 9,
       "why_ranked": {
         "tier": 4,
+        "controversy words": 1,
         "few outlets": 2,
-        "fresh": 2,
+        "fresh": 1,
         "photo": 1
       },
       "found_by": "feed",
@@ -393,50 +368,24 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "f4be85b2c531f92a",
-      "title": "‘Agapito,’ ‘Filipiñana’ Oscars shortlist big honor for indie actors behind it",
-      "text": "'This is really for Jorrybell kasi pangarap niya 'to eh... Sinabi ni Bell na ayaw niyang makalimutan, and I don't think we'll ever forget her, not just because of her amazing work but because of the lives she's touched,' Nour Hooshmand says of her good friend and late 'Filipiñana' co-star Jorrybell Agoto",
-      "source": "Rappler",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-20T09:00:00Z",
-      "url": "https://www.rappler.com/people/actors/agapito-filipinana-oscars-shortlist-indie-actors/",
-      "image_url": "https://www.rappler.com/tachyon/2026/10/Nour-Hooshmand-Ria-october-31-2026.jpg",
-      "carried_by": [
-        "Rappler"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 4,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "95a535d050a0c06f",
-      "title": "Perak Harapan denies role in alleged bid to topple Saarani govt",
-      "text": "No discussions took place among Harapan component parties, says Hairul.",
+      "key": "5bd6ac6892d6c6d4",
+      "title": "Higher cyber threat level demands more comprehensive preparedness - expert",
+      "text": "It follows a series of 'Black October' incidents which saw more critical vulnerabilities exploited via AI abuse.",
       "source": "Malaysiakini",
       "source_kind": "ground",
       "beat": "World & Underreported",
-      "published": "2026-12-20T08:21:49Z",
-      "url": "https://www.malaysiakini.com/news/916878-perak-harapan-denies-role-in-alleged-bid-to-topple-saarani-govt",
-      "image_url": "https://s.malaysiakini.com/i/93GnHnBKmYmUGc5j5jKm8PjPq7g=/900x0/filters:strip_exif()/file/attachments/917/image16_287085_764064.jpeg",
+      "published": "2026-12-20T04:30:00Z",
+      "url": "https://www.malaysiakini.com/news/916860-higher-cyber-threat-level-demands-more-comprehensive-preparedness-expert",
+      "image_url": "https://s.malaysiakini.com/i/zk1OBDd3ZR-A69nG9nHujIu6vAw=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2024/08/11ff45506635c6edb955e49b3d16c4a1.jpg",
       "carried_by": [
         "Malaysiakini"
       ],
       "rule_score": 9,
       "why_ranked": {
         "tier": 4,
+        "controversy words": 1,
         "few outlets": 2,
-        "fresh": 2,
+        "fresh": 1,
         "photo": 1
       },
       "found_by": "feed",
@@ -447,23 +396,77 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "5d0f459e2f2a8c58",
-      "title": "Shipping firm alleges false declarations in 150k tonnes of Malaysian palm oil cargo",
-      "text": "Discrepancies discovered after reviewing shipping documents, says Jeyenderan.",
+      "key": "2d89a52b8dd620ca",
+      "title": "2027 Politics Watch: NDC survives court challenge as INEC, parties face fresh election concerns",
+      "text": "The top political stories include the APC’s call for an investigation into Mr Obi following a PREMIUM TIMES report on his asset declarations. Other developments include President Bola Tinubu’s cancellation of his scheduled Kano visit due to adverse weather, a planned petition by Yiaga Africa over campaign fundraising pledges, and concerns over the low representation of women in major parties’ presidential campaign structures The post 2027 Politics Watch: NDC survives court challenge as INEC, parties face fresh election concerns appeared first on Premium Times Nigeria .",
+      "source": "Premium Times",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-19T17:20:30Z",
+      "url": "https://www.premiumtimesng.com/news/headlines/933624-2027-politics-watch-ndc-survives-court-challenge-as-inec-parties-face-fresh-election-concerns.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/10/Mapping_Herbert_Wigwe_compressed-768x429.png",
+      "carried_by": [
+        "Premium Times"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 4,
+        "controversy words": 2,
+        "few outlets": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "92e6ed9211dde5e9",
+      "title": "MACC probes diplomat over RM45m Nepal scandal, status of two businesspersons unclear",
+      "text": "A court case in Nepal implicates the diplomat in alleged unlawful fee collection from migrant workers.",
       "source": "Malaysiakini",
       "source_kind": "ground",
       "beat": "World & Underreported",
-      "published": "2026-12-20T08:03:56Z",
-      "url": "https://www.malaysiakini.com/news/916876-shipping-firm-alleges-false-declarations-in-150k-tonnes-of-malaysian-palm-oil-cargo",
-      "image_url": "https://s.malaysiakini.com/i/DCyrsL9qLnqAEIlH86XG1f68U_U=/900x0/filters:strip_exif()/file/attachments/orphans/image99_653252.jpeg",
+      "published": "2026-12-19T12:00:00Z",
+      "url": "https://www.malaysiakini.com/news/916849-macc-probes-diplomat-over-rm45m-nepal-scandal-status-of-two-businesspersons-unclear",
+      "image_url": "https://s.malaysiakini.com/i/e2m3jg6XtpOLCvGThMD1QuXDt_w=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/06/dbeef5273d23e342712ff1044abd667e.jpg",
       "carried_by": [
         "Malaysiakini"
       ],
       "rule_score": 9,
       "why_ranked": {
         "tier": 4,
+        "controversy words": 2,
         "few outlets": 2,
-        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "64210445fc3cd6c2",
+      "title": "Journalist's latest book revisits 1MDB, China's alleged influence",
+      "text": "Rewcastle-Brown revisits the scandal with additional information from investigations and court proceedings.",
+      "source": "Malaysiakini",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-18T23:00:00Z",
+      "url": "https://www.malaysiakini.com/news/916754-journalists-latest-book-revisits-1mdb-chinas-alleged-influence",
+      "image_url": "https://s.malaysiakini.com/i/iHEHX3lXLybH67ZPdoBT25O6hd8=/900x0/filters:strip_exif()/file/attachments/orphans/34534534534_949400.jpg",
+      "carried_by": [
+        "Malaysiakini"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 4,
+        "controversy words": 2,
+        "few outlets": 2,
         "photo": 1
       },
       "found_by": "feed",
@@ -489,6 +492,195 @@
       "rule_score": 8,
       "why_ranked": {
         "tier": 3,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "52d6bd082d4fd52d",
+      "title": "Ogun East: Abiodun rolls out cash grants, vehicles, equipment for constituents",
+      "text": "The governor said the initiative was informed by his engagements with stakeholders across Ogun East, during which he listened to their needs and identified areas where government intervention could improve their businesses and livelihoods. The post Ogun East: Abiodun rolls out cash grants, vehicles, equipment for constituents appeared first on Premium Times Nigeria .",
+      "source": "Premium Times",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-20T21:41:27Z",
+      "url": "https://www.premiumtimesng.com/promoted/933809-ogun-east-abiodun-rolls-out-cash-grants-vehicles-equipment-for-constituents.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/12/8ca42ad5-de93-4055-a2fc-56062ce60e9d.jpeg",
+      "carried_by": [
+        "Premium Times"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 4,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "6517a8721432245b",
+      "title": "Post-abortion care could cost Nigeria N302 billion annually – Ipas",
+      "text": "Presenting the organisation’s 2025 estimates, Mr Okpechi said the projected annual cost was based on 1.2 million post-abortion care treatment cases, with an average treatment cost of $182 per woman. The post Post-abortion care could cost Nigeria N302 billion annually – Ipas appeared first on Premium Times Nigeria .",
+      "source": "Premium Times",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-20T21:41:17Z",
+      "url": "https://www.premiumtimesng.com/news/top-news/933821-post-abortion-care-could-cost-nigeria-n302-billion-annually-ipas.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/12/images-e1797802859724.png",
+      "carried_by": [
+        "Premium Times"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 4,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "bed0515d51d67abc",
+      "title": "NPFL: Rivers United overtake Rangers as Pillars shake up title race with away win",
+      "text": "Rivers United moved to the top of the NPFL table on goal difference after beating Enyimba, while Kano Pillars strengthened their title challenge with a 1-0 away victory over defending champions Rangers. The post NPFL: Rivers United overtake Rangers as Pillars shake up title race with away win appeared first on Premium Times Nigeria .",
+      "source": "Premium Times",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-20T21:00:52Z",
+      "url": "https://www.premiumtimesng.com/news/more-news/933805-npfl-rivers-united-overtake-rangers-as-pillars-shake-up-title-race-with-away-win.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/12/FB_IMG_1797797616919-scaled.jpg",
+      "carried_by": [
+        "Premium Times"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 4,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "373aa889ddd6789f",
+      "title": "‘Opposition’ columnist as a goat in the lion’s den, By Festus Adedayo",
+      "text": "A man who was not my biological father but with whom I shared a father-son relationship, the late Alaafin of Oyo, Oba Lamidi Adeyemi, once told me a story. He told it during one of my visits to the Aafin, the palace, and I recounted it in my column of 30 May, 2021, titled “Constitutional […] The post ‘Opposition’ columnist as a goat in the lion’s den, By Festus Adedayo appeared first on Premium Times Nigeria .",
+      "source": "Premium Times",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-20T20:21:46Z",
+      "url": "https://www.premiumtimesng.com/opinion/933802-opposition-columnist-as-a-goat-in-the-lions-den-by-festus-adedayo.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2019/06/festus-adedayo.jpg",
+      "carried_by": [
+        "Premium Times"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 4,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "c612e8f323a2f4f3",
+      "title": "Tinubu approves new Nigerian consulates in Houston, Chicago",
+      "text": "According to Ms Odumegwu-Ojukwu, the approval followed longstanding appeals by Nigerians living in the southern United States and the Midwest for additional consular offices. The post Tinubu approves new Nigerian consulates in Houston, Chicago appeared first on Premium Times Nigeria .",
+      "source": "Premium Times",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-20T19:14:22Z",
+      "url": "https://www.premiumtimesng.com/news/more-news/933796-tinubu-approves-new-nigerian-consulates-in-houston-chicago.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/12/WhatsApp-Image-2026-12-08-at-18.24.27.jpeg",
+      "carried_by": [
+        "Premium Times"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 4,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "0d54fe273a0ca7b7",
+      "title": "Lagos govt dismisses ineffectiveness concerns about 112, 767 emergency lines",
+      "text": "The centre stated that the two lines received 99,188,737 calls between 2022 and August 2026. The post Lagos govt dismisses ineffectiveness concerns about 112, 767 emergency lines appeared first on Premium Times Nigeria .",
+      "source": "Premium Times",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-20T17:55:25Z",
+      "url": "https://www.premiumtimesng.com/regional/ssouth-west/933785-lagos-govt-dismisses-ineffectiveness-concerns-about-112-767-emergency-lines.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/12/1001679506.jpg",
+      "carried_by": [
+        "Premium Times"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 4,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "fb7a389bb20d0be3",
+      "title": "MDCN begins review of Nigeria’s medical ethics code after 18 years",
+      "text": "The council, in a public notice said the review was necessary to reflect changes in the healthcare sector and the legal framework governing medical practice in Nigeria The post MDCN begins review of Nigeria’s medical ethics code after 18 years appeared first on Premium Times Nigeria .",
+      "source": "Premium Times",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-20T17:36:42Z",
+      "url": "https://www.premiumtimesng.com/health/health-news/933780-mdcn-begins-review-of-nigerias-medical-ethics-code-after-18-years.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/12/Untitled-Design-75.png",
+      "carried_by": [
+        "Premium Times"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 4,
         "few outlets": 2,
         "fresh": 2,
         "photo": 1
@@ -537,59 +729,6 @@
       "published": "2026-12-19T12:00:00Z",
       "url": "https://www.404media.co/dog-and-human-behavior-come-from-the-same-genes-scientists-discover/",
       "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/data-src-image-0e0ab6e8-df0b-41a1-a02a-8eb06de391db-1.jpeg",
-      "carried_by": [
-        "404 Media"
-      ],
-      "rule_score": 6,
-      "why_ranked": {
-        "tier": 3,
-        "few outlets": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "8efc2b0ec4d231b2",
-      "title": "Heart researcher who won retraction reversal continues legal fight against university",
-      "text": "A University of Pittsburgh researcher who fought to have his retraction overturned — and prevailed — says the nearly 7-year legal battle to clear his name is far from over. The university stripped cardiologist Norman Wang of his role as a fellowship director and restricted his teaching roles following backlash from a 2020 article he … Continue reading Heart researcher who won retraction reversal continues legal fight against university",
-      "source": "Retraction Watch",
-      "source_kind": "independent",
-      "beat": "Science & Tech",
-      "published": "2026-12-18T21:22:21Z",
-      "url": "https://retractionwatch.com/2026/12/18/norman-wang-journal-american-heart-association-dei-affirmative-action-retraction-reversal/",
-      "image_url": "https://retractionwatch.com/wp-content/uploads/2026/12/wang-jaha-2020-retracted.png",
-      "carried_by": [
-        "Retraction Watch"
-      ],
-      "rule_score": 6,
-      "why_ranked": {
-        "tier": 2,
-        "controversy words": 1,
-        "few outlets": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "f26c40d5f9c88ec9",
-      "title": "Flock To Delete Records That Show What Cops Use Flock For",
-      "text": "The move is to comply with individual state law, but the deletion will impact all records held by Flock which show communities what cops are using the ALPR cameras for.",
-      "source": "404 Media",
-      "source_kind": "investigative",
-      "beat": "Science & Tech",
-      "published": "2026-12-18T19:57:34Z",
-      "url": "https://www.404media.co/flock-to-delete-records-that-show-what-cops-use-flock-for/",
-      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/FLOCK-04.jpg",
       "carried_by": [
         "404 Media"
       ],
@@ -674,134 +813,6 @@
       "rule_score": 6,
       "why_ranked": {
         "tier": 3,
-        "few outlets": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "23c315e3cbccb649",
-      "title": "SEC Rescinds Regulation NMS Rules 611 and 610(e)",
-      "text": "The Securities and Exchange Commission today adopted amendments to rescind Rules 611 and 610(e) of Regulation NMS.Rule 611 of Regulation NMS restricted trade-throughs for all national market system stocks. Rule 610(e) contains restrictions on locking and…",
-      "source": "SEC",
-      "source_kind": "primary",
-      "beat": "Money & Power",
-      "published": "2026-12-18T21:12:39Z",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e",
-      "image_url": "https://www.sec.gov/files/styles/open_graph/public/images/social-media-card-press-release.png?itok=1Ho6-daG",
-      "carried_by": [
-        "SEC"
-      ],
-      "rule_score": 6,
-      "why_ranked": {
-        "tier": 3,
-        "few outlets": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "440b65b57b6f52ee",
-      "title": "Massachusetts Regulators Consider Reforms to Sports Betting VIP Programs",
-      "text": "The post Massachusetts Regulators Consider Reforms to Sports Betting VIP Programs appeared first on ProPublica .",
-      "source": "ProPublica",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-18T20:50:00Z",
-      "url": "https://www.propublica.org/article/massachusetts-gaming-commission-reform-proposal-sports-betting",
-      "image_url": "https://www.propublica.org/wp-content/uploads/2026/12/toned260528_Park_Tennis_Spurs.01_57_37_04.Still002.jpg?resize=2000,1333",
-      "carried_by": [
-        "ProPublica"
-      ],
-      "rule_score": 6,
-      "why_ranked": {
-        "tier": 3,
-        "few outlets": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "df039b355cd535b0",
-      "title": "Jaime Castle and Patricia Mentas",
-      "text": "Jaime Castle and Patricia Mentas",
-      "source": "SEC litigation releases",
-      "source_kind": "primary",
-      "beat": "Courts & Filings",
-      "published": "2026-12-18T20:34:28Z",
-      "url": "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26726",
-      "image_url": null,
-      "carried_by": [
-        "SEC litigation releases"
-      ],
-      "rule_score": 5,
-      "why_ranked": {
-        "tier": 3,
-        "few outlets": 2
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "b5f7e4007aba2e53",
-      "title": "Kenneth Thom",
-      "text": "Kenneth Thom",
-      "source": "SEC litigation releases",
-      "source_kind": "primary",
-      "beat": "Courts & Filings",
-      "published": "2026-12-18T20:29:36Z",
-      "url": "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26725",
-      "image_url": null,
-      "carried_by": [
-        "SEC litigation releases"
-      ],
-      "rule_score": 5,
-      "why_ranked": {
-        "tier": 3,
-        "few outlets": 2
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "f7a533a1f273037e",
-      "title": "The Copyright Office Belongs in a Library, Not in the President’s Hands",
-      "text": "Congress has handed the president control over the U.S. Copyright Office, a change that big entertainment and publishing companies have been pushing for more than a decade, and that EFF has opposed just as long . The change was included in a last-minute funding bill passed last week and signed by President Trump on Dec. 12 . Getting the Copyright Office away from its current overseer, the Library of Congress, has been on the wishlist of big content companies for a long time. That’s because the Library of Congress doesn’t work for them—it works for the people. The Library’s stated mission is “to further the progress of knowledge and creativity for the benefit of the American people.” Since the purpose of copyright set out in the Constitution is “to promote the Progress of Science and useful Arts,” having it part of the Library is sensible. It’s been there for 156 years . In 2015, the...",
-      "source": "EFF",
-      "source_kind": "independent",
-      "beat": "Science & Tech",
-      "published": "2026-12-18T20:11:08Z",
-      "url": "https://www.eff.org/deeplinks/2026/12/copyright-office-belongs-library-not-presidents-hands",
-      "image_url": "https://www.eff.org/files/banner_library/copyright-orange_0.png",
-      "carried_by": [
-        "EFF"
-      ],
-      "rule_score": 5,
-      "why_ranked": {
-        "tier": 2,
         "few outlets": 2,
         "photo": 1
       },

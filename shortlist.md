@@ -1,6 +1,6 @@
-# Unhidden News shortlist 2026-12-20T18:16Z
+# Unhidden News shortlist 2026-12-20T22:17Z
 
-Made 2026-12-20T18:16:02Z by the rules in `pipeline/rules.json` (no AI). 30 of 152 new finds. Full instructions: `PICKS.md` on the `main` branch.
+Made 2026-12-20T22:17:51Z by the rules in `pipeline/rules.json` (no AI). 30 of 135 new finds. Full instructions: `PICKS.md` on the `main` branch.
 
 ## Your job: pick up to 12 stories, best first
 
@@ -85,25 +85,25 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: According to the US Department of Justice, he falsely claimed that he had never been married to more than one person at the same time. The post Nigerian indicted for citizenship fraud, multiple marriages in US appeared first on Premium Times Nigeria .
 
-### 4. Statement by OCHA Sudan on deadly drone strikes in Nyala
-- key: `284cf6367606f6b0`
-- source: ReliefWeb (primary), beat World & Underreported, published 2026-12-20T09:02:03Z
-- carried by: ReliefWeb
-- link: https://reliefweb.int/report/sudan/statement-ocha-sudan-deadly-drone-strikes-nyala
-- photo: https://reliefweb.int/sites/default/files/styles/large/public/previews/53/aa/53aacefc-432c-422e-9df6-aa4214f8e224.png
-- rule score: 10 (tier +3, controversy words +2, few outlets +2, fresh +2, photo +1)
+### 4. Fountain of Life crisis rooted in Jimmy, Tolu’s disagreement, board secretary alleges
+- key: `e1cdb26faa1e4364`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-20T17:08:08Z
+- carried by: Premium Times
+- link: https://www.premiumtimesng.com/entertainment/naija-fashion/933770-fountain-of-life-crisis-rooted-in-jimmy-tolus-disagreement-board-secretary-alleges.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2026/11/Tolu-Odukoya-and-Jimmy-Odukoya.webp
+- rule score: 10 (tier +4, hidden words +1, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
-- text: Country: Sudan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. (Khartoum, 20 December 2026) OCHA is deeply alarmed by reports of deadly drone strikes on 19 December in Nyala, South Darfur State, that reportedly killed dozens of civilians and injured hundreds more. A drone strike hit a market in Derig displacement camp, while another reportedly killed several young people playing football. These were civilians going about their daily lives in a place where many had sought safety after fleeing conflict, only to face further violence. The escalating use of drones across Sudan is taking an increasingly devastating toll on civilians. International humanitarian law must be respected. Civilians and civilian infrastructure must be protected at all times. People fleeing violence must be able to find safety, not face further threats to their...
+- text: He alleged the senior trustees failed to address the disagreement between the late founder’s children before it developed into a leadership and legal battle. The post Fountain of Life crisis rooted in Jimmy, Tolu’s disagreement, board secretary alleges appeared first on Premium Times Nigeria .
 
-### 5. Whatever happened to Fr. Rudy Romano?
-- key: `711ead6ee64f9270`
-- source: Rappler (ground), beat World & Underreported, published 2026-12-20T07:00:00Z
-- carried by: Rappler
-- link: https://www.rappler.com/people/newsmakers/movie-rudy-romano-missing-redemptorist-priest/
-- photo: https://www.rappler.com/tachyon/2026/11/rudy-romano-film-2026.jpg
+### 5. EFCC takes Achimugu’s frozen bank accounts dispute to Supreme Court
+- key: `bceea0a9d3fe3130`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-20T14:39:41Z
+- carried by: Premium Times
+- link: https://www.premiumtimesng.com/news/top-news/933744-efcc-takes-achimugus-frozen-bank-accounts-dispute-to-supreme-court.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2025/03/IMG_8033-e1741956130373.jpg
 - rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
-- text: 'Romano' is essential viewing. It serves as an urgent reminder of Martial Law’s darkest abuses, and for those still haunted by the disappearance, it offers a step toward collective reckoning.
+- text: The case involves an interim order of the Federal High Court in Port Harcourt freezing 124 bank accounts belonging to Ms Achimugu and some companies linked to her. The post EFCC takes Achimugu’s frozen bank accounts dispute to Supreme Court appeared first on Premium Times Nigeria .
 
 ### 6. Nigerian National Charged with Three Counts of Naturalization Fraud
 - key: `4c95df050cd5eaa6`
@@ -115,47 +115,27 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: A federal grand jury in the Northern District of Georgia returned a three-count criminal indictment charging Oluwole Dominic Olomo, a Nigerian National, with one count of unlawful procurement of naturalization and two counts of unlawful procurement of naturalization by an ineligible person, announced the Justice Department.
 
-### 7. 74 Years Old, Shackled for Days: Jailhouse Journalist Tells Court He's Being Denied Medical Care
-- key: `da051d0c0fd74196`
-- source: The Intercept (investigative), beat Money & Power, published 2026-12-20T11:00:00Z
-- carried by: The Intercept
-- link: https://theintercept.com/2026/12/20/texas-prison-xinachtli-solitary-confinement-health/
-- photo: https://theintercept.com/wp-content/uploads/2026/12/signal-2026-12-18-16-32-07-478-e1797629745546.jpg?fit=1003%2C502
-- rule score: 9 (tier +3, controversy words +1, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: Xinachtli, who exposed rights violations 50 years ago, is in failing health. I know because I'm incarcerated at the same prison. The post 74 Years Old, Shackled for Days: Jailhouse Journalist Tells Court He’s Being Denied Medical Care appeared first on The Intercept .
-
-### 8. Fountain of Life crisis rooted in Jimmy, Tolu’s disagreement, board secretary alleges
-- key: `e1cdb26faa1e4364`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-20T17:08:08Z
+### 7. Sanwo-Olu orders probe into FESTAC gas explosion
+- key: `af4a936d80aab18a`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-20T19:45:12Z
 - carried by: Premium Times
-- link: https://www.premiumtimesng.com/entertainment/naija-fashion/933770-fountain-of-life-crisis-rooted-in-jimmy-tolus-disagreement-board-secretary-alleges.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2026/11/Tolu-Odukoya-and-Jimmy-Odukoya.webp
-- rule score: 10 (tier +4, hidden words +1, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: He alleged the senior trustees failed to address the disagreement between the late founder’s children before it developed into a leadership and legal battle. The post Fountain of Life crisis rooted in Jimmy, Tolu’s disagreement, board secretary alleges appeared first on Premium Times Nigeria .
-
-### 9. EFCC takes Achimugu’s frozen bank accounts dispute to Supreme Court
-- key: `bceea0a9d3fe3130`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-20T14:39:41Z
-- carried by: Premium Times
-- link: https://www.premiumtimesng.com/news/top-news/933744-efcc-takes-achimugus-frozen-bank-accounts-dispute-to-supreme-court.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2025/03/IMG_8033-e1741956130373.jpg
+- link: https://www.premiumtimesng.com/regional/ssouth-west/933798-sanwo-olu-orders-probe-into-festac-gas-explosion.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2026/12/1001676970-1.jpg
 - rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
-- text: The case involves an interim order of the Federal High Court in Port Harcourt freezing 124 bank accounts belonging to Ms Achimugu and some companies linked to her. The post EFCC takes Achimugu’s frozen bank accounts dispute to Supreme Court appeared first on Premium Times Nigeria .
+- text: Mr Sanwo-Olu expressed sympathy with the victims and business owners whose property was damaged, assuring them of government support. The post Sanwo-Olu orders probe into FESTAC gas explosion appeared first on Premium Times Nigeria .
 
-### 10. PREMIUM TIMES challenges Peter Obi to publish his asset declaration filings
+### 8. PREMIUM TIMES challenges Peter Obi to publish his asset declaration filings
 - key: `98bd23da46ec3ddb`
 - source: Premium Times (ground), beat World & Underreported, published 2026-12-20T13:49:36Z
 - carried by: Premium Times
 - link: https://www.premiumtimesng.com/news/headlines/933727-premium-times-challenges-peter-obi-to-publish-his-asset-declaration-filings.html
-- photo: none
-- rule score: 9 (tier +4, controversy words +1, few outlets +2, fresh +2)
+- photo: https://media.premiumtimesng.com/wp-content/files/2026/12/MixCollage-20-Dec-2026-03-31-PM-9600.jpg
+- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
 - text: The challenge to Peter Obi followed a PREMIUM TIMES investigation showing that the former governor declared a fake Fidelity Bank account to the Code of Conduct Bureau in 2006 and 2010. The post PREMIUM TIMES challenges Peter Obi to publish his asset declaration filings appeared first on Premium Times Nigeria .
 
-### 11. MIPP aims to contest four parliamentary seats in GE16
+### 9. MIPP aims to contest four parliamentary seats in GE16
 - key: `27f18dc737da7da6`
 - source: Malaysiakini (ground), beat World & Underreported, published 2026-12-20T13:31:57Z
 - carried by: Malaysiakini
@@ -165,7 +145,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: It also calls for more funding for Mitra, fairer matriculation quota.
 
-### 12. Mere rumour, CSA with PAS or PN will not happen – Samsuri
+### 10. Mere rumour, CSA with PAS or PN will not happen – Samsuri
 - key: `73d3d02eae789aaa`
 - source: Malaysiakini (ground), beat World & Underreported, published 2026-12-20T12:58:17Z
 - carried by: Malaysiakini
@@ -175,55 +155,75 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: PN chairperson says there is no such discussion among top party leaders.
 
-### 13. [Inside the Newsroom] Investigative reporting does not stop after Sara Duterte’s conviction
-- key: `7788103348834f7b`
-- source: Rappler (ground), beat World & Underreported, published 2026-12-20T10:00:00Z
+### 11. Statement by OCHA Sudan on deadly drone strikes in Nyala
+- key: `284cf6367606f6b0`
+- source: ReliefWeb (primary), beat World & Underreported, published 2026-12-20T09:02:03Z
+- carried by: ReliefWeb
+- link: https://reliefweb.int/report/sudan/statement-ocha-sudan-deadly-drone-strikes-nyala
+- photo: https://reliefweb.int/sites/default/files/styles/large/public/previews/53/aa/53aacefc-432c-422e-9df6-aa4214f8e224.png
+- rule score: 9 (tier +3, controversy words +2, few outlets +2, fresh +1, photo +1)
+- status: Unconfirmed until checked
+- text: Country: Sudan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. (Khartoum, 20 December 2026) OCHA is deeply alarmed by reports of deadly drone strikes on 19 December in Nyala, South Darfur State, that reportedly killed dozens of civilians and injured hundreds more. A drone strike hit a market in Derig displacement camp, while another reportedly killed several young people playing football. These were civilians going about their daily lives in a place where many had sought safety after fleeing conflict, only to face further violence. The escalating use of drones across Sudan is taking an increasingly devastating toll on civilians. International humanitarian law must be respected. Civilians and civilian infrastructure must be protected at all times. People fleeing violence must be able to find safety, not face further threats to their...
+
+### 12. Whatever happened to Fr. Rudy Romano?
+- key: `711ead6ee64f9270`
+- source: Rappler (ground), beat World & Underreported, published 2026-12-20T07:00:00Z
 - carried by: Rappler
-- link: https://www.rappler.com/voices/newsletters/inside-the-newsroom-investigative-reporting-sara-duterte-conviction/
-- photo: https://www.rappler.com/tachyon/2026/12/image2-2.jpg
-- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+- link: https://www.rappler.com/people/newsmakers/movie-rudy-romano-missing-redemptorist-priest/
+- photo: https://www.rappler.com/tachyon/2026/11/rudy-romano-film-2026.jpg
+- rule score: 9 (tier +4, controversy words +1, few outlets +2, fresh +1, photo +1)
 - status: Unconfirmed until checked
-- text: With your support and donation, bad actors in government will find it more difficult to hide because we will keep asking
+- text: 'Romano' is essential viewing. It serves as an urgent reminder of Martial Law’s darkest abuses, and for those still haunted by the disappearance, it offers a step toward collective reckoning.
 
-### 14. Pahang BN, PAS brush off Harapan 'kingmaker' warning
-- key: `54682d3c8612a78a`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-20T09:30:00Z
+### 13. 'Four hours and you're inside': Hamzah's remark amounts to political intimidation, says Mahfuz
+- key: `7615cbd1fefc5fb8`
+- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-20T05:42:01Z
 - carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/916881-pahang-bn-pas-brush-off-harapan-kingmaker-warning
-- photo: https://s.malaysiakini.com/i/qZ4DmgWLWgvQc8JBZRYAFkdYvOg=/900x0/filters:strip_exif()/file/attachments/orphans/puhung_589078.jpeg
-- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+- link: https://www.malaysiakini.com/news/916869-four-hours-and-youre-inside-hamzahs-remark-amounts-to-political-intimidation-says-mahfuz
+- photo: https://s.malaysiakini.com/i/LP1P9alXB0y911CwdT3NWRbzqHw=/900x0/filters:strip_exif()/file/attachments/orphans/B45324234_298457.jpg
+- rule score: 9 (tier +4, controversy words +1, few outlets +2, fresh +1, photo +1)
 - status: Unconfirmed until checked
-- text: MB dares Harapan to try, PAS says it has no plans to discuss cooperation.
+- text: Punishment can only be handed down after guilt is proven in court - Amanah leader.
 
-### 15. ‘Agapito,’ ‘Filipiñana’ Oscars shortlist big honor for indie actors behind it
-- key: `f4be85b2c531f92a`
-- source: Rappler (ground), beat World & Underreported, published 2026-12-20T09:00:00Z
-- carried by: Rappler
-- link: https://www.rappler.com/people/actors/agapito-filipinana-oscars-shortlist-indie-actors/
-- photo: https://www.rappler.com/tachyon/2026/10/Nour-Hooshmand-Ria-october-31-2026.jpg
-- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: 'This is really for Jorrybell kasi pangarap niya 'to eh... Sinabi ni Bell na ayaw niyang makalimutan, and I don't think we'll ever forget her, not just because of her amazing work but because of the lives she's touched,' Nour Hooshmand says of her good friend and late 'Filipiñana' co-star Jorrybell Agoto
-
-### 16. Perak Harapan denies role in alleged bid to topple Saarani govt
-- key: `95a535d050a0c06f`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-20T08:21:49Z
+### 14. Higher cyber threat level demands more comprehensive preparedness - expert
+- key: `5bd6ac6892d6c6d4`
+- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-20T04:30:00Z
 - carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/916878-perak-harapan-denies-role-in-alleged-bid-to-topple-saarani-govt
-- photo: https://s.malaysiakini.com/i/93GnHnBKmYmUGc5j5jKm8PjPq7g=/900x0/filters:strip_exif()/file/attachments/917/image16_287085_764064.jpeg
-- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+- link: https://www.malaysiakini.com/news/916860-higher-cyber-threat-level-demands-more-comprehensive-preparedness-expert
+- photo: https://s.malaysiakini.com/i/zk1OBDd3ZR-A69nG9nHujIu6vAw=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2024/08/11ff45506635c6edb955e49b3d16c4a1.jpg
+- rule score: 9 (tier +4, controversy words +1, few outlets +2, fresh +1, photo +1)
 - status: Unconfirmed until checked
-- text: No discussions took place among Harapan component parties, says Hairul.
+- text: It follows a series of 'Black October' incidents which saw more critical vulnerabilities exploited via AI abuse.
 
-### 17. Shipping firm alleges false declarations in 150k tonnes of Malaysian palm oil cargo
-- key: `5d0f459e2f2a8c58`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-20T08:03:56Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/916876-shipping-firm-alleges-false-declarations-in-150k-tonnes-of-malaysian-palm-oil-cargo
-- photo: https://s.malaysiakini.com/i/DCyrsL9qLnqAEIlH86XG1f68U_U=/900x0/filters:strip_exif()/file/attachments/orphans/image99_653252.jpeg
-- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+### 15. 2027 Politics Watch: NDC survives court challenge as INEC, parties face fresh election concerns
+- key: `2d89a52b8dd620ca`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-19T17:20:30Z
+- carried by: Premium Times
+- link: https://www.premiumtimesng.com/news/headlines/933624-2027-politics-watch-ndc-survives-court-challenge-as-inec-parties-face-fresh-election-concerns.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2026/10/Mapping_Herbert_Wigwe_compressed-768x429.png
+- rule score: 9 (tier +4, controversy words +2, few outlets +2, photo +1)
 - status: Unconfirmed until checked
-- text: Discrepancies discovered after reviewing shipping documents, says Jeyenderan.
+- text: The top political stories include the APC’s call for an investigation into Mr Obi following a PREMIUM TIMES report on his asset declarations. Other developments include President Bola Tinubu’s cancellation of his scheduled Kano visit due to adverse weather, a planned petition by Yiaga Africa over campaign fundraising pledges, and concerns over the low representation of women in major parties’ presidential campaign structures The post 2027 Politics Watch: NDC survives court challenge as INEC, parties face fresh election concerns appeared first on Premium Times Nigeria .
+
+### 16. MACC probes diplomat over RM45m Nepal scandal, status of two businesspersons unclear
+- key: `92e6ed9211dde5e9`
+- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-19T12:00:00Z
+- carried by: Malaysiakini
+- link: https://www.malaysiakini.com/news/916849-macc-probes-diplomat-over-rm45m-nepal-scandal-status-of-two-businesspersons-unclear
+- photo: https://s.malaysiakini.com/i/e2m3jg6XtpOLCvGThMD1QuXDt_w=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/06/dbeef5273d23e342712ff1044abd667e.jpg
+- rule score: 9 (tier +4, controversy words +2, few outlets +2, photo +1)
+- status: Unconfirmed until checked
+- text: A court case in Nepal implicates the diplomat in alleged unlawful fee collection from migrant workers.
+
+### 17. Journalist's latest book revisits 1MDB, China's alleged influence
+- key: `64210445fc3cd6c2`
+- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-18T23:00:00Z
+- carried by: Malaysiakini
+- link: https://www.malaysiakini.com/news/916754-journalists-latest-book-revisits-1mdb-chinas-alleged-influence
+- photo: https://s.malaysiakini.com/i/iHEHX3lXLybH67ZPdoBT25O6hd8=/900x0/filters:strip_exif()/file/attachments/orphans/34534534534_949400.jpg
+- rule score: 9 (tier +4, controversy words +2, few outlets +2, photo +1)
+- status: Unconfirmed until checked
+- text: Rewcastle-Brown revisits the scandal with additional information from investigations and court proceedings.
 
 ### 18. Trump Pick Who Refused to Say If Women Could be Fired for Abortions Won’t Get Vote
 - key: `361708b97f88bf7a`
@@ -235,7 +235,77 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: After a vote on Matt Zandi’s nomination was withdrawn, Trump's controversial EEOC pick will face an uphill battle in a Democratic Senate. The post Trump Pick Who Refused to Say If Women Could be Fired for Abortions Won’t Get Vote appeared first on The Intercept .
 
-### 19. Donate to ICIJ
+### 19. Ogun East: Abiodun rolls out cash grants, vehicles, equipment for constituents
+- key: `52d6bd082d4fd52d`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-20T21:41:27Z
+- carried by: Premium Times
+- link: https://www.premiumtimesng.com/promoted/933809-ogun-east-abiodun-rolls-out-cash-grants-vehicles-equipment-for-constituents.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2026/12/8ca42ad5-de93-4055-a2fc-56062ce60e9d.jpeg
+- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: The governor said the initiative was informed by his engagements with stakeholders across Ogun East, during which he listened to their needs and identified areas where government intervention could improve their businesses and livelihoods. The post Ogun East: Abiodun rolls out cash grants, vehicles, equipment for constituents appeared first on Premium Times Nigeria .
+
+### 20. Post-abortion care could cost Nigeria N302 billion annually – Ipas
+- key: `6517a8721432245b`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-20T21:41:17Z
+- carried by: Premium Times
+- link: https://www.premiumtimesng.com/news/top-news/933821-post-abortion-care-could-cost-nigeria-n302-billion-annually-ipas.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2026/12/images-e1797802859724.png
+- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Presenting the organisation’s 2025 estimates, Mr Okpechi said the projected annual cost was based on 1.2 million post-abortion care treatment cases, with an average treatment cost of $182 per woman. The post Post-abortion care could cost Nigeria N302 billion annually – Ipas appeared first on Premium Times Nigeria .
+
+### 21. NPFL: Rivers United overtake Rangers as Pillars shake up title race with away win
+- key: `bed0515d51d67abc`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-20T21:00:52Z
+- carried by: Premium Times
+- link: https://www.premiumtimesng.com/news/more-news/933805-npfl-rivers-united-overtake-rangers-as-pillars-shake-up-title-race-with-away-win.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2026/12/FB_IMG_1797797616919-scaled.jpg
+- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Rivers United moved to the top of the NPFL table on goal difference after beating Enyimba, while Kano Pillars strengthened their title challenge with a 1-0 away victory over defending champions Rangers. The post NPFL: Rivers United overtake Rangers as Pillars shake up title race with away win appeared first on Premium Times Nigeria .
+
+### 22. ‘Opposition’ columnist as a goat in the lion’s den, By Festus Adedayo
+- key: `373aa889ddd6789f`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-20T20:21:46Z
+- carried by: Premium Times
+- link: https://www.premiumtimesng.com/opinion/933802-opposition-columnist-as-a-goat-in-the-lions-den-by-festus-adedayo.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2019/06/festus-adedayo.jpg
+- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: A man who was not my biological father but with whom I shared a father-son relationship, the late Alaafin of Oyo, Oba Lamidi Adeyemi, once told me a story. He told it during one of my visits to the Aafin, the palace, and I recounted it in my column of 30 May, 2021, titled “Constitutional […] The post ‘Opposition’ columnist as a goat in the lion’s den, By Festus Adedayo appeared first on Premium Times Nigeria .
+
+### 23. Tinubu approves new Nigerian consulates in Houston, Chicago
+- key: `c612e8f323a2f4f3`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-20T19:14:22Z
+- carried by: Premium Times
+- link: https://www.premiumtimesng.com/news/more-news/933796-tinubu-approves-new-nigerian-consulates-in-houston-chicago.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2026/12/WhatsApp-Image-2026-12-08-at-18.24.27.jpeg
+- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: According to Ms Odumegwu-Ojukwu, the approval followed longstanding appeals by Nigerians living in the southern United States and the Midwest for additional consular offices. The post Tinubu approves new Nigerian consulates in Houston, Chicago appeared first on Premium Times Nigeria .
+
+### 24. Lagos govt dismisses ineffectiveness concerns about 112, 767 emergency lines
+- key: `0d54fe273a0ca7b7`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-20T17:55:25Z
+- carried by: Premium Times
+- link: https://www.premiumtimesng.com/regional/ssouth-west/933785-lagos-govt-dismisses-ineffectiveness-concerns-about-112-767-emergency-lines.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2026/12/1001679506.jpg
+- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: The centre stated that the two lines received 99,188,737 calls between 2022 and August 2026. The post Lagos govt dismisses ineffectiveness concerns about 112, 767 emergency lines appeared first on Premium Times Nigeria .
+
+### 25. MDCN begins review of Nigeria’s medical ethics code after 18 years
+- key: `fb7a389bb20d0be3`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-20T17:36:42Z
+- carried by: Premium Times
+- link: https://www.premiumtimesng.com/health/health-news/933780-mdcn-begins-review-of-nigerias-medical-ethics-code-after-18-years.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2026/12/Untitled-Design-75.png
+- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: The council, in a public notice said the review was necessary to reflect changes in the healthcare sector and the legal framework governing medical practice in Nigeria The post MDCN begins review of Nigeria’s medical ethics code after 18 years appeared first on Premium Times Nigeria .
+
+### 26. Donate to ICIJ
 - key: `517cae5fa534e9b4`
 - source: ICIJ (investigative), beat Money & Power, published unknown
 - carried by: ICIJ
@@ -245,7 +315,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Support our journalism.
 
-### 20. Dog and Human Behavior Come From the Same Genes, Scientists Discover
+### 27. Dog and Human Behavior Come From the Same Genes, Scientists Discover
 - key: `7f6831d14f2e0488`
 - source: 404 Media (investigative), beat Science & Tech, published 2026-12-19T12:00:00Z
 - carried by: 404 Media
@@ -255,27 +325,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Scientists observed the behavior of more than 1,000 retrievers, and then sequenced their genomes. The results reveal correlations between genes governing human and dog personality traits.
 
-### 21. Heart researcher who won retraction reversal continues legal fight against university
-- key: `8efc2b0ec4d231b2`
-- source: Retraction Watch (independent), beat Science & Tech, published 2026-12-18T21:22:21Z
-- carried by: Retraction Watch
-- link: https://retractionwatch.com/2026/12/18/norman-wang-journal-american-heart-association-dei-affirmative-action-retraction-reversal/
-- photo: https://retractionwatch.com/wp-content/uploads/2026/12/wang-jaha-2020-retracted.png
-- rule score: 6 (tier +2, controversy words +1, few outlets +2, photo +1)
-- status: Unconfirmed until checked
-- text: A University of Pittsburgh researcher who fought to have his retraction overturned — and prevailed — says the nearly 7-year legal battle to clear his name is far from over. The university stripped cardiologist Norman Wang of his role as a fellowship director and restricted his teaching roles following backlash from a 2020 article he … Continue reading Heart researcher who won retraction reversal continues legal fight against university
-
-### 22. Flock To Delete Records That Show What Cops Use Flock For
-- key: `f26c40d5f9c88ec9`
-- source: 404 Media (investigative), beat Science & Tech, published 2026-12-18T19:57:34Z
-- carried by: 404 Media
-- link: https://www.404media.co/flock-to-delete-records-that-show-what-cops-use-flock-for/
-- photo: https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/FLOCK-04.jpg
-- rule score: 6 (tier +3, few outlets +2, photo +1)
-- status: Unconfirmed until checked
-- text: The move is to comply with individual state law, but the deletion will impact all records held by Flock which show communities what cops are using the ALPR cameras for.
-
-### 23. “Hard to Put into Words”: Richard Glossip’s 30-Year Nightmare Is Over
+### 28. “Hard to Put into Words”: Richard Glossip’s 30-Year Nightmare Is Over
 - key: `e90292ca2dd5dbcd`
 - source: The Intercept (investigative), beat Money & Power, published 2026-12-19T16:47:22Z
 - carried by: The Intercept
@@ -285,7 +335,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: After an emotional hearing where he was given time served, Glossip described his plea deal as “an act of survival.” The post “Hard to Put into Words”: Richard Glossip’s 30-Year Nightmare Is Over appeared first on The Intercept .
 
-### 24. From AI to Imperial Decline, Infrastructure Tells the Story
+### 29. From AI to Imperial Decline, Infrastructure Tells the Story
 - key: `55b018927951eadf`
 - source: The Intercept (investigative), beat Money & Power, published 2026-12-19T11:00:00Z
 - carried by: The Intercept
@@ -295,7 +345,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Infrastructure is everything. It’s also the biggest elephant in the room. The post From AI to Imperial Decline, Infrastructure Tells the Story appeared first on The Intercept .
 
-### 25. “We’re Not Going to Lose Any Fight”: Inside the Mind of the Border Patrol Agent Who Shot a Chicago Woman
+### 30. “We’re Not Going to Lose Any Fight”: Inside the Mind of the Border Patrol Agent Who Shot a Chicago Woman
 - key: `a575f1bc96d9679e`
 - source: ProPublica (investigative), beat Money & Power, published 2026-12-19T10:00:00Z
 - carried by: ProPublica
@@ -304,54 +354,4 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - rule score: 6 (tier +3, few outlets +2, photo +1)
 - status: Unconfirmed until checked
 - text: The post “We’re Not Going to Lose Any Fight”: Inside the Mind of the Border Patrol Agent Who Shot a Chicago Woman appeared first on ProPublica .
-
-### 26. SEC Rescinds Regulation NMS Rules 611 and 610(e)
-- key: `23c315e3cbccb649`
-- source: SEC (primary), beat Money & Power, published 2026-12-18T21:12:39Z
-- carried by: SEC
-- link: https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e
-- photo: https://www.sec.gov/files/styles/open_graph/public/images/social-media-card-press-release.png?itok=1Ho6-daG
-- rule score: 6 (tier +3, few outlets +2, photo +1)
-- status: Unconfirmed until checked
-- text: The Securities and Exchange Commission today adopted amendments to rescind Rules 611 and 610(e) of Regulation NMS.Rule 611 of Regulation NMS restricted trade-throughs for all national market system stocks. Rule 610(e) contains restrictions on locking and…
-
-### 27. Massachusetts Regulators Consider Reforms to Sports Betting VIP Programs
-- key: `440b65b57b6f52ee`
-- source: ProPublica (investigative), beat Money & Power, published 2026-12-18T20:50:00Z
-- carried by: ProPublica
-- link: https://www.propublica.org/article/massachusetts-gaming-commission-reform-proposal-sports-betting
-- photo: https://www.propublica.org/wp-content/uploads/2026/12/toned260528_Park_Tennis_Spurs.01_57_37_04.Still002.jpg?resize=2000,1333
-- rule score: 6 (tier +3, few outlets +2, photo +1)
-- status: Unconfirmed until checked
-- text: The post Massachusetts Regulators Consider Reforms to Sports Betting VIP Programs appeared first on ProPublica .
-
-### 28. Jaime Castle and Patricia Mentas
-- key: `df039b355cd535b0`
-- source: SEC litigation releases (primary), beat Courts & Filings, published 2026-12-18T20:34:28Z
-- carried by: SEC litigation releases
-- link: https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26726
-- photo: none
-- rule score: 5 (tier +3, few outlets +2)
-- status: Unconfirmed until checked
-- text: Jaime Castle and Patricia Mentas
-
-### 29. Kenneth Thom
-- key: `b5f7e4007aba2e53`
-- source: SEC litigation releases (primary), beat Courts & Filings, published 2026-12-18T20:29:36Z
-- carried by: SEC litigation releases
-- link: https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26725
-- photo: none
-- rule score: 5 (tier +3, few outlets +2)
-- status: Unconfirmed until checked
-- text: Kenneth Thom
-
-### 30. The Copyright Office Belongs in a Library, Not in the President’s Hands
-- key: `f7a533a1f273037e`
-- source: EFF (independent), beat Science & Tech, published 2026-12-18T20:11:08Z
-- carried by: EFF
-- link: https://www.eff.org/deeplinks/2026/12/copyright-office-belongs-library-not-presidents-hands
-- photo: https://www.eff.org/files/banner_library/copyright-orange_0.png
-- rule score: 5 (tier +2, few outlets +2, photo +1)
-- status: Unconfirmed until checked
-- text: Congress has handed the president control over the U.S. Copyright Office, a change that big entertainment and publishing companies have been pushing for more than a decade, and that EFF has opposed just as long . The change was included in a last-minute funding bill passed last week and signed by President Trump on Dec. 12 . Getting the Copyright Office away from its current overseer, the Library of Congress, has been on the wishlist of big content companies for a long time. That’s because the Library of Congress doesn’t work for them—it works for the people. The Library’s stated mission is “to further the progress of knowledge and creativity for the benefit of the American people.” Since the purpose of copyright set out in the Constitution is “to promote the Progress of Science and useful Arts,” having it part of the Library is sensible. It’s been there for 156 years . In 2015, the...
 

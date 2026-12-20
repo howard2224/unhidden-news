@@ -1,10 +1,39 @@
 {
-  "shortlist_id": "2026-12-20T13:22Z",
-  "made_at": "2026-12-20T13:22:53Z",
+  "shortlist_id": "2026-12-20T18:16Z",
+  "made_at": "2026-12-20T18:16:02Z",
   "pick_count": 12,
   "how_to_pick": "Read PICKS.md on the main branch. Pick up to pick_count stories, best first, write picks.json on the news-picks branch, add a line to PICKS-LOG.md there, push.",
-  "candidate_count": 178,
+  "candidate_count": 152,
   "candidates": [
+    {
+      "key": "710475a3040dc8fe",
+      "title": "Congress Forces Release of Secret FISA Court Opinion on Domestic Spying Abuses",
+      "text": "A short-term FISA extension doesn’t require a warrant for domestic spying, but a key concession could impact next year’s battle over the law. The post Congress Forces Release of Secret FISA Court Opinion on Domestic Spying Abuses appeared first on The Intercept .",
+      "source": "The Intercept",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2026-12-20T16:11:46Z",
+      "url": "https://theintercept.com/2026/12/20/fisa-surveillance-court-opinion/",
+      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/GettyImages-918224950-e1797710903155.jpg?fit=2768%2C1384",
+      "carried_by": [
+        "The Intercept"
+      ],
+      "rule_score": 12,
+      "why_ranked": {
+        "tier": 3,
+        "hidden words": 1,
+        "controversy words": 3,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
     {
       "key": "ffa2765e084f45ba",
       "title": "2027: Governorship candidates dogged by corruption cases, haunted by alleged past misconduct",
@@ -62,6 +91,34 @@
       "confirmation": "Unconfirmed"
     },
     {
+      "key": "284cf6367606f6b0",
+      "title": "Statement by OCHA Sudan on deadly drone strikes in Nyala",
+      "text": "Country: Sudan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. (Khartoum, 20 December 2026) OCHA is deeply alarmed by reports of deadly drone strikes on 19 December in Nyala, South Darfur State, that reportedly killed dozens of civilians and injured hundreds more. A drone strike hit a market in Derig displacement camp, while another reportedly killed several young people playing football. These were civilians going about their daily lives in a place where many had sought safety after fleeing conflict, only to face further violence. The escalating use of drones across Sudan is taking an increasingly devastating toll on civilians. International humanitarian law must be respected. Civilians and civilian infrastructure must be protected at all times. People fleeing violence must be able to find safety, not face further threats to their...",
+      "source": "ReliefWeb",
+      "source_kind": "primary",
+      "beat": "World & Underreported",
+      "published": "2026-12-20T09:02:03Z",
+      "url": "https://reliefweb.int/report/sudan/statement-ocha-sudan-deadly-drone-strikes-nyala",
+      "image_url": "https://reliefweb.int/sites/default/files/styles/large/public/previews/53/aa/53aacefc-432c-422e-9df6-aa4214f8e224.png",
+      "carried_by": [
+        "ReliefWeb"
+      ],
+      "rule_score": 10,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 2,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
       "key": "711ead6ee64f9270",
       "title": "Whatever happened to Fr. Rudy Romano?",
       "text": "'Romano' is essential viewing. It serves as an urgent reminder of Martial Law’s darkest abuses, and for those still haunted by the disappearance, it offers a step toward collective reckoning.",
@@ -77,118 +134,6 @@
       "rule_score": 10,
       "why_ranked": {
         "tier": 4,
-        "controversy words": 1,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "7615cbd1fefc5fb8",
-      "title": "'Four hours and you're inside': Hamzah's remark amounts to political intimidation, says Mahfuz",
-      "text": "Punishment can only be handed down after guilt is proven in court - Amanah leader.",
-      "source": "Malaysiakini",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-20T05:42:01Z",
-      "url": "https://www.malaysiakini.com/news/916869-four-hours-and-youre-inside-hamzahs-remark-amounts-to-political-intimidation-says-mahfuz",
-      "image_url": "https://s.malaysiakini.com/i/LP1P9alXB0y911CwdT3NWRbzqHw=/900x0/filters:strip_exif()/file/attachments/orphans/B45324234_298457.jpg",
-      "carried_by": [
-        "Malaysiakini"
-      ],
-      "rule_score": 10,
-      "why_ranked": {
-        "tier": 4,
-        "controversy words": 1,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "5bd6ac6892d6c6d4",
-      "title": "Higher cyber threat level demands more comprehensive preparedness - expert",
-      "text": "It follows a series of 'Black October' incidents which saw more critical vulnerabilities exploited via AI abuse.",
-      "source": "Malaysiakini",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-20T04:30:00Z",
-      "url": "https://www.malaysiakini.com/news/916860-higher-cyber-threat-level-demands-more-comprehensive-preparedness-expert",
-      "image_url": "https://s.malaysiakini.com/i/zk1OBDd3ZR-A69nG9nHujIu6vAw=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2024/08/11ff45506635c6edb955e49b3d16c4a1.jpg",
-      "carried_by": [
-        "Malaysiakini"
-      ],
-      "rule_score": 10,
-      "why_ranked": {
-        "tier": 4,
-        "controversy words": 1,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "2d89a52b8dd620ca",
-      "title": "2027 Politics Watch: NDC survives court challenge as INEC, parties face fresh election concerns",
-      "text": "The top political stories include the APC’s call for an investigation into Mr Obi following a PREMIUM TIMES report on his asset declarations. Other developments include President Bola Tinubu’s cancellation of his scheduled Kano visit due to adverse weather, a planned petition by Yiaga Africa over campaign fundraising pledges, and concerns over the low representation of women in major parties’ presidential campaign structures The post 2027 Politics Watch: NDC survives court challenge as INEC, parties face fresh election concerns appeared first on Premium Times Nigeria .",
-      "source": "Premium Times",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-19T17:20:30Z",
-      "url": "https://www.premiumtimesng.com/news/headlines/933624-2027-politics-watch-ndc-survives-court-challenge-as-inec-parties-face-fresh-election-concerns.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/10/Mapping_Herbert_Wigwe_compressed-768x429.png",
-      "carried_by": [
-        "Premium Times"
-      ],
-      "rule_score": 10,
-      "why_ranked": {
-        "tier": 4,
-        "controversy words": 2,
-        "few outlets": 2,
-        "fresh": 1,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "da051d0c0fd74196",
-      "title": "74 Years Old, Shackled for Days: Jailhouse Journalist Tells Court He's Being Denied Medical Care",
-      "text": "Xinachtli, who exposed rights violations 50 years ago, is in failing health. I know because I'm incarcerated at the same prison. The post 74 Years Old, Shackled for Days: Jailhouse Journalist Tells Court He’s Being Denied Medical Care appeared first on The Intercept .",
-      "source": "The Intercept",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-20T11:00:00Z",
-      "url": "https://theintercept.com/2026/12/20/texas-prison-xinachtli-solitary-confinement-health/",
-      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/signal-2026-12-18-16-32-07-478-e1797629745546.jpg?fit=1003%2C502",
-      "carried_by": [
-        "The Intercept"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 3,
         "controversy words": 1,
         "few outlets": 2,
         "fresh": 2,
@@ -229,23 +174,134 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "6b1f8074eec13a21",
-      "title": "French Prosecutors Seek Four-Year Suspended Sentence for Vincent Bolloré in Bribery Trial",
-      "text": "Tried in Paris 13 years after a judicial investigation opened, Bolloré and two former executives faced allegations tied to electoral campaign services and a favorable port concession in Togo, plus related breach-of-trust allegations in Guinea.",
-      "source": "OCCRP",
+      "key": "da051d0c0fd74196",
+      "title": "74 Years Old, Shackled for Days: Jailhouse Journalist Tells Court He's Being Denied Medical Care",
+      "text": "Xinachtli, who exposed rights violations 50 years ago, is in failing health. I know because I'm incarcerated at the same prison. The post 74 Years Old, Shackled for Days: Jailhouse Journalist Tells Court He’s Being Denied Medical Care appeared first on The Intercept .",
+      "source": "The Intercept",
       "source_kind": "investigative",
       "beat": "Money & Power",
-      "published": "2026-12-18T14:46:00Z",
-      "url": "https://www.occrp.org/en/news/french-prosecutors-seek-four-year-suspended-sentence-for-vincent-bollore-in-bribery-trial",
-      "image_url": "https://www.occrp.org/processed/containers/assets/news/france-bollore-trial.jpg/e33b4f3f4c15090905cce9a623db33d5/france-bollore-trial.jpg",
+      "published": "2026-12-20T11:00:00Z",
+      "url": "https://theintercept.com/2026/12/20/texas-prison-xinachtli-solitary-confinement-health/",
+      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/signal-2026-12-18-16-32-07-478-e1797629745546.jpg?fit=1003%2C502",
       "carried_by": [
-        "OCCRP"
+        "The Intercept"
       ],
       "rule_score": 9,
       "why_ranked": {
         "tier": 3,
-        "controversy words": 3,
+        "controversy words": 1,
         "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "e1cdb26faa1e4364",
+      "title": "Fountain of Life crisis rooted in Jimmy, Tolu’s disagreement, board secretary alleges",
+      "text": "He alleged the senior trustees failed to address the disagreement between the late founder’s children before it developed into a leadership and legal battle. The post Fountain of Life crisis rooted in Jimmy, Tolu’s disagreement, board secretary alleges appeared first on Premium Times Nigeria .",
+      "source": "Premium Times",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-20T17:08:08Z",
+      "url": "https://www.premiumtimesng.com/entertainment/naija-fashion/933770-fountain-of-life-crisis-rooted-in-jimmy-tolus-disagreement-board-secretary-alleges.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/11/Tolu-Odukoya-and-Jimmy-Odukoya.webp",
+      "carried_by": [
+        "Premium Times"
+      ],
+      "rule_score": 10,
+      "why_ranked": {
+        "tier": 4,
+        "hidden words": 1,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "bceea0a9d3fe3130",
+      "title": "EFCC takes Achimugu’s frozen bank accounts dispute to Supreme Court",
+      "text": "The case involves an interim order of the Federal High Court in Port Harcourt freezing 124 bank accounts belonging to Ms Achimugu and some companies linked to her. The post EFCC takes Achimugu’s frozen bank accounts dispute to Supreme Court appeared first on Premium Times Nigeria .",
+      "source": "Premium Times",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-20T14:39:41Z",
+      "url": "https://www.premiumtimesng.com/news/top-news/933744-efcc-takes-achimugus-frozen-bank-accounts-dispute-to-supreme-court.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2025/03/IMG_8033-e1741956130373.jpg",
+      "carried_by": [
+        "Premium Times"
+      ],
+      "rule_score": 10,
+      "why_ranked": {
+        "tier": 4,
+        "controversy words": 1,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "98bd23da46ec3ddb",
+      "title": "PREMIUM TIMES challenges Peter Obi to publish his asset declaration filings",
+      "text": "The challenge to Peter Obi followed a PREMIUM TIMES investigation showing that the former governor declared a fake Fidelity Bank account to the Code of Conduct Bureau in 2006 and 2010. The post PREMIUM TIMES challenges Peter Obi to publish his asset declaration filings appeared first on Premium Times Nigeria .",
+      "source": "Premium Times",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-20T13:49:36Z",
+      "url": "https://www.premiumtimesng.com/news/headlines/933727-premium-times-challenges-peter-obi-to-publish-his-asset-declaration-filings.html",
+      "image_url": null,
+      "carried_by": [
+        "Premium Times"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 4,
+        "controversy words": 1,
+        "few outlets": 2,
+        "fresh": 2
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "27f18dc737da7da6",
+      "title": "MIPP aims to contest four parliamentary seats in GE16",
+      "text": "It also calls for more funding for Mitra, fairer matriculation quota.",
+      "source": "Malaysiakini",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-20T13:31:57Z",
+      "url": "https://www.malaysiakini.com/news/916885-mipp-aims-to-contest-four-parliamentary-seats-in-ge16",
+      "image_url": "https://s.malaysiakini.com/i/R2ZPl5Q90DxFwb1yDzJc2eFkLOw=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/04/fe70ad9f048077679444b047bbc66b2c.jpg",
+      "carried_by": [
+        "Malaysiakini"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 4,
+        "few outlets": 2,
+        "fresh": 2,
         "photo": 1
       },
       "found_by": "feed",
@@ -337,22 +393,102 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "284cf6367606f6b0",
-      "title": "Statement by OCHA Sudan on deadly drone strikes in Nyala",
-      "text": "Country: Sudan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. (Khartoum, 20 December 2026) OCHA is deeply alarmed by reports of deadly drone strikes on 19 December in Nyala, South Darfur State, that reportedly killed dozens of civilians and injured hundreds more. A drone strike hit a market in Derig displacement camp, while another reportedly killed several young people playing football. These were civilians going about their daily lives in a place where many had sought safety after fleeing conflict, only to face further violence. The escalating use of drones across Sudan is taking an increasingly devastating toll on civilians. International humanitarian law must be respected. Civilians and civilian infrastructure must be protected at all times. People fleeing violence must be able to find safety, not face further threats to their...",
-      "source": "ReliefWeb",
-      "source_kind": "primary",
+      "key": "f4be85b2c531f92a",
+      "title": "‘Agapito,’ ‘Filipiñana’ Oscars shortlist big honor for indie actors behind it",
+      "text": "'This is really for Jorrybell kasi pangarap niya 'to eh... Sinabi ni Bell na ayaw niyang makalimutan, and I don't think we'll ever forget her, not just because of her amazing work but because of the lives she's touched,' Nour Hooshmand says of her good friend and late 'Filipiñana' co-star Jorrybell Agoto",
+      "source": "Rappler",
+      "source_kind": "ground",
       "beat": "World & Underreported",
-      "published": "2026-12-20T09:02:03Z",
-      "url": "https://reliefweb.int/report/sudan/statement-ocha-sudan-deadly-drone-strikes-nyala",
-      "image_url": "https://reliefweb.int/sites/default/files/styles/large/public/previews/53/aa/53aacefc-432c-422e-9df6-aa4214f8e224.png",
+      "published": "2026-12-20T09:00:00Z",
+      "url": "https://www.rappler.com/people/actors/agapito-filipinana-oscars-shortlist-indie-actors/",
+      "image_url": "https://www.rappler.com/tachyon/2026/10/Nour-Hooshmand-Ria-october-31-2026.jpg",
       "carried_by": [
-        "ReliefWeb"
+        "Rappler"
       ],
-      "rule_score": 10,
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 4,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "95a535d050a0c06f",
+      "title": "Perak Harapan denies role in alleged bid to topple Saarani govt",
+      "text": "No discussions took place among Harapan component parties, says Hairul.",
+      "source": "Malaysiakini",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-20T08:21:49Z",
+      "url": "https://www.malaysiakini.com/news/916878-perak-harapan-denies-role-in-alleged-bid-to-topple-saarani-govt",
+      "image_url": "https://s.malaysiakini.com/i/93GnHnBKmYmUGc5j5jKm8PjPq7g=/900x0/filters:strip_exif()/file/attachments/917/image16_287085_764064.jpeg",
+      "carried_by": [
+        "Malaysiakini"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 4,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "5d0f459e2f2a8c58",
+      "title": "Shipping firm alleges false declarations in 150k tonnes of Malaysian palm oil cargo",
+      "text": "Discrepancies discovered after reviewing shipping documents, says Jeyenderan.",
+      "source": "Malaysiakini",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-20T08:03:56Z",
+      "url": "https://www.malaysiakini.com/news/916876-shipping-firm-alleges-false-declarations-in-150k-tonnes-of-malaysian-palm-oil-cargo",
+      "image_url": "https://s.malaysiakini.com/i/DCyrsL9qLnqAEIlH86XG1f68U_U=/900x0/filters:strip_exif()/file/attachments/orphans/image99_653252.jpeg",
+      "carried_by": [
+        "Malaysiakini"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 4,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "361708b97f88bf7a",
+      "title": "Trump Pick Who Refused to Say If Women Could be Fired for Abortions Won’t Get Vote",
+      "text": "After a vote on Matt Zandi’s nomination was withdrawn, Trump's controversial EEOC pick will face an uphill battle in a Democratic Senate. The post Trump Pick Who Refused to Say If Women Could be Fired for Abortions Won’t Get Vote appeared first on The Intercept .",
+      "source": "The Intercept",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2026-12-20T18:02:37Z",
+      "url": "https://theintercept.com/2026/12/20/trump-abortions-eeoc-matt-zandi-vote/",
+      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/GettyImages-1201696535-e1797783745984.jpg?fit=5000%2C2500",
+      "carried_by": [
+        "The Intercept"
+      ],
+      "rule_score": 8,
       "why_ranked": {
         "tier": 3,
-        "controversy words": 2,
         "few outlets": 2,
         "fresh": 2,
         "photo": 1
@@ -377,92 +513,11 @@
       "carried_by": [
         "ICIJ"
       ],
-      "rule_score": 8,
-      "why_ranked": {
-        "tier": 3,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "c8d56e893947b8a0",
-      "title": "Reclaiming Control: We’ve Launched a Zine!",
-      "text": "We’ve launched a zine ! That might sound like an anachronism at a time when all our essential services are being moved online—but this is exactly why we’re doing it. The zine was first presented earlier this year in collaboration with LUkmA at the \" Privacy Index \" exhibition in London, which tracked surveillance from lens-based observations to its contemporary form. The exhibition asked those attending to recognize patterns of self-censorship in the surveillance-heavy world, and explored what refusal will look like. Within that context, we created a zine to help walk you through a few simple steps that can go a long way in refusing these systems, protecting your privacy, and building an online space that feels as free and safe as speaking with people close to you in real life. The zine walks you through taking back control when: Sending messages online Posting on social media Online...",
-      "source": "EFF",
-      "source_kind": "independent",
-      "beat": "Science & Tech",
-      "published": "2026-12-18T16:46:21Z",
-      "url": "https://www.eff.org/deeplinks/2026/12/reclaiming-control-weve-launched-zine",
-      "image_url": "https://www.eff.org/files/banner_library/takebackctrlzine-banner.jpg",
-      "carried_by": [
-        "EFF"
-      ],
-      "rule_score": 7,
-      "why_ranked": {
-        "tier": 2,
-        "controversy words": 2,
-        "few outlets": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "e90292ca2dd5dbcd",
-      "title": "“Hard to Put into Words”: Richard Glossip’s 30-Year Nightmare Is Over",
-      "text": "After an emotional hearing where he was given time served, Glossip described his plea deal as “an act of survival.” The post “Hard to Put into Words”: Richard Glossip’s 30-Year Nightmare Is Over appeared first on The Intercept .",
-      "source": "The Intercept",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-19T16:47:22Z",
-      "url": "https://theintercept.com/2026/12/19/death-penalty-richard-glossip-final-sentence/",
-      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/signal-2026-12-18-17-37-24-128-e1797633826151.jpg?fit=2048%2C1024",
-      "carried_by": [
-        "The Intercept"
-      ],
       "rule_score": 7,
       "why_ranked": {
         "tier": 3,
         "few outlets": 2,
         "fresh": 1,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "b84320332c113c2c",
-      "title": "Belgium Seizes Up to 6,500 Artworks in Forgery Probe",
-      "text": "Experts examining a Picasso exhibition in northwestern France found that nearly every piece they inspected was fake, prompting raids in Belgium that uncovered thousands of artworks and blank certificates of authenticity.",
-      "source": "OCCRP",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-18T15:30:00Z",
-      "url": "https://www.occrp.org/en/news/belgium-seizes-up-to-6500-artworks-in-forgery-probe",
-      "image_url": "https://www.occrp.org/processed/containers/assets/belgian-police.jpg/67063bd75e29271efdef5d5126dabba0/belgian-police.jpg",
-      "carried_by": [
-        "OCCRP"
-      ],
-      "rule_score": 7,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 1,
-        "few outlets": 2,
         "photo": 1
       },
       "found_by": "feed",
@@ -552,17 +607,17 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "403707ebf5f69863",
-      "title": "Behind the Blog: Internet Road Rage",
-      "text": "Who gets invited to the White House, and who gets raided by the FBI?",
-      "source": "404 Media",
+      "key": "e90292ca2dd5dbcd",
+      "title": "“Hard to Put into Words”: Richard Glossip’s 30-Year Nightmare Is Over",
+      "text": "After an emotional hearing where he was given time served, Glossip described his plea deal as “an act of survival.” The post “Hard to Put into Words”: Richard Glossip’s 30-Year Nightmare Is Over appeared first on The Intercept .",
+      "source": "The Intercept",
       "source_kind": "investigative",
-      "beat": "Science & Tech",
-      "published": "2026-12-18T17:50:58Z",
-      "url": "https://www.404media.co/behind-the-blog-internet-road-rage/",
-      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/flocknl-1.png",
+      "beat": "Money & Power",
+      "published": "2026-12-19T16:47:22Z",
+      "url": "https://theintercept.com/2026/12/19/death-penalty-richard-glossip-final-sentence/",
+      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/signal-2026-12-18-17-37-24-128-e1797633826151.jpg?fit=2048%2C1024",
       "carried_by": [
-        "404 Media"
+        "The Intercept"
       ],
       "rule_score": 6,
       "why_ranked": {
@@ -589,32 +644,6 @@
       "image_url": "https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2308197587-e1797289226107.jpg?fit=5345%2C2673",
       "carried_by": [
         "The Intercept"
-      ],
-      "rule_score": 6,
-      "why_ranked": {
-        "tier": 3,
-        "few outlets": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "20d8596f27f94738",
-      "title": "South Carolina County Bypasses Moratorium, Approves 3 New Data Centers",
-      "text": "Citizens turned out wearing Santa hats in Spartanburg to demand the county council stop three data canter projects.",
-      "source": "404 Media",
-      "source_kind": "investigative",
-      "beat": "Science & Tech",
-      "published": "2026-12-18T14:41:11Z",
-      "url": "https://www.404media.co/south-carolina-county-bypasses-moratorium-approves-3-new-data-centers/",
-      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/Screenshot-2026-12-18-093814-1.png",
-      "carried_by": [
-        "404 Media"
       ],
       "rule_score": 6,
       "why_ranked": {
@@ -693,32 +722,6 @@
       "image_url": "https://www.propublica.org/wp-content/uploads/2026/12/toned260528_Park_Tennis_Spurs.01_57_37_04.Still002.jpg?resize=2000,1333",
       "carried_by": [
         "ProPublica"
-      ],
-      "rule_score": 6,
-      "why_ranked": {
-        "tier": 3,
-        "few outlets": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "b9766d0f0c8ca3aa",
-      "title": "Hegseth Orders Military Officers to Invoke God in Their Oaths — Even If They Don’t Believe in One",
-      "text": "Christians and nonbelievers alike opposed a new requirement for military oaths to include “so help me God,” a directive that reverses long established military practice. The post Hegseth Orders Military Officers to Invoke God in Their Oaths — Even If They Don’t Believe in One appeared first on The Intercept .",
-      "source": "The Intercept",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-18T19:39:46Z",
-      "url": "https://theintercept.com/2026/12/18/hegseth-military-religious-god-oath/",
-      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2304436276-e1797618056948.jpg?fit=6618%2C3310",
-      "carried_by": [
-        "The Intercept"
       ],
       "rule_score": 6,
       "why_ranked": {

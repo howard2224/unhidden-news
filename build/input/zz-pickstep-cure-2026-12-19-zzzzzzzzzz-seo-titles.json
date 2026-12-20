@@ -1,0 +1,62 @@
+{
+ "data": {
+  "articles": [
+   {
+    "aim_attention": false,
+    "beat": "Good News",
+    "commentary": "A women-led farming movement reaching 1,770,000 farmers matters because that scale can change livelihoods and land far beyond a single award night. The big feeds will bury the win anyway, because apparently good news does not trend, which says more about the feeds than the news.",
+    "country": "India",
+    "covered_by": "prfeed.in",
+    "created_at": "2026-12-08T16:16:35.590Z",
+    "fetched_at": "2026-12-08T16:16:35.590Z",
+    "headline": "APCNF, a women-led movement of 1.77 million farmers, wins Social Impact of the Year in New Delhi",
+    "id": 305,
+    "image_alt": "Two women in saris bend over a red earth field in Karnataka, India, sowing seeds by hand with haystacks and green fields behind them.",
+    "image_credit": "Vraj Acharya, WELL Labs, via Wikimedia Commons",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Women_Farmers_Sowing_in_Karnataka,_India.jpg?width=1280",
+    "importance": 8,
+    "is_blindspot": true,
+    "mark": "Unconfirmed",
+    "meta_description": null,
+    "missed_groups": "Western outlets, African outlets, Local newsrooms",
+    "picked_date": "2026-12-13",
+    "published_date": "2026-12-08",
+    "region_group": "Asian",
+    "site_pick": true,
+    "source_name": "prfeed.in",
+    "source_type": "outlet",
+    "source_url": "https://prfeed.in/2026/12/08/a-women-led-movement-of-1-77-million-farmers-apcnf-wins-social-impact-of-the-year-at-the-ndtv-indian-of-the-year-awards-2026/",
+    "summary": "Andhra Pradesh Community Managed Natural Farming has won Social Impact of the Year at the NDTV Indian of the Year Awards 2026 for a women-led movement involving 1,770,000 farmers in natural farming. The award was presented in New Delhi on 7 December 2026.",
+    "verification_note": "Could not be checked — only a press release account, with no primary award record reached in the snippet."
+   },
+   {
+    "aim_attention": false,
+    "beat": "Good News",
+    "commentary": "A women-led movement of more than a million farmers winning social impact recognition matters because it puts natural farming and women's leadership at the center of the story. It takes an awards announcement to get noticed because apparently good news does not trend, which says more about the feeds than the news.",
+    "country": "India",
+    "covered_by": "ibiztalk.com",
+    "created_at": "2026-12-09T03:17:09.999Z",
+    "fetched_at": "2026-12-09T03:17:09.999Z",
+    "headline": "One of the world's largest shifts to natural farming wins Social Impact of the Year at the NDTV awards",
+    "id": 318,
+    "image_alt": "Two women in saris bend over a red earth field in Karnataka, India, sowing seeds by hand with haystacks and green fields behind them.",
+    "image_credit": "Vraj Acharya, WELL Labs, via Wikimedia Commons",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Women_Farmers_Sowing_in_Karnataka,_India.jpg?width=1280",
+    "importance": 7,
+    "is_blindspot": true,
+    "mark": "Unconfirmed",
+    "meta_description": null,
+    "missed_groups": "Western outlets, Russian state outlets, African outlets, Local newsrooms",
+    "picked_date": "2026-12-14",
+    "published_date": "2026-12-08",
+    "region_group": "Independent / Alt",
+    "site_pick": true,
+    "source_name": "ibiztalk.com",
+    "source_type": "outlet",
+    "source_url": "https://ibiztalk.com/index.php/2026/12/08/a-women-led-movement-of-1-77-million-farmers-apcnf-wins-social-impact-of-the-year-at-the-ndtv-indian-of-the-year-awards-2026/",
+    "summary": "Andhra Pradesh Community Managed Natural Farming, described as a women-led movement involving 1.77 million farmers, received Social Impact of the Year at the NDTV Indian of the Year Awards 2026 in New Delhi on December 7. The program is presented as one of the world's largest shifts toward natural farming.",
+    "verification_note": "Could not be checked — the snippet relies on a Business Wire India announcement carried by one outlet, with no primary award record reached."
+   }
+  ]
+ }
+}

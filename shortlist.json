@@ -1,9 +1,9 @@
 {
-  "shortlist_id": "2026-12-20T13:13Z",
-  "made_at": "2026-12-20T13:13:11Z",
+  "shortlist_id": "2026-12-20T13:22Z",
+  "made_at": "2026-12-20T13:22:53Z",
   "pick_count": 12,
   "how_to_pick": "Read PICKS.md on the main branch. Pick up to pick_count stories, best first, write picks.json on the news-picks branch, add a line to PICKS-LOG.md there, push.",
-  "candidate_count": 171,
+  "candidate_count": 178,
   "candidates": [
     {
       "key": "ffa2765e084f45ba",
@@ -50,6 +50,34 @@
       "why_ranked": {
         "tier": 4,
         "controversy words": 2,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "711ead6ee64f9270",
+      "title": "Whatever happened to Fr. Rudy Romano?",
+      "text": "'Romano' is essential viewing. It serves as an urgent reminder of Martial Law’s darkest abuses, and for those still haunted by the disappearance, it offers a step toward collective reckoning.",
+      "source": "Rappler",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-20T07:00:00Z",
+      "url": "https://www.rappler.com/people/newsmakers/movie-rudy-romano-missing-redemptorist-priest/",
+      "image_url": "https://www.rappler.com/tachyon/2026/11/rudy-romano-film-2026.jpg",
+      "carried_by": [
+        "Rappler"
+      ],
+      "rule_score": 10,
+      "why_ranked": {
+        "tier": 4,
+        "controversy words": 1,
         "few outlets": 2,
         "fresh": 2,
         "photo": 1
@@ -255,6 +283,33 @@
       "confirmation": "Unconfirmed"
     },
     {
+      "key": "7788103348834f7b",
+      "title": "[Inside the Newsroom] Investigative reporting does not stop after Sara Duterte’s conviction",
+      "text": "With your support and donation, bad actors in government will find it more difficult to hide because we will keep asking",
+      "source": "Rappler",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-20T10:00:00Z",
+      "url": "https://www.rappler.com/voices/newsletters/inside-the-newsroom-investigative-reporting-sara-duterte-conviction/",
+      "image_url": "https://www.rappler.com/tachyon/2026/12/image2-2.jpg",
+      "carried_by": [
+        "Rappler"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 4,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
       "key": "54682d3c8612a78a",
       "title": "Pahang BN, PAS brush off Harapan 'kingmaker' warning",
       "text": "MB dares Harapan to try, PAS says it has no plans to discuss cooperation.",
@@ -282,75 +337,22 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "95a535d050a0c06f",
-      "title": "Perak Harapan denies role in alleged bid to topple Saarani govt",
-      "text": "No discussions took place among Harapan component parties, says Hairul.",
-      "source": "Malaysiakini",
-      "source_kind": "ground",
+      "key": "284cf6367606f6b0",
+      "title": "Statement by OCHA Sudan on deadly drone strikes in Nyala",
+      "text": "Country: Sudan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. (Khartoum, 20 December 2026) OCHA is deeply alarmed by reports of deadly drone strikes on 19 December in Nyala, South Darfur State, that reportedly killed dozens of civilians and injured hundreds more. A drone strike hit a market in Derig displacement camp, while another reportedly killed several young people playing football. These were civilians going about their daily lives in a place where many had sought safety after fleeing conflict, only to face further violence. The escalating use of drones across Sudan is taking an increasingly devastating toll on civilians. International humanitarian law must be respected. Civilians and civilian infrastructure must be protected at all times. People fleeing violence must be able to find safety, not face further threats to their...",
+      "source": "ReliefWeb",
+      "source_kind": "primary",
       "beat": "World & Underreported",
-      "published": "2026-12-20T08:21:49Z",
-      "url": "https://www.malaysiakini.com/news/916878-perak-harapan-denies-role-in-alleged-bid-to-topple-saarani-govt",
-      "image_url": "https://s.malaysiakini.com/i/93GnHnBKmYmUGc5j5jKm8PjPq7g=/900x0/filters:strip_exif()/file/attachments/917/image16_287085_764064.jpeg",
+      "published": "2026-12-20T09:02:03Z",
+      "url": "https://reliefweb.int/report/sudan/statement-ocha-sudan-deadly-drone-strikes-nyala",
+      "image_url": "https://reliefweb.int/sites/default/files/styles/large/public/previews/53/aa/53aacefc-432c-422e-9df6-aa4214f8e224.png",
       "carried_by": [
-        "Malaysiakini"
+        "ReliefWeb"
       ],
-      "rule_score": 9,
+      "rule_score": 10,
       "why_ranked": {
-        "tier": 4,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "5d0f459e2f2a8c58",
-      "title": "Shipping firm alleges false declarations in 150k tonnes of Malaysian palm oil cargo",
-      "text": "Discrepancies discovered after reviewing shipping documents, says Jeyenderan.",
-      "source": "Malaysiakini",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-20T08:03:56Z",
-      "url": "https://www.malaysiakini.com/news/916876-shipping-firm-alleges-false-declarations-in-150k-tonnes-of-malaysian-palm-oil-cargo",
-      "image_url": "https://s.malaysiakini.com/i/DCyrsL9qLnqAEIlH86XG1f68U_U=/900x0/filters:strip_exif()/file/attachments/orphans/image99_653252.jpeg",
-      "carried_by": [
-        "Malaysiakini"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 4,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "97692eb1e53fbb71",
-      "title": "How artist June Digan turns childhood nostalgia into everyday art",
-      "text": "From childhood coloring books to everyday bread bags, visual artist June Digan turns simple neighborhood memories into art that families, including her own, can hold in their hands",
-      "source": "Rappler",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-20T05:10:39Z",
-      "url": "https://www.rappler.com/people/artists/june-digan-childhood-nostalgia-everyday-art/",
-      "image_url": "https://www.rappler.com/tachyon/2026/12/Artist-June-Digan-2-.jpg",
-      "carried_by": [
-        "Rappler"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 4,
+        "tier": 3,
+        "controversy words": 2,
         "few outlets": 2,
         "fresh": 2,
         "photo": 1

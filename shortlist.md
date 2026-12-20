@@ -1,6 +1,6 @@
-# Unhidden News shortlist 2026-12-20T13:13Z
+# Unhidden News shortlist 2026-12-20T13:22Z
 
-Made 2026-12-20T13:13:11Z by the rules in `pipeline/rules.json` (no AI). 30 of 171 new finds. Full instructions: `PICKS.md` on the `main` branch.
+Made 2026-12-20T13:22:53Z by the rules in `pipeline/rules.json` (no AI). 30 of 178 new finds. Full instructions: `PICKS.md` on the `main` branch.
 
 ## Your job: pick up to 12 stories, best first
 
@@ -75,7 +75,17 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: According to the US Department of Justice, he falsely claimed that he had never been married to more than one person at the same time. The post Nigerian indicted for citizenship fraud, multiple marriages in US appeared first on Premium Times Nigeria .
 
-### 3. 'Four hours and you're inside': Hamzah's remark amounts to political intimidation, says Mahfuz
+### 3. Whatever happened to Fr. Rudy Romano?
+- key: `711ead6ee64f9270`
+- source: Rappler (ground), beat World & Underreported, published 2026-12-20T07:00:00Z
+- carried by: Rappler
+- link: https://www.rappler.com/people/newsmakers/movie-rudy-romano-missing-redemptorist-priest/
+- photo: https://www.rappler.com/tachyon/2026/11/rudy-romano-film-2026.jpg
+- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: 'Romano' is essential viewing. It serves as an urgent reminder of Martial Law’s darkest abuses, and for those still haunted by the disappearance, it offers a step toward collective reckoning.
+
+### 4. 'Four hours and you're inside': Hamzah's remark amounts to political intimidation, says Mahfuz
 - key: `7615cbd1fefc5fb8`
 - source: Malaysiakini (ground), beat World & Underreported, published 2026-12-20T05:42:01Z
 - carried by: Malaysiakini
@@ -85,7 +95,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Punishment can only be handed down after guilt is proven in court - Amanah leader.
 
-### 4. Higher cyber threat level demands more comprehensive preparedness - expert
+### 5. Higher cyber threat level demands more comprehensive preparedness - expert
 - key: `5bd6ac6892d6c6d4`
 - source: Malaysiakini (ground), beat World & Underreported, published 2026-12-20T04:30:00Z
 - carried by: Malaysiakini
@@ -95,7 +105,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: It follows a series of 'Black October' incidents which saw more critical vulnerabilities exploited via AI abuse.
 
-### 5. 2027 Politics Watch: NDC survives court challenge as INEC, parties face fresh election concerns
+### 6. 2027 Politics Watch: NDC survives court challenge as INEC, parties face fresh election concerns
 - key: `2d89a52b8dd620ca`
 - source: Premium Times (ground), beat World & Underreported, published 2026-12-19T17:20:30Z
 - carried by: Premium Times
@@ -105,7 +115,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The top political stories include the APC’s call for an investigation into Mr Obi following a PREMIUM TIMES report on his asset declarations. Other developments include President Bola Tinubu’s cancellation of his scheduled Kano visit due to adverse weather, a planned petition by Yiaga Africa over campaign fundraising pledges, and concerns over the low representation of women in major parties’ presidential campaign structures The post 2027 Politics Watch: NDC survives court challenge as INEC, parties face fresh election concerns appeared first on Premium Times Nigeria .
 
-### 6. 74 Years Old, Shackled for Days: Jailhouse Journalist Tells Court He's Being Denied Medical Care
+### 7. 74 Years Old, Shackled for Days: Jailhouse Journalist Tells Court He's Being Denied Medical Care
 - key: `da051d0c0fd74196`
 - source: The Intercept (investigative), beat Money & Power, published 2026-12-20T11:00:00Z
 - carried by: The Intercept
@@ -115,7 +125,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Xinachtli, who exposed rights violations 50 years ago, is in failing health. I know because I'm incarcerated at the same prison. The post 74 Years Old, Shackled for Days: Jailhouse Journalist Tells Court He’s Being Denied Medical Care appeared first on The Intercept .
 
-### 7. Nigerian National Charged with Three Counts of Naturalization Fraud
+### 8. Nigerian National Charged with Three Counts of Naturalization Fraud
 - key: `4c95df050cd5eaa6`
 - source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-19T12:00:00Z
 - carried by: U.S. Department of Justice
@@ -125,7 +135,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: A federal grand jury in the Northern District of Georgia returned a three-count criminal indictment charging Oluwole Dominic Olomo, a Nigerian National, with one count of unlawful procurement of naturalization and two counts of unlawful procurement of naturalization by an ineligible person, announced the Justice Department.
 
-### 8. French Prosecutors Seek Four-Year Suspended Sentence for Vincent Bolloré in Bribery Trial
+### 9. French Prosecutors Seek Four-Year Suspended Sentence for Vincent Bolloré in Bribery Trial
 - key: `6b1f8074eec13a21`
 - source: OCCRP (investigative), beat Money & Power, published 2026-12-18T14:46:00Z
 - carried by: OCCRP
@@ -135,7 +145,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Tried in Paris 13 years after a judicial investigation opened, Bolloré and two former executives faced allegations tied to electoral campaign services and a favorable port concession in Togo, plus related breach-of-trust allegations in Guinea.
 
-### 9. Mere rumour, CSA with PAS or PN will not happen – Samsuri
+### 10. Mere rumour, CSA with PAS or PN will not happen – Samsuri
 - key: `73d3d02eae789aaa`
 - source: Malaysiakini (ground), beat World & Underreported, published 2026-12-20T12:58:17Z
 - carried by: Malaysiakini
@@ -145,7 +155,17 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: PN chairperson says there is no such discussion among top party leaders.
 
-### 10. Pahang BN, PAS brush off Harapan 'kingmaker' warning
+### 11. [Inside the Newsroom] Investigative reporting does not stop after Sara Duterte’s conviction
+- key: `7788103348834f7b`
+- source: Rappler (ground), beat World & Underreported, published 2026-12-20T10:00:00Z
+- carried by: Rappler
+- link: https://www.rappler.com/voices/newsletters/inside-the-newsroom-investigative-reporting-sara-duterte-conviction/
+- photo: https://www.rappler.com/tachyon/2026/12/image2-2.jpg
+- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: With your support and donation, bad actors in government will find it more difficult to hide because we will keep asking
+
+### 12. Pahang BN, PAS brush off Harapan 'kingmaker' warning
 - key: `54682d3c8612a78a`
 - source: Malaysiakini (ground), beat World & Underreported, published 2026-12-20T09:30:00Z
 - carried by: Malaysiakini
@@ -155,35 +175,15 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: MB dares Harapan to try, PAS says it has no plans to discuss cooperation.
 
-### 11. Perak Harapan denies role in alleged bid to topple Saarani govt
-- key: `95a535d050a0c06f`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-20T08:21:49Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/916878-perak-harapan-denies-role-in-alleged-bid-to-topple-saarani-govt
-- photo: https://s.malaysiakini.com/i/93GnHnBKmYmUGc5j5jKm8PjPq7g=/900x0/filters:strip_exif()/file/attachments/917/image16_287085_764064.jpeg
-- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+### 13. Statement by OCHA Sudan on deadly drone strikes in Nyala
+- key: `284cf6367606f6b0`
+- source: ReliefWeb (primary), beat World & Underreported, published 2026-12-20T09:02:03Z
+- carried by: ReliefWeb
+- link: https://reliefweb.int/report/sudan/statement-ocha-sudan-deadly-drone-strikes-nyala
+- photo: https://reliefweb.int/sites/default/files/styles/large/public/previews/53/aa/53aacefc-432c-422e-9df6-aa4214f8e224.png
+- rule score: 10 (tier +3, controversy words +2, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
-- text: No discussions took place among Harapan component parties, says Hairul.
-
-### 12. Shipping firm alleges false declarations in 150k tonnes of Malaysian palm oil cargo
-- key: `5d0f459e2f2a8c58`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-20T08:03:56Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/916876-shipping-firm-alleges-false-declarations-in-150k-tonnes-of-malaysian-palm-oil-cargo
-- photo: https://s.malaysiakini.com/i/DCyrsL9qLnqAEIlH86XG1f68U_U=/900x0/filters:strip_exif()/file/attachments/orphans/image99_653252.jpeg
-- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: Discrepancies discovered after reviewing shipping documents, says Jeyenderan.
-
-### 13. How artist June Digan turns childhood nostalgia into everyday art
-- key: `97692eb1e53fbb71`
-- source: Rappler (ground), beat World & Underreported, published 2026-12-20T05:10:39Z
-- carried by: Rappler
-- link: https://www.rappler.com/people/artists/june-digan-childhood-nostalgia-everyday-art/
-- photo: https://www.rappler.com/tachyon/2026/12/Artist-June-Digan-2-.jpg
-- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: From childhood coloring books to everyday bread bags, visual artist June Digan turns simple neighborhood memories into art that families, including her own, can hold in their hands
+- text: Country: Sudan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. (Khartoum, 20 December 2026) OCHA is deeply alarmed by reports of deadly drone strikes on 19 December in Nyala, South Darfur State, that reportedly killed dozens of civilians and injured hundreds more. A drone strike hit a market in Derig displacement camp, while another reportedly killed several young people playing football. These were civilians going about their daily lives in a place where many had sought safety after fleeing conflict, only to face further violence. The escalating use of drones across Sudan is taking an increasingly devastating toll on civilians. International humanitarian law must be respected. Civilians and civilian infrastructure must be protected at all times. People fleeing violence must be able to find safety, not face further threats to their...
 
 ### 14. Donate to ICIJ
 - key: `517cae5fa534e9b4`

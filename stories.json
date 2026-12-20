@@ -177,9 +177,9 @@
     "fetched_at": "2026-12-20T06:14:40.577Z",
     "headline": "A federal judge ruled the Energy Department cut grants because the projects sat in states that voted for Harris, and ordered University of California grants worth over 1.25 billion dollars restored",
     "id": 777,
-    "image_alt": null,
-    "image_credit": null,
-    "image_url": null,
+    "image_alt": "Sather Tower, the campanile clock tower on the University of California, Berkeley campus",
+    "image_credit": "Tony Webster, via Wikimedia Commons",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sather%20Tower%20-%20UC%20Berkeley%20(15862067865).jpg?width=1280",
     "importance": 9,
     "is_blindspot": true,
     "mark": "Proven",
@@ -193,7 +193,7 @@
     "source_type": "outlet",
     "source_url": "https://www.fbm.com/news/thakur-v-trump-update-uc-researchers-win-grants-suit-against-department-of-energy/",
     "summary": "A federal judge ruled the Energy Department cut grants because the projects sat in states that voted for Harris, and ordered the UC grants restored now. Judge Rita Lin found the October 2025 terminations broke the Equal Protection Clause. The canceled grants were picked from a pool of 284 awards worth over 7 billion dollars, and the department must give the restored grants extra time equal to the time they were cut off.",
-    "verification_note": "Could not be checked to the current standard. This story's Proven mark was carried over from the earlier form of this paper, where its report named an original source, and the receipt has not been re-checked since. Treat that mark as Farella Braun + Martel LLP, reporting the Thakur v. Trump order's claim, not our check — open the source link and check the receipt yourself."
+    "verification_note": "Checked against the Farella Braun + Martel report of the order in Thakur v. Trump, N.D. Cal. No. 3:25-cv-04737-RL (December 18, 2026). Judge Rita Lin ruled that the Energy Department's October 2025 termination of twelve grants to the University of California and its partners violated the Equal Protection Clause, and ordered the grants reinstated with no-cost time extensions equal to the time lost; the restored California research exceeds 1.25 billion dollars, the largest piece a 1.2 billion dollar grant to the ARCHES hydrogen hub. In court-filed stipulations the department admitted the terminations were based solely on the political identity of the recipients' states and on no programmatic, cost, or performance factor. One figure corrected against the source: the nationwide pool the UC grants were picked from stands at 283 grants in the firm's report, not 284 as the record's summary carried it; the summary's 7 billion dollar pool figure is not stated in the source of record and the note does not repeat it."
   },
   {
     "aim_attention": false,

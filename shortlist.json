@@ -1,9 +1,9 @@
 {
-  "shortlist_id": "2026-12-19T22:13Z",
-  "made_at": "2026-12-19T22:13:04Z",
+  "shortlist_id": "2026-12-20T00:53Z",
+  "made_at": "2026-12-20T00:53:10Z",
   "pick_count": 12,
   "how_to_pick": "Read PICKS.md on the main branch. Pick up to pick_count stories, best first, write picks.json on the news-picks branch, add a line to PICKS-LOG.md there, push.",
-  "candidate_count": 266,
+  "candidate_count": 263,
   "candidates": [
     {
       "key": "2d89a52b8dd620ca",
@@ -17,62 +17,6 @@
       "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/10/Mapping_Herbert_Wigwe_compressed-768x429.png",
       "carried_by": [
         "Premium Times"
-      ],
-      "rule_score": 11,
-      "why_ranked": {
-        "tier": 4,
-        "controversy words": 2,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "4c95df050cd5eaa6",
-      "title": "Nigerian National Charged with Three Counts of Naturalization Fraud",
-      "text": "A federal grand jury in the Northern District of Georgia returned a three-count criminal indictment charging Oluwole Dominic Olomo, a Nigerian National, with one count of unlawful procurement of naturalization and two counts of unlawful procurement of naturalization by an ineligible person, announced the Justice Department.",
-      "source": "U.S. Department of Justice",
-      "source_kind": "primary",
-      "beat": "Courts & Filings",
-      "published": "2026-12-19T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/nigerian-national-charged-three-counts-naturalization-fraud",
-      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
-      "carried_by": [
-        "U.S. Department of Justice"
-      ],
-      "rule_score": 11,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 3,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "92e6ed9211dde5e9",
-      "title": "MACC probes diplomat over RM45m Nepal scandal, status of two businesspersons unclear",
-      "text": "A court case in Nepal implicates the diplomat in alleged unlawful fee collection from migrant workers.",
-      "source": "Malaysiakini",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-19T12:00:00Z",
-      "url": "https://www.malaysiakini.com/news/916849-macc-probes-diplomat-over-rm45m-nepal-scandal-status-of-two-businesspersons-unclear",
-      "image_url": "https://s.malaysiakini.com/i/e2m3jg6XtpOLCvGThMD1QuXDt_w=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/06/dbeef5273d23e342712ff1044abd667e.jpg",
-      "carried_by": [
-        "Malaysiakini"
       ],
       "rule_score": 11,
       "why_ranked": {
@@ -118,24 +62,24 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "271e17525a6fd9f4",
-      "title": "Peter Obi concocted, declared 10-digit account to CCB years before banks adopted NUBAN",
-      "text": "Peter Obi declared account number 2280700013 in Fidelity Bank. An investigation shows the account never existed. The post Peter Obi concocted, declared 10-digit account to CCB years before banks adopted NUBAN appeared first on Premium Times Nigeria .",
-      "source": "Premium Times",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-19T11:58:40Z",
-      "url": "https://www.premiumtimesng.com/news/top-news/933567-peter-obi-concocted-declared-10-digit-account-to-ccb-years-before-banks-adopted-nuban.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/09/1004199605-e1790530084633.jpg",
+      "key": "4c95df050cd5eaa6",
+      "title": "Nigerian National Charged with Three Counts of Naturalization Fraud",
+      "text": "A federal grand jury in the Northern District of Georgia returned a three-count criminal indictment charging Oluwole Dominic Olomo, a Nigerian National, with one count of unlawful procurement of naturalization and two counts of unlawful procurement of naturalization by an ineligible person, announced the Justice Department.",
+      "source": "U.S. Department of Justice",
+      "source_kind": "primary",
+      "beat": "Courts & Filings",
+      "published": "2026-12-19T12:00:00Z",
+      "url": "https://www.justice.gov/opa/pr/nigerian-national-charged-three-counts-naturalization-fraud",
+      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
       "carried_by": [
-        "Premium Times"
+        "U.S. Department of Justice"
       ],
       "rule_score": 10,
       "why_ranked": {
-        "tier": 4,
-        "controversy words": 1,
+        "tier": 3,
+        "controversy words": 3,
         "few outlets": 2,
-        "fresh": 2,
+        "fresh": 1,
         "photo": 1
       },
       "found_by": "feed",
@@ -146,15 +90,15 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "64210445fc3cd6c2",
-      "title": "Journalist's latest book revisits 1MDB, China's alleged influence",
-      "text": "Rewcastle-Brown revisits the scandal with additional information from investigations and court proceedings.",
+      "key": "92e6ed9211dde5e9",
+      "title": "MACC probes diplomat over RM45m Nepal scandal, status of two businesspersons unclear",
+      "text": "A court case in Nepal implicates the diplomat in alleged unlawful fee collection from migrant workers.",
       "source": "Malaysiakini",
       "source_kind": "ground",
       "beat": "World & Underreported",
-      "published": "2026-12-18T23:00:00Z",
-      "url": "https://www.malaysiakini.com/news/916754-journalists-latest-book-revisits-1mdb-chinas-alleged-influence",
-      "image_url": "https://s.malaysiakini.com/i/iHEHX3lXLybH67ZPdoBT25O6hd8=/900x0/filters:strip_exif()/file/attachments/orphans/34534534534_949400.jpg",
+      "published": "2026-12-19T12:00:00Z",
+      "url": "https://www.malaysiakini.com/news/916849-macc-probes-diplomat-over-rm45m-nepal-scandal-status-of-two-businesspersons-unclear",
+      "image_url": "https://s.malaysiakini.com/i/e2m3jg6XtpOLCvGThMD1QuXDt_w=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/06/dbeef5273d23e342712ff1044abd667e.jpg",
       "carried_by": [
         "Malaysiakini"
       ],
@@ -255,6 +199,33 @@
       "confirmation": "Unconfirmed"
     },
     {
+      "key": "8a0f35b5a97d60ca",
+      "title": "Most surveyed residents unsure or opposed to Johor mine, despite EIA's 'positive' view",
+      "text": "667-page report details concerns over water pollution, wildlife, and Orang Asli livelihoods.",
+      "source": "Malaysiakini",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-20T00:20:00Z",
+      "url": "https://www.malaysiakini.com/news/916835-most-surveyed-residents-unsure-or-opposed-to-johor-mine-despite-eias-positive-view",
+      "image_url": "https://s.malaysiakini.com/i/ME5Vt7OPinrdS06uU7Nx81ss6xc=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2024/08/ecb2b2771ddfedee70b564dafb70c69f.jpg",
+      "carried_by": [
+        "Malaysiakini"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 4,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
       "key": "a08031fbe84acafc",
       "title": "Cuba calls U.S. policy \"criminally aggressive\"; Salvadoran government buried bodies of prisoners in mass graves; Raoni Metuktire, Indigenous leader in Brazil, dies at 94",
       "text": "Drop Site Latin America: December 19, 2026",
@@ -283,23 +254,24 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "555392130dfd79a0",
-      "title": "'Speech-restricting' laws used 302 times this year, says press group",
-      "text": "CIJ says the number was from its own monitoring as govt agencies refused to share data.",
-      "source": "Malaysiakini",
+      "key": "271e17525a6fd9f4",
+      "title": "Peter Obi concocted, declared 10-digit account to CCB years before banks adopted NUBAN",
+      "text": "Peter Obi declared account number 2280700013 in Fidelity Bank. An investigation shows the account never existed. The post Peter Obi concocted, declared 10-digit account to CCB years before banks adopted NUBAN appeared first on Premium Times Nigeria .",
+      "source": "Premium Times",
       "source_kind": "ground",
       "beat": "World & Underreported",
-      "published": "2026-12-19T10:59:26Z",
-      "url": "https://www.malaysiakini.com/news/916846-speech-restricting-laws-used-302-times-this-year-says-press-group",
-      "image_url": "https://s.malaysiakini.com/i/xsZdVFudsKPH9ZRhSZKYZIsK2W4=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2021/05/4e262636f999782922a9bbb076436c63.jpg",
+      "published": "2026-12-19T11:58:40Z",
+      "url": "https://www.premiumtimesng.com/news/top-news/933567-peter-obi-concocted-declared-10-digit-account-to-ccb-years-before-banks-adopted-nuban.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/09/1004199605-e1790530084633.jpg",
       "carried_by": [
-        "Malaysiakini"
+        "Premium Times"
       ],
       "rule_score": 9,
       "why_ranked": {
         "tier": 4,
+        "controversy words": 1,
         "few outlets": 2,
-        "fresh": 2,
+        "fresh": 1,
         "photo": 1
       },
       "found_by": "feed",
@@ -310,23 +282,23 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "7f6831d14f2e0488",
-      "title": "Dog and Human Behavior Come From the Same Genes, Scientists Discover",
-      "text": "Scientists observed the behavior of more than 1,000 retrievers, and then sequenced their genomes. The results reveal correlations between genes governing human and dog personality traits.",
-      "source": "404 Media",
-      "source_kind": "investigative",
-      "beat": "Science & Tech",
-      "published": "2026-12-19T12:00:00Z",
-      "url": "https://www.404media.co/dog-and-human-behavior-come-from-the-same-genes-scientists-discover/",
-      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/data-src-image-0e0ab6e8-df0b-41a1-a02a-8eb06de391db-1.jpeg",
+      "key": "64210445fc3cd6c2",
+      "title": "Journalist's latest book revisits 1MDB, China's alleged influence",
+      "text": "Rewcastle-Brown revisits the scandal with additional information from investigations and court proceedings.",
+      "source": "Malaysiakini",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-18T23:00:00Z",
+      "url": "https://www.malaysiakini.com/news/916754-journalists-latest-book-revisits-1mdb-chinas-alleged-influence",
+      "image_url": "https://s.malaysiakini.com/i/iHEHX3lXLybH67ZPdoBT25O6hd8=/900x0/filters:strip_exif()/file/attachments/orphans/34534534534_949400.jpg",
       "carried_by": [
-        "404 Media"
+        "Malaysiakini"
       ],
-      "rule_score": 8,
+      "rule_score": 9,
       "why_ranked": {
-        "tier": 3,
+        "tier": 4,
+        "controversy words": 2,
         "few outlets": 2,
-        "fresh": 2,
         "photo": 1
       },
       "found_by": "feed",
@@ -391,23 +363,23 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "55b018927951eadf",
-      "title": "From AI to Imperial Decline, Infrastructure Tells the Story",
-      "text": "Infrastructure is everything. It’s also the biggest elephant in the room. The post From AI to Imperial Decline, Infrastructure Tells the Story appeared first on The Intercept .",
-      "source": "The Intercept",
+      "key": "7f6831d14f2e0488",
+      "title": "Dog and Human Behavior Come From the Same Genes, Scientists Discover",
+      "text": "Scientists observed the behavior of more than 1,000 retrievers, and then sequenced their genomes. The results reveal correlations between genes governing human and dog personality traits.",
+      "source": "404 Media",
       "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-19T11:00:00Z",
-      "url": "https://theintercept.com/2026/12/19/us-infrastructure-outages-ai-decline/",
-      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2308197587-e1797289226107.jpg?fit=5345%2C2673",
+      "beat": "Science & Tech",
+      "published": "2026-12-19T12:00:00Z",
+      "url": "https://www.404media.co/dog-and-human-behavior-come-from-the-same-genes-scientists-discover/",
+      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/data-src-image-0e0ab6e8-df0b-41a1-a02a-8eb06de391db-1.jpeg",
       "carried_by": [
-        "The Intercept"
+        "404 Media"
       ],
-      "rule_score": 8,
+      "rule_score": 7,
       "why_ranked": {
         "tier": 3,
         "few outlets": 2,
-        "fresh": 2,
+        "fresh": 1,
         "photo": 1
       },
       "found_by": "feed",
@@ -435,6 +407,33 @@
         "tier": 2,
         "controversy words": 2,
         "few outlets": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "55b018927951eadf",
+      "title": "From AI to Imperial Decline, Infrastructure Tells the Story",
+      "text": "Infrastructure is everything. It’s also the biggest elephant in the room. The post From AI to Imperial Decline, Infrastructure Tells the Story appeared first on The Intercept .",
+      "source": "The Intercept",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2026-12-19T11:00:00Z",
+      "url": "https://theintercept.com/2026/12/19/us-infrastructure-outages-ai-decline/",
+      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2308197587-e1797289226107.jpg?fit=5345%2C2673",
+      "carried_by": [
+        "The Intercept"
+      ],
+      "rule_score": 7,
+      "why_ranked": {
+        "tier": 3,
+        "few outlets": 2,
+        "fresh": 1,
         "photo": 1
       },
       "found_by": "feed",
@@ -580,33 +579,6 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "6bfebbe05c6f2155",
-      "title": "Millions of Renters Could Benefit From $360M in Settlements Over Alleged Price-Fixing Scheme",
-      "text": "The post Millions of Renters Could Benefit From $360M in Settlements Over Alleged Price-Fixing Scheme appeared first on ProPublica .",
-      "source": "ProPublica",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-17T23:00:00Z",
-      "url": "https://www.propublica.org/article/realpage-yieldstar-rent-landlord-price-fixing-settlement",
-      "image_url": "https://www.propublica.org/wp-content/uploads/2026/12/AP17153711035627_maxHeight_3000_maxWidth_3000.jpg?resize=2000,1333",
-      "carried_by": [
-        "ProPublica"
-      ],
-      "rule_score": 7,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 1,
-        "few outlets": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
       "key": "8efc2b0ec4d231b2",
       "title": "Heart researcher who won retraction reversal continues legal fight against university",
       "text": "A University of Pittsburgh researcher who fought to have his retraction overturned — and prevailed — says the nearly 7-year legal battle to clear his name is far from over. The university stripped cardiologist Norman Wang of his role as a fellowship director and restricted his teaching roles following backlash from a 2020 article he … Continue reading Heart researcher who won retraction reversal continues legal fight against university",
@@ -686,6 +658,32 @@
       "confirmation": "Unconfirmed"
     },
     {
+      "key": "23c315e3cbccb649",
+      "title": "SEC Rescinds Regulation NMS Rules 611 and 610(e)",
+      "text": "The Securities and Exchange Commission today adopted amendments to rescind Rules 611 and 610(e) of Regulation NMS.Rule 611 of Regulation NMS restricted trade-throughs for all national market system stocks. Rule 610(e) contains restrictions on locking and…",
+      "source": "SEC",
+      "source_kind": "primary",
+      "beat": "Money & Power",
+      "published": "2026-12-18T21:12:39Z",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e",
+      "image_url": "https://www.sec.gov/files/styles/open_graph/public/images/social-media-card-press-release.png?itok=1Ho6-daG",
+      "carried_by": [
+        "SEC"
+      ],
+      "rule_score": 6,
+      "why_ranked": {
+        "tier": 3,
+        "few outlets": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
       "key": "20d8596f27f94738",
       "title": "South Carolina County Bypasses Moratorium, Approves 3 New Data Centers",
       "text": "Citizens turned out wearing Santa hats in Spartanburg to demand the county council stop three data canter projects.",
@@ -712,17 +710,17 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "23c315e3cbccb649",
-      "title": "SEC Rescinds Regulation NMS Rules 611 and 610(e)",
-      "text": "The Securities and Exchange Commission today adopted amendments to rescind Rules 611 and 610(e) of Regulation NMS.Rule 611 of Regulation NMS restricted trade-throughs for all national market system stocks. Rule 610(e) contains restrictions on locking and…",
-      "source": "SEC",
-      "source_kind": "primary",
+      "key": "440b65b57b6f52ee",
+      "title": "Massachusetts Regulators Consider Reforms to Sports Betting VIP Programs",
+      "text": "The post Massachusetts Regulators Consider Reforms to Sports Betting VIP Programs appeared first on ProPublica .",
+      "source": "ProPublica",
+      "source_kind": "investigative",
       "beat": "Money & Power",
-      "published": "2026-12-18T21:12:39Z",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e",
-      "image_url": "https://www.sec.gov/files/styles/open_graph/public/images/social-media-card-press-release.png?itok=1Ho6-daG",
+      "published": "2026-12-18T20:50:00Z",
+      "url": "https://www.propublica.org/article/massachusetts-gaming-commission-reform-proposal-sports-betting",
+      "image_url": "https://www.propublica.org/wp-content/uploads/2026/12/toned260528_Park_Tennis_Spurs.01_57_37_04.Still002.jpg?resize=2000,1333",
       "carried_by": [
-        "SEC"
+        "ProPublica"
       ],
       "rule_score": 6,
       "why_ranked": {

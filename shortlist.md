@@ -1,6 +1,6 @@
-# Unhidden News shortlist 2026-12-20T06:10Z
+# Unhidden News shortlist 2026-12-20T06:24Z
 
-Made 2026-12-20T06:10:04Z by the rules in `pipeline/rules.json` (no AI). 30 of 240 new finds. Full instructions: `PICKS.md` on the `main` branch.
+Made 2026-12-20T06:24:57Z by the rules in `pipeline/rules.json` (no AI). 30 of 239 new finds. Full instructions: `PICKS.md` on the `main` branch.
 
 ## Your job: pick up to 12 stories, best first
 
@@ -165,7 +165,17 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: ‘We deal with the cards we are handed,’ says UP dynasty architect Goldwin Monteverde as the Fighting Maroons build on years of effort on the way to their third UAAP title in six years
 
-### 12. Los Angeles Woman Pleads Guilty to $9M Laboratory Testing Fraud Targeting Medicare
+### 12. Donate to ICIJ
+- key: `517cae5fa534e9b4`
+- source: ICIJ (investigative), beat Money & Power, published unknown
+- carried by: ICIJ
+- link: https://www.icij.org/donate/
+- photo: https://media.icij.org/uploads/2023/12/Give.jpg
+- rule score: 8 (tier +3, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Support our journalism.
+
+### 13. Los Angeles Woman Pleads Guilty to $9M Laboratory Testing Fraud Targeting Medicare
 - key: `bb287e6b65e73d2c`
 - source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-18T12:00:00Z
 - carried by: U.S. Department of Justice
@@ -175,7 +185,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: A Los Angeles woman pleaded guilty today to engaging in a $9 million laboratory testing fraud in which she falsified medical professionals’ signatures to facilitate a laboratory’s false claims to Medicare.
 
-### 13. Dog and Human Behavior Come From the Same Genes, Scientists Discover
+### 14. Dog and Human Behavior Come From the Same Genes, Scientists Discover
 - key: `7f6831d14f2e0488`
 - source: 404 Media (investigative), beat Science & Tech, published 2026-12-19T12:00:00Z
 - carried by: 404 Media
@@ -184,16 +194,6 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - rule score: 7 (tier +3, few outlets +2, fresh +1, photo +1)
 - status: Unconfirmed until checked
 - text: Scientists observed the behavior of more than 1,000 retrievers, and then sequenced their genomes. The results reveal correlations between genes governing human and dog personality traits.
-
-### 14. Donate to ICIJ
-- key: `517cae5fa534e9b4`
-- source: ICIJ (investigative), beat Money & Power, published unknown
-- carried by: ICIJ
-- link: https://www.icij.org/donate/
-- photo: https://media.icij.org/uploads/2023/12/Give.jpg
-- rule score: 8 (tier +3, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: Support our journalism.
 
 ### 15. Reclaiming Control: We’ve Launched a Zine!
 - key: `c8d56e893947b8a0`

@@ -1,6 +1,6 @@
-# Unhidden News shortlist 2026-12-20T06:24Z
+# Unhidden News shortlist 2026-12-20T13:13Z
 
-Made 2026-12-20T06:24:57Z by the rules in `pipeline/rules.json` (no AI). 30 of 239 new finds. Full instructions: `PICKS.md` on the `main` branch.
+Made 2026-12-20T13:13:11Z by the rules in `pipeline/rules.json` (no AI). 30 of 171 new finds. Full instructions: `PICKS.md` on the `main` branch.
 
 ## Your job: pick up to 12 stories, best first
 
@@ -55,25 +55,25 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 
 ## Candidates (rule rank order, most hidden first)
 
-### 1. EXCLUSIVE: How Peter Obi declared fake bank account to Code of Conduct Bureau
-- key: `13add701a219faac`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-18T06:30:53Z
+### 1. 2027: Governorship candidates dogged by corruption cases, haunted by alleged past misconduct
+- key: `ffa2765e084f45ba`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-20T11:20:45Z
 - carried by: Premium Times
-- link: https://www.premiumtimesng.com/news/headlines/933313-exclusive-how-peter-obi-declared-fake-bank-account-to-code-of-conduct-bureau.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2026/12/733195291_1441527984692903_2068128411519013385_n.jpg
-- rule score: 11 (tier +4, hidden words +2, controversy words +2, few outlets +2, photo +1)
+- link: https://www.premiumtimesng.com/news/headlines/933709-2027-governorship-candidates-dogged-by-corruption-cases-haunted-by-alleged-past-misconduct.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2026/12/Untitled-Design.jpg
+- rule score: 12 (tier +4, controversy words +3, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
-- text: PREMIUM TIMES first became aware of the fake Peter Obi Account during its 2021 Pandora Papers investigation, which exposed the politician's secret multi-million offshore assets. The post EXCLUSIVE: How Peter Obi declared fake bank account to Code of Conduct Bureau appeared first on Premium Times Nigeria .
+- text: Four major political parties have governorship candidates in six states who are caught in various legal entanglements, including ongoing criminal trials and investigations. The post 2027: Governorship candidates dogged by corruption cases, haunted by alleged past misconduct appeared first on Premium Times Nigeria .
 
-### 2. Nigerian National Charged with Three Counts of Naturalization Fraud
-- key: `4c95df050cd5eaa6`
-- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-19T12:00:00Z
-- carried by: U.S. Department of Justice
-- link: https://www.justice.gov/opa/pr/nigerian-national-charged-three-counts-naturalization-fraud
-- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
-- rule score: 10 (tier +3, controversy words +3, few outlets +2, fresh +1, photo +1)
+### 2. Nigerian indicted for citizenship fraud, multiple marriages in US
+- key: `ff34919182c372dc`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-20T12:10:56Z
+- carried by: Premium Times
+- link: https://www.premiumtimesng.com/foreign/933712-nigerian-indicted-for-citizenship-fraud-multiple-marriages-in-us.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2025/10/representation-american-flag-us-national-loyalty-day-celebration-1-scaled.jpg
+- rule score: 11 (tier +4, controversy words +2, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
-- text: A federal grand jury in the Northern District of Georgia returned a three-count criminal indictment charging Oluwole Dominic Olomo, a Nigerian National, with one count of unlawful procurement of naturalization and two counts of unlawful procurement of naturalization by an ineligible person, announced the Justice Department.
+- text: According to the US Department of Justice, he falsely claimed that he had never been married to more than one person at the same time. The post Nigerian indicted for citizenship fraud, multiple marriages in US appeared first on Premium Times Nigeria .
 
 ### 3. 'Four hours and you're inside': Hamzah's remark amounts to political intimidation, says Mahfuz
 - key: `7615cbd1fefc5fb8`
@@ -105,25 +105,25 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The top political stories include the APC’s call for an investigation into Mr Obi following a PREMIUM TIMES report on his asset declarations. Other developments include President Bola Tinubu’s cancellation of his scheduled Kano visit due to adverse weather, a planned petition by Yiaga Africa over campaign fundraising pledges, and concerns over the low representation of women in major parties’ presidential campaign structures The post 2027 Politics Watch: NDC survives court challenge as INEC, parties face fresh election concerns appeared first on Premium Times Nigeria .
 
-### 6. MACC probes diplomat over RM45m Nepal scandal, status of two businesspersons unclear
-- key: `92e6ed9211dde5e9`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-19T12:00:00Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/916849-macc-probes-diplomat-over-rm45m-nepal-scandal-status-of-two-businesspersons-unclear
-- photo: https://s.malaysiakini.com/i/e2m3jg6XtpOLCvGThMD1QuXDt_w=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/06/dbeef5273d23e342712ff1044abd667e.jpg
-- rule score: 10 (tier +4, controversy words +2, few outlets +2, fresh +1, photo +1)
+### 6. 74 Years Old, Shackled for Days: Jailhouse Journalist Tells Court He's Being Denied Medical Care
+- key: `da051d0c0fd74196`
+- source: The Intercept (investigative), beat Money & Power, published 2026-12-20T11:00:00Z
+- carried by: The Intercept
+- link: https://theintercept.com/2026/12/20/texas-prison-xinachtli-solitary-confinement-health/
+- photo: https://theintercept.com/wp-content/uploads/2026/12/signal-2026-12-18-16-32-07-478-e1797629745546.jpg?fit=1003%2C502
+- rule score: 9 (tier +3, controversy words +1, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
-- text: A court case in Nepal implicates the diplomat in alleged unlawful fee collection from migrant workers.
+- text: Xinachtli, who exposed rights violations 50 years ago, is in failing health. I know because I'm incarcerated at the same prison. The post 74 Years Old, Shackled for Days: Jailhouse Journalist Tells Court He’s Being Denied Medical Care appeared first on The Intercept .
 
-### 7. High Court dismisses RM30m suit against businessperson, wife
-- key: `d3f954a8ae02ac8e`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-18T12:26:03Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/916800-high-court-dismisses-rm30m-suit-against-businessperson-wife
-- photo: https://s.malaysiakini.com/i/v3H4KmnpbdPuIQKpURvL5QB75s4=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2023/10/de6846947137ac440ce34889b8b84fb8.jpg
-- rule score: 10 (tier +4, controversy words +3, few outlets +2, photo +1)
+### 7. Nigerian National Charged with Three Counts of Naturalization Fraud
+- key: `4c95df050cd5eaa6`
+- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-19T12:00:00Z
+- carried by: U.S. Department of Justice
+- link: https://www.justice.gov/opa/pr/nigerian-national-charged-three-counts-naturalization-fraud
+- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
+- rule score: 9 (tier +3, controversy words +3, few outlets +2, photo +1)
 - status: Unconfirmed until checked
-- text: No merit in plaintiffs' fraud claims against Vinod and Yap, judge rules.
+- text: A federal grand jury in the Northern District of Georgia returned a three-count criminal indictment charging Oluwole Dominic Olomo, a Nigerian National, with one count of unlawful procurement of naturalization and two counts of unlawful procurement of naturalization by an ineligible person, announced the Justice Department.
 
 ### 8. French Prosecutors Seek Four-Year Suspended Sentence for Vincent Bolloré in Bribery Trial
 - key: `6b1f8074eec13a21`
@@ -135,17 +135,47 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Tried in Paris 13 years after a judicial investigation opened, Bolloré and two former executives faced allegations tied to electoral campaign services and a favorable port concession in Togo, plus related breach-of-trust allegations in Guinea.
 
-### 9. Two Charged in $21M Tax Refund Fraud Scheme
-- key: `f56d5acae8f3d655`
-- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-18T12:00:00Z
-- carried by: U.S. Department of Justice
-- link: https://www.justice.gov/opa/pr/two-charged-21m-tax-refund-fraud-scheme
-- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
-- rule score: 9 (tier +3, controversy words +3, few outlets +2, photo +1)
+### 9. Mere rumour, CSA with PAS or PN will not happen – Samsuri
+- key: `73d3d02eae789aaa`
+- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-20T12:58:17Z
+- carried by: Malaysiakini
+- link: https://www.malaysiakini.com/news/916884-mere-rumour-csa-with-pas-or-pn-will-not-happen-samsuri
+- photo: https://s.malaysiakini.com/i/AA4qEI1JVAjgl2BfZa7WZxmPWdU=/900x0/filters:strip_exif()/file/attachments/orphans/DrAhmadSamsuriMokhtar1_238997.jpg
+- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
-- text: A federal grand jury in the Eastern District of New York charged Ninti El-Bey, of Charlotte, North Carolina, and Dexter Nigel Glasgow, of East Orange, New Jersey, with crimes related to their conspiracy to defraud the United States by seeking fraudulent tax refunds, according to an indictment that was unsealed today.
+- text: PN chairperson says there is no such discussion among top party leaders.
 
-### 10. How artist June Digan turns childhood nostalgia into everyday art
+### 10. Pahang BN, PAS brush off Harapan 'kingmaker' warning
+- key: `54682d3c8612a78a`
+- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-20T09:30:00Z
+- carried by: Malaysiakini
+- link: https://www.malaysiakini.com/news/916881-pahang-bn-pas-brush-off-harapan-kingmaker-warning
+- photo: https://s.malaysiakini.com/i/qZ4DmgWLWgvQc8JBZRYAFkdYvOg=/900x0/filters:strip_exif()/file/attachments/orphans/puhung_589078.jpeg
+- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: MB dares Harapan to try, PAS says it has no plans to discuss cooperation.
+
+### 11. Perak Harapan denies role in alleged bid to topple Saarani govt
+- key: `95a535d050a0c06f`
+- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-20T08:21:49Z
+- carried by: Malaysiakini
+- link: https://www.malaysiakini.com/news/916878-perak-harapan-denies-role-in-alleged-bid-to-topple-saarani-govt
+- photo: https://s.malaysiakini.com/i/93GnHnBKmYmUGc5j5jKm8PjPq7g=/900x0/filters:strip_exif()/file/attachments/917/image16_287085_764064.jpeg
+- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: No discussions took place among Harapan component parties, says Hairul.
+
+### 12. Shipping firm alleges false declarations in 150k tonnes of Malaysian palm oil cargo
+- key: `5d0f459e2f2a8c58`
+- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-20T08:03:56Z
+- carried by: Malaysiakini
+- link: https://www.malaysiakini.com/news/916876-shipping-firm-alleges-false-declarations-in-150k-tonnes-of-malaysian-palm-oil-cargo
+- photo: https://s.malaysiakini.com/i/DCyrsL9qLnqAEIlH86XG1f68U_U=/900x0/filters:strip_exif()/file/attachments/orphans/image99_653252.jpeg
+- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Discrepancies discovered after reviewing shipping documents, says Jeyenderan.
+
+### 13. How artist June Digan turns childhood nostalgia into everyday art
 - key: `97692eb1e53fbb71`
 - source: Rappler (ground), beat World & Underreported, published 2026-12-20T05:10:39Z
 - carried by: Rappler
@@ -155,17 +185,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: From childhood coloring books to everyday bread bags, visual artist June Digan turns simple neighborhood memories into art that families, including her own, can hold in their hands
 
-### 11. Built and bought in: How UP turned transferees into a UAAP dynasty
-- key: `32c19e80d485237a`
-- source: Rappler (ground), beat World & Underreported, published 2026-12-20T03:52:33Z
-- carried by: Rappler
-- link: https://www.rappler.com/people/athletes/up-fighting-maroons-transferees-dynasty-uaap-men-basketball/
-- photo: https://www.rappler.com/tachyon/2026/12/UAAP-89-MBB-Finals-G3-FEU-vs-UP-REY-REMOGAT-December-19-2026.jpg
-- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: ‘We deal with the cards we are handed,’ says UP dynasty architect Goldwin Monteverde as the Fighting Maroons build on years of effort on the way to their third UAAP title in six years
-
-### 12. Donate to ICIJ
+### 14. Donate to ICIJ
 - key: `517cae5fa534e9b4`
 - source: ICIJ (investigative), beat Money & Power, published unknown
 - carried by: ICIJ
@@ -174,26 +194,6 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - rule score: 8 (tier +3, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
 - text: Support our journalism.
-
-### 13. Los Angeles Woman Pleads Guilty to $9M Laboratory Testing Fraud Targeting Medicare
-- key: `bb287e6b65e73d2c`
-- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-18T12:00:00Z
-- carried by: U.S. Department of Justice
-- link: https://www.justice.gov/opa/pr/los-angeles-woman-pleads-guilty-9m-laboratory-testing-fraud-targeting-medicare
-- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
-- rule score: 8 (tier +3, controversy words +2, few outlets +2, photo +1)
-- status: Unconfirmed until checked
-- text: A Los Angeles woman pleaded guilty today to engaging in a $9 million laboratory testing fraud in which she falsified medical professionals’ signatures to facilitate a laboratory’s false claims to Medicare.
-
-### 14. Dog and Human Behavior Come From the Same Genes, Scientists Discover
-- key: `7f6831d14f2e0488`
-- source: 404 Media (investigative), beat Science & Tech, published 2026-12-19T12:00:00Z
-- carried by: 404 Media
-- link: https://www.404media.co/dog-and-human-behavior-come-from-the-same-genes-scientists-discover/
-- photo: https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/data-src-image-0e0ab6e8-df0b-41a1-a02a-8eb06de391db-1.jpeg
-- rule score: 7 (tier +3, few outlets +2, fresh +1, photo +1)
-- status: Unconfirmed until checked
-- text: Scientists observed the behavior of more than 1,000 retrievers, and then sequenced their genomes. The results reveal correlations between genes governing human and dog personality traits.
 
 ### 15. Reclaiming Control: We’ve Launched a Zine!
 - key: `c8d56e893947b8a0`
@@ -215,57 +215,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: After an emotional hearing where he was given time served, Glossip described his plea deal as “an act of survival.” The post “Hard to Put into Words”: Richard Glossip’s 30-Year Nightmare Is Over appeared first on The Intercept .
 
-### 17. Washington State Man Sentenced for Receipt and Distribution of Child Sexual Abuse Material
-- key: `85f0c62d0806a6ea`
-- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-18T12:00:00Z
-- carried by: U.S. Department of Justice
-- link: https://www.justice.gov/opa/pr/washington-state-man-sentenced-receipt-and-distribution-child-sexual-abuse-material
-- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
-- rule score: 7 (tier +3, controversy words +1, few outlets +2, photo +1)
-- status: Unconfirmed until checked
-- text: Jay W. Finch, 59, was sentenced to 17 years in prison and lifetime supervised release for distribution, receipt, and possession of child sexual abuse material (CSAM).
-
-### 18. From AI to Imperial Decline, Infrastructure Tells the Story
-- key: `55b018927951eadf`
-- source: The Intercept (investigative), beat Money & Power, published 2026-12-19T11:00:00Z
-- carried by: The Intercept
-- link: https://theintercept.com/2026/12/19/us-infrastructure-outages-ai-decline/
-- photo: https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2308197587-e1797289226107.jpg?fit=5345%2C2673
-- rule score: 7 (tier +3, few outlets +2, fresh +1, photo +1)
-- status: Unconfirmed until checked
-- text: Infrastructure is everything. It’s also the biggest elephant in the room. The post From AI to Imperial Decline, Infrastructure Tells the Story appeared first on The Intercept .
-
-### 19. Senegalese Businessman Pleads Guilty to Bribing Foreign Government Official for Lucrative Land Grant
-- key: `04988d409d4f2839`
-- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-18T12:00:00Z
-- carried by: U.S. Department of Justice
-- link: https://www.justice.gov/opa/pr/senegalese-businessman-pleads-guilty-bribing-foreign-government-official-lucrative-land
-- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
-- rule score: 7 (tier +3, controversy words +1, few outlets +2, photo +1)
-- status: Unconfirmed until checked
-- text: Amadou Kane Diallo, 47, a national of Senegal and former resident of Orange County, California, pleaded guilty to one count of violating the Foreign Corrupt Practices Act (FCPA) for paying bribes to Senegalese government officials to obtain a grant of land in Senegal worth millions of dollars.
-
-### 20. “We’re Not Going to Lose Any Fight”: Inside the Mind of the Border Patrol Agent Who Shot a Chicago Woman
-- key: `a575f1bc96d9679e`
-- source: ProPublica (investigative), beat Money & Power, published 2026-12-19T10:00:00Z
-- carried by: ProPublica
-- link: https://www.propublica.org/article/border-patrol-agent-charles-exum-marimar-martinez-chicago
-- photo: https://www.propublica.org/wp-content/uploads/2026/12/AP26025564302490-SOCIAL_maxHeight_3000_maxWidth_3000.jpg?resize=2000,1050
-- rule score: 7 (tier +3, few outlets +2, fresh +1, photo +1)
-- status: Unconfirmed until checked
-- text: The post “We’re Not Going to Lose Any Fight”: Inside the Mind of the Border Patrol Agent Who Shot a Chicago Woman appeared first on ProPublica .
-
-### 21. Virginia Man Pleads Guilty to Helping Steal Kuwaiti Government Health Care Funds
-- key: `de21ad447896900c`
-- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-18T12:00:00Z
-- carried by: U.S. Department of Justice
-- link: https://www.justice.gov/opa/pr/virginia-man-pleads-guilty-helping-steal-kuwaiti-government-health-care-funds
-- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
-- rule score: 7 (tier +3, controversy words +1, few outlets +2, photo +1)
-- status: Unconfirmed until checked
-- text: Hussein Fadl Osman, 66, formerly of Falls Church, Virginia, and a naturalized U.S. citizen pleaded guilty to a money laundering conspiracy involving the theft of health care funds managed by the State of Kuwait Embassy to the United States in Washington, D.C.
-
-### 22. Belgium Seizes Up to 6,500 Artworks in Forgery Probe
+### 17. Belgium Seizes Up to 6,500 Artworks in Forgery Probe
 - key: `b84320332c113c2c`
 - source: OCCRP (investigative), beat Money & Power, published 2026-12-18T15:30:00Z
 - carried by: OCCRP
@@ -275,7 +225,17 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Experts examining a Picasso exhibition in northwestern France found that nearly every piece they inspected was fake, prompting raids in Belgium that uncovered thousands of artworks and blank certificates of authenticity.
 
-### 23. Heart researcher who won retraction reversal continues legal fight against university
+### 18. Dog and Human Behavior Come From the Same Genes, Scientists Discover
+- key: `7f6831d14f2e0488`
+- source: 404 Media (investigative), beat Science & Tech, published 2026-12-19T12:00:00Z
+- carried by: 404 Media
+- link: https://www.404media.co/dog-and-human-behavior-come-from-the-same-genes-scientists-discover/
+- photo: https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/data-src-image-0e0ab6e8-df0b-41a1-a02a-8eb06de391db-1.jpeg
+- rule score: 6 (tier +3, few outlets +2, photo +1)
+- status: Unconfirmed until checked
+- text: Scientists observed the behavior of more than 1,000 retrievers, and then sequenced their genomes. The results reveal correlations between genes governing human and dog personality traits.
+
+### 19. Heart researcher who won retraction reversal continues legal fight against university
 - key: `8efc2b0ec4d231b2`
 - source: Retraction Watch (independent), beat Science & Tech, published 2026-12-18T21:22:21Z
 - carried by: Retraction Watch
@@ -285,7 +245,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: A University of Pittsburgh researcher who fought to have his retraction overturned — and prevailed — says the nearly 7-year legal battle to clear his name is far from over. The university stripped cardiologist Norman Wang of his role as a fellowship director and restricted his teaching roles following backlash from a 2020 article he … Continue reading Heart researcher who won retraction reversal continues legal fight against university
 
-### 24. Flock To Delete Records That Show What Cops Use Flock For
+### 20. Flock To Delete Records That Show What Cops Use Flock For
 - key: `f26c40d5f9c88ec9`
 - source: 404 Media (investigative), beat Science & Tech, published 2026-12-18T19:57:34Z
 - carried by: 404 Media
@@ -295,7 +255,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The move is to comply with individual state law, but the deletion will impact all records held by Flock which show communities what cops are using the ALPR cameras for.
 
-### 25. Behind the Blog: Internet Road Rage
+### 21. Behind the Blog: Internet Road Rage
 - key: `403707ebf5f69863`
 - source: 404 Media (investigative), beat Science & Tech, published 2026-12-18T17:50:58Z
 - carried by: 404 Media
@@ -305,7 +265,17 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Who gets invited to the White House, and who gets raided by the FBI?
 
-### 26. South Carolina County Bypasses Moratorium, Approves 3 New Data Centers
+### 22. From AI to Imperial Decline, Infrastructure Tells the Story
+- key: `55b018927951eadf`
+- source: The Intercept (investigative), beat Money & Power, published 2026-12-19T11:00:00Z
+- carried by: The Intercept
+- link: https://theintercept.com/2026/12/19/us-infrastructure-outages-ai-decline/
+- photo: https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2308197587-e1797289226107.jpg?fit=5345%2C2673
+- rule score: 6 (tier +3, few outlets +2, photo +1)
+- status: Unconfirmed until checked
+- text: Infrastructure is everything. It’s also the biggest elephant in the room. The post From AI to Imperial Decline, Infrastructure Tells the Story appeared first on The Intercept .
+
+### 23. South Carolina County Bypasses Moratorium, Approves 3 New Data Centers
 - key: `20d8596f27f94738`
 - source: 404 Media (investigative), beat Science & Tech, published 2026-12-18T14:41:11Z
 - carried by: 404 Media
@@ -315,7 +285,17 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Citizens turned out wearing Santa hats in Spartanburg to demand the county council stop three data canter projects.
 
-### 27. SEC Rescinds Regulation NMS Rules 611 and 610(e)
+### 24. “We’re Not Going to Lose Any Fight”: Inside the Mind of the Border Patrol Agent Who Shot a Chicago Woman
+- key: `a575f1bc96d9679e`
+- source: ProPublica (investigative), beat Money & Power, published 2026-12-19T10:00:00Z
+- carried by: ProPublica
+- link: https://www.propublica.org/article/border-patrol-agent-charles-exum-marimar-martinez-chicago
+- photo: https://www.propublica.org/wp-content/uploads/2026/12/AP26025564302490-SOCIAL_maxHeight_3000_maxWidth_3000.jpg?resize=2000,1050
+- rule score: 6 (tier +3, few outlets +2, photo +1)
+- status: Unconfirmed until checked
+- text: The post “We’re Not Going to Lose Any Fight”: Inside the Mind of the Border Patrol Agent Who Shot a Chicago Woman appeared first on ProPublica .
+
+### 25. SEC Rescinds Regulation NMS Rules 611 and 610(e)
 - key: `23c315e3cbccb649`
 - source: SEC (primary), beat Money & Power, published 2026-12-18T21:12:39Z
 - carried by: SEC
@@ -324,6 +304,26 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - rule score: 6 (tier +3, few outlets +2, photo +1)
 - status: Unconfirmed until checked
 - text: The Securities and Exchange Commission today adopted amendments to rescind Rules 611 and 610(e) of Regulation NMS.Rule 611 of Regulation NMS restricted trade-throughs for all national market system stocks. Rule 610(e) contains restrictions on locking and…
+
+### 26. Massachusetts Regulators Consider Reforms to Sports Betting VIP Programs
+- key: `440b65b57b6f52ee`
+- source: ProPublica (investigative), beat Money & Power, published 2026-12-18T20:50:00Z
+- carried by: ProPublica
+- link: https://www.propublica.org/article/massachusetts-gaming-commission-reform-proposal-sports-betting
+- photo: https://www.propublica.org/wp-content/uploads/2026/12/toned260528_Park_Tennis_Spurs.01_57_37_04.Still002.jpg?resize=2000,1333
+- rule score: 6 (tier +3, few outlets +2, photo +1)
+- status: Unconfirmed until checked
+- text: The post Massachusetts Regulators Consider Reforms to Sports Betting VIP Programs appeared first on ProPublica .
+
+### 27. Hegseth Orders Military Officers to Invoke God in Their Oaths — Even If They Don’t Believe in One
+- key: `b9766d0f0c8ca3aa`
+- source: The Intercept (investigative), beat Money & Power, published 2026-12-18T19:39:46Z
+- carried by: The Intercept
+- link: https://theintercept.com/2026/12/18/hegseth-military-religious-god-oath/
+- photo: https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2304436276-e1797618056948.jpg?fit=6618%2C3310
+- rule score: 6 (tier +3, few outlets +2, photo +1)
+- status: Unconfirmed until checked
+- text: Christians and nonbelievers alike opposed a new requirement for military oaths to include “so help me God,” a directive that reverses long established military practice. The post Hegseth Orders Military Officers to Invoke God in Their Oaths — Even If They Don’t Believe in One appeared first on The Intercept .
 
 ### 28. Jaime Castle and Patricia Mentas
 - key: `df039b355cd535b0`
@@ -335,17 +335,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Jaime Castle and Patricia Mentas
 
-### 29. The Copyright Office Belongs in a Library, Not in the President’s Hands
-- key: `f7a533a1f273037e`
-- source: EFF (independent), beat Science & Tech, published 2026-12-18T20:11:08Z
-- carried by: EFF
-- link: https://www.eff.org/deeplinks/2026/12/copyright-office-belongs-library-not-presidents-hands
-- photo: https://www.eff.org/files/banner_library/copyright-orange_0.png
-- rule score: 5 (tier +2, few outlets +2, photo +1)
-- status: Unconfirmed until checked
-- text: Congress has handed the president control over the U.S. Copyright Office, a change that big entertainment and publishing companies have been pushing for more than a decade, and that EFF has opposed just as long . The change was included in a last-minute funding bill passed last week and signed by President Trump on Dec. 12 . Getting the Copyright Office away from its current overseer, the Library of Congress, has been on the wishlist of big content companies for a long time. That’s because the Library of Congress doesn’t work for them—it works for the people. The Library’s stated mission is “to further the progress of knowledge and creativity for the benefit of the American people.” Since the purpose of copyright set out in the Constitution is “to promote the Progress of Science and useful Arts,” having it part of the Library is sensible. It’s been there for 156 years . In 2015, the...
-
-### 30. Kenneth Thom
+### 29. Kenneth Thom
 - key: `b5f7e4007aba2e53`
 - source: SEC litigation releases (primary), beat Courts & Filings, published 2026-12-18T20:29:36Z
 - carried by: SEC litigation releases
@@ -354,4 +344,14 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - rule score: 5 (tier +3, few outlets +2)
 - status: Unconfirmed until checked
 - text: Kenneth Thom
+
+### 30. The Copyright Office Belongs in a Library, Not in the President’s Hands
+- key: `f7a533a1f273037e`
+- source: EFF (independent), beat Science & Tech, published 2026-12-18T20:11:08Z
+- carried by: EFF
+- link: https://www.eff.org/deeplinks/2026/12/copyright-office-belongs-library-not-presidents-hands
+- photo: https://www.eff.org/files/banner_library/copyright-orange_0.png
+- rule score: 5 (tier +2, few outlets +2, photo +1)
+- status: Unconfirmed until checked
+- text: Congress has handed the president control over the U.S. Copyright Office, a change that big entertainment and publishing companies have been pushing for more than a decade, and that EFF has opposed just as long . The change was included in a last-minute funding bill passed last week and signed by President Trump on Dec. 12 . Getting the Copyright Office away from its current overseer, the Library of Congress, has been on the wishlist of big content companies for a long time. That’s because the Library of Congress doesn’t work for them—it works for the people. The Library’s stated mission is “to further the progress of knowledge and creativity for the benefit of the American people.” Since the purpose of copyright set out in the Constitution is “to promote the Progress of Science and useful Arts,” having it part of the Library is sensible. It’s been there for 156 years . In 2015, the...
 

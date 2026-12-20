@@ -1,29 +1,29 @@
 {
-  "shortlist_id": "2026-12-20T06:24Z",
-  "made_at": "2026-12-20T06:24:57Z",
+  "shortlist_id": "2026-12-20T13:13Z",
+  "made_at": "2026-12-20T13:13:11Z",
   "pick_count": 12,
   "how_to_pick": "Read PICKS.md on the main branch. Pick up to pick_count stories, best first, write picks.json on the news-picks branch, add a line to PICKS-LOG.md there, push.",
-  "candidate_count": 239,
+  "candidate_count": 171,
   "candidates": [
     {
-      "key": "13add701a219faac",
-      "title": "EXCLUSIVE: How Peter Obi declared fake bank account to Code of Conduct Bureau",
-      "text": "PREMIUM TIMES first became aware of the fake Peter Obi Account during its 2021 Pandora Papers investigation, which exposed the politician's secret multi-million offshore assets. The post EXCLUSIVE: How Peter Obi declared fake bank account to Code of Conduct Bureau appeared first on Premium Times Nigeria .",
+      "key": "ffa2765e084f45ba",
+      "title": "2027: Governorship candidates dogged by corruption cases, haunted by alleged past misconduct",
+      "text": "Four major political parties have governorship candidates in six states who are caught in various legal entanglements, including ongoing criminal trials and investigations. The post 2027: Governorship candidates dogged by corruption cases, haunted by alleged past misconduct appeared first on Premium Times Nigeria .",
       "source": "Premium Times",
       "source_kind": "ground",
       "beat": "World & Underreported",
-      "published": "2026-12-18T06:30:53Z",
-      "url": "https://www.premiumtimesng.com/news/headlines/933313-exclusive-how-peter-obi-declared-fake-bank-account-to-code-of-conduct-bureau.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/12/733195291_1441527984692903_2068128411519013385_n.jpg",
+      "published": "2026-12-20T11:20:45Z",
+      "url": "https://www.premiumtimesng.com/news/headlines/933709-2027-governorship-candidates-dogged-by-corruption-cases-haunted-by-alleged-past-misconduct.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/12/Untitled-Design.jpg",
       "carried_by": [
         "Premium Times"
       ],
-      "rule_score": 11,
+      "rule_score": 12,
       "why_ranked": {
         "tier": 4,
-        "hidden words": 2,
-        "controversy words": 2,
+        "controversy words": 3,
         "few outlets": 2,
+        "fresh": 2,
         "photo": 1
       },
       "found_by": "feed",
@@ -34,24 +34,24 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "4c95df050cd5eaa6",
-      "title": "Nigerian National Charged with Three Counts of Naturalization Fraud",
-      "text": "A federal grand jury in the Northern District of Georgia returned a three-count criminal indictment charging Oluwole Dominic Olomo, a Nigerian National, with one count of unlawful procurement of naturalization and two counts of unlawful procurement of naturalization by an ineligible person, announced the Justice Department.",
-      "source": "U.S. Department of Justice",
-      "source_kind": "primary",
-      "beat": "Courts & Filings",
-      "published": "2026-12-19T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/nigerian-national-charged-three-counts-naturalization-fraud",
-      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
+      "key": "ff34919182c372dc",
+      "title": "Nigerian indicted for citizenship fraud, multiple marriages in US",
+      "text": "According to the US Department of Justice, he falsely claimed that he had never been married to more than one person at the same time. The post Nigerian indicted for citizenship fraud, multiple marriages in US appeared first on Premium Times Nigeria .",
+      "source": "Premium Times",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-20T12:10:56Z",
+      "url": "https://www.premiumtimesng.com/foreign/933712-nigerian-indicted-for-citizenship-fraud-multiple-marriages-in-us.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2025/10/representation-american-flag-us-national-loyalty-day-celebration-1-scaled.jpg",
       "carried_by": [
-        "U.S. Department of Justice"
+        "Premium Times"
       ],
-      "rule_score": 10,
+      "rule_score": 11,
       "why_ranked": {
-        "tier": 3,
-        "controversy words": 3,
+        "tier": 4,
+        "controversy words": 2,
         "few outlets": 2,
-        "fresh": 1,
+        "fresh": 2,
         "photo": 1
       },
       "found_by": "feed",
@@ -146,24 +146,24 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "92e6ed9211dde5e9",
-      "title": "MACC probes diplomat over RM45m Nepal scandal, status of two businesspersons unclear",
-      "text": "A court case in Nepal implicates the diplomat in alleged unlawful fee collection from migrant workers.",
-      "source": "Malaysiakini",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-19T12:00:00Z",
-      "url": "https://www.malaysiakini.com/news/916849-macc-probes-diplomat-over-rm45m-nepal-scandal-status-of-two-businesspersons-unclear",
-      "image_url": "https://s.malaysiakini.com/i/e2m3jg6XtpOLCvGThMD1QuXDt_w=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/06/dbeef5273d23e342712ff1044abd667e.jpg",
+      "key": "da051d0c0fd74196",
+      "title": "74 Years Old, Shackled for Days: Jailhouse Journalist Tells Court He's Being Denied Medical Care",
+      "text": "Xinachtli, who exposed rights violations 50 years ago, is in failing health. I know because I'm incarcerated at the same prison. The post 74 Years Old, Shackled for Days: Jailhouse Journalist Tells Court He’s Being Denied Medical Care appeared first on The Intercept .",
+      "source": "The Intercept",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2026-12-20T11:00:00Z",
+      "url": "https://theintercept.com/2026/12/20/texas-prison-xinachtli-solitary-confinement-health/",
+      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/signal-2026-12-18-16-32-07-478-e1797629745546.jpg?fit=1003%2C502",
       "carried_by": [
-        "Malaysiakini"
+        "The Intercept"
       ],
-      "rule_score": 10,
+      "rule_score": 9,
       "why_ranked": {
-        "tier": 4,
-        "controversy words": 2,
+        "tier": 3,
+        "controversy words": 1,
         "few outlets": 2,
-        "fresh": 1,
+        "fresh": 2,
         "photo": 1
       },
       "found_by": "feed",
@@ -174,21 +174,21 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "d3f954a8ae02ac8e",
-      "title": "High Court dismisses RM30m suit against businessperson, wife",
-      "text": "No merit in plaintiffs' fraud claims against Vinod and Yap, judge rules.",
-      "source": "Malaysiakini",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-18T12:26:03Z",
-      "url": "https://www.malaysiakini.com/news/916800-high-court-dismisses-rm30m-suit-against-businessperson-wife",
-      "image_url": "https://s.malaysiakini.com/i/v3H4KmnpbdPuIQKpURvL5QB75s4=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2023/10/de6846947137ac440ce34889b8b84fb8.jpg",
+      "key": "4c95df050cd5eaa6",
+      "title": "Nigerian National Charged with Three Counts of Naturalization Fraud",
+      "text": "A federal grand jury in the Northern District of Georgia returned a three-count criminal indictment charging Oluwole Dominic Olomo, a Nigerian National, with one count of unlawful procurement of naturalization and two counts of unlawful procurement of naturalization by an ineligible person, announced the Justice Department.",
+      "source": "U.S. Department of Justice",
+      "source_kind": "primary",
+      "beat": "Courts & Filings",
+      "published": "2026-12-19T12:00:00Z",
+      "url": "https://www.justice.gov/opa/pr/nigerian-national-charged-three-counts-naturalization-fraud",
+      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
       "carried_by": [
-        "Malaysiakini"
+        "U.S. Department of Justice"
       ],
-      "rule_score": 10,
+      "rule_score": 9,
       "why_ranked": {
-        "tier": 4,
+        "tier": 3,
         "controversy words": 3,
         "few outlets": 2,
         "photo": 1
@@ -228,23 +228,104 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "f56d5acae8f3d655",
-      "title": "Two Charged in $21M Tax Refund Fraud Scheme",
-      "text": "A federal grand jury in the Eastern District of New York charged Ninti El-Bey, of Charlotte, North Carolina, and Dexter Nigel Glasgow, of East Orange, New Jersey, with crimes related to their conspiracy to defraud the United States by seeking fraudulent tax refunds, according to an indictment that was unsealed today.",
-      "source": "U.S. Department of Justice",
-      "source_kind": "primary",
-      "beat": "Courts & Filings",
-      "published": "2026-12-18T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/two-charged-21m-tax-refund-fraud-scheme",
-      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
+      "key": "73d3d02eae789aaa",
+      "title": "Mere rumour, CSA with PAS or PN will not happen – Samsuri",
+      "text": "PN chairperson says there is no such discussion among top party leaders.",
+      "source": "Malaysiakini",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-20T12:58:17Z",
+      "url": "https://www.malaysiakini.com/news/916884-mere-rumour-csa-with-pas-or-pn-will-not-happen-samsuri",
+      "image_url": "https://s.malaysiakini.com/i/AA4qEI1JVAjgl2BfZa7WZxmPWdU=/900x0/filters:strip_exif()/file/attachments/orphans/DrAhmadSamsuriMokhtar1_238997.jpg",
       "carried_by": [
-        "U.S. Department of Justice"
+        "Malaysiakini"
       ],
       "rule_score": 9,
       "why_ranked": {
-        "tier": 3,
-        "controversy words": 3,
+        "tier": 4,
         "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "54682d3c8612a78a",
+      "title": "Pahang BN, PAS brush off Harapan 'kingmaker' warning",
+      "text": "MB dares Harapan to try, PAS says it has no plans to discuss cooperation.",
+      "source": "Malaysiakini",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-20T09:30:00Z",
+      "url": "https://www.malaysiakini.com/news/916881-pahang-bn-pas-brush-off-harapan-kingmaker-warning",
+      "image_url": "https://s.malaysiakini.com/i/qZ4DmgWLWgvQc8JBZRYAFkdYvOg=/900x0/filters:strip_exif()/file/attachments/orphans/puhung_589078.jpeg",
+      "carried_by": [
+        "Malaysiakini"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 4,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "95a535d050a0c06f",
+      "title": "Perak Harapan denies role in alleged bid to topple Saarani govt",
+      "text": "No discussions took place among Harapan component parties, says Hairul.",
+      "source": "Malaysiakini",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-20T08:21:49Z",
+      "url": "https://www.malaysiakini.com/news/916878-perak-harapan-denies-role-in-alleged-bid-to-topple-saarani-govt",
+      "image_url": "https://s.malaysiakini.com/i/93GnHnBKmYmUGc5j5jKm8PjPq7g=/900x0/filters:strip_exif()/file/attachments/917/image16_287085_764064.jpeg",
+      "carried_by": [
+        "Malaysiakini"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 4,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "5d0f459e2f2a8c58",
+      "title": "Shipping firm alleges false declarations in 150k tonnes of Malaysian palm oil cargo",
+      "text": "Discrepancies discovered after reviewing shipping documents, says Jeyenderan.",
+      "source": "Malaysiakini",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-20T08:03:56Z",
+      "url": "https://www.malaysiakini.com/news/916876-shipping-firm-alleges-false-declarations-in-150k-tonnes-of-malaysian-palm-oil-cargo",
+      "image_url": "https://s.malaysiakini.com/i/DCyrsL9qLnqAEIlH86XG1f68U_U=/900x0/filters:strip_exif()/file/attachments/orphans/image99_653252.jpeg",
+      "carried_by": [
+        "Malaysiakini"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 4,
+        "few outlets": 2,
+        "fresh": 2,
         "photo": 1
       },
       "found_by": "feed",
@@ -282,33 +363,6 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "32c19e80d485237a",
-      "title": "Built and bought in: How UP turned transferees into a UAAP dynasty",
-      "text": "‘We deal with the cards we are handed,’ says UP dynasty architect Goldwin Monteverde as the Fighting Maroons build on years of effort on the way to their third UAAP title in six years",
-      "source": "Rappler",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-20T03:52:33Z",
-      "url": "https://www.rappler.com/people/athletes/up-fighting-maroons-transferees-dynasty-uaap-men-basketball/",
-      "image_url": "https://www.rappler.com/tachyon/2026/12/UAAP-89-MBB-Finals-G3-FEU-vs-UP-REY-REMOGAT-December-19-2026.jpg",
-      "carried_by": [
-        "Rappler"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 4,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
       "key": "517cae5fa534e9b4",
       "title": "Donate to ICIJ",
       "text": "Support our journalism.",
@@ -326,60 +380,6 @@
         "tier": 3,
         "few outlets": 2,
         "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "bb287e6b65e73d2c",
-      "title": "Los Angeles Woman Pleads Guilty to $9M Laboratory Testing Fraud Targeting Medicare",
-      "text": "A Los Angeles woman pleaded guilty today to engaging in a $9 million laboratory testing fraud in which she falsified medical professionals’ signatures to facilitate a laboratory’s false claims to Medicare.",
-      "source": "U.S. Department of Justice",
-      "source_kind": "primary",
-      "beat": "Courts & Filings",
-      "published": "2026-12-18T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/los-angeles-woman-pleads-guilty-9m-laboratory-testing-fraud-targeting-medicare",
-      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
-      "carried_by": [
-        "U.S. Department of Justice"
-      ],
-      "rule_score": 8,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 2,
-        "few outlets": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "7f6831d14f2e0488",
-      "title": "Dog and Human Behavior Come From the Same Genes, Scientists Discover",
-      "text": "Scientists observed the behavior of more than 1,000 retrievers, and then sequenced their genomes. The results reveal correlations between genes governing human and dog personality traits.",
-      "source": "404 Media",
-      "source_kind": "investigative",
-      "beat": "Science & Tech",
-      "published": "2026-12-19T12:00:00Z",
-      "url": "https://www.404media.co/dog-and-human-behavior-come-from-the-same-genes-scientists-discover/",
-      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/data-src-image-0e0ab6e8-df0b-41a1-a02a-8eb06de391db-1.jpeg",
-      "carried_by": [
-        "404 Media"
-      ],
-      "rule_score": 7,
-      "why_ranked": {
-        "tier": 3,
-        "few outlets": 2,
-        "fresh": 1,
         "photo": 1
       },
       "found_by": "feed",
@@ -444,141 +444,6 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "85f0c62d0806a6ea",
-      "title": "Washington State Man Sentenced for Receipt and Distribution of Child Sexual Abuse Material",
-      "text": "Jay W. Finch, 59, was sentenced to 17 years in prison and lifetime supervised release for distribution, receipt, and possession of child sexual abuse material (CSAM).",
-      "source": "U.S. Department of Justice",
-      "source_kind": "primary",
-      "beat": "Courts & Filings",
-      "published": "2026-12-18T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/washington-state-man-sentenced-receipt-and-distribution-child-sexual-abuse-material",
-      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
-      "carried_by": [
-        "U.S. Department of Justice"
-      ],
-      "rule_score": 7,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 1,
-        "few outlets": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "55b018927951eadf",
-      "title": "From AI to Imperial Decline, Infrastructure Tells the Story",
-      "text": "Infrastructure is everything. It’s also the biggest elephant in the room. The post From AI to Imperial Decline, Infrastructure Tells the Story appeared first on The Intercept .",
-      "source": "The Intercept",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-19T11:00:00Z",
-      "url": "https://theintercept.com/2026/12/19/us-infrastructure-outages-ai-decline/",
-      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2308197587-e1797289226107.jpg?fit=5345%2C2673",
-      "carried_by": [
-        "The Intercept"
-      ],
-      "rule_score": 7,
-      "why_ranked": {
-        "tier": 3,
-        "few outlets": 2,
-        "fresh": 1,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "04988d409d4f2839",
-      "title": "Senegalese Businessman Pleads Guilty to Bribing Foreign Government Official for Lucrative Land Grant",
-      "text": "Amadou Kane Diallo, 47, a national of Senegal and former resident of Orange County, California, pleaded guilty to one count of violating the Foreign Corrupt Practices Act (FCPA) for paying bribes to Senegalese government officials to obtain a grant of land in Senegal worth millions of dollars.",
-      "source": "U.S. Department of Justice",
-      "source_kind": "primary",
-      "beat": "Courts & Filings",
-      "published": "2026-12-18T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/senegalese-businessman-pleads-guilty-bribing-foreign-government-official-lucrative-land",
-      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
-      "carried_by": [
-        "U.S. Department of Justice"
-      ],
-      "rule_score": 7,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 1,
-        "few outlets": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "a575f1bc96d9679e",
-      "title": "“We’re Not Going to Lose Any Fight”: Inside the Mind of the Border Patrol Agent Who Shot a Chicago Woman",
-      "text": "The post “We’re Not Going to Lose Any Fight”: Inside the Mind of the Border Patrol Agent Who Shot a Chicago Woman appeared first on ProPublica .",
-      "source": "ProPublica",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-19T10:00:00Z",
-      "url": "https://www.propublica.org/article/border-patrol-agent-charles-exum-marimar-martinez-chicago",
-      "image_url": "https://www.propublica.org/wp-content/uploads/2026/12/AP26025564302490-SOCIAL_maxHeight_3000_maxWidth_3000.jpg?resize=2000,1050",
-      "carried_by": [
-        "ProPublica"
-      ],
-      "rule_score": 7,
-      "why_ranked": {
-        "tier": 3,
-        "few outlets": 2,
-        "fresh": 1,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "de21ad447896900c",
-      "title": "Virginia Man Pleads Guilty to Helping Steal Kuwaiti Government Health Care Funds",
-      "text": "Hussein Fadl Osman, 66, formerly of Falls Church, Virginia, and a naturalized U.S. citizen pleaded guilty to a money laundering conspiracy involving the theft of health care funds managed by the State of Kuwait Embassy to the United States in Washington, D.C.",
-      "source": "U.S. Department of Justice",
-      "source_kind": "primary",
-      "beat": "Courts & Filings",
-      "published": "2026-12-18T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/virginia-man-pleads-guilty-helping-steal-kuwaiti-government-health-care-funds",
-      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
-      "carried_by": [
-        "U.S. Department of Justice"
-      ],
-      "rule_score": 7,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 1,
-        "few outlets": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
       "key": "b84320332c113c2c",
       "title": "Belgium Seizes Up to 6,500 Artworks in Forgery Probe",
       "text": "Experts examining a Picasso exhibition in northwestern France found that nearly every piece they inspected was fake, prompting raids in Belgium that uncovered thousands of artworks and blank certificates of authenticity.",
@@ -595,6 +460,32 @@
       "why_ranked": {
         "tier": 3,
         "controversy words": 1,
+        "few outlets": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "7f6831d14f2e0488",
+      "title": "Dog and Human Behavior Come From the Same Genes, Scientists Discover",
+      "text": "Scientists observed the behavior of more than 1,000 retrievers, and then sequenced their genomes. The results reveal correlations between genes governing human and dog personality traits.",
+      "source": "404 Media",
+      "source_kind": "investigative",
+      "beat": "Science & Tech",
+      "published": "2026-12-19T12:00:00Z",
+      "url": "https://www.404media.co/dog-and-human-behavior-come-from-the-same-genes-scientists-discover/",
+      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/data-src-image-0e0ab6e8-df0b-41a1-a02a-8eb06de391db-1.jpeg",
+      "carried_by": [
+        "404 Media"
+      ],
+      "rule_score": 6,
+      "why_ranked": {
+        "tier": 3,
         "few outlets": 2,
         "photo": 1
       },
@@ -685,6 +576,32 @@
       "confirmation": "Unconfirmed"
     },
     {
+      "key": "55b018927951eadf",
+      "title": "From AI to Imperial Decline, Infrastructure Tells the Story",
+      "text": "Infrastructure is everything. It’s also the biggest elephant in the room. The post From AI to Imperial Decline, Infrastructure Tells the Story appeared first on The Intercept .",
+      "source": "The Intercept",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2026-12-19T11:00:00Z",
+      "url": "https://theintercept.com/2026/12/19/us-infrastructure-outages-ai-decline/",
+      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2308197587-e1797289226107.jpg?fit=5345%2C2673",
+      "carried_by": [
+        "The Intercept"
+      ],
+      "rule_score": 6,
+      "why_ranked": {
+        "tier": 3,
+        "few outlets": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
       "key": "20d8596f27f94738",
       "title": "South Carolina County Bypasses Moratorium, Approves 3 New Data Centers",
       "text": "Citizens turned out wearing Santa hats in Spartanburg to demand the county council stop three data canter projects.",
@@ -696,6 +613,32 @@
       "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/Screenshot-2026-12-18-093814-1.png",
       "carried_by": [
         "404 Media"
+      ],
+      "rule_score": 6,
+      "why_ranked": {
+        "tier": 3,
+        "few outlets": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "a575f1bc96d9679e",
+      "title": "“We’re Not Going to Lose Any Fight”: Inside the Mind of the Border Patrol Agent Who Shot a Chicago Woman",
+      "text": "The post “We’re Not Going to Lose Any Fight”: Inside the Mind of the Border Patrol Agent Who Shot a Chicago Woman appeared first on ProPublica .",
+      "source": "ProPublica",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2026-12-19T10:00:00Z",
+      "url": "https://www.propublica.org/article/border-patrol-agent-charles-exum-marimar-martinez-chicago",
+      "image_url": "https://www.propublica.org/wp-content/uploads/2026/12/AP26025564302490-SOCIAL_maxHeight_3000_maxWidth_3000.jpg?resize=2000,1050",
+      "carried_by": [
+        "ProPublica"
       ],
       "rule_score": 6,
       "why_ranked": {
@@ -737,6 +680,58 @@
       "confirmation": "Unconfirmed"
     },
     {
+      "key": "440b65b57b6f52ee",
+      "title": "Massachusetts Regulators Consider Reforms to Sports Betting VIP Programs",
+      "text": "The post Massachusetts Regulators Consider Reforms to Sports Betting VIP Programs appeared first on ProPublica .",
+      "source": "ProPublica",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2026-12-18T20:50:00Z",
+      "url": "https://www.propublica.org/article/massachusetts-gaming-commission-reform-proposal-sports-betting",
+      "image_url": "https://www.propublica.org/wp-content/uploads/2026/12/toned260528_Park_Tennis_Spurs.01_57_37_04.Still002.jpg?resize=2000,1333",
+      "carried_by": [
+        "ProPublica"
+      ],
+      "rule_score": 6,
+      "why_ranked": {
+        "tier": 3,
+        "few outlets": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "b9766d0f0c8ca3aa",
+      "title": "Hegseth Orders Military Officers to Invoke God in Their Oaths — Even If They Don’t Believe in One",
+      "text": "Christians and nonbelievers alike opposed a new requirement for military oaths to include “so help me God,” a directive that reverses long established military practice. The post Hegseth Orders Military Officers to Invoke God in Their Oaths — Even If They Don’t Believe in One appeared first on The Intercept .",
+      "source": "The Intercept",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2026-12-18T19:39:46Z",
+      "url": "https://theintercept.com/2026/12/18/hegseth-military-religious-god-oath/",
+      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2304436276-e1797618056948.jpg?fit=6618%2C3310",
+      "carried_by": [
+        "The Intercept"
+      ],
+      "rule_score": 6,
+      "why_ranked": {
+        "tier": 3,
+        "few outlets": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
       "key": "df039b355cd535b0",
       "title": "Jaime Castle and Patricia Mentas",
       "text": "Jaime Castle and Patricia Mentas",
@@ -745,6 +740,31 @@
       "beat": "Courts & Filings",
       "published": "2026-12-18T20:34:28Z",
       "url": "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26726",
+      "image_url": null,
+      "carried_by": [
+        "SEC litigation releases"
+      ],
+      "rule_score": 5,
+      "why_ranked": {
+        "tier": 3,
+        "few outlets": 2
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "b5f7e4007aba2e53",
+      "title": "Kenneth Thom",
+      "text": "Kenneth Thom",
+      "source": "SEC litigation releases",
+      "source_kind": "primary",
+      "beat": "Courts & Filings",
+      "published": "2026-12-18T20:29:36Z",
+      "url": "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26725",
       "image_url": null,
       "carried_by": [
         "SEC litigation releases"
@@ -779,31 +799,6 @@
         "tier": 2,
         "few outlets": 2,
         "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "b5f7e4007aba2e53",
-      "title": "Kenneth Thom",
-      "text": "Kenneth Thom",
-      "source": "SEC litigation releases",
-      "source_kind": "primary",
-      "beat": "Courts & Filings",
-      "published": "2026-12-18T20:29:36Z",
-      "url": "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26725",
-      "image_url": null,
-      "carried_by": [
-        "SEC litigation releases"
-      ],
-      "rule_score": 5,
-      "why_ranked": {
-        "tier": 3,
-        "few outlets": 2
       },
       "found_by": "feed",
       "scout": null,

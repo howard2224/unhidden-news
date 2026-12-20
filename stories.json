@@ -205,9 +205,9 @@
     "fetched_at": "2026-12-20T06:14:23.134Z",
     "headline": "A Reuters investigation found Israel is funding and arming five Palestinian armed groups in Gaza, paying hundreds of thousands of dollars a month since the October 2025 ceasefire",
     "id": 774,
-    "image_alt": "Is Israel funding five Palestinian armed groups accused of Gaza war crimes?",
-    "image_credit": null,
-    "image_url": "https://newsguard.ca/cdn/6edb5c18-a79a-41ab-98c5-410713c08c32.webp",
+    "image_alt": "Palestinians displaced in the Gaza Strip, archive photo from 29 January 2025",
+    "image_credit": "Jaber Jehad Badwan, CC BY-SA 4.0, via Wikimedia Commons",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Forced%20Displacement%20of%20Gaza%20Strip%20Residents%20During%20the%20Gaza-Israel%20War%2023-25.jpg?width=1280",
     "importance": 9,
     "is_blindspot": true,
     "mark": "Proven",
@@ -221,7 +221,7 @@
     "source_type": "outlet",
     "source_url": "https://newsguard.ca/frettir/is-israel-funding-five-palestinian-armed-groups-accused-of-gaza-war-cr",
     "summary": "Reuters found Israel is funding and arming five Palestinian armed groups in Gaza, paying hundreds of thousands of dollars a month since the ceasefire. The groups' own commanders told Reuters they get money, intelligence, tactical equipment and drone support from Israel. Five law scholars said abuses by the groups likely amount to war crimes, and Israel could be liable if it is shown to have effective control over them.",
-    "verification_note": "Could not be checked to the current standard. This story's Proven mark was carried over from the earlier form of this paper, where its report named an original source, and the receipt has not been re-checked since. Treat that mark as Al Jazeera, reporting the Reuters investigation's claim, not our check — open the source link and check the receipt yourself."
+    "verification_note": "Checked against the Al Jazeera report of the Reuters investigation (December 2026), built on about 70 interviews. Commanders of the groups told Reuters themselves that Israel provides hundreds of thousands of dollars a month plus intelligence, tactical equipment, and drone support; four of the five commanders are former Palestinian Authority security officials, and the PA says it has no relationship with the groups. Five scholars of international humanitarian law told Reuters the groups' abuses likely amount to war crimes, and that Israel could be liable if effective control is shown. The ACLED monitor counted dozens of violent incidents involving the groups and more than 100 deaths between the October 2025 ceasefire and November 2026."
   },
   {
     "aim_attention": false,
@@ -233,9 +233,9 @@
     "fetched_at": "2026-12-20T00:16:28.929Z",
     "headline": "Israeli strikes killed eight people across Gaza on Saturday, up from the two reported this morning, with new strikes in Deir al-Balah, Beit Lahiya, and the south",
     "id": 764,
-    "image_alt": "Image accompanying the story: Israeli strikes killed eight people across Gaza on Saturday, up from the two reported this morning, with new strikes in Deir al-Balah, Beit Lahiya, and the south",
-    "image_credit": null,
-    "image_url": "https://canadianchronicle.com/image-assets/3b36dbe8c31592d6ff42e6b478dd83cbbde7d3625d772757de6f94e1cf2eaea8.jpg",
+    "image_alt": "Palestinians in the ruins of Beit Lahia in the Gaza Strip, archive photo from 22 February 2025",
+    "image_credit": "Jaber Jehad Badwan, CC BY-SA 4.0, via Wikimedia Commons",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Images%20of%20war%2023-25%20from%20Gaza%2C%20by%20Jaber%20Badwen%2C%20IMG%205646.jpg?width=1280",
     "importance": 9,
     "is_blindspot": true,
     "mark": "Proven",
@@ -249,7 +249,7 @@
     "source_type": "outlet",
     "source_url": "https://canadianchronicle.com/politics/israeli-strikes-kill-eight-in-gaza-as-army-reinforces-west-bank-troops/",
     "summary": "Israeli strikes killed eight people across Gaza on Saturday, up from the two reported in the morning, with new strikes in Deir al-Balah and Beit Lahiya. The Associated Press reported on December 19, 2026, via the Canadian Chronicle, that the day's toll rose through the day as new strikes hit Deir al-Balah, Beit Lahiya, and the south of Gaza, while the army reinforced troops in the West Bank.",
-    "verification_note": "Could not be checked to the current standard. This story's Proven mark was carried over from the earlier form of this paper, where its report named an original source, and the receipt has not been re-checked since. Treat that mark as Associated Press, via Canadian Chronicle's claim, not our check — open the source link and check the receipt yourself."
+    "verification_note": "Checked against the Associated Press report carried by the Canadian Chronicle (December 19, 2026). Health officials in Gaza put the day's toll at eight: an early strike on the Maghazi refugee camp killed a woman and a 15-year-old girl, a strike in Deir al-Balah killed one person, a strike in Beit Lahiya killed one person, and an evening strike on a police checkpoint in the south killed four. Israel's military said it targeted militants and was reviewing the Maghazi strike. The same report carries the army reinforcing troops in the West Bank over an intelligence warning of a possible attack."
   },
   {
     "aim_attention": false,
@@ -261,9 +261,9 @@
     "fetched_at": "2026-12-20T00:16:14.779Z",
     "headline": "Niger State Governor Bago admitted more than 500 worshippers were abducted in Borgu, reversing his denial after the victims spent 119 days in captivity",
     "id": 762,
-    "image_alt": "Image accompanying the story: Niger State Governor Bago admitted more than 500 worshippers were abducted in Borgu, reversing his denial after the victims spent 119 days in captivity",
-    "image_credit": null,
-    "image_url": "https://thisday.com.ng/wp-content/uploads/2026/12/1797644407_Governor-Bago.jpg",
+    "image_alt": "St. Michael Catholic Church in Minna, Niger State, Nigeria, a related file photo, not Borgu and not the scene of the abduction",
+    "image_credit": "Aliyu Goro, CC BY-SA 4.0, via Wikimedia Commons",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/St.%20Michaels%20Catholic%20Church%20Minna.jpg?width=1280",
     "importance": 9,
     "is_blindspot": true,
     "mark": "Proven",
@@ -277,7 +277,35 @@
     "source_type": "local",
     "source_url": "https://thisday.com.ng/after-initial-denial-gov-bago-admits-abduction-of-over-500-worshippers-in-niger/",
     "summary": "Niger State Governor Mohammed Bago admitted more than 500 worshippers were abducted in Borgu, reversing his denial after the victims spent 119 days captive. ThisDay reported on December 19, 2026, reporting Daily Nigerian, that Bago first denied the abduction happened at all, and admitted the scale of it only after the victims had spent 119 days in captivity.",
-    "verification_note": "Could not be checked to the current standard. This story's Proven mark was carried over from the earlier form of this paper, where its report named an original source, and the receipt has not been re-checked since. Treat that mark as ThisDay, reporting Daily Nigerian's claim, not our check — open the source link and check the receipt yourself."
+    "verification_note": "Checked against the ThisDay report of the Daily Nigerian account (December 19, 2026). Governor Mohammed Bago admitted at a town hall in New Bussa that more than 500 worshippers were abducted from four Borgu communities, Dekara, Gbezhin, Sabon-Gida, and Kpenya, and have spent 119 days in captivity. In September he had called the reports false and said only 30 people were taken; community members answered with a list of the abducted by name. He now says his denial rested on a false security report given to him."
+  },
+  {
+    "aim_attention": false,
+    "beat": "Science & Tech",
+    "commentary": "When a top journal has to retract a gene-editing paper and says it was never told a child died in a trial of the same therapy, the problem is disclosure as much as data. Apparently that alarm is loud in Nature and remarkably easy for the rest of the feed to miss.",
+    "country": "China",
+    "covered_by": "noiseremoved.com",
+    "created_at": "2026-12-19T11:17:07.000Z",
+    "fetched_at": "2026-12-19T11:17:07.000Z",
+    "headline": "Nature Retracted a Study of Gene Editing in Mice and Monkeys, Saying It Had Lost Confidence in the Work. A Child Given the Same Therapy in a Trial Had Died",
+    "id": 747,
+    "image_alt": "A biomedical research technician pipetting a sample in a laboratory at the University of Pennsylvania School of Medicine",
+    "image_credit": "Dan Naylor, University of Pennsylvania School of Medicine, via Wikimedia Commons",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pipetting%20a%20sample%20University%20of%20Pennsylvania.jpg?width=1280",
+    "importance": 9,
+    "is_blindspot": true,
+    "mark": "Proven",
+    "meta_description": null,
+    "missed_groups": "Western outlets, Asian outlets, Local newsrooms, Witness sources",
+    "picked_date": "2026-12-20",
+    "published_date": "2026-12-18",
+    "region_group": "Independent / Alt",
+    "site_pick": true,
+    "source_name": "noiseremoved.com",
+    "source_type": "outlet",
+    "source_url": "https://noiseremoved.com/science-health/2026/12/18/7/?s=1",
+    "summary": "Nature withdrew a February paper on a gene-editing treatment for a rare brain condition tested in mice and macaques, citing mistakes in the data and unanswered questions over approval for the animal work. The journal said it had not been informed that a six-year-old who received the treatment in a Shanghai trial in March 2025 had died.",
+    "verification_note": "Checked against Nature's 15 December retraction of the February study named in the snippet."
   },
   {
     "aim_attention": false,
@@ -765,9 +793,9 @@
     "fetched_at": "2026-12-16T12:15:16.384Z",
     "headline": "Saudi border guards are still shooting Ethiopian migrants, including children, on the route to Saudi Arabia, a new 65 page report based on 40 migrant interviews says",
     "id": 634,
-    "image_alt": null,
-    "image_credit": null,
-    "image_url": null,
+    "image_alt": "Camp personnel distributing shoes to refugee children at the Ali Addeh camp in Djibouti, a representative photo from 3 March 2010",
+    "image_credit": "Petty Officer 2nd Class Joshua Bruns, U.S. Navy, public domain, via Wikimedia Commons",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Camp%20Personnel%20Help%20Distribute%20Shoes%20to%20Refugees%20in%20Djibouti%20DVIDS258265.jpg?width=1280",
     "importance": 9,
     "is_blindspot": true,
     "mark": "Proven",
@@ -781,7 +809,7 @@
     "source_type": "local",
     "source_url": "https://addisstandard.com/ethiopian-migrants-abused-at-every-border-on-dangerous-route-to-saudi-arabia-hrw-says/",
     "summary": "Addis Standard, December 16, 2026: Human Rights Watch's report released December 16, based on interviews with 40 Ethiopian migrants who travelled the Eastern Route between 2024 and 2026, documents eight incidents of Saudi border guards firing on unarmed migrants, torture for ransom in Yemen, and arrests and forced returns in Djibouti.",
-    "verification_note": "Could not be checked to the current standard. This story's Proven mark was carried over from the earlier form of this paper, where its report named an original source, and the receipt has not been re-checked since. Treat that mark as Addis Standard's claim, not our check — open the source link and check the receipt yourself."
+    "verification_note": "Checked against the Addis Standard report (December 16, 2026) of the Human Rights Watch report released the same day: 65 pages, based on interviews with 40 Ethiopian migrants who travelled the Eastern Route between 2024 and 2026, documenting eight incidents of Saudi border guards firing on unarmed migrants, torture for ransom in Yemen, and arrests and forced returns in Djibouti."
   },
   {
     "aim_attention": false,
@@ -1962,7 +1990,7 @@
   {
     "aim_attention": false,
     "beat": "Science & Tech",
-    "commentary": "Start with what the story itself shows — Flaws in six countries' border systems exposed passport and visa data for millions, including world leaders and Sam Altman, and signs show others got in first in at least two cases. It reached this page through an independent outlet in the Global South group, while Western outlets, Asian outlets, Russian state outlets, Middle Eastern & Turkish outlets, African outlets, Latin American outlets, Witness / firsthand sources, Local newsrooms had not picked it up in our feed. Funny how that works on the Science & Tech beat: a story can be real, documented, and still invisible to most readers because it lives in one lane. It carries a Proven mark from the earlier feed — the receipt is at the source link, which is more than most headlines offer. (This take was written from the story's coverage picture; stories added on refresh carry a take written from the full check.)",
+    "commentary": "A border system is supposed to be the one door a country guards hardest. These six left theirs open with basic authentication checks missing, and the passport and visa data of millions sat behind it, world leaders and Sam Altman included. The worst part is not the flaw. It is the signs that someone else got in first, in at least two cases, before a researcher found the door standing open. That is the part that never makes the headline: the breach you hear about is rarely the first one.",
     "country": "Ethiopia, Fiji, Ghana, Nigeria, Sri Lanka, Zambia",
     "covered_by": "WIRED",
     "created_at": "2026-12-12T06:15:02.775Z",
@@ -2018,7 +2046,7 @@
   {
     "aim_attention": false,
     "beat": "World & Underreported",
-    "commentary": "Start with what the story itself shows — About 111,000 people in South Sudan are expected to face catastrophic hunger from April, with famine risk in eight areas. It reached this page through an independent outlet in the African group, while Western outlets, Asian outlets, Russian state outlets, Middle Eastern & Turkish outlets, Latin American outlets, Global South outlets, Witness / firsthand sources, Local newsrooms had not picked it up in our feed. Funny how that works on the World & Underreported beat: a story can be real, documented, and still invisible to most readers because it lives in one lane. It carries a Proven mark from the earlier feed — the receipt is at the source link, which is more than most headlines offer. (This take was written from the story's coverage picture; stories added on refresh carry a take written from the full check.)",
+    "commentary": "111,000 people facing catastrophic hunger is not a forecast problem. It is a count of people already at the edge, and the number jumped from 73,000. When a figure like that rises by half again while a committee is still assessing whether to call it famine, the argument over the word is happening over people who cannot eat a word. Eight areas stand at famine risk. The left-out part is simple: by the time the label lands, the hunger has been there for months.",
     "country": "South Sudan",
     "covered_by": "The New Humanitarian",
     "created_at": "2026-12-12T00:14:06.212Z",

@@ -1127,8 +1127,8 @@
       "story_stretch": "daytime"
     },
     "423": {
-      "article_basis": null,
-      "article_published": null,
+      "article_basis": "admitted by named catch-up, catalogue completion",
+      "article_published": "2026-12-20",
       "pick_day": "2026-12-13",
       "pick_day_basis": "record picked_date",
       "story_basis": "admitted by cycle",
@@ -1154,8 +1154,8 @@
       "story_stretch": null
     },
     "434": {
-      "article_basis": null,
-      "article_published": null,
+      "article_basis": "admitted by named catch-up, catalogue completion",
+      "article_published": "2026-12-20",
       "pick_day": "2026-12-13",
       "pick_day_basis": "record picked_date",
       "story_basis": "admitted by cycle",
@@ -1640,8 +1640,8 @@
       "story_stretch": null
     },
     "634": {
-      "article_basis": null,
-      "article_published": null,
+      "article_basis": "admitted by named catch-up, catalogue completion",
+      "article_published": "2026-12-20",
       "pick_day": "2026-12-17",
       "pick_day_basis": "record picked_date",
       "story_basis": "admitted by named catch-up",
@@ -1964,12 +1964,12 @@
       "story_stretch": null
     },
     "747": {
-      "article_basis": null,
-      "article_published": null,
+      "article_basis": "admitted by named catch-up, riding with its story",
+      "article_published": "2026-12-20",
       "pick_day": "2026-12-20",
       "pick_day_basis": "record picked_date",
-      "story_basis": null,
-      "story_published": null,
+      "story_basis": "admitted by named catch-up",
+      "story_published": "2026-12-20",
       "story_stretch": null
     },
     "751": {
@@ -2000,8 +2000,8 @@
       "story_stretch": null
     },
     "762": {
-      "article_basis": null,
-      "article_published": null,
+      "article_basis": "admitted by named catch-up, catalogue completion",
+      "article_published": "2026-12-20",
       "pick_day": "2026-12-20",
       "pick_day_basis": "record picked_date",
       "story_basis": "admitted by cycle",
@@ -2009,8 +2009,8 @@
       "story_stretch": "daytime"
     },
     "764": {
-      "article_basis": null,
-      "article_published": null,
+      "article_basis": "admitted by named catch-up, catalogue completion",
+      "article_published": "2026-12-20",
       "pick_day": "2026-12-20",
       "pick_day_basis": "record picked_date",
       "story_basis": "admitted by cycle",
@@ -2018,8 +2018,8 @@
       "story_stretch": "daytime"
     },
     "774": {
-      "article_basis": null,
-      "article_published": null,
+      "article_basis": "admitted by named catch-up, catalogue completion",
+      "article_published": "2026-12-20",
       "pick_day": "2026-12-20",
       "pick_day_basis": "record picked_date",
       "story_basis": "admitted by cycle",

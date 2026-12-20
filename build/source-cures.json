@@ -86,7 +86,7 @@
   "source": "The Writing gate's filing of 2026-12-12 (news-stories-184-465-434-462-442-descriptions-gate-thoth-2026-12-12.md), passed at the gate on the served measure (156 served, in band), written whole from the record's summary as the News desk supplied it, a UN briefing for 25 November 2026 listing a large Ebola outbreak in the Congo among its leading stories, alongside Gaza airstrike deaths and severe flooding, standing as the record carries it. The record carries no stored meta_description, so the gate text stands as the story's description whole. No apostrophe stands in the text, so the raw and served counts are the same. Filed under the failed 18:42 cycle cure of 2026-12-12 for the completion build, and the run's verdict rides on the served page read back whole."
  },
  "186": {
-  "meta_description": "Britain's household energy debt reached £5.02 billion by June 2026, triple the 2021 level. The head of Centrica told the BBC many customers stopped paying.",
+  "meta_description": "Britain's household energy debt reached \u00a35.02 billion by June 2026, triple the 2021 level. The head of Centrica told the BBC many customers stopped paying.",
   "source": "The Writing gate's batch 2 filing of 2026-12-06 (news-article-descriptions-batch2-gate-thoth-2026-12-06.md), passed whole and verified at the Search and SEO desk on the served measure."
  },
  "189": {
@@ -508,8 +508,8 @@
   "source": "Pick step 2026-12-13 06:12 CT run, description of record written whole in the 150-160 served band (escaped measure)."
  },
  "497": {
-  "headline": "An investigation built on witness videos, forensic reports and Air Force flight logs says Guatemalan soldiers, not a cartel turf war, killed seven people in Huité",
-  "meta_description": "An investigation built on witness videos, forensic reports and flight logs says Guatemalan soldiers, not a cartel turf war, killed seven people in Huité.",
+  "headline": "An investigation built on witness videos, forensic reports and Air Force flight logs says Guatemalan soldiers, not a cartel turf war, killed seven people in Huit\u00e9",
+  "meta_description": "An investigation built on witness videos, forensic reports and flight logs says Guatemalan soldiers, not a cartel turf war, killed seven people in Huit\u00e9.",
   "source": "Description: the Writing gate's passed filing (Thoth, 2026-12-13), news-stories-499-497-493-491-descriptions-gate-thoth-2026-12-13.md, written whole in the 150-160 served band. Headline: pick step search check, 2026-12-13 12:12 CT run."
  },
  "498": {
@@ -861,5 +861,21 @@
  "777": {
   "meta_description": "A judge ruled the Energy Department cut UC grants because the projects sat in states that voted for Harris, and ordered over 1.25 billion dollars restored.",
   "source": "Description: the News desk's cure filing (Bolt, 2026-12-20), news-story-777-cure-bolt-2026-12-20.md, written whole in the 150-160 served band."
+ },
+ "747": {
+  "meta_description": "Nature retracted a gene-editing study over data mistakes, and said it was never told a six-year-old given the same therapy in a Shanghai trial had died.",
+  "source": "Description: the News desk's cure filing (Bolt, 2026-12-20), news-story-747-cure-bolt-2026-12-20.md, written whole in the 150-160 served band."
+ },
+ "774": {
+  "meta_description": "Reuters found Israel is funding and arming five Palestinian armed groups in Gaza, paying hundreds of thousands of dollars a month since the ceasefire.",
+  "source": "Description: the News desk's cure filing (Bolt, 2026-12-20), news-sources-pack-cures-bolt-2026-12-20.md, written whole in the 150-160 served band, for the SEO Sources cure pack (pack of record: seo-sources-cure-pack-2026-12-20.md)."
+ },
+ "764": {
+  "meta_description": "Israeli strikes killed eight people across Gaza on Saturday, up from the two reported in the morning, with new strikes in Deir al-Balah and Beit Lahiya.",
+  "source": "Description: the News desk's cure filing (Bolt, 2026-12-20), news-sources-pack-cures-bolt-2026-12-20.md, written whole in the 150-160 served band, for the SEO Sources cure pack (pack of record: seo-sources-cure-pack-2026-12-20.md)."
+ },
+ "762": {
+  "meta_description": "Niger State Governor Bago admitted more than 500 worshippers were abducted in Borgu, reversing his denial after the victims spent 119 days in captivity.",
+  "source": "Description: the News desk's cure filing (Bolt, 2026-12-20), news-sources-pack-cures-bolt-2026-12-20.md, written whole in the 150-160 served band, for the SEO Sources cure pack (pack of record: seo-sources-cure-pack-2026-12-20.md)."
  }
 }

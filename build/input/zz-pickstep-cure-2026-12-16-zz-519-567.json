@@ -1,0 +1,62 @@
+{
+ "data": {
+  "articles": [
+   {
+    "aim_attention": false,
+    "beat": "Money & Power",
+    "commentary": "A delayed quarterly filing tied to a board investigation and control weaknesses is a warning light, not a footnote. The story has been left largely unpicked-up elsewhere, which is convenient timing for anyone who prefers scrutiny after the paperwork arrives.",
+    "country": "United States",
+    "covered_by": "www.thenextgentechinsider.com",
+    "created_at": "2026-12-14T04:16:49.888Z",
+    "fetched_at": "2026-12-14T04:16:49.888Z",
+    "headline": "Nvidia Delays Q3 SEC Filing as Board Investigation Uncovers Financial Control Weaknesses",
+    "id": 519,
+    "image_alt": "An aerial view at dusk over Santa Clara, California, with the white angular roof of Nvidia's Endeavor headquarters building standing out among the office parks below.",
+    "image_credit": "Dicklyon, via Wikimedia Commons",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Nvidia_campus_aerial.jpg",
+    "importance": 9,
+    "is_blindspot": true,
+    "mark": "Proven",
+    "meta_description": null,
+    "missed_groups": "Asian outlets, Russian state outlets, Local newsrooms",
+    "picked_date": "2026-12-15",
+    "published_date": null,
+    "region_group": "Western",
+    "site_pick": true,
+    "source_name": "www.thenextgentechinsider.com",
+    "source_type": "outlet",
+    "source_url": "https://www.thenextgentechinsider.com/pulse/nvidia-quarterly-filing-delay-amid-internal-probe-f6797fd4e1b15aec",
+    "summary": "The article says Nvidia told the SEC on December 4 that its quarterly report for the period ending October 25, 2026, would be late. It links the delay to an independent inquiry begun November 8 into Jensen Huang's relationship with former Megaspeed executive Alice Huang and to a December 3 finding about earlier assessments of reporting controls.",
+    "verification_note": "Checked against the Form NT 10-Q filing named in the snippet, filed with the SEC on December 4."
+   },
+   {
+    "aim_attention": false,
+    "beat": "Good News",
+    "commentary": "Building the world's largest wildlife crossing over ten lanes matters because mountain lions get a route that does not require beating traffic. The big feeds will leave a bridge for animals and a young blind runner's records in a small letter, because apparently good news does not trend, which says more about the feeds than the news.",
+    "country": "United States",
+    "covered_by": "honeyletter.app",
+    "created_at": "2026-12-14T20:17:43.593Z",
+    "fetched_at": "2026-12-14T20:17:43.593Z",
+    "headline": "They Built a Bridge Over 10 Lanes for Mountain Lions",
+    "id": 567,
+    "image_alt": "A close view of P-22, the mountain lion of Griffith Park, looking straight at the camera, his face filling the frame.",
+    "image_credit": "National Park Service, via Wikimedia Commons",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/73/P-22-Mountain-Lion.jpg",
+    "importance": 6,
+    "is_blindspot": true,
+    "mark": "Unconfirmed",
+    "meta_description": null,
+    "missed_groups": "Western outlets, Asian outlets, Middle Eastern & Turkish outlets, Local newsrooms",
+    "picked_date": "2026-12-16",
+    "published_date": "2026-12",
+    "region_group": "Independent / Alt",
+    "site_pick": true,
+    "source_name": "honeyletter.app",
+    "source_type": "outlet",
+    "source_url": "https://honeyletter.app/letters/2026-12-14.html",
+    "summary": "California opened the Wallis Annenberg Wildlife Crossing over 10 lanes of Highway 101 in Los Angeles County on 2 December, described as the largest wildlife overpass in the world, and coyotes were already using it weeks early. The letter also reports an eight-year-old in Kent, England, set the first world records for blind runners of his age.",
+    "verification_note": "Could not be checked — the snippet cites Good News Network reports only, with no primary record named for the wildlife crossing opening."
+   }
+  ]
+ }
+}

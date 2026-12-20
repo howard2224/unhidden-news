@@ -1,0 +1,62 @@
+{
+ "data": {
+  "articles": [
+   {
+    "aim_attention": false,
+    "beat": "World & Underreported",
+    "commentary": "Two death counts for one army killing, 25 from officials and more than 70 from local health sources, and now a commission to sort them. That gap is the story before the commission even meets. Cabo Delgado has run on disputed tolls for years, and a government investigating its own army starts with the count it already chose to publish.",
+    "country": "Mozambique",
+    "covered_by": "The New Humanitarian",
+    "created_at": "2026-12-19T00:14:54.008Z",
+    "fetched_at": "2026-12-19T00:14:54.008Z",
+    "headline": "Mozambique set up a special commission to investigate the army killing dozens of Naparama militia members in Cabo Delgado, with officials saying 25 dead and local health sources saying more than 70",
+    "id": 730,
+    "image_alt": "Three soldiers of the Mozambican army",
+    "image_credit": "Steve Evans, via Wikimedia Commons",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mozambique%20army%20personnel.jpg?width=1280",
+    "importance": 9,
+    "is_blindspot": true,
+    "mark": "Proven",
+    "meta_description": null,
+    "missed_groups": "Western outlets, Asian outlets, Russian state outlets, Middle Eastern & Turkish outlets, Latin American outlets, Global South outlets, Witness / firsthand sources, Local newsrooms",
+    "picked_date": "2026-12-19",
+    "published_date": "2026-12-18",
+    "region_group": "African",
+    "site_pick": true,
+    "source_name": "The New Humanitarian",
+    "source_type": "outlet",
+    "source_url": "https://www.thenewhumanitarian.org/news/2026/12/18/un-succession-yemen-war-massacre-mozambique-cheat-sheet",
+    "summary": "Mozambique set up a special commission to investigate the army killing dozens of Naparama militia members in Cabo Delgado, officials said on Friday last week. Officials put the dead at 25; local health sources say more than 70. The New Humanitarian carried the commission and the disputed toll in its December 18 cheat sheet.",
+    "verification_note": "Checked against the Crisis Group briefing on the killings, Xinhua (December 17, 2026), and AIM reporting carried across Mozambican outlets. All agree on the spine: soldiers killed Naparama militia members at N'Cumpe in Namuno district on December 8; the provincial secretary of state confirmed 25 dead on December 12, while a Namuno health centre source put the toll around 72; the Council of Ministers created a special commission on December 15 with no deadline and no published mandate; and the Mozambique Bar Association has demanded an independent criminal investigation. The death toll stands disputed between the two counts and is reported here as disputed."
+   },
+   {
+    "aim_attention": false,
+    "beat": "World & Underreported",
+    "commentary": "The Taliban barred women from medical training, and women went underground and kept training anyway. That is the light inside a dark rule. A country that stops women treating women will run out of care for half its people; these secret classes are women refusing to let that happen, at real risk to themselves.",
+    "country": "Afghanistan",
+    "covered_by": "AFP investigation, republished by Malay Mail",
+    "created_at": "2026-12-18T18:15:04.152Z",
+    "fetched_at": "2026-12-18T18:15:04.152Z",
+    "headline": "Afghan women are training as medics in secret after the Taliban barred them from medical institutes",
+    "id": 728,
+    "image_alt": "Afghan women practicing delivery techniques with training aids during a midwife training session in Kandahar province",
+    "image_credit": "Spc. Tyffani Chaney, U.S. Army, via Wikimedia Commons",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/First%20midwife%20training%20program%20event%20held%20in%20Arghistan%20district%20130113-A-BC687-001.jpg?width=1280",
+    "importance": 9,
+    "is_blindspot": true,
+    "mark": "Proven",
+    "meta_description": null,
+    "missed_groups": "Western outlets, Russian state outlets, Middle Eastern & Turkish outlets, African outlets, Latin American outlets, Global South outlets, Witness / firsthand sources, Local newsrooms",
+    "picked_date": "2026-12-19",
+    "published_date": "2026-12-18",
+    "region_group": "Asian",
+    "site_pick": true,
+    "source_name": "AFP investigation, republished by Malay Mail",
+    "source_type": "outlet",
+    "source_url": "https://www.bangsar.net.my/afghan-women-go-underground-to-keep-medical-dreams-alive/",
+    "summary": "Afghan women are training as medics in secret underground classes after the Taliban barred them from medical institutes across the whole country today. An AFP investigation republished December 18 found women learning in hiding so they can still treat patients in a country where male doctors often cannot treat women.",
+    "verification_note": "Checked against the AFP investigation as carried by Arab News and Gulf Times, France 24, and Channels Television (December 18, 2026). All carry the same findings: the Taliban barred women from universities and extended the ban to medical institutes in 2024; more than 20 medics spoke to AFP on condition of anonymity; AFP found one in-house course training women as physiotherapists to the standard men receive, plus an online women's university whose students train in secret at hospitals; and the health ministry spokesman denied that the country faces any shortage of female staff."
+   }
+  ]
+ }
+}

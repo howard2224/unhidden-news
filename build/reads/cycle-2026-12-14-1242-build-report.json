@@ -1,0 +1,155 @@
+EMPTY BENCH: the bench stands at zero while 107 pictured admissible stories stand unpicked (pool_unpicked 214); the pick has not marked the bench, and this run admits nothing new until the pick runs
+{
+  "data_source": "build/input pull slices",
+  "render_only": false,
+  "record_total": 301,
+  "picked": 87,
+  "picked_in_pull": 87,
+  "articles": 85,
+  "bench": {
+    "bench_at_start": 0,
+    "bench_at_start_ids": [],
+    "pool_unpicked": 214,
+    "pool_unpicked_pictured": 107,
+    "day_admissions": 5,
+    "day_allowance": 12,
+    "bench_empty": true,
+    "day_complete": false
+  },
+  "cycle": {
+    "day": "2026-12-14",
+    "stretch": "daytime",
+    "first_day": false,
+    "share": 5,
+    "share_basis": "daytime stretch: even share of the stretch's remaining allowance over the stretch's remaining cycles",
+    "admitted_story_ids": [],
+    "held_story_ids": [],
+    "articles_landed_ids": [],
+    "articles_held_for_record": [
+      434,
+      423
+    ],
+    "articles_held_missing": {
+      "434": [
+        "commentary"
+      ],
+      "423": [
+        "commentary"
+      ]
+    },
+    "articles_held_template_commentary": [
+      423,
+      434
+    ],
+    "articles_held_for_cadence": [],
+    "day_story_admissions": 0,
+    "day_article_landings": 5,
+    "bench": {
+      "bench_at_start": 0,
+      "bench_at_start_ids": [],
+      "pool_unpicked": 214,
+      "pool_unpicked_pictured": 107,
+      "day_admissions": 5,
+      "day_allowance": 12,
+      "bench_empty": true,
+      "day_complete": false
+    }
+  },
+  "front_page_day": {
+    "standing": 5,
+    "picked_today": 5
+  },
+  "weave": {
+    "pages": 94,
+    "orphans": 0,
+    "dead_ends": 0,
+    "unreachable": 0,
+    "max_depth": 1
+  },
+  "unpicked": 214,
+  "stories": 87,
+  "proven": 81,
+  "unconfirmed": 6,
+  "story_pages": 87,
+  "hubs": {
+    "Courts & Filings": 18,
+    "Good News": 2,
+    "Money & Power": 19,
+    "Science & Tech": 8,
+    "World & Underreported": 40
+  },
+  "sitemap_entries": 94,
+  "news_sitemap_entries": 7,
+  "feed_items": 30,
+  "registry_size": 572,
+  "signup_open": false,
+  "images_rendering": 87,
+  "images_without": 0,
+  "images_by_road": {
+    "record": 87,
+    "overlay": 0,
+    "card": 0
+  },
+  "images_suppressed_no_credit": [],
+  "images_resized": 87,
+  "resize_fallbacks": {},
+  "link_integrity_checked": 2525,
+  "descriptions_whole": 87,
+  "descriptions_truncated_under_old_cut": 0,
+  "meta_descriptions_from_record": 76,
+  "meta_descriptions_from_overlay": 72,
+  "meta_descriptions_without_record": [
+    299,
+    306,
+    350,
+    357,
+    360,
+    376,
+    377,
+    380,
+    382,
+    398,
+    432
+  ],
+  "meta_descriptions_trimmed": 11,
+  "meta_descriptions_in_band": 87,
+  "meta_descriptions_under_band": [
+    {
+      "id": 350,
+      "served_length": 122,
+      "excused": true
+    },
+    {
+      "id": 357,
+      "served_length": 114,
+      "excused": true
+    },
+    {
+      "id": 360,
+      "served_length": 126,
+      "excused": true
+    },
+    {
+      "id": 432,
+      "served_length": 133,
+      "excused": true
+    }
+  ],
+  "meta_descriptions_no_sentence_end_cut": [],
+  "descriptions_not_whole": [],
+  "descriptions_not_whole_count": 0,
+  "template_commentary_ids": [
+    422,
+    423,
+    424,
+    425,
+    426,
+    427,
+    434,
+    435
+  ],
+  "template_commentary_count": 8,
+  "reader_dates_standing": 87,
+  "census_failures": []
+}
+OK: build complete, census clean

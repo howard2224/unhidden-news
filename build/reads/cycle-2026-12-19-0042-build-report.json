@@ -1,0 +1,194 @@
+{
+  "data_source": "build/input pull slices",
+  "render_only": false,
+  "record_total": 331,
+  "picked": 91,
+  "picked_in_pull": 101,
+  "articles": 86,
+  "bench": {
+    "bench_at_start": 12,
+    "bench_at_start_ids": [
+      737,
+      731,
+      730,
+      729,
+      728,
+      724,
+      720,
+      716,
+      715,
+      711,
+      707,
+      648
+    ],
+    "pool_unpicked": 230,
+    "pool_unpicked_pictured": 133,
+    "day_admissions": 0,
+    "day_allowance": 12,
+    "bench_empty": false,
+    "day_complete": false
+  },
+  "cycle": {
+    "day": "2026-12-19",
+    "stretch": "overnight",
+    "first_day": false,
+    "share": 2,
+    "share_basis": "overnight stretch: even share of the stretch's remaining allowance over the stretch's remaining cycles",
+    "admitted_story_ids": [
+      737,
+      731
+    ],
+    "held_story_ids": [
+      730,
+      729,
+      728,
+      724,
+      720,
+      716,
+      715,
+      711,
+      707,
+      648
+    ],
+    "articles_landed_ids": [],
+    "articles_held_for_record": [
+      737,
+      731,
+      634,
+      434,
+      423
+    ],
+    "articles_held_missing": {
+      "737": [
+        "image"
+      ],
+      "731": [
+        "image"
+      ],
+      "634": [
+        "image"
+      ],
+      "434": [
+        "commentary"
+      ],
+      "423": [
+        "commentary"
+      ]
+    },
+    "articles_held_template_commentary": [
+      423,
+      434
+    ],
+    "articles_held_for_cadence": [],
+    "day_story_admissions": 2,
+    "day_article_landings": 0,
+    "bench": {
+      "bench_at_start": 12,
+      "bench_at_start_ids": [
+        737,
+        731,
+        730,
+        729,
+        728,
+        724,
+        720,
+        716,
+        715,
+        711,
+        707,
+        648
+      ],
+      "pool_unpicked": 230,
+      "pool_unpicked_pictured": 133,
+      "day_admissions": 0,
+      "day_allowance": 12,
+      "bench_empty": false,
+      "day_complete": false
+    }
+  },
+  "front_page_day": {
+    "standing": 2,
+    "picked_today": 2
+  },
+  "weave": {
+    "pages": 98,
+    "orphans": 0,
+    "dead_ends": 0,
+    "unreachable": 0,
+    "max_depth": 1
+  },
+  "unpicked": 230,
+  "stories": 91,
+  "proven": 83,
+  "unconfirmed": 8,
+  "story_pages": 91,
+  "hubs": {
+    "Courts & Filings": 24,
+    "Good News": 4,
+    "Money & Power": 16,
+    "Science & Tech": 10,
+    "World & Underreported": 37
+  },
+  "sitemap_entries": 98,
+  "news_sitemap_entries": 2,
+  "feed_items": 30,
+  "registry_size": 750,
+  "signup_open": false,
+  "images_rendering": 91,
+  "images_without": 0,
+  "images_by_road": {
+    "record": 88,
+    "overlay": 0,
+    "card": 3
+  },
+  "images_suppressed_no_credit": [],
+  "images_resized": 88,
+  "resize_fallbacks": {},
+  "link_integrity_checked": 2615,
+  "descriptions_whole": 91,
+  "descriptions_truncated_under_old_cut": 3,
+  "meta_descriptions_from_record": 85,
+  "meta_descriptions_from_overlay": 81,
+  "meta_descriptions_without_record": [
+    398,
+    432,
+    633,
+    668,
+    731,
+    737
+  ],
+  "meta_descriptions_trimmed": 5,
+  "meta_descriptions_in_band": 90,
+  "meta_descriptions_under_band": [
+    {
+      "id": 432,
+      "served_length": 133,
+      "excused": true
+    },
+    {
+      "id": 633,
+      "served_length": 129,
+      "excused": true
+    },
+    {
+      "id": 668,
+      "served_length": 110,
+      "excused": true
+    }
+  ],
+  "meta_descriptions_no_sentence_end_cut": [
+    737
+  ],
+  "descriptions_not_whole": [],
+  "descriptions_not_whole_count": 0,
+  "template_commentary_ids": [
+    423,
+    434
+  ],
+  "template_commentary_count": 2,
+  "reader_dates_standing": 91,
+  "census_failures": [
+    "737:meta-description-band"
+  ]
+}
+FAIL: census mismatch

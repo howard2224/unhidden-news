@@ -1,0 +1,239 @@
+{
+  "data_source": "build/input pull slices",
+  "render_only": false,
+  "record_total": 301,
+  "picked": 94,
+  "picked_in_pull": 94,
+  "articles": 88,
+  "bench": {
+    "bench_at_start": 4,
+    "bench_at_start_ids": [
+      489,
+      315,
+      266,
+      305
+    ],
+    "pool_unpicked": 207,
+    "pool_unpicked_pictured": 106,
+    "day_admissions": 2,
+    "day_allowance": 12,
+    "bench_empty": false,
+    "day_complete": false
+  },
+  "cycle": {
+    "day": "2026-12-13",
+    "stretch": "daytime",
+    "first_day": false,
+    "share": 4,
+    "share_basis": "daytime stretch: even share of the stretch's remaining allowance over the stretch's remaining cycles",
+    "admitted_story_ids": [
+      489,
+      315,
+      266,
+      305
+    ],
+    "held_story_ids": [],
+    "articles_landed_ids": [],
+    "articles_held_for_record": [
+      489,
+      315,
+      266,
+      305,
+      434,
+      423
+    ],
+    "articles_held_missing": {
+      "489": [
+        "image"
+      ],
+      "434": [
+        "commentary"
+      ],
+      "423": [
+        "image",
+        "commentary"
+      ],
+      "315": [
+        "image"
+      ],
+      "266": [
+        "image"
+      ],
+      "305": [
+        "image"
+      ]
+    },
+    "articles_held_template_commentary": [
+      423,
+      434
+    ],
+    "articles_held_for_cadence": [],
+    "day_story_admissions": 6,
+    "day_article_landings": 0,
+    "bench": {
+      "bench_at_start": 4,
+      "bench_at_start_ids": [
+        489,
+        315,
+        266,
+        305
+      ],
+      "pool_unpicked": 207,
+      "pool_unpicked_pictured": 106,
+      "day_admissions": 2,
+      "day_allowance": 12,
+      "bench_empty": false,
+      "day_complete": false
+    }
+  },
+  "front_page_day": {
+    "standing": 6,
+    "picked_today": 6
+  },
+  "weave": {
+    "pages": 101,
+    "orphans": 0,
+    "dead_ends": 0,
+    "unreachable": 0,
+    "max_depth": 1
+  },
+  "unpicked": 207,
+  "stories": 94,
+  "proven": 87,
+  "unconfirmed": 7,
+  "story_pages": 94,
+  "hubs": {
+    "Courts & Filings": 26,
+    "Good News": 3,
+    "Money & Power": 17,
+    "Science & Tech": 9,
+    "World & Underreported": 39
+  },
+  "sitemap_entries": 101,
+  "news_sitemap_entries": 6,
+  "feed_items": 30,
+  "registry_size": 502,
+  "signup_open": false,
+  "images_rendering": 94,
+  "images_without": 0,
+  "images_by_road": {
+    "record": 92,
+    "overlay": 0,
+    "card": 2
+  },
+  "images_suppressed_no_credit": [],
+  "images_resized": 91,
+  "resize_fallbacks": {
+    "305": "fetch failed: RemoteDisconnected"
+  },
+  "link_integrity_checked": 2691,
+  "descriptions_whole": 94,
+  "descriptions_truncated_under_old_cut": 2,
+  "meta_descriptions_from_record": 77,
+  "meta_descriptions_from_overlay": 72,
+  "meta_descriptions_without_record": [
+    219,
+    224,
+    260,
+    266,
+    299,
+    305,
+    306,
+    350,
+    357,
+    360,
+    376,
+    377,
+    380,
+    382,
+    398,
+    423,
+    432
+  ],
+  "meta_descriptions_trimmed": 16,
+  "meta_descriptions_in_band": 93,
+  "meta_descriptions_under_band": [
+    {
+      "id": 260,
+      "served_length": 94,
+      "excused": true
+    },
+    {
+      "id": 266,
+      "served_length": 48,
+      "excused": true
+    },
+    {
+      "id": 350,
+      "served_length": 122,
+      "excused": true
+    },
+    {
+      "id": 357,
+      "served_length": 114,
+      "excused": true
+    },
+    {
+      "id": 360,
+      "served_length": 126,
+      "excused": true
+    },
+    {
+      "id": 423,
+      "served_length": 121,
+      "excused": true
+    },
+    {
+      "id": 432,
+      "served_length": 133,
+      "excused": true
+    }
+  ],
+  "meta_descriptions_no_sentence_end_cut": [
+    305
+  ],
+  "descriptions_not_whole": [
+    315
+  ],
+  "descriptions_not_whole_count": 1,
+  "template_commentary_ids": [
+    219,
+    220,
+    221,
+    223,
+    224,
+    225,
+    226,
+    227,
+    228,
+    230,
+    231,
+    232,
+    233,
+    234,
+    237,
+    239,
+    240,
+    249,
+    250,
+    251,
+    252,
+    253,
+    254,
+    422,
+    423,
+    424,
+    425,
+    426,
+    427,
+    434,
+    435
+  ],
+  "template_commentary_count": 31,
+  "reader_dates_standing": 94,
+  "census_failures": [
+    "315:meta-description-not-whole",
+    "305:meta-description-band"
+  ]
+}
+FAIL: census mismatch

@@ -1,0 +1,62 @@
+{
+ "data": {
+  "articles": [
+   {
+    "aim_attention": false,
+    "beat": "Courts & Filings",
+    "commentary": "Ten days. That is the whole change and it is enough: a person in custody, often with no lawyer, now has ten days to appeal or the decision stands, and the board can dismiss without even writing why. Cutting the clock is a quiet way to cut the right itself, because a right you cannot reach in time is not a right in practice.",
+    "country": "United States",
+    "covered_by": "Bar David Law",
+    "created_at": "2026-12-17T12:16:03.634Z",
+    "fetched_at": "2026-12-17T12:16:03.634Z",
+    "headline": "The time to appeal an immigration judge decision drops from 30 days to 10 days for decisions on or after today, December 17, and summary dismissal without an opinion becomes the default",
+    "id": 681,
+    "image_alt": "A United States post office and courthouse building with tall stone columns, seen from the plaza in front of it on a sunny day.",
+    "image_credit": "Bar David Law",
+    "image_url": "https://cdn.sanity.io/images/r60cib04/production/f3c78aeb2bde08594cc53bd742412559620fbbd7-2545x1697.jpg",
+    "importance": 9,
+    "is_blindspot": true,
+    "mark": "Proven",
+    "meta_description": null,
+    "missed_groups": "Asian outlets, Russian state outlets, Middle Eastern & Turkish outlets, African outlets, Latin American outlets, Global South outlets, Witness / firsthand sources, Local newsrooms",
+    "picked_date": "2026-12-18",
+    "published_date": "2026-12-17",
+    "region_group": "Western",
+    "site_pick": true,
+    "source_name": "Bar David Law",
+    "source_type": "outlet",
+    "source_url": "https://www.bardavidlaw.com/blog/bia-appeal-deadline-ten-days-december-17-2026",
+    "summary": "Bar David Law, December 17, 2026: a Justice Department final rule at 91 Fed. Reg. 73876 cuts the time to appeal an immigration judge decision from 30 days to 10 days for decisions on or after December 17, keeps 30 days only for some asylum cases, and makes summary dismissal without an opinion the default.",
+    "verification_note": "Checked against the Justice Department's final rule itself, published at 91 Federal Register 73876, and the regulation text it sets. The rule cuts the appeal time to 10 days for decisions on or after December 17, 2026, keeps 30 days only for some asylum cases, and makes summary dismissal without an opinion the default. The facts in this story match the rule."
+   },
+   {
+    "aim_attention": false,
+    "beat": "Courts & Filings",
+    "commentary": "Yesterday the warrant demand stopped this vote cold. Today the same House passed the renewal 333 to 88 with no warrant rule added. That swing is the story: the objection was loud enough to pull a vote and not strong enough to change the bill. Americans can still be searched under this power without a judge signing first, now through June 17, 2027.",
+    "country": "United States",
+    "covered_by": "State of Surveillance",
+    "created_at": "2026-12-17T12:15:50.872Z",
+    "fetched_at": "2026-12-17T12:15:50.872Z",
+    "headline": "House passed a six month renewal of warrantless Section 702 surveillance, 333 to 88, after House leaders had pulled the vote the day before",
+    "id": 679,
+    "image_alt": "The east front of the United States Capitol in Washington under a blue sky, the dome and both wings seen across the empty plaza.",
+    "image_credit": "Martin Falbisoner, via Wikimedia Commons",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/US%20Capitol%20east%20side.JPG?width=1280",
+    "importance": 9,
+    "is_blindspot": true,
+    "mark": "Proven",
+    "meta_description": null,
+    "missed_groups": "Asian outlets, Russian state outlets, Middle Eastern & Turkish outlets, African outlets, Latin American outlets, Global South outlets, Witness / firsthand sources, Local newsrooms",
+    "picked_date": "2026-12-18",
+    "published_date": "2026-12-17",
+    "region_group": "Western",
+    "site_pick": true,
+    "source_name": "State of Surveillance",
+    "source_type": "outlet",
+    "source_url": "https://stateofsurveillance.org/news/daily-surveillance-briefing-december-17-2026/",
+    "summary": "State of Surveillance, December 17, 2026: the House passed a six month renewal of warrantless Section 702 surveillance, 333 to 88, extending the spy power to June 17, 2027, one day after leaders pulled the vote, and Sen. Mike Lee says he will try to block a Senate version with no warrant requirement.",
+    "verification_note": "Checked against the reporting in State of Surveillance's December 17 briefing, which lays out the 333 to 88 House vote, the extension to June 17, 2027, and Senator Mike Lee's plan to block a Senate version with no warrant rule. The facts in this story match that reporting."
+   }
+  ]
+ }
+}

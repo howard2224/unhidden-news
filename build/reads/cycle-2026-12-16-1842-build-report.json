@@ -1,0 +1,225 @@
+{
+  "data_source": "build/input pull slices",
+  "render_only": false,
+  "record_total": 309,
+  "picked": 86,
+  "picked_in_pull": 93,
+  "articles": 81,
+  "bench": {
+    "bench_at_start": 12,
+    "bench_at_start_ids": [
+      623,
+      655,
+      654,
+      651,
+      641,
+      639,
+      634,
+      633,
+      630,
+      629,
+      626,
+      554
+    ],
+    "pool_unpicked": 216,
+    "pool_unpicked_pictured": 111,
+    "day_admissions": 9,
+    "day_allowance": 12,
+    "bench_empty": false,
+    "day_complete": false
+  },
+  "cycle": {
+    "day": "2026-12-16",
+    "stretch": "daytime",
+    "first_day": false,
+    "share": 5,
+    "share_basis": "daytime stretch: even share of the stretch's remaining allowance over the stretch's remaining cycles",
+    "admitted_story_ids": [
+      623,
+      655,
+      654,
+      651,
+      641
+    ],
+    "held_story_ids": [
+      639,
+      634,
+      633,
+      630,
+      629,
+      626,
+      554
+    ],
+    "articles_landed_ids": [
+      623,
+      651
+    ],
+    "articles_held_for_record": [
+      655,
+      654,
+      641,
+      434,
+      423
+    ],
+    "articles_held_missing": {
+      "655": [
+        "image"
+      ],
+      "654": [
+        "image"
+      ],
+      "641": [
+        "image"
+      ],
+      "434": [
+        "commentary"
+      ],
+      "423": [
+        "commentary"
+      ]
+    },
+    "articles_held_template_commentary": [
+      423,
+      434
+    ],
+    "articles_held_for_cadence": [],
+    "day_story_admissions": 7,
+    "day_article_landings": 11,
+    "bench": {
+      "bench_at_start": 12,
+      "bench_at_start_ids": [
+        623,
+        655,
+        654,
+        651,
+        641,
+        639,
+        634,
+        633,
+        630,
+        629,
+        626,
+        554
+      ],
+      "pool_unpicked": 216,
+      "pool_unpicked_pictured": 111,
+      "day_admissions": 9,
+      "day_allowance": 12,
+      "bench_empty": false,
+      "day_complete": false
+    }
+  },
+  "front_page_day": {
+    "standing": 14,
+    "picked_today": 14
+  },
+  "weave": {
+    "pages": 93,
+    "orphans": 0,
+    "dead_ends": 0,
+    "unreachable": 0,
+    "max_depth": 1
+  },
+  "unpicked": 216,
+  "stories": 86,
+  "proven": 78,
+  "unconfirmed": 8,
+  "story_pages": 86,
+  "hubs": {
+    "Courts & Filings": 24,
+    "Good News": 3,
+    "Money & Power": 16,
+    "Science & Tech": 8,
+    "World & Underreported": 35
+  },
+  "sitemap_entries": 93,
+  "news_sitemap_entries": 5,
+  "feed_items": 30,
+  "registry_size": 665,
+  "signup_open": false,
+  "images_rendering": 86,
+  "images_without": 0,
+  "images_by_road": {
+    "record": 83,
+    "overlay": 0,
+    "card": 3
+  },
+  "images_suppressed_no_credit": [],
+  "images_resized": 82,
+  "resize_fallbacks": {
+    "623": "fetch failed: IncompleteRead"
+  },
+  "link_integrity_checked": 2481,
+  "descriptions_whole": 86,
+  "descriptions_truncated_under_old_cut": 2,
+  "meta_descriptions_from_record": 73,
+  "meta_descriptions_from_overlay": 69,
+  "meta_descriptions_without_record": [
+    357,
+    360,
+    376,
+    377,
+    380,
+    382,
+    398,
+    432,
+    623,
+    641,
+    651,
+    654,
+    655
+  ],
+  "meta_descriptions_trimmed": 8,
+  "meta_descriptions_in_band": 81,
+  "meta_descriptions_under_band": [
+    {
+      "id": 357,
+      "served_length": 114,
+      "excused": true
+    },
+    {
+      "id": 360,
+      "served_length": 126,
+      "excused": true
+    },
+    {
+      "id": 432,
+      "served_length": 133,
+      "excused": true
+    }
+  ],
+  "meta_descriptions_no_sentence_end_cut": [
+    623,
+    641,
+    651,
+    654,
+    655
+  ],
+  "descriptions_not_whole": [],
+  "descriptions_not_whole_count": 0,
+  "template_commentary_ids": [
+    422,
+    423,
+    424,
+    425,
+    426,
+    427,
+    434,
+    435
+  ],
+  "template_commentary_count": 8,
+  "reader_dates_standing": 86,
+  "census_failures": [
+    "655:meta-description-band",
+    "654:meta-description-band",
+    "641:meta-description-band",
+    "fit-cardfit-scan:index.html:https://news.followyourwill.com/assets/cards/front.png",
+    "fit-cardfit-scan:blindspots/index.html:https://news.followyourwill.com/assets/cards/front.png",
+    "fit-cardfit-scan:stories/423-about-111-000-people-in-south-sudan-are-expected-to-face-catastrophic-hunger-fro/index.html:https://news.followyourwill.com/assets/cards/front.png",
+    "fit-cardfit-scan:articles/623-darfur-camp-shelters-one-million-displaced-survivors/index.html:https://news.followyourwill.com/assets/cards/front.png",
+    "fit-cardfit-scan:beats/world-underreported/index.html:https://news.followyourwill.com/assets/cards/front.png",
+    "623:article-meta-description-band",
+    "651:article-meta-description-band"
+  ]
+}
+FAIL: census mismatch

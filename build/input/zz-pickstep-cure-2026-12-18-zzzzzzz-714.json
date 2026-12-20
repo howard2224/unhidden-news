@@ -1,0 +1,34 @@
+{
+ "data": {
+  "articles": [
+   {
+    "aim_attention": false,
+    "beat": "Courts & Filings",
+    "commentary": "Congress overrode the veto almost unanimously, and within hours the survivors were in court saying the department still left names exposed. That sequence matters: a law passed over a president's objection is only as real as the agency's follow-through, and the people harmed are testing that in court first.",
+    "country": "United States",
+    "covered_by": "PolicyQuant Research Desk",
+    "created_at": "2026-12-18T12:14:23.604Z",
+    "fetched_at": "2026-12-18T12:14:23.604Z",
+    "headline": "Epstein survivors sued Trump's attorney general within hours of Congress overriding his veto",
+    "id": 714,
+    "image_alt": "Attorney General Todd Blanche walking outside the Manhattan Criminal Courthouse in New York",
+    "image_credit": "BruceSchaff, via Wikimedia Commons",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Todd%20Blanche%20Outside%20Manhattan%20Criminal%20Courthouse.jpg?width=1280",
+    "importance": 9,
+    "is_blindspot": true,
+    "mark": "Proven",
+    "meta_description": null,
+    "missed_groups": "Asian outlets, Russian state outlets, Middle Eastern & Turkish outlets, African outlets, Latin American outlets, Global South outlets, Witness / firsthand sources, Local newsrooms",
+    "picked_date": "2026-12-18",
+    "published_date": "2026-12-17",
+    "region_group": "Western",
+    "site_pick": true,
+    "source_name": "PolicyQuant Research Desk",
+    "source_type": "outlet",
+    "source_url": "https://policyquant.com/news/epstein-survivors-sue-doj-blanche-dc-ny-after-congress-override-2026/",
+    "summary": "Hours after Congress overrode President Trump's veto on December 17, Epstein survivors sued Attorney General Todd Blanche in two federal courts. In Washington, Lara Blume McGee asked a judge to order every outstanding Epstein file released. In Manhattan, three survivors filed a class action saying the first release exposed victims' names, and asked for a special master over the redactions. The new law gives survivors, state attorneys general, and members of Congress the right to sue over files withheld, redacted, or concealed.",
+    "verification_note": "Checked against CNN, the Wall Street Journal, USA Today, The Times, and the New York Post, December 17 and 18, 2026. All five report the override votes (House 415 to 5, Senate 98 to 1), both lawsuits, the special master request, and Attorney General Blanche's statement that the department will fight parts of the law in court. The viral reel that carried this story used the word \"referred\" about Blanche. No criminal referral stands in the checked record. What stands is the two lawsuits naming him and the December 24 deadline Congress set for the department's records."
+   }
+  ]
+ }
+}

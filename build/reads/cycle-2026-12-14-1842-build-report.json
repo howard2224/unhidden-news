@@ -1,0 +1,215 @@
+{
+  "data_source": "build/input pull slices",
+  "render_only": false,
+  "record_total": 303,
+  "picked": 91,
+  "picked_in_pull": 97,
+  "articles": 86,
+  "bench": {
+    "bench_at_start": 11,
+    "bench_at_start_ids": [
+      541,
+      531,
+      572,
+      569,
+      564,
+      561,
+      560,
+      551,
+      538,
+      519,
+      567
+    ],
+    "pool_unpicked": 206,
+    "pool_unpicked_pictured": 102,
+    "day_admissions": 5,
+    "day_allowance": 12,
+    "bench_empty": false,
+    "day_complete": false
+  },
+  "cycle": {
+    "day": "2026-12-14",
+    "stretch": "daytime",
+    "first_day": false,
+    "share": 5,
+    "share_basis": "daytime stretch: even share of the stretch's remaining allowance over the stretch's remaining cycles",
+    "admitted_story_ids": [
+      541,
+      531,
+      572,
+      569,
+      564
+    ],
+    "held_story_ids": [
+      561,
+      560,
+      551,
+      538,
+      519,
+      567
+    ],
+    "articles_landed_ids": [
+      569,
+      564
+    ],
+    "articles_held_for_record": [
+      541,
+      531,
+      572,
+      434,
+      423
+    ],
+    "articles_held_missing": {
+      "541": [
+        "image"
+      ],
+      "531": [
+        "image"
+      ],
+      "572": [
+        "image"
+      ],
+      "434": [
+        "commentary"
+      ],
+      "423": [
+        "commentary"
+      ]
+    },
+    "articles_held_template_commentary": [
+      423,
+      434
+    ],
+    "articles_held_for_cadence": [],
+    "day_story_admissions": 5,
+    "day_article_landings": 7,
+    "bench": {
+      "bench_at_start": 11,
+      "bench_at_start_ids": [
+        541,
+        531,
+        572,
+        569,
+        564,
+        561,
+        560,
+        551,
+        538,
+        519,
+        567
+      ],
+      "pool_unpicked": 206,
+      "pool_unpicked_pictured": 102,
+      "day_admissions": 5,
+      "day_allowance": 12,
+      "bench_empty": false,
+      "day_complete": false
+    }
+  },
+  "front_page_day": {
+    "standing": 10,
+    "picked_today": 10
+  },
+  "weave": {
+    "pages": 98,
+    "orphans": 0,
+    "dead_ends": 0,
+    "unreachable": 0,
+    "max_depth": 1
+  },
+  "unpicked": 206,
+  "stories": 91,
+  "proven": 83,
+  "unconfirmed": 8,
+  "story_pages": 91,
+  "hubs": {
+    "Courts & Filings": 18,
+    "Good News": 2,
+    "Money & Power": 19,
+    "Science & Tech": 8,
+    "World & Underreported": 44
+  },
+  "sitemap_entries": 98,
+  "news_sitemap_entries": 7,
+  "feed_items": 30,
+  "registry_size": 584,
+  "signup_open": false,
+  "images_rendering": 91,
+  "images_without": 0,
+  "images_by_road": {
+    "record": 89,
+    "overlay": 0,
+    "card": 2
+  },
+  "images_suppressed_no_credit": [],
+  "images_resized": 89,
+  "resize_fallbacks": {},
+  "link_integrity_checked": 2617,
+  "descriptions_whole": 91,
+  "descriptions_truncated_under_old_cut": 2,
+  "meta_descriptions_from_record": 78,
+  "meta_descriptions_from_overlay": 74,
+  "meta_descriptions_without_record": [
+    299,
+    306,
+    350,
+    357,
+    360,
+    376,
+    377,
+    380,
+    382,
+    398,
+    432,
+    531,
+    541
+  ],
+  "meta_descriptions_trimmed": 11,
+  "meta_descriptions_in_band": 89,
+  "meta_descriptions_under_band": [
+    {
+      "id": 350,
+      "served_length": 122,
+      "excused": true
+    },
+    {
+      "id": 357,
+      "served_length": 114,
+      "excused": true
+    },
+    {
+      "id": 360,
+      "served_length": 126,
+      "excused": true
+    },
+    {
+      "id": 432,
+      "served_length": 133,
+      "excused": true
+    }
+  ],
+  "meta_descriptions_no_sentence_end_cut": [
+    531,
+    541
+  ],
+  "descriptions_not_whole": [],
+  "descriptions_not_whole_count": 0,
+  "template_commentary_ids": [
+    422,
+    423,
+    424,
+    425,
+    426,
+    427,
+    434,
+    435
+  ],
+  "template_commentary_count": 8,
+  "reader_dates_standing": 91,
+  "census_failures": [
+    "541:meta-description-band",
+    "531:meta-description-band",
+    "184:rail-headline-href:/stories/531-ocha-media-monitoring/"
+  ]
+}
+FAIL: census mismatch

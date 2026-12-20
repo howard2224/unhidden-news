@@ -1,0 +1,34 @@
+{
+ "data": {
+  "articles": [
+   {
+    "aim_attention": false,
+    "beat": "Courts & Filings",
+    "commentary": "A county prosecutor has charged a federal Border Patrol agent with second degree murder for killing a nurse in Minneapolis, and a warrant is out nationwide. That almost never happens to a federal agent on duty. The charge says the January shooting was intentional, not a split second mistake, and now a local jury, not an internal review, will weigh what the evidence shows.",
+    "country": "United States",
+    "covered_by": "Hennepin County Attorney's Office",
+    "created_at": "2026-12-16T06:14:27.067Z",
+    "fetched_at": "2026-12-16T06:14:27.067Z",
+    "headline": "Hennepin County charged a Border Patrol agent with second degree murder in the Minneapolis killing of ICU nurse Alex Pretti, and a nationwide arrest warrant is out",
+    "id": 625,
+    "image_alt": "The entrance of the Hennepin County Government Center in Minneapolis, with the building's name over the driveway at 300 South 6th Street.",
+    "image_credit": "Tony Webster, via Wikimedia Commons",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hennepin_County_Government_Center,_Minneapolis_(23358338505).jpg?width=1280",
+    "importance": 9,
+    "is_blindspot": true,
+    "mark": "Proven",
+    "meta_description": null,
+    "missed_groups": "Asian outlets, Russian state outlets, Middle Eastern & Turkish outlets, African outlets, Latin American outlets, Global South outlets, Witness / firsthand sources, Outlet write-ups",
+    "picked_date": "2026-12-16",
+    "published_date": "2026-12-15",
+    "region_group": "Western",
+    "site_pick": true,
+    "source_name": "Hennepin County Attorney's Office",
+    "source_type": "local",
+    "source_url": "https://content.govdelivery.com/accounts/MNHENNE/bulletins/436832c",
+    "summary": "Hennepin County Attorney's Office, December 15, 2026: the county charged Jesus Ochoa, 44, with second degree intentional murder and felony murder for the January 24, 2026 shooting of Alex Pretti in Minneapolis, case 27-CR-26-32816, and a nationwide arrest warrant is out.",
+    "verification_note": "Checked against the Hennepin County Attorney's own release. The release names the man charged, Jesus Ochoa, 44, the charges of second degree murder and felony murder, case number 27-CR-26-32816, and the nationwide warrant for his arrest. The facts in this story match the release."
+   }
+  ]
+ }
+}

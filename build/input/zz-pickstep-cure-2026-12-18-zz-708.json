@@ -1,0 +1,34 @@
+{
+  "data": {
+    "articles": [
+      {
+        "aim_attention": false,
+        "beat": "World & Underreported",
+        "commentary": "The word for this in war law is human shields, and Amnesty is careful to say the move was doctrine, planned ahead, not panic. Sailors left a military base for hotels, rented homes, and offices in a crowded city, and some of those buildings were later hit. The people sleeping in the next room never enlisted in anything. Congress is being asked to hold hearings. It should.",
+        "country": "Bahrain",
+        "covered_by": "Amnesty International",
+        "created_at": "2026-12-18T06:15:16.673Z",
+        "fetched_at": "2026-12-18T06:15:16.673Z",
+        "headline": "Amnesty says US troops hid in Gulf hotels and offices during the Iran war, putting civilians at risk and most likely breaking war law",
+        "id": 708,
+        "image_alt": "A damaged Crowne Plaza hotel with blown out upper windows and debris inside, a fire truck and officials standing in the street in front of it.",
+        "image_credit": "Getty Images via Amnesty International",
+        "image_url": "https://www.amnesty.org/en/wp-content/uploads/2026/12/GettyImages-2263662177-NEW-1024x683.jpg",
+        "importance": 9,
+        "is_blindspot": true,
+        "mark": "Proven",
+        "meta_description": null,
+        "missed_groups": "Western outlets, Asian outlets, Russian state outlets, African outlets, Latin American outlets, Global South outlets, Witness / firsthand sources, Local newsrooms",
+        "picked_date": "2026-12-18",
+        "published_date": "2026-12-17",
+        "region_group": "Middle Eastern & Turkish",
+        "site_pick": true,
+        "source_name": "Amnesty International",
+        "source_type": "outlet",
+        "source_url": "https://www.amnesty.org/en/latest/news/2026/12/us-military-personnel-moved-to-hotels-during-operation-epic-fury-put-civilian-lives-at-risk-new-briefing/",
+        "summary": "Amnesty International says the move was planned doctrine, not a last minute choice, and that Navy forces in Bahrain left their base for hotels, rented homes, and offices in a crowded city. Hotels and homes in Bahrain and Dubai were later hit, and Amnesty calls on Congress to hold oversight hearings.",
+        "verification_note": "Checked against Amnesty International's own briefing, published December 17, 2026. The briefing lays out the new dispersal doctrine, the Navy moving sailors into hotels and rented homes in Bahrain, and the hotels later struck, and it calls on Congress to hold hearings. The facts in this story match the briefing."
+      }
+    ]
+  }
+}

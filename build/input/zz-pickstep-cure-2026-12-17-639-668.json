@@ -1,0 +1,62 @@
+{
+ "data": {
+  "articles": [
+   {
+    "aim_attention": false,
+    "beat": "World & Underreported",
+    "commentary": "A spy chief posts a photo, and months later open-source work places Ukrainian intelligence on a Congolese frontline ridge. Nobody announced that deployment. The picture was sitting in public the whole time, and it took geolocation to say out loud what the photo already showed: this war has more foreign hands in it than the official story admits.",
+    "country": "Congo",
+    "covered_by": "Bellingcat",
+    "created_at": "2026-12-16T18:16:09.461Z",
+    "fetched_at": "2026-12-16T18:16:09.461Z",
+    "headline": "Bellingcat geolocated a photo shared by Ukraine's former spy chief to a frontline ridge in South Kivu in Congo, the first known visual proof of Ukrainian intelligence operatives there",
+    "id": 639,
+    "image_alt": "Four armed men with blurred faces in camouflage and tactical gear stand on a green mountain ridge, rifles in hand, with rolling hills behind them.",
+    "image_credit": "Photo posted by Kyrylo Budanov, via Bellingcat",
+    "image_url": "https://www.bellingcat.com/app/uploads/2026/12/Kyrylo_Budanov_post.jpg",
+    "importance": 9,
+    "is_blindspot": true,
+    "mark": "Proven",
+    "meta_description": null,
+    "missed_groups": "Western outlets, Asian outlets, Russian state outlets, Middle Eastern & Turkish outlets, African outlets, Latin American outlets, Global South outlets, Witness / firsthand sources, Local newsrooms",
+    "picked_date": "2026-12-17",
+    "published_date": "2026-12-16",
+    "region_group": "Independent / Alt",
+    "site_pick": true,
+    "source_name": "Bellingcat",
+    "source_type": "outlet",
+    "source_url": "https://www.bellingcat.com/news/2026/12/16/ukrainian-intelligence-operatives-pictured-on-drc-frontline-in-photo-shared-by-former-spy-chief/",
+    "summary": "Bellingcat with Jeune Afrique, December 16, 2026: Bellingcat geolocated an undated photo posted by Kyrylo Budanov in September to coordinates in the Mitumba range about 15 km from Minembwe, near Point Zero, using Copernicus topographic data and satellite imagery, and geolocated separate drone footage 30 km away.",
+    "verification_note": "Could not be checked to the current standard. This story's Proven mark was carried over from the earlier form of this paper, where its report named an original source, and the receipt has not been re-checked since. Treat that mark as Bellingcat's claim, not our check — open the source link and check the receipt yourself."
+   },
+   {
+    "aim_attention": false,
+    "beat": "World & Underreported",
+    "commentary": "Peacekeepers are the people sent in so a border does not turn into a war. Four of them are dead from a shell Israel says went off target, and the word investigate is doing a lot of work in that sentence. When the force meant to stand between armies gets hit by one of them, the buffer itself stops being safe, and every quiet border it guards gets thinner.",
+    "country": "Syria",
+    "covered_by": "CNN",
+    "created_at": "2026-12-17T06:15:02.264Z",
+    "fetched_at": "2026-12-17T06:15:02.264Z",
+    "headline": "Israeli artillery hit a UN facility in southern Syria and killed four UN peacekeepers, and Israel says the shell went off target",
+    "id": 668,
+    "image_alt": "At night, two soldiers in helmets and gloves carry a stretcher while a medic in a Star of David jacket gestures beside them, vehicle lights glowing behind.",
+    "image_credit": "Reuters via CNN",
+    "image_url": "https://media.cnn.com/api/v1/images/stellar/prod/2026-12-16t173706z-1628214658-rc249pajn4la-rtrmadp-3-syria-security-israel-un.jpg?c=16x9&q=w_800,c_fill",
+    "importance": 9,
+    "is_blindspot": true,
+    "mark": "Proven",
+    "meta_description": null,
+    "missed_groups": "Western outlets, Asian outlets, Russian state outlets, African outlets, Latin American outlets, Global South outlets, Witness / firsthand sources, Local newsrooms",
+    "picked_date": "2026-12-17",
+    "published_date": "2026-12-16",
+    "region_group": "Middle Eastern & Turkish",
+    "site_pick": true,
+    "source_name": "CNN",
+    "source_type": "outlet",
+    "source_url": "https://www.cnn.com/2026/12/16/middleeast/israel-un-peacekeepers-syria-intl?cid=external-feeds_iluminar_meta",
+    "summary": "CNN, December 16, 2026: Israeli artillery hit a UN facility in southern Syria and killed four UN peacekeepers. The IDF confirmed the hit on the UNDOF facility, said a reserve battalion shell deviated from its target, and said it will investigate. UN Secretary-General Antonio Guterres earlier confirmed two Nepali peacekeepers killed and 12 wounded.",
+    "verification_note": "Could not be checked to the current standard. This story's Proven mark was carried over from the earlier form of this paper, where its report named an original source, and the receipt has not been re-checked since. Treat that mark as CNN's claim, not our check — open the source link and check the receipt yourself."
+   }
+  ]
+ }
+}

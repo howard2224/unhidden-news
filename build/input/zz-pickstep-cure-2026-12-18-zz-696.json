@@ -1,0 +1,34 @@
+{
+  "data": {
+    "articles": [
+      {
+        "aim_attention": false,
+        "beat": "Money & Power",
+        "commentary": "A clearance is supposed to mean the government checked you. Here the check itself was for sale, more than a thousand times, and hundreds of buyers walked into federal jobs on it. Every file those jobs touched now carries a question nobody can answer yet. The system did not just fail. It was sold.",
+        "country": "United States",
+        "covered_by": "U.S. Department of Justice",
+        "created_at": "2026-12-18T00:14:56.644Z",
+        "fetched_at": "2026-12-18T00:14:56.644Z",
+        "headline": "Five people were charged with selling access to Secret and Top Secret clearances to more than 1,000 buyers, and hundreds used them in federal jobs",
+        "id": 696,
+        "image_alt": "The Robert F. Kennedy Department of Justice Building in Washington, a large stone building with columns, seen from the street corner under a clear sky.",
+        "image_credit": "APK, via Wikimedia Commons",
+        "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Robert%20F.%20Kennedy%20Department%20of%20Justice%20Building.jpg?width=1280",
+        "importance": 9,
+        "is_blindspot": true,
+        "mark": "Proven",
+        "meta_description": null,
+        "missed_groups": "Asian outlets, Russian state outlets, Middle Eastern & Turkish outlets, African outlets, Latin American outlets, Global South outlets, Witness / firsthand sources, Local newsrooms",
+        "picked_date": "2026-12-18",
+        "published_date": "2026-12-17",
+        "region_group": "Western",
+        "site_pick": true,
+        "source_name": "U.S. Department of Justice",
+        "source_type": "outlet",
+        "source_url": "https://www.justice.gov/usao-dc/pr/five-charged-cash-clearance-scheme-sold-access-americas-national-clearance-process",
+        "summary": "U.S. Department of Justice, December 17, 2026: Five people were charged with selling access to Secret and Top Secret security clearances to more than 1,000 buyers in a cash-for-clearance scheme, and hundreds of those buyers used the clearances in federal jobs, according to the U.S. Attorney's Office for the District of Columbia.",
+        "verification_note": "Checked against the Justice Department's own release from the U.S. Attorney's Office for the District of Columbia. The release names the five people arrested, the more than 1,000 clearances sold, and the hundreds of buyers who used them in federal jobs. The facts in this story match the release."
+      }
+    ]
+  }
+}

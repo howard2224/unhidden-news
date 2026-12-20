@@ -1,0 +1,62 @@
+{
+ "data": {
+  "articles": [
+   {
+    "aim_attention": false,
+    "beat": "Science & Tech",
+    "commentary": "The claim is real and the trick is real. Run the coolant hot enough and the water problem mostly takes care of itself at the sites built new for it. What the claim leaves out is the trade: saving water usually costs electricity, and the water burned making that electricity and those chips can run twice what the building drinks. The professor in the piece says the quiet part plainly: water is cheap, power is not, so the push to save water is public relations until the numbers get reported the same way by everyone. That is the fix standing in the open. One reporting standard, covering the hidden water too, so a town asked to host one of these can read the true bill before it signs.",
+    "country": "United States",
+    "covered_by": "AFP",
+    "created_at": "2026-12-19T16:16:17.126Z",
+    "fetched_at": "2026-12-19T16:16:17.126Z",
+    "headline": "Tech giants say AI data centers are learning to drink less water, while the total is still set to nearly triple by 2030",
+    "id": 754,
+    "image_alt": "Aerial view of the Google data center in Council Bluffs, Iowa",
+    "image_credit": "Chad Davis, via Wikimedia Commons",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Google%20Data%20Center,%20Council%20Bluffs%20Iowa%20(49062863796).jpg?width=1280",
+    "importance": 8,
+    "is_blindspot": true,
+    "mark": "Proven",
+    "meta_description": null,
+    "missed_groups": "Asian outlets, Russian state outlets, Middle Eastern & Turkish outlets, African outlets, Latin American outlets, Global South outlets, Witness / firsthand sources, Local newsrooms",
+    "picked_date": "2026-12-19",
+    "published_date": "2026-09-07",
+    "region_group": "Western",
+    "site_pick": true,
+    "source_name": "AFP",
+    "source_type": "outlet",
+    "source_url": "https://techxplore.com/news/2026-09-ai-centers-thirsty-tech-giants.html",
+    "summary": "AFP reported on September 7, 2026 that the tech giants building AI data centers say new cooling is cutting their water use. Nvidia says its DSX system runs liquid through servers in a sealed loop at 45 degrees, warm enough that fans alone cool it most of the year. Rystad Energy counted 222 billion liters used for cooling in 2025 and says the total could reach 644 billion liters by 2030 without changes. Microsoft and AWS report better water efficiency even as their total use grew.",
+    "verification_note": "Checked against the AFP report of September 7, 2026, read whole in the copy Will handed over and on the TechXplore page, and against the sources inside it. Rystad Energy's own release carries the same figures: 222 billion liters used for cooling in 2025, a central case just under 644 billion liters by 2030, and stronger savings paths at 543 and 388 billion. Nvidia's own newsroom describes the DSX closed loop, dry coolers, and coolant up to 45 degrees bringing facility cooling water near zero. MSCI gave SpaceX its lowest rating, CCC, in June 2026, confirmed across several reports. The Microsoft and AWS efficiency gains, 25 and 37 percent, are the companies' own reported figures carried by AFP and were not re-read from the original reports at this desk."
+   },
+   {
+    "aim_attention": false,
+    "beat": "Good News",
+    "commentary": "Finding a new land mammal in Colorado after more than 80 years shows how much can still be missed when a creature is tiny and hard to spot. The big feeds will likely move on fast from a 3-inch shrew, because apparently good news does not trend, which says more about the feeds than the news.",
+    "country": "United States",
+    "covered_by": "www.usatoday.com",
+    "created_at": "2026-12-16T19:17:37.383Z",
+    "fetched_at": "2026-12-16T19:17:37.383Z",
+    "headline": "Scientists discover new US mammal for first time in 80 years",
+    "id": 648,
+    "image_alt": null,
+    "image_credit": null,
+    "image_url": null,
+    "importance": 5,
+    "is_blindspot": true,
+    "mark": "Unconfirmed",
+    "meta_description": null,
+    "missed_groups": "Asian outlets, Russian state outlets, Local newsrooms, Witness sources",
+    "picked_date": null,
+    "published_date": "2026-12-16",
+    "region_group": "Western",
+    "site_pick": false,
+    "source_name": "www.usatoday.com",
+    "source_type": "outlet",
+    "source_url": "https://www.usatoday.com/story/news/nation/2026/12/16/tiny-shrew-becomes-first-new-us-land-mammal-in-8-decades/93263445007/",
+    "summary": "Researchers have identified a previously unknown land mammal in the United States for the first time in more than 80 years, a tiny shrew found in Colorado's San Juan Mountains. The Miipʉvʉchi shrew is about 3 inches long and weighs less than a nickel, and a University of Colorado Boulder team led by Christy McCain confirmed it was a new species.",
+    "verification_note": "Could not be checked — the snippet reports confirmation by university researchers but reaches no primary study or document."
+   }
+  ]
+ }
+}

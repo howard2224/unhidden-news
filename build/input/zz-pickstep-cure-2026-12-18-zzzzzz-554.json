@@ -1,0 +1,34 @@
+{
+ "data": {
+  "articles": [
+   {
+    "aim_attention": false,
+    "beat": "Good News",
+    "commentary": "A first treatment for a rare disorder affecting very young children matters far more than the trophy story sharing the page with it. Both were left to a small good-news shortlist rather than the big feeds, because apparently good news does not trend, which says more about the feeds than the news.",
+    "country": "United States",
+    "covered_by": "theupbeatdaily.com",
+    "created_at": "2026-12-14T13:16:55.395Z",
+    "fetched_at": "2026-12-14T13:16:55.395Z",
+    "headline": "Plus 10: Ten More Good-News Stories · Dec 14, 2026",
+    "id": 554,
+    "image_alt": "An aerial view of Ohio Stadium in Columbus, the horseshoe stands empty around the green field marked Ohio State, with the river and campus buildings beyond.",
+    "image_credit": "Lectrician2, via Wikimedia Commons",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ohio%20Stadium%20Aerial.jpg?width=1280",
+    "importance": 6,
+    "is_blindspot": true,
+    "mark": "Unconfirmed",
+    "meta_description": null,
+    "missed_groups": "Western outlets, Asian outlets, Latin American outlets, Local newsrooms",
+    "picked_date": "2026-12-18",
+    "published_date": "2026-12-14",
+    "region_group": "Independent / Alt",
+    "site_pick": true,
+    "source_name": "theupbeatdaily.com",
+    "source_type": "outlet",
+    "source_url": "https://theupbeatdaily.com/issues/2026-12-14-plus10",
+    "summary": "This shortlist for the 14 December 2026 issue includes Ohio State receiver Jeremiah Smith winning the Heisman Trophy and the FDA approving Kindosys as the first treatment for PDCD, a rare energy disorder affecting infants and young children.",
+    "verification_note": "Could not be checked — the snippet lists the Heisman result and an FDA approval but reaches no primary record for either."
+   }
+  ]
+ }
+}

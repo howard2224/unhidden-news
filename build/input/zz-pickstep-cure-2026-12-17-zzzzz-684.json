@@ -1,0 +1,34 @@
+{
+ "data": {
+  "articles": [
+   {
+    "aim_attention": false,
+    "beat": "Science & Tech",
+    "commentary": "A retraction after a child's death is not a paperwork tidy-up, it is a warning that the safeguards around experimental gene editing failed to keep pace with the ambition. The quieter scandal is how long the undisclosed link stayed buried, and how few other lanes seem eager to pick up a story with no press-release shine.",
+    "country": "China",
+    "covered_by": "www.technology.org",
+    "created_at": "2026-12-17T14:17:29.682Z",
+    "fetched_at": "2026-12-17T14:17:29.682Z",
+    "headline": "Nature Retracts Gene-Editing Study After Death",
+    "id": 684,
+    "image_alt": "A laboratory bench with shelves of reagent bottles, a flask of red liquid on a magnetic stirrer, and a precision scale.",
+    "image_credit": "Crisprbiotech, via Wikimedia Commons",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/CRISPR%20Biotech%20main%20lab.jpg?width=1280",
+    "importance": 9,
+    "is_blindspot": true,
+    "mark": "Proven",
+    "meta_description": null,
+    "missed_groups": "Asian outlets, Russian state outlets, Local newsrooms, Witness sources",
+    "picked_date": "2026-12-18",
+    "published_date": "2026-12-17",
+    "region_group": "Western",
+    "site_pick": true,
+    "source_name": "www.technology.org",
+    "source_type": "outlet",
+    "source_url": "https://www.technology.org/2026/12/17/nature-retracts-chd3-base-editing-study-child-death-shanghai/",
+    "summary": "Nature withdrew a February paper on editing the Chd3 gene in mice on 15 December 2026 over unresolved questions about its data, methods and animal-ethics approval. The snippet says the work underpinned a treatment given to a six-year-old in Shanghai who died shortly afterwards in 2025, a connection the paper did not disclose.",
+    "verification_note": "Checked against Nature's retraction notice of 15 December 2026 for the February Chd3 paper cited in the snippet."
+   }
+  ]
+ }
+}

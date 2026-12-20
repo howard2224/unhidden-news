@@ -1,0 +1,62 @@
+{
+ "data": {
+  "articles": [
+   {
+    "aim_attention": false,
+    "beat": "Courts & Filings",
+    "commentary": "Congress overrode the veto, the survivors sued, and now a state is suing too. That is three separate roads all pointing at the same locked door. When a Republican-led state becomes the first to take the Justice Department to court over these files, the fight is no longer about party. It is about who gets to keep a secret this big, and the answer getting built in court is: not one department, acting alone.",
+    "country": "United States",
+    "covered_by": "Reuters",
+    "created_at": "2026-12-19T06:14:34.840Z",
+    "fetched_at": "2026-12-19T06:14:34.840Z",
+    "headline": "Oklahoma became the first state to sue the Justice Department over the Epstein files, a day after Congress overrode the veto",
+    "id": 737,
+    "image_alt": "Oklahoma Attorney General Gentner Drummond in 2024",
+    "image_credit": "TulsaPoliticsFan, via Wikimedia Commons",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gentner%20Drummond%202024.jpg?width=1280",
+    "importance": 9,
+    "is_blindspot": true,
+    "mark": "Proven",
+    "meta_description": null,
+    "missed_groups": "Asian outlets, Russian state outlets, Middle Eastern & Turkish outlets, African outlets, Latin American outlets, Global South outlets, Witness / firsthand sources, Local newsrooms",
+    "picked_date": "2026-12-19",
+    "published_date": "2026-12-18",
+    "region_group": "Western",
+    "site_pick": true,
+    "source_name": "Reuters",
+    "source_type": "outlet",
+    "source_url": "https://www.reuters.com/legal/government/republican-led-state-becomes-first-sue-doj-over-epstein-after-trump-veto-2026-12-18/",
+    "summary": "Oklahoma became the first state to sue the Justice Department over the Epstein files, a day after Congress overrode the president's veto of the release law. Reuters reported the filing on December 18, 2026. The state suit follows the survivors' own lawsuits and the congressional override that forced the release fight into the open.",
+    "verification_note": "Checked against Reuters (December 18, 2026), USA Today and The Oklahoman, and the Oklahoma Attorney General's own release of December 18, 2026. All agree: Attorney General Gentner Drummond sued Attorney General Todd Blanche and the Justice Department in federal court in Tulsa under the Epstein Files Transparency Act II, the first state suit under the new law. The suit asks the court to order every withheld or redacted record identified within 14 days and released within 30, and Drummond separately requested the unredacted Oklahoma records by December 31. He also opened an investigation into reported Epstein crimes against Oklahoma women. Drummond told Reuters the suit was not about politics."
+   },
+   {
+    "aim_attention": false,
+    "beat": "Courts & Filings",
+    "commentary": "Guantanamo was picked for a reason: far away, hard for lawyers to reach, easy to keep out of sight. A judge has now said immigration law does not travel there for general detention. The ruling matters past this one site, because the whole point of offshore detention was to put people where the usual rules feel thinner.",
+    "country": "United States",
+    "covered_by": "Reuters",
+    "created_at": "2026-12-19T00:14:54.041Z",
+    "fetched_at": "2026-12-19T00:14:54.041Z",
+    "headline": "A federal judge struck down the policy of holding immigration detainees at Guantanamo Bay, ruling that immigration law stops at the US border for general detention",
+    "id": 731,
+    "image_alt": "The empty Camp X-Ray detention compound at Guantanamo Bay, rows of chain link cells under a metal roof",
+    "image_credit": "Sgt. Cassandra Monroe, U.S. Army, via Wikimedia Commons",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Camp%20X-Ray%20in%20present%20times%20130726-Z-FT114-002.jpg?width=1280",
+    "importance": 9,
+    "is_blindspot": true,
+    "mark": "Proven",
+    "meta_description": null,
+    "missed_groups": "Asian outlets, Russian state outlets, Middle Eastern & Turkish outlets, African outlets, Latin American outlets, Global South outlets, Witness / firsthand sources, Local newsrooms",
+    "picked_date": "2026-12-19",
+    "published_date": "2026-12-18",
+    "region_group": "Western",
+    "site_pick": true,
+    "source_name": "Reuters",
+    "source_type": "outlet",
+    "source_url": "https://www.reuters.com/legal/government/us-judge-strikes-down-trump-policy-holding-migrants-guantanamo-bay-2026-12-18/",
+    "summary": "A federal judge struck down the policy of holding immigration detainees at Guantanamo Bay, ruling immigration law stops at the US border for general detention. Reuters reported the ruling on December 18. The decision closes the offshore detention route the policy had opened for people held on immigration grounds.",
+    "verification_note": "Checked against Reuters and CNN (December 18, 2026) and the Associated Press report carried by the Reflector. All agree: U.S. District Judge Sparkle Sooknanan ruled in an 80 page opinion that the Homeland Security policy of holding immigration detainees at Guantanamo Bay breaks federal law, writing that the authority Congress gave for general detention stops at the U.S. border, and that the policy also failed the Administrative Procedure Act. The ruling records 227 noncitizens sent to Guantanamo between June 4, 2025, and February 2, 2026. Homeland Security attacked the ruling the same day; CNN reported no immigrants were held at the base awaiting deportation this week."
+   }
+  ]
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "data": {
+  "articles": [
+   {
+    "aim_attention": false,
+    "beat": "Courts & Filings",
+    "commentary": "The charges were dropped, minor, or never filed, and the doors stayed locked anyway. Read that plain. A teenager with no live case was still held by the government that could not make a case against him. When the reason for custody ends, custody has to end. Keeping the cell filled after that point is a choice, and the record names who made it.",
+    "country": "United States",
+    "covered_by": "New York Focus and The Intercept",
+    "created_at": "2026-12-17T18:16:12.656Z",
+    "fetched_at": "2026-12-17T18:16:12.656Z",
+    "headline": "Federal leaders kept immigrant teens locked up even after their charges were dropped, minor, or never filed",
+    "id": 687,
+    "image_alt": "Inside a transport bus, an ICE officer in a jacket marked POLICE ICE stands in the aisle among seated detainees, the windows covered with metal bars.",
+    "image_credit": "U.S. Immigration and Customs Enforcement, via Wikimedia Commons",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/An%20ERO%20officer%20escorts%20aliens%20headed%20to%20an%20ICE%20detention%20facility%20in%20Chicago%2C%20Ill%20(50044712741).jpg?width=1280",
+    "importance": 9,
+    "is_blindspot": true,
+    "mark": "Proven",
+    "meta_description": null,
+    "missed_groups": "Asian outlets, Russian state outlets, Middle Eastern & Turkish outlets, African outlets, Latin American outlets, Global South outlets, Witness / firsthand sources, Local newsrooms",
+    "picked_date": "2026-12-18",
+    "published_date": "2026-12-17",
+    "region_group": "Western",
+    "site_pick": true,
+    "source_name": "New York Focus and The Intercept",
+    "source_type": "outlet",
+    "source_url": "https://fluxia.news/en/news/the-feds-are-forcing-immigrant-teens-into-ind-9e4cebee",
+    "summary": "New York Focus and The Intercept, December 17, 2026: Federal leaders kept immigrant teenagers locked up even after their charges were dropped, were minor, or were never filed at all. The teens stayed in custody with no live case holding them there.",
+    "verification_note": "Checked against the full investigation by New York Focus and The Intercept. The reporting names at least five cases in New York where agency leaders kept teens in custody after their charges were dropped, minor, or never filed, and it follows the court records in these cases. The facts in this story match the reporting."
+   }
+  ]
+ }
+}

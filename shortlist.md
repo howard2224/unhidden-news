@@ -1,6 +1,6 @@
-# Unhidden News shortlist 2026-12-20T00:53Z
+# Unhidden News shortlist 2026-12-20T06:10Z
 
-Made 2026-12-20T00:53:10Z by the rules in `pipeline/rules.json` (no AI). 30 of 263 new finds. Full instructions: `PICKS.md` on the `main` branch.
+Made 2026-12-20T06:10:04Z by the rules in `pipeline/rules.json` (no AI). 30 of 240 new finds. Full instructions: `PICKS.md` on the `main` branch.
 
 ## Your job: pick up to 12 stories, best first
 
@@ -55,17 +55,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 
 ## Candidates (rule rank order, most hidden first)
 
-### 1. 2027 Politics Watch: NDC survives court challenge as INEC, parties face fresh election concerns
-- key: `2d89a52b8dd620ca`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-19T17:20:30Z
-- carried by: Premium Times
-- link: https://www.premiumtimesng.com/news/headlines/933624-2027-politics-watch-ndc-survives-court-challenge-as-inec-parties-face-fresh-election-concerns.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2026/10/Mapping_Herbert_Wigwe_compressed-768x429.png
-- rule score: 11 (tier +4, controversy words +2, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: The top political stories include the APC’s call for an investigation into Mr Obi following a PREMIUM TIMES report on his asset declarations. Other developments include President Bola Tinubu’s cancellation of his scheduled Kano visit due to adverse weather, a planned petition by Yiaga Africa over campaign fundraising pledges, and concerns over the low representation of women in major parties’ presidential campaign structures The post 2027 Politics Watch: NDC survives court challenge as INEC, parties face fresh election concerns appeared first on Premium Times Nigeria .
-
-### 2. EXCLUSIVE: How Peter Obi declared fake bank account to Code of Conduct Bureau
+### 1. EXCLUSIVE: How Peter Obi declared fake bank account to Code of Conduct Bureau
 - key: `13add701a219faac`
 - source: Premium Times (ground), beat World & Underreported, published 2026-12-18T06:30:53Z
 - carried by: Premium Times
@@ -75,7 +65,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: PREMIUM TIMES first became aware of the fake Peter Obi Account during its 2021 Pandora Papers investigation, which exposed the politician's secret multi-million offshore assets. The post EXCLUSIVE: How Peter Obi declared fake bank account to Code of Conduct Bureau appeared first on Premium Times Nigeria .
 
-### 3. Nigerian National Charged with Three Counts of Naturalization Fraud
+### 2. Nigerian National Charged with Three Counts of Naturalization Fraud
 - key: `4c95df050cd5eaa6`
 - source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-19T12:00:00Z
 - carried by: U.S. Department of Justice
@@ -85,7 +75,37 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: A federal grand jury in the Northern District of Georgia returned a three-count criminal indictment charging Oluwole Dominic Olomo, a Nigerian National, with one count of unlawful procurement of naturalization and two counts of unlawful procurement of naturalization by an ineligible person, announced the Justice Department.
 
-### 4. MACC probes diplomat over RM45m Nepal scandal, status of two businesspersons unclear
+### 3. 'Four hours and you're inside': Hamzah's remark amounts to political intimidation, says Mahfuz
+- key: `7615cbd1fefc5fb8`
+- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-20T05:42:01Z
+- carried by: Malaysiakini
+- link: https://www.malaysiakini.com/news/916869-four-hours-and-youre-inside-hamzahs-remark-amounts-to-political-intimidation-says-mahfuz
+- photo: https://s.malaysiakini.com/i/LP1P9alXB0y911CwdT3NWRbzqHw=/900x0/filters:strip_exif()/file/attachments/orphans/B45324234_298457.jpg
+- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Punishment can only be handed down after guilt is proven in court - Amanah leader.
+
+### 4. Higher cyber threat level demands more comprehensive preparedness - expert
+- key: `5bd6ac6892d6c6d4`
+- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-20T04:30:00Z
+- carried by: Malaysiakini
+- link: https://www.malaysiakini.com/news/916860-higher-cyber-threat-level-demands-more-comprehensive-preparedness-expert
+- photo: https://s.malaysiakini.com/i/zk1OBDd3ZR-A69nG9nHujIu6vAw=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2024/08/11ff45506635c6edb955e49b3d16c4a1.jpg
+- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: It follows a series of 'Black October' incidents which saw more critical vulnerabilities exploited via AI abuse.
+
+### 5. 2027 Politics Watch: NDC survives court challenge as INEC, parties face fresh election concerns
+- key: `2d89a52b8dd620ca`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-19T17:20:30Z
+- carried by: Premium Times
+- link: https://www.premiumtimesng.com/news/headlines/933624-2027-politics-watch-ndc-survives-court-challenge-as-inec-parties-face-fresh-election-concerns.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2026/10/Mapping_Herbert_Wigwe_compressed-768x429.png
+- rule score: 10 (tier +4, controversy words +2, few outlets +2, fresh +1, photo +1)
+- status: Unconfirmed until checked
+- text: The top political stories include the APC’s call for an investigation into Mr Obi following a PREMIUM TIMES report on his asset declarations. Other developments include President Bola Tinubu’s cancellation of his scheduled Kano visit due to adverse weather, a planned petition by Yiaga Africa over campaign fundraising pledges, and concerns over the low representation of women in major parties’ presidential campaign structures The post 2027 Politics Watch: NDC survives court challenge as INEC, parties face fresh election concerns appeared first on Premium Times Nigeria .
+
+### 6. MACC probes diplomat over RM45m Nepal scandal, status of two businesspersons unclear
 - key: `92e6ed9211dde5e9`
 - source: Malaysiakini (ground), beat World & Underreported, published 2026-12-19T12:00:00Z
 - carried by: Malaysiakini
@@ -95,7 +115,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: A court case in Nepal implicates the diplomat in alleged unlawful fee collection from migrant workers.
 
-### 5. High Court dismisses RM30m suit against businessperson, wife
+### 7. High Court dismisses RM30m suit against businessperson, wife
 - key: `d3f954a8ae02ac8e`
 - source: Malaysiakini (ground), beat World & Underreported, published 2026-12-18T12:26:03Z
 - carried by: Malaysiakini
@@ -105,7 +125,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: No merit in plaintiffs' fraud claims against Vinod and Yap, judge rules.
 
-### 6. French Prosecutors Seek Four-Year Suspended Sentence for Vincent Bolloré in Bribery Trial
+### 8. French Prosecutors Seek Four-Year Suspended Sentence for Vincent Bolloré in Bribery Trial
 - key: `6b1f8074eec13a21`
 - source: OCCRP (investigative), beat Money & Power, published 2026-12-18T14:46:00Z
 - carried by: OCCRP
@@ -115,7 +135,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Tried in Paris 13 years after a judicial investigation opened, Bolloré and two former executives faced allegations tied to electoral campaign services and a favorable port concession in Togo, plus related breach-of-trust allegations in Guinea.
 
-### 7. Two Charged in $21M Tax Refund Fraud Scheme
+### 9. Two Charged in $21M Tax Refund Fraud Scheme
 - key: `f56d5acae8f3d655`
 - source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-18T12:00:00Z
 - carried by: U.S. Department of Justice
@@ -125,57 +145,27 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: A federal grand jury in the Eastern District of New York charged Ninti El-Bey, of Charlotte, North Carolina, and Dexter Nigel Glasgow, of East Orange, New Jersey, with crimes related to their conspiracy to defraud the United States by seeking fraudulent tax refunds, according to an indictment that was unsealed today.
 
-### 8. Most surveyed residents unsure or opposed to Johor mine, despite EIA's 'positive' view
-- key: `8a0f35b5a97d60ca`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-20T00:20:00Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/916835-most-surveyed-residents-unsure-or-opposed-to-johor-mine-despite-eias-positive-view
-- photo: https://s.malaysiakini.com/i/ME5Vt7OPinrdS06uU7Nx81ss6xc=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2024/08/ecb2b2771ddfedee70b564dafb70c69f.jpg
+### 10. How artist June Digan turns childhood nostalgia into everyday art
+- key: `97692eb1e53fbb71`
+- source: Rappler (ground), beat World & Underreported, published 2026-12-20T05:10:39Z
+- carried by: Rappler
+- link: https://www.rappler.com/people/artists/june-digan-childhood-nostalgia-everyday-art/
+- photo: https://www.rappler.com/tachyon/2026/12/Artist-June-Digan-2-.jpg
 - rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
-- text: 667-page report details concerns over water pollution, wildlife, and Orang Asli livelihoods.
+- text: From childhood coloring books to everyday bread bags, visual artist June Digan turns simple neighborhood memories into art that families, including her own, can hold in their hands
 
-### 9. Cuba calls U.S. policy "criminally aggressive"; Salvadoran government buried bodies of prisoners in mass graves; Raoni Metuktire, Indigenous leader in Brazil, dies at 94
-- key: `a08031fbe84acafc`
-- source: Drop Site News (investigative), beat World & Underreported, published 2026-12-19T14:02:11Z
-- carried by: Drop Site News
-- link: https://www.dropsitenews.com/p/cuba-united-states-el-salvador-prisoners-mass-graves-raoni-metuktire
-- photo: https://substackcdn.com/image/fetch/$s_!DQxp!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F815e04d7-d0c8-4ce6-a3d5-694c5bf59c73_5787x3858.jpeg
-- rule score: 9 (tier +3, hidden words +1, few outlets +2, fresh +2, photo +1)
+### 11. Built and bought in: How UP turned transferees into a UAAP dynasty
+- key: `32c19e80d485237a`
+- source: Rappler (ground), beat World & Underreported, published 2026-12-20T03:52:33Z
+- carried by: Rappler
+- link: https://www.rappler.com/people/athletes/up-fighting-maroons-transferees-dynasty-uaap-men-basketball/
+- photo: https://www.rappler.com/tachyon/2026/12/UAAP-89-MBB-Finals-G3-FEU-vs-UP-REY-REMOGAT-December-19-2026.jpg
+- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
-- text: Drop Site Latin America: December 19, 2026
+- text: ‘We deal with the cards we are handed,’ says UP dynasty architect Goldwin Monteverde as the Fighting Maroons build on years of effort on the way to their third UAAP title in six years
 
-### 10. Peter Obi concocted, declared 10-digit account to CCB years before banks adopted NUBAN
-- key: `271e17525a6fd9f4`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-19T11:58:40Z
-- carried by: Premium Times
-- link: https://www.premiumtimesng.com/news/top-news/933567-peter-obi-concocted-declared-10-digit-account-to-ccb-years-before-banks-adopted-nuban.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2026/09/1004199605-e1790530084633.jpg
-- rule score: 9 (tier +4, controversy words +1, few outlets +2, fresh +1, photo +1)
-- status: Unconfirmed until checked
-- text: Peter Obi declared account number 2280700013 in Fidelity Bank. An investigation shows the account never existed. The post Peter Obi concocted, declared 10-digit account to CCB years before banks adopted NUBAN appeared first on Premium Times Nigeria .
-
-### 11. Journalist's latest book revisits 1MDB, China's alleged influence
-- key: `64210445fc3cd6c2`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-18T23:00:00Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/916754-journalists-latest-book-revisits-1mdb-chinas-alleged-influence
-- photo: https://s.malaysiakini.com/i/iHEHX3lXLybH67ZPdoBT25O6hd8=/900x0/filters:strip_exif()/file/attachments/orphans/34534534534_949400.jpg
-- rule score: 9 (tier +4, controversy words +2, few outlets +2, photo +1)
-- status: Unconfirmed until checked
-- text: Rewcastle-Brown revisits the scandal with additional information from investigations and court proceedings.
-
-### 12. “Hard to Put into Words”: Richard Glossip’s 30-Year Nightmare Is Over
-- key: `e90292ca2dd5dbcd`
-- source: The Intercept (investigative), beat Money & Power, published 2026-12-19T16:47:22Z
-- carried by: The Intercept
-- link: https://theintercept.com/2026/12/19/death-penalty-richard-glossip-final-sentence/
-- photo: https://theintercept.com/wp-content/uploads/2026/12/signal-2026-12-18-17-37-24-128-e1797633826151.jpg?fit=2048%2C1024
-- rule score: 8 (tier +3, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: After an emotional hearing where he was given time served, Glossip described his plea deal as “an act of survival.” The post “Hard to Put into Words”: Richard Glossip’s 30-Year Nightmare Is Over appeared first on The Intercept .
-
-### 13. Los Angeles Woman Pleads Guilty to $9M Laboratory Testing Fraud Targeting Medicare
+### 12. Los Angeles Woman Pleads Guilty to $9M Laboratory Testing Fraud Targeting Medicare
 - key: `bb287e6b65e73d2c`
 - source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-18T12:00:00Z
 - carried by: U.S. Department of Justice
@@ -185,7 +175,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: A Los Angeles woman pleaded guilty today to engaging in a $9 million laboratory testing fraud in which she falsified medical professionals’ signatures to facilitate a laboratory’s false claims to Medicare.
 
-### 14. Dog and Human Behavior Come From the Same Genes, Scientists Discover
+### 13. Dog and Human Behavior Come From the Same Genes, Scientists Discover
 - key: `7f6831d14f2e0488`
 - source: 404 Media (investigative), beat Science & Tech, published 2026-12-19T12:00:00Z
 - carried by: 404 Media
@@ -194,6 +184,16 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - rule score: 7 (tier +3, few outlets +2, fresh +1, photo +1)
 - status: Unconfirmed until checked
 - text: Scientists observed the behavior of more than 1,000 retrievers, and then sequenced their genomes. The results reveal correlations between genes governing human and dog personality traits.
+
+### 14. Donate to ICIJ
+- key: `517cae5fa534e9b4`
+- source: ICIJ (investigative), beat Money & Power, published unknown
+- carried by: ICIJ
+- link: https://www.icij.org/donate/
+- photo: https://media.icij.org/uploads/2023/12/Give.jpg
+- rule score: 8 (tier +3, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Support our journalism.
 
 ### 15. Reclaiming Control: We’ve Launched a Zine!
 - key: `c8d56e893947b8a0`
@@ -205,15 +205,15 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: We’ve launched a zine ! That might sound like an anachronism at a time when all our essential services are being moved online—but this is exactly why we’re doing it. The zine was first presented earlier this year in collaboration with LUkmA at the " Privacy Index " exhibition in London, which tracked surveillance from lens-based observations to its contemporary form. The exhibition asked those attending to recognize patterns of self-censorship in the surveillance-heavy world, and explored what refusal will look like. Within that context, we created a zine to help walk you through a few simple steps that can go a long way in refusing these systems, protecting your privacy, and building an online space that feels as free and safe as speaking with people close to you in real life. The zine walks you through taking back control when: Sending messages online Posting on social media Online...
 
-### 16. From AI to Imperial Decline, Infrastructure Tells the Story
-- key: `55b018927951eadf`
-- source: The Intercept (investigative), beat Money & Power, published 2026-12-19T11:00:00Z
+### 16. “Hard to Put into Words”: Richard Glossip’s 30-Year Nightmare Is Over
+- key: `e90292ca2dd5dbcd`
+- source: The Intercept (investigative), beat Money & Power, published 2026-12-19T16:47:22Z
 - carried by: The Intercept
-- link: https://theintercept.com/2026/12/19/us-infrastructure-outages-ai-decline/
-- photo: https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2308197587-e1797289226107.jpg?fit=5345%2C2673
+- link: https://theintercept.com/2026/12/19/death-penalty-richard-glossip-final-sentence/
+- photo: https://theintercept.com/wp-content/uploads/2026/12/signal-2026-12-18-17-37-24-128-e1797633826151.jpg?fit=2048%2C1024
 - rule score: 7 (tier +3, few outlets +2, fresh +1, photo +1)
 - status: Unconfirmed until checked
-- text: Infrastructure is everything. It’s also the biggest elephant in the room. The post From AI to Imperial Decline, Infrastructure Tells the Story appeared first on The Intercept .
+- text: After an emotional hearing where he was given time served, Glossip described his plea deal as “an act of survival.” The post “Hard to Put into Words”: Richard Glossip’s 30-Year Nightmare Is Over appeared first on The Intercept .
 
 ### 17. Washington State Man Sentenced for Receipt and Distribution of Child Sexual Abuse Material
 - key: `85f0c62d0806a6ea`
@@ -225,15 +225,15 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Jay W. Finch, 59, was sentenced to 17 years in prison and lifetime supervised release for distribution, receipt, and possession of child sexual abuse material (CSAM).
 
-### 18. “We’re Not Going to Lose Any Fight”: Inside the Mind of the Border Patrol Agent Who Shot a Chicago Woman
-- key: `a575f1bc96d9679e`
-- source: ProPublica (investigative), beat Money & Power, published 2026-12-19T10:00:00Z
-- carried by: ProPublica
-- link: https://www.propublica.org/article/border-patrol-agent-charles-exum-marimar-martinez-chicago
-- photo: https://www.propublica.org/wp-content/uploads/2026/12/AP26025564302490-SOCIAL_maxHeight_3000_maxWidth_3000.jpg?resize=2000,1050
+### 18. From AI to Imperial Decline, Infrastructure Tells the Story
+- key: `55b018927951eadf`
+- source: The Intercept (investigative), beat Money & Power, published 2026-12-19T11:00:00Z
+- carried by: The Intercept
+- link: https://theintercept.com/2026/12/19/us-infrastructure-outages-ai-decline/
+- photo: https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2308197587-e1797289226107.jpg?fit=5345%2C2673
 - rule score: 7 (tier +3, few outlets +2, fresh +1, photo +1)
 - status: Unconfirmed until checked
-- text: The post “We’re Not Going to Lose Any Fight”: Inside the Mind of the Border Patrol Agent Who Shot a Chicago Woman appeared first on ProPublica .
+- text: Infrastructure is everything. It’s also the biggest elephant in the room. The post From AI to Imperial Decline, Infrastructure Tells the Story appeared first on The Intercept .
 
 ### 19. Senegalese Businessman Pleads Guilty to Bribing Foreign Government Official for Lucrative Land Grant
 - key: `04988d409d4f2839`
@@ -245,15 +245,15 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Amadou Kane Diallo, 47, a national of Senegal and former resident of Orange County, California, pleaded guilty to one count of violating the Foreign Corrupt Practices Act (FCPA) for paying bribes to Senegalese government officials to obtain a grant of land in Senegal worth millions of dollars.
 
-### 20. Belgium Seizes Up to 6,500 Artworks in Forgery Probe
-- key: `b84320332c113c2c`
-- source: OCCRP (investigative), beat Money & Power, published 2026-12-18T15:30:00Z
-- carried by: OCCRP
-- link: https://www.occrp.org/en/news/belgium-seizes-up-to-6500-artworks-in-forgery-probe
-- photo: https://www.occrp.org/processed/containers/assets/belgian-police.jpg/67063bd75e29271efdef5d5126dabba0/belgian-police.jpg
-- rule score: 7 (tier +3, controversy words +1, few outlets +2, photo +1)
+### 20. “We’re Not Going to Lose Any Fight”: Inside the Mind of the Border Patrol Agent Who Shot a Chicago Woman
+- key: `a575f1bc96d9679e`
+- source: ProPublica (investigative), beat Money & Power, published 2026-12-19T10:00:00Z
+- carried by: ProPublica
+- link: https://www.propublica.org/article/border-patrol-agent-charles-exum-marimar-martinez-chicago
+- photo: https://www.propublica.org/wp-content/uploads/2026/12/AP26025564302490-SOCIAL_maxHeight_3000_maxWidth_3000.jpg?resize=2000,1050
+- rule score: 7 (tier +3, few outlets +2, fresh +1, photo +1)
 - status: Unconfirmed until checked
-- text: Experts examining a Picasso exhibition in northwestern France found that nearly every piece they inspected was fake, prompting raids in Belgium that uncovered thousands of artworks and blank certificates of authenticity.
+- text: The post “We’re Not Going to Lose Any Fight”: Inside the Mind of the Border Patrol Agent Who Shot a Chicago Woman appeared first on ProPublica .
 
 ### 21. Virginia Man Pleads Guilty to Helping Steal Kuwaiti Government Health Care Funds
 - key: `de21ad447896900c`
@@ -265,7 +265,17 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Hussein Fadl Osman, 66, formerly of Falls Church, Virginia, and a naturalized U.S. citizen pleaded guilty to a money laundering conspiracy involving the theft of health care funds managed by the State of Kuwait Embassy to the United States in Washington, D.C.
 
-### 22. Heart researcher who won retraction reversal continues legal fight against university
+### 22. Belgium Seizes Up to 6,500 Artworks in Forgery Probe
+- key: `b84320332c113c2c`
+- source: OCCRP (investigative), beat Money & Power, published 2026-12-18T15:30:00Z
+- carried by: OCCRP
+- link: https://www.occrp.org/en/news/belgium-seizes-up-to-6500-artworks-in-forgery-probe
+- photo: https://www.occrp.org/processed/containers/assets/belgian-police.jpg/67063bd75e29271efdef5d5126dabba0/belgian-police.jpg
+- rule score: 7 (tier +3, controversy words +1, few outlets +2, photo +1)
+- status: Unconfirmed until checked
+- text: Experts examining a Picasso exhibition in northwestern France found that nearly every piece they inspected was fake, prompting raids in Belgium that uncovered thousands of artworks and blank certificates of authenticity.
+
+### 23. Heart researcher who won retraction reversal continues legal fight against university
 - key: `8efc2b0ec4d231b2`
 - source: Retraction Watch (independent), beat Science & Tech, published 2026-12-18T21:22:21Z
 - carried by: Retraction Watch
@@ -275,7 +285,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: A University of Pittsburgh researcher who fought to have his retraction overturned — and prevailed — says the nearly 7-year legal battle to clear his name is far from over. The university stripped cardiologist Norman Wang of his role as a fellowship director and restricted his teaching roles following backlash from a 2020 article he … Continue reading Heart researcher who won retraction reversal continues legal fight against university
 
-### 23. Flock To Delete Records That Show What Cops Use Flock For
+### 24. Flock To Delete Records That Show What Cops Use Flock For
 - key: `f26c40d5f9c88ec9`
 - source: 404 Media (investigative), beat Science & Tech, published 2026-12-18T19:57:34Z
 - carried by: 404 Media
@@ -285,7 +295,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The move is to comply with individual state law, but the deletion will impact all records held by Flock which show communities what cops are using the ALPR cameras for.
 
-### 24. Behind the Blog: Internet Road Rage
+### 25. Behind the Blog: Internet Road Rage
 - key: `403707ebf5f69863`
 - source: 404 Media (investigative), beat Science & Tech, published 2026-12-18T17:50:58Z
 - carried by: 404 Media
@@ -294,16 +304,6 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - rule score: 6 (tier +3, few outlets +2, photo +1)
 - status: Unconfirmed until checked
 - text: Who gets invited to the White House, and who gets raided by the FBI?
-
-### 25. SEC Rescinds Regulation NMS Rules 611 and 610(e)
-- key: `23c315e3cbccb649`
-- source: SEC (primary), beat Money & Power, published 2026-12-18T21:12:39Z
-- carried by: SEC
-- link: https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e
-- photo: https://www.sec.gov/files/styles/open_graph/public/images/social-media-card-press-release.png?itok=1Ho6-daG
-- rule score: 6 (tier +3, few outlets +2, photo +1)
-- status: Unconfirmed until checked
-- text: The Securities and Exchange Commission today adopted amendments to rescind Rules 611 and 610(e) of Regulation NMS.Rule 611 of Regulation NMS restricted trade-throughs for all national market system stocks. Rule 610(e) contains restrictions on locking and…
 
 ### 26. South Carolina County Bypasses Moratorium, Approves 3 New Data Centers
 - key: `20d8596f27f94738`
@@ -315,15 +315,15 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Citizens turned out wearing Santa hats in Spartanburg to demand the county council stop three data canter projects.
 
-### 27. Massachusetts Regulators Consider Reforms to Sports Betting VIP Programs
-- key: `440b65b57b6f52ee`
-- source: ProPublica (investigative), beat Money & Power, published 2026-12-18T20:50:00Z
-- carried by: ProPublica
-- link: https://www.propublica.org/article/massachusetts-gaming-commission-reform-proposal-sports-betting
-- photo: https://www.propublica.org/wp-content/uploads/2026/12/toned260528_Park_Tennis_Spurs.01_57_37_04.Still002.jpg?resize=2000,1333
+### 27. SEC Rescinds Regulation NMS Rules 611 and 610(e)
+- key: `23c315e3cbccb649`
+- source: SEC (primary), beat Money & Power, published 2026-12-18T21:12:39Z
+- carried by: SEC
+- link: https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e
+- photo: https://www.sec.gov/files/styles/open_graph/public/images/social-media-card-press-release.png?itok=1Ho6-daG
 - rule score: 6 (tier +3, few outlets +2, photo +1)
 - status: Unconfirmed until checked
-- text: The post Massachusetts Regulators Consider Reforms to Sports Betting VIP Programs appeared first on ProPublica .
+- text: The Securities and Exchange Commission today adopted amendments to rescind Rules 611 and 610(e) of Regulation NMS.Rule 611 of Regulation NMS restricted trade-throughs for all national market system stocks. Rule 610(e) contains restrictions on locking and…
 
 ### 28. Jaime Castle and Patricia Mentas
 - key: `df039b355cd535b0`

@@ -1,38 +1,10 @@
 {
-  "shortlist_id": "2026-12-20T00:53Z",
-  "made_at": "2026-12-20T00:53:10Z",
+  "shortlist_id": "2026-12-20T06:10Z",
+  "made_at": "2026-12-20T06:10:04Z",
   "pick_count": 12,
   "how_to_pick": "Read PICKS.md on the main branch. Pick up to pick_count stories, best first, write picks.json on the news-picks branch, add a line to PICKS-LOG.md there, push.",
-  "candidate_count": 263,
+  "candidate_count": 240,
   "candidates": [
-    {
-      "key": "2d89a52b8dd620ca",
-      "title": "2027 Politics Watch: NDC survives court challenge as INEC, parties face fresh election concerns",
-      "text": "The top political stories include the APC’s call for an investigation into Mr Obi following a PREMIUM TIMES report on his asset declarations. Other developments include President Bola Tinubu’s cancellation of his scheduled Kano visit due to adverse weather, a planned petition by Yiaga Africa over campaign fundraising pledges, and concerns over the low representation of women in major parties’ presidential campaign structures The post 2027 Politics Watch: NDC survives court challenge as INEC, parties face fresh election concerns appeared first on Premium Times Nigeria .",
-      "source": "Premium Times",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-19T17:20:30Z",
-      "url": "https://www.premiumtimesng.com/news/headlines/933624-2027-politics-watch-ndc-survives-court-challenge-as-inec-parties-face-fresh-election-concerns.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/10/Mapping_Herbert_Wigwe_compressed-768x429.png",
-      "carried_by": [
-        "Premium Times"
-      ],
-      "rule_score": 11,
-      "why_ranked": {
-        "tier": 4,
-        "controversy words": 2,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
     {
       "key": "13add701a219faac",
       "title": "EXCLUSIVE: How Peter Obi declared fake bank account to Code of Conduct Bureau",
@@ -78,6 +50,90 @@
       "why_ranked": {
         "tier": 3,
         "controversy words": 3,
+        "few outlets": 2,
+        "fresh": 1,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "7615cbd1fefc5fb8",
+      "title": "'Four hours and you're inside': Hamzah's remark amounts to political intimidation, says Mahfuz",
+      "text": "Punishment can only be handed down after guilt is proven in court - Amanah leader.",
+      "source": "Malaysiakini",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-20T05:42:01Z",
+      "url": "https://www.malaysiakini.com/news/916869-four-hours-and-youre-inside-hamzahs-remark-amounts-to-political-intimidation-says-mahfuz",
+      "image_url": "https://s.malaysiakini.com/i/LP1P9alXB0y911CwdT3NWRbzqHw=/900x0/filters:strip_exif()/file/attachments/orphans/B45324234_298457.jpg",
+      "carried_by": [
+        "Malaysiakini"
+      ],
+      "rule_score": 10,
+      "why_ranked": {
+        "tier": 4,
+        "controversy words": 1,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "5bd6ac6892d6c6d4",
+      "title": "Higher cyber threat level demands more comprehensive preparedness - expert",
+      "text": "It follows a series of 'Black October' incidents which saw more critical vulnerabilities exploited via AI abuse.",
+      "source": "Malaysiakini",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-20T04:30:00Z",
+      "url": "https://www.malaysiakini.com/news/916860-higher-cyber-threat-level-demands-more-comprehensive-preparedness-expert",
+      "image_url": "https://s.malaysiakini.com/i/zk1OBDd3ZR-A69nG9nHujIu6vAw=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2024/08/11ff45506635c6edb955e49b3d16c4a1.jpg",
+      "carried_by": [
+        "Malaysiakini"
+      ],
+      "rule_score": 10,
+      "why_ranked": {
+        "tier": 4,
+        "controversy words": 1,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "2d89a52b8dd620ca",
+      "title": "2027 Politics Watch: NDC survives court challenge as INEC, parties face fresh election concerns",
+      "text": "The top political stories include the APC’s call for an investigation into Mr Obi following a PREMIUM TIMES report on his asset declarations. Other developments include President Bola Tinubu’s cancellation of his scheduled Kano visit due to adverse weather, a planned petition by Yiaga Africa over campaign fundraising pledges, and concerns over the low representation of women in major parties’ presidential campaign structures The post 2027 Politics Watch: NDC survives court challenge as INEC, parties face fresh election concerns appeared first on Premium Times Nigeria .",
+      "source": "Premium Times",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-19T17:20:30Z",
+      "url": "https://www.premiumtimesng.com/news/headlines/933624-2027-politics-watch-ndc-survives-court-challenge-as-inec-parties-face-fresh-election-concerns.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/10/Mapping_Herbert_Wigwe_compressed-768x429.png",
+      "carried_by": [
+        "Premium Times"
+      ],
+      "rule_score": 10,
+      "why_ranked": {
+        "tier": 4,
+        "controversy words": 2,
         "few outlets": 2,
         "fresh": 1,
         "photo": 1
@@ -199,17 +255,17 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "8a0f35b5a97d60ca",
-      "title": "Most surveyed residents unsure or opposed to Johor mine, despite EIA's 'positive' view",
-      "text": "667-page report details concerns over water pollution, wildlife, and Orang Asli livelihoods.",
-      "source": "Malaysiakini",
+      "key": "97692eb1e53fbb71",
+      "title": "How artist June Digan turns childhood nostalgia into everyday art",
+      "text": "From childhood coloring books to everyday bread bags, visual artist June Digan turns simple neighborhood memories into art that families, including her own, can hold in their hands",
+      "source": "Rappler",
       "source_kind": "ground",
       "beat": "World & Underreported",
-      "published": "2026-12-20T00:20:00Z",
-      "url": "https://www.malaysiakini.com/news/916835-most-surveyed-residents-unsure-or-opposed-to-johor-mine-despite-eias-positive-view",
-      "image_url": "https://s.malaysiakini.com/i/ME5Vt7OPinrdS06uU7Nx81ss6xc=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2024/08/ecb2b2771ddfedee70b564dafb70c69f.jpg",
+      "published": "2026-12-20T05:10:39Z",
+      "url": "https://www.rappler.com/people/artists/june-digan-childhood-nostalgia-everyday-art/",
+      "image_url": "https://www.rappler.com/tachyon/2026/12/Artist-June-Digan-2-.jpg",
       "carried_by": [
-        "Malaysiakini"
+        "Rappler"
       ],
       "rule_score": 9,
       "why_ranked": {
@@ -226,104 +282,21 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "a08031fbe84acafc",
-      "title": "Cuba calls U.S. policy \"criminally aggressive\"; Salvadoran government buried bodies of prisoners in mass graves; Raoni Metuktire, Indigenous leader in Brazil, dies at 94",
-      "text": "Drop Site Latin America: December 19, 2026",
-      "source": "Drop Site News",
-      "source_kind": "investigative",
-      "beat": "World & Underreported",
-      "published": "2026-12-19T14:02:11Z",
-      "url": "https://www.dropsitenews.com/p/cuba-united-states-el-salvador-prisoners-mass-graves-raoni-metuktire",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!DQxp!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F815e04d7-d0c8-4ce6-a3d5-694c5bf59c73_5787x3858.jpeg",
-      "carried_by": [
-        "Drop Site News"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 3,
-        "hidden words": 1,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "271e17525a6fd9f4",
-      "title": "Peter Obi concocted, declared 10-digit account to CCB years before banks adopted NUBAN",
-      "text": "Peter Obi declared account number 2280700013 in Fidelity Bank. An investigation shows the account never existed. The post Peter Obi concocted, declared 10-digit account to CCB years before banks adopted NUBAN appeared first on Premium Times Nigeria .",
-      "source": "Premium Times",
+      "key": "32c19e80d485237a",
+      "title": "Built and bought in: How UP turned transferees into a UAAP dynasty",
+      "text": "‘We deal with the cards we are handed,’ says UP dynasty architect Goldwin Monteverde as the Fighting Maroons build on years of effort on the way to their third UAAP title in six years",
+      "source": "Rappler",
       "source_kind": "ground",
       "beat": "World & Underreported",
-      "published": "2026-12-19T11:58:40Z",
-      "url": "https://www.premiumtimesng.com/news/top-news/933567-peter-obi-concocted-declared-10-digit-account-to-ccb-years-before-banks-adopted-nuban.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/09/1004199605-e1790530084633.jpg",
+      "published": "2026-12-20T03:52:33Z",
+      "url": "https://www.rappler.com/people/athletes/up-fighting-maroons-transferees-dynasty-uaap-men-basketball/",
+      "image_url": "https://www.rappler.com/tachyon/2026/12/UAAP-89-MBB-Finals-G3-FEU-vs-UP-REY-REMOGAT-December-19-2026.jpg",
       "carried_by": [
-        "Premium Times"
+        "Rappler"
       ],
       "rule_score": 9,
       "why_ranked": {
         "tier": 4,
-        "controversy words": 1,
-        "few outlets": 2,
-        "fresh": 1,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "64210445fc3cd6c2",
-      "title": "Journalist's latest book revisits 1MDB, China's alleged influence",
-      "text": "Rewcastle-Brown revisits the scandal with additional information from investigations and court proceedings.",
-      "source": "Malaysiakini",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-18T23:00:00Z",
-      "url": "https://www.malaysiakini.com/news/916754-journalists-latest-book-revisits-1mdb-chinas-alleged-influence",
-      "image_url": "https://s.malaysiakini.com/i/iHEHX3lXLybH67ZPdoBT25O6hd8=/900x0/filters:strip_exif()/file/attachments/orphans/34534534534_949400.jpg",
-      "carried_by": [
-        "Malaysiakini"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 4,
-        "controversy words": 2,
-        "few outlets": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "e90292ca2dd5dbcd",
-      "title": "“Hard to Put into Words”: Richard Glossip’s 30-Year Nightmare Is Over",
-      "text": "After an emotional hearing where he was given time served, Glossip described his plea deal as “an act of survival.” The post “Hard to Put into Words”: Richard Glossip’s 30-Year Nightmare Is Over appeared first on The Intercept .",
-      "source": "The Intercept",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-19T16:47:22Z",
-      "url": "https://theintercept.com/2026/12/19/death-penalty-richard-glossip-final-sentence/",
-      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/signal-2026-12-18-17-37-24-128-e1797633826151.jpg?fit=2048%2C1024",
-      "carried_by": [
-        "The Intercept"
-      ],
-      "rule_score": 8,
-      "why_ranked": {
-        "tier": 3,
         "few outlets": 2,
         "fresh": 2,
         "photo": 1
@@ -390,6 +363,33 @@
       "confirmation": "Unconfirmed"
     },
     {
+      "key": "517cae5fa534e9b4",
+      "title": "Donate to ICIJ",
+      "text": "Support our journalism.",
+      "source": "ICIJ",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": null,
+      "url": "https://www.icij.org/donate/",
+      "image_url": "https://media.icij.org/uploads/2023/12/Give.jpg",
+      "carried_by": [
+        "ICIJ"
+      ],
+      "rule_score": 8,
+      "why_ranked": {
+        "tier": 3,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
       "key": "c8d56e893947b8a0",
       "title": "Reclaiming Control: We’ve Launched a Zine!",
       "text": "We’ve launched a zine ! That might sound like an anachronism at a time when all our essential services are being moved online—but this is exactly why we’re doing it. The zine was first presented earlier this year in collaboration with LUkmA at the \" Privacy Index \" exhibition in London, which tracked surveillance from lens-based observations to its contemporary form. The exhibition asked those attending to recognize patterns of self-censorship in the surveillance-heavy world, and explored what refusal will look like. Within that context, we created a zine to help walk you through a few simple steps that can go a long way in refusing these systems, protecting your privacy, and building an online space that feels as free and safe as speaking with people close to you in real life. The zine walks you through taking back control when: Sending messages online Posting on social media Online...",
@@ -406,6 +406,60 @@
       "why_ranked": {
         "tier": 2,
         "controversy words": 2,
+        "few outlets": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "e90292ca2dd5dbcd",
+      "title": "“Hard to Put into Words”: Richard Glossip’s 30-Year Nightmare Is Over",
+      "text": "After an emotional hearing where he was given time served, Glossip described his plea deal as “an act of survival.” The post “Hard to Put into Words”: Richard Glossip’s 30-Year Nightmare Is Over appeared first on The Intercept .",
+      "source": "The Intercept",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2026-12-19T16:47:22Z",
+      "url": "https://theintercept.com/2026/12/19/death-penalty-richard-glossip-final-sentence/",
+      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/signal-2026-12-18-17-37-24-128-e1797633826151.jpg?fit=2048%2C1024",
+      "carried_by": [
+        "The Intercept"
+      ],
+      "rule_score": 7,
+      "why_ranked": {
+        "tier": 3,
+        "few outlets": 2,
+        "fresh": 1,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "85f0c62d0806a6ea",
+      "title": "Washington State Man Sentenced for Receipt and Distribution of Child Sexual Abuse Material",
+      "text": "Jay W. Finch, 59, was sentenced to 17 years in prison and lifetime supervised release for distribution, receipt, and possession of child sexual abuse material (CSAM).",
+      "source": "U.S. Department of Justice",
+      "source_kind": "primary",
+      "beat": "Courts & Filings",
+      "published": "2026-12-18T12:00:00Z",
+      "url": "https://www.justice.gov/opa/pr/washington-state-man-sentenced-receipt-and-distribution-child-sexual-abuse-material",
+      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
+      "carried_by": [
+        "U.S. Department of Justice"
+      ],
+      "rule_score": 7,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 1,
         "few outlets": 2,
         "photo": 1
       },
@@ -444,14 +498,14 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "85f0c62d0806a6ea",
-      "title": "Washington State Man Sentenced for Receipt and Distribution of Child Sexual Abuse Material",
-      "text": "Jay W. Finch, 59, was sentenced to 17 years in prison and lifetime supervised release for distribution, receipt, and possession of child sexual abuse material (CSAM).",
+      "key": "04988d409d4f2839",
+      "title": "Senegalese Businessman Pleads Guilty to Bribing Foreign Government Official for Lucrative Land Grant",
+      "text": "Amadou Kane Diallo, 47, a national of Senegal and former resident of Orange County, California, pleaded guilty to one count of violating the Foreign Corrupt Practices Act (FCPA) for paying bribes to Senegalese government officials to obtain a grant of land in Senegal worth millions of dollars.",
       "source": "U.S. Department of Justice",
       "source_kind": "primary",
       "beat": "Courts & Filings",
       "published": "2026-12-18T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/washington-state-man-sentenced-receipt-and-distribution-child-sexual-abuse-material",
+      "url": "https://www.justice.gov/opa/pr/senegalese-businessman-pleads-guilty-bribing-foreign-government-official-lucrative-land",
       "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
       "carried_by": [
         "U.S. Department of Justice"
@@ -498,14 +552,14 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "04988d409d4f2839",
-      "title": "Senegalese Businessman Pleads Guilty to Bribing Foreign Government Official for Lucrative Land Grant",
-      "text": "Amadou Kane Diallo, 47, a national of Senegal and former resident of Orange County, California, pleaded guilty to one count of violating the Foreign Corrupt Practices Act (FCPA) for paying bribes to Senegalese government officials to obtain a grant of land in Senegal worth millions of dollars.",
+      "key": "de21ad447896900c",
+      "title": "Virginia Man Pleads Guilty to Helping Steal Kuwaiti Government Health Care Funds",
+      "text": "Hussein Fadl Osman, 66, formerly of Falls Church, Virginia, and a naturalized U.S. citizen pleaded guilty to a money laundering conspiracy involving the theft of health care funds managed by the State of Kuwait Embassy to the United States in Washington, D.C.",
       "source": "U.S. Department of Justice",
       "source_kind": "primary",
       "beat": "Courts & Filings",
       "published": "2026-12-18T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/senegalese-businessman-pleads-guilty-bribing-foreign-government-official-lucrative-land",
+      "url": "https://www.justice.gov/opa/pr/virginia-man-pleads-guilty-helping-steal-kuwaiti-government-health-care-funds",
       "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
       "carried_by": [
         "U.S. Department of Justice"
@@ -536,33 +590,6 @@
       "image_url": "https://www.occrp.org/processed/containers/assets/belgian-police.jpg/67063bd75e29271efdef5d5126dabba0/belgian-police.jpg",
       "carried_by": [
         "OCCRP"
-      ],
-      "rule_score": 7,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 1,
-        "few outlets": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "de21ad447896900c",
-      "title": "Virginia Man Pleads Guilty to Helping Steal Kuwaiti Government Health Care Funds",
-      "text": "Hussein Fadl Osman, 66, formerly of Falls Church, Virginia, and a naturalized U.S. citizen pleaded guilty to a money laundering conspiracy involving the theft of health care funds managed by the State of Kuwait Embassy to the United States in Washington, D.C.",
-      "source": "U.S. Department of Justice",
-      "source_kind": "primary",
-      "beat": "Courts & Filings",
-      "published": "2026-12-18T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/virginia-man-pleads-guilty-helping-steal-kuwaiti-government-health-care-funds",
-      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
-      "carried_by": [
-        "U.S. Department of Justice"
       ],
       "rule_score": 7,
       "why_ranked": {
@@ -658,32 +685,6 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "23c315e3cbccb649",
-      "title": "SEC Rescinds Regulation NMS Rules 611 and 610(e)",
-      "text": "The Securities and Exchange Commission today adopted amendments to rescind Rules 611 and 610(e) of Regulation NMS.Rule 611 of Regulation NMS restricted trade-throughs for all national market system stocks. Rule 610(e) contains restrictions on locking and…",
-      "source": "SEC",
-      "source_kind": "primary",
-      "beat": "Money & Power",
-      "published": "2026-12-18T21:12:39Z",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e",
-      "image_url": "https://www.sec.gov/files/styles/open_graph/public/images/social-media-card-press-release.png?itok=1Ho6-daG",
-      "carried_by": [
-        "SEC"
-      ],
-      "rule_score": 6,
-      "why_ranked": {
-        "tier": 3,
-        "few outlets": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
       "key": "20d8596f27f94738",
       "title": "South Carolina County Bypasses Moratorium, Approves 3 New Data Centers",
       "text": "Citizens turned out wearing Santa hats in Spartanburg to demand the county council stop three data canter projects.",
@@ -710,17 +711,17 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "440b65b57b6f52ee",
-      "title": "Massachusetts Regulators Consider Reforms to Sports Betting VIP Programs",
-      "text": "The post Massachusetts Regulators Consider Reforms to Sports Betting VIP Programs appeared first on ProPublica .",
-      "source": "ProPublica",
-      "source_kind": "investigative",
+      "key": "23c315e3cbccb649",
+      "title": "SEC Rescinds Regulation NMS Rules 611 and 610(e)",
+      "text": "The Securities and Exchange Commission today adopted amendments to rescind Rules 611 and 610(e) of Regulation NMS.Rule 611 of Regulation NMS restricted trade-throughs for all national market system stocks. Rule 610(e) contains restrictions on locking and…",
+      "source": "SEC",
+      "source_kind": "primary",
       "beat": "Money & Power",
-      "published": "2026-12-18T20:50:00Z",
-      "url": "https://www.propublica.org/article/massachusetts-gaming-commission-reform-proposal-sports-betting",
-      "image_url": "https://www.propublica.org/wp-content/uploads/2026/12/toned260528_Park_Tennis_Spurs.01_57_37_04.Still002.jpg?resize=2000,1333",
+      "published": "2026-12-18T21:12:39Z",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e",
+      "image_url": "https://www.sec.gov/files/styles/open_graph/public/images/social-media-card-press-release.png?itok=1Ho6-daG",
       "carried_by": [
-        "ProPublica"
+        "SEC"
       ],
       "rule_score": 6,
       "why_ranked": {

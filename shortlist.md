@@ -1,6 +1,6 @@
-# Unhidden News shortlist 2026-12-21T08:46Z
+# Unhidden News shortlist 2026-12-21T13:43Z
 
-Made 2026-12-21T08:46:13Z by the rules in `pipeline/rules.json` (no AI). 30 of 157 new finds. Full instructions: `PICKS.md` on the `main` branch.
+Made 2026-12-21T13:43:58Z by the rules in `pipeline/rules.json` (no AI). 30 of 180 new finds. Full instructions: `PICKS.md` on the `main` branch.
 
 ## Your job: pick up to 12 stories, best first
 
@@ -75,15 +75,15 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: A short-term FISA extension doesn’t require a warrant for domestic spying, but a key concession could impact next year’s battle over the law. The post Congress Forces Release of Secret FISA Court Opinion on Domestic Spying Abuses appeared first on The Intercept .
 
-### 3. 2027: Governorship candidates dogged by corruption cases, haunted by alleged past misconduct
-- key: `ffa2765e084f45ba`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-20T11:20:45Z
-- carried by: Premium Times
-- link: https://www.premiumtimesng.com/news/headlines/933709-2027-governorship-candidates-dogged-by-corruption-cases-haunted-by-alleged-past-misconduct.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2026/12/Untitled-Design.jpg
-- rule score: 11 (tier +4, controversy words +3, few outlets +2, fresh +1, photo +1)
+### 3. DR Congo: Beni: why is trust proving so hard to rebuild? - Community perceptions, rumours and expectations
+- key: `962b7e77eab9c509`
+- source: ReliefWeb (primary), beat World & Underreported, published 2026-12-21T13:20:05Z
+- carried by: ReliefWeb
+- link: https://reliefweb.int/report/democratic-republic-congo/beni-why-trust-proving-so-hard-rebuild-community-perceptions-rumours-and-expectations
+- photo: https://reliefweb.int/sites/default/files/styles/large/public/previews/c8/52/c8524746-5f6a-4edc-81f7-21356a896f50.png
+- rule score: 11 (tier +3, controversy words +3, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
-- text: Four major political parties have governorship candidates in six states who are caught in various legal entanglements, including ongoing criminal trials and investigations. The post 2027: Governorship candidates dogged by corruption cases, haunted by alleged past misconduct appeared first on Premium Times Nigeria .
+- text: Country: Democratic Republic of the Congo Source: Mercy Corps Please refer to the attached file. Introduction The Democratic Republic of the Congo (DRC) is facing its 17th Ebola epidemic, declared in May 2026. It is the largest ever recorded in the country. As of 1 December, 12,484 confirmed cases and 6,162 deaths had been reported, mainly in Ituri and North Kivu, according to Situation Report No. 201 on the 17th epidemic. The response is not confined to medical care: it also relies on community surveillance, community engagement, infection prevention and psychosocial support. The survey was conducted by the Crisis Analysis Team under RESET (Responsive Stabilisation Through Transition), a consortium led by Mercy Corps with the International Organization for Migration (IOM), Justice Plus, Action pour la Paix et la Concorde (APC), Solidarité Féminine pour la Paix et le Développement...
 
 ### 4. FACT CHECK: Old video of Sara Duterte saying she will not resign as VP reframed as new clip
 - key: `15f685f3ffe13076`
@@ -115,37 +115,157 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: (7th UPDATE) 'I can think of no one more deserving of this trust and no finer way to crown a lifetime of service to the Filipino people,' Senator Migz Zubiri says
 
-### 7. YOURSAY | RM45m Nepal scandal: Kleptocracy in its most disturbing form
-- key: `2dbd37572a9d463c`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-21T00:05:07Z
+### 7. 2027: Governorship candidates dogged by corruption cases, haunted by alleged past misconduct
+- key: `ffa2765e084f45ba`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-20T11:20:45Z
+- carried by: Premium Times
+- link: https://www.premiumtimesng.com/news/headlines/933709-2027-governorship-candidates-dogged-by-corruption-cases-haunted-by-alleged-past-misconduct.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2026/12/Untitled-Design.jpg
+- rule score: 10 (tier +4, controversy words +3, few outlets +2, photo +1)
+- status: Unconfirmed until checked
+- text: Four major political parties have governorship candidates in six states who are caught in various legal entanglements, including ongoing criminal trials and investigations. The post 2027: Governorship candidates dogged by corruption cases, haunted by alleged past misconduct appeared first on Premium Times Nigeria .
+
+### 8. World: South Asia Dialogue on Peacetime Preparedness for Protection of Civilians in Conflict
+- key: `299800c1c1e46d7c`
+- source: ReliefWeb (primary), beat World & Underreported, published 2026-12-21T13:31:08Z
+- carried by: ReliefWeb
+- link: https://reliefweb.int/report/world/south-asia-dialogue-peacetime-preparedness-protection-civilians-conflict
+- photo: https://reliefweb.int/modules/custom/reliefweb_meta/images/default.png
+- rule score: 10 (tier +3, controversy words +2, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Country: World Source: International Committee of the Red Cross Why preparedness in peacetime matters More than 130 conflicts around the world continue to place civilians in precarious environments. Civilians are killed and injured, families are separated and livelihoods are destroyed. International Humanitarian Law (IHL) can help protect civilians. But protecting civilians requires more than knowing the law once conflict has begun. It requires comprehensive preparation in peacetime. As ICRC President Mirjana Spoljaric has said, respect for IHL should not be viewed only through the prism of war: “ It is also what is done during peacetime that matters .” States bear the primary responsibility to implement IHL and to lead preparedness measures for protecting civilians. Alongside ratifying the 1949 Geneva Conventions, this means translating their protections into national laws, policies...
+
+### 9. Sudan: MSF condemns drone attack in Nyala that killed at least 43 people
+- key: `8f655778f7eaf93f`
+- source: ReliefWeb (primary), beat World & Underreported, published 2026-12-21T13:24:30Z
+- carried by: ReliefWeb
+- link: https://reliefweb.int/report/sudan/sudan-msf-condemns-drone-attack-nyala-killed-least-43-people
+- photo: https://reliefweb.int/modules/custom/reliefweb_meta/images/icons/Sudan_SDN.png
+- rule score: 10 (tier +3, controversy words +2, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Country: Sudan Source: Médecins Sans Frontières Médecins Sans Frontières (MSF) strongly condemns the drone attack on a crowded market and a nearby football field in Nyala, South Darfur state, Sudan , on Saturday, 19 December. Children and young people were playing on the field when it was hit. Medical teams at Nyala Teaching hospital, which MSF supports, report that the attack killed at least 43 people, including 10 children, and wounded more than 150. The market serves Dereig camp for displaced people and the surrounding neighbourhoods. Families in the camp had already fled their homes to escape violence. Markets, football fields, and other civilian structures must never become a target. Beyond the deaths and injuries, drone attacks cause psychological harm to survivors, families, caregivers, and whole communities, who are already affected by difficult living conditions. The attack...
+
+### 10. Anwar's counter-strike: Tighter grip, trapped Umno
+- key: `ff45cb0e8f9aa073`
+- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-21T11:21:31Z
 - carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/916886-yoursay-rm45m-nepal-scandal-kleptocracy-in-its-most-disturbing-form
-- photo: https://s.malaysiakini.com/i/yamIPEKI_Td5DjWVxdySZEONJto=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/11/07525c8bac4045b27db62988add6548c.jpg
+- link: https://www.malaysiakini.com/news/916952-anwars-counter-strike-tighter-grip-trapped-umno
+- photo: https://s.malaysiakini.com/i/ISM9hNgas6GwWZKqsQ3LqqP5Hgg=/900x0/filters:strip_exif()/file/attachments/orphans/AnwarIbrahim2_842607.jpg
+- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: ANALYSIS | Zahid's move leaves Umno leaders torn between party loyalty and staying in cabinet.
+
+### 11. CapitalSage Technology’s ₦28bn commercial paper records 52.6% oversubscription, reinforcing investor confidence
+- key: `806728c961208967`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-21T11:20:39Z
+- carried by: Premium Times
+- link: https://www.premiumtimesng.com/promoted/933907-capitalsage-technologys-%e2%82%a628bn-commercial-paper-records-52-6-oversubscription-reinforcing-investor-confidence.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2026/12/Untitled-Design-77.png
 - rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
-- text: 'Is our system purpose-built to perpetuate corruption?'
+- text: The Company receives ₦42.74 billion in bids following full repayment of all 23 note and commercial paper series issued under its first two programmes The post CapitalSage Technology’s ₦28bn commercial paper records 52.6% oversubscription, reinforcing investor confidence appeared first on Premium Times Nigeria .
 
-### 8. Nigerian indicted for citizenship fraud, multiple marriages in US
-- key: `ff34919182c372dc`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-20T12:10:56Z
+### 12. Baguio gets its field of dreams as PSC opens new football pitch
+- key: `13b9775bab636dac`
+- source: Rappler (ground), beat World & Underreported, published 2026-12-21T10:27:03Z
+- carried by: Rappler
+- link: https://www.rappler.com/people/human-interest/baguio-city-football-pitch/
+- photo: https://www.rappler.com/tachyon/2026/12/Screenshot-2026-12-21-at-6.12.50-PM.jpg
+- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: The new artificial turf football field at Baguio Teachers Camp gives Cordillera athletes a better place to train and strengthens the city’s appeal as a high-altitude training destination
+
+### 13. The G-Factor By Wole Olaoye
+- key: `1fdd6d786a43c028`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-21T10:08:55Z
 - carried by: Premium Times
-- link: https://www.premiumtimesng.com/foreign/933712-nigerian-indicted-for-citizenship-fraud-multiple-marriages-in-us.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2025/10/representation-american-flag-us-national-loyalty-day-celebration-1-scaled.jpg
-- rule score: 10 (tier +4, controversy words +2, few outlets +2, fresh +1, photo +1)
+- link: https://www.premiumtimesng.com/opinion/933888-the-g-factor-by-wole-olaoye.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2021/02/Wole-Olaoye.jpg
+- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
-- text: According to the US Department of Justice, he falsely claimed that he had never been married to more than one person at the same time. The post Nigerian indicted for citizenship fraud, multiple marriages in US appeared first on Premium Times Nigeria .
+- text: But the joke was on the judgemental congregation as the cleric went on to describe how the third string of his acoustic guitar was the most difficult to tune. That string is known as the G string. It predates its namesake of more lubricious reputation. The post The G-Factor By Wole Olaoye appeared first on Premium Times Nigeria .
 
-### 9. Nigerian National Charged with Three Counts of Naturalization Fraud
-- key: `4c95df050cd5eaa6`
-- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-19T12:00:00Z
-- carried by: U.S. Department of Justice
-- link: https://www.justice.gov/opa/pr/nigerian-national-charged-three-counts-naturalization-fraud
-- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
-- rule score: 9 (tier +3, controversy words +3, few outlets +2, photo +1)
+### 14. What’s in a Name? ASCON—From Staff College to School of Government by Prof. Tunji Olaopa
+- key: `6997fe6cf9b5dd9f`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-21T10:00:58Z
+- carried by: Premium Times
+- link: https://www.premiumtimesng.com/opinion/933884-whats-in-a-name-ascon-from-staff-college-to-school-of-government-by-prof-tunji-olaopa.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2023/01/Tunji-Olaopa.png
+- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
-- text: A federal grand jury in the Northern District of Georgia returned a three-count criminal indictment charging Oluwole Dominic Olomo, a Nigerian National, with one count of unlawful procurement of naturalization and two counts of unlawful procurement of naturalization by an ineligible person, announced the Justice Department.
+- text: I examined the legislative and statutory mandates of ASCON as Nigeria’s foremost management development institute charged with providing management training and administrative manpower development. The post What’s in a Name? ASCON—From Staff College to School of Government by Prof. Tunji Olaopa appeared first on Premium Times Nigeria .
 
-### 10. Malaysia steps up international ties, advocates universal justice - PM
+### 15. [Rappler’s Best] Strike two, but what do we show for it?
+- key: `ca33d11fc476fca8`
+- source: Rappler (ground), beat World & Underreported, published 2026-12-21T10:00:00Z
+- carried by: Rappler
+- link: https://www.rappler.com/voices/newsletters/best-sara-duterte-conviction-saln-public-accountability/
+- photo: https://www.rappler.com/tachyon/2026/12/noche-buena-2-onions-december-14-2026-1.jpg
+- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Yes, let me be your Christmas scrooge
+
+### 16. Amirudin drafted into cabinet, Anwar takes over Home Ministry
+- key: `03639d489eacfb55`
+- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-21T09:54:02Z
+- carried by: Malaysiakini
+- link: https://www.malaysiakini.com/news/916950-amirudin-drafted-into-cabinet-anwar-takes-over-home-ministry
+- photo: https://s.malaysiakini.com/i/usn-IhwIAZk9YOFqr9mZwqAUJac=/900x0/filters:strip_exif()/file/attachments/orphans/AmirudinShari22_348088.png
+- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: UPDATED 6.25PM | Amirudin's federal appointment to take effect after his successor as Selangor MB is named.
+
+### 17. Plot to replace Zahid 'despicable, against Islam' - Umno ulama
+- key: `f88072ffc1815cf7`
+- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-21T09:10:14Z
+- carried by: Malaysiakini
+- link: https://www.malaysiakini.com/news/916940-plot-to-replace-zahid-despicable-against-islam-umno-ulama
+- photo: https://s.malaysiakini.com/i/YgxcOHxg_iEGP7cHj-Rmdtarki8=/900x0/filters:strip_exif()/file/attachments/orphans/ZahidHamididdd_996832.jpg
+- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Umno ulama council says Anwar's alleged move violates unity govt deal.
+
+### 18. FACT CHECK: Sandro Marcos quote expressing interest in VP post is fake
+- key: `eb828ac5f3a9540e`
+- source: Rappler (ground), beat World & Underreported, published 2026-12-21T09:07:36Z
+- carried by: Rappler
+- link: https://www.rappler.com/newsbreak/fact-check/sandro-marcos-expressing-interest-vice-president-post-fake-quote/
+- photo: https://www.rappler.com/tachyon/2026/12/2023-fact-check-full-post-2-1.jpg
+- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: House Deputy Speaker and Iloilo 1st District Representative Janette Garin debunked the quote card, calling it fake news
+
+### 19. Hotel101 opens branch in Niseko winter resort area of Hokkaido, Japan
+- key: `f4435495eda16163`
+- source: Rappler (ground), beat World & Underreported, published 2026-12-21T08:48:04Z
+- carried by: Rappler
+- link: https://www.rappler.com/business/hotel101-niseko-hokkaido-japan-opening/
+- photo: https://www.rappler.com/tachyon/2026/12/hotel-101-niseko-december-7-2026.jpg
+- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: DoubleDragon Corporation says Hotel101-Niseko, with 482 rooms, is the largest hotel by room count in Hirafu Village
+
+### 20. Nacsa orders 12 preparedness measures amid rising cyber threats
+- key: `63b044add9655e2d`
+- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-21T08:46:55Z
+- carried by: Malaysiakini
+- link: https://www.malaysiakini.com/news/916936-nacsa-orders-12-preparedness-measures-amid-rising-cyber-threats
+- photo: https://s.malaysiakini.com/i/hPjELDsjtS8jT4QrCIYJ0ScQ5CQ=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2024/08/0cf55fa84eff11f4c819fdb0a5785a86.jpg
+- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Directive follows threat level being raised from moderate to alert.
+
+### 21. GRS' 7 hold the line for Anwar as focus shifts to East Malaysian numbers game
+- key: `d9bc49a6e8a067bf`
+- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-21T08:43:37Z
+- carried by: Malaysiakini
+- link: https://www.malaysiakini.com/news/916933-grs-7-hold-the-line-for-anwar-as-focus-shifts-to-east-malaysian-numbers-game
+- photo: https://s.malaysiakini.com/i/TVRhHoB8NO-gt9k5g8bJYcTfF1A=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/06ef6a33ad0d68050f6fb219ab72244c.jpg
+- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: For GRS, political stability is the most important consideration, says its deputy chief.
+
+### 22. Malaysia steps up international ties, advocates universal justice - PM
 - key: `a066464b2616785b`
 - source: Malaysiakini (ground), beat World & Underreported, published 2026-12-21T08:21:16Z
 - carried by: Malaysiakini
@@ -155,7 +275,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Anwar says geopolitical rivalries must never come at the expense of humanity.
 
-### 11. Concurrent polls could hand Harapan a 24-32 eviction notice in Selangor
+### 23. Concurrent polls could hand Harapan a 24-32 eviction notice in Selangor
 - key: `337f33c3b245e64a`
 - source: Malaysiakini (ground), beat World & Underreported, published 2026-12-21T08:05:51Z
 - carried by: Malaysiakini
@@ -165,7 +285,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Chin Huat cautions coalition not to put all its eggs in one basket.
 
-### 12. Show courage: Selangor MB's aide challenges 'two seats, one exco' Umno to pack its bags
+### 24. Show courage: Selangor MB's aide challenges 'two seats, one exco' Umno to pack its bags
 - key: `52f42215ff58bbdd`
 - source: Malaysiakini (ground), beat World & Underreported, published 2026-12-21T07:49:31Z
 - carried by: Malaysiakini
@@ -175,127 +295,37 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Saifuddin tells Selangor Umno to put its money where its mouth is.
 
-### 13. Johari says economy comes first, still waiting for further info on Zahid move
-- key: `e07b38a6d22f53f4`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-21T07:36:25Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/916929-johari-says-economy-comes-first-still-waiting-for-clarity-on-zahid-move
-- photo: https://s.malaysiakini.com/i/SMydocbOF7BLwWpqta6UvPLeYZ8=/900x0/filters:strip_exif()/file/attachments/orphans/pauv21ddd_412742.jpg
-- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+### 25. U.S. Troops Get More Lenient Sentences for Sex Crimes When They're Closer to Retirement
+- key: `3182a5f491947d14`
+- source: The Intercept (investigative), beat Money & Power, published 2026-12-21T11:00:00Z
+- carried by: The Intercept
+- link: https://theintercept.com/2026/12/21/military-sexual-assault-retirement-hegseth/
+- photo: https://theintercept.com/wp-content/uploads/2026/12/retirement_crimes.jpg?fit=2000%2C1000
+- rule score: 8 (tier +3, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
-- text: UPDATED 4.03PM | 'I urge everyone to remain calm and allow the Umno leadership the space to examine this matter.'
+- text: An analysis of more than 650 cases found that sexual assault convictions in the military result in less jail time for service members nearing retirement. The problem has gotten worse under Pete Hegseth. The post U.S. Troops Get More Lenient Sentences for Sex Crimes When They’re Closer to Retirement appeared first on The Intercept .
 
-### 14. Blindfolds, fallouts and brief reunions: The teacher and student
-- key: `5fa0c2bd8da39c84`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-21T06:55:41Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/916923-blindfolds-fallouts-and-brief-reunions-the-teacher-and-student
-- photo: https://s.malaysiakini.com/i/6bjWjsgUFSjMz9aHzR4D-POnHWM=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2023/04/0d0a0925b45d851eb895369c0817b277.jpg
-- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+### 26. We Compiled the Private School Regulations of Every State
+- key: `834e95b5270001f1`
+- source: ProPublica (investigative), beat Money & Power, published 2026-12-21T11:00:00Z
+- carried by: ProPublica
+- link: https://www.propublica.org/article/private-school-state-regulations-database
+- photo: https://www.propublica.org/wp-content/uploads/2026/12/20261130-von-platen-private-school-research-final_maxHeight_3000_maxWidth_3000.jpg?resize=2000,1333
+- rule score: 8 (tier +3, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
-- text: Political wheels are turning once again.
+- text: The post We Compiled the Private School Regulations of Every State appeared first on ProPublica .
 
-### 15. Rafizi believes Anwar miscalculated with purported DPM offer
-- key: `3e62628ec9e52ae9`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-21T06:23:47Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/916920-rafizi-believes-anwar-miscalculated-with-purported-dpm-offer
-- photo: https://s.malaysiakini.com/i/j7oX2XZLQaQYpgRVerfOmBglmLU=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/09/2fbc72d4415a76cba4132f717d07beda.jpg
-- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+### 27. How a Politically Connected Alaska Company Shaped a Law Boosting Telecom Subsidies by 65%
+- key: `f4b43c1c2b91f4f3`
+- source: ProPublica (investigative), beat Money & Power, published 2026-12-21T10:00:00Z
+- carried by: ProPublica
+- link: https://www.propublica.org/article/alaska-telecom-gci-lawmakers-schools
+- photo: https://www.propublica.org/wp-content/uploads/2026/12/GCIStore2023_maxHeight_3000_maxWidth_3000.jpg?resize=2000,1333
+- rule score: 8 (tier +3, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
-- text: No one in their right mind in Umno would accept post without party consent - Bersama co-leader.
+- text: The post How a Politically Connected Alaska Company Shaped a Law Boosting Telecom Subsidies by 65% appeared first on ProPublica .
 
-### 16. Muhyiddin ready to back Anwar, but not enough numbers if GPS quits
-- key: `a58b83f82c4001e2`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-21T06:07:16Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/916917-muhyiddin-ready-to-back-anwar-but-not-enough-numbers-if-gps-quits
-- photo: https://s.malaysiakini.com/i/aT8aILTNz7J-nPYxvBXi3cSqzko=/900x0/filters:strip_exif()/file/attachments/orphans/muhyiddin12_395110.jpg
-- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: Only six of Bersatu's 19 MPs signed CSA, with GPS holding key to Anwar’s majority.
-
-### 17. 'Battle of stamina': BN in deep trouble if Anwar survives next three months - analyst
-- key: `aa969a0aab879e6c`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-21T05:40:06Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/916914-battle-of-stamina-bn-in-deep-trouble-if-anwar-survives-next-three-months-analyst
-- photo: https://s.malaysiakini.com/i/Omqdfm_GtMbHuoQgZFuadE61xnw=/900x0/filters:strip_exif()/file/attachments/orphans/forumb1ddsf_512370.png
-- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: Chin Huat says without govt patronage, BN risks becoming the weaker partner in negotiations with PN.
-
-### 18. Coalition govt agreement: Who broke it first?
-- key: `791e17b0cf4e9cb6`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-21T05:17:31Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/916912-coalition-govt-agreement-who-broke-it-first
-- photo: https://s.malaysiakini.com/i/pUAzE5RqEVD92YxbpW73iPR73wU=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2023/09/0477b6555463f370e1668915c2de417c.jpg
-- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: Anwar and Zahid allegedly tried to remove each other, both of which would violate the deal.
-
-### 19. Perak, Pahang MBs back BN exit from Putrajaya, but state govts' status unclear
-- key: `977f4c68457549fb`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-21T04:50:18Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/916908-perak-pahang-mbs-back-bn-exit-from-putrajaya-but-state-govts-status-unclear
-- photo: https://s.malaysiakini.com/i/wYqCRBy7zDgy8g_xH_LoJ3YCv1s=/900x0/filters:strip_exif()/file/attachments/orphans/345435345345435_976830.jpg
-- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: Wan Rosdy urges Umno members to stay loyal to the president, respect leadership.
-
-### 20. What posts are up for grabs after Umno quits govt?
-- key: `df21d8912ce67b4f`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-21T04:29:21Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/916905-what-posts-are-up-for-grabs-after-umno-quits-govt
-- photo: https://s.malaysiakini.com/i/g0EQeynjfomle1aKtER_CRPl58c=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/b9832327cb8321f815b6ece4f87199db.jpg
-- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: UPDATED 12.50PM | BN's withdrawal leaves 12 ministerial and deputy ministerial posts vacant, as well as several GLC posts.
-
-### 21. PKR MP says BN exit a blessing, urges Anwar to call for vote of confidence
-- key: `31fee09844363921`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-21T04:01:03Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/916899-pkr-mp-says-bn-exit-a-blessing-urges-anwar-to-call-for-vote-of-confidence
-- photo: https://s.malaysiakini.com/i/-xZPcYClvvjgISVEUYhKaBl8WrY=/900x0/filters:strip_exif()/file/attachments/orphans/PodcastExplainSikit1_241778.png
-- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: It rids govt of 'internal traitors, wolves in sheep's clothing, and a Brutus who stabs from behind' - Hassan.
-
-### 22. Ending the cycle of impeachments
-- key: `a3cd58c5f1b18d4f`
-- source: Rappler (ground), beat World & Underreported, published 2026-12-21T03:58:46Z
-- carried by: Rappler
-- link: https://www.rappler.com/voices/thought-leaders/ending-impeachments-cycles/
-- photo: https://www.rappler.com/tachyon/2026/12/POLITICAL-ALIGNMENT.jpg
-- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: The real challenge is not to defeat 'Dutertismo' but to render it unnecessary. System is broken, grievances are legitimate, and they demand priority.
-
-### 23. Madani survival: All eyes on GPS, but answer may not come so soon
-- key: `18873b8b3563322f`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-21T03:35:24Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/916895-madani-survival-all-eyes-on-gps-but-answer-may-not-come-so-soon
-- photo: https://s.malaysiakini.com/i/0jr7Mj09fj7QkWWdHloKJH99UlE=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2019/09/c939112605b9dbdfaf2fb90af381ceaf.jpg
-- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: Abang Jo is said to have the final say on GPS' position, but he's on vacation.
-
-### 24. Marcos picks Tito Sotto as vice president
-- key: `e77724c02749c5d1`
-- source: Rappler (ground), beat World & Underreported, published 2026-12-21T02:49:00Z
-- carried by: Rappler
-- link: https://www.rappler.com/philippines/marcos-picks-vicente-tito-sotto-vice-president/
-- photo: https://www.youtube.com/embed/po1k4v3KYgk
-- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: (1st UPDATE) In a video message, Marcos cites Sotto’s extensive experience in local government and the Senate
-
-### 25. Trump Pick Who Refused to Say If Women Could be Fired for Abortions Won’t Get Vote
+### 28. Trump Pick Who Refused to Say If Women Could be Fired for Abortions Won’t Get Vote
 - key: `361708b97f88bf7a`
 - source: The Intercept (investigative), beat Money & Power, published 2026-12-20T18:02:37Z
 - carried by: The Intercept
@@ -305,17 +335,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: After a vote on Matt Zandi’s nomination was withdrawn, Trump's controversial EEOC pick will face an uphill battle in a Democratic Senate. The post Trump Pick Who Refused to Say If Women Could be Fired for Abortions Won’t Get Vote appeared first on The Intercept .
 
-### 26. Dog and Human Behavior Come From the Same Genes, Scientists Discover
-- key: `7f6831d14f2e0488`
-- source: 404 Media (investigative), beat Science & Tech, published 2026-12-19T12:00:00Z
-- carried by: 404 Media
-- link: https://www.404media.co/dog-and-human-behavior-come-from-the-same-genes-scientists-discover/
-- photo: https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/data-src-image-0e0ab6e8-df0b-41a1-a02a-8eb06de391db-1.jpeg
-- rule score: 6 (tier +3, few outlets +2, photo +1)
-- status: Unconfirmed until checked
-- text: Scientists observed the behavior of more than 1,000 retrievers, and then sequenced their genomes. The results reveal correlations between genes governing human and dog personality traits.
-
-### 27. Donate to ICIJ
+### 29. Donate to ICIJ
 - key: `517cae5fa534e9b4`
 - source: ICIJ (investigative), beat Money & Power, published unknown
 - carried by: ICIJ
@@ -325,7 +345,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Support our journalism.
 
-### 28. “Hard to Put into Words”: Richard Glossip’s 30-Year Nightmare Is Over
+### 30. “Hard to Put into Words”: Richard Glossip’s 30-Year Nightmare Is Over
 - key: `e90292ca2dd5dbcd`
 - source: The Intercept (investigative), beat Money & Power, published 2026-12-19T16:47:22Z
 - carried by: The Intercept
@@ -334,24 +354,4 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - rule score: 6 (tier +3, few outlets +2, photo +1)
 - status: Unconfirmed until checked
 - text: After an emotional hearing where he was given time served, Glossip described his plea deal as “an act of survival.” The post “Hard to Put into Words”: Richard Glossip’s 30-Year Nightmare Is Over appeared first on The Intercept .
-
-### 29. From AI to Imperial Decline, Infrastructure Tells the Story
-- key: `55b018927951eadf`
-- source: The Intercept (investigative), beat Money & Power, published 2026-12-19T11:00:00Z
-- carried by: The Intercept
-- link: https://theintercept.com/2026/12/19/us-infrastructure-outages-ai-decline/
-- photo: https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2308197587-e1797289226107.jpg?fit=5345%2C2673
-- rule score: 6 (tier +3, few outlets +2, photo +1)
-- status: Unconfirmed until checked
-- text: Infrastructure is everything. It’s also the biggest elephant in the room. The post From AI to Imperial Decline, Infrastructure Tells the Story appeared first on The Intercept .
-
-### 30. “We’re Not Going to Lose Any Fight”: Inside the Mind of the Border Patrol Agent Who Shot a Chicago Woman
-- key: `a575f1bc96d9679e`
-- source: ProPublica (investigative), beat Money & Power, published 2026-12-19T10:00:00Z
-- carried by: ProPublica
-- link: https://www.propublica.org/article/border-patrol-agent-charles-exum-marimar-martinez-chicago
-- photo: https://www.propublica.org/wp-content/uploads/2026/12/AP26025564302490-SOCIAL_maxHeight_3000_maxWidth_3000.jpg?resize=2000,1050
-- rule score: 6 (tier +3, few outlets +2, photo +1)
-- status: Unconfirmed until checked
-- text: The post “We’re Not Going to Lose Any Fight”: Inside the Mind of the Border Patrol Agent Who Shot a Chicago Woman appeared first on ProPublica .
 

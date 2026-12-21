@@ -1,9 +1,9 @@
 {
-  "shortlist_id": "2026-12-21T08:46Z",
-  "made_at": "2026-12-21T08:46:13Z",
+  "shortlist_id": "2026-12-21T13:43Z",
+  "made_at": "2026-12-21T13:43:58Z",
   "pick_count": 12,
   "how_to_pick": "Read PICKS.md on the main branch. Pick up to pick_count stories, best first, write picks.json on the news-picks branch, add a line to PICKS-LOG.md there, push.",
-  "candidate_count": 157,
+  "candidate_count": 180,
   "candidates": [
     {
       "key": "b3a678c024af0fa9",
@@ -63,24 +63,24 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "ffa2765e084f45ba",
-      "title": "2027: Governorship candidates dogged by corruption cases, haunted by alleged past misconduct",
-      "text": "Four major political parties have governorship candidates in six states who are caught in various legal entanglements, including ongoing criminal trials and investigations. The post 2027: Governorship candidates dogged by corruption cases, haunted by alleged past misconduct appeared first on Premium Times Nigeria .",
-      "source": "Premium Times",
-      "source_kind": "ground",
+      "key": "962b7e77eab9c509",
+      "title": "DR Congo: Beni: why is trust proving so hard to rebuild? - Community perceptions, rumours and expectations",
+      "text": "Country: Democratic Republic of the Congo Source: Mercy Corps Please refer to the attached file. Introduction The Democratic Republic of the Congo (DRC) is facing its 17th Ebola epidemic, declared in May 2026. It is the largest ever recorded in the country. As of 1 December, 12,484 confirmed cases and 6,162 deaths had been reported, mainly in Ituri and North Kivu, according to Situation Report No. 201 on the 17th epidemic. The response is not confined to medical care: it also relies on community surveillance, community engagement, infection prevention and psychosocial support. The survey was conducted by the Crisis Analysis Team under RESET (Responsive Stabilisation Through Transition), a consortium led by Mercy Corps with the International Organization for Migration (IOM), Justice Plus, Action pour la Paix et la Concorde (APC), Solidarité Féminine pour la Paix et le Développement...",
+      "source": "ReliefWeb",
+      "source_kind": "primary",
       "beat": "World & Underreported",
-      "published": "2026-12-20T11:20:45Z",
-      "url": "https://www.premiumtimesng.com/news/headlines/933709-2027-governorship-candidates-dogged-by-corruption-cases-haunted-by-alleged-past-misconduct.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/12/Untitled-Design.jpg",
+      "published": "2026-12-21T13:20:05Z",
+      "url": "https://reliefweb.int/report/democratic-republic-congo/beni-why-trust-proving-so-hard-rebuild-community-perceptions-rumours-and-expectations",
+      "image_url": "https://reliefweb.int/sites/default/files/styles/large/public/previews/c8/52/c8524746-5f6a-4edc-81f7-21356a896f50.png",
       "carried_by": [
-        "Premium Times"
+        "ReliefWeb"
       ],
       "rule_score": 11,
       "why_ranked": {
-        "tier": 4,
+        "tier": 3,
         "controversy words": 3,
         "few outlets": 2,
-        "fresh": 1,
+        "fresh": 2,
         "photo": 1
       },
       "found_by": "feed",
@@ -175,17 +175,127 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "2dbd37572a9d463c",
-      "title": "YOURSAY | RM45m Nepal scandal: Kleptocracy in its most disturbing form",
-      "text": "'Is our system purpose-built to perpetuate corruption?'",
+      "key": "ffa2765e084f45ba",
+      "title": "2027: Governorship candidates dogged by corruption cases, haunted by alleged past misconduct",
+      "text": "Four major political parties have governorship candidates in six states who are caught in various legal entanglements, including ongoing criminal trials and investigations. The post 2027: Governorship candidates dogged by corruption cases, haunted by alleged past misconduct appeared first on Premium Times Nigeria .",
+      "source": "Premium Times",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-20T11:20:45Z",
+      "url": "https://www.premiumtimesng.com/news/headlines/933709-2027-governorship-candidates-dogged-by-corruption-cases-haunted-by-alleged-past-misconduct.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/12/Untitled-Design.jpg",
+      "carried_by": [
+        "Premium Times"
+      ],
+      "rule_score": 10,
+      "why_ranked": {
+        "tier": 4,
+        "controversy words": 3,
+        "few outlets": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "299800c1c1e46d7c",
+      "title": "World: South Asia Dialogue on Peacetime Preparedness for Protection of Civilians in Conflict",
+      "text": "Country: World Source: International Committee of the Red Cross Why preparedness in peacetime matters More than 130 conflicts around the world continue to place civilians in precarious environments. Civilians are killed and injured, families are separated and livelihoods are destroyed. International Humanitarian Law (IHL) can help protect civilians. But protecting civilians requires more than knowing the law once conflict has begun. It requires comprehensive preparation in peacetime. As ICRC President Mirjana Spoljaric has said, respect for IHL should not be viewed only through the prism of war: “ It is also what is done during peacetime that matters .” States bear the primary responsibility to implement IHL and to lead preparedness measures for protecting civilians. Alongside ratifying the 1949 Geneva Conventions, this means translating their protections into national laws, policies...",
+      "source": "ReliefWeb",
+      "source_kind": "primary",
+      "beat": "World & Underreported",
+      "published": "2026-12-21T13:31:08Z",
+      "url": "https://reliefweb.int/report/world/south-asia-dialogue-peacetime-preparedness-protection-civilians-conflict",
+      "image_url": "https://reliefweb.int/modules/custom/reliefweb_meta/images/default.png",
+      "carried_by": [
+        "ReliefWeb"
+      ],
+      "rule_score": 10,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 2,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "8f655778f7eaf93f",
+      "title": "Sudan: MSF condemns drone attack in Nyala that killed at least 43 people",
+      "text": "Country: Sudan Source: Médecins Sans Frontières Médecins Sans Frontières (MSF) strongly condemns the drone attack on a crowded market and a nearby football field in Nyala, South Darfur state, Sudan , on Saturday, 19 December. Children and young people were playing on the field when it was hit. Medical teams at Nyala Teaching hospital, which MSF supports, report that the attack killed at least 43 people, including 10 children, and wounded more than 150. The market serves Dereig camp for displaced people and the surrounding neighbourhoods. Families in the camp had already fled their homes to escape violence. Markets, football fields, and other civilian structures must never become a target. Beyond the deaths and injuries, drone attacks cause psychological harm to survivors, families, caregivers, and whole communities, who are already affected by difficult living conditions. The attack...",
+      "source": "ReliefWeb",
+      "source_kind": "primary",
+      "beat": "World & Underreported",
+      "published": "2026-12-21T13:24:30Z",
+      "url": "https://reliefweb.int/report/sudan/sudan-msf-condemns-drone-attack-nyala-killed-least-43-people",
+      "image_url": "https://reliefweb.int/modules/custom/reliefweb_meta/images/icons/Sudan_SDN.png",
+      "carried_by": [
+        "ReliefWeb"
+      ],
+      "rule_score": 10,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 2,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "ff45cb0e8f9aa073",
+      "title": "Anwar's counter-strike: Tighter grip, trapped Umno",
+      "text": "ANALYSIS | Zahid's move leaves Umno leaders torn between party loyalty and staying in cabinet.",
       "source": "Malaysiakini",
       "source_kind": "ground",
       "beat": "World & Underreported",
-      "published": "2026-12-21T00:05:07Z",
-      "url": "https://www.malaysiakini.com/news/916886-yoursay-rm45m-nepal-scandal-kleptocracy-in-its-most-disturbing-form",
-      "image_url": "https://s.malaysiakini.com/i/yamIPEKI_Td5DjWVxdySZEONJto=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/11/07525c8bac4045b27db62988add6548c.jpg",
+      "published": "2026-12-21T11:21:31Z",
+      "url": "https://www.malaysiakini.com/news/916952-anwars-counter-strike-tighter-grip-trapped-umno",
+      "image_url": "https://s.malaysiakini.com/i/ISM9hNgas6GwWZKqsQ3LqqP5Hgg=/900x0/filters:strip_exif()/file/attachments/orphans/AnwarIbrahim2_842607.jpg",
       "carried_by": [
         "Malaysiakini"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 4,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "806728c961208967",
+      "title": "CapitalSage Technology’s ₦28bn commercial paper records 52.6% oversubscription, reinforcing investor confidence",
+      "text": "The Company receives ₦42.74 billion in bids following full repayment of all 23 note and commercial paper series issued under its first two programmes The post CapitalSage Technology’s ₦28bn commercial paper records 52.6% oversubscription, reinforcing investor confidence appeared first on Premium Times Nigeria .",
+      "source": "Premium Times",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-21T11:20:39Z",
+      "url": "https://www.premiumtimesng.com/promoted/933907-capitalsage-technologys-%e2%82%a628bn-commercial-paper-records-52-6-oversubscription-reinforcing-investor-confidence.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/12/Untitled-Design-77.png",
+      "carried_by": [
+        "Premium Times"
       ],
       "rule_score": 10,
       "why_ranked": {
@@ -203,24 +313,23 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "ff34919182c372dc",
-      "title": "Nigerian indicted for citizenship fraud, multiple marriages in US",
-      "text": "According to the US Department of Justice, he falsely claimed that he had never been married to more than one person at the same time. The post Nigerian indicted for citizenship fraud, multiple marriages in US appeared first on Premium Times Nigeria .",
-      "source": "Premium Times",
+      "key": "13b9775bab636dac",
+      "title": "Baguio gets its field of dreams as PSC opens new football pitch",
+      "text": "The new artificial turf football field at Baguio Teachers Camp gives Cordillera athletes a better place to train and strengthens the city’s appeal as a high-altitude training destination",
+      "source": "Rappler",
       "source_kind": "ground",
       "beat": "World & Underreported",
-      "published": "2026-12-20T12:10:56Z",
-      "url": "https://www.premiumtimesng.com/foreign/933712-nigerian-indicted-for-citizenship-fraud-multiple-marriages-in-us.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2025/10/representation-american-flag-us-national-loyalty-day-celebration-1-scaled.jpg",
+      "published": "2026-12-21T10:27:03Z",
+      "url": "https://www.rappler.com/people/human-interest/baguio-city-football-pitch/",
+      "image_url": "https://www.rappler.com/tachyon/2026/12/Screenshot-2026-12-21-at-6.12.50-PM.jpg",
       "carried_by": [
-        "Premium Times"
+        "Rappler"
       ],
-      "rule_score": 10,
+      "rule_score": 9,
       "why_ranked": {
         "tier": 4,
-        "controversy words": 2,
         "few outlets": 2,
-        "fresh": 1,
+        "fresh": 2,
         "photo": 1
       },
       "found_by": "feed",
@@ -231,23 +340,241 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "4c95df050cd5eaa6",
-      "title": "Nigerian National Charged with Three Counts of Naturalization Fraud",
-      "text": "A federal grand jury in the Northern District of Georgia returned a three-count criminal indictment charging Oluwole Dominic Olomo, a Nigerian National, with one count of unlawful procurement of naturalization and two counts of unlawful procurement of naturalization by an ineligible person, announced the Justice Department.",
-      "source": "U.S. Department of Justice",
-      "source_kind": "primary",
-      "beat": "Courts & Filings",
-      "published": "2026-12-19T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/nigerian-national-charged-three-counts-naturalization-fraud",
-      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
+      "key": "1fdd6d786a43c028",
+      "title": "The G-Factor By Wole Olaoye",
+      "text": "But the joke was on the judgemental congregation as the cleric went on to describe how the third string of his acoustic guitar was the most difficult to tune. That string is known as the G string. It predates its namesake of more lubricious reputation. The post The G-Factor By Wole Olaoye appeared first on Premium Times Nigeria .",
+      "source": "Premium Times",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-21T10:08:55Z",
+      "url": "https://www.premiumtimesng.com/opinion/933888-the-g-factor-by-wole-olaoye.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2021/02/Wole-Olaoye.jpg",
       "carried_by": [
-        "U.S. Department of Justice"
+        "Premium Times"
+      ],
+      "rule_score": 10,
+      "why_ranked": {
+        "tier": 4,
+        "controversy words": 1,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "6997fe6cf9b5dd9f",
+      "title": "What’s in a Name? ASCON—From Staff College to School of Government by Prof. Tunji Olaopa",
+      "text": "I examined the legislative and statutory mandates of ASCON as Nigeria’s foremost management development institute charged with providing management training and administrative manpower development. The post What’s in a Name? ASCON—From Staff College to School of Government by Prof. Tunji Olaopa appeared first on Premium Times Nigeria .",
+      "source": "Premium Times",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-21T10:00:58Z",
+      "url": "https://www.premiumtimesng.com/opinion/933884-whats-in-a-name-ascon-from-staff-college-to-school-of-government-by-prof-tunji-olaopa.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2023/01/Tunji-Olaopa.png",
+      "carried_by": [
+        "Premium Times"
+      ],
+      "rule_score": 10,
+      "why_ranked": {
+        "tier": 4,
+        "controversy words": 1,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "ca33d11fc476fca8",
+      "title": "[Rappler’s Best] Strike two, but what do we show for it?",
+      "text": "Yes, let me be your Christmas scrooge",
+      "source": "Rappler",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-21T10:00:00Z",
+      "url": "https://www.rappler.com/voices/newsletters/best-sara-duterte-conviction-saln-public-accountability/",
+      "image_url": "https://www.rappler.com/tachyon/2026/12/noche-buena-2-onions-december-14-2026-1.jpg",
+      "carried_by": [
+        "Rappler"
       ],
       "rule_score": 9,
       "why_ranked": {
-        "tier": 3,
-        "controversy words": 3,
+        "tier": 4,
         "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "03639d489eacfb55",
+      "title": "Amirudin drafted into cabinet, Anwar takes over Home Ministry",
+      "text": "UPDATED 6.25PM | Amirudin's federal appointment to take effect after his successor as Selangor MB is named.",
+      "source": "Malaysiakini",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-21T09:54:02Z",
+      "url": "https://www.malaysiakini.com/news/916950-amirudin-drafted-into-cabinet-anwar-takes-over-home-ministry",
+      "image_url": "https://s.malaysiakini.com/i/usn-IhwIAZk9YOFqr9mZwqAUJac=/900x0/filters:strip_exif()/file/attachments/orphans/AmirudinShari22_348088.png",
+      "carried_by": [
+        "Malaysiakini"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 4,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "f88072ffc1815cf7",
+      "title": "Plot to replace Zahid 'despicable, against Islam' - Umno ulama",
+      "text": "Umno ulama council says Anwar's alleged move violates unity govt deal.",
+      "source": "Malaysiakini",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-21T09:10:14Z",
+      "url": "https://www.malaysiakini.com/news/916940-plot-to-replace-zahid-despicable-against-islam-umno-ulama",
+      "image_url": "https://s.malaysiakini.com/i/YgxcOHxg_iEGP7cHj-Rmdtarki8=/900x0/filters:strip_exif()/file/attachments/orphans/ZahidHamididdd_996832.jpg",
+      "carried_by": [
+        "Malaysiakini"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 4,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "eb828ac5f3a9540e",
+      "title": "FACT CHECK: Sandro Marcos quote expressing interest in VP post is fake",
+      "text": "House Deputy Speaker and Iloilo 1st District Representative Janette Garin debunked the quote card, calling it fake news",
+      "source": "Rappler",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-21T09:07:36Z",
+      "url": "https://www.rappler.com/newsbreak/fact-check/sandro-marcos-expressing-interest-vice-president-post-fake-quote/",
+      "image_url": "https://www.rappler.com/tachyon/2026/12/2023-fact-check-full-post-2-1.jpg",
+      "carried_by": [
+        "Rappler"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 4,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "f4435495eda16163",
+      "title": "Hotel101 opens branch in Niseko winter resort area of Hokkaido, Japan",
+      "text": "DoubleDragon Corporation says Hotel101-Niseko, with 482 rooms, is the largest hotel by room count in Hirafu Village",
+      "source": "Rappler",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-21T08:48:04Z",
+      "url": "https://www.rappler.com/business/hotel101-niseko-hokkaido-japan-opening/",
+      "image_url": "https://www.rappler.com/tachyon/2026/12/hotel-101-niseko-december-7-2026.jpg",
+      "carried_by": [
+        "Rappler"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 4,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "63b044add9655e2d",
+      "title": "Nacsa orders 12 preparedness measures amid rising cyber threats",
+      "text": "Directive follows threat level being raised from moderate to alert.",
+      "source": "Malaysiakini",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-21T08:46:55Z",
+      "url": "https://www.malaysiakini.com/news/916936-nacsa-orders-12-preparedness-measures-amid-rising-cyber-threats",
+      "image_url": "https://s.malaysiakini.com/i/hPjELDsjtS8jT4QrCIYJ0ScQ5CQ=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2024/08/0cf55fa84eff11f4c819fdb0a5785a86.jpg",
+      "carried_by": [
+        "Malaysiakini"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 4,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "d9bc49a6e8a067bf",
+      "title": "GRS' 7 hold the line for Anwar as focus shifts to East Malaysian numbers game",
+      "text": "For GRS, political stability is the most important consideration, says its deputy chief.",
+      "source": "Malaysiakini",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-21T08:43:37Z",
+      "url": "https://www.malaysiakini.com/news/916933-grs-7-hold-the-line-for-anwar-as-focus-shifts-to-east-malaysian-numbers-game",
+      "image_url": "https://s.malaysiakini.com/i/TVRhHoB8NO-gt9k5g8bJYcTfF1A=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/06ef6a33ad0d68050f6fb219ab72244c.jpg",
+      "carried_by": [
+        "Malaysiakini"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 4,
+        "few outlets": 2,
+        "fresh": 2,
         "photo": 1
       },
       "found_by": "feed",
@@ -339,21 +666,21 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "e07b38a6d22f53f4",
-      "title": "Johari says economy comes first, still waiting for further info on Zahid move",
-      "text": "UPDATED 4.03PM | 'I urge everyone to remain calm and allow the Umno leadership the space to examine this matter.'",
-      "source": "Malaysiakini",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-21T07:36:25Z",
-      "url": "https://www.malaysiakini.com/news/916929-johari-says-economy-comes-first-still-waiting-for-clarity-on-zahid-move",
-      "image_url": "https://s.malaysiakini.com/i/SMydocbOF7BLwWpqta6UvPLeYZ8=/900x0/filters:strip_exif()/file/attachments/orphans/pauv21ddd_412742.jpg",
+      "key": "3182a5f491947d14",
+      "title": "U.S. Troops Get More Lenient Sentences for Sex Crimes When They're Closer to Retirement",
+      "text": "An analysis of more than 650 cases found that sexual assault convictions in the military result in less jail time for service members nearing retirement. The problem has gotten worse under Pete Hegseth. The post U.S. Troops Get More Lenient Sentences for Sex Crimes When They’re Closer to Retirement appeared first on The Intercept .",
+      "source": "The Intercept",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2026-12-21T11:00:00Z",
+      "url": "https://theintercept.com/2026/12/21/military-sexual-assault-retirement-hegseth/",
+      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/retirement_crimes.jpg?fit=2000%2C1000",
       "carried_by": [
-        "Malaysiakini"
+        "The Intercept"
       ],
-      "rule_score": 9,
+      "rule_score": 8,
       "why_ranked": {
-        "tier": 4,
+        "tier": 3,
         "few outlets": 2,
         "fresh": 2,
         "photo": 1
@@ -366,21 +693,21 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "5fa0c2bd8da39c84",
-      "title": "Blindfolds, fallouts and brief reunions: The teacher and student",
-      "text": "Political wheels are turning once again.",
-      "source": "Malaysiakini",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-21T06:55:41Z",
-      "url": "https://www.malaysiakini.com/news/916923-blindfolds-fallouts-and-brief-reunions-the-teacher-and-student",
-      "image_url": "https://s.malaysiakini.com/i/6bjWjsgUFSjMz9aHzR4D-POnHWM=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2023/04/0d0a0925b45d851eb895369c0817b277.jpg",
+      "key": "834e95b5270001f1",
+      "title": "We Compiled the Private School Regulations of Every State",
+      "text": "The post We Compiled the Private School Regulations of Every State appeared first on ProPublica .",
+      "source": "ProPublica",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2026-12-21T11:00:00Z",
+      "url": "https://www.propublica.org/article/private-school-state-regulations-database",
+      "image_url": "https://www.propublica.org/wp-content/uploads/2026/12/20261130-von-platen-private-school-research-final_maxHeight_3000_maxWidth_3000.jpg?resize=2000,1333",
       "carried_by": [
-        "Malaysiakini"
+        "ProPublica"
       ],
-      "rule_score": 9,
+      "rule_score": 8,
       "why_ranked": {
-        "tier": 4,
+        "tier": 3,
         "few outlets": 2,
         "fresh": 2,
         "photo": 1
@@ -393,264 +720,21 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "3e62628ec9e52ae9",
-      "title": "Rafizi believes Anwar miscalculated with purported DPM offer",
-      "text": "No one in their right mind in Umno would accept post without party consent - Bersama co-leader.",
-      "source": "Malaysiakini",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-21T06:23:47Z",
-      "url": "https://www.malaysiakini.com/news/916920-rafizi-believes-anwar-miscalculated-with-purported-dpm-offer",
-      "image_url": "https://s.malaysiakini.com/i/j7oX2XZLQaQYpgRVerfOmBglmLU=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/09/2fbc72d4415a76cba4132f717d07beda.jpg",
+      "key": "f4b43c1c2b91f4f3",
+      "title": "How a Politically Connected Alaska Company Shaped a Law Boosting Telecom Subsidies by 65%",
+      "text": "The post How a Politically Connected Alaska Company Shaped a Law Boosting Telecom Subsidies by 65% appeared first on ProPublica .",
+      "source": "ProPublica",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2026-12-21T10:00:00Z",
+      "url": "https://www.propublica.org/article/alaska-telecom-gci-lawmakers-schools",
+      "image_url": "https://www.propublica.org/wp-content/uploads/2026/12/GCIStore2023_maxHeight_3000_maxWidth_3000.jpg?resize=2000,1333",
       "carried_by": [
-        "Malaysiakini"
+        "ProPublica"
       ],
-      "rule_score": 9,
+      "rule_score": 8,
       "why_ranked": {
-        "tier": 4,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "a58b83f82c4001e2",
-      "title": "Muhyiddin ready to back Anwar, but not enough numbers if GPS quits",
-      "text": "Only six of Bersatu's 19 MPs signed CSA, with GPS holding key to Anwar’s majority.",
-      "source": "Malaysiakini",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-21T06:07:16Z",
-      "url": "https://www.malaysiakini.com/news/916917-muhyiddin-ready-to-back-anwar-but-not-enough-numbers-if-gps-quits",
-      "image_url": "https://s.malaysiakini.com/i/aT8aILTNz7J-nPYxvBXi3cSqzko=/900x0/filters:strip_exif()/file/attachments/orphans/muhyiddin12_395110.jpg",
-      "carried_by": [
-        "Malaysiakini"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 4,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "aa969a0aab879e6c",
-      "title": "'Battle of stamina': BN in deep trouble if Anwar survives next three months - analyst",
-      "text": "Chin Huat says without govt patronage, BN risks becoming the weaker partner in negotiations with PN.",
-      "source": "Malaysiakini",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-21T05:40:06Z",
-      "url": "https://www.malaysiakini.com/news/916914-battle-of-stamina-bn-in-deep-trouble-if-anwar-survives-next-three-months-analyst",
-      "image_url": "https://s.malaysiakini.com/i/Omqdfm_GtMbHuoQgZFuadE61xnw=/900x0/filters:strip_exif()/file/attachments/orphans/forumb1ddsf_512370.png",
-      "carried_by": [
-        "Malaysiakini"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 4,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "791e17b0cf4e9cb6",
-      "title": "Coalition govt agreement: Who broke it first?",
-      "text": "Anwar and Zahid allegedly tried to remove each other, both of which would violate the deal.",
-      "source": "Malaysiakini",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-21T05:17:31Z",
-      "url": "https://www.malaysiakini.com/news/916912-coalition-govt-agreement-who-broke-it-first",
-      "image_url": "https://s.malaysiakini.com/i/pUAzE5RqEVD92YxbpW73iPR73wU=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2023/09/0477b6555463f370e1668915c2de417c.jpg",
-      "carried_by": [
-        "Malaysiakini"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 4,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "977f4c68457549fb",
-      "title": "Perak, Pahang MBs back BN exit from Putrajaya, but state govts' status unclear",
-      "text": "Wan Rosdy urges Umno members to stay loyal to the president, respect leadership.",
-      "source": "Malaysiakini",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-21T04:50:18Z",
-      "url": "https://www.malaysiakini.com/news/916908-perak-pahang-mbs-back-bn-exit-from-putrajaya-but-state-govts-status-unclear",
-      "image_url": "https://s.malaysiakini.com/i/wYqCRBy7zDgy8g_xH_LoJ3YCv1s=/900x0/filters:strip_exif()/file/attachments/orphans/345435345345435_976830.jpg",
-      "carried_by": [
-        "Malaysiakini"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 4,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "df21d8912ce67b4f",
-      "title": "What posts are up for grabs after Umno quits govt?",
-      "text": "UPDATED 12.50PM | BN's withdrawal leaves 12 ministerial and deputy ministerial posts vacant, as well as several GLC posts.",
-      "source": "Malaysiakini",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-21T04:29:21Z",
-      "url": "https://www.malaysiakini.com/news/916905-what-posts-are-up-for-grabs-after-umno-quits-govt",
-      "image_url": "https://s.malaysiakini.com/i/g0EQeynjfomle1aKtER_CRPl58c=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/b9832327cb8321f815b6ece4f87199db.jpg",
-      "carried_by": [
-        "Malaysiakini"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 4,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "31fee09844363921",
-      "title": "PKR MP says BN exit a blessing, urges Anwar to call for vote of confidence",
-      "text": "It rids govt of 'internal traitors, wolves in sheep's clothing, and a Brutus who stabs from behind' - Hassan.",
-      "source": "Malaysiakini",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-21T04:01:03Z",
-      "url": "https://www.malaysiakini.com/news/916899-pkr-mp-says-bn-exit-a-blessing-urges-anwar-to-call-for-vote-of-confidence",
-      "image_url": "https://s.malaysiakini.com/i/-xZPcYClvvjgISVEUYhKaBl8WrY=/900x0/filters:strip_exif()/file/attachments/orphans/PodcastExplainSikit1_241778.png",
-      "carried_by": [
-        "Malaysiakini"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 4,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "a3cd58c5f1b18d4f",
-      "title": "Ending the cycle of impeachments",
-      "text": "The real challenge is not to defeat 'Dutertismo' but to render it unnecessary. System is broken, grievances are legitimate, and they demand priority.",
-      "source": "Rappler",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-21T03:58:46Z",
-      "url": "https://www.rappler.com/voices/thought-leaders/ending-impeachments-cycles/",
-      "image_url": "https://www.rappler.com/tachyon/2026/12/POLITICAL-ALIGNMENT.jpg",
-      "carried_by": [
-        "Rappler"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 4,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "18873b8b3563322f",
-      "title": "Madani survival: All eyes on GPS, but answer may not come so soon",
-      "text": "Abang Jo is said to have the final say on GPS' position, but he's on vacation.",
-      "source": "Malaysiakini",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-21T03:35:24Z",
-      "url": "https://www.malaysiakini.com/news/916895-madani-survival-all-eyes-on-gps-but-answer-may-not-come-so-soon",
-      "image_url": "https://s.malaysiakini.com/i/0jr7Mj09fj7QkWWdHloKJH99UlE=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2019/09/c939112605b9dbdfaf2fb90af381ceaf.jpg",
-      "carried_by": [
-        "Malaysiakini"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 4,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "e77724c02749c5d1",
-      "title": "Marcos picks Tito Sotto as vice president",
-      "text": "(1st UPDATE) In a video message, Marcos cites Sotto’s extensive experience in local government and the Senate",
-      "source": "Rappler",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-21T02:49:00Z",
-      "url": "https://www.rappler.com/philippines/marcos-picks-vicente-tito-sotto-vice-president/",
-      "image_url": "https://www.youtube.com/embed/po1k4v3KYgk",
-      "carried_by": [
-        "Rappler"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 4,
+        "tier": 3,
         "few outlets": 2,
         "fresh": 2,
         "photo": 1
@@ -680,32 +764,6 @@
         "tier": 3,
         "few outlets": 2,
         "fresh": 1,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "7f6831d14f2e0488",
-      "title": "Dog and Human Behavior Come From the Same Genes, Scientists Discover",
-      "text": "Scientists observed the behavior of more than 1,000 retrievers, and then sequenced their genomes. The results reveal correlations between genes governing human and dog personality traits.",
-      "source": "404 Media",
-      "source_kind": "investigative",
-      "beat": "Science & Tech",
-      "published": "2026-12-19T12:00:00Z",
-      "url": "https://www.404media.co/dog-and-human-behavior-come-from-the-same-genes-scientists-discover/",
-      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/data-src-image-0e0ab6e8-df0b-41a1-a02a-8eb06de391db-1.jpeg",
-      "carried_by": [
-        "404 Media"
-      ],
-      "rule_score": 6,
-      "why_ranked": {
-        "tier": 3,
-        "few outlets": 2,
         "photo": 1
       },
       "found_by": "feed",
@@ -753,58 +811,6 @@
       "image_url": "https://theintercept.com/wp-content/uploads/2026/12/signal-2026-12-18-17-37-24-128-e1797633826151.jpg?fit=2048%2C1024",
       "carried_by": [
         "The Intercept"
-      ],
-      "rule_score": 6,
-      "why_ranked": {
-        "tier": 3,
-        "few outlets": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "55b018927951eadf",
-      "title": "From AI to Imperial Decline, Infrastructure Tells the Story",
-      "text": "Infrastructure is everything. It’s also the biggest elephant in the room. The post From AI to Imperial Decline, Infrastructure Tells the Story appeared first on The Intercept .",
-      "source": "The Intercept",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-19T11:00:00Z",
-      "url": "https://theintercept.com/2026/12/19/us-infrastructure-outages-ai-decline/",
-      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2308197587-e1797289226107.jpg?fit=5345%2C2673",
-      "carried_by": [
-        "The Intercept"
-      ],
-      "rule_score": 6,
-      "why_ranked": {
-        "tier": 3,
-        "few outlets": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "a575f1bc96d9679e",
-      "title": "“We’re Not Going to Lose Any Fight”: Inside the Mind of the Border Patrol Agent Who Shot a Chicago Woman",
-      "text": "The post “We’re Not Going to Lose Any Fight”: Inside the Mind of the Border Patrol Agent Who Shot a Chicago Woman appeared first on ProPublica .",
-      "source": "ProPublica",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-19T10:00:00Z",
-      "url": "https://www.propublica.org/article/border-patrol-agent-charles-exum-marimar-martinez-chicago",
-      "image_url": "https://www.propublica.org/wp-content/uploads/2026/12/AP26025564302490-SOCIAL_maxHeight_3000_maxWidth_3000.jpg?resize=2000,1050",
-      "carried_by": [
-        "ProPublica"
       ],
       "rule_score": 6,
       "why_ranked": {

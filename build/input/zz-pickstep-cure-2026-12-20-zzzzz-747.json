@@ -1,0 +1,36 @@
+{
+ "data": {
+  "articles": [
+   {
+    "aim_attention": false,
+    "beat": "Science & Tech",
+    "commentary": "When a top journal has to retract a gene-editing paper and says it was never told a child died in a trial of the same therapy, the problem is disclosure as much as data. Apparently that alarm is loud in Nature and remarkably easy for the rest of the feed to miss.",
+    "country": "China",
+    "covered_by": "noiseremoved.com",
+    "created_at": "2026-12-19T11:17:07.000Z",
+    "fetched_at": "2026-12-19T11:17:07.000Z",
+    "headline": "Nature Retracted a Study of Gene Editing in Mice and Monkeys, Saying It Had Lost Confidence in the Work. A Child Given the Same Therapy in a Trial Had Died",
+    "id": 747,
+    "image_alt": "A biomedical research technician pipetting a sample in a laboratory at the University of Pennsylvania School of Medicine",
+    "image_credit": "Dan Naylor, University of Pennsylvania School of Medicine, via Wikimedia Commons",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pipetting%20a%20sample%20University%20of%20Pennsylvania.jpg?width=1280",
+    "importance": 9,
+    "is_blindspot": true,
+    "mark": "Proven",
+    "meta_description": null,
+    "missed_groups": "Western outlets, Asian outlets, Local newsrooms, Witness sources",
+    "picked_date": "2026-12-20",
+    "published_date": "2026-12-18",
+    "region_group": "Independent / Alt",
+    "site_pick": true,
+    "source_name": "noiseremoved.com",
+    "source_type": "outlet",
+    "source_url": "https://noiseremoved.com/science-health/2026/12/18/7/?s=1",
+    "summary": "Nature withdrew a February paper on a gene-editing treatment for a rare brain condition tested in mice and macaques, citing mistakes in the data and unanswered questions over approval for the animal work. The journal said it had not been informed that a six-year-old who received the treatment in a Shanghai trial in March 2025 had died.",
+    "verification_note": "Checked against Nature's 15 December retraction of the February study named in the snippet."
+   }
+  ],
+  "total": 1,
+  "last_fetched_at": "2026-12-20T18:17:34.981Z"
+ }
+}

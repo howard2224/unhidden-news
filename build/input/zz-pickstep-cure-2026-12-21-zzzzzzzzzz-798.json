@@ -1,0 +1,34 @@
+{
+ "data": {
+  "articles": [
+   {
+    "aim_attention": false,
+    "beat": "World & Underreported",
+    "commentary": "The RSF said the fighting was minimal. A reporter walked the ground in El Fasher and found trenches and a grave site. That gap between the claim and the ground is the whole story, and ground reporting is what closes it.",
+    "country": "Sudan",
+    "covered_by": "The Plain Record",
+    "created_at": "2026-12-21T06:14:12.757Z",
+    "fetched_at": "2026-12-21T06:14:12.757Z",
+    "headline": "Reporter reaches El Fasher and finds trenches and a grave site behind the RSF claim of minimal fighting",
+    "id": 798,
+    "image_alt": "People displaced from El Fasher set up shelter at Tawila in North Darfur, archive photo from 19 October 2025",
+    "image_credit": "Mohamed Elgoni / UNOCHA, via Wikimedia Commons",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tawila%20refugees%20setting%20up%20shelter.jpg?width=1280",
+    "importance": 9,
+    "is_blindspot": true,
+    "mark": "Proven",
+    "meta_description": null,
+    "missed_groups": "Western outlets, Asian outlets, Russian state outlets, Middle Eastern & Turkish outlets, Latin American outlets, Global South outlets, Witness / firsthand sources, Outlet write-ups",
+    "picked_date": "2026-12-21",
+    "published_date": "2026-12-19",
+    "region_group": "African",
+    "site_pick": true,
+    "source_name": "The Plain Record",
+    "source_type": "local",
+    "source_url": "https://theplainrecord.com/article/journalist-documents-humanitarian-crisis-and-mass-grave-in-sudan-s-darfur-region",
+    "summary": "A reporter reached El Fasher and found trenches and a grave site behind the RSF claim of minimal fighting, proof on the ground in Darfur, Sudan, this week.",
+    "verification_note": "Checked against The Plain Record's report of the Associated Press reporting from Darfur (published December 19, 2026). AP correspondent Sam Mednick traveled under RSF escort in November 2026 and reached El Fasher after its capture, which United Nations investigators have said bore the hallmarks of genocide. She found bullet holes and shell marks on nearly every building, trenches where investigative groups reported hundreds of people were killed while fleeing the city, and a grave site where survivors said they had buried bodies, against the RSF claim that the fighting was minimal and only armed combatants were killed. The RSF commander acknowledged abuses had occurred, blamed the Sudanese army for using civilians as human shields, and named one subordinate jailed when asked for specifics."
+   }
+  ]
+ }
+}

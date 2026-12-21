@@ -1,6 +1,6 @@
-# Unhidden News shortlist 2026-12-20T22:26Z
+# Unhidden News shortlist 2026-12-21T01:59Z
 
-Made 2026-12-20T22:26:57Z by the rules in `pipeline/rules.json` (no AI). 30 of 135 new finds. Full instructions: `PICKS.md` on the `main` branch.
+Made 2026-12-21T01:59:07Z by the rules in `pipeline/rules.json` (no AI). 30 of 142 new finds. Full instructions: `PICKS.md` on the `main` branch.
 
 ## Your job: pick up to 12 stories, best first
 
@@ -71,19 +71,19 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - carried by: Premium Times
 - link: https://www.premiumtimesng.com/news/headlines/933709-2027-governorship-candidates-dogged-by-corruption-cases-haunted-by-alleged-past-misconduct.html
 - photo: https://media.premiumtimesng.com/wp-content/files/2026/12/Untitled-Design.jpg
-- rule score: 12 (tier +4, controversy words +3, few outlets +2, fresh +2, photo +1)
+- rule score: 11 (tier +4, controversy words +3, few outlets +2, fresh +1, photo +1)
 - status: Unconfirmed until checked
 - text: Four major political parties have governorship candidates in six states who are caught in various legal entanglements, including ongoing criminal trials and investigations. The post 2027: Governorship candidates dogged by corruption cases, haunted by alleged past misconduct appeared first on Premium Times Nigeria .
 
-### 3. Nigerian indicted for citizenship fraud, multiple marriages in US
-- key: `ff34919182c372dc`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-20T12:10:56Z
-- carried by: Premium Times
-- link: https://www.premiumtimesng.com/foreign/933712-nigerian-indicted-for-citizenship-fraud-multiple-marriages-in-us.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2025/10/representation-american-flag-us-national-loyalty-day-celebration-1-scaled.jpg
-- rule score: 11 (tier +4, controversy words +2, few outlets +2, fresh +2, photo +1)
+### 3. YOURSAY | RM45m Nepal scandal: Kleptocracy in its most disturbing form
+- key: `2dbd37572a9d463c`
+- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-21T00:05:07Z
+- carried by: Malaysiakini
+- link: https://www.malaysiakini.com/news/916886-yoursay-rm45m-nepal-scandal-kleptocracy-in-its-most-disturbing-form
+- photo: https://s.malaysiakini.com/i/yamIPEKI_Td5DjWVxdySZEONJto=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/11/07525c8bac4045b27db62988add6548c.jpg
+- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
-- text: According to the US Department of Justice, he falsely claimed that he had never been married to more than one person at the same time. The post Nigerian indicted for citizenship fraud, multiple marriages in US appeared first on Premium Times Nigeria .
+- text: 'Is our system purpose-built to perpetuate corruption?'
 
 ### 4. Sanwo-Olu orders probe into FESTAC gas explosion
 - key: `af4a936d80aab18a`
@@ -115,15 +115,15 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The case involves an interim order of the Federal High Court in Port Harcourt freezing 124 bank accounts belonging to Ms Achimugu and some companies linked to her. The post EFCC takes Achimugu’s frozen bank accounts dispute to Supreme Court appeared first on Premium Times Nigeria .
 
-### 7. PREMIUM TIMES challenges Peter Obi to publish his asset declaration filings
-- key: `98bd23da46ec3ddb`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-20T13:49:36Z
+### 7. Nigerian indicted for citizenship fraud, multiple marriages in US
+- key: `ff34919182c372dc`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-20T12:10:56Z
 - carried by: Premium Times
-- link: https://www.premiumtimesng.com/news/headlines/933727-premium-times-challenges-peter-obi-to-publish-his-asset-declaration-filings.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2026/12/MixCollage-20-Dec-2026-03-31-PM-9600.jpg
-- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
+- link: https://www.premiumtimesng.com/foreign/933712-nigerian-indicted-for-citizenship-fraud-multiple-marriages-in-us.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2025/10/representation-american-flag-us-national-loyalty-day-celebration-1-scaled.jpg
+- rule score: 10 (tier +4, controversy words +2, few outlets +2, fresh +1, photo +1)
 - status: Unconfirmed until checked
-- text: The challenge to Peter Obi followed a PREMIUM TIMES investigation showing that the former governor declared a fake Fidelity Bank account to the Code of Conduct Bureau in 2006 and 2010. The post PREMIUM TIMES challenges Peter Obi to publish his asset declaration filings appeared first on Premium Times Nigeria .
+- text: According to the US Department of Justice, he falsely claimed that he had never been married to more than one person at the same time. The post Nigerian indicted for citizenship fraud, multiple marriages in US appeared first on Premium Times Nigeria .
 
 ### 8. Nigerian National Charged with Three Counts of Naturalization Fraud
 - key: `4c95df050cd5eaa6`
@@ -135,7 +135,17 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: A federal grand jury in the Northern District of Georgia returned a three-count criminal indictment charging Oluwole Dominic Olomo, a Nigerian National, with one count of unlawful procurement of naturalization and two counts of unlawful procurement of naturalization by an ineligible person, announced the Justice Department.
 
-### 9. Ogun East: Abiodun rolls out cash grants, vehicles, equipment for constituents
+### 9. BN quits govt, Zahid claims Anwar tried to replace him as DPM
+- key: `c860c1ddcf54d2e8`
+- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-21T01:18:28Z
+- carried by: Malaysiakini
+- link: https://www.malaysiakini.com/news/916889-bn-quits-govt-zahid-claims-anwar-tried-to-replace-him-as-dpm
+- photo: https://s.malaysiakini.com/i/bYHszwD5NN3AgunoLuskfoQF1io=/900x0/filters:strip_exif()/file/attachments/orphans/BarisanNasionalcelebrateswinningMalaccastateelectionPCbyZahidHamidi141126dd_970818.jpg
+- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: UPDATED 9.32AM | PM no longer has two-thirds support.
+
+### 10. Ogun East: Abiodun rolls out cash grants, vehicles, equipment for constituents
 - key: `52d6bd082d4fd52d`
 - source: Premium Times (ground), beat World & Underreported, published 2026-12-20T21:41:27Z
 - carried by: Premium Times
@@ -145,7 +155,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The governor said the initiative was informed by his engagements with stakeholders across Ogun East, during which he listened to their needs and identified areas where government intervention could improve their businesses and livelihoods. The post Ogun East: Abiodun rolls out cash grants, vehicles, equipment for constituents appeared first on Premium Times Nigeria .
 
-### 10. Post-abortion care could cost Nigeria N302 billion annually – Ipas
+### 11. Post-abortion care could cost Nigeria N302 billion annually – Ipas
 - key: `6517a8721432245b`
 - source: Premium Times (ground), beat World & Underreported, published 2026-12-20T21:41:17Z
 - carried by: Premium Times
@@ -155,7 +165,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Presenting the organisation’s 2025 estimates, Mr Okpechi said the projected annual cost was based on 1.2 million post-abortion care treatment cases, with an average treatment cost of $182 per woman. The post Post-abortion care could cost Nigeria N302 billion annually – Ipas appeared first on Premium Times Nigeria .
 
-### 11. NPFL: Rivers United overtake Rangers as Pillars shake up title race with away win
+### 12. NPFL: Rivers United overtake Rangers as Pillars shake up title race with away win
 - key: `bed0515d51d67abc`
 - source: Premium Times (ground), beat World & Underreported, published 2026-12-20T21:00:52Z
 - carried by: Premium Times
@@ -165,7 +175,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Rivers United moved to the top of the NPFL table on goal difference after beating Enyimba, while Kano Pillars strengthened their title challenge with a 1-0 away victory over defending champions Rangers. The post NPFL: Rivers United overtake Rangers as Pillars shake up title race with away win appeared first on Premium Times Nigeria .
 
-### 12. ‘Opposition’ columnist as a goat in the lion’s den, By Festus Adedayo
+### 13. ‘Opposition’ columnist as a goat in the lion’s den, By Festus Adedayo
 - key: `373aa889ddd6789f`
 - source: Premium Times (ground), beat World & Underreported, published 2026-12-20T20:21:46Z
 - carried by: Premium Times
@@ -175,7 +185,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: A man who was not my biological father but with whom I shared a father-son relationship, the late Alaafin of Oyo, Oba Lamidi Adeyemi, once told me a story. He told it during one of my visits to the Aafin, the palace, and I recounted it in my column of 30 May, 2021, titled “Constitutional […] The post ‘Opposition’ columnist as a goat in the lion’s den, By Festus Adedayo appeared first on Premium Times Nigeria .
 
-### 13. Tinubu approves new Nigerian consulates in Houston, Chicago
+### 14. Tinubu approves new Nigerian consulates in Houston, Chicago
 - key: `c612e8f323a2f4f3`
 - source: Premium Times (ground), beat World & Underreported, published 2026-12-20T19:14:22Z
 - carried by: Premium Times
@@ -185,7 +195,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: According to Ms Odumegwu-Ojukwu, the approval followed longstanding appeals by Nigerians living in the southern United States and the Midwest for additional consular offices. The post Tinubu approves new Nigerian consulates in Houston, Chicago appeared first on Premium Times Nigeria .
 
-### 14. Lagos govt dismisses ineffectiveness concerns about 112, 767 emergency lines
+### 15. Lagos govt dismisses ineffectiveness concerns about 112, 767 emergency lines
 - key: `0d54fe273a0ca7b7`
 - source: Premium Times (ground), beat World & Underreported, published 2026-12-20T17:55:25Z
 - carried by: Premium Times
@@ -195,7 +205,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The centre stated that the two lines received 99,188,737 calls between 2022 and August 2026. The post Lagos govt dismisses ineffectiveness concerns about 112, 767 emergency lines appeared first on Premium Times Nigeria .
 
-### 15. MDCN begins review of Nigeria’s medical ethics code after 18 years
+### 16. MDCN begins review of Nigeria’s medical ethics code after 18 years
 - key: `fb7a389bb20d0be3`
 - source: Premium Times (ground), beat World & Underreported, published 2026-12-20T17:36:42Z
 - carried by: Premium Times
@@ -205,25 +215,15 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The council, in a public notice said the review was necessary to reflect changes in the healthcare sector and the legal framework governing medical practice in Nigeria The post MDCN begins review of Nigeria’s medical ethics code after 18 years appeared first on Premium Times Nigeria .
 
-### 16. MIPP aims to contest four parliamentary seats in GE16
-- key: `27f18dc737da7da6`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-20T13:31:57Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/916885-mipp-aims-to-contest-four-parliamentary-seats-in-ge16
-- photo: https://s.malaysiakini.com/i/R2ZPl5Q90DxFwb1yDzJc2eFkLOw=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/04/fe70ad9f048077679444b047bbc66b2c.jpg
-- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+### 17. PREMIUM TIMES challenges Peter Obi to publish his asset declaration filings
+- key: `98bd23da46ec3ddb`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-20T13:49:36Z
+- carried by: Premium Times
+- link: https://www.premiumtimesng.com/news/headlines/933727-premium-times-challenges-peter-obi-to-publish-his-asset-declaration-filings.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2026/12/MixCollage-20-Dec-2026-03-31-PM-9600.jpg
+- rule score: 9 (tier +4, controversy words +1, few outlets +2, fresh +1, photo +1)
 - status: Unconfirmed until checked
-- text: It also calls for more funding for Mitra, fairer matriculation quota.
-
-### 17. Mere rumour, CSA with PAS or PN will not happen – Samsuri
-- key: `73d3d02eae789aaa`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-20T12:58:17Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/916884-mere-rumour-csa-with-pas-or-pn-will-not-happen-samsuri
-- photo: https://s.malaysiakini.com/i/AA4qEI1JVAjgl2BfZa7WZxmPWdU=/900x0/filters:strip_exif()/file/attachments/orphans/DrAhmadSamsuriMokhtar1_238997.jpg
-- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: PN chairperson says there is no such discussion among top party leaders.
+- text: The challenge to Peter Obi followed a PREMIUM TIMES investigation showing that the former governor declared a fake Fidelity Bank account to the Code of Conduct Bureau in 2006 and 2010. The post PREMIUM TIMES challenges Peter Obi to publish his asset declaration filings appeared first on Premium Times Nigeria .
 
 ### 18. Statement by OCHA Sudan on deadly drone strikes in Nyala
 - key: `284cf6367606f6b0`
@@ -285,17 +285,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: A court case in Nepal implicates the diplomat in alleged unlawful fee collection from migrant workers.
 
-### 24. Journalist's latest book revisits 1MDB, China's alleged influence
-- key: `64210445fc3cd6c2`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-18T23:00:00Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/916754-journalists-latest-book-revisits-1mdb-chinas-alleged-influence
-- photo: https://s.malaysiakini.com/i/iHEHX3lXLybH67ZPdoBT25O6hd8=/900x0/filters:strip_exif()/file/attachments/orphans/34534534534_949400.jpg
-- rule score: 9 (tier +4, controversy words +2, few outlets +2, photo +1)
-- status: Unconfirmed until checked
-- text: Rewcastle-Brown revisits the scandal with additional information from investigations and court proceedings.
-
-### 25. Trump Pick Who Refused to Say If Women Could be Fired for Abortions Won’t Get Vote
+### 24. Trump Pick Who Refused to Say If Women Could be Fired for Abortions Won’t Get Vote
 - key: `361708b97f88bf7a`
 - source: The Intercept (investigative), beat Money & Power, published 2026-12-20T18:02:37Z
 - carried by: The Intercept
@@ -304,6 +294,16 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - rule score: 8 (tier +3, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
 - text: After a vote on Matt Zandi’s nomination was withdrawn, Trump's controversial EEOC pick will face an uphill battle in a Democratic Senate. The post Trump Pick Who Refused to Say If Women Could be Fired for Abortions Won’t Get Vote appeared first on The Intercept .
+
+### 25. Response To Evacuated Families in Tripoli, Lebanon - DREF Final Report (MDRLB020)
+- key: `ebc77b8a418978e6`
+- source: ReliefWeb (primary), beat World & Underreported, published 2026-12-20T23:33:28Z
+- carried by: ReliefWeb
+- link: https://reliefweb.int/report/lebanon/response-evacuated-families-tripoli-lebanon-dref-final-report-mdrlb020
+- photo: https://reliefweb.int/sites/default/files/styles/large/public/previews/74/97/74974ead-8544-4bdb-b21d-7ed898e68561.png
+- rule score: 9 (tier +3, hidden words +1, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Country: Lebanon Source: International Federation of Red Cross and Red Crescent Societies Please refer to the attached file. Description of the Event Date of event 08-02-2026 What happened, where and when? Tripoli, Lebanon is facing an acute and rapidly worsening urban hazard linked to widespread structural deterioration and recurring building collapses. The hazard has manifested through multiple incidents in early 2026, most notably the collapse of residential buildings on 8 February on Syria Street in the Bab al‑Tabbaneh neighborhood, which resulted in multiple fatalities and injuries and triggered immediate emergency evacuations. These incidents have revealed deeper systemic instability across the city’s aging built environment, which is characterized by high-density, poorly maintained structures and long-standing infrastructure deficits. Following the February incidents, the...
 
 ### 26. Donate to ICIJ
 - key: `517cae5fa534e9b4`

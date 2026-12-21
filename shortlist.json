@@ -1,6 +1,6 @@
 {
-  "shortlist_id": "2026-12-21T16:56Z",
-  "made_at": "2026-12-21T16:56:41Z",
+  "shortlist_id": "2026-12-21T18:52Z",
+  "made_at": "2026-12-21T18:52:39Z",
   "pick_count": 12,
   "how_to_pick": "Read PICKS.md on the main branch. Pick up to pick_count stories, best first, write picks.json on the news-picks branch, add a line to PICKS-LOG.md there, push.",
   "candidate_count": 195,
@@ -106,6 +106,90 @@
       "why_ranked": {
         "tier": 4,
         "controversy words": 2,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "0678aa92ea43a1be",
+      "title": "Department of Justice Sues Rhode Island Drug Injection Site Operator",
+      "text": "The Department of Justice filed a civil enforcement action today against a Rhode Island drug injection site operator for allegedly permitting the use of illegal drugs at its site in violation of the Controlled Substances Act. The lawsuit alleges that Project Weber/RENEW manages at least one site in Providence, Rhode Island that permits the use of illegal drugs and seeks a judicial decree that Project Weber/RENEW’s actions violate federal law. This lawsuit advances President Trump’s Executive Order 14321 , “Ending Crime and Disorder on America’s Streets.”",
+      "source": "U.S. Department of Justice",
+      "source_kind": "primary",
+      "beat": "Courts & Filings",
+      "published": "2026-12-21T12:00:00Z",
+      "url": "https://www.justice.gov/opa/pr/department-justice-sues-rhode-island-drug-injection-site-operator",
+      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
+      "carried_by": [
+        "U.S. Department of Justice"
+      ],
+      "rule_score": 11,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 3,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "2465c25568b0fac9",
+      "title": "SEC Charges Broad Street Capital Markets, Its CEO, and Head Trader, and SRN Advisors and Its Co-Founders in $68 Million Fraud Scheme",
+      "text": "The Securities and Exchange Commission today charged Holmdel, New Jersey-based Broad Street Capital Markets LLC, its founder and CEO Andrew Adderly, as well as registered Huntingdon Valley, Pennsylvania-based investment adviser SRN Advisors LLC and its…",
+      "source": "SEC",
+      "source_kind": "primary",
+      "beat": "Money & Power",
+      "published": "2026-12-21T16:52:41Z",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-137-sec-charges-broad-street-capital-markets-its-ceo-head-trader-srn-advisors-its-co-founders-68-million",
+      "image_url": "https://www.sec.gov/files/styles/open_graph/public/images/social-media-card-press-release.png?itok=1Ho6-daG",
+      "carried_by": [
+        "SEC"
+      ],
+      "rule_score": 11,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 3,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "a7328414cd9cba71",
+      "title": "Paul University suspends law dean after PREMIUM TIMES report",
+      "text": "Paul University has suspended its law faculty dean, Kenneth Nwuba, and opened an investigation into his disputed professorial credentials after a PREMIUM TIMES investigation found that two American institutions contradicted his claims of professorial appointments The post Paul University suspends law dean after PREMIUM TIMES report appeared first on Premium Times Nigeria .",
+      "source": "Premium Times",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-21T13:58:37Z",
+      "url": "https://www.premiumtimesng.com/investigationspecial-reports/933916-paul-university-suspends-law-dean-after-premium-times-report.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/12/Untitled-Design-3-1-e1797459297718.jpg",
+      "carried_by": [
+        "Premium Times"
+      ],
+      "rule_score": 10,
+      "why_ranked": {
+        "tier": 4,
+        "controversy words": 1,
         "few outlets": 2,
         "fresh": 2,
         "photo": 1
@@ -342,34 +426,6 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "923b0d3f8c16d2fa",
-      "title": "Fuel prices roll back on December 22",
-      "text": "'Hopefully this trend of rollbacks will continue,' says Energy Secretary Sharon Garin",
-      "source": "Rappler",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-21T05:12:21Z",
-      "url": "https://www.rappler.com/business/fuel-prices-roll-back-december-22-2026/",
-      "image_url": "https://www.rappler.com/tachyon/2026/12/Screenshot-2026-12-21-at-1.06.54-PM.png",
-      "carried_by": [
-        "Rappler"
-      ],
-      "rule_score": 10,
-      "why_ranked": {
-        "tier": 4,
-        "hidden words": 1,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
       "key": "ffa2765e084f45ba",
       "title": "2027: Governorship candidates dogged by corruption cases, haunted by alleged past misconduct",
       "text": "Four major political parties have governorship candidates in six states who are caught in various legal entanglements, including ongoing criminal trials and investigations. The post 2027: Governorship candidates dogged by corruption cases, haunted by alleged past misconduct appeared first on Premium Times Nigeria .",
@@ -506,34 +562,6 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "a7328414cd9cba71",
-      "title": "Paul University suspends law dean after PREMIUM TIMES report",
-      "text": "Paul University has suspended its law faculty dean, Kenneth Nwuba, and opened an investigation into his disputed professorial credentials after a PREMIUM TIMES investigation found that two American institutions contradicted his claims of professorial appointments The post Paul University suspends law dean after PREMIUM TIMES report appeared first on Premium Times Nigeria .",
-      "source": "Premium Times",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-21T13:58:37Z",
-      "url": "https://www.premiumtimesng.com/investigationspecial-reports/933916-paul-university-suspends-law-dean-after-premium-times-report.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/12/Untitled-Design-3-1-e1797459297718.jpg",
-      "carried_by": [
-        "Premium Times"
-      ],
-      "rule_score": 10,
-      "why_ranked": {
-        "tier": 4,
-        "controversy words": 1,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
       "key": "ff45cb0e8f9aa073",
       "title": "Anwar's counter-strike: Tighter grip, trapped Umno",
       "text": "ANALYSIS | Zahid's move leaves Umno leaders torn between party loyalty and staying in cabinet.",
@@ -624,33 +652,6 @@
       "published": "2026-12-21T09:54:02Z",
       "url": "https://www.malaysiakini.com/news/916950-amirudin-drafted-into-cabinet-anwar-takes-over-home-ministry",
       "image_url": "https://s.malaysiakini.com/i/usn-IhwIAZk9YOFqr9mZwqAUJac=/900x0/filters:strip_exif()/file/attachments/orphans/AmirudinShari22_348088.png",
-      "carried_by": [
-        "Malaysiakini"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 4,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "f88072ffc1815cf7",
-      "title": "Plot to replace Zahid 'despicable, against Islam' - Umno ulama",
-      "text": "Umno ulama council says Anwar's alleged move violates unity govt deal.",
-      "source": "Malaysiakini",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-21T09:10:14Z",
-      "url": "https://www.malaysiakini.com/news/916940-plot-to-replace-zahid-despicable-against-islam-umno-ulama",
-      "image_url": "https://s.malaysiakini.com/i/YgxcOHxg_iEGP7cHj-Rmdtarki8=/900x0/filters:strip_exif()/file/attachments/orphans/ZahidHamididdd_996832.jpg",
       "carried_by": [
         "Malaysiakini"
       ],
@@ -789,11 +790,10 @@
       "carried_by": [
         "The Intercept"
       ],
-      "rule_score": 7,
+      "rule_score": 6,
       "why_ranked": {
         "tier": 3,
         "few outlets": 2,
-        "fresh": 1,
         "photo": 1
       },
       "found_by": "feed",

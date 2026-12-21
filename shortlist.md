@@ -1,6 +1,6 @@
-# Unhidden News shortlist 2026-12-21T16:56Z
+# Unhidden News shortlist 2026-12-21T18:52Z
 
-Made 2026-12-21T16:56:41Z by the rules in `pipeline/rules.json` (no AI). 30 of 195 new finds. Full instructions: `PICKS.md` on the `main` branch.
+Made 2026-12-21T18:52:39Z by the rules in `pipeline/rules.json` (no AI). 30 of 195 new finds. Full instructions: `PICKS.md` on the `main` branch.
 
 ## Your job: pick up to 12 stories, best first
 
@@ -95,147 +95,27 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Nigeria possessed the feedstock for industrial transformation, yet its state-owned refining assets; the Port Harcourt, Warri, and Kaduna refineries languished in chronic state of disuse The post Why the unseen war against Nigeria’s refinery revival, By Onogwu Muhammed appeared first on Premium Times Nigeria .
 
-### 5. Press Freedom Group Calls for Investigation After Journalist Dies in Custody in Azerbaijan
-- key: `0bf4e565193a42e7`
-- source: OCCRP (investigative), beat Money & Power, published 2026-12-21T14:15:00Z
-- carried by: OCCRP
-- link: https://www.occrp.org/en/news/press-freedom-group-calls-for-investigation-after-journalist-dies-in-custody-in-azerbaijan
-- photo: https://www.occrp.org/processed/containers/assets/news/natig-javadli.jpeg/ff6290ac0d53fcf0f54cb1740d32af85/natig-javadli.jpeg
-- rule score: 10 (tier +3, controversy words +2, few outlets +2, fresh +2, photo +1)
+### 5. Department of Justice Sues Rhode Island Drug Injection Site Operator
+- key: `0678aa92ea43a1be`
+- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-21T12:00:00Z
+- carried by: U.S. Department of Justice
+- link: https://www.justice.gov/opa/pr/department-justice-sues-rhode-island-drug-injection-site-operator
+- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
+- rule score: 11 (tier +3, controversy words +3, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
-- text: Arrested in December 2024 in the midst of a government crackdown on independent media outlets, editor Natig Javadli, 55, died of a heart attack in a Baku detention center on Monday. His lawyer told local media he had complained of heart problems while in jail, and had recently made an unsuccessful petition to be placed under house arrest.
+- text: The Department of Justice filed a civil enforcement action today against a Rhode Island drug injection site operator for allegedly permitting the use of illegal drugs at its site in violation of the Controlled Substances Act. The lawsuit alleges that Project Weber/RENEW manages at least one site in Providence, Rhode Island that permits the use of illegal drugs and seeks a judicial decree that Project Weber/RENEW’s actions violate federal law. This lawsuit advances President Trump’s Executive Order 14321 , “Ending Crime and Disorder on America’s Streets.”
 
-### 6. World: South Asia Dialogue on Peacetime Preparedness for Protection of Civilians in Conflict
-- key: `299800c1c1e46d7c`
-- source: ReliefWeb (primary), beat World & Underreported, published 2026-12-21T13:31:08Z
-- carried by: ReliefWeb
-- link: https://reliefweb.int/report/world/south-asia-dialogue-peacetime-preparedness-protection-civilians-conflict
-- photo: https://reliefweb.int/modules/custom/reliefweb_meta/images/default.png
-- rule score: 10 (tier +3, controversy words +2, few outlets +2, fresh +2, photo +1)
+### 6. SEC Charges Broad Street Capital Markets, Its CEO, and Head Trader, and SRN Advisors and Its Co-Founders in $68 Million Fraud Scheme
+- key: `2465c25568b0fac9`
+- source: SEC (primary), beat Money & Power, published 2026-12-21T16:52:41Z
+- carried by: SEC
+- link: https://www.sec.gov/newsroom/press-releases/2026-137-sec-charges-broad-street-capital-markets-its-ceo-head-trader-srn-advisors-its-co-founders-68-million
+- photo: https://www.sec.gov/files/styles/open_graph/public/images/social-media-card-press-release.png?itok=1Ho6-daG
+- rule score: 11 (tier +3, controversy words +3, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
-- text: Country: World Source: International Committee of the Red Cross Why preparedness in peacetime matters More than 130 conflicts around the world continue to place civilians in precarious environments. Civilians are killed and injured, families are separated and livelihoods are destroyed. International Humanitarian Law (IHL) can help protect civilians. But protecting civilians requires more than knowing the law once conflict has begun. It requires comprehensive preparation in peacetime. As ICRC President Mirjana Spoljaric has said, respect for IHL should not be viewed only through the prism of war: “ It is also what is done during peacetime that matters .” States bear the primary responsibility to implement IHL and to lead preparedness measures for protecting civilians. Alongside ratifying the 1949 Geneva Conventions, this means translating their protections into national laws, policies...
+- text: The Securities and Exchange Commission today charged Holmdel, New Jersey-based Broad Street Capital Markets LLC, its founder and CEO Andrew Adderly, as well as registered Huntingdon Valley, Pennsylvania-based investment adviser SRN Advisors LLC and its…
 
-### 7. Congress Forces Release of Secret FISA Court Opinion on Domestic Spying Abuses
-- key: `710475a3040dc8fe`
-- source: The Intercept (investigative), beat Money & Power, published 2026-12-20T16:11:46Z
-- carried by: The Intercept
-- link: https://theintercept.com/2026/12/20/fisa-surveillance-court-opinion/
-- photo: https://theintercept.com/wp-content/uploads/2026/12/GettyImages-918224950-e1797710903155.jpg?fit=2768%2C1384
-- rule score: 10 (tier +3, hidden words +1, controversy words +3, few outlets +2, photo +1)
-- status: Unconfirmed until checked
-- text: A short-term FISA extension doesn’t require a warrant for domestic spying, but a key concession could impact next year’s battle over the law. The post Congress Forces Release of Secret FISA Court Opinion on Domestic Spying Abuses appeared first on The Intercept .
-
-### 8. Sudan: MSF condemns drone attack in Nyala that killed at least 43 people
-- key: `8f655778f7eaf93f`
-- source: ReliefWeb (primary), beat World & Underreported, published 2026-12-21T13:24:30Z
-- carried by: ReliefWeb
-- link: https://reliefweb.int/report/sudan/sudan-msf-condemns-drone-attack-nyala-killed-least-43-people
-- photo: https://reliefweb.int/modules/custom/reliefweb_meta/images/icons/Sudan_SDN.png
-- rule score: 10 (tier +3, controversy words +2, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: Country: Sudan Source: Médecins Sans Frontières Médecins Sans Frontières (MSF) strongly condemns the drone attack on a crowded market and a nearby football field in Nyala, South Darfur state, Sudan , on Saturday, 19 December. Children and young people were playing on the field when it was hit. Medical teams at Nyala Teaching hospital, which MSF supports, report that the attack killed at least 43 people, including 10 children, and wounded more than 150. The market serves Dereig camp for displaced people and the surrounding neighbourhoods. Families in the camp had already fled their homes to escape violence. Markets, football fields, and other civilian structures must never become a target. Beyond the deaths and injuries, drone attacks cause psychological harm to survivors, families, caregivers, and whole communities, who are already affected by difficult living conditions. The attack...
-
-### 9. CapitalSage Technology’s ₦28bn commercial paper records 52.6% oversubscription, reinforcing investor confidence
-- key: `806728c961208967`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-21T11:20:39Z
-- carried by: Premium Times
-- link: https://www.premiumtimesng.com/promoted/933907-capitalsage-technologys-%e2%82%a628bn-commercial-paper-records-52-6-oversubscription-reinforcing-investor-confidence.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2026/12/Untitled-Design-77.png
-- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: The Company receives ₦42.74 billion in bids following full repayment of all 23 note and commercial paper series issued under its first two programmes The post CapitalSage Technology’s ₦28bn commercial paper records 52.6% oversubscription, reinforcing investor confidence appeared first on Premium Times Nigeria .
-
-### 10. The G-Factor By Wole Olaoye
-- key: `1fdd6d786a43c028`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-21T10:08:55Z
-- carried by: Premium Times
-- link: https://www.premiumtimesng.com/opinion/933888-the-g-factor-by-wole-olaoye.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2021/02/Wole-Olaoye.jpg
-- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: But the joke was on the judgemental congregation as the cleric went on to describe how the third string of his acoustic guitar was the most difficult to tune. That string is known as the G string. It predates its namesake of more lubricious reputation. The post The G-Factor By Wole Olaoye appeared first on Premium Times Nigeria .
-
-### 11. What’s in a Name? ASCON—From Staff College to School of Government by Prof. Tunji Olaopa
-- key: `6997fe6cf9b5dd9f`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-21T10:00:58Z
-- carried by: Premium Times
-- link: https://www.premiumtimesng.com/opinion/933884-whats-in-a-name-ascon-from-staff-college-to-school-of-government-by-prof-tunji-olaopa.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2023/01/Tunji-Olaopa.png
-- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: I examined the legislative and statutory mandates of ASCON as Nigeria’s foremost management development institute charged with providing management training and administrative manpower development. The post What’s in a Name? ASCON—From Staff College to School of Government by Prof. Tunji Olaopa appeared first on Premium Times Nigeria .
-
-### 12. FACT CHECK: Old video of Sara Duterte saying she will not resign as VP reframed as new clip
-- key: `15f685f3ffe13076`
-- source: Rappler (ground), beat World & Underreported, published 2026-12-21T07:21:57Z
-- carried by: Rappler
-- link: https://www.rappler.com/newsbreak/fact-check/old-video-sara-duterte-no-resigning-reframed-new-clip/
-- photo: https://www.rappler.com/tachyon/2026/12/2023-fact-check-full-post-1.jpg
-- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: The original video posted by DZXL News dates back to October 13, when Duterte made the remark amid her impeachment trial, more than two months before the Senate impeachment court convicted her
-
-### 13. Fuel prices roll back on December 22
-- key: `923b0d3f8c16d2fa`
-- source: Rappler (ground), beat World & Underreported, published 2026-12-21T05:12:21Z
-- carried by: Rappler
-- link: https://www.rappler.com/business/fuel-prices-roll-back-december-22-2026/
-- photo: https://www.rappler.com/tachyon/2026/12/Screenshot-2026-12-21-at-1.06.54-PM.png
-- rule score: 10 (tier +4, hidden words +1, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: 'Hopefully this trend of rollbacks will continue,' says Energy Secretary Sharon Garin
-
-### 14. 2027: Governorship candidates dogged by corruption cases, haunted by alleged past misconduct
-- key: `ffa2765e084f45ba`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-20T11:20:45Z
-- carried by: Premium Times
-- link: https://www.premiumtimesng.com/news/headlines/933709-2027-governorship-candidates-dogged-by-corruption-cases-haunted-by-alleged-past-misconduct.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2026/12/Untitled-Design.jpg
-- rule score: 10 (tier +4, controversy words +3, few outlets +2, photo +1)
-- status: Unconfirmed until checked
-- text: Four major political parties have governorship candidates in six states who are caught in various legal entanglements, including ongoing criminal trials and investigations. The post 2027: Governorship candidates dogged by corruption cases, haunted by alleged past misconduct appeared first on Premium Times Nigeria .
-
-### 15. Umno unanimously holds firm on govt exit, rejects DPM post
-- key: `0e837a5ae510128b`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-21T15:27:05Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/916963-umno-stays-out-of-govt-rejects-dpm-post
-- photo: https://s.malaysiakini.com/i/Bi2U7O8bK9nRq0Tao2MJXEam-BI=/900x0/filters:strip_exif()/file/attachments/orphans/WhatsApp-Image-2026-12-21-at-1111_254802.jpg
-- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: UPDATED 12.06AM | Party sticks by Zahid's decision to withdraw support for unity govt.
-
-### 16. GPS stands by Anwar's govt after BN pullout
-- key: `12e7e5680c428d3b`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-21T14:58:17Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/916961-gps-stands-by-anwars-govt-after-bn-pullout
-- photo: https://s.malaysiakini.com/i/7po9ocQOKgbhJ0z3wH2IV6cQ_So=/900x0/filters:strip_exif()/file/attachments/orphans/WorksMinisterAlexanderNantaLinggiinparliament081026111_282538.png
-- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: Sarawak bloc's 23 MPs keep Anwar in power without BN.
-
-### 17. Chinese Intelligence Agents Took Control of The Intercept’s Tip Line
-- key: `cf0175d1f14063de`
-- source: Drop Site News (investigative), beat World & Underreported, published 2026-12-21T14:17:32Z
-- carried by: Drop Site News
-- link: https://www.dropsitenews.com/p/intercept-signal-tips-china-breach
-- photo: https://substackcdn.com/image/fetch/$s_!cBxu!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe555f82b-f051-4814-afd1-42d44a23119b_6048x4024.jpeg
-- rule score: 9 (tier +3, controversy words +1, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: An investigation by the news outlet Hewa Network reveals that The Intercept’s former Signal tip line is controlled by Chinese intelligence agents. The Intercept has made no effort to warn sources.
-
-### 18. Upko to continue backing unity govt led by Anwar, says Ewon
-- key: `a572bc230060d707`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-21T14:10:35Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/916960-upko-to-continue-backing-unity-govt-led-by-anwar-says-ewon
-- photo: https://s.malaysiakini.com/i/zLtKeV44-ILm-dRSUsKhvhV_TXs=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2020/03/cfd9446a092de3337d9fa9700d470c1a.jpg
-- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: It is to ensure political stability, party chief says.
-
-### 19. Paul University suspends law dean after PREMIUM TIMES report
+### 7. Paul University suspends law dean after PREMIUM TIMES report
 - key: `a7328414cd9cba71`
 - source: Premium Times (ground), beat World & Underreported, published 2026-12-21T13:58:37Z
 - carried by: Premium Times
@@ -245,7 +125,137 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Paul University has suspended its law faculty dean, Kenneth Nwuba, and opened an investigation into his disputed professorial credentials after a PREMIUM TIMES investigation found that two American institutions contradicted his claims of professorial appointments The post Paul University suspends law dean after PREMIUM TIMES report appeared first on Premium Times Nigeria .
 
-### 20. Anwar's counter-strike: Tighter grip, trapped Umno
+### 8. Press Freedom Group Calls for Investigation After Journalist Dies in Custody in Azerbaijan
+- key: `0bf4e565193a42e7`
+- source: OCCRP (investigative), beat Money & Power, published 2026-12-21T14:15:00Z
+- carried by: OCCRP
+- link: https://www.occrp.org/en/news/press-freedom-group-calls-for-investigation-after-journalist-dies-in-custody-in-azerbaijan
+- photo: https://www.occrp.org/processed/containers/assets/news/natig-javadli.jpeg/ff6290ac0d53fcf0f54cb1740d32af85/natig-javadli.jpeg
+- rule score: 10 (tier +3, controversy words +2, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Arrested in December 2024 in the midst of a government crackdown on independent media outlets, editor Natig Javadli, 55, died of a heart attack in a Baku detention center on Monday. His lawyer told local media he had complained of heart problems while in jail, and had recently made an unsuccessful petition to be placed under house arrest.
+
+### 9. World: South Asia Dialogue on Peacetime Preparedness for Protection of Civilians in Conflict
+- key: `299800c1c1e46d7c`
+- source: ReliefWeb (primary), beat World & Underreported, published 2026-12-21T13:31:08Z
+- carried by: ReliefWeb
+- link: https://reliefweb.int/report/world/south-asia-dialogue-peacetime-preparedness-protection-civilians-conflict
+- photo: https://reliefweb.int/modules/custom/reliefweb_meta/images/default.png
+- rule score: 10 (tier +3, controversy words +2, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Country: World Source: International Committee of the Red Cross Why preparedness in peacetime matters More than 130 conflicts around the world continue to place civilians in precarious environments. Civilians are killed and injured, families are separated and livelihoods are destroyed. International Humanitarian Law (IHL) can help protect civilians. But protecting civilians requires more than knowing the law once conflict has begun. It requires comprehensive preparation in peacetime. As ICRC President Mirjana Spoljaric has said, respect for IHL should not be viewed only through the prism of war: “ It is also what is done during peacetime that matters .” States bear the primary responsibility to implement IHL and to lead preparedness measures for protecting civilians. Alongside ratifying the 1949 Geneva Conventions, this means translating their protections into national laws, policies...
+
+### 10. Congress Forces Release of Secret FISA Court Opinion on Domestic Spying Abuses
+- key: `710475a3040dc8fe`
+- source: The Intercept (investigative), beat Money & Power, published 2026-12-20T16:11:46Z
+- carried by: The Intercept
+- link: https://theintercept.com/2026/12/20/fisa-surveillance-court-opinion/
+- photo: https://theintercept.com/wp-content/uploads/2026/12/GettyImages-918224950-e1797710903155.jpg?fit=2768%2C1384
+- rule score: 10 (tier +3, hidden words +1, controversy words +3, few outlets +2, photo +1)
+- status: Unconfirmed until checked
+- text: A short-term FISA extension doesn’t require a warrant for domestic spying, but a key concession could impact next year’s battle over the law. The post Congress Forces Release of Secret FISA Court Opinion on Domestic Spying Abuses appeared first on The Intercept .
+
+### 11. Sudan: MSF condemns drone attack in Nyala that killed at least 43 people
+- key: `8f655778f7eaf93f`
+- source: ReliefWeb (primary), beat World & Underreported, published 2026-12-21T13:24:30Z
+- carried by: ReliefWeb
+- link: https://reliefweb.int/report/sudan/sudan-msf-condemns-drone-attack-nyala-killed-least-43-people
+- photo: https://reliefweb.int/modules/custom/reliefweb_meta/images/icons/Sudan_SDN.png
+- rule score: 10 (tier +3, controversy words +2, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Country: Sudan Source: Médecins Sans Frontières Médecins Sans Frontières (MSF) strongly condemns the drone attack on a crowded market and a nearby football field in Nyala, South Darfur state, Sudan , on Saturday, 19 December. Children and young people were playing on the field when it was hit. Medical teams at Nyala Teaching hospital, which MSF supports, report that the attack killed at least 43 people, including 10 children, and wounded more than 150. The market serves Dereig camp for displaced people and the surrounding neighbourhoods. Families in the camp had already fled their homes to escape violence. Markets, football fields, and other civilian structures must never become a target. Beyond the deaths and injuries, drone attacks cause psychological harm to survivors, families, caregivers, and whole communities, who are already affected by difficult living conditions. The attack...
+
+### 12. CapitalSage Technology’s ₦28bn commercial paper records 52.6% oversubscription, reinforcing investor confidence
+- key: `806728c961208967`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-21T11:20:39Z
+- carried by: Premium Times
+- link: https://www.premiumtimesng.com/promoted/933907-capitalsage-technologys-%e2%82%a628bn-commercial-paper-records-52-6-oversubscription-reinforcing-investor-confidence.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2026/12/Untitled-Design-77.png
+- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: The Company receives ₦42.74 billion in bids following full repayment of all 23 note and commercial paper series issued under its first two programmes The post CapitalSage Technology’s ₦28bn commercial paper records 52.6% oversubscription, reinforcing investor confidence appeared first on Premium Times Nigeria .
+
+### 13. The G-Factor By Wole Olaoye
+- key: `1fdd6d786a43c028`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-21T10:08:55Z
+- carried by: Premium Times
+- link: https://www.premiumtimesng.com/opinion/933888-the-g-factor-by-wole-olaoye.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2021/02/Wole-Olaoye.jpg
+- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: But the joke was on the judgemental congregation as the cleric went on to describe how the third string of his acoustic guitar was the most difficult to tune. That string is known as the G string. It predates its namesake of more lubricious reputation. The post The G-Factor By Wole Olaoye appeared first on Premium Times Nigeria .
+
+### 14. What’s in a Name? ASCON—From Staff College to School of Government by Prof. Tunji Olaopa
+- key: `6997fe6cf9b5dd9f`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-21T10:00:58Z
+- carried by: Premium Times
+- link: https://www.premiumtimesng.com/opinion/933884-whats-in-a-name-ascon-from-staff-college-to-school-of-government-by-prof-tunji-olaopa.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2023/01/Tunji-Olaopa.png
+- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: I examined the legislative and statutory mandates of ASCON as Nigeria’s foremost management development institute charged with providing management training and administrative manpower development. The post What’s in a Name? ASCON—From Staff College to School of Government by Prof. Tunji Olaopa appeared first on Premium Times Nigeria .
+
+### 15. FACT CHECK: Old video of Sara Duterte saying she will not resign as VP reframed as new clip
+- key: `15f685f3ffe13076`
+- source: Rappler (ground), beat World & Underreported, published 2026-12-21T07:21:57Z
+- carried by: Rappler
+- link: https://www.rappler.com/newsbreak/fact-check/old-video-sara-duterte-no-resigning-reframed-new-clip/
+- photo: https://www.rappler.com/tachyon/2026/12/2023-fact-check-full-post-1.jpg
+- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: The original video posted by DZXL News dates back to October 13, when Duterte made the remark amid her impeachment trial, more than two months before the Senate impeachment court convicted her
+
+### 16. 2027: Governorship candidates dogged by corruption cases, haunted by alleged past misconduct
+- key: `ffa2765e084f45ba`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-20T11:20:45Z
+- carried by: Premium Times
+- link: https://www.premiumtimesng.com/news/headlines/933709-2027-governorship-candidates-dogged-by-corruption-cases-haunted-by-alleged-past-misconduct.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2026/12/Untitled-Design.jpg
+- rule score: 10 (tier +4, controversy words +3, few outlets +2, photo +1)
+- status: Unconfirmed until checked
+- text: Four major political parties have governorship candidates in six states who are caught in various legal entanglements, including ongoing criminal trials and investigations. The post 2027: Governorship candidates dogged by corruption cases, haunted by alleged past misconduct appeared first on Premium Times Nigeria .
+
+### 17. Umno unanimously holds firm on govt exit, rejects DPM post
+- key: `0e837a5ae510128b`
+- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-21T15:27:05Z
+- carried by: Malaysiakini
+- link: https://www.malaysiakini.com/news/916963-umno-stays-out-of-govt-rejects-dpm-post
+- photo: https://s.malaysiakini.com/i/Bi2U7O8bK9nRq0Tao2MJXEam-BI=/900x0/filters:strip_exif()/file/attachments/orphans/WhatsApp-Image-2026-12-21-at-1111_254802.jpg
+- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: UPDATED 12.06AM | Party sticks by Zahid's decision to withdraw support for unity govt.
+
+### 18. GPS stands by Anwar's govt after BN pullout
+- key: `12e7e5680c428d3b`
+- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-21T14:58:17Z
+- carried by: Malaysiakini
+- link: https://www.malaysiakini.com/news/916961-gps-stands-by-anwars-govt-after-bn-pullout
+- photo: https://s.malaysiakini.com/i/7po9ocQOKgbhJ0z3wH2IV6cQ_So=/900x0/filters:strip_exif()/file/attachments/orphans/WorksMinisterAlexanderNantaLinggiinparliament081026111_282538.png
+- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Sarawak bloc's 23 MPs keep Anwar in power without BN.
+
+### 19. Chinese Intelligence Agents Took Control of The Intercept’s Tip Line
+- key: `cf0175d1f14063de`
+- source: Drop Site News (investigative), beat World & Underreported, published 2026-12-21T14:17:32Z
+- carried by: Drop Site News
+- link: https://www.dropsitenews.com/p/intercept-signal-tips-china-breach
+- photo: https://substackcdn.com/image/fetch/$s_!cBxu!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe555f82b-f051-4814-afd1-42d44a23119b_6048x4024.jpeg
+- rule score: 9 (tier +3, controversy words +1, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: An investigation by the news outlet Hewa Network reveals that The Intercept’s former Signal tip line is controlled by Chinese intelligence agents. The Intercept has made no effort to warn sources.
+
+### 20. Upko to continue backing unity govt led by Anwar, says Ewon
+- key: `a572bc230060d707`
+- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-21T14:10:35Z
+- carried by: Malaysiakini
+- link: https://www.malaysiakini.com/news/916960-upko-to-continue-backing-unity-govt-led-by-anwar-says-ewon
+- photo: https://s.malaysiakini.com/i/zLtKeV44-ILm-dRSUsKhvhV_TXs=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2020/03/cfd9446a092de3337d9fa9700d470c1a.jpg
+- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: It is to ensure political stability, party chief says.
+
+### 21. Anwar's counter-strike: Tighter grip, trapped Umno
 - key: `ff45cb0e8f9aa073`
 - source: Malaysiakini (ground), beat World & Underreported, published 2026-12-21T11:21:31Z
 - carried by: Malaysiakini
@@ -255,7 +265,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: ANALYSIS | Zahid's move leaves Umno leaders torn between party loyalty and staying in cabinet.
 
-### 21. Baguio gets its field of dreams as PSC opens new football pitch
+### 22. Baguio gets its field of dreams as PSC opens new football pitch
 - key: `13b9775bab636dac`
 - source: Rappler (ground), beat World & Underreported, published 2026-12-21T10:27:03Z
 - carried by: Rappler
@@ -265,7 +275,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The new artificial turf football field at Baguio Teachers Camp gives Cordillera athletes a better place to train and strengthens the city’s appeal as a high-altitude training destination
 
-### 22. [Rappler’s Best] Strike two, but what do we show for it?
+### 23. [Rappler’s Best] Strike two, but what do we show for it?
 - key: `ca33d11fc476fca8`
 - source: Rappler (ground), beat World & Underreported, published 2026-12-21T10:00:00Z
 - carried by: Rappler
@@ -275,7 +285,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Yes, let me be your Christmas scrooge
 
-### 23. Amirudin drafted into cabinet, Anwar takes over Home Ministry
+### 24. Amirudin drafted into cabinet, Anwar takes over Home Ministry
 - key: `03639d489eacfb55`
 - source: Malaysiakini (ground), beat World & Underreported, published 2026-12-21T09:54:02Z
 - carried by: Malaysiakini
@@ -284,16 +294,6 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
 - text: UPDATED 6.25PM | Amirudin's federal appointment to take effect after his successor as Selangor MB is named.
-
-### 24. Plot to replace Zahid 'despicable, against Islam' - Umno ulama
-- key: `f88072ffc1815cf7`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-21T09:10:14Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/916940-plot-to-replace-zahid-despicable-against-islam-umno-ulama
-- photo: https://s.malaysiakini.com/i/YgxcOHxg_iEGP7cHj-Rmdtarki8=/900x0/filters:strip_exif()/file/attachments/orphans/ZahidHamididdd_996832.jpg
-- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: Umno ulama council says Anwar's alleged move violates unity govt deal.
 
 ### 25. Years of Flock data is slated for deletion
 - key: `7fe9f3b6e6fd7126`
@@ -341,7 +341,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - carried by: The Intercept
 - link: https://theintercept.com/2026/12/20/trump-abortions-eeoc-matt-zandi-vote/
 - photo: https://theintercept.com/wp-content/uploads/2026/12/GettyImages-1201696535-e1797783745984.jpg?fit=5000%2C2500
-- rule score: 7 (tier +3, few outlets +2, fresh +1, photo +1)
+- rule score: 6 (tier +3, few outlets +2, photo +1)
 - status: Unconfirmed until checked
 - text: After a vote on Matt Zandi’s nomination was withdrawn, Trump's controversial EEOC pick will face an uphill battle in a Democratic Senate. The post Trump Pick Who Refused to Say If Women Could be Fired for Abortions Won’t Get Vote appeared first on The Intercept .
 

@@ -1,10 +1,38 @@
 {
-  "shortlist_id": "2026-12-21T07:18Z",
-  "made_at": "2026-12-21T07:18:08Z",
+  "shortlist_id": "2026-12-21T08:46Z",
+  "made_at": "2026-12-21T08:46:13Z",
   "pick_count": 12,
   "how_to_pick": "Read PICKS.md on the main branch. Pick up to pick_count stories, best first, write picks.json on the news-picks branch, add a line to PICKS-LOG.md there, push.",
-  "candidate_count": 161,
+  "candidate_count": 157,
   "candidates": [
+    {
+      "key": "b3a678c024af0fa9",
+      "title": "Why the unseen war against Nigeria’s refinery revival, By Onogwu Muhammed",
+      "text": "Nigeria possessed the feedstock for industrial transformation, yet its state-owned refining assets; the Port Harcourt, Warri, and Kaduna refineries languished in chronic state of disuse The post Why the unseen war against Nigeria’s refinery revival, By Onogwu Muhammed appeared first on Premium Times Nigeria .",
+      "source": "Premium Times",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-21T07:13:51Z",
+      "url": "https://www.premiumtimesng.com/promoted/933853-why-the-unseen-war-against-nigerias-refinery-revival-by-onogwu-muhammed.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2024/12/GgC0r7yXYAAH9aB.png",
+      "carried_by": [
+        "Premium Times"
+      ],
+      "rule_score": 11,
+      "why_ranked": {
+        "tier": 4,
+        "controversy words": 2,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
     {
       "key": "710475a3040dc8fe",
       "title": "Congress Forces Release of Secret FISA Court Opinion on Domestic Spying Abuses",
@@ -63,22 +91,22 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "b3a678c024af0fa9",
-      "title": "Why the unseen war against Nigeria’s refinery revival, By Onogwu Muhammed",
-      "text": "Nigeria possessed the feedstock for industrial transformation, yet its state-owned refining assets; the Port Harcourt, Warri, and Kaduna refineries languished in chronic state of disuse The post Why the unseen war against Nigeria’s refinery revival, By Onogwu Muhammed appeared first on Premium Times Nigeria .",
-      "source": "Premium Times",
+      "key": "15f685f3ffe13076",
+      "title": "FACT CHECK: Old video of Sara Duterte saying she will not resign as VP reframed as new clip",
+      "text": "The original video posted by DZXL News dates back to October 13, when Duterte made the remark amid her impeachment trial, more than two months before the Senate impeachment court convicted her",
+      "source": "Rappler",
       "source_kind": "ground",
       "beat": "World & Underreported",
-      "published": "2026-12-21T07:13:51Z",
-      "url": "https://www.premiumtimesng.com/promoted/933853-why-the-unseen-war-against-nigerias-refinery-revival-by-onogwu-muhammed.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2024/12/GgC0r7yXYAAH9aB.png",
+      "published": "2026-12-21T07:21:57Z",
+      "url": "https://www.rappler.com/newsbreak/fact-check/old-video-sara-duterte-no-resigning-reframed-new-clip/",
+      "image_url": "https://www.rappler.com/tachyon/2026/12/2023-fact-check-full-post-1.jpg",
       "carried_by": [
-        "Premium Times"
+        "Rappler"
       ],
-      "rule_score": 11,
+      "rule_score": 10,
       "why_ranked": {
         "tier": 4,
-        "controversy words": 2,
+        "controversy words": 1,
         "few outlets": 2,
         "fresh": 2,
         "photo": 1
@@ -175,34 +203,6 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "af4a936d80aab18a",
-      "title": "Sanwo-Olu orders probe into FESTAC gas explosion",
-      "text": "Mr Sanwo-Olu expressed sympathy with the victims and business owners whose property was damaged, assuring them of government support. The post Sanwo-Olu orders probe into FESTAC gas explosion appeared first on Premium Times Nigeria .",
-      "source": "Premium Times",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-20T19:45:12Z",
-      "url": "https://www.premiumtimesng.com/regional/ssouth-west/933798-sanwo-olu-orders-probe-into-festac-gas-explosion.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/12/1001676970-1.jpg",
-      "carried_by": [
-        "Premium Times"
-      ],
-      "rule_score": 10,
-      "why_ranked": {
-        "tier": 4,
-        "controversy words": 1,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
       "key": "ff34919182c372dc",
       "title": "Nigerian indicted for citizenship fraud, multiple marriages in US",
       "text": "According to the US Department of Justice, he falsely claimed that he had never been married to more than one person at the same time. The post Nigerian indicted for citizenship fraud, multiple marriages in US appeared first on Premium Times Nigeria .",
@@ -248,6 +248,114 @@
         "tier": 3,
         "controversy words": 3,
         "few outlets": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "a066464b2616785b",
+      "title": "Malaysia steps up international ties, advocates universal justice - PM",
+      "text": "Anwar says geopolitical rivalries must never come at the expense of humanity.",
+      "source": "Malaysiakini",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-21T08:21:16Z",
+      "url": "https://www.malaysiakini.com/news/916935-malaysia-steps-up-international-ties-advocates-universal-justice-pm",
+      "image_url": "https://s.malaysiakini.com/i/t0YL_MZSCNuEDN_4qKo6o-JFEI8=/900x0/filters:strip_exif()/file/attachments/891/anwaribrahimspeechatMOHmonthlymeeting2026120701_837469.png",
+      "carried_by": [
+        "Malaysiakini"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 4,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "337f33c3b245e64a",
+      "title": "Concurrent polls could hand Harapan a 24-32 eviction notice in Selangor",
+      "text": "Chin Huat cautions coalition not to put all its eggs in one basket.",
+      "source": "Malaysiakini",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-21T08:05:51Z",
+      "url": "https://www.malaysiakini.com/news/916927-concurrent-polls-could-hand-harapan-a-24-32-eviction-notice-in-selangor",
+      "image_url": "https://s.malaysiakini.com/i/ByJaPaZQ32uHvyaxMF4nTkJzKyU=/900x0/filters:strip_exif()/file/attachments/orphans/35634534534_475361.png",
+      "carried_by": [
+        "Malaysiakini"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 4,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "52f42215ff58bbdd",
+      "title": "Show courage: Selangor MB's aide challenges 'two seats, one exco' Umno to pack its bags",
+      "text": "Saifuddin tells Selangor Umno to put its money where its mouth is.",
+      "source": "Malaysiakini",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-21T07:49:31Z",
+      "url": "https://www.malaysiakini.com/news/916928-show-courage-selangor-mbs-aide-challenges-two-seats-one-exco-umno-to-pack-its-bags",
+      "image_url": "https://s.malaysiakini.com/i/fx75qK0K-TPnzdHseeiYol-PTAE=/900x0/filters:strip_exif()/file/attachments/885/5c889b8396aaa1ddf3256d2b92bb7600_261936.jpg",
+      "carried_by": [
+        "Malaysiakini"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 4,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "e07b38a6d22f53f4",
+      "title": "Johari says economy comes first, still waiting for further info on Zahid move",
+      "text": "UPDATED 4.03PM | 'I urge everyone to remain calm and allow the Umno leadership the space to examine this matter.'",
+      "source": "Malaysiakini",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-21T07:36:25Z",
+      "url": "https://www.malaysiakini.com/news/916929-johari-says-economy-comes-first-still-waiting-for-clarity-on-zahid-move",
+      "image_url": "https://s.malaysiakini.com/i/SMydocbOF7BLwWpqta6UvPLeYZ8=/900x0/filters:strip_exif()/file/attachments/orphans/pauv21ddd_412742.jpg",
+      "carried_by": [
+        "Malaysiakini"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 4,
+        "few outlets": 2,
+        "fresh": 2,
         "photo": 1
       },
       "found_by": "feed",
@@ -543,115 +651,6 @@
       "rule_score": 9,
       "why_ranked": {
         "tier": 4,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "079494256f7190e4",
-      "title": "[New Rx] Those Pax Silica factories may never come",
-      "text": "The Philippines cannot consume, outsource, and remit its way into an advanced economy. The greatest danger is failing to build our own industries while we still can.",
-      "source": "Rappler",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-21T02:22:15Z",
-      "url": "https://www.rappler.com/voices/thought-leaders/new-rx-pax-silica-factories-may-never-come/",
-      "image_url": "https://www.rappler.com/tachyon/2026/04/computer-chip-reuters-1-scaled.jpg",
-      "carried_by": [
-        "Rappler"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 4,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "10fade6676110efa",
-      "title": "17 Cabinet changes in 2026: Why does Marcos keep reshuffling his team?",
-      "text": "This year, President Ferdinand Marcos Jr. replaced several officials he had retained or appointed during last year's reorganization and handed key posts to some of his unsuccessful candidates in the 2025 elections",
-      "source": "Rappler",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-21T02:00:00Z",
-      "url": "https://www.rappler.com/philippines/marcos-cabinet-reshuffle-2026/",
-      "image_url": "https://www.rappler.com/tachyon/2026/12/marcos-cabinet-2016-2.jpg",
-      "carried_by": [
-        "Rappler"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 4,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "c860c1ddcf54d2e8",
-      "title": "BN quits govt, Zahid claims Anwar tried to replace him as DPM",
-      "text": "UPDATED 9.32AM | PM no longer has two-thirds support.",
-      "source": "Malaysiakini",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-21T01:18:28Z",
-      "url": "https://www.malaysiakini.com/news/916889-bn-quits-govt-zahid-claims-anwar-tried-to-replace-him-as-dpm",
-      "image_url": "https://s.malaysiakini.com/i/bYHszwD5NN3AgunoLuskfoQF1io=/900x0/filters:strip_exif()/file/attachments/orphans/BarisanNasionalcelebrateswinningMalaccastateelectionPCbyZahidHamidi141126dd_970818.jpg",
-      "carried_by": [
-        "Malaysiakini"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 4,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "ebc77b8a418978e6",
-      "title": "Response To Evacuated Families in Tripoli, Lebanon - DREF Final Report (MDRLB020)",
-      "text": "Country: Lebanon Source: International Federation of Red Cross and Red Crescent Societies Please refer to the attached file. Description of the Event Date of event 08-02-2026 What happened, where and when? Tripoli, Lebanon is facing an acute and rapidly worsening urban hazard linked to widespread structural deterioration and recurring building collapses. The hazard has manifested through multiple incidents in early 2026, most notably the collapse of residential buildings on 8 February on Syria Street in the Bab al‑Tabbaneh neighborhood, which resulted in multiple fatalities and injuries and triggered immediate emergency evacuations. These incidents have revealed deeper systemic instability across the city’s aging built environment, which is characterized by high-density, poorly maintained structures and long-standing infrastructure deficits. Following the February incidents, the...",
-      "source": "ReliefWeb",
-      "source_kind": "primary",
-      "beat": "World & Underreported",
-      "published": "2026-12-20T23:33:28Z",
-      "url": "https://reliefweb.int/report/lebanon/response-evacuated-families-tripoli-lebanon-dref-final-report-mdrlb020",
-      "image_url": "https://reliefweb.int/sites/default/files/styles/large/public/previews/74/97/74974ead-8544-4bdb-b21d-7ed898e68561.png",
-      "carried_by": [
-        "ReliefWeb"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 3,
-        "hidden words": 1,
         "few outlets": 2,
         "fresh": 2,
         "photo": 1

@@ -1,6 +1,6 @@
-# Unhidden News shortlist 2026-12-21T07:18Z
+# Unhidden News shortlist 2026-12-21T08:46Z
 
-Made 2026-12-21T07:18:08Z by the rules in `pipeline/rules.json` (no AI). 30 of 161 new finds. Full instructions: `PICKS.md` on the `main` branch.
+Made 2026-12-21T08:46:13Z by the rules in `pipeline/rules.json` (no AI). 30 of 157 new finds. Full instructions: `PICKS.md` on the `main` branch.
 
 ## Your job: pick up to 12 stories, best first
 
@@ -55,27 +55,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 
 ## Candidates (rule rank order, most hidden first)
 
-### 1. Congress Forces Release of Secret FISA Court Opinion on Domestic Spying Abuses
-- key: `710475a3040dc8fe`
-- source: The Intercept (investigative), beat Money & Power, published 2026-12-20T16:11:46Z
-- carried by: The Intercept
-- link: https://theintercept.com/2026/12/20/fisa-surveillance-court-opinion/
-- photo: https://theintercept.com/wp-content/uploads/2026/12/GettyImages-918224950-e1797710903155.jpg?fit=2768%2C1384
-- rule score: 11 (tier +3, hidden words +1, controversy words +3, few outlets +2, fresh +1, photo +1)
-- status: Unconfirmed until checked
-- text: A short-term FISA extension doesn’t require a warrant for domestic spying, but a key concession could impact next year’s battle over the law. The post Congress Forces Release of Secret FISA Court Opinion on Domestic Spying Abuses appeared first on The Intercept .
-
-### 2. 2027: Governorship candidates dogged by corruption cases, haunted by alleged past misconduct
-- key: `ffa2765e084f45ba`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-20T11:20:45Z
-- carried by: Premium Times
-- link: https://www.premiumtimesng.com/news/headlines/933709-2027-governorship-candidates-dogged-by-corruption-cases-haunted-by-alleged-past-misconduct.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2026/12/Untitled-Design.jpg
-- rule score: 11 (tier +4, controversy words +3, few outlets +2, fresh +1, photo +1)
-- status: Unconfirmed until checked
-- text: Four major political parties have governorship candidates in six states who are caught in various legal entanglements, including ongoing criminal trials and investigations. The post 2027: Governorship candidates dogged by corruption cases, haunted by alleged past misconduct appeared first on Premium Times Nigeria .
-
-### 3. Why the unseen war against Nigeria’s refinery revival, By Onogwu Muhammed
+### 1. Why the unseen war against Nigeria’s refinery revival, By Onogwu Muhammed
 - key: `b3a678c024af0fa9`
 - source: Premium Times (ground), beat World & Underreported, published 2026-12-21T07:13:51Z
 - carried by: Premium Times
@@ -85,7 +65,37 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Nigeria possessed the feedstock for industrial transformation, yet its state-owned refining assets; the Port Harcourt, Warri, and Kaduna refineries languished in chronic state of disuse The post Why the unseen war against Nigeria’s refinery revival, By Onogwu Muhammed appeared first on Premium Times Nigeria .
 
-### 4. Fuel prices roll back on December 22
+### 2. Congress Forces Release of Secret FISA Court Opinion on Domestic Spying Abuses
+- key: `710475a3040dc8fe`
+- source: The Intercept (investigative), beat Money & Power, published 2026-12-20T16:11:46Z
+- carried by: The Intercept
+- link: https://theintercept.com/2026/12/20/fisa-surveillance-court-opinion/
+- photo: https://theintercept.com/wp-content/uploads/2026/12/GettyImages-918224950-e1797710903155.jpg?fit=2768%2C1384
+- rule score: 11 (tier +3, hidden words +1, controversy words +3, few outlets +2, fresh +1, photo +1)
+- status: Unconfirmed until checked
+- text: A short-term FISA extension doesn’t require a warrant for domestic spying, but a key concession could impact next year’s battle over the law. The post Congress Forces Release of Secret FISA Court Opinion on Domestic Spying Abuses appeared first on The Intercept .
+
+### 3. 2027: Governorship candidates dogged by corruption cases, haunted by alleged past misconduct
+- key: `ffa2765e084f45ba`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-20T11:20:45Z
+- carried by: Premium Times
+- link: https://www.premiumtimesng.com/news/headlines/933709-2027-governorship-candidates-dogged-by-corruption-cases-haunted-by-alleged-past-misconduct.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2026/12/Untitled-Design.jpg
+- rule score: 11 (tier +4, controversy words +3, few outlets +2, fresh +1, photo +1)
+- status: Unconfirmed until checked
+- text: Four major political parties have governorship candidates in six states who are caught in various legal entanglements, including ongoing criminal trials and investigations. The post 2027: Governorship candidates dogged by corruption cases, haunted by alleged past misconduct appeared first on Premium Times Nigeria .
+
+### 4. FACT CHECK: Old video of Sara Duterte saying she will not resign as VP reframed as new clip
+- key: `15f685f3ffe13076`
+- source: Rappler (ground), beat World & Underreported, published 2026-12-21T07:21:57Z
+- carried by: Rappler
+- link: https://www.rappler.com/newsbreak/fact-check/old-video-sara-duterte-no-resigning-reframed-new-clip/
+- photo: https://www.rappler.com/tachyon/2026/12/2023-fact-check-full-post-1.jpg
+- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: The original video posted by DZXL News dates back to October 13, when Duterte made the remark amid her impeachment trial, more than two months before the Senate impeachment court convicted her
+
+### 5. Fuel prices roll back on December 22
 - key: `923b0d3f8c16d2fa`
 - source: Rappler (ground), beat World & Underreported, published 2026-12-21T05:12:21Z
 - carried by: Rappler
@@ -95,7 +105,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: 'Hopefully this trend of rollbacks will continue,' says Energy Secretary Sharon Garin
 
-### 5. Leaders welcome Tito Sotto’s nomination as VP
+### 6. Leaders welcome Tito Sotto’s nomination as VP
 - key: `a8b25f0a173e6c48`
 - source: Rappler (ground), beat World & Underreported, published 2026-12-21T03:58:16Z
 - carried by: Rappler
@@ -105,7 +115,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: (7th UPDATE) 'I can think of no one more deserving of this trust and no finer way to crown a lifetime of service to the Filipino people,' Senator Migz Zubiri says
 
-### 6. YOURSAY | RM45m Nepal scandal: Kleptocracy in its most disturbing form
+### 7. YOURSAY | RM45m Nepal scandal: Kleptocracy in its most disturbing form
 - key: `2dbd37572a9d463c`
 - source: Malaysiakini (ground), beat World & Underreported, published 2026-12-21T00:05:07Z
 - carried by: Malaysiakini
@@ -114,16 +124,6 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
 - text: 'Is our system purpose-built to perpetuate corruption?'
-
-### 7. Sanwo-Olu orders probe into FESTAC gas explosion
-- key: `af4a936d80aab18a`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-20T19:45:12Z
-- carried by: Premium Times
-- link: https://www.premiumtimesng.com/regional/ssouth-west/933798-sanwo-olu-orders-probe-into-festac-gas-explosion.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2026/12/1001676970-1.jpg
-- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: Mr Sanwo-Olu expressed sympathy with the victims and business owners whose property was damaged, assuring them of government support. The post Sanwo-Olu orders probe into FESTAC gas explosion appeared first on Premium Times Nigeria .
 
 ### 8. Nigerian indicted for citizenship fraud, multiple marriages in US
 - key: `ff34919182c372dc`
@@ -145,7 +145,47 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: A federal grand jury in the Northern District of Georgia returned a three-count criminal indictment charging Oluwole Dominic Olomo, a Nigerian National, with one count of unlawful procurement of naturalization and two counts of unlawful procurement of naturalization by an ineligible person, announced the Justice Department.
 
-### 10. Blindfolds, fallouts and brief reunions: The teacher and student
+### 10. Malaysia steps up international ties, advocates universal justice - PM
+- key: `a066464b2616785b`
+- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-21T08:21:16Z
+- carried by: Malaysiakini
+- link: https://www.malaysiakini.com/news/916935-malaysia-steps-up-international-ties-advocates-universal-justice-pm
+- photo: https://s.malaysiakini.com/i/t0YL_MZSCNuEDN_4qKo6o-JFEI8=/900x0/filters:strip_exif()/file/attachments/891/anwaribrahimspeechatMOHmonthlymeeting2026120701_837469.png
+- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Anwar says geopolitical rivalries must never come at the expense of humanity.
+
+### 11. Concurrent polls could hand Harapan a 24-32 eviction notice in Selangor
+- key: `337f33c3b245e64a`
+- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-21T08:05:51Z
+- carried by: Malaysiakini
+- link: https://www.malaysiakini.com/news/916927-concurrent-polls-could-hand-harapan-a-24-32-eviction-notice-in-selangor
+- photo: https://s.malaysiakini.com/i/ByJaPaZQ32uHvyaxMF4nTkJzKyU=/900x0/filters:strip_exif()/file/attachments/orphans/35634534534_475361.png
+- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Chin Huat cautions coalition not to put all its eggs in one basket.
+
+### 12. Show courage: Selangor MB's aide challenges 'two seats, one exco' Umno to pack its bags
+- key: `52f42215ff58bbdd`
+- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-21T07:49:31Z
+- carried by: Malaysiakini
+- link: https://www.malaysiakini.com/news/916928-show-courage-selangor-mbs-aide-challenges-two-seats-one-exco-umno-to-pack-its-bags
+- photo: https://s.malaysiakini.com/i/fx75qK0K-TPnzdHseeiYol-PTAE=/900x0/filters:strip_exif()/file/attachments/885/5c889b8396aaa1ddf3256d2b92bb7600_261936.jpg
+- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Saifuddin tells Selangor Umno to put its money where its mouth is.
+
+### 13. Johari says economy comes first, still waiting for further info on Zahid move
+- key: `e07b38a6d22f53f4`
+- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-21T07:36:25Z
+- carried by: Malaysiakini
+- link: https://www.malaysiakini.com/news/916929-johari-says-economy-comes-first-still-waiting-for-clarity-on-zahid-move
+- photo: https://s.malaysiakini.com/i/SMydocbOF7BLwWpqta6UvPLeYZ8=/900x0/filters:strip_exif()/file/attachments/orphans/pauv21ddd_412742.jpg
+- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: UPDATED 4.03PM | 'I urge everyone to remain calm and allow the Umno leadership the space to examine this matter.'
+
+### 14. Blindfolds, fallouts and brief reunions: The teacher and student
 - key: `5fa0c2bd8da39c84`
 - source: Malaysiakini (ground), beat World & Underreported, published 2026-12-21T06:55:41Z
 - carried by: Malaysiakini
@@ -155,7 +195,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Political wheels are turning once again.
 
-### 11. Rafizi believes Anwar miscalculated with purported DPM offer
+### 15. Rafizi believes Anwar miscalculated with purported DPM offer
 - key: `3e62628ec9e52ae9`
 - source: Malaysiakini (ground), beat World & Underreported, published 2026-12-21T06:23:47Z
 - carried by: Malaysiakini
@@ -165,7 +205,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: No one in their right mind in Umno would accept post without party consent - Bersama co-leader.
 
-### 12. Muhyiddin ready to back Anwar, but not enough numbers if GPS quits
+### 16. Muhyiddin ready to back Anwar, but not enough numbers if GPS quits
 - key: `a58b83f82c4001e2`
 - source: Malaysiakini (ground), beat World & Underreported, published 2026-12-21T06:07:16Z
 - carried by: Malaysiakini
@@ -175,7 +215,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Only six of Bersatu's 19 MPs signed CSA, with GPS holding key to Anwar’s majority.
 
-### 13. 'Battle of stamina': BN in deep trouble if Anwar survives next three months - analyst
+### 17. 'Battle of stamina': BN in deep trouble if Anwar survives next three months - analyst
 - key: `aa969a0aab879e6c`
 - source: Malaysiakini (ground), beat World & Underreported, published 2026-12-21T05:40:06Z
 - carried by: Malaysiakini
@@ -185,7 +225,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Chin Huat says without govt patronage, BN risks becoming the weaker partner in negotiations with PN.
 
-### 14. Coalition govt agreement: Who broke it first?
+### 18. Coalition govt agreement: Who broke it first?
 - key: `791e17b0cf4e9cb6`
 - source: Malaysiakini (ground), beat World & Underreported, published 2026-12-21T05:17:31Z
 - carried by: Malaysiakini
@@ -195,7 +235,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Anwar and Zahid allegedly tried to remove each other, both of which would violate the deal.
 
-### 15. Perak, Pahang MBs back BN exit from Putrajaya, but state govts' status unclear
+### 19. Perak, Pahang MBs back BN exit from Putrajaya, but state govts' status unclear
 - key: `977f4c68457549fb`
 - source: Malaysiakini (ground), beat World & Underreported, published 2026-12-21T04:50:18Z
 - carried by: Malaysiakini
@@ -205,7 +245,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Wan Rosdy urges Umno members to stay loyal to the president, respect leadership.
 
-### 16. What posts are up for grabs after Umno quits govt?
+### 20. What posts are up for grabs after Umno quits govt?
 - key: `df21d8912ce67b4f`
 - source: Malaysiakini (ground), beat World & Underreported, published 2026-12-21T04:29:21Z
 - carried by: Malaysiakini
@@ -215,7 +255,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: UPDATED 12.50PM | BN's withdrawal leaves 12 ministerial and deputy ministerial posts vacant, as well as several GLC posts.
 
-### 17. PKR MP says BN exit a blessing, urges Anwar to call for vote of confidence
+### 21. PKR MP says BN exit a blessing, urges Anwar to call for vote of confidence
 - key: `31fee09844363921`
 - source: Malaysiakini (ground), beat World & Underreported, published 2026-12-21T04:01:03Z
 - carried by: Malaysiakini
@@ -225,7 +265,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: It rids govt of 'internal traitors, wolves in sheep's clothing, and a Brutus who stabs from behind' - Hassan.
 
-### 18. Ending the cycle of impeachments
+### 22. Ending the cycle of impeachments
 - key: `a3cd58c5f1b18d4f`
 - source: Rappler (ground), beat World & Underreported, published 2026-12-21T03:58:46Z
 - carried by: Rappler
@@ -235,7 +275,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The real challenge is not to defeat 'Dutertismo' but to render it unnecessary. System is broken, grievances are legitimate, and they demand priority.
 
-### 19. Madani survival: All eyes on GPS, but answer may not come so soon
+### 23. Madani survival: All eyes on GPS, but answer may not come so soon
 - key: `18873b8b3563322f`
 - source: Malaysiakini (ground), beat World & Underreported, published 2026-12-21T03:35:24Z
 - carried by: Malaysiakini
@@ -245,7 +285,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Abang Jo is said to have the final say on GPS' position, but he's on vacation.
 
-### 20. Marcos picks Tito Sotto as vice president
+### 24. Marcos picks Tito Sotto as vice president
 - key: `e77724c02749c5d1`
 - source: Rappler (ground), beat World & Underreported, published 2026-12-21T02:49:00Z
 - carried by: Rappler
@@ -254,46 +294,6 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
 - text: (1st UPDATE) In a video message, Marcos cites Sotto’s extensive experience in local government and the Senate
-
-### 21. [New Rx] Those Pax Silica factories may never come
-- key: `079494256f7190e4`
-- source: Rappler (ground), beat World & Underreported, published 2026-12-21T02:22:15Z
-- carried by: Rappler
-- link: https://www.rappler.com/voices/thought-leaders/new-rx-pax-silica-factories-may-never-come/
-- photo: https://www.rappler.com/tachyon/2026/04/computer-chip-reuters-1-scaled.jpg
-- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: The Philippines cannot consume, outsource, and remit its way into an advanced economy. The greatest danger is failing to build our own industries while we still can.
-
-### 22. 17 Cabinet changes in 2026: Why does Marcos keep reshuffling his team?
-- key: `10fade6676110efa`
-- source: Rappler (ground), beat World & Underreported, published 2026-12-21T02:00:00Z
-- carried by: Rappler
-- link: https://www.rappler.com/philippines/marcos-cabinet-reshuffle-2026/
-- photo: https://www.rappler.com/tachyon/2026/12/marcos-cabinet-2016-2.jpg
-- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: This year, President Ferdinand Marcos Jr. replaced several officials he had retained or appointed during last year's reorganization and handed key posts to some of his unsuccessful candidates in the 2025 elections
-
-### 23. BN quits govt, Zahid claims Anwar tried to replace him as DPM
-- key: `c860c1ddcf54d2e8`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-21T01:18:28Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/916889-bn-quits-govt-zahid-claims-anwar-tried-to-replace-him-as-dpm
-- photo: https://s.malaysiakini.com/i/bYHszwD5NN3AgunoLuskfoQF1io=/900x0/filters:strip_exif()/file/attachments/orphans/BarisanNasionalcelebrateswinningMalaccastateelectionPCbyZahidHamidi141126dd_970818.jpg
-- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: UPDATED 9.32AM | PM no longer has two-thirds support.
-
-### 24. Response To Evacuated Families in Tripoli, Lebanon - DREF Final Report (MDRLB020)
-- key: `ebc77b8a418978e6`
-- source: ReliefWeb (primary), beat World & Underreported, published 2026-12-20T23:33:28Z
-- carried by: ReliefWeb
-- link: https://reliefweb.int/report/lebanon/response-evacuated-families-tripoli-lebanon-dref-final-report-mdrlb020
-- photo: https://reliefweb.int/sites/default/files/styles/large/public/previews/74/97/74974ead-8544-4bdb-b21d-7ed898e68561.png
-- rule score: 9 (tier +3, hidden words +1, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: Country: Lebanon Source: International Federation of Red Cross and Red Crescent Societies Please refer to the attached file. Description of the Event Date of event 08-02-2026 What happened, where and when? Tripoli, Lebanon is facing an acute and rapidly worsening urban hazard linked to widespread structural deterioration and recurring building collapses. The hazard has manifested through multiple incidents in early 2026, most notably the collapse of residential buildings on 8 February on Syria Street in the Bab al‑Tabbaneh neighborhood, which resulted in multiple fatalities and injuries and triggered immediate emergency evacuations. These incidents have revealed deeper systemic instability across the city’s aging built environment, which is characterized by high-density, poorly maintained structures and long-standing infrastructure deficits. Following the February incidents, the...
 
 ### 25. Trump Pick Who Refused to Say If Women Could be Fired for Abortions Won’t Get Vote
 - key: `361708b97f88bf7a`

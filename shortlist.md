@@ -1,6 +1,6 @@
-# Unhidden News shortlist 2026-12-21T18:52Z
+# Unhidden News shortlist 2026-12-21T19:40Z
 
-Made 2026-12-21T18:52:39Z by the rules in `pipeline/rules.json` (no AI). 30 of 195 new finds. Full instructions: `PICKS.md` on the `main` branch.
+Made 2026-12-21T19:40:24Z by the rules in `pipeline/rules.json` (no AI). 30 of 195 new finds. Full instructions: `PICKS.md` on the `main` branch.
 
 ## Your job: pick up to 12 stories, best first
 
@@ -55,15 +55,15 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 
 ## Candidates (rule rank order, most hidden first)
 
-### 1. Bulgaria’s Chief Prosecutor Charges Man over Incitement to Murder Journalist
-- key: `ead538b0d62db89a`
-- source: OCCRP (investigative), beat Money & Power, published 2026-12-21T14:48:00Z
-- carried by: OCCRP
-- link: https://www.occrp.org/en/news/bulgarias-chief-prosecutor-charges-man-over-incitement-to-murder-journalist
-- photo: https://www.occrp.org/processed/containers/assets/news/sofia-court-house.jpg/f9783ba6f38deb4b669ae2ed1246d660/sofia-court-house.jpg
+### 1. SEC Charges Broad Street Capital Markets, Its CEO, and Head Trader, and SRN Advisors and Its Co-Founders in $68 Million Fraud Scheme
+- key: `2465c25568b0fac9`
+- source: SEC (primary), beat Money & Power, published 2026-12-21T16:52:41Z
+- carried by: SEC
+- link: https://www.sec.gov/newsroom/press-releases/2026-137-sec-charges-broad-street-capital-markets-its-ceo-head-trader-srn-advisors-its-co-founders-68-million
+- photo: https://www.sec.gov/files/styles/open_graph/public/images/social-media-card-press-release.png?itok=1Ho6-daG
 - rule score: 11 (tier +3, controversy words +3, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
-- text: Prosecutors charged a wanted businessman with inciting the murder of BIRD reporter Dimitar Stoyanov, who was not killed, alongside a notorious broker’s 2024 assassination.
+- text: The Securities and Exchange Commission today charged Holmdel, New Jersey-based Broad Street Capital Markets LLC, its founder and CEO Andrew Adderly, as well as registered Huntingdon Valley, Pennsylvania-based investment adviser SRN Advisors LLC and its…
 
 ### 2. DR Congo: Beni: why is trust proving so hard to rebuild? - Community perceptions, rumours and expectations
 - key: `962b7e77eab9c509`
@@ -75,27 +75,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Country: Democratic Republic of the Congo Source: Mercy Corps Please refer to the attached file. Introduction The Democratic Republic of the Congo (DRC) is facing its 17th Ebola epidemic, declared in May 2026. It is the largest ever recorded in the country. As of 1 December, 12,484 confirmed cases and 6,162 deaths had been reported, mainly in Ituri and North Kivu, according to Situation Report No. 201 on the 17th epidemic. The response is not confined to medical care: it also relies on community surveillance, community engagement, infection prevention and psychosocial support. The survey was conducted by the Crisis Analysis Team under RESET (Responsive Stabilisation Through Transition), a consortium led by Mercy Corps with the International Organization for Migration (IOM), Justice Plus, Action pour la Paix et la Concorde (APC), Solidarité Féminine pour la Paix et le Développement...
 
-### 3. Former Serbian PM Vučević Arrested in Anti-Corruption Sweep
-- key: `18068fdbc6898558`
-- source: OCCRP (investigative), beat Money & Power, published 2026-12-21T14:13:00Z
-- carried by: OCCRP
-- link: https://www.occrp.org/en/news/former-serbian-pm-vucevic-arrested-in-anti-corruption-sweep
-- photo: https://www.occrp.org/processed/containers/assets/news/serbia-milos-vucevic.jpg/31eb21c1f7532d79efaacbcc094d6cf3/serbia-milos-vucevic.jpg
-- rule score: 11 (tier +3, controversy words +3, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: Serbian authorities have detained former Prime Minister Miloš Vučević, now a sitting lawmaker, on Monday morning alongside eight others on suspicion of trading in influence, abuse of office, money laundering and tax evasion.
-
-### 4. Why the unseen war against Nigeria’s refinery revival, By Onogwu Muhammed
-- key: `b3a678c024af0fa9`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-21T07:13:51Z
-- carried by: Premium Times
-- link: https://www.premiumtimesng.com/promoted/933853-why-the-unseen-war-against-nigerias-refinery-revival-by-onogwu-muhammed.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2024/12/GgC0r7yXYAAH9aB.png
-- rule score: 11 (tier +4, controversy words +2, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: Nigeria possessed the feedstock for industrial transformation, yet its state-owned refining assets; the Port Harcourt, Warri, and Kaduna refineries languished in chronic state of disuse The post Why the unseen war against Nigeria’s refinery revival, By Onogwu Muhammed appeared first on Premium Times Nigeria .
-
-### 5. Department of Justice Sues Rhode Island Drug Injection Site Operator
+### 3. Department of Justice Sues Rhode Island Drug Injection Site Operator
 - key: `0678aa92ea43a1be`
 - source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-21T12:00:00Z
 - carried by: U.S. Department of Justice
@@ -105,17 +85,27 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The Department of Justice filed a civil enforcement action today against a Rhode Island drug injection site operator for allegedly permitting the use of illegal drugs at its site in violation of the Controlled Substances Act. The lawsuit alleges that Project Weber/RENEW manages at least one site in Providence, Rhode Island that permits the use of illegal drugs and seeks a judicial decree that Project Weber/RENEW’s actions violate federal law. This lawsuit advances President Trump’s Executive Order 14321 , “Ending Crime and Disorder on America’s Streets.”
 
-### 6. SEC Charges Broad Street Capital Markets, Its CEO, and Head Trader, and SRN Advisors and Its Co-Founders in $68 Million Fraud Scheme
-- key: `2465c25568b0fac9`
-- source: SEC (primary), beat Money & Power, published 2026-12-21T16:52:41Z
-- carried by: SEC
-- link: https://www.sec.gov/newsroom/press-releases/2026-137-sec-charges-broad-street-capital-markets-its-ceo-head-trader-srn-advisors-its-co-founders-68-million
-- photo: https://www.sec.gov/files/styles/open_graph/public/images/social-media-card-press-release.png?itok=1Ho6-daG
+### 4. Bulgaria’s Chief Prosecutor Charges Man over Incitement to Murder Journalist
+- key: `ead538b0d62db89a`
+- source: OCCRP (investigative), beat Money & Power, published 2026-12-21T14:48:00Z
+- carried by: OCCRP
+- link: https://www.occrp.org/en/news/bulgarias-chief-prosecutor-charges-man-over-incitement-to-murder-journalist
+- photo: https://www.occrp.org/processed/containers/assets/news/sofia-court-house.jpg/f9783ba6f38deb4b669ae2ed1246d660/sofia-court-house.jpg
 - rule score: 11 (tier +3, controversy words +3, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
-- text: The Securities and Exchange Commission today charged Holmdel, New Jersey-based Broad Street Capital Markets LLC, its founder and CEO Andrew Adderly, as well as registered Huntingdon Valley, Pennsylvania-based investment adviser SRN Advisors LLC and its…
+- text: Prosecutors charged a wanted businessman with inciting the murder of BIRD reporter Dimitar Stoyanov, who was not killed, alongside a notorious broker’s 2024 assassination.
 
-### 7. Paul University suspends law dean after PREMIUM TIMES report
+### 5. Former Serbian PM Vučević Arrested in Anti-Corruption Sweep
+- key: `18068fdbc6898558`
+- source: OCCRP (investigative), beat Money & Power, published 2026-12-21T14:13:00Z
+- carried by: OCCRP
+- link: https://www.occrp.org/en/news/former-serbian-pm-vucevic-arrested-in-anti-corruption-sweep
+- photo: https://www.occrp.org/processed/containers/assets/news/serbia-milos-vucevic.jpg/31eb21c1f7532d79efaacbcc094d6cf3/serbia-milos-vucevic.jpg
+- rule score: 11 (tier +3, controversy words +3, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Serbian authorities have detained former Prime Minister Miloš Vučević, now a sitting lawmaker, on Monday morning alongside eight others on suspicion of trading in influence, abuse of office, money laundering and tax evasion.
+
+### 6. Paul University suspends law dean after PREMIUM TIMES report
 - key: `a7328414cd9cba71`
 - source: Premium Times (ground), beat World & Underreported, published 2026-12-21T13:58:37Z
 - carried by: Premium Times
@@ -124,6 +114,16 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
 - text: Paul University has suspended its law faculty dean, Kenneth Nwuba, and opened an investigation into his disputed professorial credentials after a PREMIUM TIMES investigation found that two American institutions contradicted his claims of professorial appointments The post Paul University suspends law dean after PREMIUM TIMES report appeared first on Premium Times Nigeria .
+
+### 7. World: South Asia Dialogue on Peacetime Preparedness for Protection of Civilians in Conflict
+- key: `299800c1c1e46d7c`
+- source: ReliefWeb (primary), beat World & Underreported, published 2026-12-21T13:31:08Z
+- carried by: ReliefWeb
+- link: https://reliefweb.int/report/world/south-asia-dialogue-peacetime-preparedness-protection-civilians-conflict
+- photo: https://reliefweb.int/modules/custom/reliefweb_meta/images/default.png
+- rule score: 10 (tier +3, controversy words +2, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Country: World Source: International Committee of the Red Cross Why preparedness in peacetime matters More than 130 conflicts around the world continue to place civilians in precarious environments. Civilians are killed and injured, families are separated and livelihoods are destroyed. International Humanitarian Law (IHL) can help protect civilians. But protecting civilians requires more than knowing the law once conflict has begun. It requires comprehensive preparation in peacetime. As ICRC President Mirjana Spoljaric has said, respect for IHL should not be viewed only through the prism of war: “ It is also what is done during peacetime that matters .” States bear the primary responsibility to implement IHL and to lead preparedness measures for protecting civilians. Alongside ratifying the 1949 Geneva Conventions, this means translating their protections into national laws, policies...
 
 ### 8. Press Freedom Group Calls for Investigation After Journalist Dies in Custody in Azerbaijan
 - key: `0bf4e565193a42e7`
@@ -135,15 +135,15 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Arrested in December 2024 in the midst of a government crackdown on independent media outlets, editor Natig Javadli, 55, died of a heart attack in a Baku detention center on Monday. His lawyer told local media he had complained of heart problems while in jail, and had recently made an unsuccessful petition to be placed under house arrest.
 
-### 9. World: South Asia Dialogue on Peacetime Preparedness for Protection of Civilians in Conflict
-- key: `299800c1c1e46d7c`
-- source: ReliefWeb (primary), beat World & Underreported, published 2026-12-21T13:31:08Z
+### 9. Sudan: MSF condemns drone attack in Nyala that killed at least 43 people
+- key: `8f655778f7eaf93f`
+- source: ReliefWeb (primary), beat World & Underreported, published 2026-12-21T13:24:30Z
 - carried by: ReliefWeb
-- link: https://reliefweb.int/report/world/south-asia-dialogue-peacetime-preparedness-protection-civilians-conflict
-- photo: https://reliefweb.int/modules/custom/reliefweb_meta/images/default.png
+- link: https://reliefweb.int/report/sudan/sudan-msf-condemns-drone-attack-nyala-killed-least-43-people
+- photo: https://reliefweb.int/modules/custom/reliefweb_meta/images/icons/Sudan_SDN.png
 - rule score: 10 (tier +3, controversy words +2, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
-- text: Country: World Source: International Committee of the Red Cross Why preparedness in peacetime matters More than 130 conflicts around the world continue to place civilians in precarious environments. Civilians are killed and injured, families are separated and livelihoods are destroyed. International Humanitarian Law (IHL) can help protect civilians. But protecting civilians requires more than knowing the law once conflict has begun. It requires comprehensive preparation in peacetime. As ICRC President Mirjana Spoljaric has said, respect for IHL should not be viewed only through the prism of war: “ It is also what is done during peacetime that matters .” States bear the primary responsibility to implement IHL and to lead preparedness measures for protecting civilians. Alongside ratifying the 1949 Geneva Conventions, this means translating their protections into national laws, policies...
+- text: Country: Sudan Source: Médecins Sans Frontières Médecins Sans Frontières (MSF) strongly condemns the drone attack on a crowded market and a nearby football field in Nyala, South Darfur state, Sudan , on Saturday, 19 December. Children and young people were playing on the field when it was hit. Medical teams at Nyala Teaching hospital, which MSF supports, report that the attack killed at least 43 people, including 10 children, and wounded more than 150. The market serves Dereig camp for displaced people and the surrounding neighbourhoods. Families in the camp had already fled their homes to escape violence. Markets, football fields, and other civilian structures must never become a target. Beyond the deaths and injuries, drone attacks cause psychological harm to survivors, families, caregivers, and whole communities, who are already affected by difficult living conditions. The attack...
 
 ### 10. Congress Forces Release of Secret FISA Court Opinion on Domestic Spying Abuses
 - key: `710475a3040dc8fe`
@@ -155,17 +155,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: A short-term FISA extension doesn’t require a warrant for domestic spying, but a key concession could impact next year’s battle over the law. The post Congress Forces Release of Secret FISA Court Opinion on Domestic Spying Abuses appeared first on The Intercept .
 
-### 11. Sudan: MSF condemns drone attack in Nyala that killed at least 43 people
-- key: `8f655778f7eaf93f`
-- source: ReliefWeb (primary), beat World & Underreported, published 2026-12-21T13:24:30Z
-- carried by: ReliefWeb
-- link: https://reliefweb.int/report/sudan/sudan-msf-condemns-drone-attack-nyala-killed-least-43-people
-- photo: https://reliefweb.int/modules/custom/reliefweb_meta/images/icons/Sudan_SDN.png
-- rule score: 10 (tier +3, controversy words +2, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: Country: Sudan Source: Médecins Sans Frontières Médecins Sans Frontières (MSF) strongly condemns the drone attack on a crowded market and a nearby football field in Nyala, South Darfur state, Sudan , on Saturday, 19 December. Children and young people were playing on the field when it was hit. Medical teams at Nyala Teaching hospital, which MSF supports, report that the attack killed at least 43 people, including 10 children, and wounded more than 150. The market serves Dereig camp for displaced people and the surrounding neighbourhoods. Families in the camp had already fled their homes to escape violence. Markets, football fields, and other civilian structures must never become a target. Beyond the deaths and injuries, drone attacks cause psychological harm to survivors, families, caregivers, and whole communities, who are already affected by difficult living conditions. The attack...
-
-### 12. CapitalSage Technology’s ₦28bn commercial paper records 52.6% oversubscription, reinforcing investor confidence
+### 11. CapitalSage Technology’s ₦28bn commercial paper records 52.6% oversubscription, reinforcing investor confidence
 - key: `806728c961208967`
 - source: Premium Times (ground), beat World & Underreported, published 2026-12-21T11:20:39Z
 - carried by: Premium Times
@@ -175,7 +165,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The Company receives ₦42.74 billion in bids following full repayment of all 23 note and commercial paper series issued under its first two programmes The post CapitalSage Technology’s ₦28bn commercial paper records 52.6% oversubscription, reinforcing investor confidence appeared first on Premium Times Nigeria .
 
-### 13. The G-Factor By Wole Olaoye
+### 12. The G-Factor By Wole Olaoye
 - key: `1fdd6d786a43c028`
 - source: Premium Times (ground), beat World & Underreported, published 2026-12-21T10:08:55Z
 - carried by: Premium Times
@@ -185,7 +175,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: But the joke was on the judgemental congregation as the cleric went on to describe how the third string of his acoustic guitar was the most difficult to tune. That string is known as the G string. It predates its namesake of more lubricious reputation. The post The G-Factor By Wole Olaoye appeared first on Premium Times Nigeria .
 
-### 14. What’s in a Name? ASCON—From Staff College to School of Government by Prof. Tunji Olaopa
+### 13. What’s in a Name? ASCON—From Staff College to School of Government by Prof. Tunji Olaopa
 - key: `6997fe6cf9b5dd9f`
 - source: Premium Times (ground), beat World & Underreported, published 2026-12-21T10:00:58Z
 - carried by: Premium Times
@@ -195,17 +185,17 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: I examined the legislative and statutory mandates of ASCON as Nigeria’s foremost management development institute charged with providing management training and administrative manpower development. The post What’s in a Name? ASCON—From Staff College to School of Government by Prof. Tunji Olaopa appeared first on Premium Times Nigeria .
 
-### 15. FACT CHECK: Old video of Sara Duterte saying she will not resign as VP reframed as new clip
-- key: `15f685f3ffe13076`
-- source: Rappler (ground), beat World & Underreported, published 2026-12-21T07:21:57Z
-- carried by: Rappler
-- link: https://www.rappler.com/newsbreak/fact-check/old-video-sara-duterte-no-resigning-reframed-new-clip/
-- photo: https://www.rappler.com/tachyon/2026/12/2023-fact-check-full-post-1.jpg
-- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
+### 14. Why the unseen war against Nigeria’s refinery revival, By Onogwu Muhammed
+- key: `b3a678c024af0fa9`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-21T07:13:51Z
+- carried by: Premium Times
+- link: https://www.premiumtimesng.com/promoted/933853-why-the-unseen-war-against-nigerias-refinery-revival-by-onogwu-muhammed.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2024/12/GgC0r7yXYAAH9aB.png
+- rule score: 10 (tier +4, controversy words +2, few outlets +2, fresh +1, photo +1)
 - status: Unconfirmed until checked
-- text: The original video posted by DZXL News dates back to October 13, when Duterte made the remark amid her impeachment trial, more than two months before the Senate impeachment court convicted her
+- text: Nigeria possessed the feedstock for industrial transformation, yet its state-owned refining assets; the Port Harcourt, Warri, and Kaduna refineries languished in chronic state of disuse The post Why the unseen war against Nigeria’s refinery revival, By Onogwu Muhammed appeared first on Premium Times Nigeria .
 
-### 16. 2027: Governorship candidates dogged by corruption cases, haunted by alleged past misconduct
+### 15. 2027: Governorship candidates dogged by corruption cases, haunted by alleged past misconduct
 - key: `ffa2765e084f45ba`
 - source: Premium Times (ground), beat World & Underreported, published 2026-12-20T11:20:45Z
 - carried by: Premium Times
@@ -215,7 +205,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Four major political parties have governorship candidates in six states who are caught in various legal entanglements, including ongoing criminal trials and investigations. The post 2027: Governorship candidates dogged by corruption cases, haunted by alleged past misconduct appeared first on Premium Times Nigeria .
 
-### 17. Umno unanimously holds firm on govt exit, rejects DPM post
+### 16. Umno unanimously holds firm on govt exit, rejects DPM post
 - key: `0e837a5ae510128b`
 - source: Malaysiakini (ground), beat World & Underreported, published 2026-12-21T15:27:05Z
 - carried by: Malaysiakini
@@ -225,7 +215,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: UPDATED 12.06AM | Party sticks by Zahid's decision to withdraw support for unity govt.
 
-### 18. GPS stands by Anwar's govt after BN pullout
+### 17. GPS stands by Anwar's govt after BN pullout
 - key: `12e7e5680c428d3b`
 - source: Malaysiakini (ground), beat World & Underreported, published 2026-12-21T14:58:17Z
 - carried by: Malaysiakini
@@ -235,7 +225,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Sarawak bloc's 23 MPs keep Anwar in power without BN.
 
-### 19. Chinese Intelligence Agents Took Control of The Intercept’s Tip Line
+### 18. Chinese Intelligence Agents Took Control of The Intercept’s Tip Line
 - key: `cf0175d1f14063de`
 - source: Drop Site News (investigative), beat World & Underreported, published 2026-12-21T14:17:32Z
 - carried by: Drop Site News
@@ -245,7 +235,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: An investigation by the news outlet Hewa Network reveals that The Intercept’s former Signal tip line is controlled by Chinese intelligence agents. The Intercept has made no effort to warn sources.
 
-### 20. Upko to continue backing unity govt led by Anwar, says Ewon
+### 19. Upko to continue backing unity govt led by Anwar, says Ewon
 - key: `a572bc230060d707`
 - source: Malaysiakini (ground), beat World & Underreported, published 2026-12-21T14:10:35Z
 - carried by: Malaysiakini
@@ -255,7 +245,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: It is to ensure political stability, party chief says.
 
-### 21. Anwar's counter-strike: Tighter grip, trapped Umno
+### 20. Anwar's counter-strike: Tighter grip, trapped Umno
 - key: `ff45cb0e8f9aa073`
 - source: Malaysiakini (ground), beat World & Underreported, published 2026-12-21T11:21:31Z
 - carried by: Malaysiakini
@@ -265,7 +255,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: ANALYSIS | Zahid's move leaves Umno leaders torn between party loyalty and staying in cabinet.
 
-### 22. Baguio gets its field of dreams as PSC opens new football pitch
+### 21. Baguio gets its field of dreams as PSC opens new football pitch
 - key: `13b9775bab636dac`
 - source: Rappler (ground), beat World & Underreported, published 2026-12-21T10:27:03Z
 - carried by: Rappler
@@ -275,7 +265,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The new artificial turf football field at Baguio Teachers Camp gives Cordillera athletes a better place to train and strengthens the city’s appeal as a high-altitude training destination
 
-### 23. [Rappler’s Best] Strike two, but what do we show for it?
+### 22. [Rappler’s Best] Strike two, but what do we show for it?
 - key: `ca33d11fc476fca8`
 - source: Rappler (ground), beat World & Underreported, published 2026-12-21T10:00:00Z
 - carried by: Rappler
@@ -285,17 +275,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Yes, let me be your Christmas scrooge
 
-### 24. Amirudin drafted into cabinet, Anwar takes over Home Ministry
-- key: `03639d489eacfb55`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-21T09:54:02Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/916950-amirudin-drafted-into-cabinet-anwar-takes-over-home-ministry
-- photo: https://s.malaysiakini.com/i/usn-IhwIAZk9YOFqr9mZwqAUJac=/900x0/filters:strip_exif()/file/attachments/orphans/AmirudinShari22_348088.png
-- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: UPDATED 6.25PM | Amirudin's federal appointment to take effect after his successor as Selangor MB is named.
-
-### 25. Years of Flock data is slated for deletion
+### 23. Years of Flock data is slated for deletion
 - key: `7fe9f3b6e6fd7126`
 - source: 404 Media (investigative), beat Science & Tech, published 2026-12-21T15:22:45Z
 - carried by: 404 Media
@@ -305,7 +285,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Important information about your dog's evolution inside.
 
-### 26. We Compiled the Private School Regulations of Every State
+### 24. We Compiled the Private School Regulations of Every State
 - key: `834e95b5270001f1`
 - source: ProPublica (investigative), beat Money & Power, published 2026-12-21T11:00:00Z
 - carried by: ProPublica
@@ -315,7 +295,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The post We Compiled the Private School Regulations of Every State appeared first on ProPublica .
 
-### 27. U.S. Troops Get More Lenient Sentences for Sex Crimes When They're Closer to Retirement
+### 25. U.S. Troops Get More Lenient Sentences for Sex Crimes When They're Closer to Retirement
 - key: `3182a5f491947d14`
 - source: The Intercept (investigative), beat Money & Power, published 2026-12-21T11:00:00Z
 - carried by: The Intercept
@@ -325,7 +305,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: An analysis of more than 650 cases found that sexual assault convictions in the military result in less jail time for service members nearing retirement. The problem has gotten worse under Pete Hegseth. The post U.S. Troops Get More Lenient Sentences for Sex Crimes When They’re Closer to Retirement appeared first on The Intercept .
 
-### 28. How a Politically Connected Alaska Company Shaped a Law Boosting Telecom Subsidies by 65%
+### 26. How a Politically Connected Alaska Company Shaped a Law Boosting Telecom Subsidies by 65%
 - key: `f4b43c1c2b91f4f3`
 - source: ProPublica (investigative), beat Money & Power, published 2026-12-21T10:00:00Z
 - carried by: ProPublica
@@ -334,6 +314,26 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - rule score: 8 (tier +3, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
 - text: The post How a Politically Connected Alaska Company Shaped a Law Boosting Telecom Subsidies by 65% appeared first on ProPublica .
+
+### 27. Victory! New York Governor Vetoes Threat to the Open Web
+- key: `a1a229d1a96d94bd`
+- source: EFF (independent), beat Science & Tech, published 2026-12-21T18:54:10Z
+- carried by: EFF
+- link: https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web
+- photo: https://www.eff.org/files/banner_library/icon-2019-freespeech.png
+- rule score: 7 (tier +2, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: New York’s Stealth Crawler Protection Act , a bill that would have made it impossible for automated tools to gather information from the public web without disclosing the identity and purpose of the people behind the tools, has been vetoed by Governor Kathy Hochul. We applaud this decision and what it means for the open web. As EFF and 17 other civil rights organizations wrote in a letter to Governor Hochul, this bill “threatens digital privacy, compromises the foundational architecture of the internet, and will ultimately stifle the very independent journalism it seeks to protect.” The bill targets automated tools that gather publicly available information from the internet called “stealth crawlers.” Many people associate stealth crawlers with AI, but all kinds of publicly beneficial work relies on these tools. Researchers, journalists, cybersecurity professionals, and even privacy...
+
+### 28. An Update on The Intercept's Secure Tipline
+- key: `0a7db1ef180eba08`
+- source: The Intercept (investigative), beat Money & Power, published 2026-12-21T19:33:01Z
+- carried by: The Intercept
+- link: https://theintercept.com/2026/12/21/an-update-on-the-intercepts-secure-tipline/
+- photo: none
+- rule score: 7 (tier +3, few outlets +2, fresh +2)
+- status: Unconfirmed until checked
+- text: The only Signal tipline for The Intercept is Theintercept_tips.01. The post An Update on The Intercept’s Secure Tipline appeared first on The Intercept .
 
 ### 29. Trump Pick Who Refused to Say If Women Could be Fired for Abortions Won’t Get Vote
 - key: `361708b97f88bf7a`

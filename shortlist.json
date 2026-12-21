@@ -1,22 +1,22 @@
 {
-  "shortlist_id": "2026-12-21T18:52Z",
-  "made_at": "2026-12-21T18:52:39Z",
+  "shortlist_id": "2026-12-21T19:40Z",
+  "made_at": "2026-12-21T19:40:24Z",
   "pick_count": 12,
   "how_to_pick": "Read PICKS.md on the main branch. Pick up to pick_count stories, best first, write picks.json on the news-picks branch, add a line to PICKS-LOG.md there, push.",
   "candidate_count": 195,
   "candidates": [
     {
-      "key": "ead538b0d62db89a",
-      "title": "Bulgaria’s Chief Prosecutor Charges Man over Incitement to Murder Journalist",
-      "text": "Prosecutors charged a wanted businessman with inciting the murder of BIRD reporter Dimitar Stoyanov, who was not killed, alongside a notorious broker’s 2024 assassination.",
-      "source": "OCCRP",
-      "source_kind": "investigative",
+      "key": "2465c25568b0fac9",
+      "title": "SEC Charges Broad Street Capital Markets, Its CEO, and Head Trader, and SRN Advisors and Its Co-Founders in $68 Million Fraud Scheme",
+      "text": "The Securities and Exchange Commission today charged Holmdel, New Jersey-based Broad Street Capital Markets LLC, its founder and CEO Andrew Adderly, as well as registered Huntingdon Valley, Pennsylvania-based investment adviser SRN Advisors LLC and its…",
+      "source": "SEC",
+      "source_kind": "primary",
       "beat": "Money & Power",
-      "published": "2026-12-21T14:48:00Z",
-      "url": "https://www.occrp.org/en/news/bulgarias-chief-prosecutor-charges-man-over-incitement-to-murder-journalist",
-      "image_url": "https://www.occrp.org/processed/containers/assets/news/sofia-court-house.jpg/f9783ba6f38deb4b669ae2ed1246d660/sofia-court-house.jpg",
+      "published": "2026-12-21T16:52:41Z",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-137-sec-charges-broad-street-capital-markets-its-ceo-head-trader-srn-advisors-its-co-founders-68-million",
+      "image_url": "https://www.sec.gov/files/styles/open_graph/public/images/social-media-card-press-release.png?itok=1Ho6-daG",
       "carried_by": [
-        "OCCRP"
+        "SEC"
       ],
       "rule_score": 11,
       "why_ranked": {
@@ -62,62 +62,6 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "18068fdbc6898558",
-      "title": "Former Serbian PM Vučević Arrested in Anti-Corruption Sweep",
-      "text": "Serbian authorities have detained former Prime Minister Miloš Vučević, now a sitting lawmaker, on Monday morning alongside eight others on suspicion of trading in influence, abuse of office, money laundering and tax evasion.",
-      "source": "OCCRP",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-21T14:13:00Z",
-      "url": "https://www.occrp.org/en/news/former-serbian-pm-vucevic-arrested-in-anti-corruption-sweep",
-      "image_url": "https://www.occrp.org/processed/containers/assets/news/serbia-milos-vucevic.jpg/31eb21c1f7532d79efaacbcc094d6cf3/serbia-milos-vucevic.jpg",
-      "carried_by": [
-        "OCCRP"
-      ],
-      "rule_score": 11,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 3,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "b3a678c024af0fa9",
-      "title": "Why the unseen war against Nigeria’s refinery revival, By Onogwu Muhammed",
-      "text": "Nigeria possessed the feedstock for industrial transformation, yet its state-owned refining assets; the Port Harcourt, Warri, and Kaduna refineries languished in chronic state of disuse The post Why the unseen war against Nigeria’s refinery revival, By Onogwu Muhammed appeared first on Premium Times Nigeria .",
-      "source": "Premium Times",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-21T07:13:51Z",
-      "url": "https://www.premiumtimesng.com/promoted/933853-why-the-unseen-war-against-nigerias-refinery-revival-by-onogwu-muhammed.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2024/12/GgC0r7yXYAAH9aB.png",
-      "carried_by": [
-        "Premium Times"
-      ],
-      "rule_score": 11,
-      "why_ranked": {
-        "tier": 4,
-        "controversy words": 2,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
       "key": "0678aa92ea43a1be",
       "title": "Department of Justice Sues Rhode Island Drug Injection Site Operator",
       "text": "The Department of Justice filed a civil enforcement action today against a Rhode Island drug injection site operator for allegedly permitting the use of illegal drugs at its site in violation of the Controlled Substances Act. The lawsuit alleges that Project Weber/RENEW manages at least one site in Providence, Rhode Island that permits the use of illegal drugs and seeks a judicial decree that Project Weber/RENEW’s actions violate federal law. This lawsuit advances President Trump’s Executive Order 14321 , “Ending Crime and Disorder on America’s Streets.”",
@@ -146,17 +90,45 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "2465c25568b0fac9",
-      "title": "SEC Charges Broad Street Capital Markets, Its CEO, and Head Trader, and SRN Advisors and Its Co-Founders in $68 Million Fraud Scheme",
-      "text": "The Securities and Exchange Commission today charged Holmdel, New Jersey-based Broad Street Capital Markets LLC, its founder and CEO Andrew Adderly, as well as registered Huntingdon Valley, Pennsylvania-based investment adviser SRN Advisors LLC and its…",
-      "source": "SEC",
-      "source_kind": "primary",
+      "key": "ead538b0d62db89a",
+      "title": "Bulgaria’s Chief Prosecutor Charges Man over Incitement to Murder Journalist",
+      "text": "Prosecutors charged a wanted businessman with inciting the murder of BIRD reporter Dimitar Stoyanov, who was not killed, alongside a notorious broker’s 2024 assassination.",
+      "source": "OCCRP",
+      "source_kind": "investigative",
       "beat": "Money & Power",
-      "published": "2026-12-21T16:52:41Z",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-137-sec-charges-broad-street-capital-markets-its-ceo-head-trader-srn-advisors-its-co-founders-68-million",
-      "image_url": "https://www.sec.gov/files/styles/open_graph/public/images/social-media-card-press-release.png?itok=1Ho6-daG",
+      "published": "2026-12-21T14:48:00Z",
+      "url": "https://www.occrp.org/en/news/bulgarias-chief-prosecutor-charges-man-over-incitement-to-murder-journalist",
+      "image_url": "https://www.occrp.org/processed/containers/assets/news/sofia-court-house.jpg/f9783ba6f38deb4b669ae2ed1246d660/sofia-court-house.jpg",
       "carried_by": [
-        "SEC"
+        "OCCRP"
+      ],
+      "rule_score": 11,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 3,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "18068fdbc6898558",
+      "title": "Former Serbian PM Vučević Arrested in Anti-Corruption Sweep",
+      "text": "Serbian authorities have detained former Prime Minister Miloš Vučević, now a sitting lawmaker, on Monday morning alongside eight others on suspicion of trading in influence, abuse of office, money laundering and tax evasion.",
+      "source": "OCCRP",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2026-12-21T14:13:00Z",
+      "url": "https://www.occrp.org/en/news/former-serbian-pm-vucevic-arrested-in-anti-corruption-sweep",
+      "image_url": "https://www.occrp.org/processed/containers/assets/news/serbia-milos-vucevic.jpg/31eb21c1f7532d79efaacbcc094d6cf3/serbia-milos-vucevic.jpg",
+      "carried_by": [
+        "OCCRP"
       ],
       "rule_score": 11,
       "why_ranked": {
@@ -202,6 +174,34 @@
       "confirmation": "Unconfirmed"
     },
     {
+      "key": "299800c1c1e46d7c",
+      "title": "World: South Asia Dialogue on Peacetime Preparedness for Protection of Civilians in Conflict",
+      "text": "Country: World Source: International Committee of the Red Cross Why preparedness in peacetime matters More than 130 conflicts around the world continue to place civilians in precarious environments. Civilians are killed and injured, families are separated and livelihoods are destroyed. International Humanitarian Law (IHL) can help protect civilians. But protecting civilians requires more than knowing the law once conflict has begun. It requires comprehensive preparation in peacetime. As ICRC President Mirjana Spoljaric has said, respect for IHL should not be viewed only through the prism of war: “ It is also what is done during peacetime that matters .” States bear the primary responsibility to implement IHL and to lead preparedness measures for protecting civilians. Alongside ratifying the 1949 Geneva Conventions, this means translating their protections into national laws, policies...",
+      "source": "ReliefWeb",
+      "source_kind": "primary",
+      "beat": "World & Underreported",
+      "published": "2026-12-21T13:31:08Z",
+      "url": "https://reliefweb.int/report/world/south-asia-dialogue-peacetime-preparedness-protection-civilians-conflict",
+      "image_url": "https://reliefweb.int/modules/custom/reliefweb_meta/images/default.png",
+      "carried_by": [
+        "ReliefWeb"
+      ],
+      "rule_score": 10,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 2,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
       "key": "0bf4e565193a42e7",
       "title": "Press Freedom Group Calls for Investigation After Journalist Dies in Custody in Azerbaijan",
       "text": "Arrested in December 2024 in the midst of a government crackdown on independent media outlets, editor Natig Javadli, 55, died of a heart attack in a Baku detention center on Monday. His lawyer told local media he had complained of heart problems while in jail, and had recently made an unsuccessful petition to be placed under house arrest.",
@@ -230,15 +230,15 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "299800c1c1e46d7c",
-      "title": "World: South Asia Dialogue on Peacetime Preparedness for Protection of Civilians in Conflict",
-      "text": "Country: World Source: International Committee of the Red Cross Why preparedness in peacetime matters More than 130 conflicts around the world continue to place civilians in precarious environments. Civilians are killed and injured, families are separated and livelihoods are destroyed. International Humanitarian Law (IHL) can help protect civilians. But protecting civilians requires more than knowing the law once conflict has begun. It requires comprehensive preparation in peacetime. As ICRC President Mirjana Spoljaric has said, respect for IHL should not be viewed only through the prism of war: “ It is also what is done during peacetime that matters .” States bear the primary responsibility to implement IHL and to lead preparedness measures for protecting civilians. Alongside ratifying the 1949 Geneva Conventions, this means translating their protections into national laws, policies...",
+      "key": "8f655778f7eaf93f",
+      "title": "Sudan: MSF condemns drone attack in Nyala that killed at least 43 people",
+      "text": "Country: Sudan Source: Médecins Sans Frontières Médecins Sans Frontières (MSF) strongly condemns the drone attack on a crowded market and a nearby football field in Nyala, South Darfur state, Sudan , on Saturday, 19 December. Children and young people were playing on the field when it was hit. Medical teams at Nyala Teaching hospital, which MSF supports, report that the attack killed at least 43 people, including 10 children, and wounded more than 150. The market serves Dereig camp for displaced people and the surrounding neighbourhoods. Families in the camp had already fled their homes to escape violence. Markets, football fields, and other civilian structures must never become a target. Beyond the deaths and injuries, drone attacks cause psychological harm to survivors, families, caregivers, and whole communities, who are already affected by difficult living conditions. The attack...",
       "source": "ReliefWeb",
       "source_kind": "primary",
       "beat": "World & Underreported",
-      "published": "2026-12-21T13:31:08Z",
-      "url": "https://reliefweb.int/report/world/south-asia-dialogue-peacetime-preparedness-protection-civilians-conflict",
-      "image_url": "https://reliefweb.int/modules/custom/reliefweb_meta/images/default.png",
+      "published": "2026-12-21T13:24:30Z",
+      "url": "https://reliefweb.int/report/sudan/sudan-msf-condemns-drone-attack-nyala-killed-least-43-people",
+      "image_url": "https://reliefweb.int/modules/custom/reliefweb_meta/images/icons/Sudan_SDN.png",
       "carried_by": [
         "ReliefWeb"
       ],
@@ -276,34 +276,6 @@
         "hidden words": 1,
         "controversy words": 3,
         "few outlets": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "8f655778f7eaf93f",
-      "title": "Sudan: MSF condemns drone attack in Nyala that killed at least 43 people",
-      "text": "Country: Sudan Source: Médecins Sans Frontières Médecins Sans Frontières (MSF) strongly condemns the drone attack on a crowded market and a nearby football field in Nyala, South Darfur state, Sudan , on Saturday, 19 December. Children and young people were playing on the field when it was hit. Medical teams at Nyala Teaching hospital, which MSF supports, report that the attack killed at least 43 people, including 10 children, and wounded more than 150. The market serves Dereig camp for displaced people and the surrounding neighbourhoods. Families in the camp had already fled their homes to escape violence. Markets, football fields, and other civilian structures must never become a target. Beyond the deaths and injuries, drone attacks cause psychological harm to survivors, families, caregivers, and whole communities, who are already affected by difficult living conditions. The attack...",
-      "source": "ReliefWeb",
-      "source_kind": "primary",
-      "beat": "World & Underreported",
-      "published": "2026-12-21T13:24:30Z",
-      "url": "https://reliefweb.int/report/sudan/sudan-msf-condemns-drone-attack-nyala-killed-least-43-people",
-      "image_url": "https://reliefweb.int/modules/custom/reliefweb_meta/images/icons/Sudan_SDN.png",
-      "carried_by": [
-        "ReliefWeb"
-      ],
-      "rule_score": 10,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 2,
-        "few outlets": 2,
-        "fresh": 2,
         "photo": 1
       },
       "found_by": "feed",
@@ -398,24 +370,24 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "15f685f3ffe13076",
-      "title": "FACT CHECK: Old video of Sara Duterte saying she will not resign as VP reframed as new clip",
-      "text": "The original video posted by DZXL News dates back to October 13, when Duterte made the remark amid her impeachment trial, more than two months before the Senate impeachment court convicted her",
-      "source": "Rappler",
+      "key": "b3a678c024af0fa9",
+      "title": "Why the unseen war against Nigeria’s refinery revival, By Onogwu Muhammed",
+      "text": "Nigeria possessed the feedstock for industrial transformation, yet its state-owned refining assets; the Port Harcourt, Warri, and Kaduna refineries languished in chronic state of disuse The post Why the unseen war against Nigeria’s refinery revival, By Onogwu Muhammed appeared first on Premium Times Nigeria .",
+      "source": "Premium Times",
       "source_kind": "ground",
       "beat": "World & Underreported",
-      "published": "2026-12-21T07:21:57Z",
-      "url": "https://www.rappler.com/newsbreak/fact-check/old-video-sara-duterte-no-resigning-reframed-new-clip/",
-      "image_url": "https://www.rappler.com/tachyon/2026/12/2023-fact-check-full-post-1.jpg",
+      "published": "2026-12-21T07:13:51Z",
+      "url": "https://www.premiumtimesng.com/promoted/933853-why-the-unseen-war-against-nigerias-refinery-revival-by-onogwu-muhammed.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2024/12/GgC0r7yXYAAH9aB.png",
       "carried_by": [
-        "Rappler"
+        "Premium Times"
       ],
       "rule_score": 10,
       "why_ranked": {
         "tier": 4,
-        "controversy words": 1,
+        "controversy words": 2,
         "few outlets": 2,
-        "fresh": 2,
+        "fresh": 1,
         "photo": 1
       },
       "found_by": "feed",
@@ -643,33 +615,6 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "03639d489eacfb55",
-      "title": "Amirudin drafted into cabinet, Anwar takes over Home Ministry",
-      "text": "UPDATED 6.25PM | Amirudin's federal appointment to take effect after his successor as Selangor MB is named.",
-      "source": "Malaysiakini",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-21T09:54:02Z",
-      "url": "https://www.malaysiakini.com/news/916950-amirudin-drafted-into-cabinet-anwar-takes-over-home-ministry",
-      "image_url": "https://s.malaysiakini.com/i/usn-IhwIAZk9YOFqr9mZwqAUJac=/900x0/filters:strip_exif()/file/attachments/orphans/AmirudinShari22_348088.png",
-      "carried_by": [
-        "Malaysiakini"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 4,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
       "key": "7fe9f3b6e6fd7126",
       "title": "Years of Flock data is slated for deletion",
       "text": "Important information about your dog's evolution inside.",
@@ -769,6 +714,59 @@
         "few outlets": 2,
         "fresh": 2,
         "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "a1a229d1a96d94bd",
+      "title": "Victory! New York Governor Vetoes Threat to the Open Web",
+      "text": "New York’s Stealth Crawler Protection Act , a bill that would have made it impossible for automated tools to gather information from the public web without disclosing the identity and purpose of the people behind the tools, has been vetoed by Governor Kathy Hochul. We applaud this decision and what it means for the open web. As EFF and 17 other civil rights organizations wrote in a letter to Governor Hochul, this bill “threatens digital privacy, compromises the foundational architecture of the internet, and will ultimately stifle the very independent journalism it seeks to protect.” The bill targets automated tools that gather publicly available information from the internet called “stealth crawlers.” Many people associate stealth crawlers with AI, but all kinds of publicly beneficial work relies on these tools. Researchers, journalists, cybersecurity professionals, and even privacy...",
+      "source": "EFF",
+      "source_kind": "independent",
+      "beat": "Science & Tech",
+      "published": "2026-12-21T18:54:10Z",
+      "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
+      "image_url": "https://www.eff.org/files/banner_library/icon-2019-freespeech.png",
+      "carried_by": [
+        "EFF"
+      ],
+      "rule_score": 7,
+      "why_ranked": {
+        "tier": 2,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "0a7db1ef180eba08",
+      "title": "An Update on The Intercept's Secure Tipline",
+      "text": "The only Signal tipline for The Intercept is Theintercept_tips.01. The post An Update on The Intercept’s Secure Tipline appeared first on The Intercept .",
+      "source": "The Intercept",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2026-12-21T19:33:01Z",
+      "url": "https://theintercept.com/2026/12/21/an-update-on-the-intercepts-secure-tipline/",
+      "image_url": null,
+      "carried_by": [
+        "The Intercept"
+      ],
+      "rule_score": 7,
+      "why_ranked": {
+        "tier": 3,
+        "few outlets": 2,
+        "fresh": 2
       },
       "found_by": "feed",
       "scout": null,

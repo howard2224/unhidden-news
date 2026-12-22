@@ -1,9 +1,9 @@
 {
-  "shortlist_id": "2026-12-22T15:02Z",
-  "made_at": "2026-12-22T15:02:28Z",
+  "shortlist_id": "2026-12-22T16:40Z",
+  "made_at": "2026-12-22T16:40:43Z",
   "pick_count": 12,
   "how_to_pick": "Read PICKS.md on the main branch. Pick up to pick_count stories, best first, write picks.json on the news-picks branch, add a line to PICKS-LOG.md there, push.",
-  "candidate_count": 235,
+  "candidate_count": 240,
   "candidates": [
     {
       "key": "77a757a741755309",
@@ -51,6 +51,35 @@
       "why_ranked": {
         "tier": 4,
         "controversy words": 3,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "62402b5ce07dc624",
+      "title": "Atiku challenges Tinubu to public evidence of wrongdoing in privatisation",
+      "text": "The ADC presidential candidate defended his role in the privatisation of public enterprises under Obasanjo and questioned the undisclosed financial terms of the proposed refinery partnership with Chinese investors The post Atiku challenges Tinubu to public evidence of wrongdoing in privatisation appeared first on Premium Times Nigeria .",
+      "source": "Premium Times",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-22T10:18:06Z",
+      "url": "https://www.premiumtimesng.com/news/top-news/934127-atiku-challenges-tinubu-to-public-evidence-of-wrongdoing-in-privatisation.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2025/11/Atiku-and-Tinubu.webp",
+      "carried_by": [
+        "Premium Times"
+      ],
+      "rule_score": 11,
+      "why_ranked": {
+        "tier": 4,
+        "hidden words": 1,
+        "controversy words": 1,
         "few outlets": 2,
         "fresh": 2,
         "photo": 1
@@ -147,34 +176,6 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "710475a3040dc8fe",
-      "title": "Congress Forces Release of Secret FISA Court Opinion on Domestic Spying Abuses",
-      "text": "A short-term FISA extension doesn’t require a warrant for domestic spying, but a key concession could impact next year’s battle over the law. The post Congress Forces Release of Secret FISA Court Opinion on Domestic Spying Abuses appeared first on The Intercept .",
-      "source": "The Intercept",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-20T16:11:46Z",
-      "url": "https://theintercept.com/2026/12/20/fisa-surveillance-court-opinion/",
-      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/GettyImages-918224950-e1797710903155.jpg?fit=2768%2C1384",
-      "carried_by": [
-        "The Intercept"
-      ],
-      "rule_score": 10,
-      "why_ranked": {
-        "tier": 3,
-        "hidden words": 1,
-        "controversy words": 3,
-        "few outlets": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
       "key": "03bc732ace40a0c8",
       "title": "Four disputed N Sembilan chieftains found guilty of contempt",
       "text": "However, judge does not impose jail term, orders them to take remedial steps.",
@@ -190,35 +191,6 @@
       "rule_score": 10,
       "why_ranked": {
         "tier": 4,
-        "controversy words": 1,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "62402b5ce07dc624",
-      "title": "Atiku challenges Tinubu to public evidence of wrongdoing in privatisation",
-      "text": "The ADC presidential candidate defended his role in the privatisation of public enterprises under Obasanjo and questioned the undisclosed financial terms of the proposed refinery partnership with Chinese investors The post Atiku challenges Tinubu to public evidence of wrongdoing in privatisation appeared first on Premium Times Nigeria .",
-      "source": "Premium Times",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-22T10:18:06Z",
-      "url": "https://www.premiumtimesng.com/news/top-news/934127-atiku-challenges-tinubu-to-public-evidence-of-wrongdoing-in-privatisation.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2025/11/Atiku-and-Tinubu.webp",
-      "carried_by": [
-        "Premium Times"
-      ],
-      "rule_score": 11,
-      "why_ranked": {
-        "tier": 4,
-        "hidden words": 1,
         "controversy words": 1,
         "few outlets": 2,
         "fresh": 2,
@@ -455,33 +427,6 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "3cb8dfc7e85c5f99",
-      "title": "Two Members of ‘ShinyHunters’ Hacking Group and Founders of BreachForums Indicted",
-      "text": "A grand jury indictment unsealed today in U.S. District Court for the Western District of Washington reveals the identities of two members of the notorious hacking group known as “ShinyHunters.”",
-      "source": "U.S. Department of Justice",
-      "source_kind": "primary",
-      "beat": "Courts & Filings",
-      "published": "2026-12-21T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/two-members-shinyhunters-hacking-group-and-founders-breachforums-indicted",
-      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
-      "carried_by": [
-        "U.S. Department of Justice"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 3,
-        "few outlets": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
       "key": "9c785f3ced3ba204",
       "title": "Graft Probes Shake Albania’s Rama as Brussels Flags Rule-of-Law Test",
       "text": "Brussels provisionally closed three negotiating chapters last week, warning that how Tirana handles inquiries into powerful officials will show whether its judiciary is independent and the road toward EU membership is open.",
@@ -510,6 +455,33 @@
       "confirmation": "Unconfirmed"
     },
     {
+      "key": "3cb8dfc7e85c5f99",
+      "title": "Two Members of ‘ShinyHunters’ Hacking Group and Founders of BreachForums Indicted",
+      "text": "A grand jury indictment unsealed today in U.S. District Court for the Western District of Washington reveals the identities of two members of the notorious hacking group known as “ShinyHunters.”",
+      "source": "U.S. Department of Justice",
+      "source_kind": "primary",
+      "beat": "Courts & Filings",
+      "published": "2026-12-21T12:00:00Z",
+      "url": "https://www.justice.gov/opa/pr/two-members-shinyhunters-hacking-group-and-founders-breachforums-indicted",
+      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
+      "carried_by": [
+        "U.S. Department of Justice"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 3,
+        "few outlets": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
       "key": "71d8e81c20c4659c",
       "title": "Iranian Anti-Corruption Journalist Arrested Over Espionage Accusations",
       "text": "Authorities detained Yashar Soltani, along with an unnamed person, following his reporting on alleged oil-industry corruption, prompting calls for his release.",
@@ -521,6 +493,34 @@
       "image_url": "https://www.occrp.org/processed/containers/assets/news/iran-soldier-flag.jpg/a6ddcccb2c1b7455e09c8cf51ca7a8a5/iran-soldier-flag.jpg",
       "carried_by": [
         "OCCRP"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 1,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "98aa648ea4e1dafa",
+      "title": "Watch: Pete Hegseth Bet on “Maximum Lethality.” Hundreds of Civilians Have Died in U.S. Military Strikes.",
+      "text": "The post Watch: Pete Hegseth Bet on “Maximum Lethality.” Hundreds of Civilians Have Died in U.S. Military Strikes. appeared first on ProPublica .",
+      "source": "ProPublica",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2026-12-22T10:30:00Z",
+      "url": "https://www.propublica.org/article/hegseth-civilian-casualties-chmr-program-explained",
+      "image_url": "https://www.propublica.org/wp-content/uploads/2026/12/On-site_YouTube-Civilian-Harm_social_preview_maxWidth_3000_maxHeight_3000_ppi_72_embedColorProfile_true_quality_95.jpg?w=1200",
+      "carried_by": [
+        "ProPublica"
       ],
       "rule_score": 9,
       "why_ranked": {
@@ -674,34 +674,6 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "98aa648ea4e1dafa",
-      "title": "Watch: Pete Hegseth Bet on “Maximum Lethality.” Hundreds of Civilians Have Died in U.S. Military Strikes.",
-      "text": "The post Watch: Pete Hegseth Bet on “Maximum Lethality.” Hundreds of Civilians Have Died in U.S. Military Strikes. appeared first on ProPublica .",
-      "source": "ProPublica",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-22T10:30:00Z",
-      "url": "https://www.propublica.org/article/hegseth-civilian-casualties-chmr-program-explained",
-      "image_url": "https://www.propublica.org/wp-content/uploads/2026/12/On-site_YouTube-Civilian-Harm_social_preview_maxWidth_3000_maxHeight_3000_ppi_72_embedColorProfile_true_quality_95.jpg?w=1200",
-      "carried_by": [
-        "ProPublica"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 1,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
       "key": "0bf4e565193a42e7",
       "title": "Press Freedom Group Calls for Investigation After Journalist Dies in Custody in Azerbaijan",
       "text": "Arrested in December 2024 in the midst of a government crackdown on independent media outlets, editor Natig Javadli, 55, died of a heart attack in a Baku detention center on Monday. His lawyer told local media he had complained of heart problems while in jail, and had recently made an unsuccessful petition to be placed under house arrest.",
@@ -729,23 +701,23 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "7fe9f3b6e6fd7126",
-      "title": "Years of Flock data is slated for deletion",
-      "text": "Important information about your dog's evolution inside.",
-      "source": "404 Media",
+      "key": "a6484e94863af856",
+      "title": "We Found Philadelphia Lawyers Failed Dozens of Wrongful Conviction Clients. The Public Defender Says She Can Do Better.",
+      "text": "The post We Found Philadelphia Lawyers Failed Dozens of Wrongful Conviction Clients. The Public Defender Says She Can Do Better. appeared first on ProPublica .",
+      "source": "ProPublica",
       "source_kind": "investigative",
-      "beat": "Science & Tech",
-      "published": "2026-12-21T15:22:45Z",
-      "url": "https://www.404media.co/years-of-flock-data-is-slated-for-deletion/",
-      "image_url": "https://images.unsplash.com/photo-1746570059127-26b2ad42ddbf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTc3M3wwfDF8c2VhcmNofDF8fGFscHJ8ZW58MHx8fHwxNzk3ODY1MTQxfDA&ixlib=rb-4.1.0&q=80&w=2000",
+      "beat": "Money & Power",
+      "published": "2026-12-22T10:00:00Z",
+      "url": "https://www.propublica.org/article/post-conviction-legal-delays-philadelphia-pennsylvania-impact",
+      "image_url": "https://www.propublica.org/wp-content/uploads/2026/12/UOVTGJHG2BBKNCUZ2QX27ZRT4U_c8bc7c.jpg?resize=2000,1050",
       "carried_by": [
-        "404 Media"
+        "ProPublica"
       ],
-      "rule_score": 7,
+      "rule_score": 8,
       "why_ranked": {
         "tier": 3,
         "few outlets": 2,
-        "fresh": 1,
+        "fresh": 2,
         "photo": 1
       },
       "found_by": "feed",
@@ -773,6 +745,32 @@
         "tier": 2,
         "few outlets": 2,
         "fresh": 1,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "7fe9f3b6e6fd7126",
+      "title": "Years of Flock data is slated for deletion",
+      "text": "Important information about your dog's evolution inside.",
+      "source": "404 Media",
+      "source_kind": "investigative",
+      "beat": "Science & Tech",
+      "published": "2026-12-21T15:22:45Z",
+      "url": "https://www.404media.co/years-of-flock-data-is-slated-for-deletion/",
+      "image_url": "https://images.unsplash.com/photo-1746570059127-26b2ad42ddbf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTc3M3wwfDF8c2VhcmNofDF8fGFscHJ8ZW58MHx8fHwxNzk3ODY1MTQxfDA&ixlib=rb-4.1.0&q=80&w=2000",
+      "carried_by": [
+        "404 Media"
+      ],
+      "rule_score": 6,
+      "why_ranked": {
+        "tier": 3,
+        "few outlets": 2,
         "photo": 1
       },
       "found_by": "feed",

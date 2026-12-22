@@ -1,6 +1,6 @@
-# Unhidden News shortlist 2026-12-22T01:29Z
+# Unhidden News shortlist 2026-12-22T01:35Z
 
-Made 2026-12-22T01:29:28Z by the rules in `pipeline/rules.json` (no AI). 30 of 216 new finds. Full instructions: `PICKS.md` on the `main` branch.
+Made 2026-12-22T01:35:16Z by the rules in `pipeline/rules.json` (no AI). 30 of 216 new finds. Full instructions: `PICKS.md` on the `main` branch.
 
 ## Your job: pick up to 12 stories, best first
 
@@ -125,15 +125,15 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: A federal indictment was unsealed today in the Western District of Texas charging seven defendants with conspiring to transport, conceal, harbor, and shield illegal aliens from detection by law enforcement.
 
-### 8. World: South Asia Dialogue on Peacetime Preparedness for Protection of Civilians in Conflict
-- key: `299800c1c1e46d7c`
-- source: ReliefWeb (primary), beat World & Underreported, published 2026-12-21T13:31:08Z
+### 8. DR Congo: Beni: why is trust proving so hard to rebuild? - Community perceptions, rumours and expectations
+- key: `962b7e77eab9c509`
+- source: ReliefWeb (primary), beat World & Underreported, published 2026-12-21T13:20:05Z
 - carried by: ReliefWeb
-- link: https://reliefweb.int/report/world/south-asia-dialogue-peacetime-preparedness-protection-civilians-conflict
-- photo: https://reliefweb.int/modules/custom/reliefweb_meta/images/default.png
-- rule score: 10 (tier +3, controversy words +2, few outlets +2, fresh +2, photo +1)
+- link: https://reliefweb.int/report/democratic-republic-congo/beni-why-trust-proving-so-hard-rebuild-community-perceptions-rumours-and-expectations
+- photo: https://reliefweb.int/sites/default/files/styles/large/public/previews/c8/52/c8524746-5f6a-4edc-81f7-21356a896f50.png
+- rule score: 10 (tier +3, controversy words +3, few outlets +2, fresh +1, photo +1)
 - status: Unconfirmed until checked
-- text: Country: World Source: International Committee of the Red Cross Why preparedness in peacetime matters More than 130 conflicts around the world continue to place civilians in precarious environments. Civilians are killed and injured, families are separated and livelihoods are destroyed. International Humanitarian Law (IHL) can help protect civilians. But protecting civilians requires more than knowing the law once conflict has begun. It requires comprehensive preparation in peacetime. As ICRC President Mirjana Spoljaric has said, respect for IHL should not be viewed only through the prism of war: “ It is also what is done during peacetime that matters .” States bear the primary responsibility to implement IHL and to lead preparedness measures for protecting civilians. Alongside ratifying the 1949 Geneva Conventions, this means translating their protections into national laws, policies...
+- text: Country: Democratic Republic of the Congo Source: Mercy Corps Please refer to the attached file. Introduction The Democratic Republic of the Congo (DRC) is facing its 17th Ebola epidemic, declared in May 2026. It is the largest ever recorded in the country. As of 1 December, 12,484 confirmed cases and 6,162 deaths had been reported, mainly in Ituri and North Kivu, according to Situation Report No. 201 on the 17th epidemic. The response is not confined to medical care: it also relies on community surveillance, community engagement, infection prevention and psychosocial support. The survey was conducted by the Crisis Analysis Team under RESET (Responsive Stabilisation Through Transition), a consortium led by Mercy Corps with the International Organization for Migration (IOM), Justice Plus, Action pour la Paix et la Concorde (APC), Solidarité Féminine pour la Paix et le Développement...
 
 ### 9. Global Wound Care Medical Group Enters $525M Settlement to Resolve False Claims Act Allegations
 - key: `d4a069d89d370cab`
@@ -145,15 +145,15 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Global Wound Care Medical Group, P.C. (GWC), a mobile wound care practice headquartered in Los Angeles, California, has agreed to a $525 million settlement to resolve allegations that it violated the False Claims Act by submitting false and fraudulent Medicare enrollment forms; paying kickbacks to independent-provider clinicians to induce them to apply more wound grafts; and falsely claiming that services were furnished “incident to” a physician’s care. GWC’s clinicians treated beneficiaries in residential settings and applied wound grafts — skin substitute products used in advanced wound care. This is the largest False Claims Act settlement against a wound care provider and the first False Claims Act settlement resolving allegations of Medicare enrollment fraud.
 
-### 10. DR Congo: Beni: why is trust proving so hard to rebuild? - Community perceptions, rumours and expectations
-- key: `962b7e77eab9c509`
-- source: ReliefWeb (primary), beat World & Underreported, published 2026-12-21T13:20:05Z
-- carried by: ReliefWeb
-- link: https://reliefweb.int/report/democratic-republic-congo/beni-why-trust-proving-so-hard-rebuild-community-perceptions-rumours-and-expectations
-- photo: https://reliefweb.int/sites/default/files/styles/large/public/previews/c8/52/c8524746-5f6a-4edc-81f7-21356a896f50.png
-- rule score: 10 (tier +3, controversy words +3, few outlets +2, fresh +1, photo +1)
+### 10. Why the unseen war against Nigeria’s refinery revival, By Onogwu Muhammed
+- key: `b3a678c024af0fa9`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-21T07:13:51Z
+- carried by: Premium Times
+- link: https://www.premiumtimesng.com/promoted/933853-why-the-unseen-war-against-nigerias-refinery-revival-by-onogwu-muhammed.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2024/12/GgC0r7yXYAAH9aB.png
+- rule score: 10 (tier +4, controversy words +2, few outlets +2, fresh +1, photo +1)
 - status: Unconfirmed until checked
-- text: Country: Democratic Republic of the Congo Source: Mercy Corps Please refer to the attached file. Introduction The Democratic Republic of the Congo (DRC) is facing its 17th Ebola epidemic, declared in May 2026. It is the largest ever recorded in the country. As of 1 December, 12,484 confirmed cases and 6,162 deaths had been reported, mainly in Ituri and North Kivu, according to Situation Report No. 201 on the 17th epidemic. The response is not confined to medical care: it also relies on community surveillance, community engagement, infection prevention and psychosocial support. The survey was conducted by the Crisis Analysis Team under RESET (Responsive Stabilisation Through Transition), a consortium led by Mercy Corps with the International Organization for Migration (IOM), Justice Plus, Action pour la Paix et la Concorde (APC), Solidarité Féminine pour la Paix et le Développement...
+- text: Nigeria possessed the feedstock for industrial transformation, yet its state-owned refining assets; the Port Harcourt, Warri, and Kaduna refineries languished in chronic state of disuse The post Why the unseen war against Nigeria’s refinery revival, By Onogwu Muhammed appeared first on Premium Times Nigeria .
 
 ### 11. Press Freedom Group Calls for Investigation After Journalist Dies in Custody in Azerbaijan
 - key: `0bf4e565193a42e7`
@@ -175,15 +175,15 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: A grand jury indictment unsealed today in U.S. District Court for the Western District of Washington reveals the identities of two members of the notorious hacking group known as “ShinyHunters.”
 
-### 13. Why the unseen war against Nigeria’s refinery revival, By Onogwu Muhammed
-- key: `b3a678c024af0fa9`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-21T07:13:51Z
+### 13. 2027: Governorship candidates dogged by corruption cases, haunted by alleged past misconduct
+- key: `ffa2765e084f45ba`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-20T11:20:45Z
 - carried by: Premium Times
-- link: https://www.premiumtimesng.com/promoted/933853-why-the-unseen-war-against-nigerias-refinery-revival-by-onogwu-muhammed.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2024/12/GgC0r7yXYAAH9aB.png
-- rule score: 10 (tier +4, controversy words +2, few outlets +2, fresh +1, photo +1)
+- link: https://www.premiumtimesng.com/news/headlines/933709-2027-governorship-candidates-dogged-by-corruption-cases-haunted-by-alleged-past-misconduct.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2026/12/Untitled-Design.jpg
+- rule score: 10 (tier +4, controversy words +3, few outlets +2, photo +1)
 - status: Unconfirmed until checked
-- text: Nigeria possessed the feedstock for industrial transformation, yet its state-owned refining assets; the Port Harcourt, Warri, and Kaduna refineries languished in chronic state of disuse The post Why the unseen war against Nigeria’s refinery revival, By Onogwu Muhammed appeared first on Premium Times Nigeria .
+- text: Four major political parties have governorship candidates in six states who are caught in various legal entanglements, including ongoing criminal trials and investigations. The post 2027: Governorship candidates dogged by corruption cases, haunted by alleged past misconduct appeared first on Premium Times Nigeria .
 
 ### 14. Congress Forces Release of Secret FISA Court Opinion on Domestic Spying Abuses
 - key: `710475a3040dc8fe`
@@ -195,17 +195,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: A short-term FISA extension doesn’t require a warrant for domestic spying, but a key concession could impact next year’s battle over the law. The post Congress Forces Release of Secret FISA Court Opinion on Domestic Spying Abuses appeared first on The Intercept .
 
-### 15. 2027: Governorship candidates dogged by corruption cases, haunted by alleged past misconduct
-- key: `ffa2765e084f45ba`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-20T11:20:45Z
-- carried by: Premium Times
-- link: https://www.premiumtimesng.com/news/headlines/933709-2027-governorship-candidates-dogged-by-corruption-cases-haunted-by-alleged-past-misconduct.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2026/12/Untitled-Design.jpg
-- rule score: 10 (tier +4, controversy words +3, few outlets +2, photo +1)
-- status: Unconfirmed until checked
-- text: Four major political parties have governorship candidates in six states who are caught in various legal entanglements, including ongoing criminal trials and investigations. The post 2027: Governorship candidates dogged by corruption cases, haunted by alleged past misconduct appeared first on Premium Times Nigeria .
-
-### 16. Philips Respironics Charged with Violating Federal Food, Drug, and Cosmetic Act and Will Pay $335M for Selling Recalled Devices
+### 15. Philips Respironics Charged with Violating Federal Food, Drug, and Cosmetic Act and Will Pay $335M for Selling Recalled Devices
 - key: `b2446743f452ef7e`
 - source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-21T12:00:00Z
 - carried by: U.S. Department of Justice
@@ -215,7 +205,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Philips RS North America LLC, formerly known as Respironics Inc. (Philips Respironics), has agreed to pay more than $335 million following the company’s manufacture and sale of certain sleep and respiratory care devices that were later recalled in June 2021. The company has entered into a Deferred Prosecution Agreement (DPA) with the Department of Justice under which it will pay a criminal penalty of approximately $75 million and a civil settlement under which it will pay $260 million to the federal government and participating states.
 
-### 17. Can Harapan avert defeat in S'gor? A radical 'fourth vote(s)' proposal for new MB
+### 16. Can Harapan avert defeat in S'gor? A radical 'fourth vote(s)' proposal for new MB
 - key: `3948669935f9957f`
 - source: Malaysiakini (ground), beat World & Underreported, published 2026-12-22T01:25:17Z
 - carried by: Malaysiakini
@@ -225,7 +215,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: New MB's challenge is to establish an identity and reform agenda that voters can recognise as his own.
 
-### 18. YOURSAY | Cabinet reshuffle: Anwar throws in last card, Umno rips it
+### 17. YOURSAY | Cabinet reshuffle: Anwar throws in last card, Umno rips it
 - key: `f6aa2643fe314745`
 - source: Malaysiakini (ground), beat World & Underreported, published 2026-12-22T00:28:49Z
 - carried by: Malaysiakini
@@ -235,7 +225,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: 'Nothing has changed in the way and character of Umno leaders.'
 
-### 19. Umno unanimously holds firm on govt exit, rejects DPM post
+### 18. Umno unanimously holds firm on govt exit, rejects DPM post
 - key: `0e837a5ae510128b`
 - source: Malaysiakini (ground), beat World & Underreported, published 2026-12-21T15:27:05Z
 - carried by: Malaysiakini
@@ -245,7 +235,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: UPDATED 12.06AM | Party sticks by Zahid's decision to withdraw support for unity govt.
 
-### 20. GPS stands by Anwar's govt after BN pullout
+### 19. GPS stands by Anwar's govt after BN pullout
 - key: `12e7e5680c428d3b`
 - source: Malaysiakini (ground), beat World & Underreported, published 2026-12-21T14:58:17Z
 - carried by: Malaysiakini
@@ -255,7 +245,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Sarawak bloc's 23 MPs keep Anwar in power without BN.
 
-### 21. Chinese Intelligence Agents Took Control of The Intercept’s Tip Line
+### 20. Chinese Intelligence Agents Took Control of The Intercept’s Tip Line
 - key: `cf0175d1f14063de`
 - source: Drop Site News (investigative), beat World & Underreported, published 2026-12-21T14:17:32Z
 - carried by: Drop Site News
@@ -264,6 +254,16 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - rule score: 9 (tier +3, controversy words +1, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
 - text: An investigation by the news outlet Hewa Network reveals that The Intercept’s former Signal tip line is controlled by Chinese intelligence agents. The Intercept has made no effort to warn sources.
+
+### 21. Upko to continue backing unity govt led by Anwar, says Ewon
+- key: `a572bc230060d707`
+- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-21T14:10:35Z
+- carried by: Malaysiakini
+- link: https://www.malaysiakini.com/news/916960-upko-to-continue-backing-unity-govt-led-by-anwar-says-ewon
+- photo: https://s.malaysiakini.com/i/zLtKeV44-ILm-dRSUsKhvhV_TXs=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2020/03/cfd9446a092de3337d9fa9700d470c1a.jpg
+- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: It is to ensure political stability, party chief says.
 
 ### 22. Years of Flock data is slated for deletion
 - key: `7fe9f3b6e6fd7126`

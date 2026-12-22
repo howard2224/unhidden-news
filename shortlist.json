@@ -1,9 +1,9 @@
 {
-  "shortlist_id": "2026-12-22T16:40Z",
-  "made_at": "2026-12-22T16:40:43Z",
+  "shortlist_id": "2026-12-22T21:54Z",
+  "made_at": "2026-12-22T21:54:21Z",
   "pick_count": 12,
   "how_to_pick": "Read PICKS.md on the main branch. Pick up to pick_count stories, best first, write picks.json on the news-picks branch, add a line to PICKS-LOG.md there, push.",
-  "candidate_count": 240,
+  "candidate_count": 260,
   "candidates": [
     {
       "key": "77a757a741755309",
@@ -35,15 +35,15 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "da5d63a8c768449b",
-      "title": "In rare ruling, court orders INEC to delist opposition candidates",
-      "text": "In a judgement delivered on Monday, Justice Abdullahi Dan-Ige held that the candidates, whose names were absent from their respective political parties’ membership registers, were ineligible to contest the elections The post In rare ruling, court orders INEC to delist opposition candidates appeared first on Premium Times Nigeria .",
+      "key": "1bfe424d0fe4f09e",
+      "title": "Navy dismantles another 5 illegal refining sites in Rivers",
+      "text": "An official said the sites uncovered earlier contained an estimated 149,000 litres of suspected stolen crude oil and illegally refined petrol. The post Navy dismantles another 5 illegal refining sites in Rivers appeared first on Premium Times Nigeria .",
       "source": "Premium Times",
       "source_kind": "ground",
       "beat": "World & Underreported",
-      "published": "2026-12-22T09:39:53Z",
-      "url": "https://www.premiumtimesng.com/news/more-news/934124-in-rare-ruling-court-orders-inec-to-delist-opposition-candidates.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2024/09/dbeb06775e94f412f2056499a07c0168.jpg",
+      "published": "2026-12-22T19:25:39Z",
+      "url": "https://www.premiumtimesng.com/regional/south-south-regional/934259-navy-dismantles-another-5-illegal-refining-sites-in-rivers.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2024/03/Illegal-Refining-Sites.png",
       "carried_by": [
         "Premium Times"
       ],
@@ -92,24 +92,24 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "269dea775ca42c0e",
-      "title": "INVESTIGATION: How Peter Obi failed to declare interests in 12 companies to CCB",
-      "text": "Peter Obi risks prosecution for breaching Nigeria’s Code of Conduct Law by failing to disclose assets in which he holds substantial holdings. The post INVESTIGATION: How Peter Obi failed to declare interests in 12 companies to CCB appeared first on Premium Times Nigeria .",
+      "key": "da5d63a8c768449b",
+      "title": "In rare ruling, court orders INEC to delist opposition candidates",
+      "text": "In a judgement delivered on Monday, Justice Abdullahi Dan-Ige held that the candidates, whose names were absent from their respective political parties’ membership registers, were ineligible to contest the elections The post In rare ruling, court orders INEC to delist opposition candidates appeared first on Premium Times Nigeria .",
       "source": "Premium Times",
       "source_kind": "ground",
       "beat": "World & Underreported",
-      "published": "2026-12-22T06:00:22Z",
-      "url": "https://www.premiumtimesng.com/news/headlines/934004-investigation-how-peter-obi-failed-to-declare-interests-in-12-companies-to-ccb.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2023/03/obi-2-1.jpg",
+      "published": "2026-12-22T09:39:53Z",
+      "url": "https://www.premiumtimesng.com/news/more-news/934124-in-rare-ruling-court-orders-inec-to-delist-opposition-candidates.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2024/09/dbeb06775e94f412f2056499a07c0168.jpg",
       "carried_by": [
         "Premium Times"
       ],
       "rule_score": 11,
       "why_ranked": {
         "tier": 4,
-        "controversy words": 2,
+        "controversy words": 3,
         "few outlets": 2,
-        "fresh": 2,
+        "fresh": 1,
         "photo": 1
       },
       "found_by": "feed",
@@ -148,24 +148,81 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "2465c25568b0fac9",
-      "title": "SEC Charges Broad Street Capital Markets, Its CEO, and Head Trader, and SRN Advisors and Its Co-Founders in $68 Million Fraud Scheme",
-      "text": "The Securities and Exchange Commission today charged Holmdel, New Jersey-based Broad Street Capital Markets LLC, its founder and CEO Andrew Adderly, as well as registered Huntingdon Valley, Pennsylvania-based investment adviser SRN Advisors LLC and its…",
-      "source": "SEC",
-      "source_kind": "primary",
+      "key": "ab756f4ba2c28f9c",
+      "title": "Documents Link Greek Spy Agency to Predator Spyware",
+      "text": "A confidential agreement presented in an Athens court names Greece’s intelligence service as the approved customer of Predator spyware. An end-user declaration included in the agreement identifies the agency as its exclusive user.",
+      "source": "OCCRP",
+      "source_kind": "investigative",
       "beat": "Money & Power",
-      "published": "2026-12-21T16:52:41Z",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-137-sec-charges-broad-street-capital-markets-its-ceo-head-trader-srn-advisors-its-co-founders-68-million",
-      "image_url": "https://www.sec.gov/files/styles/open_graph/public/images/social-media-card-press-release.png?itok=1Ho6-daG",
+      "published": "2026-12-22T18:33:00Z",
+      "url": "https://www.occrp.org/en/news/documents-link-greek-spy-agency-to-predator-spyware",
+      "image_url": "https://www.occrp.org/processed/containers/assets/images/stories/daily/spyware.jpg/401e4ac7e4cad86b3ea0746d021bea66/spyware.jpg",
       "carried_by": [
-        "SEC"
+        "OCCRP"
       ],
       "rule_score": 10,
       "why_ranked": {
         "tier": 3,
-        "controversy words": 3,
+        "hidden words": 1,
+        "controversy words": 1,
         "few outlets": 2,
-        "fresh": 1,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "e2a801b0c0fcb9e3",
+      "title": "Peter Obi’s spokesperson reacts to PREMIUM TIMES findings but dodges issues raised",
+      "text": "Peter Obi and his spokesperson, Valentine Obienyem, have not denied PREMIUM TIMES’ findings that the former Anambra governor concealed assets in tax havens, submitted a non-existent bank account number to the Code of Conduct Bureau (CCB) and failed to declare interests in 12 companies. The post Peter Obi’s spokesperson reacts to PREMIUM TIMES findings but dodges issues raised appeared first on Premium Times Nigeria .",
+      "source": "Premium Times",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-22T19:13:57Z",
+      "url": "https://www.premiumtimesng.com/news/top-news/934256-peter-obis-spokesperson-reacts-to-premium-times-findings-but-dodges-issues-raised.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2025/11/peter-scaled-e1762940965661.jpeg",
+      "carried_by": [
+        "Premium Times"
+      ],
+      "rule_score": 11,
+      "why_ranked": {
+        "tier": 4,
+        "controversy words": 2,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "f78a8eb9c1d1c6d1",
+      "title": "Otedola, police, AGF oppose Nestoil chairperson’s request to stop prosecution",
+      "text": "The Nestol chairperson is facing two cybercrime charges for calling Mr Otedola a \"known fraudster\". The post Otedola, police, AGF oppose Nestoil chairperson’s request to stop prosecution appeared first on Premium Times Nigeria .",
+      "source": "Premium Times",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-22T18:23:47Z",
+      "url": "https://www.premiumtimesng.com/news/top-news/934239-otedola-police-agf-oppose-nestoil-chairpersons-request-to-stop-prosecution.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/12/Untitled-Design-39-2.jpg",
+      "carried_by": [
+        "Premium Times"
+      ],
+      "rule_score": 11,
+      "why_ranked": {
+        "tier": 4,
+        "controversy words": 2,
+        "few outlets": 2,
+        "fresh": 2,
         "photo": 1
       },
       "found_by": "feed",
@@ -192,90 +249,6 @@
       "why_ranked": {
         "tier": 4,
         "controversy words": 1,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "8175633584c6f2e3",
-      "title": "Khaled's aides pack up, bid farewell to Defence Ministry",
-      "text": "Khaled's political secretary cites loyalty to Umno, while another aide reflects on three years of service.",
-      "source": "Malaysiakini",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-22T09:23:25Z",
-      "url": "https://www.malaysiakini.com/news/917012-khaleds-aides-pack-up-bid-farewell-to-defence-ministry",
-      "image_url": "https://s.malaysiakini.com/i/TSA64Lr_6uJ-gceF6StN45TqFyo=/900x0/filters:strip_exif()/file/attachments/orphans/aide12_999693.jpg",
-      "carried_by": [
-        "Malaysiakini"
-      ],
-      "rule_score": 10,
-      "why_ranked": {
-        "tier": 4,
-        "hidden words": 1,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "00c91dc1e628b8d0",
-      "title": "Asake: FCCPC cautions organisers over Lagos concert ‘rip-off’",
-      "text": "The Commission issued the warning on Monday. The post Asake: FCCPC cautions organisers over Lagos concert ‘rip-off’ appeared first on Premium Times Nigeria .",
-      "source": "Premium Times",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-22T06:58:46Z",
-      "url": "https://www.premiumtimesng.com/entertainment/naija-fashion/934084-asake-fccpc-cautions-organisers-over-lagos-concert-rip-off.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/12/Asake-performing-at-Future-Fest-on-Sunday-Credit_-Channels-Television-e1797922692207.jpg",
-      "carried_by": [
-        "Premium Times"
-      ],
-      "rule_score": 10,
-      "why_ranked": {
-        "tier": 4,
-        "controversy words": 1,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "bab2cf7a6beb661f",
-      "title": "Milksha brings a taste of Taiwan to BGC with a new concept store",
-      "text": "Bringing together Taiwanese tea heritage, signature handcrafted drinks and exclusive food offerings, Milksha creates a new space for you to make room for",
-      "source": "Rappler",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-22T06:18:56Z",
-      "url": "https://www.rappler.com/brandrap/milksha-new-concept-store/",
-      "image_url": "https://www.rappler.com/tachyon/2026/12/image-7.jpeg",
-      "carried_by": [
-        "Rappler"
-      ],
-      "rule_score": 10,
-      "why_ranked": {
-        "tier": 4,
-        "hidden words": 1,
         "few outlets": 2,
         "fresh": 2,
         "photo": 1
@@ -317,24 +290,24 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "bca3f804bc97a2c0",
-      "title": "Bar urges torture convention, time limit on custodial death inquiries",
-      "text": "'Health reasons' not an answer without independent probe, says lawyers’ body.",
-      "source": "Malaysiakini",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-21T23:00:00Z",
-      "url": "https://www.malaysiakini.com/news/916965-bar-urges-torture-convention-time-limit-on-custodial-death-inquiries",
-      "image_url": "https://s.malaysiakini.com/i/URTxDQtui5eapBpqb8i4UnTmUGE=/900x0/filters:strip_exif()/file/attachments/orphans/453234432234324_895682.png",
+      "key": "14b6097d77b069cb",
+      "title": "Section 702: Reauthorized But Still Needs a Warrant Requirement",
+      "text": "Days before it adjourned for the year, Congress passed a short-term reauthorization of Section 702 of the Foreign Intelligence Surveillance Act (FISA) , the invasive spying program that sweeps up the emails, texts, and other online communications of millions of Americans . The extension allows mass collection of private communications under Section 702 to continue operating until June 7, 2027, giving lawmakers more time to engage in substantial negotiations once the new Congress begins in January. Even with the added provision of a transparency report, this short-term extension still does not provide the much-needed reforms we’ve been demanding. The program expired in in June of 2026 , in large part because lawmakers were locked in a stalemate over whether domestic law enforcement should be required to get a warrant to query and read the private communications collected from Americans....",
+      "source": "EFF",
+      "source_kind": "independent",
+      "beat": "Science & Tech",
+      "published": "2026-12-22T21:32:12Z",
+      "url": "https://www.eff.org/deeplinks/2026/12/section-702-reauthorized-still-needs-warrant-requirement",
+      "image_url": "https://www.eff.org/files/banner_library/reform-702-2026-1a.jpg",
       "carried_by": [
-        "Malaysiakini"
+        "EFF"
       ],
-      "rule_score": 10,
+      "rule_score": 9,
       "why_ranked": {
-        "tier": 4,
+        "tier": 2,
         "controversy words": 2,
         "few outlets": 2,
-        "fresh": 1,
+        "fresh": 2,
         "photo": 1
       },
       "found_by": "feed",
@@ -345,21 +318,21 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "8468ee9088051583",
-      "title": "In This Challenge, We All Win",
-      "text": "We are at an inflection point of extraordinary technological possibility and peril— exactly what EFF was purpose-built to tackle. All we need is you on our side. Donate TODAY Join THE MOVEMENT FOR PRIVACY & FREE EXPRESSION Donate to EFF by December 31 and you’ll help unlock Year-End Challenge grants from EFF’s Board of Directors. As the number of members grows, EFF gets a series of challenge grants that grow larger after each milestone. Your participation brings us closer to the final goal of 4,000 year-end supporters and a potential grant of $20,000! Stand up and be counted when you join EFF. Supporters like you allow EFF to intervene with singular expertise and deliver major wins where they matter most for your privacy and free expression. This year alone, the EFF team: Filed lawsuits and backed communities across the country to turn concerns about Flock surveillance into organized...",
-      "source": "EFF",
-      "source_kind": "independent",
-      "beat": "Science & Tech",
-      "published": "2026-12-22T08:06:07Z",
-      "url": "https://www.eff.org/deeplinks/2026/12/challenge-we-all-win",
-      "image_url": "https://www.eff.org/files/banner_library/year-end-v1.gif",
+      "key": "b56dcca1a5cc3b9f",
+      "title": "Department of Justice Challenges Connecticut Laws Restricting Federal Immigration Enforcement",
+      "text": "Today, the Department of Justice filed a lawsuit against the State of Connecticut, Governor Ned Lamont, Attorney General William Tong, and other state officials challenging provisions of Senate Bill 397 (SB 397) that restrict federal immigration enforcement in the state. The filing follows the Department’s first challenge to SB 397, in which a federal court on November 20, 2026, preliminarily enjoined Connecticut from enforcing the law’s mask ban, identification requirements, and use-of-force policies against federal officers.",
+      "source": "U.S. Department of Justice",
+      "source_kind": "primary",
+      "beat": "Courts & Filings",
+      "published": "2026-12-22T12:00:00Z",
+      "url": "https://www.justice.gov/opa/pr/department-justice-challenges-connecticut-laws-restricting-federal-immigration-enforcement",
+      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
       "carried_by": [
-        "EFF"
+        "U.S. Department of Justice"
       ],
-      "rule_score": 9,
+      "rule_score": 10,
       "why_ranked": {
-        "tier": 2,
+        "tier": 3,
         "controversy words": 2,
         "few outlets": 2,
         "fresh": 2,
@@ -400,6 +373,34 @@
       "confirmation": "Unconfirmed"
     },
     {
+      "key": "15f72b95402d211f",
+      "title": "At Secret Mar-a-Lago Meetings, Top Trump Officials Hatch Cuba Regime Change Plans",
+      "text": "A parade of top officials convened at Trump’s swanky private beach club to discuss regime change schemes in Cuba. The post At Secret Mar-a-Lago Meetings, Top Trump Officials Hatch Cuba Regime Change Plans appeared first on The Intercept .",
+      "source": "The Intercept",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2026-12-22T21:22:24Z",
+      "url": "https://theintercept.com/2026/12/22/mar-a-lago-cuba-trump-regime-change/",
+      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/AP26348826954034-e1797966223743.jpg?fit=8640%2C4320",
+      "carried_by": [
+        "The Intercept"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 3,
+        "hidden words": 1,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
       "key": "d4a069d89d370cab",
       "title": "Global Wound Care Medical Group Enters $525M Settlement to Resolve False Claims Act Allegations",
       "text": "Global Wound Care Medical Group, P.C. (GWC), a mobile wound care practice headquartered in Los Angeles, California, has agreed to a $525 million settlement to resolve allegations that it violated the False Claims Act by submitting false and fraudulent Medicare enrollment forms; paying kickbacks to independent-provider clinicians to induce them to apply more wound grafts; and falsely claiming that services were furnished “incident to” a physician’s care. GWC’s clinicians treated beneficiaries in residential settings and applied wound grafts — skin substitute products used in advanced wound care. This is the largest False Claims Act settlement against a wound care provider and the first False Claims Act settlement resolving allegations of Medicare enrollment fraud.",
@@ -408,6 +409,61 @@
       "beat": "Courts & Filings",
       "published": "2026-12-21T12:00:00Z",
       "url": "https://www.justice.gov/opa/pr/global-wound-care-medical-group-enters-525m-settlement-resolve-false-claims-act-allegations",
+      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
+      "carried_by": [
+        "U.S. Department of Justice"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 3,
+        "few outlets": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "bd9d12897686a018",
+      "title": "Exiled Ukrainian Figures Launch ‘Party of Peace’ Manifesto Echoing Russian Demands",
+      "text": "A group of former officials who fled Ukraine - many amid criminal cases and sanctions - unveiled a manifesto calling on Kyiv to abandon European Union membership and halt military mobilization.",
+      "source": "OCCRP",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2026-12-22T16:33:00Z",
+      "url": "https://www.occrp.org/en/news/exiled-ukrainian-figures-launch-party-of-peace-manifesto-echoing-russian-demands",
+      "image_url": "https://www.occrp.org/processed/containers/assets/baden.jpg/ecc2dd8b7508371a31306f35287e2934/baden.jpg",
+      "carried_by": [
+        "OCCRP"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 1,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "3cb8dfc7e85c5f99",
+      "title": "Two Members of ‘ShinyHunters’ Hacking Group and Founders of BreachForums Indicted",
+      "text": "A grand jury indictment unsealed today in U.S. District Court for the Western District of Washington reveals the identities of two members of the notorious hacking group known as “ShinyHunters.”",
+      "source": "U.S. Department of Justice",
+      "source_kind": "primary",
+      "beat": "Courts & Filings",
+      "published": "2026-12-21T12:00:00Z",
+      "url": "https://www.justice.gov/opa/pr/two-members-shinyhunters-hacking-group-and-founders-breachforums-indicted",
       "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
       "carried_by": [
         "U.S. Department of Justice"
@@ -445,33 +501,6 @@
         "controversy words": 1,
         "few outlets": 2,
         "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "3cb8dfc7e85c5f99",
-      "title": "Two Members of ‘ShinyHunters’ Hacking Group and Founders of BreachForums Indicted",
-      "text": "A grand jury indictment unsealed today in U.S. District Court for the Western District of Washington reveals the identities of two members of the notorious hacking group known as “ShinyHunters.”",
-      "source": "U.S. Department of Justice",
-      "source_kind": "primary",
-      "beat": "Courts & Filings",
-      "published": "2026-12-21T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/two-members-shinyhunters-hacking-group-and-founders-breachforums-indicted",
-      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
-      "carried_by": [
-        "U.S. Department of Justice"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 3,
-        "few outlets": 2,
         "photo": 1
       },
       "found_by": "feed",
@@ -566,60 +595,6 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "ead538b0d62db89a",
-      "title": "Bulgaria’s Chief Prosecutor Charges Man over Incitement to Murder Journalist",
-      "text": "Prosecutors charged a wanted businessman with inciting the murder of BIRD reporter Dimitar Stoyanov, who was not killed, alongside a notorious broker’s 2024 assassination.",
-      "source": "OCCRP",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-21T14:48:00Z",
-      "url": "https://www.occrp.org/en/news/bulgarias-chief-prosecutor-charges-man-over-incitement-to-murder-journalist",
-      "image_url": "https://www.occrp.org/processed/containers/assets/news/sofia-court-house.jpg/f9783ba6f38deb4b669ae2ed1246d660/sofia-court-house.jpg",
-      "carried_by": [
-        "OCCRP"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 3,
-        "few outlets": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "18068fdbc6898558",
-      "title": "Former Serbian PM Vučević Arrested in Anti-Corruption Sweep",
-      "text": "Serbian authorities have detained former Prime Minister Miloš Vučević, now a sitting lawmaker, on Monday morning alongside eight others on suspicion of trading in influence, abuse of office, money laundering and tax evasion.",
-      "source": "OCCRP",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-21T14:13:00Z",
-      "url": "https://www.occrp.org/en/news/former-serbian-pm-vucevic-arrested-in-anti-corruption-sweep",
-      "image_url": "https://www.occrp.org/processed/containers/assets/news/serbia-milos-vucevic.jpg/31eb21c1f7532d79efaacbcc094d6cf3/serbia-milos-vucevic.jpg",
-      "carried_by": [
-        "OCCRP"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 3,
-        "few outlets": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
       "key": "aff98a6cfd4f23de",
       "title": "Please Stop Talking to Me with AI",
       "text": "Even my Signal account, an island away from AI, is now inundated with people using AI to talk to me.",
@@ -635,6 +610,90 @@
       "rule_score": 8,
       "why_ranked": {
         "tier": 3,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "8468ee9088051583",
+      "title": "In This Challenge, We All Win",
+      "text": "We are at an inflection point of extraordinary technological possibility and peril— exactly what EFF was purpose-built to tackle. All we need is you on our side. Donate TODAY Join THE MOVEMENT FOR PRIVACY & FREE EXPRESSION Donate to EFF by December 31 and you’ll help unlock Year-End Challenge grants from EFF’s Board of Directors. As the number of members grows, EFF gets a series of challenge grants that grow larger after each milestone. Your participation brings us closer to the final goal of 4,000 year-end supporters and a potential grant of $20,000! Stand up and be counted when you join EFF. Supporters like you allow EFF to intervene with singular expertise and deliver major wins where they matter most for your privacy and free expression. This year alone, the EFF team: Filed lawsuits and backed communities across the country to turn concerns about Flock surveillance into organized...",
+      "source": "EFF",
+      "source_kind": "independent",
+      "beat": "Science & Tech",
+      "published": "2026-12-22T08:06:07Z",
+      "url": "https://www.eff.org/deeplinks/2026/12/challenge-we-all-win",
+      "image_url": "https://www.eff.org/files/banner_library/year-end-v1.gif",
+      "carried_by": [
+        "EFF"
+      ],
+      "rule_score": 8,
+      "why_ranked": {
+        "tier": 2,
+        "controversy words": 2,
+        "few outlets": 2,
+        "fresh": 1,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "64bbb103edec5800",
+      "title": "Dual Israeli and Russian National Pleads Guilty to Laundering Proceeds of Nearly $3M Virtual Currency Heist",
+      "text": "Alexander Gurevich, 49, a dual Israeli and Russian national, pleaded guilty in the Northern District of California to three counts of money laundering related to his exploitation of the Nomad Bridge’s self-executing computer program, also known as a smart contract, to steal $2.89 million in virtual currency.",
+      "source": "U.S. Department of Justice",
+      "source_kind": "primary",
+      "beat": "Courts & Filings",
+      "published": "2026-12-22T12:00:00Z",
+      "url": "https://www.justice.gov/opa/pr/dual-israeli-and-russian-national-pleads-guilty-laundering-proceeds-nearly-3m-virtual",
+      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
+      "carried_by": [
+        "U.S. Department of Justice"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 1,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "15c5c275041a0556",
+      "title": "Justice Department Files Statement of Interest Explaining that Seed Patents Do Not Shield Anticompetitive Conduct from Antitrust Scrutiny",
+      "text": "Today, the Justice Department filed a statement of interest in Latham Quality, Inc. v. Bayer AG, et al. , pending in the U.S. District Court for the Eastern District of Missouri. The statement of interest calls for an interpretation of antitrust law that protects competition in the seed industry by requiring antitrust examination of a defendant’s conduct, notwithstanding its intellectual property rights.",
+      "source": "U.S. Department of Justice",
+      "source_kind": "primary",
+      "beat": "Courts & Filings",
+      "published": "2026-12-22T12:00:00Z",
+      "url": "https://www.justice.gov/opa/pr/justice-department-files-statement-interest-explaining-seed-patents-do-not-shield",
+      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
+      "carried_by": [
+        "U.S. Department of Justice"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 1,
         "few outlets": 2,
         "fresh": 2,
         "photo": 1
@@ -674,77 +733,23 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "0bf4e565193a42e7",
-      "title": "Press Freedom Group Calls for Investigation After Journalist Dies in Custody in Azerbaijan",
-      "text": "Arrested in December 2024 in the midst of a government crackdown on independent media outlets, editor Natig Javadli, 55, died of a heart attack in a Baku detention center on Monday. His lawyer told local media he had complained of heart problems while in jail, and had recently made an unsuccessful petition to be placed under house arrest.",
-      "source": "OCCRP",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-21T14:15:00Z",
-      "url": "https://www.occrp.org/en/news/press-freedom-group-calls-for-investigation-after-journalist-dies-in-custody-in-azerbaijan",
-      "image_url": "https://www.occrp.org/processed/containers/assets/news/natig-javadli.jpeg/ff6290ac0d53fcf0f54cb1740d32af85/natig-javadli.jpeg",
-      "carried_by": [
-        "OCCRP"
-      ],
-      "rule_score": 8,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 2,
-        "few outlets": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "a6484e94863af856",
-      "title": "We Found Philadelphia Lawyers Failed Dozens of Wrongful Conviction Clients. The Public Defender Says She Can Do Better.",
-      "text": "The post We Found Philadelphia Lawyers Failed Dozens of Wrongful Conviction Clients. The Public Defender Says She Can Do Better. appeared first on ProPublica .",
-      "source": "ProPublica",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-22T10:00:00Z",
-      "url": "https://www.propublica.org/article/post-conviction-legal-delays-philadelphia-pennsylvania-impact",
-      "image_url": "https://www.propublica.org/wp-content/uploads/2026/12/UOVTGJHG2BBKNCUZ2QX27ZRT4U_c8bc7c.jpg?resize=2000,1050",
-      "carried_by": [
-        "ProPublica"
-      ],
-      "rule_score": 8,
-      "why_ranked": {
-        "tier": 3,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "a1a229d1a96d94bd",
-      "title": "Victory! New York Governor Vetoes Threat to the Open Web",
-      "text": "New York’s Stealth Crawler Protection Act , a bill that would have made it impossible for automated tools to gather information from the public web without disclosing the identity and purpose of the people behind the tools, has been vetoed by Governor Kathy Hochul. We applaud this decision and what it means for the open web. As EFF and 17 other civil rights organizations wrote in a letter to Governor Hochul, this bill “threatens digital privacy, compromises the foundational architecture of the internet, and will ultimately stifle the very independent journalism it seeks to protect.” The bill targets automated tools that gather publicly available information from the internet called “stealth crawlers.” Many people associate stealth crawlers with AI, but all kinds of publicly beneficial work relies on these tools. Researchers, journalists, cybersecurity professionals, and even privacy...",
-      "source": "EFF",
+      "key": "f6110f3597f05371",
+      "title": "How did 11 authors of a study become 11 different people?",
+      "text": "In April 2024, 11 authors submitted a manuscript to Environmental Research claiming AI models could be used to design energy-efficient buildings in cities, and that silver nanoparticles reduced microbial content in harvested rainwater. The journal conducted an initial review and sent the paper back for revisions. Then, things took a strange turn. On a revised … Continue reading How did 11 authors of a study become 11 different people?",
+      "source": "Retraction Watch",
       "source_kind": "independent",
       "beat": "Science & Tech",
-      "published": "2026-12-21T18:54:10Z",
-      "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
-      "image_url": "https://www.eff.org/files/banner_library/icon-2019-freespeech.png",
+      "published": "2026-12-22T13:00:00Z",
+      "url": "https://retractionwatch.com/2026/12/22/environmental-research-elsevier-authorship-changes/",
+      "image_url": "https://retractionwatch.com/wp-content/uploads/2026/12/environmental-research-cover-.jpg",
       "carried_by": [
-        "EFF"
+        "Retraction Watch"
       ],
-      "rule_score": 6,
+      "rule_score": 7,
       "why_ranked": {
         "tier": 2,
         "few outlets": 2,
-        "fresh": 1,
+        "fresh": 2,
         "photo": 1
       },
       "found_by": "feed",
@@ -808,23 +813,23 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "47208af0b11531fb",
-      "title": "David Farber, Andrew Adderly, Michael Blaszczyk, Scott Freeze, Broad Street Capital Markets, LLC, and SRN Advisors, LLC",
-      "text": "David Farber, Andrew Adderly, Michael Blaszczyk, Scott Freeze, Broad Street Capital Markets, LLC, and SRN Advisors, LLC",
-      "source": "SEC litigation releases",
-      "source_kind": "primary",
-      "beat": "Courts & Filings",
-      "published": "2026-12-21T21:30:17Z",
-      "url": "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26727",
-      "image_url": null,
+      "key": "a1a229d1a96d94bd",
+      "title": "Victory! New York Governor Vetoes Threat to the Open Web",
+      "text": "New York’s Stealth Crawler Protection Act , a bill that would have made it impossible for automated tools to gather information from the public web without disclosing the identity and purpose of the people behind the tools, has been vetoed by Governor Kathy Hochul. We applaud this decision and what it means for the open web. As EFF and 17 other civil rights organizations wrote in a letter to Governor Hochul, this bill “threatens digital privacy, compromises the foundational architecture of the internet, and will ultimately stifle the very independent journalism it seeks to protect.” The bill targets automated tools that gather publicly available information from the internet called “stealth crawlers.” Many people associate stealth crawlers with AI, but all kinds of publicly beneficial work relies on these tools. Researchers, journalists, cybersecurity professionals, and even privacy...",
+      "source": "EFF",
+      "source_kind": "independent",
+      "beat": "Science & Tech",
+      "published": "2026-12-21T18:54:10Z",
+      "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
+      "image_url": "https://www.eff.org/files/banner_library/icon-2019-freespeech.png",
       "carried_by": [
-        "SEC litigation releases"
+        "EFF"
       ],
-      "rule_score": 6,
+      "rule_score": 5,
       "why_ranked": {
-        "tier": 3,
+        "tier": 2,
         "few outlets": 2,
-        "fresh": 1
+        "photo": 1
       },
       "found_by": "feed",
       "scout": null,

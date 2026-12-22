@@ -1,6 +1,6 @@
-# Unhidden News shortlist 2026-12-22T16:40Z
+# Unhidden News shortlist 2026-12-22T21:54Z
 
-Made 2026-12-22T16:40:43Z by the rules in `pipeline/rules.json` (no AI). 30 of 240 new finds. Full instructions: `PICKS.md` on the `main` branch.
+Made 2026-12-22T21:54:21Z by the rules in `pipeline/rules.json` (no AI). 30 of 260 new finds. Full instructions: `PICKS.md` on the `main` branch.
 
 ## Your job: pick up to 12 stories, best first
 
@@ -65,15 +65,15 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The U.K. government on Tuesday removed Syrian private mobile phone operator Syriatel from its sanctions list, nearly six years after it first designated the entity, according to a sanctions notice released by the Foreign, Commonwealth and Development Office. While the sanctions against the telecoms operator have been lifted, the U.K. government did not remove the sanctions against Rami Makhlouf, the part-owner of Syriatel and former Syrian dictator Bashar al-Assad’s maternal cousin, who remains under U.S. and EU sanctions for aiding the former regime. An OCCRP scoop published last year with member centers ARIJ and DARAJ revealed that Syriatel secretly collaborated with Syrian military intelligence under the Assad regime, providing the country’s spies with unfettered access to customers’ numbers, data and conversations. The delisting of Syriatel is the latest development in a broader...
 
-### 2. In rare ruling, court orders INEC to delist opposition candidates
-- key: `da5d63a8c768449b`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-22T09:39:53Z
+### 2. Navy dismantles another 5 illegal refining sites in Rivers
+- key: `1bfe424d0fe4f09e`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-22T19:25:39Z
 - carried by: Premium Times
-- link: https://www.premiumtimesng.com/news/more-news/934124-in-rare-ruling-court-orders-inec-to-delist-opposition-candidates.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2024/09/dbeb06775e94f412f2056499a07c0168.jpg
+- link: https://www.premiumtimesng.com/regional/south-south-regional/934259-navy-dismantles-another-5-illegal-refining-sites-in-rivers.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2024/03/Illegal-Refining-Sites.png
 - rule score: 12 (tier +4, controversy words +3, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
-- text: In a judgement delivered on Monday, Justice Abdullahi Dan-Ige held that the candidates, whose names were absent from their respective political parties’ membership registers, were ineligible to contest the elections The post In rare ruling, court orders INEC to delist opposition candidates appeared first on Premium Times Nigeria .
+- text: An official said the sites uncovered earlier contained an estimated 149,000 litres of suspected stolen crude oil and illegally refined petrol. The post Navy dismantles another 5 illegal refining sites in Rivers appeared first on Premium Times Nigeria .
 
 ### 3. Atiku challenges Tinubu to public evidence of wrongdoing in privatisation
 - key: `62402b5ce07dc624`
@@ -85,15 +85,15 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The ADC presidential candidate defended his role in the privatisation of public enterprises under Obasanjo and questioned the undisclosed financial terms of the proposed refinery partnership with Chinese investors The post Atiku challenges Tinubu to public evidence of wrongdoing in privatisation appeared first on Premium Times Nigeria .
 
-### 4. INVESTIGATION: How Peter Obi failed to declare interests in 12 companies to CCB
-- key: `269dea775ca42c0e`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-22T06:00:22Z
+### 4. In rare ruling, court orders INEC to delist opposition candidates
+- key: `da5d63a8c768449b`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-22T09:39:53Z
 - carried by: Premium Times
-- link: https://www.premiumtimesng.com/news/headlines/934004-investigation-how-peter-obi-failed-to-declare-interests-in-12-companies-to-ccb.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2023/03/obi-2-1.jpg
-- rule score: 11 (tier +4, controversy words +2, few outlets +2, fresh +2, photo +1)
+- link: https://www.premiumtimesng.com/news/more-news/934124-in-rare-ruling-court-orders-inec-to-delist-opposition-candidates.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2024/09/dbeb06775e94f412f2056499a07c0168.jpg
+- rule score: 11 (tier +4, controversy words +3, few outlets +2, fresh +1, photo +1)
 - status: Unconfirmed until checked
-- text: Peter Obi risks prosecution for breaching Nigeria’s Code of Conduct Law by failing to disclose assets in which he holds substantial holdings. The post INVESTIGATION: How Peter Obi failed to declare interests in 12 companies to CCB appeared first on Premium Times Nigeria .
+- text: In a judgement delivered on Monday, Justice Abdullahi Dan-Ige held that the candidates, whose names were absent from their respective political parties’ membership registers, were ineligible to contest the elections The post In rare ruling, court orders INEC to delist opposition candidates appeared first on Premium Times Nigeria .
 
 ### 5. High Court grants RM30k bail each to three teachers in SPM leak case
 - key: `33b7d386129a3b31`
@@ -105,17 +105,37 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Judge sets nine additional conditions, stresses that charges remain and the trial will proceed.
 
-### 6. SEC Charges Broad Street Capital Markets, Its CEO, and Head Trader, and SRN Advisors and Its Co-Founders in $68 Million Fraud Scheme
-- key: `2465c25568b0fac9`
-- source: SEC (primary), beat Money & Power, published 2026-12-21T16:52:41Z
-- carried by: SEC
-- link: https://www.sec.gov/newsroom/press-releases/2026-137-sec-charges-broad-street-capital-markets-its-ceo-head-trader-srn-advisors-its-co-founders-68-million
-- photo: https://www.sec.gov/files/styles/open_graph/public/images/social-media-card-press-release.png?itok=1Ho6-daG
-- rule score: 10 (tier +3, controversy words +3, few outlets +2, fresh +1, photo +1)
+### 6. Documents Link Greek Spy Agency to Predator Spyware
+- key: `ab756f4ba2c28f9c`
+- source: OCCRP (investigative), beat Money & Power, published 2026-12-22T18:33:00Z
+- carried by: OCCRP
+- link: https://www.occrp.org/en/news/documents-link-greek-spy-agency-to-predator-spyware
+- photo: https://www.occrp.org/processed/containers/assets/images/stories/daily/spyware.jpg/401e4ac7e4cad86b3ea0746d021bea66/spyware.jpg
+- rule score: 10 (tier +3, hidden words +1, controversy words +1, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
-- text: The Securities and Exchange Commission today charged Holmdel, New Jersey-based Broad Street Capital Markets LLC, its founder and CEO Andrew Adderly, as well as registered Huntingdon Valley, Pennsylvania-based investment adviser SRN Advisors LLC and its…
+- text: A confidential agreement presented in an Athens court names Greece’s intelligence service as the approved customer of Predator spyware. An end-user declaration included in the agreement identifies the agency as its exclusive user.
 
-### 7. Four disputed N Sembilan chieftains found guilty of contempt
+### 7. Peter Obi’s spokesperson reacts to PREMIUM TIMES findings but dodges issues raised
+- key: `e2a801b0c0fcb9e3`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-22T19:13:57Z
+- carried by: Premium Times
+- link: https://www.premiumtimesng.com/news/top-news/934256-peter-obis-spokesperson-reacts-to-premium-times-findings-but-dodges-issues-raised.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2025/11/peter-scaled-e1762940965661.jpeg
+- rule score: 11 (tier +4, controversy words +2, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Peter Obi and his spokesperson, Valentine Obienyem, have not denied PREMIUM TIMES’ findings that the former Anambra governor concealed assets in tax havens, submitted a non-existent bank account number to the Code of Conduct Bureau (CCB) and failed to declare interests in 12 companies. The post Peter Obi’s spokesperson reacts to PREMIUM TIMES findings but dodges issues raised appeared first on Premium Times Nigeria .
+
+### 8. Otedola, police, AGF oppose Nestoil chairperson’s request to stop prosecution
+- key: `f78a8eb9c1d1c6d1`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-22T18:23:47Z
+- carried by: Premium Times
+- link: https://www.premiumtimesng.com/news/top-news/934239-otedola-police-agf-oppose-nestoil-chairpersons-request-to-stop-prosecution.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2026/12/Untitled-Design-39-2.jpg
+- rule score: 11 (tier +4, controversy words +2, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: The Nestol chairperson is facing two cybercrime charges for calling Mr Otedola a "known fraudster". The post Otedola, police, AGF oppose Nestoil chairperson’s request to stop prosecution appeared first on Premium Times Nigeria .
+
+### 9. Four disputed N Sembilan chieftains found guilty of contempt
 - key: `03bc732ace40a0c8`
 - source: Malaysiakini (ground), beat World & Underreported, published 2026-12-22T11:53:39Z
 - carried by: Malaysiakini
@@ -125,37 +145,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: However, judge does not impose jail term, orders them to take remedial steps.
 
-### 8. Khaled's aides pack up, bid farewell to Defence Ministry
-- key: `8175633584c6f2e3`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-22T09:23:25Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/917012-khaleds-aides-pack-up-bid-farewell-to-defence-ministry
-- photo: https://s.malaysiakini.com/i/TSA64Lr_6uJ-gceF6StN45TqFyo=/900x0/filters:strip_exif()/file/attachments/orphans/aide12_999693.jpg
-- rule score: 10 (tier +4, hidden words +1, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: Khaled's political secretary cites loyalty to Umno, while another aide reflects on three years of service.
-
-### 9. Asake: FCCPC cautions organisers over Lagos concert ‘rip-off’
-- key: `00c91dc1e628b8d0`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-22T06:58:46Z
-- carried by: Premium Times
-- link: https://www.premiumtimesng.com/entertainment/naija-fashion/934084-asake-fccpc-cautions-organisers-over-lagos-concert-rip-off.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2026/12/Asake-performing-at-Future-Fest-on-Sunday-Credit_-Channels-Television-e1797922692207.jpg
-- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: The Commission issued the warning on Monday. The post Asake: FCCPC cautions organisers over Lagos concert ‘rip-off’ appeared first on Premium Times Nigeria .
-
-### 10. Milksha brings a taste of Taiwan to BGC with a new concept store
-- key: `bab2cf7a6beb661f`
-- source: Rappler (ground), beat World & Underreported, published 2026-12-22T06:18:56Z
-- carried by: Rappler
-- link: https://www.rappler.com/brandrap/milksha-new-concept-store/
-- photo: https://www.rappler.com/tachyon/2026/12/image-7.jpeg
-- rule score: 10 (tier +4, hidden words +1, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: Bringing together Taiwanese tea heritage, signature handcrafted drinks and exclusive food offerings, Milksha creates a new space for you to make room for
-
-### 11. Rappler 2026 Fellowship spotlights reporting on local corruption
+### 10. Rappler 2026 Fellowship spotlights reporting on local corruption
 - key: `a35b25ee5c000538`
 - source: Rappler (ground), beat World & Underreported, published 2026-12-22T02:23:20Z
 - carried by: Rappler
@@ -165,27 +155,27 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Through the program, fellows expose flawed public works and questionable deals while amplifying overlooked community struggles.
 
-### 12. Bar urges torture convention, time limit on custodial death inquiries
-- key: `bca3f804bc97a2c0`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-21T23:00:00Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/916965-bar-urges-torture-convention-time-limit-on-custodial-death-inquiries
-- photo: https://s.malaysiakini.com/i/URTxDQtui5eapBpqb8i4UnTmUGE=/900x0/filters:strip_exif()/file/attachments/orphans/453234432234324_895682.png
-- rule score: 10 (tier +4, controversy words +2, few outlets +2, fresh +1, photo +1)
-- status: Unconfirmed until checked
-- text: 'Health reasons' not an answer without independent probe, says lawyers’ body.
-
-### 13. In This Challenge, We All Win
-- key: `8468ee9088051583`
-- source: EFF (independent), beat Science & Tech, published 2026-12-22T08:06:07Z
+### 11. Section 702: Reauthorized But Still Needs a Warrant Requirement
+- key: `14b6097d77b069cb`
+- source: EFF (independent), beat Science & Tech, published 2026-12-22T21:32:12Z
 - carried by: EFF
-- link: https://www.eff.org/deeplinks/2026/12/challenge-we-all-win
-- photo: https://www.eff.org/files/banner_library/year-end-v1.gif
+- link: https://www.eff.org/deeplinks/2026/12/section-702-reauthorized-still-needs-warrant-requirement
+- photo: https://www.eff.org/files/banner_library/reform-702-2026-1a.jpg
 - rule score: 9 (tier +2, controversy words +2, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
-- text: We are at an inflection point of extraordinary technological possibility and peril— exactly what EFF was purpose-built to tackle. All we need is you on our side. Donate TODAY Join THE MOVEMENT FOR PRIVACY & FREE EXPRESSION Donate to EFF by December 31 and you’ll help unlock Year-End Challenge grants from EFF’s Board of Directors. As the number of members grows, EFF gets a series of challenge grants that grow larger after each milestone. Your participation brings us closer to the final goal of 4,000 year-end supporters and a potential grant of $20,000! Stand up and be counted when you join EFF. Supporters like you allow EFF to intervene with singular expertise and deliver major wins where they matter most for your privacy and free expression. This year alone, the EFF team: Filed lawsuits and backed communities across the country to turn concerns about Flock surveillance into organized...
+- text: Days before it adjourned for the year, Congress passed a short-term reauthorization of Section 702 of the Foreign Intelligence Surveillance Act (FISA) , the invasive spying program that sweeps up the emails, texts, and other online communications of millions of Americans . The extension allows mass collection of private communications under Section 702 to continue operating until June 7, 2027, giving lawmakers more time to engage in substantial negotiations once the new Congress begins in January. Even with the added provision of a transparency report, this short-term extension still does not provide the much-needed reforms we’ve been demanding. The program expired in in June of 2026 , in large part because lawmakers were locked in a stalemate over whether domestic law enforcement should be required to get a warrant to query and read the private communications collected from Americans....
 
-### 14. 7 Defendants Charged in Human Smuggling Scheme to Transport Illegal Aliens, Including Children, in Vehicles and Trailers
+### 12. Department of Justice Challenges Connecticut Laws Restricting Federal Immigration Enforcement
+- key: `b56dcca1a5cc3b9f`
+- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-22T12:00:00Z
+- carried by: U.S. Department of Justice
+- link: https://www.justice.gov/opa/pr/department-justice-challenges-connecticut-laws-restricting-federal-immigration-enforcement
+- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
+- rule score: 10 (tier +3, controversy words +2, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Today, the Department of Justice filed a lawsuit against the State of Connecticut, Governor Ned Lamont, Attorney General William Tong, and other state officials challenging provisions of Senate Bill 397 (SB 397) that restrict federal immigration enforcement in the state. The filing follows the Department’s first challenge to SB 397, in which a federal court on November 20, 2026, preliminarily enjoined Connecticut from enforcing the law’s mask ban, identification requirements, and use-of-force policies against federal officers.
+
+### 13. 7 Defendants Charged in Human Smuggling Scheme to Transport Illegal Aliens, Including Children, in Vehicles and Trailers
 - key: `38cfcd831c67cc4e`
 - source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-21T12:00:00Z
 - carried by: U.S. Department of Justice
@@ -194,6 +184,16 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - rule score: 9 (tier +3, controversy words +3, few outlets +2, photo +1)
 - status: Unconfirmed until checked
 - text: A federal indictment was unsealed today in the Western District of Texas charging seven defendants with conspiring to transport, conceal, harbor, and shield illegal aliens from detection by law enforcement.
+
+### 14. At Secret Mar-a-Lago Meetings, Top Trump Officials Hatch Cuba Regime Change Plans
+- key: `15f72b95402d211f`
+- source: The Intercept (investigative), beat Money & Power, published 2026-12-22T21:22:24Z
+- carried by: The Intercept
+- link: https://theintercept.com/2026/12/22/mar-a-lago-cuba-trump-regime-change/
+- photo: https://theintercept.com/wp-content/uploads/2026/12/AP26348826954034-e1797966223743.jpg?fit=8640%2C4320
+- rule score: 9 (tier +3, hidden words +1, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: A parade of top officials convened at Trump’s swanky private beach club to discuss regime change schemes in Cuba. The post At Secret Mar-a-Lago Meetings, Top Trump Officials Hatch Cuba Regime Change Plans appeared first on The Intercept .
 
 ### 15. Global Wound Care Medical Group Enters $525M Settlement to Resolve False Claims Act Allegations
 - key: `d4a069d89d370cab`
@@ -205,15 +205,15 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Global Wound Care Medical Group, P.C. (GWC), a mobile wound care practice headquartered in Los Angeles, California, has agreed to a $525 million settlement to resolve allegations that it violated the False Claims Act by submitting false and fraudulent Medicare enrollment forms; paying kickbacks to independent-provider clinicians to induce them to apply more wound grafts; and falsely claiming that services were furnished “incident to” a physician’s care. GWC’s clinicians treated beneficiaries in residential settings and applied wound grafts — skin substitute products used in advanced wound care. This is the largest False Claims Act settlement against a wound care provider and the first False Claims Act settlement resolving allegations of Medicare enrollment fraud.
 
-### 16. Graft Probes Shake Albania’s Rama as Brussels Flags Rule-of-Law Test
-- key: `9c785f3ced3ba204`
-- source: OCCRP (investigative), beat Money & Power, published 2026-12-22T14:20:00Z
+### 16. Exiled Ukrainian Figures Launch ‘Party of Peace’ Manifesto Echoing Russian Demands
+- key: `bd9d12897686a018`
+- source: OCCRP (investigative), beat Money & Power, published 2026-12-22T16:33:00Z
 - carried by: OCCRP
-- link: https://www.occrp.org/en/news/graft-probes-shake-albanias-rama-as-brussels-flags-rule-of-law-test
-- photo: https://www.occrp.org/processed/containers/assets/news/albania-protests-xmas.jpg/fee4e2e9b2fa1bf0f079b240dfc4f274/albania-protests-xmas.jpg
+- link: https://www.occrp.org/en/news/exiled-ukrainian-figures-launch-party-of-peace-manifesto-echoing-russian-demands
+- photo: https://www.occrp.org/processed/containers/assets/baden.jpg/ecc2dd8b7508371a31306f35287e2934/baden.jpg
 - rule score: 9 (tier +3, controversy words +1, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
-- text: Brussels provisionally closed three negotiating chapters last week, warning that how Tirana handles inquiries into powerful officials will show whether its judiciary is independent and the road toward EU membership is open.
+- text: A group of former officials who fled Ukraine - many amid criminal cases and sanctions - unveiled a manifesto calling on Kyiv to abandon European Union membership and halt military mobilization.
 
 ### 17. Two Members of ‘ShinyHunters’ Hacking Group and Founders of BreachForums Indicted
 - key: `3cb8dfc7e85c5f99`
@@ -225,7 +225,17 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: A grand jury indictment unsealed today in U.S. District Court for the Western District of Washington reveals the identities of two members of the notorious hacking group known as “ShinyHunters.”
 
-### 18. Iranian Anti-Corruption Journalist Arrested Over Espionage Accusations
+### 18. Graft Probes Shake Albania’s Rama as Brussels Flags Rule-of-Law Test
+- key: `9c785f3ced3ba204`
+- source: OCCRP (investigative), beat Money & Power, published 2026-12-22T14:20:00Z
+- carried by: OCCRP
+- link: https://www.occrp.org/en/news/graft-probes-shake-albanias-rama-as-brussels-flags-rule-of-law-test
+- photo: https://www.occrp.org/processed/containers/assets/news/albania-protests-xmas.jpg/fee4e2e9b2fa1bf0f079b240dfc4f274/albania-protests-xmas.jpg
+- rule score: 9 (tier +3, controversy words +1, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Brussels provisionally closed three negotiating chapters last week, warning that how Tirana handles inquiries into powerful officials will show whether its judiciary is independent and the road toward EU membership is open.
+
+### 19. Iranian Anti-Corruption Journalist Arrested Over Espionage Accusations
 - key: `71d8e81c20c4659c`
 - source: OCCRP (investigative), beat Money & Power, published 2026-12-22T14:05:00Z
 - carried by: OCCRP
@@ -235,7 +245,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Authorities detained Yashar Soltani, along with an unnamed person, following his reporting on alleged oil-industry corruption, prompting calls for his release.
 
-### 19. Watch: Pete Hegseth Bet on “Maximum Lethality.” Hundreds of Civilians Have Died in U.S. Military Strikes.
+### 20. Watch: Pete Hegseth Bet on “Maximum Lethality.” Hundreds of Civilians Have Died in U.S. Military Strikes.
 - key: `98aa648ea4e1dafa`
 - source: ProPublica (investigative), beat Money & Power, published 2026-12-22T10:30:00Z
 - carried by: ProPublica
@@ -245,7 +255,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The post Watch: Pete Hegseth Bet on “Maximum Lethality.” Hundreds of Civilians Have Died in U.S. Military Strikes. appeared first on ProPublica .
 
-### 20. Sailors Suffer Amid Navy Mental Health Crisis
+### 21. Sailors Suffer Amid Navy Mental Health Crisis
 - key: `3ed2af214852d7df`
 - source: The Intercept (investigative), beat Money & Power, published 2026-12-22T10:00:00Z
 - carried by: The Intercept
@@ -255,27 +265,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: More than 70 percent of combat-deployed sailors on one aircraft carrier suffered depression, anxiety, or PTSD, a previously unreported study reveals. The post Sailors Suffer Amid Navy Mental Health Crisis appeared first on The Intercept .
 
-### 21. Bulgaria’s Chief Prosecutor Charges Man over Incitement to Murder Journalist
-- key: `ead538b0d62db89a`
-- source: OCCRP (investigative), beat Money & Power, published 2026-12-21T14:48:00Z
-- carried by: OCCRP
-- link: https://www.occrp.org/en/news/bulgarias-chief-prosecutor-charges-man-over-incitement-to-murder-journalist
-- photo: https://www.occrp.org/processed/containers/assets/news/sofia-court-house.jpg/f9783ba6f38deb4b669ae2ed1246d660/sofia-court-house.jpg
-- rule score: 9 (tier +3, controversy words +3, few outlets +2, photo +1)
-- status: Unconfirmed until checked
-- text: Prosecutors charged a wanted businessman with inciting the murder of BIRD reporter Dimitar Stoyanov, who was not killed, alongside a notorious broker’s 2024 assassination.
-
-### 22. Former Serbian PM Vučević Arrested in Anti-Corruption Sweep
-- key: `18068fdbc6898558`
-- source: OCCRP (investigative), beat Money & Power, published 2026-12-21T14:13:00Z
-- carried by: OCCRP
-- link: https://www.occrp.org/en/news/former-serbian-pm-vucevic-arrested-in-anti-corruption-sweep
-- photo: https://www.occrp.org/processed/containers/assets/news/serbia-milos-vucevic.jpg/31eb21c1f7532d79efaacbcc094d6cf3/serbia-milos-vucevic.jpg
-- rule score: 9 (tier +3, controversy words +3, few outlets +2, photo +1)
-- status: Unconfirmed until checked
-- text: Serbian authorities have detained former Prime Minister Miloš Vučević, now a sitting lawmaker, on Monday morning alongside eight others on suspicion of trading in influence, abuse of office, money laundering and tax evasion.
-
-### 23. Please Stop Talking to Me with AI
+### 22. Please Stop Talking to Me with AI
 - key: `aff98a6cfd4f23de`
 - source: 404 Media (investigative), beat Science & Tech, published 2026-12-22T14:00:00Z
 - carried by: 404 Media
@@ -285,7 +275,37 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Even my Signal account, an island away from AI, is now inundated with people using AI to talk to me.
 
-### 24. Philips Respironics Charged with Violating Federal Food, Drug, and Cosmetic Act and Will Pay $335M for Selling Recalled Devices
+### 23. In This Challenge, We All Win
+- key: `8468ee9088051583`
+- source: EFF (independent), beat Science & Tech, published 2026-12-22T08:06:07Z
+- carried by: EFF
+- link: https://www.eff.org/deeplinks/2026/12/challenge-we-all-win
+- photo: https://www.eff.org/files/banner_library/year-end-v1.gif
+- rule score: 8 (tier +2, controversy words +2, few outlets +2, fresh +1, photo +1)
+- status: Unconfirmed until checked
+- text: We are at an inflection point of extraordinary technological possibility and peril— exactly what EFF was purpose-built to tackle. All we need is you on our side. Donate TODAY Join THE MOVEMENT FOR PRIVACY & FREE EXPRESSION Donate to EFF by December 31 and you’ll help unlock Year-End Challenge grants from EFF’s Board of Directors. As the number of members grows, EFF gets a series of challenge grants that grow larger after each milestone. Your participation brings us closer to the final goal of 4,000 year-end supporters and a potential grant of $20,000! Stand up and be counted when you join EFF. Supporters like you allow EFF to intervene with singular expertise and deliver major wins where they matter most for your privacy and free expression. This year alone, the EFF team: Filed lawsuits and backed communities across the country to turn concerns about Flock surveillance into organized...
+
+### 24. Dual Israeli and Russian National Pleads Guilty to Laundering Proceeds of Nearly $3M Virtual Currency Heist
+- key: `64bbb103edec5800`
+- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-22T12:00:00Z
+- carried by: U.S. Department of Justice
+- link: https://www.justice.gov/opa/pr/dual-israeli-and-russian-national-pleads-guilty-laundering-proceeds-nearly-3m-virtual
+- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
+- rule score: 9 (tier +3, controversy words +1, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Alexander Gurevich, 49, a dual Israeli and Russian national, pleaded guilty in the Northern District of California to three counts of money laundering related to his exploitation of the Nomad Bridge’s self-executing computer program, also known as a smart contract, to steal $2.89 million in virtual currency.
+
+### 25. Justice Department Files Statement of Interest Explaining that Seed Patents Do Not Shield Anticompetitive Conduct from Antitrust Scrutiny
+- key: `15c5c275041a0556`
+- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-22T12:00:00Z
+- carried by: U.S. Department of Justice
+- link: https://www.justice.gov/opa/pr/justice-department-files-statement-interest-explaining-seed-patents-do-not-shield
+- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
+- rule score: 9 (tier +3, controversy words +1, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Today, the Justice Department filed a statement of interest in Latham Quality, Inc. v. Bayer AG, et al. , pending in the U.S. District Court for the Eastern District of Missouri. The statement of interest calls for an interpretation of antitrust law that protects competition in the seed industry by requiring antitrust examination of a defendant’s conduct, notwithstanding its intellectual property rights.
+
+### 26. Philips Respironics Charged with Violating Federal Food, Drug, and Cosmetic Act and Will Pay $335M for Selling Recalled Devices
 - key: `b2446743f452ef7e`
 - source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-21T12:00:00Z
 - carried by: U.S. Department of Justice
@@ -295,35 +315,15 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Philips RS North America LLC, formerly known as Respironics Inc. (Philips Respironics), has agreed to pay more than $335 million following the company’s manufacture and sale of certain sleep and respiratory care devices that were later recalled in June 2021. The company has entered into a Deferred Prosecution Agreement (DPA) with the Department of Justice under which it will pay a criminal penalty of approximately $75 million and a civil settlement under which it will pay $260 million to the federal government and participating states.
 
-### 25. Press Freedom Group Calls for Investigation After Journalist Dies in Custody in Azerbaijan
-- key: `0bf4e565193a42e7`
-- source: OCCRP (investigative), beat Money & Power, published 2026-12-21T14:15:00Z
-- carried by: OCCRP
-- link: https://www.occrp.org/en/news/press-freedom-group-calls-for-investigation-after-journalist-dies-in-custody-in-azerbaijan
-- photo: https://www.occrp.org/processed/containers/assets/news/natig-javadli.jpeg/ff6290ac0d53fcf0f54cb1740d32af85/natig-javadli.jpeg
-- rule score: 8 (tier +3, controversy words +2, few outlets +2, photo +1)
+### 27. How did 11 authors of a study become 11 different people?
+- key: `f6110f3597f05371`
+- source: Retraction Watch (independent), beat Science & Tech, published 2026-12-22T13:00:00Z
+- carried by: Retraction Watch
+- link: https://retractionwatch.com/2026/12/22/environmental-research-elsevier-authorship-changes/
+- photo: https://retractionwatch.com/wp-content/uploads/2026/12/environmental-research-cover-.jpg
+- rule score: 7 (tier +2, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
-- text: Arrested in December 2024 in the midst of a government crackdown on independent media outlets, editor Natig Javadli, 55, died of a heart attack in a Baku detention center on Monday. His lawyer told local media he had complained of heart problems while in jail, and had recently made an unsuccessful petition to be placed under house arrest.
-
-### 26. We Found Philadelphia Lawyers Failed Dozens of Wrongful Conviction Clients. The Public Defender Says She Can Do Better.
-- key: `a6484e94863af856`
-- source: ProPublica (investigative), beat Money & Power, published 2026-12-22T10:00:00Z
-- carried by: ProPublica
-- link: https://www.propublica.org/article/post-conviction-legal-delays-philadelphia-pennsylvania-impact
-- photo: https://www.propublica.org/wp-content/uploads/2026/12/UOVTGJHG2BBKNCUZ2QX27ZRT4U_c8bc7c.jpg?resize=2000,1050
-- rule score: 8 (tier +3, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: The post We Found Philadelphia Lawyers Failed Dozens of Wrongful Conviction Clients. The Public Defender Says She Can Do Better. appeared first on ProPublica .
-
-### 27. Victory! New York Governor Vetoes Threat to the Open Web
-- key: `a1a229d1a96d94bd`
-- source: EFF (independent), beat Science & Tech, published 2026-12-21T18:54:10Z
-- carried by: EFF
-- link: https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web
-- photo: https://www.eff.org/files/banner_library/icon-2019-freespeech.png
-- rule score: 6 (tier +2, few outlets +2, fresh +1, photo +1)
-- status: Unconfirmed until checked
-- text: New York’s Stealth Crawler Protection Act , a bill that would have made it impossible for automated tools to gather information from the public web without disclosing the identity and purpose of the people behind the tools, has been vetoed by Governor Kathy Hochul. We applaud this decision and what it means for the open web. As EFF and 17 other civil rights organizations wrote in a letter to Governor Hochul, this bill “threatens digital privacy, compromises the foundational architecture of the internet, and will ultimately stifle the very independent journalism it seeks to protect.” The bill targets automated tools that gather publicly available information from the internet called “stealth crawlers.” Many people associate stealth crawlers with AI, but all kinds of publicly beneficial work relies on these tools. Researchers, journalists, cybersecurity professionals, and even privacy...
+- text: In April 2024, 11 authors submitted a manuscript to Environmental Research claiming AI models could be used to design energy-efficient buildings in cities, and that silver nanoparticles reduced microbial content in harvested rainwater. The journal conducted an initial review and sent the paper back for revisions. Then, things took a strange turn. On a revised … Continue reading How did 11 authors of a study become 11 different people?
 
 ### 28. Years of Flock data is slated for deletion
 - key: `7fe9f3b6e6fd7126`
@@ -345,13 +345,13 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Sweden’s national research misconduct board has found a former researcher at Lund University guilty of misconduct for falsifying a figure in a paper about breast cancer. The board cleared his three colleagues, including his supervisor whose research is linked to a company that made drugs to treat cancer. Chandra Prakash Prasad, now at the All … Continue reading Cancer researcher to appeal Swedish board’s misconduct finding as another paper comes under scrutiny
 
-### 30. David Farber, Andrew Adderly, Michael Blaszczyk, Scott Freeze, Broad Street Capital Markets, LLC, and SRN Advisors, LLC
-- key: `47208af0b11531fb`
-- source: SEC litigation releases (primary), beat Courts & Filings, published 2026-12-21T21:30:17Z
-- carried by: SEC litigation releases
-- link: https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26727
-- photo: none
-- rule score: 6 (tier +3, few outlets +2, fresh +1)
+### 30. Victory! New York Governor Vetoes Threat to the Open Web
+- key: `a1a229d1a96d94bd`
+- source: EFF (independent), beat Science & Tech, published 2026-12-21T18:54:10Z
+- carried by: EFF
+- link: https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web
+- photo: https://www.eff.org/files/banner_library/icon-2019-freespeech.png
+- rule score: 5 (tier +2, few outlets +2, photo +1)
 - status: Unconfirmed until checked
-- text: David Farber, Andrew Adderly, Michael Blaszczyk, Scott Freeze, Broad Street Capital Markets, LLC, and SRN Advisors, LLC
+- text: New York’s Stealth Crawler Protection Act , a bill that would have made it impossible for automated tools to gather information from the public web without disclosing the identity and purpose of the people behind the tools, has been vetoed by Governor Kathy Hochul. We applaud this decision and what it means for the open web. As EFF and 17 other civil rights organizations wrote in a letter to Governor Hochul, this bill “threatens digital privacy, compromises the foundational architecture of the internet, and will ultimately stifle the very independent journalism it seeks to protect.” The bill targets automated tools that gather publicly available information from the internet called “stealth crawlers.” Many people associate stealth crawlers with AI, but all kinds of publicly beneficial work relies on these tools. Researchers, journalists, cybersecurity professionals, and even privacy...
 

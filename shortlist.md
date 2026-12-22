@@ -1,6 +1,6 @@
-# Unhidden News shortlist 2026-12-22T01:35Z
+# Unhidden News shortlist 2026-12-22T08:45Z
 
-Made 2026-12-22T01:35:16Z by the rules in `pipeline/rules.json` (no AI). 30 of 216 new finds. Full instructions: `PICKS.md` on the `main` branch.
+Made 2026-12-22T08:45:40Z by the rules in `pipeline/rules.json` (no AI). 30 of 226 new finds. Full instructions: `PICKS.md` on the `main` branch.
 
 ## Your job: pick up to 12 stories, best first
 
@@ -55,7 +55,27 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 
 ## Candidates (rule rank order, most hidden first)
 
-### 1. Bar urges torture convention, time limit on custodial death inquiries
+### 1. High Court grants RM30k bail each to three teachers in SPM leak case
+- key: `33b7d386129a3b31`
+- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-22T02:30:06Z
+- carried by: Malaysiakini
+- link: https://www.malaysiakini.com/news/916974-high-court-grants-rm30k-bail-each-to-three-teachers-in-spm-leak-case
+- photo: https://s.malaysiakini.com/i/i6VPiKFciKeNMgxu41SJ8bwLyd0=/900x0/filters:strip_exif()/file/attachments/orphans/3individuals1_374533.jpg
+- rule score: 12 (tier +4, controversy words +3, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Judge sets nine additional conditions, stresses that charges remain and the trial will proceed.
+
+### 2. Rappler 2026 Fellowship spotlights reporting on local corruption
+- key: `a35b25ee5c000538`
+- source: Rappler (ground), beat World & Underreported, published 2026-12-22T02:23:20Z
+- carried by: Rappler
+- link: https://www.rappler.com/about/special-projects/2026-fellowship-spotlight-local-corruption/
+- photo: https://www.rappler.com/tachyon/2026/08/DSC07878-scaled.jpg
+- rule score: 11 (tier +4, hidden words +1, controversy words +1, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Through the program, fellows expose flawed public works and questionable deals while amplifying overlooked community struggles.
+
+### 3. Bar urges torture convention, time limit on custodial death inquiries
 - key: `bca3f804bc97a2c0`
 - source: Malaysiakini (ground), beat World & Underreported, published 2026-12-21T23:00:00Z
 - carried by: Malaysiakini
@@ -65,57 +85,17 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: 'Health reasons' not an answer without independent probe, says lawyers’ body.
 
-### 2. SEC Charges Broad Street Capital Markets, Its CEO, and Head Trader, and SRN Advisors and Its Co-Founders in $68 Million Fraud Scheme
+### 4. SEC Charges Broad Street Capital Markets, Its CEO, and Head Trader, and SRN Advisors and Its Co-Founders in $68 Million Fraud Scheme
 - key: `2465c25568b0fac9`
 - source: SEC (primary), beat Money & Power, published 2026-12-21T16:52:41Z
 - carried by: SEC
 - link: https://www.sec.gov/newsroom/press-releases/2026-137-sec-charges-broad-street-capital-markets-its-ceo-head-trader-srn-advisors-its-co-founders-68-million
 - photo: https://www.sec.gov/files/styles/open_graph/public/images/social-media-card-press-release.png?itok=1Ho6-daG
-- rule score: 11 (tier +3, controversy words +3, few outlets +2, fresh +2, photo +1)
+- rule score: 10 (tier +3, controversy words +3, few outlets +2, fresh +1, photo +1)
 - status: Unconfirmed until checked
 - text: The Securities and Exchange Commission today charged Holmdel, New Jersey-based Broad Street Capital Markets LLC, its founder and CEO Andrew Adderly, as well as registered Huntingdon Valley, Pennsylvania-based investment adviser SRN Advisors LLC and its…
 
-### 3. Bulgaria’s Chief Prosecutor Charges Man over Incitement to Murder Journalist
-- key: `ead538b0d62db89a`
-- source: OCCRP (investigative), beat Money & Power, published 2026-12-21T14:48:00Z
-- carried by: OCCRP
-- link: https://www.occrp.org/en/news/bulgarias-chief-prosecutor-charges-man-over-incitement-to-murder-journalist
-- photo: https://www.occrp.org/processed/containers/assets/news/sofia-court-house.jpg/f9783ba6f38deb4b669ae2ed1246d660/sofia-court-house.jpg
-- rule score: 11 (tier +3, controversy words +3, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: Prosecutors charged a wanted businessman with inciting the murder of BIRD reporter Dimitar Stoyanov, who was not killed, alongside a notorious broker’s 2024 assassination.
-
-### 4. Former Serbian PM Vučević Arrested in Anti-Corruption Sweep
-- key: `18068fdbc6898558`
-- source: OCCRP (investigative), beat Money & Power, published 2026-12-21T14:13:00Z
-- carried by: OCCRP
-- link: https://www.occrp.org/en/news/former-serbian-pm-vucevic-arrested-in-anti-corruption-sweep
-- photo: https://www.occrp.org/processed/containers/assets/news/serbia-milos-vucevic.jpg/31eb21c1f7532d79efaacbcc094d6cf3/serbia-milos-vucevic.jpg
-- rule score: 11 (tier +3, controversy words +3, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: Serbian authorities have detained former Prime Minister Miloš Vučević, now a sitting lawmaker, on Monday morning alongside eight others on suspicion of trading in influence, abuse of office, money laundering and tax evasion.
-
-### 5. Department of Justice Sues Rhode Island Drug Injection Site Operator
-- key: `0678aa92ea43a1be`
-- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-21T12:00:00Z
-- carried by: U.S. Department of Justice
-- link: https://www.justice.gov/opa/pr/department-justice-sues-rhode-island-drug-injection-site-operator
-- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
-- rule score: 10 (tier +3, controversy words +3, few outlets +2, fresh +1, photo +1)
-- status: Unconfirmed until checked
-- text: The Department of Justice filed a civil enforcement action today against a Rhode Island drug injection site operator for allegedly permitting the use of illegal drugs at its site in violation of the Controlled Substances Act. The lawsuit alleges that Project Weber/RENEW manages at least one site in Providence, Rhode Island that permits the use of illegal drugs and seeks a judicial decree that Project Weber/RENEW’s actions violate federal law. This lawsuit advances President Trump’s Executive Order 14321 , “Ending Crime and Disorder on America’s Streets.”
-
-### 6. Paul University suspends law dean after PREMIUM TIMES report
-- key: `a7328414cd9cba71`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-21T13:58:37Z
-- carried by: Premium Times
-- link: https://www.premiumtimesng.com/investigationspecial-reports/933916-paul-university-suspends-law-dean-after-premium-times-report.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2026/12/Untitled-Design-3-1-e1797459297718.jpg
-- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: Paul University has suspended its law faculty dean, Kenneth Nwuba, and opened an investigation into his disputed professorial credentials after a PREMIUM TIMES investigation found that two American institutions contradicted his claims of professorial appointments The post Paul University suspends law dean after PREMIUM TIMES report appeared first on Premium Times Nigeria .
-
-### 7. 7 Defendants Charged in Human Smuggling Scheme to Transport Illegal Aliens, Including Children, in Vehicles and Trailers
+### 5. 7 Defendants Charged in Human Smuggling Scheme to Transport Illegal Aliens, Including Children, in Vehicles and Trailers
 - key: `38cfcd831c67cc4e`
 - source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-21T12:00:00Z
 - carried by: U.S. Department of Justice
@@ -125,17 +105,17 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: A federal indictment was unsealed today in the Western District of Texas charging seven defendants with conspiring to transport, conceal, harbor, and shield illegal aliens from detection by law enforcement.
 
-### 8. DR Congo: Beni: why is trust proving so hard to rebuild? - Community perceptions, rumours and expectations
-- key: `962b7e77eab9c509`
-- source: ReliefWeb (primary), beat World & Underreported, published 2026-12-21T13:20:05Z
-- carried by: ReliefWeb
-- link: https://reliefweb.int/report/democratic-republic-congo/beni-why-trust-proving-so-hard-rebuild-community-perceptions-rumours-and-expectations
-- photo: https://reliefweb.int/sites/default/files/styles/large/public/previews/c8/52/c8524746-5f6a-4edc-81f7-21356a896f50.png
+### 6. Bulgaria’s Chief Prosecutor Charges Man over Incitement to Murder Journalist
+- key: `ead538b0d62db89a`
+- source: OCCRP (investigative), beat Money & Power, published 2026-12-21T14:48:00Z
+- carried by: OCCRP
+- link: https://www.occrp.org/en/news/bulgarias-chief-prosecutor-charges-man-over-incitement-to-murder-journalist
+- photo: https://www.occrp.org/processed/containers/assets/news/sofia-court-house.jpg/f9783ba6f38deb4b669ae2ed1246d660/sofia-court-house.jpg
 - rule score: 10 (tier +3, controversy words +3, few outlets +2, fresh +1, photo +1)
 - status: Unconfirmed until checked
-- text: Country: Democratic Republic of the Congo Source: Mercy Corps Please refer to the attached file. Introduction The Democratic Republic of the Congo (DRC) is facing its 17th Ebola epidemic, declared in May 2026. It is the largest ever recorded in the country. As of 1 December, 12,484 confirmed cases and 6,162 deaths had been reported, mainly in Ituri and North Kivu, according to Situation Report No. 201 on the 17th epidemic. The response is not confined to medical care: it also relies on community surveillance, community engagement, infection prevention and psychosocial support. The survey was conducted by the Crisis Analysis Team under RESET (Responsive Stabilisation Through Transition), a consortium led by Mercy Corps with the International Organization for Migration (IOM), Justice Plus, Action pour la Paix et la Concorde (APC), Solidarité Féminine pour la Paix et le Développement...
+- text: Prosecutors charged a wanted businessman with inciting the murder of BIRD reporter Dimitar Stoyanov, who was not killed, alongside a notorious broker’s 2024 assassination.
 
-### 9. Global Wound Care Medical Group Enters $525M Settlement to Resolve False Claims Act Allegations
+### 7. Global Wound Care Medical Group Enters $525M Settlement to Resolve False Claims Act Allegations
 - key: `d4a069d89d370cab`
 - source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-21T12:00:00Z
 - carried by: U.S. Department of Justice
@@ -145,27 +125,17 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Global Wound Care Medical Group, P.C. (GWC), a mobile wound care practice headquartered in Los Angeles, California, has agreed to a $525 million settlement to resolve allegations that it violated the False Claims Act by submitting false and fraudulent Medicare enrollment forms; paying kickbacks to independent-provider clinicians to induce them to apply more wound grafts; and falsely claiming that services were furnished “incident to” a physician’s care. GWC’s clinicians treated beneficiaries in residential settings and applied wound grafts — skin substitute products used in advanced wound care. This is the largest False Claims Act settlement against a wound care provider and the first False Claims Act settlement resolving allegations of Medicare enrollment fraud.
 
-### 10. Why the unseen war against Nigeria’s refinery revival, By Onogwu Muhammed
-- key: `b3a678c024af0fa9`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-21T07:13:51Z
-- carried by: Premium Times
-- link: https://www.premiumtimesng.com/promoted/933853-why-the-unseen-war-against-nigerias-refinery-revival-by-onogwu-muhammed.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2024/12/GgC0r7yXYAAH9aB.png
-- rule score: 10 (tier +4, controversy words +2, few outlets +2, fresh +1, photo +1)
-- status: Unconfirmed until checked
-- text: Nigeria possessed the feedstock for industrial transformation, yet its state-owned refining assets; the Port Harcourt, Warri, and Kaduna refineries languished in chronic state of disuse The post Why the unseen war against Nigeria’s refinery revival, By Onogwu Muhammed appeared first on Premium Times Nigeria .
-
-### 11. Press Freedom Group Calls for Investigation After Journalist Dies in Custody in Azerbaijan
-- key: `0bf4e565193a42e7`
-- source: OCCRP (investigative), beat Money & Power, published 2026-12-21T14:15:00Z
+### 8. Former Serbian PM Vučević Arrested in Anti-Corruption Sweep
+- key: `18068fdbc6898558`
+- source: OCCRP (investigative), beat Money & Power, published 2026-12-21T14:13:00Z
 - carried by: OCCRP
-- link: https://www.occrp.org/en/news/press-freedom-group-calls-for-investigation-after-journalist-dies-in-custody-in-azerbaijan
-- photo: https://www.occrp.org/processed/containers/assets/news/natig-javadli.jpeg/ff6290ac0d53fcf0f54cb1740d32af85/natig-javadli.jpeg
-- rule score: 10 (tier +3, controversy words +2, few outlets +2, fresh +2, photo +1)
+- link: https://www.occrp.org/en/news/former-serbian-pm-vucevic-arrested-in-anti-corruption-sweep
+- photo: https://www.occrp.org/processed/containers/assets/news/serbia-milos-vucevic.jpg/31eb21c1f7532d79efaacbcc094d6cf3/serbia-milos-vucevic.jpg
+- rule score: 10 (tier +3, controversy words +3, few outlets +2, fresh +1, photo +1)
 - status: Unconfirmed until checked
-- text: Arrested in December 2024 in the midst of a government crackdown on independent media outlets, editor Natig Javadli, 55, died of a heart attack in a Baku detention center on Monday. His lawyer told local media he had complained of heart problems while in jail, and had recently made an unsuccessful petition to be placed under house arrest.
+- text: Serbian authorities have detained former Prime Minister Miloš Vučević, now a sitting lawmaker, on Monday morning alongside eight others on suspicion of trading in influence, abuse of office, money laundering and tax evasion.
 
-### 12. Two Members of ‘ShinyHunters’ Hacking Group and Founders of BreachForums Indicted
+### 9. Two Members of ‘ShinyHunters’ Hacking Group and Founders of BreachForums Indicted
 - key: `3cb8dfc7e85c5f99`
 - source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-21T12:00:00Z
 - carried by: U.S. Department of Justice
@@ -175,17 +145,17 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: A grand jury indictment unsealed today in U.S. District Court for the Western District of Washington reveals the identities of two members of the notorious hacking group known as “ShinyHunters.”
 
-### 13. 2027: Governorship candidates dogged by corruption cases, haunted by alleged past misconduct
-- key: `ffa2765e084f45ba`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-20T11:20:45Z
-- carried by: Premium Times
-- link: https://www.premiumtimesng.com/news/headlines/933709-2027-governorship-candidates-dogged-by-corruption-cases-haunted-by-alleged-past-misconduct.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2026/12/Untitled-Design.jpg
-- rule score: 10 (tier +4, controversy words +3, few outlets +2, photo +1)
+### 10. Milksha brings a taste of Taiwan to BGC with a new concept store
+- key: `bab2cf7a6beb661f`
+- source: Rappler (ground), beat World & Underreported, published 2026-12-22T06:18:56Z
+- carried by: Rappler
+- link: https://www.rappler.com/brandrap/milksha-new-concept-store/
+- photo: https://www.rappler.com/tachyon/2026/12/image-7.jpeg
+- rule score: 10 (tier +4, hidden words +1, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
-- text: Four major political parties have governorship candidates in six states who are caught in various legal entanglements, including ongoing criminal trials and investigations. The post 2027: Governorship candidates dogged by corruption cases, haunted by alleged past misconduct appeared first on Premium Times Nigeria .
+- text: Bringing together Taiwanese tea heritage, signature handcrafted drinks and exclusive food offerings, Milksha creates a new space for you to make room for
 
-### 14. Congress Forces Release of Secret FISA Court Opinion on Domestic Spying Abuses
+### 11. Congress Forces Release of Secret FISA Court Opinion on Domestic Spying Abuses
 - key: `710475a3040dc8fe`
 - source: The Intercept (investigative), beat Money & Power, published 2026-12-20T16:11:46Z
 - carried by: The Intercept
@@ -195,7 +165,47 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: A short-term FISA extension doesn’t require a warrant for domestic spying, but a key concession could impact next year’s battle over the law. The post Congress Forces Release of Secret FISA Court Opinion on Domestic Spying Abuses appeared first on The Intercept .
 
-### 15. Philips Respironics Charged with Violating Federal Food, Drug, and Cosmetic Act and Will Pay $335M for Selling Recalled Devices
+### 12. INVESTIGATION: How Peter Obi failed to declare interests in 12 companies to CCB
+- key: `269dea775ca42c0e`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-22T06:00:22Z
+- carried by: Premium Times
+- link: https://www.premiumtimesng.com/news/headlines/934004-investigation-how-peter-obi-failed-to-declare-interests-in-12-companies-to-ccb.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2023/03/obi-2-1.jpg
+- rule score: 11 (tier +4, controversy words +2, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Peter Obi risks prosecution for breaching Nigeria’s Code of Conduct Law by failing to disclose assets in which he holds substantial holdings. The post INVESTIGATION: How Peter Obi failed to declare interests in 12 companies to CCB appeared first on Premium Times Nigeria .
+
+### 13. DR Congo: Beni: why is trust proving so hard to rebuild? - Community perceptions, rumours and expectations
+- key: `962b7e77eab9c509`
+- source: ReliefWeb (primary), beat World & Underreported, published 2026-12-21T13:20:05Z
+- carried by: ReliefWeb
+- link: https://reliefweb.int/report/democratic-republic-congo/beni-why-trust-proving-so-hard-rebuild-community-perceptions-rumours-and-expectations
+- photo: https://reliefweb.int/sites/default/files/styles/large/public/previews/c8/52/c8524746-5f6a-4edc-81f7-21356a896f50.png
+- rule score: 10 (tier +3, controversy words +3, few outlets +2, fresh +1, photo +1)
+- status: Unconfirmed until checked
+- text: Country: Democratic Republic of the Congo Source: Mercy Corps Please refer to the attached file. Introduction The Democratic Republic of the Congo (DRC) is facing its 17th Ebola epidemic, declared in May 2026. It is the largest ever recorded in the country. As of 1 December, 12,484 confirmed cases and 6,162 deaths had been reported, mainly in Ituri and North Kivu, according to Situation Report No. 201 on the 17th epidemic. The response is not confined to medical care: it also relies on community surveillance, community engagement, infection prevention and psychosocial support. The survey was conducted by the Crisis Analysis Team under RESET (Responsive Stabilisation Through Transition), a consortium led by Mercy Corps with the International Organization for Migration (IOM), Justice Plus, Action pour la Paix et la Concorde (APC), Solidarité Féminine pour la Paix et le Développement...
+
+### 14. 2027: Governorship candidates dogged by corruption cases, haunted by alleged past misconduct
+- key: `ffa2765e084f45ba`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-20T11:20:45Z
+- carried by: Premium Times
+- link: https://www.premiumtimesng.com/news/headlines/933709-2027-governorship-candidates-dogged-by-corruption-cases-haunted-by-alleged-past-misconduct.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2026/12/Untitled-Design.jpg
+- rule score: 10 (tier +4, controversy words +3, few outlets +2, photo +1)
+- status: Unconfirmed until checked
+- text: Four major political parties have governorship candidates in six states who are caught in various legal entanglements, including ongoing criminal trials and investigations. The post 2027: Governorship candidates dogged by corruption cases, haunted by alleged past misconduct appeared first on Premium Times Nigeria .
+
+### 15. In This Challenge, We All Win
+- key: `8468ee9088051583`
+- source: EFF (independent), beat Science & Tech, published 2026-12-22T08:06:07Z
+- carried by: EFF
+- link: https://www.eff.org/deeplinks/2026/12/challenge-we-all-win
+- photo: https://www.eff.org/files/banner_library/year-end-v1.gif
+- rule score: 9 (tier +2, controversy words +2, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: We are at an inflection point of extraordinary technological possibility and peril— exactly what EFF was purpose-built to tackle. All we need is you on our side. Donate TODAY Join THE MOVEMENT FOR PRIVACY & FREE EXPRESSION Donate to EFF by December 31 and you’ll help unlock Year-End Challenge grants from EFF’s Board of Directors. As the number of members grows, EFF gets a series of challenge grants that grow larger after each milestone. Your participation brings us closer to the final goal of 4,000 year-end supporters and a potential grant of $20,000! Stand up and be counted when you join EFF. Supporters like you allow EFF to intervene with singular expertise and deliver major wins where they matter most for your privacy and free expression. This year alone, the EFF team: Filed lawsuits and backed communities across the country to turn concerns about Flock surveillance into organized...
+
+### 16. Philips Respironics Charged with Violating Federal Food, Drug, and Cosmetic Act and Will Pay $335M for Selling Recalled Devices
 - key: `b2446743f452ef7e`
 - source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-21T12:00:00Z
 - carried by: U.S. Department of Justice
@@ -205,65 +215,55 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Philips RS North America LLC, formerly known as Respironics Inc. (Philips Respironics), has agreed to pay more than $335 million following the company’s manufacture and sale of certain sleep and respiratory care devices that were later recalled in June 2021. The company has entered into a Deferred Prosecution Agreement (DPA) with the Department of Justice under which it will pay a criminal penalty of approximately $75 million and a civil settlement under which it will pay $260 million to the federal government and participating states.
 
-### 16. Can Harapan avert defeat in S'gor? A radical 'fourth vote(s)' proposal for new MB
-- key: `3948669935f9957f`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-22T01:25:17Z
+### 17. Press Freedom Group Calls for Investigation After Journalist Dies in Custody in Azerbaijan
+- key: `0bf4e565193a42e7`
+- source: OCCRP (investigative), beat Money & Power, published 2026-12-21T14:15:00Z
+- carried by: OCCRP
+- link: https://www.occrp.org/en/news/press-freedom-group-calls-for-investigation-after-journalist-dies-in-custody-in-azerbaijan
+- photo: https://www.occrp.org/processed/containers/assets/news/natig-javadli.jpeg/ff6290ac0d53fcf0f54cb1740d32af85/natig-javadli.jpeg
+- rule score: 9 (tier +3, controversy words +2, few outlets +2, fresh +1, photo +1)
+- status: Unconfirmed until checked
+- text: Arrested in December 2024 in the midst of a government crackdown on independent media outlets, editor Natig Javadli, 55, died of a heart attack in a Baku detention center on Monday. His lawyer told local media he had complained of heart problems while in jail, and had recently made an unsuccessful petition to be placed under house arrest.
+
+### 18. Zahid's journey from Allah's will to DAP's ill will
+- key: `7734b46a9f7eb16e`
+- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-22T08:15:00Z
 - carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/916968-can-harapan-avert-defeat-in-sgor-a-radical-fourth-votes-proposal-for-new-mb
-- photo: https://i.malaysiakini.com/1232/8cf45ecc1d61c819834be1eeb6092d67.jpeg
+- link: https://www.malaysiakini.com/news/917004-zahids-journey-from-allahs-will-to-daps-ill-will
+- photo: https://s.malaysiakini.com/i/bTqzVVtGStv4GIsXmqQ6a2GYISI=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/03/eb0a0e028793588664a2abe3ecd6d703.jpg
 - rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
-- text: New MB's challenge is to establish an identity and reform agenda that voters can recognise as his own.
+- text: Political reconciliation comes with a shelf life.
 
-### 17. YOURSAY | Cabinet reshuffle: Anwar throws in last card, Umno rips it
-- key: `f6aa2643fe314745`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-22T00:28:49Z
+### 19. Unshackled Anwar sees greater room to implement reform agenda
+- key: `3f04e961a8babe37`
+- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-22T07:52:58Z
 - carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/916966-yoursay-cabinet-reshuffle-anwar-throws-in-last-card-umno-rips-it
-- photo: https://s.malaysiakini.com/i/gtyItaH6OGJSydXwDcGUpPPevA8=/900x0/filters:strip_exif()/file/attachments/orphans/2131213231_878799.jpg
+- link: https://www.malaysiakini.com/news/917007-unshackled-anwar-sees-greater-room-to-implement-reform-agenda
+- photo: https://s.malaysiakini.com/i/Zu9H0R3bopUsJBjq5Fa_vKKbmec=/900x0/filters:strip_exif()/file/attachments/orphans/media1dfd_577409.jpg
 - rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
-- text: 'Nothing has changed in the way and character of Umno leaders.'
+- text: PM says this includes efforts to further empower the bumiputera.
 
-### 18. Umno unanimously holds firm on govt exit, rejects DPM post
-- key: `0e837a5ae510128b`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-21T15:27:05Z
+### 20. PM: Cabinet reshuffle on hold, some Umno ministers agreed to continue service
+- key: `87d1f028669ad19d`
+- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-22T07:35:58Z
 - carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/916963-umno-stays-out-of-govt-rejects-dpm-post
-- photo: https://s.malaysiakini.com/i/Bi2U7O8bK9nRq0Tao2MJXEam-BI=/900x0/filters:strip_exif()/file/attachments/orphans/WhatsApp-Image-2026-12-21-at-1111_254802.jpg
+- link: https://www.malaysiakini.com/news/917003-pm-cabinet-reshuffle-on-hold-some-umno-ministers-agreed-to-continue-service
+- photo: https://s.malaysiakini.com/i/jYjiHw4LyGhyfxH4UDMs-V662NE=/900x0/filters:strip_exif()/file/attachments/orphans/tv24323_375708.jpg
 - rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
-- text: UPDATED 12.06AM | Party sticks by Zahid's decision to withdraw support for unity govt.
+- text: UPDATED 4.19PM | King asked to wait for resignation letters before proceeding with any changes, says Anwar.
 
-### 19. GPS stands by Anwar's govt after BN pullout
-- key: `12e7e5680c428d3b`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-21T14:58:17Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/916961-gps-stands-by-anwars-govt-after-bn-pullout
-- photo: https://s.malaysiakini.com/i/7po9ocQOKgbhJ0z3wH2IV6cQ_So=/900x0/filters:strip_exif()/file/attachments/orphans/WorksMinisterAlexanderNantaLinggiinparliament081026111_282538.png
-- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+### 21. Asake: FCCPC cautions organisers over Lagos concert ‘rip-off’
+- key: `00c91dc1e628b8d0`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-22T06:58:46Z
+- carried by: Premium Times
+- link: https://www.premiumtimesng.com/entertainment/naija-fashion/934084-asake-fccpc-cautions-organisers-over-lagos-concert-rip-off.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2026/12/Asake-performing-at-Future-Fest-on-Sunday-Credit_-Channels-Television-e1797922692207.jpg
+- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
-- text: Sarawak bloc's 23 MPs keep Anwar in power without BN.
-
-### 20. Chinese Intelligence Agents Took Control of The Intercept’s Tip Line
-- key: `cf0175d1f14063de`
-- source: Drop Site News (investigative), beat World & Underreported, published 2026-12-21T14:17:32Z
-- carried by: Drop Site News
-- link: https://www.dropsitenews.com/p/intercept-signal-tips-china-breach
-- photo: https://substackcdn.com/image/fetch/$s_!cBxu!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe555f82b-f051-4814-afd1-42d44a23119b_6048x4024.jpeg
-- rule score: 9 (tier +3, controversy words +1, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: An investigation by the news outlet Hewa Network reveals that The Intercept’s former Signal tip line is controlled by Chinese intelligence agents. The Intercept has made no effort to warn sources.
-
-### 21. Upko to continue backing unity govt led by Anwar, says Ewon
-- key: `a572bc230060d707`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-21T14:10:35Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/916960-upko-to-continue-backing-unity-govt-led-by-anwar-says-ewon
-- photo: https://s.malaysiakini.com/i/zLtKeV44-ILm-dRSUsKhvhV_TXs=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2020/03/cfd9446a092de3337d9fa9700d470c1a.jpg
-- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: It is to ensure political stability, party chief says.
+- text: The Commission issued the warning on Monday. The post Asake: FCCPC cautions organisers over Lagos concert ‘rip-off’ appeared first on Premium Times Nigeria .
 
 ### 22. Years of Flock data is slated for deletion
 - key: `7fe9f3b6e6fd7126`
@@ -271,41 +271,11 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - carried by: 404 Media
 - link: https://www.404media.co/years-of-flock-data-is-slated-for-deletion/
 - photo: https://images.unsplash.com/photo-1746570059127-26b2ad42ddbf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTc3M3wwfDF8c2VhcmNofDF8fGFscHJ8ZW58MHx8fHwxNzk3ODY1MTQxfDA&ixlib=rb-4.1.0&q=80&w=2000
-- rule score: 8 (tier +3, few outlets +2, fresh +2, photo +1)
+- rule score: 7 (tier +3, few outlets +2, fresh +1, photo +1)
 - status: Unconfirmed until checked
 - text: Important information about your dog's evolution inside.
 
-### 23. An Update on The Intercept's Secure Tipline
-- key: `0a7db1ef180eba08`
-- source: The Intercept (investigative), beat Money & Power, published 2026-12-21T19:33:01Z
-- carried by: The Intercept
-- link: https://theintercept.com/2026/12/21/an-update-on-the-intercepts-secure-tipline/
-- photo: https://theintercept.com/wp-content/uploads/2026/12/theintercept-banner-purple.webp?fit=600%2C300&w=2048
-- rule score: 8 (tier +3, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: The only Signal tipline for The Intercept is Theintercept_tips.01. The post An Update on The Intercept’s Secure Tipline appeared first on The Intercept .
-
-### 24. Victory! New York Governor Vetoes Threat to the Open Web
-- key: `a1a229d1a96d94bd`
-- source: EFF (independent), beat Science & Tech, published 2026-12-21T18:54:10Z
-- carried by: EFF
-- link: https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web
-- photo: https://www.eff.org/files/banner_library/icon-2019-freespeech.png
-- rule score: 7 (tier +2, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: New York’s Stealth Crawler Protection Act , a bill that would have made it impossible for automated tools to gather information from the public web without disclosing the identity and purpose of the people behind the tools, has been vetoed by Governor Kathy Hochul. We applaud this decision and what it means for the open web. As EFF and 17 other civil rights organizations wrote in a letter to Governor Hochul, this bill “threatens digital privacy, compromises the foundational architecture of the internet, and will ultimately stifle the very independent journalism it seeks to protect.” The bill targets automated tools that gather publicly available information from the internet called “stealth crawlers.” Many people associate stealth crawlers with AI, but all kinds of publicly beneficial work relies on these tools. Researchers, journalists, cybersecurity professionals, and even privacy...
-
-### 25. Cancer researcher to appeal Swedish board’s misconduct finding as another paper comes under scrutiny
-- key: `807ac0b72f520ec2`
-- source: Retraction Watch (independent), beat Science & Tech, published 2026-12-21T08:00:00Z
-- carried by: Retraction Watch
-- link: https://retractionwatch.com/2026/12/21/npof-sweden-research-misconduct-board-chandra-prakash-prasad/
-- photo: https://retractionwatch.com/wp-content/uploads/2026/12/npof-chandra-prakash-prasad.png
-- rule score: 7 (tier +2, controversy words +1, few outlets +2, fresh +1, photo +1)
-- status: Unconfirmed until checked
-- text: Sweden’s national research misconduct board has found a former researcher at Lund University guilty of misconduct for falsifying a figure in a paper about breast cancer. The board cleared his three colleagues, including his supervisor whose research is linked to a company that made drugs to treat cancer. Chandra Prakash Prasad, now at the All … Continue reading Cancer researcher to appeal Swedish board’s misconduct finding as another paper comes under scrutiny
-
-### 26. David Farber, Andrew Adderly, Michael Blaszczyk, Scott Freeze, Broad Street Capital Markets, LLC, and SRN Advisors, LLC
+### 23. David Farber, Andrew Adderly, Michael Blaszczyk, Scott Freeze, Broad Street Capital Markets, LLC, and SRN Advisors, LLC
 - key: `47208af0b11531fb`
 - source: SEC litigation releases (primary), beat Courts & Filings, published 2026-12-21T21:30:17Z
 - carried by: SEC litigation releases
@@ -315,17 +285,17 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: David Farber, Andrew Adderly, Michael Blaszczyk, Scott Freeze, Broad Street Capital Markets, LLC, and SRN Advisors, LLC
 
-### 27. We Compiled the Private School Regulations of Every State
-- key: `834e95b5270001f1`
-- source: ProPublica (investigative), beat Money & Power, published 2026-12-21T11:00:00Z
-- carried by: ProPublica
-- link: https://www.propublica.org/article/private-school-state-regulations-database
-- photo: https://www.propublica.org/wp-content/uploads/2026/12/20261130-von-platen-private-school-research-final_maxHeight_3000_maxWidth_3000.jpg?resize=2000,1333
+### 24. An Update on The Intercept's Secure Tipline
+- key: `0a7db1ef180eba08`
+- source: The Intercept (investigative), beat Money & Power, published 2026-12-21T19:33:01Z
+- carried by: The Intercept
+- link: https://theintercept.com/2026/12/21/an-update-on-the-intercepts-secure-tipline/
+- photo: https://theintercept.com/wp-content/uploads/2026/12/theintercept-banner-purple.webp?fit=600%2C300&w=2048
 - rule score: 7 (tier +3, few outlets +2, fresh +1, photo +1)
 - status: Unconfirmed until checked
-- text: The post We Compiled the Private School Regulations of Every State appeared first on ProPublica .
+- text: The only Signal tipline for The Intercept is Theintercept_tips.01. The post An Update on The Intercept’s Secure Tipline appeared first on The Intercept .
 
-### 28. U.S. Troops Get More Lenient Sentences for Sex Crimes When They're Closer to Retirement
+### 25. U.S. Troops Get More Lenient Sentences for Sex Crimes When They're Closer to Retirement
 - key: `3182a5f491947d14`
 - source: The Intercept (investigative), beat Money & Power, published 2026-12-21T11:00:00Z
 - carried by: The Intercept
@@ -335,7 +305,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: An analysis of more than 650 cases found that sexual assault convictions in the military result in less jail time for service members nearing retirement. The problem has gotten worse under Pete Hegseth. The post U.S. Troops Get More Lenient Sentences for Sex Crimes When They’re Closer to Retirement appeared first on The Intercept .
 
-### 29. How a Politically Connected Alaska Company Shaped a Law Boosting Telecom Subsidies by 65%
+### 26. How a Politically Connected Alaska Company Shaped a Law Boosting Telecom Subsidies by 65%
 - key: `f4b43c1c2b91f4f3`
 - source: ProPublica (investigative), beat Money & Power, published 2026-12-21T10:00:00Z
 - carried by: ProPublica
@@ -345,7 +315,27 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The post How a Politically Connected Alaska Company Shaped a Law Boosting Telecom Subsidies by 65% appeared first on ProPublica .
 
-### 30. Trump Pick Who Refused to Say If Women Could be Fired for Abortions Won’t Get Vote
+### 27. Victory! New York Governor Vetoes Threat to the Open Web
+- key: `a1a229d1a96d94bd`
+- source: EFF (independent), beat Science & Tech, published 2026-12-21T18:54:10Z
+- carried by: EFF
+- link: https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web
+- photo: https://www.eff.org/files/banner_library/icon-2019-freespeech.png
+- rule score: 6 (tier +2, few outlets +2, fresh +1, photo +1)
+- status: Unconfirmed until checked
+- text: New York’s Stealth Crawler Protection Act , a bill that would have made it impossible for automated tools to gather information from the public web without disclosing the identity and purpose of the people behind the tools, has been vetoed by Governor Kathy Hochul. We applaud this decision and what it means for the open web. As EFF and 17 other civil rights organizations wrote in a letter to Governor Hochul, this bill “threatens digital privacy, compromises the foundational architecture of the internet, and will ultimately stifle the very independent journalism it seeks to protect.” The bill targets automated tools that gather publicly available information from the internet called “stealth crawlers.” Many people associate stealth crawlers with AI, but all kinds of publicly beneficial work relies on these tools. Researchers, journalists, cybersecurity professionals, and even privacy...
+
+### 28. Cancer researcher to appeal Swedish board’s misconduct finding as another paper comes under scrutiny
+- key: `807ac0b72f520ec2`
+- source: Retraction Watch (independent), beat Science & Tech, published 2026-12-21T08:00:00Z
+- carried by: Retraction Watch
+- link: https://retractionwatch.com/2026/12/21/npof-sweden-research-misconduct-board-chandra-prakash-prasad/
+- photo: https://retractionwatch.com/wp-content/uploads/2026/12/npof-chandra-prakash-prasad.png
+- rule score: 6 (tier +2, controversy words +1, few outlets +2, photo +1)
+- status: Unconfirmed until checked
+- text: Sweden’s national research misconduct board has found a former researcher at Lund University guilty of misconduct for falsifying a figure in a paper about breast cancer. The board cleared his three colleagues, including his supervisor whose research is linked to a company that made drugs to treat cancer. Chandra Prakash Prasad, now at the All … Continue reading Cancer researcher to appeal Swedish board’s misconduct finding as another paper comes under scrutiny
+
+### 29. Trump Pick Who Refused to Say If Women Could be Fired for Abortions Won’t Get Vote
 - key: `361708b97f88bf7a`
 - source: The Intercept (investigative), beat Money & Power, published 2026-12-20T18:02:37Z
 - carried by: The Intercept
@@ -354,4 +344,14 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - rule score: 6 (tier +3, few outlets +2, photo +1)
 - status: Unconfirmed until checked
 - text: After a vote on Matt Zandi’s nomination was withdrawn, Trump's controversial EEOC pick will face an uphill battle in a Democratic Senate. The post Trump Pick Who Refused to Say If Women Could be Fired for Abortions Won’t Get Vote appeared first on The Intercept .
+
+### 30. FTC Order Puts Private Equity Roll-up to Sleep by Requiring U.S. Anesthesia Partners to Unwind Acquisition Spree in Texas
+- key: `54314b5e5f7e794a`
+- source: FTC (primary), beat Money & Power, published 2026-12-21T12:00:00Z
+- carried by: FTC
+- link: https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-order-puts-private-equity-roll-sleep-requiring-us-anesthesia-partners-unwind-acquisition-spree
+- photo: https://www.ftc.gov/themes/custom/ftc_uswds/img/ftc_social_share_default_en.jpg
+- rule score: 5 (tier +3, routine -2, few outlets +2, fresh +1, photo +1)
+- status: Unconfirmed until checked
+- text: The proposed order will help restore competition for anesthesia services in Texas by unwinding USAP’s decade-long acquisition spree The Federal Trade Commission secured the largest healthcare provider divestiture in recent history by requiring U.S. Anesthesia Partners (USAP), a dominant provider of anesthesia services, to unwind its massive consolidation of anesthesia services in Texas. View Press Release
 

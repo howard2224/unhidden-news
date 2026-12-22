@@ -2180,15 +2180,24 @@
       "story_stretch": null
     },
     "813": {
-      "article_basis": null,
-      "article_published": null,
+      "article_basis": "admitted by cycle, riding with its story",
+      "article_published": "2026-12-22",
       "pick_day": "2026-12-21",
       "pick_day_basis": "record picked_date",
-      "story_basis": null,
-      "story_published": null,
-      "story_stretch": null
+      "story_basis": "admitted by cycle",
+      "story_published": "2026-12-22",
+      "story_stretch": "daytime"
     },
     "816": {
+      "article_basis": null,
+      "article_published": null,
+      "pick_day": "2026-12-22",
+      "pick_day_basis": "record picked_date",
+      "story_basis": "admitted by cycle",
+      "story_published": "2026-12-22",
+      "story_stretch": "daytime"
+    },
+    "820": {
       "article_basis": null,
       "article_published": null,
       "pick_day": "2026-12-22",
@@ -2198,22 +2207,22 @@
       "story_stretch": null
     },
     "822": {
-      "article_basis": null,
-      "article_published": null,
+      "article_basis": "admitted by named catch-up, catalogue completion",
+      "article_published": "2026-12-22",
       "pick_day": "2026-12-22",
       "pick_day_basis": "record picked_date",
-      "story_basis": null,
-      "story_published": null,
-      "story_stretch": null
+      "story_basis": "admitted by cycle",
+      "story_published": "2026-12-22",
+      "story_stretch": "daytime"
     },
     "828": {
-      "article_basis": null,
-      "article_published": null,
+      "article_basis": "admitted by cycle, riding with its story",
+      "article_published": "2026-12-22",
       "pick_day": "2026-12-22",
       "pick_day_basis": "record picked_date",
-      "story_basis": null,
-      "story_published": null,
-      "story_stretch": null
+      "story_basis": "admitted by cycle",
+      "story_published": "2026-12-22",
+      "story_stretch": "daytime"
     },
     "83": {
       "article_basis": "admitted by cycle, catalogue completion",
@@ -2222,6 +2231,15 @@
       "pick_day_basis": "catalogue pick predating the picked_date field",
       "story_basis": "standing sitemap lastmod 2026-11-25T22:17:14.282Z",
       "story_published": "2026-11-25",
+      "story_stretch": null
+    },
+    "831": {
+      "article_basis": null,
+      "article_published": null,
+      "pick_day": "2026-12-22",
+      "pick_day_basis": "record picked_date",
+      "story_basis": null,
+      "story_published": null,
       "story_stretch": null
     },
     "832": {
@@ -2233,6 +2251,15 @@
       "story_published": "2026-12-22",
       "story_stretch": "overnight"
     },
+    "833": {
+      "article_basis": null,
+      "article_published": null,
+      "pick_day": "2026-12-22",
+      "pick_day_basis": "record picked_date",
+      "story_basis": null,
+      "story_published": null,
+      "story_stretch": null
+    },
     "834": {
       "article_basis": "admitted by named catch-up, catalogue completion",
       "article_published": "2026-12-22",
@@ -2241,6 +2268,33 @@
       "story_basis": "admitted by cycle",
       "story_published": "2026-12-22",
       "story_stretch": "overnight"
+    },
+    "837": {
+      "article_basis": "admitted by cycle, riding with its story",
+      "article_published": "2026-12-22",
+      "pick_day": "2026-12-22",
+      "pick_day_basis": "record picked_date",
+      "story_basis": "admitted by cycle",
+      "story_published": "2026-12-22",
+      "story_stretch": "daytime"
+    },
+    "843": {
+      "article_basis": null,
+      "article_published": null,
+      "pick_day": "2026-12-22",
+      "pick_day_basis": "record picked_date",
+      "story_basis": "admitted by cycle",
+      "story_published": "2026-12-22",
+      "story_stretch": "daytime"
+    },
+    "844": {
+      "article_basis": null,
+      "article_published": null,
+      "pick_day": "2026-12-22",
+      "pick_day_basis": "record picked_date",
+      "story_basis": "admitted by cycle",
+      "story_published": "2026-12-22",
+      "story_stretch": "daytime"
     },
     "89": {
       "article_basis": "admitted by cycle, catalogue completion",

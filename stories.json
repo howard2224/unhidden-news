@@ -177,9 +177,9 @@
     "fetched_at": "2026-12-22T06:14:23.027Z",
     "headline": "Flock will permanently delete its police plate camera audit logs from before 2025 on January 1, 2027",
     "id": 834,
-    "image_alt": "Image accompanying the story: Flock will permanently delete its police plate camera audit logs from before 2025 on January 1, 2027",
-    "image_credit": null,
-    "image_url": "https://images.unsplash.com/photo-1746570059127-26b2ad42ddbf?crop&#x3D;entropy&cs&#x3D;tinysrgb&fit&#x3D;max&fm&#x3D;jpg&ixid&#x3D;M3wxMTc3M3wwfDF8c2VhcmNofDF8fGFscHJ8ZW58MHx8fHwxNzk3ODY1MTQxfDA&ixlib&#x3D;rb-4.1.0&q&#x3D;80&w&#x3D;2000",
+    "image_alt": "A Flock Safety license plate reader camera in Edina, Minnesota, photographed 12 September 2026.",
+    "image_credit": "Tony Webster, via Wikimedia Commons",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Flock%20Safety%20License%20Plate%20Reader%20in%20Edina%2C%20Minnesota%20(55558698287).jpg?width=1280",
     "importance": 9,
     "is_blindspot": true,
     "mark": "Proven",
@@ -193,7 +193,7 @@
     "source_type": "outlet",
     "source_url": "https://www.404media.co/years-of-flock-data-is-slated-for-deletion/",
     "summary": "Flock will delete its police plate camera audit logs from before 2025 on January 1, 2027, erasing records that exposed ICE lookups and other police misuse.",
-    "verification_note": "Could not be checked to the current standard. This story's Proven mark was carried over from the earlier form of this paper, where its report named an original source, and the receipt has not been re-checked since. Treat that mark as 404 Media's claim, not our check — open the source link and check the receipt yourself."
+    "verification_note": "Checked against the 404 Media report (published December 21, 2026). On January 1, 2027, Flock will permanently delete its police plate camera audit logs dated before January 1, 2025, and under its updated policy, announced December 16, search and video audit logs will be deleted automatically after two years; until now the records were kept indefinitely. Those logs, obtained through public records requests, are what showed police performing lookups for ICE, tracking a woman who self-administered an abortion, and stalking ex-spouses. Flock says the change responds to differing state laws on plate reader data."
   },
   {
     "aim_attention": false,
@@ -205,9 +205,9 @@
     "fetched_at": "2026-12-22T06:14:08.892Z",
     "headline": "A drone strike on a car in southern Iraq kills four people, including three Iranian nationals, and Iran says it fired on a US Patriot site in Kuwait",
     "id": 832,
-    "image_alt": "Image accompanying the story: A drone strike on a car in southern Iraq kills four people, including three Iranian nationals, and Iran says it fired on a US Patriot site in Kuwait",
-    "image_credit": null,
-    "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/22/screenshot_2026-12-22_075657.png",
+    "image_alt": "A US Patriot PAC-3 launch station at an undisclosed location in Southwest Asia, file photo from 29 January 2010.",
+    "image_credit": "Tech. Sgt. Michelle Larche, U.S. Air Force, via Wikimedia Commons",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/252351%20-%20Patriot%20Missiles.jpg?width=1280",
     "importance": 9,
     "is_blindspot": true,
     "mark": "Proven",
@@ -221,7 +221,7 @@
     "source_type": "outlet",
     "source_url": "https://www.tbsnews.net/world/4-killed-drone-strike-iraq-iran-claims-attack-us-patriot-system-kuwait-airbase-1639661",
     "summary": "A drone strike in southern Iraq killed four people including three Iranians, and Iran says it fired on a US Patriot site at a Kuwait airbase in response.",
-    "verification_note": "Could not be checked to the current standard. This story's Proven mark was carried over from the earlier form of this paper, where its report named an original source, and the receipt has not been re-checked since. Treat that mark as TBS News, reporting Reuters and Al Jazeera's claim, not our check — open the source link and check the receipt yourself."
+    "verification_note": "Checked against the Reuters report carried by TBS News (December 22, 2026), with Al Jazeera reporting. A drone strike on Monday evening hit a vehicle on the Baghdad to Basra highway in al-Batha district, Dhi Qar province; Iraqi forces recovered four charred bodies, and Iran's consul general in Basra said three were Iranian nationals. A security source told Al Jazeera the strike targeted a senior Kataib Hezbollah commander; the group blamed the United States and Israel and said four of its fighters were killed, naming them. Iran's Revolutionary Guard said it fired surface-to-surface missiles at the US Patriot site at Kuwait's Ali Al Salem airbase, answering what it called a US violation of Iranian airspace near Jask; Kuwait's army said it was responding to hostile drone and missile threats and sirens sounded across the country, with no damage or casualty details given. Whether the Patriot site was hit is not confirmed by the United States or Kuwait in this reporting."
   },
   {
     "aim_attention": false,

@@ -1,6 +1,6 @@
-News pipeline: social run at 2026-12-22T17:09:24Z
+News pipeline: social run at 2026-12-22T22:23:06Z
 == social posting
-SOCIAL: queued 0 new posts, posted 0
+SOCIAL: queued 21 new posts, posted 0
 SOCIAL bluesky: OFF (switched off in pipeline/social.json; also waiting for repo secrets: BLUESKY_HANDLE, BLUESKY_APP_PASSWORD)
 SOCIAL x: OFF (switched off in pipeline/social.json)
 SOCIAL facebook: OFF (switched off in pipeline/social.json; also waiting for repo secrets: FACEBOOK_PAGE_TOKEN)

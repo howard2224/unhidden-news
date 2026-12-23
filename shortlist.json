@@ -1,27 +1,27 @@
 {
-  "shortlist_id": "2026-12-23T17:12Z",
-  "made_at": "2026-12-23T17:12:14Z",
+  "shortlist_id": "2026-12-23T22:50Z",
+  "made_at": "2026-12-23T22:50:32Z",
   "pick_count": 12,
   "how_to_pick": "Read PICKS.md on the main branch. Pick up to pick_count stories, best first, write picks.json on the news-picks branch, add a line to PICKS-LOG.md there, push.",
-  "candidate_count": 251,
+  "candidate_count": 252,
   "candidates": [
     {
-      "key": "5a729bd620bce893",
-      "title": "2027 Politics Watch: Court rulings unsettle governorship tickets in Kano, Gombe, Niger",
-      "text": "Four nominees affected by court rulings appeared on INEC’s Gombe and Niger governorship lists on 22 December. A PREMIUM TIMES investigation found that Peter Obi omitted interests in 12 companies from his 2006 and 2010 asset declarations The post 2027 Politics Watch: Court rulings unsettle governorship tickets in Kano, Gombe, Niger appeared first on Premium Times Nigeria .",
+      "key": "158d35a365dd793f",
+      "title": "Bench Warrant: Armed operatives surround Jimmy Odukoya’s Lagos residence",
+      "text": "The operation came a day after the cleric asked the presiding judge to withdraw from the case and sought to have the warrant suspended. The post Bench Warrant: Armed operatives surround Jimmy Odukoya’s Lagos residence appeared first on Premium Times Nigeria .",
       "source": "Premium Times",
       "source_kind": "ground",
       "beat": "World & Underreported",
-      "published": "2026-12-23T10:43:26Z",
-      "url": "https://www.premiumtimesng.com/politics/934342-2027-politics-watch-court-rulings-unsettle-governorship-tickets-in-kano-gombe-niger.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2023/10/Symbol-of-law-and-justice-1.jpg",
+      "published": "2026-12-23T16:59:50Z",
+      "url": "https://www.premiumtimesng.com/entertainment/naija-fashion/934408-bench-warrant-armed-operatives-surround-jimmy-odukoyas-lagos-residence.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/12/Jimmy-Odukoya-.png",
       "carried_by": [
         "Premium Times"
       ],
-      "rule_score": 12,
+      "rule_score": 11,
       "why_ranked": {
         "tier": 4,
-        "controversy words": 3,
+        "controversy words": 2,
         "few outlets": 2,
         "fresh": 2,
         "photo": 1
@@ -62,15 +62,15 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "1bfe424d0fe4f09e",
-      "title": "Navy dismantles another 5 illegal refining sites in Rivers",
-      "text": "An official said the sites uncovered earlier contained an estimated 149,000 litres of suspected stolen crude oil and illegally refined petrol. The post Navy dismantles another 5 illegal refining sites in Rivers appeared first on Premium Times Nigeria .",
+      "key": "5a729bd620bce893",
+      "title": "2027 Politics Watch: Court rulings unsettle governorship tickets in Kano, Gombe, Niger",
+      "text": "Four nominees affected by court rulings appeared on INEC’s Gombe and Niger governorship lists on 22 December. A PREMIUM TIMES investigation found that Peter Obi omitted interests in 12 companies from his 2006 and 2010 asset declarations The post 2027 Politics Watch: Court rulings unsettle governorship tickets in Kano, Gombe, Niger appeared first on Premium Times Nigeria .",
       "source": "Premium Times",
       "source_kind": "ground",
       "beat": "World & Underreported",
-      "published": "2026-12-22T19:25:39Z",
-      "url": "https://www.premiumtimesng.com/regional/south-south-regional/934259-navy-dismantles-another-5-illegal-refining-sites-in-rivers.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2024/03/Illegal-Refining-Sites.png",
+      "published": "2026-12-23T10:43:26Z",
+      "url": "https://www.premiumtimesng.com/politics/934342-2027-politics-watch-court-rulings-unsettle-governorship-tickets-in-kano-gombe-niger.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2023/10/Symbol-of-law-and-justice-1.jpg",
       "carried_by": [
         "Premium Times"
       ],
@@ -118,15 +118,15 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "158d35a365dd793f",
-      "title": "Bench Warrant: Armed operatives surround Jimmy Odukoya’s Lagos residence",
-      "text": "The operation came a day after the cleric asked the presiding judge to withdraw from the case and sought to have the warrant suspended. The post Bench Warrant: Armed operatives surround Jimmy Odukoya’s Lagos residence appeared first on Premium Times Nigeria .",
+      "key": "3b27126ed076e248",
+      "title": "ADC heads to Supreme Court to challenge nullification of David Mark’s leadership",
+      "text": "The ADC says it will challenge the Court of Appeal’s findings on David Mark’s leadership at the Supreme Court, maintaining that the judgement did not invalidate its candidates’ nominations. The post ADC heads to Supreme Court to challenge nullification of David Mark’s leadership appeared first on Premium Times Nigeria .",
       "source": "Premium Times",
       "source_kind": "ground",
       "beat": "World & Underreported",
-      "published": "2026-12-23T16:59:50Z",
-      "url": "https://www.premiumtimesng.com/entertainment/naija-fashion/934408-bench-warrant-armed-operatives-surround-jimmy-odukoyas-lagos-residence.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/12/Jimmy-Odukoya-.png",
+      "published": "2026-12-23T21:10:10Z",
+      "url": "https://www.premiumtimesng.com/news/headlines/934464-adc-heads-to-supreme-court-to-challenge-nullification-of-david-marks-leadership.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/11/WhatsApp-Image-2026-11-05-at-13.09.21.jpeg",
       "carried_by": [
         "Premium Times"
       ],
@@ -146,136 +146,133 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "2d2a56925ad044d7",
-      "title": "Ministry sets up meeting with 5 dismissed academics and Utem, Rafizi calls for independent probe",
-      "text": "Comprehensive explanation sought over controversy, says deputy minister.",
-      "source": "Malaysiakini",
+      "key": "1bfe424d0fe4f09e",
+      "title": "Navy dismantles another 5 illegal refining sites in Rivers",
+      "text": "An official said the sites uncovered earlier contained an estimated 149,000 litres of suspected stolen crude oil and illegally refined petrol. The post Navy dismantles another 5 illegal refining sites in Rivers appeared first on Premium Times Nigeria .",
+      "source": "Premium Times",
       "source_kind": "ground",
       "beat": "World & Underreported",
-      "published": "2026-12-23T08:16:16Z",
-      "url": "https://www.malaysiakini.com/news/917069-ministry-sets-up-meeting-with-5-dismissed-academics-and-utem-rafizi-calls-for-independent-probe",
-      "image_url": "https://s.malaysiakini.com/i/GSovc2wVTdQteqOwuvXFw1Q8ebw=/900x0/filters:strip_exif()/file/attachments/orphans/4553445343435_263449.jpg",
+      "published": "2026-12-22T19:25:39Z",
+      "url": "https://www.premiumtimesng.com/regional/south-south-regional/934259-navy-dismantles-another-5-illegal-refining-sites-in-rivers.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2024/03/Illegal-Refining-Sites.png",
       "carried_by": [
-        "Malaysiakini"
+        "Premium Times"
       ],
       "rule_score": 10,
       "why_ranked": {
         "tier": 4,
-        "controversy words": 1,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "c9a03b5ff72b5bc5",
-      "title": "Shuhaily barred from police duty, court told; assault case set for Jan 21 mention",
-      "text": "The ex-border agency chief has been placed on interdiction from duty since his transfer back to the police.",
-      "source": "Malaysiakini",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-23T06:38:40Z",
-      "url": "https://www.malaysiakini.com/news/917061-ex-mcba-chief-barred-from-duty-court-told-assault-case-set-for-jan-21-mention",
-      "image_url": "https://s.malaysiakini.com/i/jtQKLj2CNCherfWGEqeZIUDoi-4=/900x0/filters:strip_exif()/file/attachments/orphans/KellyMordend2sd_470909.png",
-      "carried_by": [
-        "Malaysiakini"
-      ],
-      "rule_score": 10,
-      "why_ranked": {
-        "tier": 4,
-        "controversy words": 1,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "53823dad9ae82ea8",
-      "title": "FACT CHECK: Sara Duterte can’t run for president in 2028",
-      "text": "A viral video takes out of context a remark made by Senator Chiz Escudero before the impeachment court’s verdict; contrary to the claim, Duterte is perpetually barred from holding public office",
-      "source": "Rappler",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-23T06:19:47Z",
-      "url": "https://www.rappler.com/newsbreak/fact-check/sara-duterte-cannot-run-president-2028/",
-      "image_url": "https://www.rappler.com/tachyon/2026/12/fact-check-inline-01-1.jpg",
-      "carried_by": [
-        "Rappler"
-      ],
-      "rule_score": 10,
-      "why_ranked": {
-        "tier": 4,
-        "controversy words": 1,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "d08b3a34e157216c",
-      "title": "[Dash of SAS] The verbal castration of Rodrigo Duterte",
-      "text": "Rodrigo Duterte shamed, punished, and ruled with his words. Now, at the International Criminal Court in The Hague, he sits mute",
-      "source": "Rappler",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-23T05:22:45Z",
-      "url": "https://www.rappler.com/voices/thought-leaders/dash-of-sas-verbal-castration-rodrigo-duterte-icc/",
-      "image_url": "https://www.rappler.com/tachyon/2026/02/pro-duterte-rally-supreme-court-february-23-2026-002-scaled.jpg",
-      "carried_by": [
-        "Rappler"
-      ],
-      "rule_score": 10,
-      "why_ranked": {
-        "tier": 4,
-        "controversy words": 1,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "e83feb25999a0528",
-      "title": "CHILE: Environmental Emergency – Los Bronces Mine, Chile",
-      "text": "Country: Chile Source: UN Resident Coordinator in Chile Please refer to the attached file. Date: 22 December 2026 Reporting cut-off: Morning, 22 December 2026 Location: Metropolitan Region of Santiago, Chile Incident: Mining-related water contamination affecting the Estero San Francisco and Río Mapocho Anglo American Sur S.A. – Los Bronces Mine Overview An environmental emergency originating at Anglo American’s Los Bronces copper mine has resulted in repeated discharges of mining-process solutions containing dissolved metals into the Estero San Francisco, a tributary of the Río Mapocho. The initial incident occurred on 25 November 2026, reportedly following an electrical failure affecting pumping and containment systems during exceptional snowmelt. Subsequent leaks and discharges, including a further significant incident on 19 December, have prolonged the emergency. As of 22 December,...",
-      "source": "ReliefWeb",
-      "source_kind": "primary",
-      "beat": "World & Underreported",
-      "published": "2026-12-22T21:33:36Z",
-      "url": "https://reliefweb.int/report/chile/chile-environmental-emergency-los-bronces-mine-chile",
-      "image_url": "https://reliefweb.int/sites/default/files/styles/large/public/previews/2c/c4/2cc4fb68-0fb6-450c-bab9-e0f17c5cb5b0.png",
-      "carried_by": [
-        "ReliefWeb"
-      ],
-      "rule_score": 10,
-      "why_ranked": {
-        "tier": 3,
         "controversy words": 3,
         "few outlets": 2,
-        "fresh": 1,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "da5d63a8c768449b",
+      "title": "In rare ruling, court orders INEC to delist opposition candidates",
+      "text": "In a judgement delivered on Monday, Justice Abdullahi Dan-Ige held that the candidates, whose names were absent from their respective political parties’ membership registers, were ineligible to contest the elections The post In rare ruling, court orders INEC to delist opposition candidates appeared first on Premium Times Nigeria .",
+      "source": "Premium Times",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-22T09:39:53Z",
+      "url": "https://www.premiumtimesng.com/news/more-news/934124-in-rare-ruling-court-orders-inec-to-delist-opposition-candidates.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2024/09/dbeb06775e94f412f2056499a07c0168.jpg",
+      "carried_by": [
+        "Premium Times"
+      ],
+      "rule_score": 10,
+      "why_ranked": {
+        "tier": 4,
+        "controversy words": 3,
+        "few outlets": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "33b7d386129a3b31",
+      "title": "High Court grants RM30k bail each to three teachers in SPM leak case",
+      "text": "Judge sets nine additional conditions, stresses that charges remain and the trial will proceed.",
+      "source": "Malaysiakini",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-22T02:30:06Z",
+      "url": "https://www.malaysiakini.com/news/916974-high-court-grants-rm30k-bail-each-to-three-teachers-in-spm-leak-case",
+      "image_url": "https://s.malaysiakini.com/i/i6VPiKFciKeNMgxu41SJ8bwLyd0=/900x0/filters:strip_exif()/file/attachments/orphans/3individuals1_374533.jpg",
+      "carried_by": [
+        "Malaysiakini"
+      ],
+      "rule_score": 10,
+      "why_ranked": {
+        "tier": 4,
+        "controversy words": 3,
+        "few outlets": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "7ec8f53bae16a6bb",
+      "title": "Meeting the Moment: A Secure Internet Is a Free Internet",
+      "text": "Even if you’ve only been half-paying attention, you know this has been a landmark year in computer security. We’ve seen days-long outages , the discovery of more critical security bugs than anyone knows what to do with, another round of compromised Android devices available for purchase at major retailers like Amazon, and zero-click spyware delivered through behavioral ads . These issues are only going to get more prevalent in the coming year, but EFF is here to explain what is going on, build tools to help you protect yourself, and cut through the hyperbole to deliver sensible advice. Computer security is the linchpin of so much of how we interact with the internet. It protects our personal privacy, allows us to shop online without fear of identity theft, safeguards our ability to speak anonymously, speak privately, speak without censorship, and so much more. If these issues are...",
+      "source": "EFF",
+      "source_kind": "independent",
+      "beat": "Science & Tech",
+      "published": "2026-12-23T17:50:27Z",
+      "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-secure-internet-free-internet",
+      "image_url": "https://www.eff.org/files/banner_library/2027-year-review-banners-meetingthemoment1_security.jpg",
+      "carried_by": [
+        "EFF"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 2,
+        "controversy words": 2,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "9780027f392c2924",
+      "title": "Appeals Court Affirms Compensation Owed for Arlington National Cemetery Expansion",
+      "text": "This week, an appeals court affirmed a decision on the amount of compensation owed for the expansion of Arlington National Cemetery, concluding that new roadways being built by the United States constitute full payment for property taken from Arlington County. The taking supports the broader Arlington National Cemetery Southern Expansion Project that will increase the cemetery’s burial capacity by approximately 80,000.",
+      "source": "U.S. Department of Justice",
+      "source_kind": "primary",
+      "beat": "Courts & Filings",
+      "published": "2026-12-23T12:00:00Z",
+      "url": "https://www.justice.gov/opa/pr/appeals-court-affirms-compensation-owed-arlington-national-cemetery-expansion",
+      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
+      "carried_by": [
+        "U.S. Department of Justice"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 1,
+        "few outlets": 2,
+        "fresh": 2,
         "photo": 1
       },
       "found_by": "feed",
@@ -342,21 +339,22 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "5756d9f4808807a1",
-      "title": "Beautiful bird photos inside",
-      "text": "Stunning photos of the ecosystem conservationists say is threatened by the newest SpaceX data center, and more.",
-      "source": "404 Media",
-      "source_kind": "investigative",
-      "beat": "Science & Tech",
-      "published": "2026-12-23T15:53:59Z",
-      "url": "https://www.404media.co/beautiful-bird-photos-inside/",
-      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/Ponders-404Media-SpaceX-Wilcox-3032-1.jpg",
+      "key": "75176b3d7f73754e",
+      "title": "Fountain of Life Church says police invited Jimmy Odukoya, didn’t arrest him",
+      "text": "Board secretary Taiwo Akinlami said officers visited the senior pastor’s residence on Wednesday. The post Fountain of Life Church says police invited Jimmy Odukoya, didn’t arrest him appeared first on Premium Times Nigeria .",
+      "source": "Premium Times",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-23T20:50:16Z",
+      "url": "https://www.premiumtimesng.com/entertainment/naija-fashion/934461-fountain-of-life-church-says-police-invited-jimmy-odukoya-didnt-arrest-him.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/12/Jimmy-Odukoya.jpg",
       "carried_by": [
-        "404 Media"
+        "Premium Times"
       ],
-      "rule_score": 8,
+      "rule_score": 10,
       "why_ranked": {
-        "tier": 3,
+        "tier": 4,
+        "hidden words": 1,
         "few outlets": 2,
         "fresh": 2,
         "photo": 1
@@ -369,21 +367,21 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "9780027f392c2924",
-      "title": "Appeals Court Affirms Compensation Owed for Arlington National Cemetery Expansion",
-      "text": "This week, an appeals court affirmed a decision on the amount of compensation owed for the expansion of Arlington National Cemetery, concluding that new roadways being built by the United States constitute full payment for property taken from Arlington County. The taking supports the broader Arlington National Cemetery Southern Expansion Project that will increase the cemetery’s burial capacity by approximately 80,000.",
-      "source": "U.S. Department of Justice",
-      "source_kind": "primary",
-      "beat": "Courts & Filings",
-      "published": "2026-12-23T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/appeals-court-affirms-compensation-owed-arlington-national-cemetery-expansion",
-      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
+      "key": "9f13e73018109594",
+      "title": "Police press ahead with Pastor Bolaji Idowu investigation despite Obinna’s U-turn",
+      "text": "Commissioner Tijani Fatai said the investigation would reach a logical conclusion and its outcome would be disclosed publicly. The post Police press ahead with Pastor Bolaji Idowu investigation despite Obinna’s U-turn appeared first on Premium Times Nigeria .",
+      "source": "Premium Times",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-23T16:52:39Z",
+      "url": "https://www.premiumtimesng.com/entertainment/naija-fashion/934406-police-press-ahead-with-pastor-bolaji-idowu-investigation-despite-obinnas-u-turn.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/12/Bolaji-Idowu-PHOTO-CREDIT_-his-X-handle-1.jpg",
       "carried_by": [
-        "U.S. Department of Justice"
+        "Premium Times"
       ],
-      "rule_score": 9,
+      "rule_score": 10,
       "why_ranked": {
-        "tier": 3,
+        "tier": 4,
         "controversy words": 1,
         "few outlets": 2,
         "fresh": 2,
@@ -397,15 +395,15 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "1064eb2671670078",
-      "title": "This Is Where Elon Musk Wants To Put the Next SpaceX Data Center",
-      "text": "In photos and video: Arizona's Willcox Playa and migrating Sandhill cranes are at the center of a controversy surrounding the newest proposed SpaceX data center project.",
+      "key": "5756d9f4808807a1",
+      "title": "Beautiful bird photos inside",
+      "text": "Stunning photos of the ecosystem conservationists say is threatened by the newest SpaceX data center, and more.",
       "source": "404 Media",
       "source_kind": "investigative",
       "beat": "Science & Tech",
-      "published": "2026-12-23T14:41:02Z",
-      "url": "https://www.404media.co/willcox-playa-arizona-sandhill-cranes-spacex-data-center-colossus-3/",
-      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/Ponders-404Media-SpaceX-Wilcox-2074.jpg",
+      "published": "2026-12-23T15:53:59Z",
+      "url": "https://www.404media.co/beautiful-bird-photos-inside/",
+      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/Ponders-404Media-SpaceX-Wilcox-3032-1.jpg",
       "carried_by": [
         "404 Media"
       ],
@@ -451,24 +449,50 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "14b6097d77b069cb",
-      "title": "Section 702: Reauthorized But Still Needs a Warrant Requirement",
-      "text": "Days before it adjourned for the year, Congress passed a short-term reauthorization of Section 702 of the Foreign Intelligence Surveillance Act (FISA) , the invasive spying program that sweeps up the emails, texts, and other online communications of millions of Americans . The extension allows mass collection of private communications under Section 702 to continue operating until June 7, 2027, giving lawmakers more time to engage in substantial negotiations once the new Congress begins in January. Even with the added provision of a transparency report, this short-term extension still does not provide the much-needed reforms we’ve been demanding. The program expired in in June of 2026 , in large part because lawmakers were locked in a stalemate over whether domestic law enforcement should be required to get a warrant to query and read the private communications collected from Americans....",
-      "source": "EFF",
-      "source_kind": "independent",
+      "key": "1064eb2671670078",
+      "title": "This Is Where Elon Musk Wants To Put the Next SpaceX Data Center",
+      "text": "In photos and video: Arizona's Willcox Playa and migrating Sandhill cranes are at the center of a controversy surrounding the newest proposed SpaceX data center project.",
+      "source": "404 Media",
+      "source_kind": "investigative",
       "beat": "Science & Tech",
-      "published": "2026-12-22T21:32:12Z",
-      "url": "https://www.eff.org/deeplinks/2026/12/section-702-reauthorized-still-needs-warrant-requirement",
-      "image_url": "https://www.eff.org/files/banner_library/reform-702-2026-1a.jpg",
+      "published": "2026-12-23T14:41:02Z",
+      "url": "https://www.404media.co/willcox-playa-arizona-sandhill-cranes-spacex-data-center-colossus-3/",
+      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/Ponders-404Media-SpaceX-Wilcox-2074.jpg",
       "carried_by": [
-        "EFF"
+        "404 Media"
       ],
       "rule_score": 8,
       "why_ranked": {
-        "tier": 2,
-        "controversy words": 2,
+        "tier": 3,
         "few outlets": 2,
-        "fresh": 1,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "8a235378aa591278",
+      "title": "Kathy Hochul Is on the Verge of Gutting Her Data Center Moratorium",
+      "text": "The New York governor campaigned on pausing data centers but has pushed for amendments to weaken the ban. The post Kathy Hochul Is on the Verge of Gutting Her Data Center Moratorium appeared first on The Intercept .",
+      "source": "The Intercept",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2026-12-23T19:31:04Z",
+      "url": "https://theintercept.com/2026/12/23/kathy-hochul-data-center-moratorium-new-york/",
+      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2302980596-e1798054437709.jpg?fit=4000%2C2000",
+      "carried_by": [
+        "The Intercept"
+      ],
+      "rule_score": 8,
+      "why_ranked": {
+        "tier": 3,
+        "few outlets": 2,
+        "fresh": 2,
         "photo": 1
       },
       "found_by": "feed",
@@ -560,33 +584,6 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "f4a5bea5ee8c4c7d",
-      "title": "One Year Later, the Devastation Dealt by ICE’s Operation Metro Surge Remains “Incalculable”",
-      "text": "The post One Year Later, the Devastation Dealt by ICE’s Operation Metro Surge Remains “Incalculable” appeared first on ProPublica .",
-      "source": "ProPublica",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-23T10:00:00Z",
-      "url": "https://www.propublica.org/article/operation-metro-surge-minnesota-one-year-of-devastation",
-      "image_url": "https://www.propublica.org/wp-content/uploads/2026/12/Raul-Sermeno-05-SOCIAL_preview_maxWidth_3000_maxHeight_3000_ppi_72_embedColorProfile_true_quality_95.jpg?w=1200",
-      "carried_by": [
-        "ProPublica"
-      ],
-      "rule_score": 8,
-      "why_ranked": {
-        "tier": 3,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
       "key": "64bbb103edec5800",
       "title": "Dual Israeli and Russian National Pleads Guilty to Laundering Proceeds of Nearly $3M Virtual Currency Heist",
       "text": "Alexander Gurevich, 49, a dual Israeli and Russian national, pleaded guilty in the Northern District of California to three counts of money laundering related to his exploitation of the Nomad Bridge’s self-executing computer program, also known as a smart contract, to steal $2.89 million in virtual currency.",
@@ -595,115 +592,6 @@
       "beat": "Courts & Filings",
       "published": "2026-12-22T12:00:00Z",
       "url": "https://www.justice.gov/opa/pr/dual-israeli-and-russian-national-pleads-guilty-laundering-proceeds-nearly-3m-virtual",
-      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
-      "carried_by": [
-        "U.S. Department of Justice"
-      ],
-      "rule_score": 7,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 1,
-        "few outlets": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "d486920e8832860f",
-      "title": "EFF to 8th Circuit: South Dakota Law Criminalizing Online Abortion Speech is Unlawful and Unconstitutional",
-      "text": "In a world where access to abortion is under attack, the internet has become one of the last places many people can turn for safe, accurate information about reproductive healthcare. This month, EFF joined the Digital Defense Fund (DDF) in filing a friend-of-the-court brief to protect that information lifeline. The brief, submitted to the U.S. Court of Appeals for the Eighth Circuit in Mayday Health v. Rhoden , argues that enforcing a South Dakota law against “advertising” information about abortion would violate Section 230 of the Communications Decency Act and the First Amendment. The law, H.B. 1274 , threatens the online speech rights of advocacy and education groups who provide information and resources about reproductive healthcare. The law makes it a felony to “dispense, distribute, sell, or advertise ” anything for the purpose of “an unlawful abortion.” South Dakota wants to...",
-      "source": "EFF",
-      "source_kind": "independent",
-      "beat": "Science & Tech",
-      "published": "2026-12-22T22:04:26Z",
-      "url": "https://www.eff.org/deeplinks/2026/12/eff-8th-circuit-south-dakota-law-criminalizing-online-abortion-speech-unlawful-and",
-      "image_url": "https://www.eff.org/files/banner_library/04_stopcensoringabortion-07.png",
-      "carried_by": [
-        "EFF"
-      ],
-      "rule_score": 7,
-      "why_ranked": {
-        "tier": 2,
-        "controversy words": 1,
-        "few outlets": 2,
-        "fresh": 1,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "15c5c275041a0556",
-      "title": "Justice Department Files Statement of Interest Explaining that Seed Patents Do Not Shield Anticompetitive Conduct from Antitrust Scrutiny",
-      "text": "Today, the Justice Department filed a statement of interest in Latham Quality, Inc. v. Bayer AG, et al. , pending in the U.S. District Court for the Eastern District of Missouri. The statement of interest calls for an interpretation of antitrust law that protects competition in the seed industry by requiring antitrust examination of a defendant’s conduct, notwithstanding its intellectual property rights.",
-      "source": "U.S. Department of Justice",
-      "source_kind": "primary",
-      "beat": "Courts & Filings",
-      "published": "2026-12-22T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/justice-department-files-statement-interest-explaining-seed-patents-do-not-shield",
-      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
-      "carried_by": [
-        "U.S. Department of Justice"
-      ],
-      "rule_score": 7,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 1,
-        "few outlets": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "8468ee9088051583",
-      "title": "In This Challenge, We All Win",
-      "text": "We are at an inflection point of extraordinary technological possibility and peril— exactly what EFF was purpose-built to tackle. All we need is you on our side. Donate TODAY Join THE MOVEMENT FOR PRIVACY & FREE EXPRESSION Donate to EFF by December 31 and you’ll help unlock Year-End Challenge grants from EFF’s Board of Directors. As the number of members grows, EFF gets a series of challenge grants that grow larger after each milestone. Your participation brings us closer to the final goal of 4,000 year-end supporters and a potential grant of $20,000! Stand up and be counted when you join EFF. Supporters like you allow EFF to intervene with singular expertise and deliver major wins where they matter most for your privacy and free expression. This year alone, the EFF team: Filed lawsuits and backed communities across the country to turn concerns about Flock surveillance into organized...",
-      "source": "EFF",
-      "source_kind": "independent",
-      "beat": "Science & Tech",
-      "published": "2026-12-22T08:06:07Z",
-      "url": "https://www.eff.org/deeplinks/2026/12/challenge-we-all-win",
-      "image_url": "https://www.eff.org/files/banner_library/year-end-v1.gif",
-      "carried_by": [
-        "EFF"
-      ],
-      "rule_score": 7,
-      "why_ranked": {
-        "tier": 2,
-        "controversy words": 2,
-        "few outlets": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "9a19852752c96487",
-      "title": "Minnesota Man Pleads Guilty to $3.4M Conspiracy to Defraud Medicaid Housing Services Program",
-      "text": "A Minnesota man pleaded guilty today to a $3.4 million conspiracy to defraud the Minnesota Medicaid Housing Services (HSS) program, a Medicaid health care benefit program designed to help people with disabilities and addictions find and maintain housing. This case is part of an ongoing collaboration between the U.S. Attorney’s Office for the District of Minnesota and the Health Care Fraud Strike Force to combat prolific fraud on government programs in Minnesota and marks the 19th conviction in 2026.",
-      "source": "U.S. Department of Justice",
-      "source_kind": "primary",
-      "beat": "Courts & Filings",
-      "published": "2026-12-22T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/minnesota-man-pleads-guilty-34m-conspiracy-defraud-medicaid-housing-services-program",
       "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
       "carried_by": [
         "U.S. Department of Justice"
@@ -750,6 +638,169 @@
       "confirmation": "Unconfirmed"
     },
     {
+      "key": "15c5c275041a0556",
+      "title": "Justice Department Files Statement of Interest Explaining that Seed Patents Do Not Shield Anticompetitive Conduct from Antitrust Scrutiny",
+      "text": "Today, the Justice Department filed a statement of interest in Latham Quality, Inc. v. Bayer AG, et al. , pending in the U.S. District Court for the Eastern District of Missouri. The statement of interest calls for an interpretation of antitrust law that protects competition in the seed industry by requiring antitrust examination of a defendant’s conduct, notwithstanding its intellectual property rights.",
+      "source": "U.S. Department of Justice",
+      "source_kind": "primary",
+      "beat": "Courts & Filings",
+      "published": "2026-12-22T12:00:00Z",
+      "url": "https://www.justice.gov/opa/pr/justice-department-files-statement-interest-explaining-seed-patents-do-not-shield",
+      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
+      "carried_by": [
+        "U.S. Department of Justice"
+      ],
+      "rule_score": 7,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 1,
+        "few outlets": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "14b6097d77b069cb",
+      "title": "Section 702: Reauthorized But Still Needs a Warrant Requirement",
+      "text": "Days before it adjourned for the year, Congress passed a short-term reauthorization of Section 702 of the Foreign Intelligence Surveillance Act (FISA) , the invasive spying program that sweeps up the emails, texts, and other online communications of millions of Americans . The extension allows mass collection of private communications under Section 702 to continue operating until June 7, 2027, giving lawmakers more time to engage in substantial negotiations once the new Congress begins in January. Even with the added provision of a transparency report, this short-term extension still does not provide the much-needed reforms we’ve been demanding. The program expired in in June of 2026 , in large part because lawmakers were locked in a stalemate over whether domestic law enforcement should be required to get a warrant to query and read the private communications collected from Americans....",
+      "source": "EFF",
+      "source_kind": "independent",
+      "beat": "Science & Tech",
+      "published": "2026-12-22T21:32:12Z",
+      "url": "https://www.eff.org/deeplinks/2026/12/section-702-reauthorized-still-needs-warrant-requirement",
+      "image_url": "https://www.eff.org/files/banner_library/reform-702-2026-1a.jpg",
+      "carried_by": [
+        "EFF"
+      ],
+      "rule_score": 7,
+      "why_ranked": {
+        "tier": 2,
+        "controversy words": 2,
+        "few outlets": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "9a19852752c96487",
+      "title": "Minnesota Man Pleads Guilty to $3.4M Conspiracy to Defraud Medicaid Housing Services Program",
+      "text": "A Minnesota man pleaded guilty today to a $3.4 million conspiracy to defraud the Minnesota Medicaid Housing Services (HSS) program, a Medicaid health care benefit program designed to help people with disabilities and addictions find and maintain housing. This case is part of an ongoing collaboration between the U.S. Attorney’s Office for the District of Minnesota and the Health Care Fraud Strike Force to combat prolific fraud on government programs in Minnesota and marks the 19th conviction in 2026.",
+      "source": "U.S. Department of Justice",
+      "source_kind": "primary",
+      "beat": "Courts & Filings",
+      "published": "2026-12-22T12:00:00Z",
+      "url": "https://www.justice.gov/opa/pr/minnesota-man-pleads-guilty-34m-conspiracy-defraud-medicaid-housing-services-program",
+      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
+      "carried_by": [
+        "U.S. Department of Justice"
+      ],
+      "rule_score": 7,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 1,
+        "few outlets": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "8468ee9088051583",
+      "title": "In This Challenge, We All Win",
+      "text": "We are at an inflection point of extraordinary technological possibility and peril— exactly what EFF was purpose-built to tackle. All we need is you on our side. Donate TODAY Join THE MOVEMENT FOR PRIVACY & FREE EXPRESSION Donate to EFF by December 31 and you’ll help unlock Year-End Challenge grants from EFF’s Board of Directors. As the number of members grows, EFF gets a series of challenge grants that grow larger after each milestone. Your participation brings us closer to the final goal of 4,000 year-end supporters and a potential grant of $20,000! Stand up and be counted when you join EFF. Supporters like you allow EFF to intervene with singular expertise and deliver major wins where they matter most for your privacy and free expression. This year alone, the EFF team: Filed lawsuits and backed communities across the country to turn concerns about Flock surveillance into organized...",
+      "source": "EFF",
+      "source_kind": "independent",
+      "beat": "Science & Tech",
+      "published": "2026-12-22T08:06:07Z",
+      "url": "https://www.eff.org/deeplinks/2026/12/challenge-we-all-win",
+      "image_url": "https://www.eff.org/files/banner_library/year-end-v1.gif",
+      "carried_by": [
+        "EFF"
+      ],
+      "rule_score": 7,
+      "why_ranked": {
+        "tier": 2,
+        "controversy words": 2,
+        "few outlets": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "83e515549bb19554",
+      "title": "Justice Department Secures $1.2M Settlement in Sexual Harassment Lawsuit Against Illinois Landlord",
+      "text": "The Justice Department announced today that Washington, Illinois resident Michael DeWitte, the owner of more than 100 residential rental properties in and around Peoria, Illinois, has agreed to pay $1.2 million to resolve a lawsuit alleging that he sexually harassed female tenants at his properties in violation of the Fair Housing Act.",
+      "source": "U.S. Department of Justice",
+      "source_kind": "primary",
+      "beat": "Courts & Filings",
+      "published": "2026-12-22T12:00:00Z",
+      "url": "https://www.justice.gov/opa/pr/justice-department-secures-12m-settlement-sexual-harassment-lawsuit-against-illinois",
+      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
+      "carried_by": [
+        "U.S. Department of Justice"
+      ],
+      "rule_score": 6,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 2,
+        "routine": -2,
+        "few outlets": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "d486920e8832860f",
+      "title": "EFF to 8th Circuit: South Dakota Law Criminalizing Online Abortion Speech is Unlawful and Unconstitutional",
+      "text": "In a world where access to abortion is under attack, the internet has become one of the last places many people can turn for safe, accurate information about reproductive healthcare. This month, EFF joined the Digital Defense Fund (DDF) in filing a friend-of-the-court brief to protect that information lifeline. The brief, submitted to the U.S. Court of Appeals for the Eighth Circuit in Mayday Health v. Rhoden , argues that enforcing a South Dakota law against “advertising” information about abortion would violate Section 230 of the Communications Decency Act and the First Amendment. The law, H.B. 1274 , threatens the online speech rights of advocacy and education groups who provide information and resources about reproductive healthcare. The law makes it a felony to “dispense, distribute, sell, or advertise ” anything for the purpose of “an unlawful abortion.” South Dakota wants to...",
+      "source": "EFF",
+      "source_kind": "independent",
+      "beat": "Science & Tech",
+      "published": "2026-12-22T22:04:26Z",
+      "url": "https://www.eff.org/deeplinks/2026/12/eff-8th-circuit-south-dakota-law-criminalizing-online-abortion-speech-unlawful-and",
+      "image_url": "https://www.eff.org/files/banner_library/04_stopcensoringabortion-07.png",
+      "carried_by": [
+        "EFF"
+      ],
+      "rule_score": 6,
+      "why_ranked": {
+        "tier": 2,
+        "controversy words": 1,
+        "few outlets": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
       "key": "3657ad1c71627972",
       "title": "Sung Moo Cho",
       "text": "Sung Moo Cho",
@@ -762,63 +813,10 @@
       "carried_by": [
         "SEC litigation releases"
       ],
-      "rule_score": 6,
+      "rule_score": 5,
       "why_ranked": {
         "tier": 3,
-        "few outlets": 2,
-        "fresh": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "aff98a6cfd4f23de",
-      "title": "Please Stop Talking to Me with AI",
-      "text": "Even my Signal account, an island away from AI, is now inundated with people using AI to talk to me.",
-      "source": "404 Media",
-      "source_kind": "investigative",
-      "beat": "Science & Tech",
-      "published": "2026-12-22T14:00:00Z",
-      "url": "https://www.404media.co/please-stop-talking-to-me-with-ai/",
-      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/curated-lifestyle-BSRUE4NDsgY-unsplash.jpg",
-      "carried_by": [
-        "404 Media"
-      ],
-      "rule_score": 6,
-      "why_ranked": {
-        "tier": 3,
-        "few outlets": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "84d62a9a39b82384",
-      "title": "Leonela M. Duarte",
-      "text": "Leonela M. Duarte",
-      "source": "SEC litigation releases",
-      "source_kind": "primary",
-      "beat": "Courts & Filings",
-      "published": "2026-12-22T21:43:02Z",
-      "url": "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26728",
-      "image_url": null,
-      "carried_by": [
-        "SEC litigation releases"
-      ],
-      "rule_score": 6,
-      "why_ranked": {
-        "tier": 3,
-        "few outlets": 2,
-        "fresh": 1
+        "few outlets": 2
       },
       "found_by": "feed",
       "scout": null,

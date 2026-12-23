@@ -1,20 +1,20 @@
 {
-  "shortlist_id": "2026-12-23T22:50Z",
-  "made_at": "2026-12-23T22:50:32Z",
+  "shortlist_id": "2026-12-23T23:44Z",
+  "made_at": "2026-12-23T23:44:23Z",
   "pick_count": 12,
   "how_to_pick": "Read PICKS.md on the main branch. Pick up to pick_count stories, best first, write picks.json on the news-picks branch, add a line to PICKS-LOG.md there, push.",
-  "candidate_count": 252,
+  "candidate_count": 251,
   "candidates": [
     {
-      "key": "158d35a365dd793f",
-      "title": "Bench Warrant: Armed operatives surround Jimmy Odukoya’s Lagos residence",
-      "text": "The operation came a day after the cleric asked the presiding judge to withdraw from the case and sought to have the warrant suspended. The post Bench Warrant: Armed operatives surround Jimmy Odukoya’s Lagos residence appeared first on Premium Times Nigeria .",
+      "key": "3b27126ed076e248",
+      "title": "ADC heads to Supreme Court to challenge nullification of David Mark’s leadership",
+      "text": "The ADC says it will challenge the Court of Appeal’s findings on David Mark’s leadership at the Supreme Court, maintaining that the judgement did not invalidate its candidates’ nominations. The post ADC heads to Supreme Court to challenge nullification of David Mark’s leadership appeared first on Premium Times Nigeria .",
       "source": "Premium Times",
       "source_kind": "ground",
       "beat": "World & Underreported",
-      "published": "2026-12-23T16:59:50Z",
-      "url": "https://www.premiumtimesng.com/entertainment/naija-fashion/934408-bench-warrant-armed-operatives-surround-jimmy-odukoyas-lagos-residence.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/12/Jimmy-Odukoya-.png",
+      "published": "2026-12-23T21:10:10Z",
+      "url": "https://www.premiumtimesng.com/news/headlines/934464-adc-heads-to-supreme-court-to-challenge-nullification-of-david-marks-leadership.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/11/WhatsApp-Image-2026-11-05-at-13.09.21.jpeg",
       "carried_by": [
         "Premium Times"
       ],
@@ -50,6 +50,34 @@
       "why_ranked": {
         "tier": 3,
         "controversy words": 3,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "158d35a365dd793f",
+      "title": "Bench Warrant: Armed operatives surround Jimmy Odukoya’s Lagos residence",
+      "text": "The operation came a day after the cleric asked the presiding judge to withdraw from the case and sought to have the warrant suspended. The post Bench Warrant: Armed operatives surround Jimmy Odukoya’s Lagos residence appeared first on Premium Times Nigeria .",
+      "source": "Premium Times",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-23T16:59:50Z",
+      "url": "https://www.premiumtimesng.com/entertainment/naija-fashion/934408-bench-warrant-armed-operatives-surround-jimmy-odukoyas-lagos-residence.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/12/Jimmy-Odukoya-.png",
+      "carried_by": [
+        "Premium Times"
+      ],
+      "rule_score": 11,
+      "why_ranked": {
+        "tier": 4,
+        "controversy words": 2,
         "few outlets": 2,
         "fresh": 2,
         "photo": 1
@@ -118,22 +146,50 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "3b27126ed076e248",
-      "title": "ADC heads to Supreme Court to challenge nullification of David Mark’s leadership",
-      "text": "The ADC says it will challenge the Court of Appeal’s findings on David Mark’s leadership at the Supreme Court, maintaining that the judgement did not invalidate its candidates’ nominations. The post ADC heads to Supreme Court to challenge nullification of David Mark’s leadership appeared first on Premium Times Nigeria .",
+      "key": "75176b3d7f73754e",
+      "title": "Fountain of Life Church says police invited Jimmy Odukoya, didn’t arrest him",
+      "text": "Board secretary Taiwo Akinlami said officers visited the senior pastor’s residence on Wednesday. The post Fountain of Life Church says police invited Jimmy Odukoya, didn’t arrest him appeared first on Premium Times Nigeria .",
       "source": "Premium Times",
       "source_kind": "ground",
       "beat": "World & Underreported",
-      "published": "2026-12-23T21:10:10Z",
-      "url": "https://www.premiumtimesng.com/news/headlines/934464-adc-heads-to-supreme-court-to-challenge-nullification-of-david-marks-leadership.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/11/WhatsApp-Image-2026-11-05-at-13.09.21.jpeg",
+      "published": "2026-12-23T20:50:16Z",
+      "url": "https://www.premiumtimesng.com/entertainment/naija-fashion/934461-fountain-of-life-church-says-police-invited-jimmy-odukoya-didnt-arrest-him.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/12/Jimmy-Odukoya.jpg",
       "carried_by": [
         "Premium Times"
       ],
-      "rule_score": 11,
+      "rule_score": 10,
       "why_ranked": {
         "tier": 4,
-        "controversy words": 2,
+        "hidden words": 1,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "9f13e73018109594",
+      "title": "Police press ahead with Pastor Bolaji Idowu investigation despite Obinna’s U-turn",
+      "text": "Commissioner Tijani Fatai said the investigation would reach a logical conclusion and its outcome would be disclosed publicly. The post Police press ahead with Pastor Bolaji Idowu investigation despite Obinna’s U-turn appeared first on Premium Times Nigeria .",
+      "source": "Premium Times",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-23T16:52:39Z",
+      "url": "https://www.premiumtimesng.com/entertainment/naija-fashion/934406-police-press-ahead-with-pastor-bolaji-idowu-investigation-despite-obinnas-u-turn.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/12/Bolaji-Idowu-PHOTO-CREDIT_-his-X-handle-1.jpg",
+      "carried_by": [
+        "Premium Times"
+      ],
+      "rule_score": 10,
+      "why_ranked": {
+        "tier": 4,
+        "controversy words": 1,
         "few outlets": 2,
         "fresh": 2,
         "photo": 1
@@ -326,62 +382,6 @@
       "rule_score": 9,
       "why_ranked": {
         "tier": 3,
-        "controversy words": 1,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "75176b3d7f73754e",
-      "title": "Fountain of Life Church says police invited Jimmy Odukoya, didn’t arrest him",
-      "text": "Board secretary Taiwo Akinlami said officers visited the senior pastor’s residence on Wednesday. The post Fountain of Life Church says police invited Jimmy Odukoya, didn’t arrest him appeared first on Premium Times Nigeria .",
-      "source": "Premium Times",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-23T20:50:16Z",
-      "url": "https://www.premiumtimesng.com/entertainment/naija-fashion/934461-fountain-of-life-church-says-police-invited-jimmy-odukoya-didnt-arrest-him.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/12/Jimmy-Odukoya.jpg",
-      "carried_by": [
-        "Premium Times"
-      ],
-      "rule_score": 10,
-      "why_ranked": {
-        "tier": 4,
-        "hidden words": 1,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "9f13e73018109594",
-      "title": "Police press ahead with Pastor Bolaji Idowu investigation despite Obinna’s U-turn",
-      "text": "Commissioner Tijani Fatai said the investigation would reach a logical conclusion and its outcome would be disclosed publicly. The post Police press ahead with Pastor Bolaji Idowu investigation despite Obinna’s U-turn appeared first on Premium Times Nigeria .",
-      "source": "Premium Times",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-23T16:52:39Z",
-      "url": "https://www.premiumtimesng.com/entertainment/naija-fashion/934406-police-press-ahead-with-pastor-bolaji-idowu-investigation-despite-obinnas-u-turn.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/12/Bolaji-Idowu-PHOTO-CREDIT_-his-X-handle-1.jpg",
-      "carried_by": [
-        "Premium Times"
-      ],
-      "rule_score": 10,
-      "why_ranked": {
-        "tier": 4,
         "controversy words": 1,
         "few outlets": 2,
         "fresh": 2,

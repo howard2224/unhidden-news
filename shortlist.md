@@ -1,6 +1,6 @@
-# Unhidden News shortlist 2026-12-23T22:50Z
+# Unhidden News shortlist 2026-12-23T23:44Z
 
-Made 2026-12-23T22:50:32Z by the rules in `pipeline/rules.json` (no AI). 30 of 252 new finds. Full instructions: `PICKS.md` on the `main` branch.
+Made 2026-12-23T23:44:23Z by the rules in `pipeline/rules.json` (no AI). 30 of 251 new finds. Full instructions: `PICKS.md` on the `main` branch.
 
 ## Your job: pick up to 12 stories, best first
 
@@ -55,15 +55,15 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 
 ## Candidates (rule rank order, most hidden first)
 
-### 1. Bench Warrant: Armed operatives surround Jimmy Odukoya’s Lagos residence
-- key: `158d35a365dd793f`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-23T16:59:50Z
+### 1. ADC heads to Supreme Court to challenge nullification of David Mark’s leadership
+- key: `3b27126ed076e248`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-23T21:10:10Z
 - carried by: Premium Times
-- link: https://www.premiumtimesng.com/entertainment/naija-fashion/934408-bench-warrant-armed-operatives-surround-jimmy-odukoyas-lagos-residence.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2026/12/Jimmy-Odukoya-.png
+- link: https://www.premiumtimesng.com/news/headlines/934464-adc-heads-to-supreme-court-to-challenge-nullification-of-david-marks-leadership.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2026/11/WhatsApp-Image-2026-11-05-at-13.09.21.jpeg
 - rule score: 11 (tier +4, controversy words +2, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
-- text: The operation came a day after the cleric asked the presiding judge to withdraw from the case and sought to have the warrant suspended. The post Bench Warrant: Armed operatives surround Jimmy Odukoya’s Lagos residence appeared first on Premium Times Nigeria .
+- text: The ADC says it will challenge the Court of Appeal’s findings on David Mark’s leadership at the Supreme Court, maintaining that the judgement did not invalidate its candidates’ nominations. The post ADC heads to Supreme Court to challenge nullification of David Mark’s leadership appeared first on Premium Times Nigeria .
 
 ### 2. Leak Reveals Luxury Dubai Real Estate of Ukrainians Facing Corruption Charges at Home
 - key: `5ce1abde598607d1`
@@ -75,7 +75,17 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: From high-end villas to a Palm Jumeirah apartment, leaked property records expose the past and present Dubai real estate holdings of Ukrainians facing embezzlement-related charges back home, plus the purchases of their close relatives.
 
-### 3. 2027 Politics Watch: Court rulings unsettle governorship tickets in Kano, Gombe, Niger
+### 3. Bench Warrant: Armed operatives surround Jimmy Odukoya’s Lagos residence
+- key: `158d35a365dd793f`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-23T16:59:50Z
+- carried by: Premium Times
+- link: https://www.premiumtimesng.com/entertainment/naija-fashion/934408-bench-warrant-armed-operatives-surround-jimmy-odukoyas-lagos-residence.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2026/12/Jimmy-Odukoya-.png
+- rule score: 11 (tier +4, controversy words +2, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: The operation came a day after the cleric asked the presiding judge to withdraw from the case and sought to have the warrant suspended. The post Bench Warrant: Armed operatives surround Jimmy Odukoya’s Lagos residence appeared first on Premium Times Nigeria .
+
+### 4. 2027 Politics Watch: Court rulings unsettle governorship tickets in Kano, Gombe, Niger
 - key: `5a729bd620bce893`
 - source: Premium Times (ground), beat World & Underreported, published 2026-12-23T10:43:26Z
 - carried by: Premium Times
@@ -85,7 +95,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Four nominees affected by court rulings appeared on INEC’s Gombe and Niger governorship lists on 22 December. A PREMIUM TIMES investigation found that Peter Obi omitted interests in 12 companies from his 2006 and 2010 asset declarations The post 2027 Politics Watch: Court rulings unsettle governorship tickets in Kano, Gombe, Niger appeared first on Premium Times Nigeria .
 
-### 4. U.K. Delists Syrian Telecom That Aided Assad Spying
+### 5. U.K. Delists Syrian Telecom That Aided Assad Spying
 - key: `77a757a741755309`
 - source: OCCRP (investigative), beat Money & Power, published 2026-12-22T14:53:00Z
 - carried by: OCCRP
@@ -95,87 +105,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The U.K. government on Tuesday removed Syrian private mobile phone operator Syriatel from its sanctions list, nearly six years after it first designated the entity, according to a sanctions notice released by the Foreign, Commonwealth and Development Office. While the sanctions against the telecoms operator have been lifted, the U.K. government did not remove the sanctions against Rami Makhlouf, the part-owner of Syriatel and former Syrian dictator Bashar al-Assad’s maternal cousin, who remains under U.S. and EU sanctions for aiding the former regime. An OCCRP scoop published last year with member centers ARIJ and DARAJ revealed that Syriatel secretly collaborated with Syrian military intelligence under the Assad regime, providing the country’s spies with unfettered access to customers’ numbers, data and conversations. The delisting of Syriatel is the latest development in a broader...
 
-### 5. ADC heads to Supreme Court to challenge nullification of David Mark’s leadership
-- key: `3b27126ed076e248`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-23T21:10:10Z
-- carried by: Premium Times
-- link: https://www.premiumtimesng.com/news/headlines/934464-adc-heads-to-supreme-court-to-challenge-nullification-of-david-marks-leadership.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2026/11/WhatsApp-Image-2026-11-05-at-13.09.21.jpeg
-- rule score: 11 (tier +4, controversy words +2, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: The ADC says it will challenge the Court of Appeal’s findings on David Mark’s leadership at the Supreme Court, maintaining that the judgement did not invalidate its candidates’ nominations. The post ADC heads to Supreme Court to challenge nullification of David Mark’s leadership appeared first on Premium Times Nigeria .
-
-### 6. Navy dismantles another 5 illegal refining sites in Rivers
-- key: `1bfe424d0fe4f09e`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-22T19:25:39Z
-- carried by: Premium Times
-- link: https://www.premiumtimesng.com/regional/south-south-regional/934259-navy-dismantles-another-5-illegal-refining-sites-in-rivers.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2024/03/Illegal-Refining-Sites.png
-- rule score: 10 (tier +4, controversy words +3, few outlets +2, photo +1)
-- status: Unconfirmed until checked
-- text: An official said the sites uncovered earlier contained an estimated 149,000 litres of suspected stolen crude oil and illegally refined petrol. The post Navy dismantles another 5 illegal refining sites in Rivers appeared first on Premium Times Nigeria .
-
-### 7. In rare ruling, court orders INEC to delist opposition candidates
-- key: `da5d63a8c768449b`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-22T09:39:53Z
-- carried by: Premium Times
-- link: https://www.premiumtimesng.com/news/more-news/934124-in-rare-ruling-court-orders-inec-to-delist-opposition-candidates.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2024/09/dbeb06775e94f412f2056499a07c0168.jpg
-- rule score: 10 (tier +4, controversy words +3, few outlets +2, photo +1)
-- status: Unconfirmed until checked
-- text: In a judgement delivered on Monday, Justice Abdullahi Dan-Ige held that the candidates, whose names were absent from their respective political parties’ membership registers, were ineligible to contest the elections The post In rare ruling, court orders INEC to delist opposition candidates appeared first on Premium Times Nigeria .
-
-### 8. High Court grants RM30k bail each to three teachers in SPM leak case
-- key: `33b7d386129a3b31`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-22T02:30:06Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/916974-high-court-grants-rm30k-bail-each-to-three-teachers-in-spm-leak-case
-- photo: https://s.malaysiakini.com/i/i6VPiKFciKeNMgxu41SJ8bwLyd0=/900x0/filters:strip_exif()/file/attachments/orphans/3individuals1_374533.jpg
-- rule score: 10 (tier +4, controversy words +3, few outlets +2, photo +1)
-- status: Unconfirmed until checked
-- text: Judge sets nine additional conditions, stresses that charges remain and the trial will proceed.
-
-### 9. Meeting the Moment: A Secure Internet Is a Free Internet
-- key: `7ec8f53bae16a6bb`
-- source: EFF (independent), beat Science & Tech, published 2026-12-23T17:50:27Z
-- carried by: EFF
-- link: https://www.eff.org/deeplinks/2026/12/meeting-moment-secure-internet-free-internet
-- photo: https://www.eff.org/files/banner_library/2027-year-review-banners-meetingthemoment1_security.jpg
-- rule score: 9 (tier +2, controversy words +2, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: Even if you’ve only been half-paying attention, you know this has been a landmark year in computer security. We’ve seen days-long outages , the discovery of more critical security bugs than anyone knows what to do with, another round of compromised Android devices available for purchase at major retailers like Amazon, and zero-click spyware delivered through behavioral ads . These issues are only going to get more prevalent in the coming year, but EFF is here to explain what is going on, build tools to help you protect yourself, and cut through the hyperbole to deliver sensible advice. Computer security is the linchpin of so much of how we interact with the internet. It protects our personal privacy, allows us to shop online without fear of identity theft, safeguards our ability to speak anonymously, speak privately, speak without censorship, and so much more. If these issues are...
-
-### 10. Appeals Court Affirms Compensation Owed for Arlington National Cemetery Expansion
-- key: `9780027f392c2924`
-- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-23T12:00:00Z
-- carried by: U.S. Department of Justice
-- link: https://www.justice.gov/opa/pr/appeals-court-affirms-compensation-owed-arlington-national-cemetery-expansion
-- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
-- rule score: 9 (tier +3, controversy words +1, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: This week, an appeals court affirmed a decision on the amount of compensation owed for the expansion of Arlington National Cemetery, concluding that new roadways being built by the United States constitute full payment for property taken from Arlington County. The taking supports the broader Arlington National Cemetery Southern Expansion Project that will increase the cemetery’s burial capacity by approximately 80,000.
-
-### 11. Kyrgyz Court Sentences Activist to Nine Years in Prison Over Social Media Posts
-- key: `98b669a9471e4d0d`
-- source: OCCRP (investigative), beat Money & Power, published 2026-12-23T16:11:00Z
-- carried by: OCCRP
-- link: https://www.occrp.org/en/news/kyrgyz-court-sentences-activist-to-nine-years-in-prison-over-social-media-posts
-- photo: https://www.occrp.org/processed/containers/assets/news/bishkek-city-view.jpg/731f409b6d4861f76c7664f037ae8e36/bishkek-city-view.jpg
-- rule score: 9 (tier +3, controversy words +1, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: A Bishkek court ordered activist Tilekmat Kurenov’s property confiscated alongside a harsh prison term, in what his lawyer calls a “carbon-copy” case relying on the same state linguistic experts—a blunt look at the price of speaking out in Kyrgyzstan.
-
-### 12. He Brought a Protest Banner to a Parade. The NYPD Launched a Terrorism Investigation.
-- key: `d9c6df7a0feb6d4d`
-- source: The Intercept (investigative), beat Money & Power, published 2026-12-23T15:57:06Z
-- carried by: The Intercept
-- link: https://theintercept.com/2026/12/23/protest-banner-nypd-terrorism-investigation-mamdani/
-- photo: https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2218973523_35992e-e1797978331404.jpg?fit=8173%2C4087
-- rule score: 9 (tier +3, controversy words +1, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: The arrest came about a week after Mayor Zohran Mamdani disbanded the notorious SRG unit in an effort to decouple protest policing and counterterror work. The post He Brought a Protest Banner to a Parade. The NYPD Launched a Terrorism Investigation. appeared first on The Intercept .
-
-### 13. Fountain of Life Church says police invited Jimmy Odukoya, didn’t arrest him
+### 6. Fountain of Life Church says police invited Jimmy Odukoya, didn’t arrest him
 - key: `75176b3d7f73754e`
 - source: Premium Times (ground), beat World & Underreported, published 2026-12-23T20:50:16Z
 - carried by: Premium Times
@@ -185,7 +115,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Board secretary Taiwo Akinlami said officers visited the senior pastor’s residence on Wednesday. The post Fountain of Life Church says police invited Jimmy Odukoya, didn’t arrest him appeared first on Premium Times Nigeria .
 
-### 14. Police press ahead with Pastor Bolaji Idowu investigation despite Obinna’s U-turn
+### 7. Police press ahead with Pastor Bolaji Idowu investigation despite Obinna’s U-turn
 - key: `9f13e73018109594`
 - source: Premium Times (ground), beat World & Underreported, published 2026-12-23T16:52:39Z
 - carried by: Premium Times
@@ -194,6 +124,76 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
 - text: Commissioner Tijani Fatai said the investigation would reach a logical conclusion and its outcome would be disclosed publicly. The post Police press ahead with Pastor Bolaji Idowu investigation despite Obinna’s U-turn appeared first on Premium Times Nigeria .
+
+### 8. Navy dismantles another 5 illegal refining sites in Rivers
+- key: `1bfe424d0fe4f09e`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-22T19:25:39Z
+- carried by: Premium Times
+- link: https://www.premiumtimesng.com/regional/south-south-regional/934259-navy-dismantles-another-5-illegal-refining-sites-in-rivers.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2024/03/Illegal-Refining-Sites.png
+- rule score: 10 (tier +4, controversy words +3, few outlets +2, photo +1)
+- status: Unconfirmed until checked
+- text: An official said the sites uncovered earlier contained an estimated 149,000 litres of suspected stolen crude oil and illegally refined petrol. The post Navy dismantles another 5 illegal refining sites in Rivers appeared first on Premium Times Nigeria .
+
+### 9. In rare ruling, court orders INEC to delist opposition candidates
+- key: `da5d63a8c768449b`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-22T09:39:53Z
+- carried by: Premium Times
+- link: https://www.premiumtimesng.com/news/more-news/934124-in-rare-ruling-court-orders-inec-to-delist-opposition-candidates.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2024/09/dbeb06775e94f412f2056499a07c0168.jpg
+- rule score: 10 (tier +4, controversy words +3, few outlets +2, photo +1)
+- status: Unconfirmed until checked
+- text: In a judgement delivered on Monday, Justice Abdullahi Dan-Ige held that the candidates, whose names were absent from their respective political parties’ membership registers, were ineligible to contest the elections The post In rare ruling, court orders INEC to delist opposition candidates appeared first on Premium Times Nigeria .
+
+### 10. High Court grants RM30k bail each to three teachers in SPM leak case
+- key: `33b7d386129a3b31`
+- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-22T02:30:06Z
+- carried by: Malaysiakini
+- link: https://www.malaysiakini.com/news/916974-high-court-grants-rm30k-bail-each-to-three-teachers-in-spm-leak-case
+- photo: https://s.malaysiakini.com/i/i6VPiKFciKeNMgxu41SJ8bwLyd0=/900x0/filters:strip_exif()/file/attachments/orphans/3individuals1_374533.jpg
+- rule score: 10 (tier +4, controversy words +3, few outlets +2, photo +1)
+- status: Unconfirmed until checked
+- text: Judge sets nine additional conditions, stresses that charges remain and the trial will proceed.
+
+### 11. Meeting the Moment: A Secure Internet Is a Free Internet
+- key: `7ec8f53bae16a6bb`
+- source: EFF (independent), beat Science & Tech, published 2026-12-23T17:50:27Z
+- carried by: EFF
+- link: https://www.eff.org/deeplinks/2026/12/meeting-moment-secure-internet-free-internet
+- photo: https://www.eff.org/files/banner_library/2027-year-review-banners-meetingthemoment1_security.jpg
+- rule score: 9 (tier +2, controversy words +2, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Even if you’ve only been half-paying attention, you know this has been a landmark year in computer security. We’ve seen days-long outages , the discovery of more critical security bugs than anyone knows what to do with, another round of compromised Android devices available for purchase at major retailers like Amazon, and zero-click spyware delivered through behavioral ads . These issues are only going to get more prevalent in the coming year, but EFF is here to explain what is going on, build tools to help you protect yourself, and cut through the hyperbole to deliver sensible advice. Computer security is the linchpin of so much of how we interact with the internet. It protects our personal privacy, allows us to shop online without fear of identity theft, safeguards our ability to speak anonymously, speak privately, speak without censorship, and so much more. If these issues are...
+
+### 12. Appeals Court Affirms Compensation Owed for Arlington National Cemetery Expansion
+- key: `9780027f392c2924`
+- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-23T12:00:00Z
+- carried by: U.S. Department of Justice
+- link: https://www.justice.gov/opa/pr/appeals-court-affirms-compensation-owed-arlington-national-cemetery-expansion
+- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
+- rule score: 9 (tier +3, controversy words +1, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: This week, an appeals court affirmed a decision on the amount of compensation owed for the expansion of Arlington National Cemetery, concluding that new roadways being built by the United States constitute full payment for property taken from Arlington County. The taking supports the broader Arlington National Cemetery Southern Expansion Project that will increase the cemetery’s burial capacity by approximately 80,000.
+
+### 13. Kyrgyz Court Sentences Activist to Nine Years in Prison Over Social Media Posts
+- key: `98b669a9471e4d0d`
+- source: OCCRP (investigative), beat Money & Power, published 2026-12-23T16:11:00Z
+- carried by: OCCRP
+- link: https://www.occrp.org/en/news/kyrgyz-court-sentences-activist-to-nine-years-in-prison-over-social-media-posts
+- photo: https://www.occrp.org/processed/containers/assets/news/bishkek-city-view.jpg/731f409b6d4861f76c7664f037ae8e36/bishkek-city-view.jpg
+- rule score: 9 (tier +3, controversy words +1, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: A Bishkek court ordered activist Tilekmat Kurenov’s property confiscated alongside a harsh prison term, in what his lawyer calls a “carbon-copy” case relying on the same state linguistic experts—a blunt look at the price of speaking out in Kyrgyzstan.
+
+### 14. He Brought a Protest Banner to a Parade. The NYPD Launched a Terrorism Investigation.
+- key: `d9c6df7a0feb6d4d`
+- source: The Intercept (investigative), beat Money & Power, published 2026-12-23T15:57:06Z
+- carried by: The Intercept
+- link: https://theintercept.com/2026/12/23/protest-banner-nypd-terrorism-investigation-mamdani/
+- photo: https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2218973523_35992e-e1797978331404.jpg?fit=8173%2C4087
+- rule score: 9 (tier +3, controversy words +1, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: The arrest came about a week after Mayor Zohran Mamdani disbanded the notorious SRG unit in an effort to decouple protest policing and counterterror work. The post He Brought a Protest Banner to a Parade. The NYPD Launched a Terrorism Investigation. appeared first on The Intercept .
 
 ### 15. Beautiful bird photos inside
 - key: `5756d9f4808807a1`

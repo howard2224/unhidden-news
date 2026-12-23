@@ -2296,6 +2296,78 @@
       "story_published": "2026-12-22",
       "story_stretch": "daytime"
     },
+    "847": {
+      "article_basis": null,
+      "article_published": null,
+      "pick_day": "2026-12-23",
+      "pick_day_basis": "record picked_date",
+      "story_basis": null,
+      "story_published": null,
+      "story_stretch": null
+    },
+    "850": {
+      "article_basis": null,
+      "article_published": null,
+      "pick_day": "2026-12-23",
+      "pick_day_basis": "record picked_date",
+      "story_basis": null,
+      "story_published": null,
+      "story_stretch": null
+    },
+    "851": {
+      "article_basis": null,
+      "article_published": null,
+      "pick_day": "2026-12-23",
+      "pick_day_basis": "record picked_date",
+      "story_basis": null,
+      "story_published": null,
+      "story_stretch": null
+    },
+    "852": {
+      "article_basis": "admitted by named catch-up, catalogue completion",
+      "article_published": "2026-12-22",
+      "pick_day": "2026-12-23",
+      "pick_day_basis": "record picked_date",
+      "story_basis": "admitted by cycle",
+      "story_published": "2026-12-22",
+      "story_stretch": "daytime"
+    },
+    "853": {
+      "article_basis": "admitted by named catch-up, catalogue completion",
+      "article_published": "2026-12-22",
+      "pick_day": "2026-12-23",
+      "pick_day_basis": "record picked_date",
+      "story_basis": "admitted by cycle",
+      "story_published": "2026-12-22",
+      "story_stretch": "daytime"
+    },
+    "854": {
+      "article_basis": "admitted by named catch-up, catalogue completion",
+      "article_published": "2026-12-22",
+      "pick_day": "2026-12-23",
+      "pick_day_basis": "record picked_date",
+      "story_basis": "admitted by cycle",
+      "story_published": "2026-12-22",
+      "story_stretch": "daytime"
+    },
+    "860": {
+      "article_basis": "admitted by cycle, riding with its story",
+      "article_published": "2026-12-23",
+      "pick_day": "2026-12-23",
+      "pick_day_basis": "record picked_date",
+      "story_basis": "admitted by cycle",
+      "story_published": "2026-12-23",
+      "story_stretch": "overnight"
+    },
+    "861": {
+      "article_basis": null,
+      "article_published": null,
+      "pick_day": "2026-12-23",
+      "pick_day_basis": "record picked_date",
+      "story_basis": "admitted by cycle",
+      "story_published": "2026-12-23",
+      "story_stretch": "overnight"
+    },
     "89": {
       "article_basis": "admitted by cycle, catalogue completion",
       "article_published": "2026-12-03",

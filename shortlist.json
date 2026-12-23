@@ -1,9 +1,9 @@
 {
-  "shortlist_id": "2026-12-23T07:17Z",
-  "made_at": "2026-12-23T07:17:30Z",
+  "shortlist_id": "2026-12-23T09:50Z",
+  "made_at": "2026-12-23T09:50:24Z",
   "pick_count": 12,
   "how_to_pick": "Read PICKS.md on the main branch. Pick up to pick_count stories, best first, write picks.json on the news-picks branch, add a line to PICKS-LOG.md there, push.",
-  "candidate_count": 270,
+  "candidate_count": 254,
   "candidates": [
     {
       "key": "1bfe424d0fe4f09e",
@@ -18,12 +18,12 @@
       "carried_by": [
         "Premium Times"
       ],
-      "rule_score": 12,
+      "rule_score": 11,
       "why_ranked": {
         "tier": 4,
         "controversy words": 3,
         "few outlets": 2,
-        "fresh": 2,
+        "fresh": 1,
         "photo": 1
       },
       "found_by": "feed",
@@ -63,52 +63,24 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "e83feb25999a0528",
-      "title": "CHILE: Environmental Emergency – Los Bronces Mine, Chile",
-      "text": "Country: Chile Source: UN Resident Coordinator in Chile Please refer to the attached file. Date: 22 December 2026 Reporting cut-off: Morning, 22 December 2026 Location: Metropolitan Region of Santiago, Chile Incident: Mining-related water contamination affecting the Estero San Francisco and Río Mapocho Anglo American Sur S.A. – Los Bronces Mine Overview An environmental emergency originating at Anglo American’s Los Bronces copper mine has resulted in repeated discharges of mining-process solutions containing dissolved metals into the Estero San Francisco, a tributary of the Río Mapocho. The initial incident occurred on 25 November 2026, reportedly following an electrical failure affecting pumping and containment systems during exceptional snowmelt. Subsequent leaks and discharges, including a further significant incident on 19 December, have prolonged the emergency. As of 22 December,...",
-      "source": "ReliefWeb",
-      "source_kind": "primary",
-      "beat": "World & Underreported",
-      "published": "2026-12-22T21:33:36Z",
-      "url": "https://reliefweb.int/report/chile/chile-environmental-emergency-los-bronces-mine-chile",
-      "image_url": "https://reliefweb.int/sites/default/files/styles/large/public/previews/2c/c4/2cc4fb68-0fb6-450c-bab9-e0f17c5cb5b0.png",
-      "carried_by": [
-        "ReliefWeb"
-      ],
-      "rule_score": 11,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 3,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "da5d63a8c768449b",
-      "title": "In rare ruling, court orders INEC to delist opposition candidates",
-      "text": "In a judgement delivered on Monday, Justice Abdullahi Dan-Ige held that the candidates, whose names were absent from their respective political parties’ membership registers, were ineligible to contest the elections The post In rare ruling, court orders INEC to delist opposition candidates appeared first on Premium Times Nigeria .",
-      "source": "Premium Times",
+      "key": "2d2a56925ad044d7",
+      "title": "Ministry sets up meeting with 5 dismissed academics and Utem, Rafizi calls for independent probe",
+      "text": "Comprehensive explanation sought over controversy, says deputy minister.",
+      "source": "Malaysiakini",
       "source_kind": "ground",
       "beat": "World & Underreported",
-      "published": "2026-12-22T09:39:53Z",
-      "url": "https://www.premiumtimesng.com/news/more-news/934124-in-rare-ruling-court-orders-inec-to-delist-opposition-candidates.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2024/09/dbeb06775e94f412f2056499a07c0168.jpg",
+      "published": "2026-12-23T08:16:16Z",
+      "url": "https://www.malaysiakini.com/news/917069-ministry-sets-up-meeting-with-5-dismissed-academics-and-utem-rafizi-calls-for-independent-probe",
+      "image_url": "https://s.malaysiakini.com/i/GSovc2wVTdQteqOwuvXFw1Q8ebw=/900x0/filters:strip_exif()/file/attachments/orphans/4553445343435_263449.jpg",
       "carried_by": [
-        "Premium Times"
+        "Malaysiakini"
       ],
-      "rule_score": 11,
+      "rule_score": 10,
       "why_ranked": {
         "tier": 4,
-        "controversy words": 3,
+        "controversy words": 1,
         "few outlets": 2,
-        "fresh": 1,
+        "fresh": 2,
         "photo": 1
       },
       "found_by": "feed",
@@ -259,24 +231,24 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "14b6097d77b069cb",
-      "title": "Section 702: Reauthorized But Still Needs a Warrant Requirement",
-      "text": "Days before it adjourned for the year, Congress passed a short-term reauthorization of Section 702 of the Foreign Intelligence Surveillance Act (FISA) , the invasive spying program that sweeps up the emails, texts, and other online communications of millions of Americans . The extension allows mass collection of private communications under Section 702 to continue operating until June 7, 2027, giving lawmakers more time to engage in substantial negotiations once the new Congress begins in January. Even with the added provision of a transparency report, this short-term extension still does not provide the much-needed reforms we’ve been demanding. The program expired in in June of 2026 , in large part because lawmakers were locked in a stalemate over whether domestic law enforcement should be required to get a warrant to query and read the private communications collected from Americans....",
-      "source": "EFF",
-      "source_kind": "independent",
-      "beat": "Science & Tech",
-      "published": "2026-12-22T21:32:12Z",
-      "url": "https://www.eff.org/deeplinks/2026/12/section-702-reauthorized-still-needs-warrant-requirement",
-      "image_url": "https://www.eff.org/files/banner_library/reform-702-2026-1a.jpg",
+      "key": "e83feb25999a0528",
+      "title": "CHILE: Environmental Emergency – Los Bronces Mine, Chile",
+      "text": "Country: Chile Source: UN Resident Coordinator in Chile Please refer to the attached file. Date: 22 December 2026 Reporting cut-off: Morning, 22 December 2026 Location: Metropolitan Region of Santiago, Chile Incident: Mining-related water contamination affecting the Estero San Francisco and Río Mapocho Anglo American Sur S.A. – Los Bronces Mine Overview An environmental emergency originating at Anglo American’s Los Bronces copper mine has resulted in repeated discharges of mining-process solutions containing dissolved metals into the Estero San Francisco, a tributary of the Río Mapocho. The initial incident occurred on 25 November 2026, reportedly following an electrical failure affecting pumping and containment systems during exceptional snowmelt. Subsequent leaks and discharges, including a further significant incident on 19 December, have prolonged the emergency. As of 22 December,...",
+      "source": "ReliefWeb",
+      "source_kind": "primary",
+      "beat": "World & Underreported",
+      "published": "2026-12-22T21:33:36Z",
+      "url": "https://reliefweb.int/report/chile/chile-environmental-emergency-los-bronces-mine-chile",
+      "image_url": "https://reliefweb.int/sites/default/files/styles/large/public/previews/2c/c4/2cc4fb68-0fb6-450c-bab9-e0f17c5cb5b0.png",
       "carried_by": [
-        "EFF"
+        "ReliefWeb"
       ],
-      "rule_score": 9,
+      "rule_score": 10,
       "why_ranked": {
-        "tier": 2,
-        "controversy words": 2,
+        "tier": 3,
+        "controversy words": 3,
         "few outlets": 2,
-        "fresh": 2,
+        "fresh": 1,
         "photo": 1
       },
       "found_by": "feed",
@@ -315,61 +287,6 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "15f72b95402d211f",
-      "title": "At Secret Mar-a-Lago Meetings, Top Trump Officials Hatch Cuba Regime Change Plans",
-      "text": "A parade of top officials convened at Trump’s swanky private beach club to discuss regime change schemes in Cuba. The post At Secret Mar-a-Lago Meetings, Top Trump Officials Hatch Cuba Regime Change Plans appeared first on The Intercept .",
-      "source": "The Intercept",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-22T21:22:24Z",
-      "url": "https://theintercept.com/2026/12/22/mar-a-lago-cuba-trump-regime-change/",
-      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/AP26348826954034-e1797966223743.jpg?fit=8640%2C4320",
-      "carried_by": [
-        "The Intercept"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 3,
-        "hidden words": 1,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "38cfcd831c67cc4e",
-      "title": "7 Defendants Charged in Human Smuggling Scheme to Transport Illegal Aliens, Including Children, in Vehicles and Trailers",
-      "text": "A federal indictment was unsealed today in the Western District of Texas charging seven defendants with conspiring to transport, conceal, harbor, and shield illegal aliens from detection by law enforcement.",
-      "source": "U.S. Department of Justice",
-      "source_kind": "primary",
-      "beat": "Courts & Filings",
-      "published": "2026-12-21T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/7-defendants-charged-human-smuggling-scheme-transport-illegal-aliens-including-children",
-      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
-      "carried_by": [
-        "U.S. Department of Justice"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 3,
-        "few outlets": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
       "key": "2465c25568b0fac9",
       "title": "SEC Charges Broad Street Capital Markets, Its CEO, and Head Trader, and SRN Advisors and Its Co-Founders in $68 Million Fraud Scheme",
       "text": "The Securities and Exchange Commission today charged Holmdel, New Jersey-based Broad Street Capital Markets LLC, its founder and CEO Andrew Adderly, as well as registered Huntingdon Valley, Pennsylvania-based investment adviser SRN Advisors LLC and its…",
@@ -397,14 +314,14 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "d4a069d89d370cab",
-      "title": "Global Wound Care Medical Group Enters $525M Settlement to Resolve False Claims Act Allegations",
-      "text": "Global Wound Care Medical Group, P.C. (GWC), a mobile wound care practice headquartered in Los Angeles, California, has agreed to a $525 million settlement to resolve allegations that it violated the False Claims Act by submitting false and fraudulent Medicare enrollment forms; paying kickbacks to independent-provider clinicians to induce them to apply more wound grafts; and falsely claiming that services were furnished “incident to” a physician’s care. GWC’s clinicians treated beneficiaries in residential settings and applied wound grafts — skin substitute products used in advanced wound care. This is the largest False Claims Act settlement against a wound care provider and the first False Claims Act settlement resolving allegations of Medicare enrollment fraud.",
+      "key": "38cfcd831c67cc4e",
+      "title": "7 Defendants Charged in Human Smuggling Scheme to Transport Illegal Aliens, Including Children, in Vehicles and Trailers",
+      "text": "A federal indictment was unsealed today in the Western District of Texas charging seven defendants with conspiring to transport, conceal, harbor, and shield illegal aliens from detection by law enforcement.",
       "source": "U.S. Department of Justice",
       "source_kind": "primary",
       "beat": "Courts & Filings",
       "published": "2026-12-21T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/global-wound-care-medical-group-enters-525m-settlement-resolve-false-claims-act-allegations",
+      "url": "https://www.justice.gov/opa/pr/7-defendants-charged-human-smuggling-scheme-transport-illegal-aliens-including-children",
       "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
       "carried_by": [
         "U.S. Department of Justice"
@@ -451,14 +368,14 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "3cb8dfc7e85c5f99",
-      "title": "Two Members of ‘ShinyHunters’ Hacking Group and Founders of BreachForums Indicted",
-      "text": "A grand jury indictment unsealed today in U.S. District Court for the Western District of Washington reveals the identities of two members of the notorious hacking group known as “ShinyHunters.”",
+      "key": "d4a069d89d370cab",
+      "title": "Global Wound Care Medical Group Enters $525M Settlement to Resolve False Claims Act Allegations",
+      "text": "Global Wound Care Medical Group, P.C. (GWC), a mobile wound care practice headquartered in Los Angeles, California, has agreed to a $525 million settlement to resolve allegations that it violated the False Claims Act by submitting false and fraudulent Medicare enrollment forms; paying kickbacks to independent-provider clinicians to induce them to apply more wound grafts; and falsely claiming that services were furnished “incident to” a physician’s care. GWC’s clinicians treated beneficiaries in residential settings and applied wound grafts — skin substitute products used in advanced wound care. This is the largest False Claims Act settlement against a wound care provider and the first False Claims Act settlement resolving allegations of Medicare enrollment fraud.",
       "source": "U.S. Department of Justice",
       "source_kind": "primary",
       "beat": "Courts & Filings",
       "published": "2026-12-21T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/two-members-shinyhunters-hacking-group-and-founders-breachforums-indicted",
+      "url": "https://www.justice.gov/opa/pr/global-wound-care-medical-group-enters-525m-settlement-resolve-false-claims-act-allegations",
       "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
       "carried_by": [
         "U.S. Department of Justice"
@@ -505,6 +422,33 @@
       "confirmation": "Unconfirmed"
     },
     {
+      "key": "3cb8dfc7e85c5f99",
+      "title": "Two Members of ‘ShinyHunters’ Hacking Group and Founders of BreachForums Indicted",
+      "text": "A grand jury indictment unsealed today in U.S. District Court for the Western District of Washington reveals the identities of two members of the notorious hacking group known as “ShinyHunters.”",
+      "source": "U.S. Department of Justice",
+      "source_kind": "primary",
+      "beat": "Courts & Filings",
+      "published": "2026-12-21T12:00:00Z",
+      "url": "https://www.justice.gov/opa/pr/two-members-shinyhunters-hacking-group-and-founders-breachforums-indicted",
+      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
+      "carried_by": [
+        "U.S. Department of Justice"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 3,
+        "few outlets": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
       "key": "d486920e8832860f",
       "title": "EFF to 8th Circuit: South Dakota Law Criminalizing Online Abortion Speech is Unlawful and Unconstitutional",
       "text": "In a world where access to abortion is under attack, the internet has become one of the last places many people can turn for safe, accurate information about reproductive healthcare. This month, EFF joined the Digital Defense Fund (DDF) in filing a friend-of-the-court brief to protect that information lifeline. The brief, submitted to the U.S. Court of Appeals for the Eighth Circuit in Mayday Health v. Rhoden , argues that enforcing a South Dakota law against “advertising” information about abortion would violate Section 230 of the Communications Decency Act and the First Amendment. The law, H.B. 1274 , threatens the online speech rights of advocacy and education groups who provide information and resources about reproductive healthcare. The law makes it a felony to “dispense, distribute, sell, or advertise ” anything for the purpose of “an unlawful abortion.” South Dakota wants to...",
@@ -533,15 +477,15 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "8468ee9088051583",
-      "title": "In This Challenge, We All Win",
-      "text": "We are at an inflection point of extraordinary technological possibility and peril— exactly what EFF was purpose-built to tackle. All we need is you on our side. Donate TODAY Join THE MOVEMENT FOR PRIVACY & FREE EXPRESSION Donate to EFF by December 31 and you’ll help unlock Year-End Challenge grants from EFF’s Board of Directors. As the number of members grows, EFF gets a series of challenge grants that grow larger after each milestone. Your participation brings us closer to the final goal of 4,000 year-end supporters and a potential grant of $20,000! Stand up and be counted when you join EFF. Supporters like you allow EFF to intervene with singular expertise and deliver major wins where they matter most for your privacy and free expression. This year alone, the EFF team: Filed lawsuits and backed communities across the country to turn concerns about Flock surveillance into organized...",
+      "key": "14b6097d77b069cb",
+      "title": "Section 702: Reauthorized But Still Needs a Warrant Requirement",
+      "text": "Days before it adjourned for the year, Congress passed a short-term reauthorization of Section 702 of the Foreign Intelligence Surveillance Act (FISA) , the invasive spying program that sweeps up the emails, texts, and other online communications of millions of Americans . The extension allows mass collection of private communications under Section 702 to continue operating until June 7, 2027, giving lawmakers more time to engage in substantial negotiations once the new Congress begins in January. Even with the added provision of a transparency report, this short-term extension still does not provide the much-needed reforms we’ve been demanding. The program expired in in June of 2026 , in large part because lawmakers were locked in a stalemate over whether domestic law enforcement should be required to get a warrant to query and read the private communications collected from Americans....",
       "source": "EFF",
       "source_kind": "independent",
       "beat": "Science & Tech",
-      "published": "2026-12-22T08:06:07Z",
-      "url": "https://www.eff.org/deeplinks/2026/12/challenge-we-all-win",
-      "image_url": "https://www.eff.org/files/banner_library/year-end-v1.gif",
+      "published": "2026-12-22T21:32:12Z",
+      "url": "https://www.eff.org/deeplinks/2026/12/section-702-reauthorized-still-needs-warrant-requirement",
+      "image_url": "https://www.eff.org/files/banner_library/reform-702-2026-1a.jpg",
       "carried_by": [
         "EFF"
       ],
@@ -549,6 +493,34 @@
       "why_ranked": {
         "tier": 2,
         "controversy words": 2,
+        "few outlets": 2,
+        "fresh": 1,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "15f72b95402d211f",
+      "title": "At Secret Mar-a-Lago Meetings, Top Trump Officials Hatch Cuba Regime Change Plans",
+      "text": "A parade of top officials convened at Trump’s swanky private beach club to discuss regime change schemes in Cuba. The post At Secret Mar-a-Lago Meetings, Top Trump Officials Hatch Cuba Regime Change Plans appeared first on The Intercept .",
+      "source": "The Intercept",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2026-12-22T21:22:24Z",
+      "url": "https://theintercept.com/2026/12/22/mar-a-lago-cuba-trump-regime-change/",
+      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/AP26348826954034-e1797966223743.jpg?fit=8640%2C4320",
+      "carried_by": [
+        "The Intercept"
+      ],
+      "rule_score": 8,
+      "why_ranked": {
+        "tier": 3,
+        "hidden words": 1,
         "few outlets": 2,
         "fresh": 1,
         "photo": 1
@@ -756,6 +728,33 @@
       "confirmation": "Unconfirmed"
     },
     {
+      "key": "8468ee9088051583",
+      "title": "In This Challenge, We All Win",
+      "text": "We are at an inflection point of extraordinary technological possibility and peril— exactly what EFF was purpose-built to tackle. All we need is you on our side. Donate TODAY Join THE MOVEMENT FOR PRIVACY & FREE EXPRESSION Donate to EFF by December 31 and you’ll help unlock Year-End Challenge grants from EFF’s Board of Directors. As the number of members grows, EFF gets a series of challenge grants that grow larger after each milestone. Your participation brings us closer to the final goal of 4,000 year-end supporters and a potential grant of $20,000! Stand up and be counted when you join EFF. Supporters like you allow EFF to intervene with singular expertise and deliver major wins where they matter most for your privacy and free expression. This year alone, the EFF team: Filed lawsuits and backed communities across the country to turn concerns about Flock surveillance into organized...",
+      "source": "EFF",
+      "source_kind": "independent",
+      "beat": "Science & Tech",
+      "published": "2026-12-22T08:06:07Z",
+      "url": "https://www.eff.org/deeplinks/2026/12/challenge-we-all-win",
+      "image_url": "https://www.eff.org/files/banner_library/year-end-v1.gif",
+      "carried_by": [
+        "EFF"
+      ],
+      "rule_score": 7,
+      "why_ranked": {
+        "tier": 2,
+        "controversy words": 2,
+        "few outlets": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
       "key": "f6110f3597f05371",
       "title": "How did 11 authors of a study become 11 different people?",
       "text": "In April 2024, 11 authors submitted a manuscript to Environmental Research claiming AI models could be used to design energy-efficient buildings in cities, and that silver nanoparticles reduced microbial content in harvested rainwater. The journal conducted an initial review and sent the paper back for revisions. Then, things took a strange turn. On a revised … Continue reading How did 11 authors of a study become 11 different people?",
@@ -809,22 +808,21 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "807ac0b72f520ec2",
-      "title": "Cancer researcher to appeal Swedish board’s misconduct finding as another paper comes under scrutiny",
-      "text": "Sweden’s national research misconduct board has found a former researcher at Lund University guilty of misconduct for falsifying a figure in a paper about breast cancer. The board cleared his three colleagues, including his supervisor whose research is linked to a company that made drugs to treat cancer. Chandra Prakash Prasad, now at the All … Continue reading Cancer researcher to appeal Swedish board’s misconduct finding as another paper comes under scrutiny",
-      "source": "Retraction Watch",
+      "key": "a1a229d1a96d94bd",
+      "title": "Victory! New York Governor Vetoes Threat to the Open Web",
+      "text": "New York’s Stealth Crawler Protection Act , a bill that would have made it impossible for automated tools to gather information from the public web without disclosing the identity and purpose of the people behind the tools, has been vetoed by Governor Kathy Hochul. We applaud this decision and what it means for the open web. As EFF and 17 other civil rights organizations wrote in a letter to Governor Hochul, this bill “threatens digital privacy, compromises the foundational architecture of the internet, and will ultimately stifle the very independent journalism it seeks to protect.” The bill targets automated tools that gather publicly available information from the internet called “stealth crawlers.” Many people associate stealth crawlers with AI, but all kinds of publicly beneficial work relies on these tools. Researchers, journalists, cybersecurity professionals, and even privacy...",
+      "source": "EFF",
       "source_kind": "independent",
       "beat": "Science & Tech",
-      "published": "2026-12-21T08:00:00Z",
-      "url": "https://retractionwatch.com/2026/12/21/npof-sweden-research-misconduct-board-chandra-prakash-prasad/",
-      "image_url": "https://retractionwatch.com/wp-content/uploads/2026/12/npof-chandra-prakash-prasad.png",
+      "published": "2026-12-21T18:54:10Z",
+      "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
+      "image_url": "https://www.eff.org/files/banner_library/icon-2019-freespeech.png",
       "carried_by": [
-        "Retraction Watch"
+        "EFF"
       ],
-      "rule_score": 6,
+      "rule_score": 5,
       "why_ranked": {
         "tier": 2,
-        "controversy words": 1,
         "few outlets": 2,
         "photo": 1
       },

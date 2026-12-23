@@ -1,11 +1,11 @@
-News pipeline: scout run at 2026-12-22T21:54:06Z
+News pipeline: scout run at 2026-12-23T02:11:20Z
 == scouts
-SCOUT: read 22 of 24 feeds, saved 39 new finds
+SCOUT: read 22 of 24 feeds, saved 12 new finds
 INVESTIGATORS: 10 scout files, 213 good finds, 0 bad lines, 0 new
 SCOUT feed error: HumAngle: HTTPError: HTTP Error 429: Too Many Requests
 SCOUT feed error: Ministry of Science and ICT (MSIT): ParseError: syntax error: line 1, column 0
 == shortlist (rules only, top 30)
-SHORTLIST: 30 of 260 new finds ranked by rules (shortlist 2026-12-22T21:54Z)
+SHORTLIST: 30 of 270 new finds ranked by rules (shortlist 2026-12-23T02:11Z)
 == picks (enter a new batch from the news-picks branch)
 PICKS: no new picks batch (batch 2026-12-13T12:50Z was already entered)
 RESULT: PASS

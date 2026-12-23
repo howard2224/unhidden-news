@@ -1,9 +1,9 @@
 {
-  "shortlist_id": "2026-12-23T14:57Z",
-  "made_at": "2026-12-23T14:57:54Z",
+  "shortlist_id": "2026-12-23T17:12Z",
+  "made_at": "2026-12-23T17:12:14Z",
   "pick_count": 12,
   "how_to_pick": "Read PICKS.md on the main branch. Pick up to pick_count stories, best first, write picks.json on the news-picks branch, add a line to PICKS-LOG.md there, push.",
-  "candidate_count": 247,
+  "candidate_count": 251,
   "candidates": [
     {
       "key": "5a729bd620bce893",
@@ -21,6 +21,34 @@
       "rule_score": 12,
       "why_ranked": {
         "tier": 4,
+        "controversy words": 3,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "5ce1abde598607d1",
+      "title": "Leak Reveals Luxury Dubai Real Estate of Ukrainians Facing Corruption Charges at Home",
+      "text": "From high-end villas to a Palm Jumeirah apartment, leaked property records expose the past and present Dubai real estate holdings of Ukrainians facing embezzlement-related charges back home, plus the purchases of their close relatives.",
+      "source": "OCCRP",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2026-12-23T15:18:00Z",
+      "url": "https://www.occrp.org/en/investigation/how-ukrainians-accused-of-corruption-at-home-snapped-up-luxury-real-estate-in-dubai",
+      "image_url": "https://www.occrp.org/processed/containers/assets/investigations/ukraine-dubai-luxury-estate/ukraine-dubai-luxury-estate-banner.jpg/1c0e970a5100c57610cf76fcee0b036e/ukraine-dubai-luxury-estate-banner.jpg",
+      "carried_by": [
+        "OCCRP"
+      ],
+      "rule_score": 11,
+      "why_ranked": {
+        "tier": 3,
         "controversy words": 3,
         "few outlets": 2,
         "fresh": 2,
@@ -80,6 +108,34 @@
         "hidden words": 3,
         "controversy words": 1,
         "few outlets": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "158d35a365dd793f",
+      "title": "Bench Warrant: Armed operatives surround Jimmy Odukoya’s Lagos residence",
+      "text": "The operation came a day after the cleric asked the presiding judge to withdraw from the case and sought to have the warrant suspended. The post Bench Warrant: Armed operatives surround Jimmy Odukoya’s Lagos residence appeared first on Premium Times Nigeria .",
+      "source": "Premium Times",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-23T16:59:50Z",
+      "url": "https://www.premiumtimesng.com/entertainment/naija-fashion/934408-bench-warrant-armed-operatives-surround-jimmy-odukoyas-lagos-residence.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/12/Jimmy-Odukoya-.png",
+      "carried_by": [
+        "Premium Times"
+      ],
+      "rule_score": 11,
+      "why_ranked": {
+        "tier": 4,
+        "controversy words": 2,
+        "few outlets": 2,
+        "fresh": 2,
         "photo": 1
       },
       "found_by": "feed",
@@ -202,34 +258,6 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "2a681922eac6a50c",
-      "title": "Clint Eastwood - Hollywood legend rides into the sunset at 96",
-      "text": "Actor dies at his California ranch; cause of death not disclosed.",
-      "source": "Malaysiakini",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-23T03:25:34Z",
-      "url": "https://www.malaysiakini.com/news/917045-clint-eastwood-hollywood-legend-rides-into-the-sunset-at-96",
-      "image_url": "https://s.malaysiakini.com/i/jKjmTeYzVt00-doDBTvC8oZocBQ=/900x0/filters:strip_exif()/file/attachments/orphans/1323123_872896.jpg",
-      "carried_by": [
-        "Malaysiakini"
-      ],
-      "rule_score": 10,
-      "why_ranked": {
-        "tier": 4,
-        "hidden words": 1,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
       "key": "e83feb25999a0528",
       "title": "CHILE: Environmental Emergency – Los Bronces Mine, Chile",
       "text": "Country: Chile Source: UN Resident Coordinator in Chile Please refer to the attached file. Date: 22 December 2026 Reporting cut-off: Morning, 22 December 2026 Location: Metropolitan Region of Santiago, Chile Incident: Mining-related water contamination affecting the Estero San Francisco and Río Mapocho Anglo American Sur S.A. – Los Bronces Mine Overview An environmental emergency originating at Anglo American’s Los Bronces copper mine has resulted in repeated discharges of mining-process solutions containing dissolved metals into the Estero San Francisco, a tributary of the Río Mapocho. The initial incident occurred on 25 November 2026, reportedly following an electrical failure affecting pumping and containment systems during exceptional snowmelt. Subsequent leaks and discharges, including a further significant incident on 19 December, have prolonged the emergency. As of 22 December,...",
@@ -258,23 +286,107 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "2465c25568b0fac9",
-      "title": "SEC Charges Broad Street Capital Markets, Its CEO, and Head Trader, and SRN Advisors and Its Co-Founders in $68 Million Fraud Scheme",
-      "text": "The Securities and Exchange Commission today charged Holmdel, New Jersey-based Broad Street Capital Markets LLC, its founder and CEO Andrew Adderly, as well as registered Huntingdon Valley, Pennsylvania-based investment adviser SRN Advisors LLC and its…",
-      "source": "SEC",
-      "source_kind": "primary",
+      "key": "98b669a9471e4d0d",
+      "title": "Kyrgyz Court Sentences Activist to Nine Years in Prison Over Social Media Posts",
+      "text": "A Bishkek court ordered activist Tilekmat Kurenov’s property confiscated alongside a harsh prison term, in what his lawyer calls a “carbon-copy” case relying on the same state linguistic experts—a blunt look at the price of speaking out in Kyrgyzstan.",
+      "source": "OCCRP",
+      "source_kind": "investigative",
       "beat": "Money & Power",
-      "published": "2026-12-21T16:52:41Z",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-137-sec-charges-broad-street-capital-markets-its-ceo-head-trader-srn-advisors-its-co-founders-68-million",
-      "image_url": "https://www.sec.gov/files/styles/open_graph/public/images/social-media-card-press-release.png?itok=1Ho6-daG",
+      "published": "2026-12-23T16:11:00Z",
+      "url": "https://www.occrp.org/en/news/kyrgyz-court-sentences-activist-to-nine-years-in-prison-over-social-media-posts",
+      "image_url": "https://www.occrp.org/processed/containers/assets/news/bishkek-city-view.jpg/731f409b6d4861f76c7664f037ae8e36/bishkek-city-view.jpg",
       "carried_by": [
-        "SEC"
+        "OCCRP"
       ],
       "rule_score": 9,
       "why_ranked": {
         "tier": 3,
-        "controversy words": 3,
+        "controversy words": 1,
         "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "d9c6df7a0feb6d4d",
+      "title": "He Brought a Protest Banner to a Parade. The NYPD Launched a Terrorism Investigation.",
+      "text": "The arrest came about a week after Mayor Zohran Mamdani disbanded the notorious SRG unit in an effort to decouple protest policing and counterterror work. The post He Brought a Protest Banner to a Parade. The NYPD Launched a Terrorism Investigation. appeared first on The Intercept .",
+      "source": "The Intercept",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2026-12-23T15:57:06Z",
+      "url": "https://theintercept.com/2026/12/23/protest-banner-nypd-terrorism-investigation-mamdani/",
+      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2218973523_35992e-e1797978331404.jpg?fit=8173%2C4087",
+      "carried_by": [
+        "The Intercept"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 1,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "5756d9f4808807a1",
+      "title": "Beautiful bird photos inside",
+      "text": "Stunning photos of the ecosystem conservationists say is threatened by the newest SpaceX data center, and more.",
+      "source": "404 Media",
+      "source_kind": "investigative",
+      "beat": "Science & Tech",
+      "published": "2026-12-23T15:53:59Z",
+      "url": "https://www.404media.co/beautiful-bird-photos-inside/",
+      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/Ponders-404Media-SpaceX-Wilcox-3032-1.jpg",
+      "carried_by": [
+        "404 Media"
+      ],
+      "rule_score": 8,
+      "why_ranked": {
+        "tier": 3,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "9780027f392c2924",
+      "title": "Appeals Court Affirms Compensation Owed for Arlington National Cemetery Expansion",
+      "text": "This week, an appeals court affirmed a decision on the amount of compensation owed for the expansion of Arlington National Cemetery, concluding that new roadways being built by the United States constitute full payment for property taken from Arlington County. The taking supports the broader Arlington National Cemetery Southern Expansion Project that will increase the cemetery’s burial capacity by approximately 80,000.",
+      "source": "U.S. Department of Justice",
+      "source_kind": "primary",
+      "beat": "Courts & Filings",
+      "published": "2026-12-23T12:00:00Z",
+      "url": "https://www.justice.gov/opa/pr/appeals-court-affirms-compensation-owed-arlington-national-cemetery-expansion",
+      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
+      "carried_by": [
+        "U.S. Department of Justice"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 1,
+        "few outlets": 2,
+        "fresh": 2,
         "photo": 1
       },
       "found_by": "feed",
@@ -367,6 +479,60 @@
       "confirmation": "Unconfirmed"
     },
     {
+      "key": "cd3856116fe89a0d",
+      "title": "Japan Extradites Alleged Myanmar Scam Boss to US",
+      "text": "U.S. prosecutors accuse a Chinese national of helping run cryptocurrency investment scams at compounds in Myanmar that reportedly housed more than 10,000 workers, many of them victims of human trafficking.",
+      "source": "OCCRP",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2026-12-23T14:50:00Z",
+      "url": "https://www.occrp.org/en/news/japan-extradites-alleged-myanmar-scam-boss-to-us",
+      "image_url": "https://www.occrp.org/processed/containers/assets/su1.png/25d74d99b8b2f6c8eecf95c09a5bfd23/su1.png",
+      "carried_by": [
+        "OCCRP"
+      ],
+      "rule_score": 8,
+      "why_ranked": {
+        "tier": 3,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "ae1fc98df5ecb951",
+      "title": "‘Invariably about money’: A Q&A with ICIJ’s Jacob Silverman on Gilded Rage",
+      "text": "ICIJ’s newest reporter talks about his book charting the rise of the “tech right” and what it can teach us about U.S. politics going into 2027.",
+      "source": "ICIJ",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2026-12-23T14:05:11Z",
+      "url": "https://www.icij.org/news/2026/12/invariably-about-money-a-qa-with-icijs-jacob-silverman-on-gilded-rage/",
+      "image_url": "https://media.icij.org/uploads/2026/12/a-1.png",
+      "carried_by": [
+        "ICIJ"
+      ],
+      "rule_score": 8,
+      "why_ranked": {
+        "tier": 3,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
       "key": "ebdbe30ac49611a2",
       "title": "This Decades-Old Essay Predicted Everything That Would Go Wrong in Trump’s Iran War",
       "text": "Tom Engelhardt predicted 20 years ago that in a war on Iran, the “nature of the catastrophe will be evident on day one.” He was right. The post This Decades-Old Essay Predicted Everything That Would Go Wrong in Trump’s Iran War appeared first on The Intercept .",
@@ -394,52 +560,23 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "15f72b95402d211f",
-      "title": "At Secret Mar-a-Lago Meetings, Top Trump Officials Hatch Cuba Regime Change Plans",
-      "text": "A parade of top officials convened at Trump’s swanky private beach club to discuss regime change schemes in Cuba. The post At Secret Mar-a-Lago Meetings, Top Trump Officials Hatch Cuba Regime Change Plans appeared first on The Intercept .",
-      "source": "The Intercept",
+      "key": "f4a5bea5ee8c4c7d",
+      "title": "One Year Later, the Devastation Dealt by ICE’s Operation Metro Surge Remains “Incalculable”",
+      "text": "The post One Year Later, the Devastation Dealt by ICE’s Operation Metro Surge Remains “Incalculable” appeared first on ProPublica .",
+      "source": "ProPublica",
       "source_kind": "investigative",
       "beat": "Money & Power",
-      "published": "2026-12-22T21:22:24Z",
-      "url": "https://theintercept.com/2026/12/22/mar-a-lago-cuba-trump-regime-change/",
-      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/AP26348826954034-e1797966223743.jpg?fit=8640%2C4320",
+      "published": "2026-12-23T10:00:00Z",
+      "url": "https://www.propublica.org/article/operation-metro-surge-minnesota-one-year-of-devastation",
+      "image_url": "https://www.propublica.org/wp-content/uploads/2026/12/Raul-Sermeno-05-SOCIAL_preview_maxWidth_3000_maxHeight_3000_ppi_72_embedColorProfile_true_quality_95.jpg?w=1200",
       "carried_by": [
-        "The Intercept"
+        "ProPublica"
       ],
       "rule_score": 8,
       "why_ranked": {
         "tier": 3,
-        "hidden words": 1,
         "few outlets": 2,
-        "fresh": 1,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "bd9d12897686a018",
-      "title": "Exiled Ukrainian Figures Launch ‘Party of Peace’ Manifesto Echoing Russian Demands",
-      "text": "A group of former officials who fled Ukraine - many amid criminal cases and sanctions - unveiled a manifesto calling on Kyiv to abandon European Union membership and halt military mobilization.",
-      "source": "OCCRP",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-22T16:33:00Z",
-      "url": "https://www.occrp.org/en/news/exiled-ukrainian-figures-launch-party-of-peace-manifesto-echoing-russian-demands",
-      "image_url": "https://www.occrp.org/processed/containers/assets/baden.jpg/ecc2dd8b7508371a31306f35287e2934/baden.jpg",
-      "carried_by": [
-        "OCCRP"
-      ],
-      "rule_score": 8,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 1,
-        "few outlets": 2,
-        "fresh": 1,
+        "fresh": 2,
         "photo": 1
       },
       "found_by": "feed",
@@ -586,104 +723,23 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "ae1fc98df5ecb951",
-      "title": "‘Invariably about money’: A Q&A with ICIJ’s Jacob Silverman on Gilded Rage",
-      "text": "ICIJ’s newest reporter talks about his book charting the rise of the “tech right” and what it can teach us about U.S. politics going into 2027.",
-      "source": "ICIJ",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-23T14:05:11Z",
-      "url": "https://www.icij.org/news/2026/12/invariably-about-money-a-qa-with-icijs-jacob-silverman-on-gilded-rage/",
-      "image_url": "https://media.icij.org/uploads/2026/12/a-1.png",
-      "carried_by": [
-        "ICIJ"
-      ],
-      "rule_score": 8,
-      "why_ranked": {
-        "tier": 3,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "f4a5bea5ee8c4c7d",
-      "title": "One Year Later, the Devastation Dealt by ICE’s Operation Metro Surge Remains “Incalculable”",
-      "text": "The post One Year Later, the Devastation Dealt by ICE’s Operation Metro Surge Remains “Incalculable” appeared first on ProPublica .",
-      "source": "ProPublica",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-23T10:00:00Z",
-      "url": "https://www.propublica.org/article/operation-metro-surge-minnesota-one-year-of-devastation",
-      "image_url": "https://www.propublica.org/wp-content/uploads/2026/12/Raul-Sermeno-05-SOCIAL_preview_maxWidth_3000_maxHeight_3000_ppi_72_embedColorProfile_true_quality_95.jpg?w=1200",
-      "carried_by": [
-        "ProPublica"
-      ],
-      "rule_score": 8,
-      "why_ranked": {
-        "tier": 3,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "4cf38ec6a7ea9c2b",
-      "title": "Los Angeles County DA Files Charges Over 30-Foot Mountain of Trash in the Mojave Desert",
-      "text": "The post Los Angeles County DA Files Charges Over 30-Foot Mountain of Trash in the Mojave Desert appeared first on ProPublica .",
-      "source": "ProPublica",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-22T18:00:00Z",
-      "url": "https://www.propublica.org/article/illegal-trash-dumping-adobe-mountain-vandalism-charges",
-      "image_url": "https://www.propublica.org/wp-content/uploads/2026/12/20260617-Gordon_California-Waste_131-SOCIAL_maxHeight_3000_maxWidth_3000.jpg?w=1200",
-      "carried_by": [
-        "ProPublica"
-      ],
-      "rule_score": 8,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 1,
-        "few outlets": 2,
-        "fresh": 1,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "aff98a6cfd4f23de",
-      "title": "Please Stop Talking to Me with AI",
-      "text": "Even my Signal account, an island away from AI, is now inundated with people using AI to talk to me.",
-      "source": "404 Media",
-      "source_kind": "investigative",
+      "key": "597f5116da246a20",
+      "title": "‘They stole my identity’: Researchers are still being impersonated in sham journals",
+      "text": "In January, Anna Bratt noticed a new paper on her ResearchGate profile. The 2023 paper bore her name and that of her colleague Cecilia Fagerström, and even listed her real university email address at Linnaeus University in Växjö, Sweden. The issue: Neither Bratt nor Fagerström had ever seen the paper. “Investigating the Relationship between Attitude … Continue reading ‘They stole my identity’: Researchers are still being impersonated in sham journals",
+      "source": "Retraction Watch",
+      "source_kind": "independent",
       "beat": "Science & Tech",
-      "published": "2026-12-22T14:00:00Z",
-      "url": "https://www.404media.co/please-stop-talking-to-me-with-ai/",
-      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/curated-lifestyle-BSRUE4NDsgY-unsplash.jpg",
+      "published": "2026-12-23T13:00:00Z",
+      "url": "https://retractionwatch.com/2026/12/23/they-stole-my-identity-researchers-are-still-being-impersonated-in-sham-journals/",
+      "image_url": "https://retractionwatch.com/wp-content/uploads/2026/12/iStock-1094376608impersonator-credit-z_wei.png",
       "carried_by": [
-        "404 Media"
+        "Retraction Watch"
       ],
-      "rule_score": 6,
+      "rule_score": 7,
       "why_ranked": {
-        "tier": 3,
+        "tier": 2,
         "few outlets": 2,
+        "fresh": 2,
         "photo": 1
       },
       "found_by": "feed",
@@ -720,15 +776,15 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "7fe9f3b6e6fd7126",
-      "title": "Years of Flock data is slated for deletion",
-      "text": "Important information about your dog's evolution inside.",
+      "key": "aff98a6cfd4f23de",
+      "title": "Please Stop Talking to Me with AI",
+      "text": "Even my Signal account, an island away from AI, is now inundated with people using AI to talk to me.",
       "source": "404 Media",
       "source_kind": "investigative",
       "beat": "Science & Tech",
-      "published": "2026-12-21T15:22:45Z",
-      "url": "https://www.404media.co/years-of-flock-data-is-slated-for-deletion/",
-      "image_url": "https://images.unsplash.com/photo-1746570059127-26b2ad42ddbf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTc3M3wwfDF8c2VhcmNofDF8fGFscHJ8ZW58MHx8fHwxNzk3ODY1MTQxfDA&ixlib=rb-4.1.0&q=80&w=2000",
+      "published": "2026-12-22T14:00:00Z",
+      "url": "https://www.404media.co/please-stop-talking-to-me-with-ai/",
+      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/curated-lifestyle-BSRUE4NDsgY-unsplash.jpg",
       "carried_by": [
         "404 Media"
       ],
@@ -763,60 +819,6 @@
         "tier": 3,
         "few outlets": 2,
         "fresh": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "f6110f3597f05371",
-      "title": "How did 11 authors of a study become 11 different people?",
-      "text": "In April 2024, 11 authors submitted a manuscript to Environmental Research claiming AI models could be used to design energy-efficient buildings in cities, and that silver nanoparticles reduced microbial content in harvested rainwater. The journal conducted an initial review and sent the paper back for revisions. Then, things took a strange turn. On a revised … Continue reading How did 11 authors of a study become 11 different people?",
-      "source": "Retraction Watch",
-      "source_kind": "independent",
-      "beat": "Science & Tech",
-      "published": "2026-12-22T13:00:00Z",
-      "url": "https://retractionwatch.com/2026/12/22/environmental-research-elsevier-authorship-changes/",
-      "image_url": "https://retractionwatch.com/wp-content/uploads/2026/12/environmental-research-cover-.jpg",
-      "carried_by": [
-        "Retraction Watch"
-      ],
-      "rule_score": 5,
-      "why_ranked": {
-        "tier": 2,
-        "few outlets": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "83e515549bb19554",
-      "title": "Justice Department Secures $1.2M Settlement in Sexual Harassment Lawsuit Against Illinois Landlord",
-      "text": "The Justice Department announced today that Washington, Illinois resident Michael DeWitte, the owner of more than 100 residential rental properties in and around Peoria, Illinois, has agreed to pay $1.2 million to resolve a lawsuit alleging that he sexually harassed female tenants at his properties in violation of the Fair Housing Act.",
-      "source": "U.S. Department of Justice",
-      "source_kind": "primary",
-      "beat": "Courts & Filings",
-      "published": "2026-12-22T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/justice-department-secures-12m-settlement-sexual-harassment-lawsuit-against-illinois",
-      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
-      "carried_by": [
-        "U.S. Department of Justice"
-      ],
-      "rule_score": 6,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 2,
-        "routine": -2,
-        "few outlets": 2,
-        "photo": 1
       },
       "found_by": "feed",
       "scout": null,

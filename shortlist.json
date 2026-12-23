@@ -1,6 +1,6 @@
 {
-  "shortlist_id": "2026-12-23T02:11Z",
-  "made_at": "2026-12-23T02:11:29Z",
+  "shortlist_id": "2026-12-23T07:17Z",
+  "made_at": "2026-12-23T07:17:30Z",
   "pick_count": 12,
   "how_to_pick": "Read PICKS.md on the main branch. Pick up to pick_count stories, best first, write picks.json on the news-picks branch, add a line to PICKS-LOG.md there, push.",
   "candidate_count": 270,
@@ -46,13 +46,13 @@
       "carried_by": [
         "OCCRP"
       ],
-      "rule_score": 12,
+      "rule_score": 11,
       "why_ranked": {
         "tier": 3,
         "hidden words": 3,
         "controversy words": 1,
         "few outlets": 2,
-        "fresh": 2,
+        "fresh": 1,
         "photo": 1
       },
       "found_by": "feed",
@@ -79,62 +79,6 @@
       "why_ranked": {
         "tier": 3,
         "controversy words": 3,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "e2a801b0c0fcb9e3",
-      "title": "Peter Obi’s spokesperson reacts to PREMIUM TIMES findings but dodges issues raised",
-      "text": "Peter Obi and his spokesperson, Valentine Obienyem, have not denied PREMIUM TIMES’ findings that the former Anambra governor concealed assets in tax havens, submitted a non-existent bank account number to the Code of Conduct Bureau (CCB) and failed to declare interests in 12 companies. The post Peter Obi’s spokesperson reacts to PREMIUM TIMES findings but dodges issues raised appeared first on Premium Times Nigeria .",
-      "source": "Premium Times",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-22T19:13:57Z",
-      "url": "https://www.premiumtimesng.com/news/top-news/934256-peter-obis-spokesperson-reacts-to-premium-times-findings-but-dodges-issues-raised.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2025/11/peter-scaled-e1762940965661.jpeg",
-      "carried_by": [
-        "Premium Times"
-      ],
-      "rule_score": 11,
-      "why_ranked": {
-        "tier": 4,
-        "controversy words": 2,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "f78a8eb9c1d1c6d1",
-      "title": "Otedola, police, AGF oppose Nestoil chairperson’s request to stop prosecution",
-      "text": "The Nestol chairperson is facing two cybercrime charges for calling Mr Otedola a \"known fraudster\". The post Otedola, police, AGF oppose Nestoil chairperson’s request to stop prosecution appeared first on Premium Times Nigeria .",
-      "source": "Premium Times",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-22T18:23:47Z",
-      "url": "https://www.premiumtimesng.com/news/top-news/934239-otedola-police-agf-oppose-nestoil-chairpersons-request-to-stop-prosecution.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/12/Untitled-Design-39-2.jpg",
-      "carried_by": [
-        "Premium Times"
-      ],
-      "rule_score": 11,
-      "why_ranked": {
-        "tier": 4,
-        "controversy words": 2,
         "few outlets": 2,
         "fresh": 2,
         "photo": 1
@@ -175,24 +119,24 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "33b7d386129a3b31",
-      "title": "High Court grants RM30k bail each to three teachers in SPM leak case",
-      "text": "Judge sets nine additional conditions, stresses that charges remain and the trial will proceed.",
+      "key": "c9a03b5ff72b5bc5",
+      "title": "Shuhaily barred from police duty, court told; assault case set for Jan 21 mention",
+      "text": "The ex-border agency chief has been placed on interdiction from duty since his transfer back to the police.",
       "source": "Malaysiakini",
       "source_kind": "ground",
       "beat": "World & Underreported",
-      "published": "2026-12-22T02:30:06Z",
-      "url": "https://www.malaysiakini.com/news/916974-high-court-grants-rm30k-bail-each-to-three-teachers-in-spm-leak-case",
-      "image_url": "https://s.malaysiakini.com/i/i6VPiKFciKeNMgxu41SJ8bwLyd0=/900x0/filters:strip_exif()/file/attachments/orphans/3individuals1_374533.jpg",
+      "published": "2026-12-23T06:38:40Z",
+      "url": "https://www.malaysiakini.com/news/917061-ex-mcba-chief-barred-from-duty-court-told-assault-case-set-for-jan-21-mention",
+      "image_url": "https://s.malaysiakini.com/i/jtQKLj2CNCherfWGEqeZIUDoi-4=/900x0/filters:strip_exif()/file/attachments/orphans/KellyMordend2sd_470909.png",
       "carried_by": [
         "Malaysiakini"
       ],
-      "rule_score": 11,
+      "rule_score": 10,
       "why_ranked": {
         "tier": 4,
-        "controversy words": 3,
+        "controversy words": 1,
         "few outlets": 2,
-        "fresh": 1,
+        "fresh": 2,
         "photo": 1
       },
       "found_by": "feed",
@@ -203,23 +147,78 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "ab756f4ba2c28f9c",
-      "title": "Documents Link Greek Spy Agency to Predator Spyware",
-      "text": "A confidential agreement presented in an Athens court names Greece’s intelligence service as the approved customer of Predator spyware. An end-user declaration included in the agreement identifies the agency as its exclusive user.",
-      "source": "OCCRP",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-22T18:33:00Z",
-      "url": "https://www.occrp.org/en/news/documents-link-greek-spy-agency-to-predator-spyware",
-      "image_url": "https://www.occrp.org/processed/containers/assets/images/stories/daily/spyware.jpg/401e4ac7e4cad86b3ea0746d021bea66/spyware.jpg",
+      "key": "53823dad9ae82ea8",
+      "title": "FACT CHECK: Sara Duterte can’t run for president in 2028",
+      "text": "A viral video takes out of context a remark made by Senator Chiz Escudero before the impeachment court’s verdict; contrary to the claim, Duterte is perpetually barred from holding public office",
+      "source": "Rappler",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-23T06:19:47Z",
+      "url": "https://www.rappler.com/newsbreak/fact-check/sara-duterte-cannot-run-president-2028/",
+      "image_url": "https://www.rappler.com/tachyon/2026/12/fact-check-inline-01-1.jpg",
       "carried_by": [
-        "OCCRP"
+        "Rappler"
       ],
       "rule_score": 10,
       "why_ranked": {
-        "tier": 3,
-        "hidden words": 1,
+        "tier": 4,
         "controversy words": 1,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "d08b3a34e157216c",
+      "title": "[Dash of SAS] The verbal castration of Rodrigo Duterte",
+      "text": "Rodrigo Duterte shamed, punished, and ruled with his words. Now, at the International Criminal Court in The Hague, he sits mute",
+      "source": "Rappler",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-23T05:22:45Z",
+      "url": "https://www.rappler.com/voices/thought-leaders/dash-of-sas-verbal-castration-rodrigo-duterte-icc/",
+      "image_url": "https://www.rappler.com/tachyon/2026/02/pro-duterte-rally-supreme-court-february-23-2026-002-scaled.jpg",
+      "carried_by": [
+        "Rappler"
+      ],
+      "rule_score": 10,
+      "why_ranked": {
+        "tier": 4,
+        "controversy words": 1,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "2a681922eac6a50c",
+      "title": "Clint Eastwood - Hollywood legend rides into the sunset at 96",
+      "text": "Actor dies at his California ranch; cause of death not disclosed.",
+      "source": "Malaysiakini",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-23T03:25:34Z",
+      "url": "https://www.malaysiakini.com/news/917045-clint-eastwood-hollywood-legend-rides-into-the-sunset-at-96",
+      "image_url": "https://s.malaysiakini.com/i/jKjmTeYzVt00-doDBTvC8oZocBQ=/900x0/filters:strip_exif()/file/attachments/orphans/1323123_872896.jpg",
+      "carried_by": [
+        "Malaysiakini"
+      ],
+      "rule_score": 10,
+      "why_ranked": {
+        "tier": 4,
+        "hidden words": 1,
         "few outlets": 2,
         "fresh": 2,
         "photo": 1
@@ -250,35 +249,6 @@
         "controversy words": 1,
         "few outlets": 2,
         "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "62402b5ce07dc624",
-      "title": "Atiku challenges Tinubu to public evidence of wrongdoing in privatisation",
-      "text": "The ADC presidential candidate defended his role in the privatisation of public enterprises under Obasanjo and questioned the undisclosed financial terms of the proposed refinery partnership with Chinese investors The post Atiku challenges Tinubu to public evidence of wrongdoing in privatisation appeared first on Premium Times Nigeria .",
-      "source": "Premium Times",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-22T10:18:06Z",
-      "url": "https://www.premiumtimesng.com/news/top-news/934127-atiku-challenges-tinubu-to-public-evidence-of-wrongdoing-in-privatisation.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2025/11/Atiku-and-Tinubu.webp",
-      "carried_by": [
-        "Premium Times"
-      ],
-      "rule_score": 10,
-      "why_ranked": {
-        "tier": 4,
-        "hidden words": 1,
-        "controversy words": 1,
-        "few outlets": 2,
-        "fresh": 1,
         "photo": 1
       },
       "found_by": "feed",
@@ -345,33 +315,6 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "38cfcd831c67cc4e",
-      "title": "7 Defendants Charged in Human Smuggling Scheme to Transport Illegal Aliens, Including Children, in Vehicles and Trailers",
-      "text": "A federal indictment was unsealed today in the Western District of Texas charging seven defendants with conspiring to transport, conceal, harbor, and shield illegal aliens from detection by law enforcement.",
-      "source": "U.S. Department of Justice",
-      "source_kind": "primary",
-      "beat": "Courts & Filings",
-      "published": "2026-12-21T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/7-defendants-charged-human-smuggling-scheme-transport-illegal-aliens-including-children",
-      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
-      "carried_by": [
-        "U.S. Department of Justice"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 3,
-        "few outlets": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
       "key": "15f72b95402d211f",
       "title": "At Secret Mar-a-Lago Meetings, Top Trump Officials Hatch Cuba Regime Change Plans",
       "text": "A parade of top officials convened at Trump’s swanky private beach club to discuss regime change schemes in Cuba. The post At Secret Mar-a-Lago Meetings, Top Trump Officials Hatch Cuba Regime Change Plans appeared first on The Intercept .",
@@ -400,14 +343,14 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "d4a069d89d370cab",
-      "title": "Global Wound Care Medical Group Enters $525M Settlement to Resolve False Claims Act Allegations",
-      "text": "Global Wound Care Medical Group, P.C. (GWC), a mobile wound care practice headquartered in Los Angeles, California, has agreed to a $525 million settlement to resolve allegations that it violated the False Claims Act by submitting false and fraudulent Medicare enrollment forms; paying kickbacks to independent-provider clinicians to induce them to apply more wound grafts; and falsely claiming that services were furnished “incident to” a physician’s care. GWC’s clinicians treated beneficiaries in residential settings and applied wound grafts — skin substitute products used in advanced wound care. This is the largest False Claims Act settlement against a wound care provider and the first False Claims Act settlement resolving allegations of Medicare enrollment fraud.",
+      "key": "38cfcd831c67cc4e",
+      "title": "7 Defendants Charged in Human Smuggling Scheme to Transport Illegal Aliens, Including Children, in Vehicles and Trailers",
+      "text": "A federal indictment was unsealed today in the Western District of Texas charging seven defendants with conspiring to transport, conceal, harbor, and shield illegal aliens from detection by law enforcement.",
       "source": "U.S. Department of Justice",
       "source_kind": "primary",
       "beat": "Courts & Filings",
       "published": "2026-12-21T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/global-wound-care-medical-group-enters-525m-settlement-resolve-false-claims-act-allegations",
+      "url": "https://www.justice.gov/opa/pr/7-defendants-charged-human-smuggling-scheme-transport-illegal-aliens-including-children",
       "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
       "carried_by": [
         "U.S. Department of Justice"
@@ -417,89 +360,6 @@
         "tier": 3,
         "controversy words": 3,
         "few outlets": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "bd9d12897686a018",
-      "title": "Exiled Ukrainian Figures Launch ‘Party of Peace’ Manifesto Echoing Russian Demands",
-      "text": "A group of former officials who fled Ukraine - many amid criminal cases and sanctions - unveiled a manifesto calling on Kyiv to abandon European Union membership and halt military mobilization.",
-      "source": "OCCRP",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-22T16:33:00Z",
-      "url": "https://www.occrp.org/en/news/exiled-ukrainian-figures-launch-party-of-peace-manifesto-echoing-russian-demands",
-      "image_url": "https://www.occrp.org/processed/containers/assets/baden.jpg/ecc2dd8b7508371a31306f35287e2934/baden.jpg",
-      "carried_by": [
-        "OCCRP"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 1,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "3cb8dfc7e85c5f99",
-      "title": "Two Members of ‘ShinyHunters’ Hacking Group and Founders of BreachForums Indicted",
-      "text": "A grand jury indictment unsealed today in U.S. District Court for the Western District of Washington reveals the identities of two members of the notorious hacking group known as “ShinyHunters.”",
-      "source": "U.S. Department of Justice",
-      "source_kind": "primary",
-      "beat": "Courts & Filings",
-      "published": "2026-12-21T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/two-members-shinyhunters-hacking-group-and-founders-breachforums-indicted",
-      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
-      "carried_by": [
-        "U.S. Department of Justice"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 3,
-        "few outlets": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "9c785f3ced3ba204",
-      "title": "Graft Probes Shake Albania’s Rama as Brussels Flags Rule-of-Law Test",
-      "text": "Brussels provisionally closed three negotiating chapters last week, warning that how Tirana handles inquiries into powerful officials will show whether its judiciary is independent and the road toward EU membership is open.",
-      "source": "OCCRP",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-22T14:20:00Z",
-      "url": "https://www.occrp.org/en/news/graft-probes-shake-albanias-rama-as-brussels-flags-rule-of-law-test",
-      "image_url": "https://www.occrp.org/processed/containers/assets/news/albania-protests-xmas.jpg/fee4e2e9b2fa1bf0f079b240dfc4f274/albania-protests-xmas.jpg",
-      "carried_by": [
-        "OCCRP"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 1,
-        "few outlets": 2,
-        "fresh": 2,
         "photo": 1
       },
       "found_by": "feed",
@@ -537,6 +397,33 @@
       "confirmation": "Unconfirmed"
     },
     {
+      "key": "d4a069d89d370cab",
+      "title": "Global Wound Care Medical Group Enters $525M Settlement to Resolve False Claims Act Allegations",
+      "text": "Global Wound Care Medical Group, P.C. (GWC), a mobile wound care practice headquartered in Los Angeles, California, has agreed to a $525 million settlement to resolve allegations that it violated the False Claims Act by submitting false and fraudulent Medicare enrollment forms; paying kickbacks to independent-provider clinicians to induce them to apply more wound grafts; and falsely claiming that services were furnished “incident to” a physician’s care. GWC’s clinicians treated beneficiaries in residential settings and applied wound grafts — skin substitute products used in advanced wound care. This is the largest False Claims Act settlement against a wound care provider and the first False Claims Act settlement resolving allegations of Medicare enrollment fraud.",
+      "source": "U.S. Department of Justice",
+      "source_kind": "primary",
+      "beat": "Courts & Filings",
+      "published": "2026-12-21T12:00:00Z",
+      "url": "https://www.justice.gov/opa/pr/global-wound-care-medical-group-enters-525m-settlement-resolve-false-claims-act-allegations",
+      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
+      "carried_by": [
+        "U.S. Department of Justice"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 3,
+        "few outlets": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
       "key": "ead538b0d62db89a",
       "title": "Bulgaria’s Chief Prosecutor Charges Man over Incitement to Murder Journalist",
       "text": "Prosecutors charged a wanted businessman with inciting the murder of BIRD reporter Dimitar Stoyanov, who was not killed, alongside a notorious broker’s 2024 assassination.",
@@ -548,6 +435,33 @@
       "image_url": "https://www.occrp.org/processed/containers/assets/news/sofia-court-house.jpg/f9783ba6f38deb4b669ae2ed1246d660/sofia-court-house.jpg",
       "carried_by": [
         "OCCRP"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 3,
+        "few outlets": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "3cb8dfc7e85c5f99",
+      "title": "Two Members of ‘ShinyHunters’ Hacking Group and Founders of BreachForums Indicted",
+      "text": "A grand jury indictment unsealed today in U.S. District Court for the Western District of Washington reveals the identities of two members of the notorious hacking group known as “ShinyHunters.”",
+      "source": "U.S. Department of Justice",
+      "source_kind": "primary",
+      "beat": "Courts & Filings",
+      "published": "2026-12-21T12:00:00Z",
+      "url": "https://www.justice.gov/opa/pr/two-members-shinyhunters-hacking-group-and-founders-breachforums-indicted",
+      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
+      "carried_by": [
+        "U.S. Department of Justice"
       ],
       "rule_score": 9,
       "why_ranked": {
@@ -675,6 +589,34 @@
       "confirmation": "Unconfirmed"
     },
     {
+      "key": "bd9d12897686a018",
+      "title": "Exiled Ukrainian Figures Launch ‘Party of Peace’ Manifesto Echoing Russian Demands",
+      "text": "A group of former officials who fled Ukraine - many amid criminal cases and sanctions - unveiled a manifesto calling on Kyiv to abandon European Union membership and halt military mobilization.",
+      "source": "OCCRP",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2026-12-22T16:33:00Z",
+      "url": "https://www.occrp.org/en/news/exiled-ukrainian-figures-launch-party-of-peace-manifesto-echoing-russian-demands",
+      "image_url": "https://www.occrp.org/processed/containers/assets/baden.jpg/ecc2dd8b7508371a31306f35287e2934/baden.jpg",
+      "carried_by": [
+        "OCCRP"
+      ],
+      "rule_score": 8,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 1,
+        "few outlets": 2,
+        "fresh": 1,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
       "key": "15c5c275041a0556",
       "title": "Justice Department Files Statement of Interest Explaining that Seed Patents Do Not Shield Anticompetitive Conduct from Antitrust Scrutiny",
       "text": "Today, the Justice Department filed a statement of interest in Latham Quality, Inc. v. Bayer AG, et al. , pending in the U.S. District Court for the Eastern District of Missouri. The statement of interest calls for an interpretation of antitrust law that protects competition in the seed industry by requiring antitrust examination of a defendant’s conduct, notwithstanding its intellectual property rights.",
@@ -703,6 +645,34 @@
       "confirmation": "Unconfirmed"
     },
     {
+      "key": "9c785f3ced3ba204",
+      "title": "Graft Probes Shake Albania’s Rama as Brussels Flags Rule-of-Law Test",
+      "text": "Brussels provisionally closed three negotiating chapters last week, warning that how Tirana handles inquiries into powerful officials will show whether its judiciary is independent and the road toward EU membership is open.",
+      "source": "OCCRP",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2026-12-22T14:20:00Z",
+      "url": "https://www.occrp.org/en/news/graft-probes-shake-albanias-rama-as-brussels-flags-rule-of-law-test",
+      "image_url": "https://www.occrp.org/processed/containers/assets/news/albania-protests-xmas.jpg/fee4e2e9b2fa1bf0f079b240dfc4f274/albania-protests-xmas.jpg",
+      "carried_by": [
+        "OCCRP"
+      ],
+      "rule_score": 8,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 1,
+        "few outlets": 2,
+        "fresh": 1,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
       "key": "9a19852752c96487",
       "title": "Minnesota Man Pleads Guilty to $3.4M Conspiracy to Defraud Medicaid Housing Services Program",
       "text": "A Minnesota man pleaded guilty today to a $3.4 million conspiracy to defraud the Minnesota Medicaid Housing Services (HSS) program, a Medicaid health care benefit program designed to help people with disabilities and addictions find and maintain housing. This case is part of an ongoing collaboration between the U.S. Attorney’s Office for the District of Minnesota and the Health Care Fraud Strike Force to combat prolific fraud on government programs in Minnesota and marks the 19th conviction in 2026.",
@@ -714,6 +684,34 @@
       "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
       "carried_by": [
         "U.S. Department of Justice"
+      ],
+      "rule_score": 8,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 1,
+        "few outlets": 2,
+        "fresh": 1,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "71d8e81c20c4659c",
+      "title": "Iranian Anti-Corruption Journalist Arrested Over Espionage Accusations",
+      "text": "Authorities detained Yashar Soltani, along with an unnamed person, following his reporting on alleged oil-industry corruption, prompting calls for his release.",
+      "source": "OCCRP",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2026-12-22T14:05:00Z",
+      "url": "https://www.occrp.org/en/news/iranian-anti-corruption-journalist-arrested-over-espionage-accusations",
+      "image_url": "https://www.occrp.org/processed/containers/assets/news/iran-soldier-flag.jpg/a6ddcccb2c1b7455e09c8cf51ca7a8a5/iran-soldier-flag.jpg",
+      "carried_by": [
+        "OCCRP"
       ],
       "rule_score": 8,
       "why_ranked": {

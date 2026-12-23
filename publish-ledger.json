@@ -2315,12 +2315,12 @@
       "story_stretch": null
     },
     "851": {
-      "article_basis": null,
-      "article_published": null,
+      "article_basis": "admitted by named catch-up, riding with its story",
+      "article_published": "2026-12-23",
       "pick_day": "2026-12-23",
       "pick_day_basis": "record picked_date",
-      "story_basis": null,
-      "story_published": null,
+      "story_basis": "admitted by named catch-up",
+      "story_published": "2026-12-23",
       "story_stretch": null
     },
     "852": {
@@ -2360,13 +2360,49 @@
       "story_stretch": "overnight"
     },
     "861": {
-      "article_basis": null,
-      "article_published": null,
+      "article_basis": "admitted by named catch-up, catalogue completion",
+      "article_published": "2026-12-23",
       "pick_day": "2026-12-23",
       "pick_day_basis": "record picked_date",
       "story_basis": "admitted by cycle",
       "story_published": "2026-12-23",
       "story_stretch": "overnight"
+    },
+    "865": {
+      "article_basis": null,
+      "article_published": null,
+      "pick_day": "2026-12-23",
+      "pick_day_basis": "record picked_date",
+      "story_basis": null,
+      "story_published": null,
+      "story_stretch": null
+    },
+    "873": {
+      "article_basis": null,
+      "article_published": null,
+      "pick_day": "2026-12-23",
+      "pick_day_basis": "record picked_date",
+      "story_basis": null,
+      "story_published": null,
+      "story_stretch": null
+    },
+    "875": {
+      "article_basis": "admitted by named catch-up, riding with its story",
+      "article_published": "2026-12-23",
+      "pick_day": "2026-12-23",
+      "pick_day_basis": "record picked_date",
+      "story_basis": "admitted by named catch-up",
+      "story_published": "2026-12-23",
+      "story_stretch": null
+    },
+    "876": {
+      "article_basis": "admitted by named catch-up, riding with its story",
+      "article_published": "2026-12-23",
+      "pick_day": "2026-12-23",
+      "pick_day_basis": "record picked_date",
+      "story_basis": "admitted by named catch-up",
+      "story_published": "2026-12-23",
+      "story_stretch": null
     },
     "89": {
       "article_basis": "admitted by cycle, catalogue completion",

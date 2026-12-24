@@ -1,6 +1,6 @@
-# Unhidden News shortlist 2026-12-24T18:40Z
+# Unhidden News shortlist 2026-12-24T19:32Z
 
-Made 2026-12-24T18:40:11Z by the rules in `pipeline/rules.json` (no AI). 30 of 250 new finds. Full instructions: `PICKS.md` on the `main` branch.
+Made 2026-12-24T19:32:49Z by the rules in `pipeline/rules.json` (no AI). 30 of 246 new finds. Full instructions: `PICKS.md` on the `main` branch.
 
 ## Your job: pick up to 12 stories, best first
 
@@ -75,37 +75,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Intellectual property is supposed to incentivize creativity and innovation by allowing artists and inventors to make money off a limited-time exclusive right to their work. Today, copyright especially is used to limit expression rather than promote it. Copyright has become a quick, easy, and effective mechanism for censorship. And, more and more, it is used to discover the identity and personal information of critics. We at EFF will always fight for your right to speak and to not be retaliated against. A digital future without these freedoms would serve only the powerful. EFF pushes back against that future in the courts and legislatures, to defend everyone’s power to learn, speak up, share, and remake our common culture. There are a couple of ways that copyright claims are specifically used for unmasking, retaliation, and harassment, which we’ll continue to fight against. Wielding...
 
-### 3. Court remands couple for alleged murder of mother, 71
-- key: `1699cd80b0952faa`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-24T11:05:21Z
-- carried by: Premium Times
-- link: https://www.premiumtimesng.com/news/top-news/934551-court-remands-couple-for-alleged-murder-of-mother-71.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2026/12/The-couple-remanded-for-murder-PHOTO-Police-in-Enugu-e1798110271566.jpg
-- rule score: 11 (tier +4, controversy words +2, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: The defendants were arraigned on 23 December before the Enugu North Magistrate Court on charges bordering on conspiracy, murder and stealing The post Court remands couple for alleged murder of mother, 71 appeared first on Premium Times Nigeria .
-
-### 4. Chief Judge prohibits unauthorised bank account orders
-- key: `9e5221b174f5b461`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-24T10:51:44Z
-- carried by: Premium Times
-- link: https://www.premiumtimesng.com/news/more-news/934545-chief-judge-prohibits-unauthorised-bank-account-orders.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2026/12/634826664_1334276022065376_2381413689644454235_n.jpg
-- rule score: 11 (tier +4, controversy words +2, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: The circular prohibits magistrates, upper area court judges and area court judges from entertaining suits, complaints, motions and other applications involving commercial banks, microfinance banks and other financial institutions where the subject matter or relief sought falls outside their jurisdiction The post Chief Judge prohibits unauthorised bank account orders appeared first on Premium Times Nigeria .
-
-### 5. Court dismisses Mikati’s suit, affirms Ashiru as Kaduna ADC governorship candidate
-- key: `a987b690af4292a9`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-24T07:01:46Z
-- carried by: Premium Times
-- link: https://www.premiumtimesng.com/news/more-news/934494-court-dismisses-mikatis-suit-affirms-ashiru-as-kaduna-adc-governorship-candidate.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2026/07/IMG_9411.jpeg
-- rule score: 11 (tier +4, controversy words +2, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: The ruling is the latest development in the protracted dispute over the ADC’s governorship ticket, which has produced conflicting positions within the party and separate court proceedings in Abuja and Kaduna. The post Court dismisses Mikati’s suit, affirms Ashiru as Kaduna ADC governorship candidate appeared first on Premium Times Nigeria .
-
-### 6. 2027 Politics Watch: ADC’s legal battle, Obi’s unanswered asset questions, Damagum’s Tinubu pledge
+### 3. 2027 Politics Watch: ADC’s legal battle, Obi’s unanswered asset questions, Damagum’s Tinubu pledge
 - key: `cb4910039e0e7bb5`
 - source: Premium Times (ground), beat World & Underreported, published 2026-12-24T17:05:47Z
 - carried by: Premium Times
@@ -115,7 +85,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The Court of Appeal judgement on Wednesday leaves unresolved who can lawfully administer the ADC and oversee the formation of a new leadership. Company records cited by PREMIUM TIMES indicate that Peter Obi remained a UK company director more than two years after becoming governor. The post 2027 Politics Watch: ADC’s legal battle, Obi’s unanswered asset questions, Damagum’s Tinubu pledge appeared first on Premium Times Nigeria .
 
-### 7. Lagos APC criticises Obi over response to PREMIUM TIMES’ asset declaration findings
+### 4. Lagos APC criticises Obi over response to PREMIUM TIMES’ asset declaration findings
 - key: `5f997d28a44b163f`
 - source: Premium Times (ground), beat World & Underreported, published 2026-12-24T12:46:29Z
 - carried by: Premium Times
@@ -124,6 +94,36 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - rule score: 11 (tier +4, hidden words +1, controversy words +1, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
 - text: Mr Obi’s press conference failed to directly address PREMIUM TIMES’ investigation findings of declarations of fake accounts and undisclosed overseas businesses. The post Lagos APC criticises Obi over response to PREMIUM TIMES’ asset declaration findings appeared first on Premium Times Nigeria .
+
+### 5. Court remands couple for alleged murder of mother, 71
+- key: `1699cd80b0952faa`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-24T11:05:21Z
+- carried by: Premium Times
+- link: https://www.premiumtimesng.com/news/top-news/934551-court-remands-couple-for-alleged-murder-of-mother-71.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2026/12/The-couple-remanded-for-murder-PHOTO-Police-in-Enugu-e1798110271566.jpg
+- rule score: 11 (tier +4, controversy words +2, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: The defendants were arraigned on 23 December before the Enugu North Magistrate Court on charges bordering on conspiracy, murder and stealing The post Court remands couple for alleged murder of mother, 71 appeared first on Premium Times Nigeria .
+
+### 6. Chief Judge prohibits unauthorised bank account orders
+- key: `9e5221b174f5b461`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-24T10:51:44Z
+- carried by: Premium Times
+- link: https://www.premiumtimesng.com/news/more-news/934545-chief-judge-prohibits-unauthorised-bank-account-orders.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2026/12/634826664_1334276022065376_2381413689644454235_n.jpg
+- rule score: 11 (tier +4, controversy words +2, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: The circular prohibits magistrates, upper area court judges and area court judges from entertaining suits, complaints, motions and other applications involving commercial banks, microfinance banks and other financial institutions where the subject matter or relief sought falls outside their jurisdiction The post Chief Judge prohibits unauthorised bank account orders appeared first on Premium Times Nigeria .
+
+### 7. Court dismisses Mikati’s suit, affirms Ashiru as Kaduna ADC governorship candidate
+- key: `a987b690af4292a9`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-24T07:01:46Z
+- carried by: Premium Times
+- link: https://www.premiumtimesng.com/news/more-news/934494-court-dismisses-mikatis-suit-affirms-ashiru-as-kaduna-adc-governorship-candidate.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2026/07/IMG_9411.jpeg
+- rule score: 10 (tier +4, controversy words +2, few outlets +2, fresh +1, photo +1)
+- status: Unconfirmed until checked
+- text: The ruling is the latest development in the protracted dispute over the ADC’s governorship ticket, which has produced conflicting positions within the party and separate court proceedings in Abuja and Kaduna. The post Court dismisses Mikati’s suit, affirms Ashiru as Kaduna ADC governorship candidate appeared first on Premium Times Nigeria .
 
 ### 8. FACT CHECK: Sara Duterte’s conviction has not been declared invalid
 - key: `0f564c20081066e2`
@@ -225,15 +225,15 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Even if you’ve only been half-paying attention, you know this has been a landmark year in computer security. We’ve seen days-long outages , the discovery of more critical security bugs than anyone knows what to do with, another round of compromised Android devices available for purchase at major retailers like Amazon, and zero-click spyware delivered through behavioral ads . These issues are only going to get more prevalent in the coming year, but EFF is here to explain what is going on, build tools to help you protect yourself, and cut through the hyperbole to deliver sensible advice. Computer security is the linchpin of so much of how we interact with the internet. It protects our personal privacy, allows us to shop online without fear of identity theft, safeguards our ability to speak anonymously, speak privately, speak without censorship, and so much more. If these issues are...
 
-### 18. Kathy Hochul Is on the Verge of Gutting Her Data Center Moratorium
-- key: `8a235378aa591278`
-- source: The Intercept (investigative), beat Money & Power, published 2026-12-23T19:31:04Z
-- carried by: The Intercept
-- link: https://theintercept.com/2026/12/23/kathy-hochul-data-center-moratorium-new-york/
-- photo: https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2302980596-e1798054437709.jpg?fit=4000%2C2000
-- rule score: 7 (tier +3, few outlets +2, fresh +1, photo +1)
+### 18. Kyrgyz Court Sentences Activist to Nine Years in Prison Over Social Media Posts
+- key: `98b669a9471e4d0d`
+- source: OCCRP (investigative), beat Money & Power, published 2026-12-23T16:11:00Z
+- carried by: OCCRP
+- link: https://www.occrp.org/en/news/kyrgyz-court-sentences-activist-to-nine-years-in-prison-over-social-media-posts
+- photo: https://www.occrp.org/processed/containers/assets/news/bishkek-city-view.jpg/731f409b6d4861f76c7664f037ae8e36/bishkek-city-view.jpg
+- rule score: 7 (tier +3, controversy words +1, few outlets +2, photo +1)
 - status: Unconfirmed until checked
-- text: The New York governor campaigned on pausing data centers but has pushed for amendments to weaken the ban. The post Kathy Hochul Is on the Verge of Gutting Her Data Center Moratorium appeared first on The Intercept .
+- text: A Bishkek court ordered activist Tilekmat Kurenov’s property confiscated alongside a harsh prison term, in what his lawyer calls a “carbon-copy” case relying on the same state linguistic experts—a blunt look at the price of speaking out in Kyrgyzstan.
 
 ### 19. Section 702: Reauthorized But Still Needs a Warrant Requirement
 - key: `14b6097d77b069cb`
@@ -245,17 +245,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Days before it adjourned for the year, Congress passed a short-term reauthorization of Section 702 of the Foreign Intelligence Surveillance Act (FISA) , the invasive spying program that sweeps up the emails, texts, and other online communications of millions of Americans . The extension allows mass collection of private communications under Section 702 to continue operating until June 7, 2027, giving lawmakers more time to engage in substantial negotiations once the new Congress begins in January. Even with the added provision of a transparency report, this short-term extension still does not provide the much-needed reforms we’ve been demanding. The program expired in in June of 2026 , in large part because lawmakers were locked in a stalemate over whether domestic law enforcement should be required to get a warrant to query and read the private communications collected from Americans....
 
-### 20. Kyrgyz Court Sentences Activist to Nine Years in Prison Over Social Media Posts
-- key: `98b669a9471e4d0d`
-- source: OCCRP (investigative), beat Money & Power, published 2026-12-23T16:11:00Z
-- carried by: OCCRP
-- link: https://www.occrp.org/en/news/kyrgyz-court-sentences-activist-to-nine-years-in-prison-over-social-media-posts
-- photo: https://www.occrp.org/processed/containers/assets/news/bishkek-city-view.jpg/731f409b6d4861f76c7664f037ae8e36/bishkek-city-view.jpg
-- rule score: 7 (tier +3, controversy words +1, few outlets +2, photo +1)
-- status: Unconfirmed until checked
-- text: A Bishkek court ordered activist Tilekmat Kurenov’s property confiscated alongside a harsh prison term, in what his lawyer calls a “carbon-copy” case relying on the same state linguistic experts—a blunt look at the price of speaking out in Kyrgyzstan.
-
-### 21. He Brought a Protest Banner to a Parade. The NYPD Launched a Terrorism Investigation.
+### 20. He Brought a Protest Banner to a Parade. The NYPD Launched a Terrorism Investigation.
 - key: `d9c6df7a0feb6d4d`
 - source: The Intercept (investigative), beat Money & Power, published 2026-12-23T15:57:06Z
 - carried by: The Intercept
@@ -265,7 +255,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The arrest came about a week after Mayor Zohran Mamdani disbanded the notorious SRG unit in an effort to decouple protest policing and counterterror work. The post He Brought a Protest Banner to a Parade. The NYPD Launched a Terrorism Investigation. appeared first on The Intercept .
 
-### 22. At Secret Mar-a-Lago Meetings, Top Trump Officials Hatch Cuba Regime Change Plans
+### 21. At Secret Mar-a-Lago Meetings, Top Trump Officials Hatch Cuba Regime Change Plans
 - key: `15f72b95402d211f`
 - source: The Intercept (investigative), beat Money & Power, published 2026-12-22T21:22:24Z
 - carried by: The Intercept
@@ -275,7 +265,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: A parade of top officials convened at Trump’s swanky private beach club to discuss regime change schemes in Cuba. The post At Secret Mar-a-Lago Meetings, Top Trump Officials Hatch Cuba Regime Change Plans appeared first on The Intercept .
 
-### 23. Justice Department Secures Relief from Colorado’s “Algorithmic Discrimination” Law
+### 22. Justice Department Secures Relief from Colorado’s “Algorithmic Discrimination” Law
 - key: `8c2d6f52e5cb2d52`
 - source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-23T12:00:00Z
 - carried by: U.S. Department of Justice
@@ -285,7 +275,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Today, the Justice Department announced that because Colorado has repealed its “algorithmic discrimination” law, the Department has voluntarily dismissed its complaint in intervention against the State. Super intelligence (SI) company xAI challenged the state law and the Department had joined the suit. In its complaint, the Justice Department alleged that the Colorado law violated the Equal Protection Clause of the Fourteenth Amendment by requiring SI companies to prevent unintentional disparate impact that their products could have based on protected characteristics like race and sex, and by exempting from liability certain forms of discrimination designed to advance “diversity” or “redress historical discrimination.”
 
-### 24. Beautiful bird photos inside
+### 23. Beautiful bird photos inside
 - key: `5756d9f4808807a1`
 - source: 404 Media (investigative), beat Science & Tech, published 2026-12-23T15:53:59Z
 - carried by: 404 Media
@@ -295,7 +285,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Stunning photos of the ecosystem conservationists say is threatened by the newest SpaceX data center, and more.
 
-### 25. This Is Where Elon Musk Wants To Put the Next SpaceX Data Center
+### 24. This Is Where Elon Musk Wants To Put the Next SpaceX Data Center
 - key: `1064eb2671670078`
 - source: 404 Media (investigative), beat Science & Tech, published 2026-12-23T14:41:02Z
 - carried by: 404 Media
@@ -304,6 +294,16 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - rule score: 6 (tier +3, few outlets +2, photo +1)
 - status: Unconfirmed until checked
 - text: In photos and video: Arizona's Willcox Playa and migrating Sandhill cranes are at the center of a controversy surrounding the newest proposed SpaceX data center project.
+
+### 25. Kathy Hochul Is on the Verge of Gutting Her Data Center Moratorium
+- key: `8a235378aa591278`
+- source: The Intercept (investigative), beat Money & Power, published 2026-12-23T19:31:04Z
+- carried by: The Intercept
+- link: https://theintercept.com/2026/12/23/kathy-hochul-data-center-moratorium-new-york/
+- photo: https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2302980596-e1798054437709.jpg?fit=4000%2C2000
+- rule score: 6 (tier +3, few outlets +2, photo +1)
+- status: Unconfirmed until checked
+- text: The New York governor campaigned on pausing data centers but has pushed for amendments to weaken the ban. The post Kathy Hochul Is on the Verge of Gutting Her Data Center Moratorium appeared first on The Intercept .
 
 ### 26. EFF to 8th Circuit: South Dakota Law Criminalizing Online Abortion Speech is Unlawful and Unconstitutional
 - key: `d486920e8832860f`

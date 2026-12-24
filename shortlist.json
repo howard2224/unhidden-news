@@ -1,27 +1,26 @@
 {
-  "shortlist_id": "2026-12-24T19:32Z",
-  "made_at": "2026-12-24T19:32:49Z",
+  "shortlist_id": "2026-12-24T23:26Z",
+  "made_at": "2026-12-24T23:26:15Z",
   "pick_count": 12,
   "how_to_pick": "Read PICKS.md on the main branch. Pick up to pick_count stories, best first, write picks.json on the news-picks branch, add a line to PICKS-LOG.md there, push.",
-  "candidate_count": 246,
+  "candidate_count": 233,
   "candidates": [
     {
-      "key": "baa62db972290159",
-      "title": "“I Just See Cover-Up Here”: Trump Kept FBI Surveillance Violations Secret While Pushing to Extend Spy Law",
-      "text": "The FBI violated a privacy safeguard untold times, said a secret court opinion that Trump refused to release despite a passed deadline. The post “I Just See Cover-Up Here”: Trump Kept FBI Surveillance Violations Secret While Pushing to Extend Spy Law appeared first on The Intercept .",
-      "source": "The Intercept",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-24T10:00:00Z",
-      "url": "https://theintercept.com/2026/12/24/fisa-fbi-surveillance-violations-trump-secret/",
-      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2310067889-e1798055871174.jpg?fit=4827%2C2414",
+      "key": "42dff4d4a616677b",
+      "title": "ADC insists Atiku’s nomination stands despite court ruling on party leadership",
+      "text": "The ADC cited five passages of Wednesday’s judgement to defend its candidates’ nominations but omitted a judge’s findings on the consequences of the unlawful emergence of its leadership. The post ADC insists Atiku’s nomination stands despite court ruling on party leadership appeared first on Premium Times Nigeria .",
+      "source": "Premium Times",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-24T21:01:44Z",
+      "url": "https://www.premiumtimesng.com/news/top-news/934623-adc-insists-atikus-nomination-stands-despite-court-ruling-on-party-leadership.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/11/WhatsApp-Image-2026-11-05-at-13.09.21.jpeg",
       "carried_by": [
-        "The Intercept"
+        "Premium Times"
       ],
       "rule_score": 12,
       "why_ranked": {
-        "tier": 3,
-        "hidden words": 1,
+        "tier": 4,
         "controversy words": 3,
         "few outlets": 2,
         "fresh": 2,
@@ -51,6 +50,63 @@
       "why_ranked": {
         "tier": 2,
         "hidden words": 1,
+        "controversy words": 3,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "baa62db972290159",
+      "title": "“I Just See Cover-Up Here”: Trump Kept FBI Surveillance Violations Secret While Pushing to Extend Spy Law",
+      "text": "The FBI violated a privacy safeguard untold times, said a secret court opinion that Trump refused to release despite a passed deadline. The post “I Just See Cover-Up Here”: Trump Kept FBI Surveillance Violations Secret While Pushing to Extend Spy Law appeared first on The Intercept .",
+      "source": "The Intercept",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2026-12-24T10:00:00Z",
+      "url": "https://theintercept.com/2026/12/24/fisa-fbi-surveillance-violations-trump-secret/",
+      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2310067889-e1798055871174.jpg?fit=4827%2C2414",
+      "carried_by": [
+        "The Intercept"
+      ],
+      "rule_score": 11,
+      "why_ranked": {
+        "tier": 3,
+        "hidden words": 1,
+        "controversy words": 3,
+        "few outlets": 2,
+        "fresh": 1,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "62ab0134b9dfac36",
+      "title": "Court sentences seven Chinese nationals, fines two firms over illegal lithium mining",
+      "text": "The arrests followed an EFCC operation in October, during which 14 Chinese nationals and one Nigerian were arrested at four suspected illegal lithium processing plants in Ogere The post Court sentences seven Chinese nationals, fines two firms over illegal lithium mining appeared first on Premium Times Nigeria .",
+      "source": "Premium Times",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-24T20:05:08Z",
+      "url": "https://www.premiumtimesng.com/news/top-news/934607-court-sentences-seven-chinese-nationals-fines-two-firms-over-illegal-lithium-mining.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/12/MixCollage-24-Dec-2026-09-02-PM-3065.jpg",
+      "carried_by": [
+        "Premium Times"
+      ],
+      "rule_score": 12,
+      "why_ranked": {
+        "tier": 4,
         "controversy words": 3,
         "few outlets": 2,
         "fresh": 2,
@@ -133,12 +189,12 @@
       "carried_by": [
         "Premium Times"
       ],
-      "rule_score": 11,
+      "rule_score": 10,
       "why_ranked": {
         "tier": 4,
         "controversy words": 2,
         "few outlets": 2,
-        "fresh": 2,
+        "fresh": 1,
         "photo": 1
       },
       "found_by": "feed",
@@ -161,12 +217,12 @@
       "carried_by": [
         "Premium Times"
       ],
-      "rule_score": 11,
+      "rule_score": 10,
       "why_ranked": {
         "tier": 4,
         "controversy words": 2,
         "few outlets": 2,
-        "fresh": 2,
+        "fresh": 1,
         "photo": 1
       },
       "found_by": "feed",
@@ -233,34 +289,6 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "3b27126ed076e248",
-      "title": "ADC heads to Supreme Court to challenge nullification of David Mark’s leadership",
-      "text": "The ADC says it will challenge the Court of Appeal’s findings on David Mark’s leadership at the Supreme Court, maintaining that the judgement did not invalidate its candidates’ nominations. The post ADC heads to Supreme Court to challenge nullification of David Mark’s leadership appeared first on Premium Times Nigeria .",
-      "source": "Premium Times",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-23T21:10:10Z",
-      "url": "https://www.premiumtimesng.com/news/headlines/934464-adc-heads-to-supreme-court-to-challenge-nullification-of-david-marks-leadership.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/11/WhatsApp-Image-2026-11-05-at-13.09.21.jpeg",
-      "carried_by": [
-        "Premium Times"
-      ],
-      "rule_score": 10,
-      "why_ranked": {
-        "tier": 4,
-        "controversy words": 2,
-        "few outlets": 2,
-        "fresh": 1,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
       "key": "5a729bd620bce893",
       "title": "2027 Politics Watch: Court rulings unsettle governorship tickets in Kano, Gombe, Niger",
       "text": "Four nominees affected by court rulings appeared on INEC’s Gombe and Niger governorship lists on 22 December. A PREMIUM TIMES investigation found that Peter Obi omitted interests in 12 companies from his 2006 and 2010 asset declarations The post 2027 Politics Watch: Court rulings unsettle governorship tickets in Kano, Gombe, Niger appeared first on Premium Times Nigeria .",
@@ -288,23 +316,79 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "5ce1abde598607d1",
-      "title": "Leak Reveals Luxury Dubai Real Estate of Ukrainians Facing Corruption Charges at Home",
-      "text": "From high-end villas to a Palm Jumeirah apartment, leaked property records expose the past and present Dubai real estate holdings of Ukrainians facing embezzlement-related charges back home, plus the purchases of their close relatives.",
-      "source": "OCCRP",
+      "key": "27efee8db7b366d5",
+      "title": "Hegseth Picks Loyalist Who Called Abortion “Demonic Human Sacrifice” to Run Pentagon Religious Office",
+      "text": "After a Christmas speech cheering civilian killings, Hegseth’s latest move shows the entrenchment of far-right Christian ideology within the Pentagon. The post Hegseth Picks Loyalist Who Called Abortion “Demonic Human Sacrifice” to Run Pentagon Religious Office appeared first on The Intercept .",
+      "source": "The Intercept",
       "source_kind": "investigative",
       "beat": "Money & Power",
-      "published": "2026-12-23T15:18:00Z",
-      "url": "https://www.occrp.org/en/investigation/how-ukrainians-accused-of-corruption-at-home-snapped-up-luxury-real-estate-in-dubai",
-      "image_url": "https://www.occrp.org/processed/containers/assets/investigations/ukraine-dubai-luxury-estate/ukraine-dubai-luxury-estate-banner.jpg/1c0e970a5100c57610cf76fcee0b036e/ukraine-dubai-luxury-estate-banner.jpg",
+      "published": "2026-12-24T21:41:09Z",
+      "url": "https://theintercept.com/2026/12/24/pete-hegseth-ryan-higgins-christian-nationalism-pentagon/",
+      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/10176975-e1798131785769.jpg?fit=8256%2C4128",
       "carried_by": [
-        "OCCRP"
+        "The Intercept"
       ],
       "rule_score": 9,
       "why_ranked": {
         "tier": 3,
-        "controversy words": 3,
+        "controversy words": 1,
         "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "97c937bf9963a315",
+      "title": "Merry Christmas from Malaysiakini",
+      "text": "The Malaysiakini team wishes all our readers a Merry Christmas!May this festive season bring you and your loved ones joy, glad tidings, and many blessings.…",
+      "source": "Malaysiakini",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-24T16:01:00Z",
+      "url": "https://www.malaysiakini.com/news/917139-merry-christmas-from-malaysiakini",
+      "image_url": "https://s.malaysiakini.com/i/l-WZv8UKZkAc8NpZOX074RkWvBw=/900x0/filters:strip_exif()/file/attachments/orphans/435342342_781920.jpg",
+      "carried_by": [
+        "Malaysiakini"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 4,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "cd02ac8575718f7e",
+      "title": "How Nigeria’s political class benefits from violence, disorder – Author",
+      "text": "The author, Hussaini Abudu, says the political class has deliberately blurred the distinction between legality and illegality, making it difficult for citizens to distinguish between lawful and unlawful conduct. The post How Nigeria’s political class benefits from violence, disorder – Author appeared first on Premium Times Nigeria .",
+      "source": "Premium Times",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-24T15:10:23Z",
+      "url": "https://www.premiumtimesng.com/news/more-news/934578-how-nigerias-political-class-benefits-from-violence-disorder-author.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/12/WhatsApp-Image-2026-12-23-at-8.17.42-PM-e1798124871950.jpeg",
+      "carried_by": [
+        "Premium Times"
+      ],
+      "rule_score": 10,
+      "why_ranked": {
+        "tier": 4,
+        "controversy words": 1,
+        "few outlets": 2,
+        "fresh": 2,
         "photo": 1
       },
       "found_by": "feed",
@@ -326,33 +410,6 @@
       "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/hairads-pink-dither.png",
       "carried_by": [
         "404 Media"
-      ],
-      "rule_score": 8,
-      "why_ranked": {
-        "tier": 3,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "c28d06a6528407a1",
-      "title": "The CIA Still Doesn’t Want You to Know About What It Did in Mexico",
-      "text": "The fight to declassify records from the agency’s decades of meddling in Mexico continues. The post The CIA Still Doesn’t Want You to Know About What It Did in Mexico appeared first on The Intercept .",
-      "source": "The Intercept",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-24T11:00:00Z",
-      "url": "https://theintercept.com/2026/12/24/cia-mexico-jfk-classified/",
-      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/Tlatelolco-Web.jpg?fit=2000%2C1000",
-      "carried_by": [
-        "The Intercept"
       ],
       "rule_score": 8,
       "why_ranked": {
@@ -396,17 +453,17 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "b05613a2b5f969ad",
-      "title": "The Most Read ProPublica Stories of 2026",
-      "text": "The post The Most Read ProPublica Stories of 2026 appeared first on ProPublica .",
-      "source": "ProPublica",
+      "key": "bb384bac69b742d3",
+      "title": "Campaign Workers Sue Former NYC Mayoral Candidate Curtis Sliwa for Unpaid Wages",
+      "text": "The beret-clad vigilante and also-ran GOP mayoral candidate Curtis Sliwa owes tens of thousands of dollars in back pay, former staffers allege. The post Campaign Workers Sue Former NYC Mayoral Candidate Curtis Sliwa for Unpaid Wages appeared first on The Intercept .",
+      "source": "The Intercept",
       "source_kind": "investigative",
       "beat": "Money & Power",
-      "published": "2026-12-24T10:00:00Z",
-      "url": "https://www.propublica.org/article/propublica-most-read-stories-2026",
-      "image_url": "https://www.propublica.org/wp-content/uploads/2026/12/20261217-eoy-most-read-01.jpg?resize=2000,1333",
+      "published": "2026-12-24T20:33:40Z",
+      "url": "https://theintercept.com/2026/12/24/curtis-sliwa-nyc-mayor-lawsuit/",
+      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/AP26180708533638-e1798132820277.jpg?fit=3910%2C1955",
       "carried_by": [
-        "ProPublica"
+        "The Intercept"
       ],
       "rule_score": 8,
       "why_ranked": {
@@ -477,23 +534,23 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "98b669a9471e4d0d",
-      "title": "Kyrgyz Court Sentences Activist to Nine Years in Prison Over Social Media Posts",
-      "text": "A Bishkek court ordered activist Tilekmat Kurenov’s property confiscated alongside a harsh prison term, in what his lawyer calls a “carbon-copy” case relying on the same state linguistic experts—a blunt look at the price of speaking out in Kyrgyzstan.",
-      "source": "OCCRP",
+      "key": "f556b946dbd50ab0",
+      "title": "DHS Denied Detaining U.S. Citizens, But We Found Hundreds. Now It Admits to Thousands.",
+      "text": "The post DHS Denied Detaining U.S. Citizens, But We Found Hundreds. Now It Admits to Thousands. appeared first on ProPublica .",
+      "source": "ProPublica",
       "source_kind": "investigative",
       "beat": "Money & Power",
-      "published": "2026-12-23T16:11:00Z",
-      "url": "https://www.occrp.org/en/news/kyrgyz-court-sentences-activist-to-nine-years-in-prison-over-social-media-posts",
-      "image_url": "https://www.occrp.org/processed/containers/assets/news/bishkek-city-view.jpg/731f409b6d4861f76c7664f037ae8e36/bishkek-city-view.jpg",
+      "published": "2026-12-24T19:15:00Z",
+      "url": "https://www.propublica.org/article/american-citizens-ice-detention-update",
+      "image_url": "https://www.propublica.org/wp-content/uploads/2026/12/CitizensImpact-122226_maxHeight_3000_maxWidth_3000.jpg?resize=2000,1333",
       "carried_by": [
-        "OCCRP"
+        "ProPublica"
       ],
-      "rule_score": 7,
+      "rule_score": 8,
       "why_ranked": {
         "tier": 3,
-        "controversy words": 1,
         "few outlets": 2,
+        "fresh": 2,
         "photo": 1
       },
       "found_by": "feed",
@@ -504,23 +561,50 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "14b6097d77b069cb",
-      "title": "Section 702: Reauthorized But Still Needs a Warrant Requirement",
-      "text": "Days before it adjourned for the year, Congress passed a short-term reauthorization of Section 702 of the Foreign Intelligence Surveillance Act (FISA) , the invasive spying program that sweeps up the emails, texts, and other online communications of millions of Americans . The extension allows mass collection of private communications under Section 702 to continue operating until June 7, 2027, giving lawmakers more time to engage in substantial negotiations once the new Congress begins in January. Even with the added provision of a transparency report, this short-term extension still does not provide the much-needed reforms we’ve been demanding. The program expired in in June of 2026 , in large part because lawmakers were locked in a stalemate over whether domestic law enforcement should be required to get a warrant to query and read the private communications collected from Americans....",
-      "source": "EFF",
-      "source_kind": "independent",
-      "beat": "Science & Tech",
-      "published": "2026-12-22T21:32:12Z",
-      "url": "https://www.eff.org/deeplinks/2026/12/section-702-reauthorized-still-needs-warrant-requirement",
-      "image_url": "https://www.eff.org/files/banner_library/reform-702-2026-1a.jpg",
+      "key": "c28d06a6528407a1",
+      "title": "The CIA Still Doesn’t Want You to Know About What It Did in Mexico",
+      "text": "The fight to declassify records from the agency’s decades of meddling in Mexico continues. The post The CIA Still Doesn’t Want You to Know About What It Did in Mexico appeared first on The Intercept .",
+      "source": "The Intercept",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2026-12-24T11:00:00Z",
+      "url": "https://theintercept.com/2026/12/24/cia-mexico-jfk-classified/",
+      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/Tlatelolco-Web.jpg?fit=2000%2C1000",
       "carried_by": [
-        "EFF"
+        "The Intercept"
       ],
       "rule_score": 7,
       "why_ranked": {
-        "tier": 2,
-        "controversy words": 2,
+        "tier": 3,
         "few outlets": 2,
+        "fresh": 1,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "b05613a2b5f969ad",
+      "title": "The Most Read ProPublica Stories of 2026",
+      "text": "The post The Most Read ProPublica Stories of 2026 appeared first on ProPublica .",
+      "source": "ProPublica",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2026-12-24T10:00:00Z",
+      "url": "https://www.propublica.org/article/propublica-most-read-stories-2026",
+      "image_url": "https://www.propublica.org/wp-content/uploads/2026/12/20261217-eoy-most-read-01.jpg?resize=2000,1333",
+      "carried_by": [
+        "ProPublica"
+      ],
+      "rule_score": 7,
+      "why_ranked": {
+        "tier": 3,
+        "few outlets": 2,
+        "fresh": 1,
         "photo": 1
       },
       "found_by": "feed",
@@ -547,33 +631,6 @@
       "why_ranked": {
         "tier": 3,
         "controversy words": 1,
-        "few outlets": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "15f72b95402d211f",
-      "title": "At Secret Mar-a-Lago Meetings, Top Trump Officials Hatch Cuba Regime Change Plans",
-      "text": "A parade of top officials convened at Trump’s swanky private beach club to discuss regime change schemes in Cuba. The post At Secret Mar-a-Lago Meetings, Top Trump Officials Hatch Cuba Regime Change Plans appeared first on The Intercept .",
-      "source": "The Intercept",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-22T21:22:24Z",
-      "url": "https://theintercept.com/2026/12/22/mar-a-lago-cuba-trump-regime-change/",
-      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/AP26348826954034-e1797966223743.jpg?fit=8640%2C4320",
-      "carried_by": [
-        "The Intercept"
-      ],
-      "rule_score": 7,
-      "why_ranked": {
-        "tier": 3,
-        "hidden words": 1,
         "few outlets": 2,
         "photo": 1
       },
@@ -689,33 +746,6 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "d486920e8832860f",
-      "title": "EFF to 8th Circuit: South Dakota Law Criminalizing Online Abortion Speech is Unlawful and Unconstitutional",
-      "text": "In a world where access to abortion is under attack, the internet has become one of the last places many people can turn for safe, accurate information about reproductive healthcare. This month, EFF joined the Digital Defense Fund (DDF) in filing a friend-of-the-court brief to protect that information lifeline. The brief, submitted to the U.S. Court of Appeals for the Eighth Circuit in Mayday Health v. Rhoden , argues that enforcing a South Dakota law against “advertising” information about abortion would violate Section 230 of the Communications Decency Act and the First Amendment. The law, H.B. 1274 , threatens the online speech rights of advocacy and education groups who provide information and resources about reproductive healthcare. The law makes it a felony to “dispense, distribute, sell, or advertise ” anything for the purpose of “an unlawful abortion.” South Dakota wants to...",
-      "source": "EFF",
-      "source_kind": "independent",
-      "beat": "Science & Tech",
-      "published": "2026-12-22T22:04:26Z",
-      "url": "https://www.eff.org/deeplinks/2026/12/eff-8th-circuit-south-dakota-law-criminalizing-online-abortion-speech-unlawful-and",
-      "image_url": "https://www.eff.org/files/banner_library/04_stopcensoringabortion-07.png",
-      "carried_by": [
-        "EFF"
-      ],
-      "rule_score": 6,
-      "why_ranked": {
-        "tier": 2,
-        "controversy words": 1,
-        "few outlets": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
       "key": "68b6b4089906d38a",
       "title": "California Bill Would Require Greater Scrutiny of Theme Park Rides After Serious Injury",
       "text": "The post California Bill Would Require Greater Scrutiny of Theme Park Rides After Serious Injury appeared first on ProPublica .",
@@ -742,47 +772,23 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "3657ad1c71627972",
-      "title": "Sung Moo Cho",
-      "text": "Sung Moo Cho",
-      "source": "SEC litigation releases",
-      "source_kind": "primary",
-      "beat": "Courts & Filings",
-      "published": "2026-12-22T22:03:51Z",
-      "url": "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26729",
-      "image_url": null,
+      "key": "ae1fc98df5ecb951",
+      "title": "‘Invariably about money’: A Q&A with ICIJ’s Jacob Silverman on Gilded Rage",
+      "text": "ICIJ’s newest reporter talks about his book charting the rise of the “tech right” and what it can teach us about U.S. politics going into 2027.",
+      "source": "ICIJ",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2026-12-23T14:05:11Z",
+      "url": "https://www.icij.org/news/2026/12/invariably-about-money-a-qa-with-icijs-jacob-silverman-on-gilded-rage/",
+      "image_url": "https://media.icij.org/uploads/2026/12/a-1.png",
       "carried_by": [
-        "SEC litigation releases"
+        "ICIJ"
       ],
-      "rule_score": 5,
+      "rule_score": 6,
       "why_ranked": {
         "tier": 3,
-        "few outlets": 2
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "84d62a9a39b82384",
-      "title": "Leonela M. Duarte",
-      "text": "Leonela M. Duarte",
-      "source": "SEC litigation releases",
-      "source_kind": "primary",
-      "beat": "Courts & Filings",
-      "published": "2026-12-22T21:43:02Z",
-      "url": "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26728",
-      "image_url": null,
-      "carried_by": [
-        "SEC litigation releases"
-      ],
-      "rule_score": 5,
-      "why_ranked": {
-        "tier": 3,
-        "few outlets": 2
+        "few outlets": 2,
+        "photo": 1
       },
       "found_by": "feed",
       "scout": null,

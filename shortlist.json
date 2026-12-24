@@ -1,22 +1,22 @@
 {
-  "shortlist_id": "2026-12-24T03:11Z",
-  "made_at": "2026-12-24T03:11:41Z",
+  "shortlist_id": "2026-12-24T07:28Z",
+  "made_at": "2026-12-24T07:28:35Z",
   "pick_count": 12,
   "how_to_pick": "Read PICKS.md on the main branch. Pick up to pick_count stories, best first, write picks.json on the news-picks branch, add a line to PICKS-LOG.md there, push.",
-  "candidate_count": 251,
+  "candidate_count": 262,
   "candidates": [
     {
-      "key": "3b27126ed076e248",
-      "title": "ADC heads to Supreme Court to challenge nullification of David Mark’s leadership",
-      "text": "The ADC says it will challenge the Court of Appeal’s findings on David Mark’s leadership at the Supreme Court, maintaining that the judgement did not invalidate its candidates’ nominations. The post ADC heads to Supreme Court to challenge nullification of David Mark’s leadership appeared first on Premium Times Nigeria .",
-      "source": "Premium Times",
+      "key": "0f564c20081066e2",
+      "title": "FACT CHECK: Sara Duterte’s conviction has not been declared invalid",
+      "text": "There is no ruling from any court invalidating the conviction verdict against ousted vice president Sara Duterte, contrary to the claim",
+      "source": "Rappler",
       "source_kind": "ground",
       "beat": "World & Underreported",
-      "published": "2026-12-23T21:10:10Z",
-      "url": "https://www.premiumtimesng.com/news/headlines/934464-adc-heads-to-supreme-court-to-challenge-nullification-of-david-marks-leadership.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/11/WhatsApp-Image-2026-11-05-at-13.09.21.jpeg",
+      "published": "2026-12-24T03:00:00Z",
+      "url": "https://www.rappler.com/newsbreak/fact-check/sara-duterte-conviction-not-declared-invalid/",
+      "image_url": "https://www.rappler.com/tachyon/2026/12/fact-check-inline-02.jpg",
       "carried_by": [
-        "Premium Times"
+        "Rappler"
       ],
       "rule_score": 11,
       "why_ranked": {
@@ -34,43 +34,15 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "5ce1abde598607d1",
-      "title": "Leak Reveals Luxury Dubai Real Estate of Ukrainians Facing Corruption Charges at Home",
-      "text": "From high-end villas to a Palm Jumeirah apartment, leaked property records expose the past and present Dubai real estate holdings of Ukrainians facing embezzlement-related charges back home, plus the purchases of their close relatives.",
-      "source": "OCCRP",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-23T15:18:00Z",
-      "url": "https://www.occrp.org/en/investigation/how-ukrainians-accused-of-corruption-at-home-snapped-up-luxury-real-estate-in-dubai",
-      "image_url": "https://www.occrp.org/processed/containers/assets/investigations/ukraine-dubai-luxury-estate/ukraine-dubai-luxury-estate-banner.jpg/1c0e970a5100c57610cf76fcee0b036e/ukraine-dubai-luxury-estate-banner.jpg",
-      "carried_by": [
-        "OCCRP"
-      ],
-      "rule_score": 11,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 3,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "158d35a365dd793f",
-      "title": "Bench Warrant: Armed operatives surround Jimmy Odukoya’s Lagos residence",
-      "text": "The operation came a day after the cleric asked the presiding judge to withdraw from the case and sought to have the warrant suspended. The post Bench Warrant: Armed operatives surround Jimmy Odukoya’s Lagos residence appeared first on Premium Times Nigeria .",
+      "key": "3b27126ed076e248",
+      "title": "ADC heads to Supreme Court to challenge nullification of David Mark’s leadership",
+      "text": "The ADC says it will challenge the Court of Appeal’s findings on David Mark’s leadership at the Supreme Court, maintaining that the judgement did not invalidate its candidates’ nominations. The post ADC heads to Supreme Court to challenge nullification of David Mark’s leadership appeared first on Premium Times Nigeria .",
       "source": "Premium Times",
       "source_kind": "ground",
       "beat": "World & Underreported",
-      "published": "2026-12-23T16:59:50Z",
-      "url": "https://www.premiumtimesng.com/entertainment/naija-fashion/934408-bench-warrant-armed-operatives-surround-jimmy-odukoyas-lagos-residence.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/12/Jimmy-Odukoya-.png",
+      "published": "2026-12-23T21:10:10Z",
+      "url": "https://www.premiumtimesng.com/news/headlines/934464-adc-heads-to-supreme-court-to-challenge-nullification-of-david-marks-leadership.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/11/WhatsApp-Image-2026-11-05-at-13.09.21.jpeg",
       "carried_by": [
         "Premium Times"
       ],
@@ -118,6 +90,34 @@
       "confirmation": "Unconfirmed"
     },
     {
+      "key": "5ce1abde598607d1",
+      "title": "Leak Reveals Luxury Dubai Real Estate of Ukrainians Facing Corruption Charges at Home",
+      "text": "From high-end villas to a Palm Jumeirah apartment, leaked property records expose the past and present Dubai real estate holdings of Ukrainians facing embezzlement-related charges back home, plus the purchases of their close relatives.",
+      "source": "OCCRP",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2026-12-23T15:18:00Z",
+      "url": "https://www.occrp.org/en/investigation/how-ukrainians-accused-of-corruption-at-home-snapped-up-luxury-real-estate-in-dubai",
+      "image_url": "https://www.occrp.org/processed/containers/assets/investigations/ukraine-dubai-luxury-estate/ukraine-dubai-luxury-estate-banner.jpg/1c0e970a5100c57610cf76fcee0b036e/ukraine-dubai-luxury-estate-banner.jpg",
+      "carried_by": [
+        "OCCRP"
+      ],
+      "rule_score": 10,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 3,
+        "few outlets": 2,
+        "fresh": 1,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
       "key": "77a757a741755309",
       "title": "U.K. Delists Syrian Telecom That Aided Assad Spying",
       "text": "The U.K. government on Tuesday removed Syrian private mobile phone operator Syriatel from its sanctions list, nearly six years after it first designated the entity, according to a sanctions notice released by the Foreign, Commonwealth and Development Office. While the sanctions against the telecoms operator have been lifted, the U.K. government did not remove the sanctions against Rami Makhlouf, the part-owner of Syriatel and former Syrian dictator Bashar al-Assad’s maternal cousin, who remains under U.S. and EU sanctions for aiding the former regime. An OCCRP scoop published last year with member centers ARIJ and DARAJ revealed that Syriatel secretly collaborated with Syrian military intelligence under the Assad regime, providing the country’s spies with unfettered access to customers’ numbers, data and conversations. The delisting of Syriatel is the latest development in a broader...",
@@ -136,6 +136,62 @@
         "hidden words": 3,
         "controversy words": 1,
         "few outlets": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "a987b690af4292a9",
+      "title": "Court dismisses Mikati’s suit, affirms Ashiru as Kaduna ADC governorship candidate",
+      "text": "The ruling is the latest development in the protracted dispute over the ADC’s governorship ticket, which has produced conflicting positions within the party and separate court proceedings in Abuja and Kaduna. The post Court dismisses Mikati’s suit, affirms Ashiru as Kaduna ADC governorship candidate appeared first on Premium Times Nigeria .",
+      "source": "Premium Times",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-24T07:01:46Z",
+      "url": "https://www.premiumtimesng.com/news/more-news/934494-court-dismisses-mikatis-suit-affirms-ashiru-as-kaduna-adc-governorship-candidate.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/07/IMG_9411.jpeg",
+      "carried_by": [
+        "Premium Times"
+      ],
+      "rule_score": 11,
+      "why_ranked": {
+        "tier": 4,
+        "controversy words": 2,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "f439144582674d95",
+      "title": "Resigning was 'easy way out', owning up to SPM leak and fixing it was better: Fadhlina",
+      "text": "Education minister says she would rather address the weaknesses in the SPM management system.",
+      "source": "Malaysiakini",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-24T05:53:30Z",
+      "url": "https://www.malaysiakini.com/news/917122-resigning-was-easy-way-out-owning-up-to-spm-leak-and-fixing-it-was-better-fadhlina",
+      "image_url": "https://s.malaysiakini.com/i/2NbKcyFaH6v8hP7dPClAyBQ5998=/900x0/filters:strip_exif()/file/attachments/orphans/FadhlinaSidek1_641122.png",
+      "carried_by": [
+        "Malaysiakini"
+      ],
+      "rule_score": 10,
+      "why_ranked": {
+        "tier": 4,
+        "controversy words": 1,
+        "few outlets": 2,
+        "fresh": 2,
         "photo": 1
       },
       "found_by": "feed",
@@ -202,78 +258,24 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "9f13e73018109594",
-      "title": "Police press ahead with Pastor Bolaji Idowu investigation despite Obinna’s U-turn",
-      "text": "Commissioner Tijani Fatai said the investigation would reach a logical conclusion and its outcome would be disclosed publicly. The post Police press ahead with Pastor Bolaji Idowu investigation despite Obinna’s U-turn appeared first on Premium Times Nigeria .",
+      "key": "158d35a365dd793f",
+      "title": "Bench Warrant: Armed operatives surround Jimmy Odukoya’s Lagos residence",
+      "text": "The operation came a day after the cleric asked the presiding judge to withdraw from the case and sought to have the warrant suspended. The post Bench Warrant: Armed operatives surround Jimmy Odukoya’s Lagos residence appeared first on Premium Times Nigeria .",
       "source": "Premium Times",
       "source_kind": "ground",
       "beat": "World & Underreported",
-      "published": "2026-12-23T16:52:39Z",
-      "url": "https://www.premiumtimesng.com/entertainment/naija-fashion/934406-police-press-ahead-with-pastor-bolaji-idowu-investigation-despite-obinnas-u-turn.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/12/Bolaji-Idowu-PHOTO-CREDIT_-his-X-handle-1.jpg",
+      "published": "2026-12-23T16:59:50Z",
+      "url": "https://www.premiumtimesng.com/entertainment/naija-fashion/934408-bench-warrant-armed-operatives-surround-jimmy-odukoyas-lagos-residence.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/12/Jimmy-Odukoya-.png",
       "carried_by": [
         "Premium Times"
       ],
       "rule_score": 10,
       "why_ranked": {
         "tier": 4,
-        "controversy words": 1,
+        "controversy words": 2,
         "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "1bfe424d0fe4f09e",
-      "title": "Navy dismantles another 5 illegal refining sites in Rivers",
-      "text": "An official said the sites uncovered earlier contained an estimated 149,000 litres of suspected stolen crude oil and illegally refined petrol. The post Navy dismantles another 5 illegal refining sites in Rivers appeared first on Premium Times Nigeria .",
-      "source": "Premium Times",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-22T19:25:39Z",
-      "url": "https://www.premiumtimesng.com/regional/south-south-regional/934259-navy-dismantles-another-5-illegal-refining-sites-in-rivers.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2024/03/Illegal-Refining-Sites.png",
-      "carried_by": [
-        "Premium Times"
-      ],
-      "rule_score": 10,
-      "why_ranked": {
-        "tier": 4,
-        "controversy words": 3,
-        "few outlets": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "da5d63a8c768449b",
-      "title": "In rare ruling, court orders INEC to delist opposition candidates",
-      "text": "In a judgement delivered on Monday, Justice Abdullahi Dan-Ige held that the candidates, whose names were absent from their respective political parties’ membership registers, were ineligible to contest the elections The post In rare ruling, court orders INEC to delist opposition candidates appeared first on Premium Times Nigeria .",
-      "source": "Premium Times",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-22T09:39:53Z",
-      "url": "https://www.premiumtimesng.com/news/more-news/934124-in-rare-ruling-court-orders-inec-to-delist-opposition-candidates.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2024/09/dbeb06775e94f412f2056499a07c0168.jpg",
-      "carried_by": [
-        "Premium Times"
-      ],
-      "rule_score": 10,
-      "why_ranked": {
-        "tier": 4,
-        "controversy words": 3,
-        "few outlets": 2,
+        "fresh": 1,
         "photo": 1
       },
       "found_by": "feed",
@@ -296,68 +298,12 @@
       "carried_by": [
         "EFF"
       ],
-      "rule_score": 9,
+      "rule_score": 8,
       "why_ranked": {
         "tier": 2,
         "controversy words": 2,
         "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "98b669a9471e4d0d",
-      "title": "Kyrgyz Court Sentences Activist to Nine Years in Prison Over Social Media Posts",
-      "text": "A Bishkek court ordered activist Tilekmat Kurenov’s property confiscated alongside a harsh prison term, in what his lawyer calls a “carbon-copy” case relying on the same state linguistic experts—a blunt look at the price of speaking out in Kyrgyzstan.",
-      "source": "OCCRP",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-23T16:11:00Z",
-      "url": "https://www.occrp.org/en/news/kyrgyz-court-sentences-activist-to-nine-years-in-prison-over-social-media-posts",
-      "image_url": "https://www.occrp.org/processed/containers/assets/news/bishkek-city-view.jpg/731f409b6d4861f76c7664f037ae8e36/bishkek-city-view.jpg",
-      "carried_by": [
-        "OCCRP"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 1,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "d9c6df7a0feb6d4d",
-      "title": "He Brought a Protest Banner to a Parade. The NYPD Launched a Terrorism Investigation.",
-      "text": "The arrest came about a week after Mayor Zohran Mamdani disbanded the notorious SRG unit in an effort to decouple protest policing and counterterror work. The post He Brought a Protest Banner to a Parade. The NYPD Launched a Terrorism Investigation. appeared first on The Intercept .",
-      "source": "The Intercept",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-23T15:57:06Z",
-      "url": "https://theintercept.com/2026/12/23/protest-banner-nypd-terrorism-investigation-mamdani/",
-      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2218973523_35992e-e1797978331404.jpg?fit=8173%2C4087",
-      "carried_by": [
-        "The Intercept"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 1,
-        "few outlets": 2,
-        "fresh": 2,
+        "fresh": 1,
         "photo": 1
       },
       "found_by": "feed",
@@ -386,33 +332,6 @@
         "controversy words": 1,
         "few outlets": 2,
         "fresh": 1,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "5756d9f4808807a1",
-      "title": "Beautiful bird photos inside",
-      "text": "Stunning photos of the ecosystem conservationists say is threatened by the newest SpaceX data center, and more.",
-      "source": "404 Media",
-      "source_kind": "investigative",
-      "beat": "Science & Tech",
-      "published": "2026-12-23T15:53:59Z",
-      "url": "https://www.404media.co/beautiful-bird-photos-inside/",
-      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/Ponders-404Media-SpaceX-Wilcox-3032-1.jpg",
-      "carried_by": [
-        "404 Media"
-      ],
-      "rule_score": 8,
-      "why_ranked": {
-        "tier": 3,
-        "few outlets": 2,
-        "fresh": 2,
         "photo": 1
       },
       "found_by": "feed",
@@ -477,6 +396,89 @@
       "confirmation": "Unconfirmed"
     },
     {
+      "key": "98b669a9471e4d0d",
+      "title": "Kyrgyz Court Sentences Activist to Nine Years in Prison Over Social Media Posts",
+      "text": "A Bishkek court ordered activist Tilekmat Kurenov’s property confiscated alongside a harsh prison term, in what his lawyer calls a “carbon-copy” case relying on the same state linguistic experts—a blunt look at the price of speaking out in Kyrgyzstan.",
+      "source": "OCCRP",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2026-12-23T16:11:00Z",
+      "url": "https://www.occrp.org/en/news/kyrgyz-court-sentences-activist-to-nine-years-in-prison-over-social-media-posts",
+      "image_url": "https://www.occrp.org/processed/containers/assets/news/bishkek-city-view.jpg/731f409b6d4861f76c7664f037ae8e36/bishkek-city-view.jpg",
+      "carried_by": [
+        "OCCRP"
+      ],
+      "rule_score": 8,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 1,
+        "few outlets": 2,
+        "fresh": 1,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "d9c6df7a0feb6d4d",
+      "title": "He Brought a Protest Banner to a Parade. The NYPD Launched a Terrorism Investigation.",
+      "text": "The arrest came about a week after Mayor Zohran Mamdani disbanded the notorious SRG unit in an effort to decouple protest policing and counterterror work. The post He Brought a Protest Banner to a Parade. The NYPD Launched a Terrorism Investigation. appeared first on The Intercept .",
+      "source": "The Intercept",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2026-12-23T15:57:06Z",
+      "url": "https://theintercept.com/2026/12/23/protest-banner-nypd-terrorism-investigation-mamdani/",
+      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2218973523_35992e-e1797978331404.jpg?fit=8173%2C4087",
+      "carried_by": [
+        "The Intercept"
+      ],
+      "rule_score": 8,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 1,
+        "few outlets": 2,
+        "fresh": 1,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "5756d9f4808807a1",
+      "title": "Beautiful bird photos inside",
+      "text": "Stunning photos of the ecosystem conservationists say is threatened by the newest SpaceX data center, and more.",
+      "source": "404 Media",
+      "source_kind": "investigative",
+      "beat": "Science & Tech",
+      "published": "2026-12-23T15:53:59Z",
+      "url": "https://www.404media.co/beautiful-bird-photos-inside/",
+      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/Ponders-404Media-SpaceX-Wilcox-3032-1.jpg",
+      "carried_by": [
+        "404 Media"
+      ],
+      "rule_score": 7,
+      "why_ranked": {
+        "tier": 3,
+        "few outlets": 2,
+        "fresh": 1,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
       "key": "1064eb2671670078",
       "title": "This Is Where Elon Musk Wants To Put the Next SpaceX Data Center",
       "text": "In photos and video: Arizona's Willcox Playa and migrating Sandhill cranes are at the center of a controversy surrounding the newest proposed SpaceX data center project.",
@@ -504,14 +506,14 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "64bbb103edec5800",
-      "title": "Dual Israeli and Russian National Pleads Guilty to Laundering Proceeds of Nearly $3M Virtual Currency Heist",
-      "text": "Alexander Gurevich, 49, a dual Israeli and Russian national, pleaded guilty in the Northern District of California to three counts of money laundering related to his exploitation of the Nomad Bridge’s self-executing computer program, also known as a smart contract, to steal $2.89 million in virtual currency.",
+      "key": "8c2d6f52e5cb2d52",
+      "title": "Justice Department Secures Relief from Colorado’s “Algorithmic Discrimination” Law",
+      "text": "Today, the Justice Department announced that because Colorado has repealed its “algorithmic discrimination” law, the Department has voluntarily dismissed its complaint in intervention against the State. Super intelligence (SI) company xAI challenged the state law and the Department had joined the suit. In its complaint, the Justice Department alleged that the Colorado law violated the Equal Protection Clause of the Fourteenth Amendment by requiring SI companies to prevent unintentional disparate impact that their products could have based on protected characteristics like race and sex, and by exempting from liability certain forms of discrimination designed to advance “diversity” or “redress historical discrimination.”",
       "source": "U.S. Department of Justice",
       "source_kind": "primary",
       "beat": "Courts & Filings",
-      "published": "2026-12-22T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/dual-israeli-and-russian-national-pleads-guilty-laundering-proceeds-nearly-3m-virtual",
+      "published": "2026-12-23T12:00:00Z",
+      "url": "https://www.justice.gov/opa/pr/justice-department-secures-relief-colorados-algorithmic-discrimination-law",
       "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
       "carried_by": [
         "U.S. Department of Justice"
@@ -519,8 +521,8 @@
       "rule_score": 7,
       "why_ranked": {
         "tier": 3,
-        "controversy words": 1,
         "few outlets": 2,
+        "fresh": 1,
         "photo": 1
       },
       "found_by": "feed",
@@ -558,14 +560,14 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "15c5c275041a0556",
-      "title": "Justice Department Files Statement of Interest Explaining that Seed Patents Do Not Shield Anticompetitive Conduct from Antitrust Scrutiny",
-      "text": "Today, the Justice Department filed a statement of interest in Latham Quality, Inc. v. Bayer AG, et al. , pending in the U.S. District Court for the Eastern District of Missouri. The statement of interest calls for an interpretation of antitrust law that protects competition in the seed industry by requiring antitrust examination of a defendant’s conduct, notwithstanding its intellectual property rights.",
+      "key": "64bbb103edec5800",
+      "title": "Dual Israeli and Russian National Pleads Guilty to Laundering Proceeds of Nearly $3M Virtual Currency Heist",
+      "text": "Alexander Gurevich, 49, a dual Israeli and Russian national, pleaded guilty in the Northern District of California to three counts of money laundering related to his exploitation of the Nomad Bridge’s self-executing computer program, also known as a smart contract, to steal $2.89 million in virtual currency.",
       "source": "U.S. Department of Justice",
       "source_kind": "primary",
       "beat": "Courts & Filings",
       "published": "2026-12-22T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/justice-department-files-statement-interest-explaining-seed-patents-do-not-shield",
+      "url": "https://www.justice.gov/opa/pr/dual-israeli-and-russian-national-pleads-guilty-laundering-proceeds-nearly-3m-virtual",
       "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
       "carried_by": [
         "U.S. Department of Justice"
@@ -612,14 +614,14 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "9a19852752c96487",
-      "title": "Minnesota Man Pleads Guilty to $3.4M Conspiracy to Defraud Medicaid Housing Services Program",
-      "text": "A Minnesota man pleaded guilty today to a $3.4 million conspiracy to defraud the Minnesota Medicaid Housing Services (HSS) program, a Medicaid health care benefit program designed to help people with disabilities and addictions find and maintain housing. This case is part of an ongoing collaboration between the U.S. Attorney’s Office for the District of Minnesota and the Health Care Fraud Strike Force to combat prolific fraud on government programs in Minnesota and marks the 19th conviction in 2026.",
+      "key": "15c5c275041a0556",
+      "title": "Justice Department Files Statement of Interest Explaining that Seed Patents Do Not Shield Anticompetitive Conduct from Antitrust Scrutiny",
+      "text": "Today, the Justice Department filed a statement of interest in Latham Quality, Inc. v. Bayer AG, et al. , pending in the U.S. District Court for the Eastern District of Missouri. The statement of interest calls for an interpretation of antitrust law that protects competition in the seed industry by requiring antitrust examination of a defendant’s conduct, notwithstanding its intellectual property rights.",
       "source": "U.S. Department of Justice",
       "source_kind": "primary",
       "beat": "Courts & Filings",
       "published": "2026-12-22T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/minnesota-man-pleads-guilty-34m-conspiracy-defraud-medicaid-housing-services-program",
+      "url": "https://www.justice.gov/opa/pr/justice-department-files-statement-interest-explaining-seed-patents-do-not-shield",
       "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
       "carried_by": [
         "U.S. Department of Justice"
@@ -651,11 +653,38 @@
       "carried_by": [
         "ProPublica"
       ],
-      "rule_score": 8,
+      "rule_score": 7,
       "why_ranked": {
         "tier": 3,
         "few outlets": 2,
-        "fresh": 2,
+        "fresh": 1,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "9a19852752c96487",
+      "title": "Minnesota Man Pleads Guilty to $3.4M Conspiracy to Defraud Medicaid Housing Services Program",
+      "text": "A Minnesota man pleaded guilty today to a $3.4 million conspiracy to defraud the Minnesota Medicaid Housing Services (HSS) program, a Medicaid health care benefit program designed to help people with disabilities and addictions find and maintain housing. This case is part of an ongoing collaboration between the U.S. Attorney’s Office for the District of Minnesota and the Health Care Fraud Strike Force to combat prolific fraud on government programs in Minnesota and marks the 19th conviction in 2026.",
+      "source": "U.S. Department of Justice",
+      "source_kind": "primary",
+      "beat": "Courts & Filings",
+      "published": "2026-12-22T12:00:00Z",
+      "url": "https://www.justice.gov/opa/pr/minnesota-man-pleads-guilty-34m-conspiracy-defraud-medicaid-housing-services-program",
+      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
+      "carried_by": [
+        "U.S. Department of Justice"
+      ],
+      "rule_score": 7,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 1,
+        "few outlets": 2,
         "photo": 1
       },
       "found_by": "feed",
@@ -735,33 +764,6 @@
       "rule_score": 6,
       "why_ranked": {
         "tier": 2,
-        "few outlets": 2,
-        "fresh": 1,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "8c2d6f52e5cb2d52",
-      "title": "Justice Department Secures Relief from Colorado’s “Algorithmic Discrimination” Law",
-      "text": "Today, the Justice Department announced that because Colorado has repealed its “algorithmic discrimination” law, the Department has voluntarily dismissed its complaint in intervention against the State. Super intelligence (SI) company xAI challenged the state law and the Department had joined the suit. In its complaint, the Justice Department alleged that the Colorado law violated the Equal Protection Clause of the Fourteenth Amendment by requiring SI companies to prevent unintentional disparate impact that their products could have based on protected characteristics like race and sex, and by exempting from liability certain forms of discrimination designed to advance “diversity” or “redress historical discrimination.”",
-      "source": "U.S. Department of Justice",
-      "source_kind": "primary",
-      "beat": "Courts & Filings",
-      "published": "2026-12-23T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/justice-department-secures-relief-colorados-algorithmic-discrimination-law",
-      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
-      "carried_by": [
-        "U.S. Department of Justice"
-      ],
-      "rule_score": 7,
-      "why_ranked": {
-        "tier": 3,
         "few outlets": 2,
         "fresh": 1,
         "photo": 1

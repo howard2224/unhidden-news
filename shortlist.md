@@ -1,6 +1,6 @@
-# Unhidden News shortlist 2026-12-25T19:20Z
+# Unhidden News shortlist 2026-12-25T19:45Z
 
-Made 2026-12-25T19:20:29Z by the rules in `pipeline/rules.json` (no AI). 30 of 174 new finds. Full instructions: `PICKS.md` on the `main` branch.
+Made 2026-12-25T19:45:33Z by the rules in `pipeline/rules.json` (no AI). 30 of 173 new finds. Full instructions: `PICKS.md` on the `main` branch.
 
 ## Your job: pick up to 12 stories, best first
 
@@ -95,7 +95,17 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The FBI violated a privacy safeguard untold times, said a secret court opinion that Trump refused to release despite a passed deadline. The post “I Just See Cover-Up Here”: Trump Kept FBI Surveillance Violations Secret While Pushing to Extend Spy Law appeared first on The Intercept .
 
-### 5. Christmas Day Tragedy: 19 dead, 12 injured in stampede at rice distribution event
+### 5. Court accuses Kwankwaso’s son, NDC supporters of holding officials hostage
+- key: `c1958b2c46ba9bb4`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-25T14:51:03Z
+- carried by: Premium Times
+- link: https://www.premiumtimesng.com/news/top-news/934761-court-accuses-kwankwasos-son-ndc-supporters-of-holding-officials-hostage.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2026/01/1001400987-e1769445266346.jpg
+- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: The registrar, Illiyasu Mohammad, said Mr Kwankwaso and his entourage invaded the court’s offices and held officials hostage while demanding copies of the judgment barring the NDC from fielding a candidate in the 2027 Kano State governorship election. The post Court accuses Kwankwaso’s son, NDC supporters of holding officials hostage appeared first on Premium Times Nigeria .
+
+### 6. Christmas Day Tragedy: 19 dead, 12 injured in stampede at rice distribution event
 - key: `a184b905e3f7be02`
 - source: Premium Times (ground), beat World & Underreported, published 2026-12-25T13:18:51Z
 - carried by: Premium Times
@@ -105,7 +115,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The incident, which has been confirmed by the police, happened at the City Boy Movement Secretariat, Calabar, on Christmas Day. The post Christmas Day Tragedy: 19 dead, 12 injured in stampede at rice distribution event appeared first on Premium Times Nigeria .
 
-### 6. Police arrest three vigilantes over man’s disappearance, death
+### 7. Police arrest three vigilantes over man’s disappearance, death
 - key: `616f9d591173209c`
 - source: Premium Times (ground), beat World & Underreported, published 2026-12-25T09:42:52Z
 - carried by: Premium Times
@@ -115,7 +125,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Three suspected community vigilantes have been arrested over the alleged murder of a man in Omu-Aran, Kwara State, after police investigations into his disappearance led to the recovery of his remains The post Police arrest three vigilantes over man’s disappearance, death appeared first on Premium Times Nigeria .
 
-### 7. Oyo Chief Judge constitutes LG election petition tribunal
+### 8. Oyo Chief Judge constitutes LG election petition tribunal
 - key: `2b0b5ec1547f7aad`
 - source: Premium Times (ground), beat World & Underreported, published 2026-12-25T09:37:19Z
 - carried by: Premium Times
@@ -125,7 +135,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: He added that the composition of the election petition tribunal underscored OYSIEC's preparedness for the elections. The post Oyo Chief Judge constitutes LG election petition tribunal appeared first on Premium Times Nigeria .
 
-### 8. PM says no need to dissolve Parliament, govt still has majority support
+### 9. PM says no need to dissolve Parliament, govt still has majority support
 - key: `f20561ad13fbda3f`
 - source: Malaysiakini (ground), beat World & Underreported, published 2026-12-25T08:43:45Z
 - carried by: Malaysiakini
@@ -135,7 +145,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: 'Calls to dissolve Parliament due to my firm stance on certain issues.'
 
-### 9. Education in 2026: Reforms take shape, challenges remain
+### 10. Education in 2026: Reforms take shape, challenges remain
 - key: `ced22a5d356135d6`
 - source: Malaysiakini (ground), beat World & Underreported, published 2026-12-25T02:42:12Z
 - carried by: Malaysiakini
@@ -145,7 +155,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Despite progress, bullying cases and leaked exam papers marred Education Ministry's achievements.
 
-### 10. Meeting the Moment: Standing Up to Online Intimidation
+### 11. Meeting the Moment: Standing Up to Online Intimidation
 - key: `b406574157089e3d`
 - source: EFF (independent), beat Science & Tech, published 2026-12-24T17:16:02Z
 - carried by: EFF
@@ -154,16 +164,6 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - rule score: 9 (tier +2, hidden words +1, controversy words +3, few outlets +2, photo +1)
 - status: Unconfirmed until checked
 - text: Intellectual property is supposed to incentivize creativity and innovation by allowing artists and inventors to make money off a limited-time exclusive right to their work. Today, copyright especially is used to limit expression rather than promote it. Copyright has become a quick, easy, and effective mechanism for censorship. And, more and more, it is used to discover the identity and personal information of critics. We at EFF will always fight for your right to speak and to not be retaliated against. A digital future without these freedoms would serve only the powerful. EFF pushes back against that future in the courts and legislatures, to defend everyone’s power to learn, speak up, share, and remake our common culture. There are a couple of ways that copyright claims are specifically used for unmasking, retaliation, and harassment, which we’ll continue to fight against. Wielding...
-
-### 11. Court accuses Kwankwaso’s son, NDC supporters of holding officials hostage
-- key: `c1958b2c46ba9bb4`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-25T14:51:03Z
-- carried by: Premium Times
-- link: https://www.premiumtimesng.com/news/top-news/934761-court-accuses-kwankwasos-son-ndc-supporters-of-holding-officials-hostage.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2026/01/1001400987-e1769445266346.jpg
-- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: The registrar, Illiyasu Mohammad, said Mr Kwankwaso and his entourage invaded the court’s offices and held officials hostage while demanding copies of the judgment barring the NDC from fielding a candidate in the 2027 Kano State governorship election. The post Court accuses Kwankwaso’s son, NDC supporters of holding officials hostage appeared first on Premium Times Nigeria .
 
 ### 12. Marcos speaks hope, Duterte rejects reconciliation | The wRap
 - key: `07c71b6e78e41a1a`
@@ -255,7 +255,17 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Mr Obi’s press conference failed to directly address PREMIUM TIMES’ investigation findings of declarations of fake accounts and undisclosed overseas businesses. The post Lagos APC criticises Obi over response to PREMIUM TIMES’ asset declaration findings appeared first on Premium Times Nigeria .
 
-### 21. Got a New Phone? Here’s How to Melt Your Old One With Thermite
+### 21. Court remands couple for alleged murder of mother, 71
+- key: `1699cd80b0952faa`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-24T11:05:21Z
+- carried by: Premium Times
+- link: https://www.premiumtimesng.com/news/top-news/934551-court-remands-couple-for-alleged-murder-of-mother-71.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2026/12/The-couple-remanded-for-murder-PHOTO-Police-in-Enugu-e1798110271566.jpg
+- rule score: 9 (tier +4, controversy words +2, few outlets +2, photo +1)
+- status: Unconfirmed until checked
+- text: The defendants were arraigned on 23 December before the Enugu North Magistrate Court on charges bordering on conspiracy, murder and stealing The post Court remands couple for alleged murder of mother, 71 appeared first on Premium Times Nigeria .
+
+### 22. Got a New Phone? Here’s How to Melt Your Old One With Thermite
 - key: `9005d7ad8355237a`
 - source: The Intercept (investigative), beat Money & Power, published 2026-12-25T11:00:00Z
 - carried by: The Intercept
@@ -265,7 +275,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: We tested several ways to remove personal information from old phones, including resetting the devices and melting them with thermite. The post Got a New Phone? Here’s How to Melt Your Old One With Thermite appeared first on The Intercept .
 
-### 22. Christmas Open Thread: What Is Your Family Using AI For?
+### 23. Christmas Open Thread: What Is Your Family Using AI For?
 - key: `8552b0879574b9ad`
 - source: 404 Media (investigative), beat Science & Tech, published 2026-12-25T17:24:22Z
 - carried by: 404 Media
@@ -275,7 +285,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Let us know about your holiday conversations about AI!
 
-### 23. Hegseth Picks Loyalist Who Called Abortion “Demonic Human Sacrifice” to Run Pentagon Religious Office
+### 24. Hegseth Picks Loyalist Who Called Abortion “Demonic Human Sacrifice” to Run Pentagon Religious Office
 - key: `27efee8db7b366d5`
 - source: The Intercept (investigative), beat Money & Power, published 2026-12-24T21:41:09Z
 - carried by: The Intercept
@@ -285,7 +295,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: After a Christmas speech cheering civilian killings, Hegseth’s latest move shows the entrenchment of far-right Christian ideology within the Pentagon. The post Hegseth Picks Loyalist Who Called Abortion “Demonic Human Sacrifice” to Run Pentagon Religious Office appeared first on The Intercept .
 
-### 24. Campaign Workers Sue Former NYC Mayoral Candidate Curtis Sliwa for Unpaid Wages
+### 25. Campaign Workers Sue Former NYC Mayoral Candidate Curtis Sliwa for Unpaid Wages
 - key: `bb384bac69b742d3`
 - source: The Intercept (investigative), beat Money & Power, published 2026-12-24T20:33:40Z
 - carried by: The Intercept
@@ -295,7 +305,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The beret-clad vigilante and also-ran GOP mayoral candidate Curtis Sliwa owes tens of thousands of dollars in back pay, former staffers allege. The post Campaign Workers Sue Former NYC Mayoral Candidate Curtis Sliwa for Unpaid Wages appeared first on The Intercept .
 
-### 25. The Dead Internet Is Worse Than We Could Have Ever Imagined
+### 26. The Dead Internet Is Worse Than We Could Have Ever Imagined
 - key: `842c6e20052ee21d`
 - source: 404 Media (investigative), beat Science & Tech, published 2026-12-24T14:01:00Z
 - carried by: 404 Media
@@ -305,7 +315,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: New dead internet just dropped.
 
-### 26. Meta Has Created a Circular Dead Internet of AI Advertising Hell
+### 27. Meta Has Created a Circular Dead Internet of AI Advertising Hell
 - key: `47edcb05fd5eb986`
 - source: 404 Media (investigative), beat Science & Tech, published 2026-12-24T14:00:00Z
 - carried by: 404 Media
@@ -315,7 +325,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Social media companies are not just incentivizing AI slop, it is now actively helping advertisers make it.
 
-### 27. DHS Denied Detaining U.S. Citizens, But We Found Hundreds. Now It Admits to Thousands.
+### 28. DHS Denied Detaining U.S. Citizens, But We Found Hundreds. Now It Admits to Thousands.
 - key: `f556b946dbd50ab0`
 - source: ProPublica (investigative), beat Money & Power, published 2026-12-24T19:15:00Z
 - carried by: ProPublica
@@ -325,7 +335,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The post DHS Denied Detaining U.S. Citizens, But We Found Hundreds. Now It Admits to Thousands. appeared first on ProPublica .
 
-### 28. The CIA Still Doesn’t Want You to Know About What It Did in Mexico
+### 29. The CIA Still Doesn’t Want You to Know About What It Did in Mexico
 - key: `c28d06a6528407a1`
 - source: The Intercept (investigative), beat Money & Power, published 2026-12-24T11:00:00Z
 - carried by: The Intercept
@@ -335,7 +345,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The fight to declassify records from the agency’s decades of meddling in Mexico continues. The post The CIA Still Doesn’t Want You to Know About What It Did in Mexico appeared first on The Intercept .
 
-### 29. The Most Read ProPublica Stories of 2026
+### 30. The Most Read ProPublica Stories of 2026
 - key: `b05613a2b5f969ad`
 - source: ProPublica (investigative), beat Money & Power, published 2026-12-24T10:00:00Z
 - carried by: ProPublica
@@ -344,14 +354,4 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - rule score: 6 (tier +3, few outlets +2, photo +1)
 - status: Unconfirmed until checked
 - text: The post The Most Read ProPublica Stories of 2026 appeared first on ProPublica .
-
-### 30. Kathy Hochul Is on the Verge of Gutting Her Data Center Moratorium
-- key: `8a235378aa591278`
-- source: The Intercept (investigative), beat Money & Power, published 2026-12-23T19:31:04Z
-- carried by: The Intercept
-- link: https://theintercept.com/2026/12/23/kathy-hochul-data-center-moratorium-new-york/
-- photo: https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2302980596-e1798054437709.jpg?fit=4000%2C2000
-- rule score: 6 (tier +3, few outlets +2, photo +1)
-- status: Unconfirmed until checked
-- text: The New York governor campaigned on pausing data centers but has pushed for amendments to weaken the ban. The post Kathy Hochul Is on the Verge of Gutting Her Data Center Moratorium appeared first on The Intercept .
 

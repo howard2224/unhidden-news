@@ -1,9 +1,9 @@
 {
-  "shortlist_id": "2026-12-25T19:20Z",
-  "made_at": "2026-12-25T19:20:29Z",
+  "shortlist_id": "2026-12-25T19:45Z",
+  "made_at": "2026-12-25T19:45:33Z",
   "pick_count": 12,
   "how_to_pick": "Read PICKS.md on the main branch. Pick up to pick_count stories, best first, write picks.json on the news-picks branch, add a line to PICKS-LOG.md there, push.",
-  "candidate_count": 174,
+  "candidate_count": 173,
   "candidates": [
     {
       "key": "4123227b387f2ede",
@@ -108,6 +108,34 @@
         "hidden words": 1,
         "controversy words": 3,
         "few outlets": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "c1958b2c46ba9bb4",
+      "title": "Court accuses Kwankwaso’s son, NDC supporters of holding officials hostage",
+      "text": "The registrar, Illiyasu Mohammad, said Mr Kwankwaso and his entourage invaded the court’s offices and held officials hostage while demanding copies of the judgment barring the NDC from fielding a candidate in the 2027 Kano State governorship election. The post Court accuses Kwankwaso’s son, NDC supporters of holding officials hostage appeared first on Premium Times Nigeria .",
+      "source": "Premium Times",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-25T14:51:03Z",
+      "url": "https://www.premiumtimesng.com/news/top-news/934761-court-accuses-kwankwasos-son-ndc-supporters-of-holding-officials-hostage.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/01/1001400987-e1769445266346.jpg",
+      "carried_by": [
+        "Premium Times"
+      ],
+      "rule_score": 10,
+      "why_ranked": {
+        "tier": 4,
+        "controversy words": 1,
+        "few outlets": 2,
+        "fresh": 2,
         "photo": 1
       },
       "found_by": "feed",
@@ -276,34 +304,6 @@
         "hidden words": 1,
         "controversy words": 3,
         "few outlets": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "c1958b2c46ba9bb4",
-      "title": "Court accuses Kwankwaso’s son, NDC supporters of holding officials hostage",
-      "text": "The registrar, Illiyasu Mohammad, said Mr Kwankwaso and his entourage invaded the court’s offices and held officials hostage while demanding copies of the judgment barring the NDC from fielding a candidate in the 2027 Kano State governorship election. The post Court accuses Kwankwaso’s son, NDC supporters of holding officials hostage appeared first on Premium Times Nigeria .",
-      "source": "Premium Times",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-25T14:51:03Z",
-      "url": "https://www.premiumtimesng.com/news/top-news/934761-court-accuses-kwankwasos-son-ndc-supporters-of-holding-officials-hostage.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/01/1001400987-e1769445266346.jpg",
-      "carried_by": [
-        "Premium Times"
-      ],
-      "rule_score": 10,
-      "why_ranked": {
-        "tier": 4,
-        "controversy words": 1,
-        "few outlets": 2,
-        "fresh": 2,
         "photo": 1
       },
       "found_by": "feed",
@@ -560,6 +560,33 @@
       "confirmation": "Unconfirmed"
     },
     {
+      "key": "1699cd80b0952faa",
+      "title": "Court remands couple for alleged murder of mother, 71",
+      "text": "The defendants were arraigned on 23 December before the Enugu North Magistrate Court on charges bordering on conspiracy, murder and stealing The post Court remands couple for alleged murder of mother, 71 appeared first on Premium Times Nigeria .",
+      "source": "Premium Times",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-24T11:05:21Z",
+      "url": "https://www.premiumtimesng.com/news/top-news/934551-court-remands-couple-for-alleged-murder-of-mother-71.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/12/The-couple-remanded-for-murder-PHOTO-Police-in-Enugu-e1798110271566.jpg",
+      "carried_by": [
+        "Premium Times"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 4,
+        "controversy words": 2,
+        "few outlets": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
       "key": "9005d7ad8355237a",
       "title": "Got a New Phone? Here’s How to Melt Your Old One With Thermite",
       "text": "We tested several ways to remove personal information from old phones, including resetting the devices and melting them with thermite. The post Got a New Phone? Here’s How to Melt Your Old One With Thermite appeared first on The Intercept .",
@@ -784,32 +811,6 @@
       "image_url": "https://www.propublica.org/wp-content/uploads/2026/12/20261217-eoy-most-read-01.jpg?resize=2000,1333",
       "carried_by": [
         "ProPublica"
-      ],
-      "rule_score": 6,
-      "why_ranked": {
-        "tier": 3,
-        "few outlets": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "8a235378aa591278",
-      "title": "Kathy Hochul Is on the Verge of Gutting Her Data Center Moratorium",
-      "text": "The New York governor campaigned on pausing data centers but has pushed for amendments to weaken the ban. The post Kathy Hochul Is on the Verge of Gutting Her Data Center Moratorium appeared first on The Intercept .",
-      "source": "The Intercept",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-23T19:31:04Z",
-      "url": "https://theintercept.com/2026/12/23/kathy-hochul-data-center-moratorium-new-york/",
-      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2302980596-e1798054437709.jpg?fit=4000%2C2000",
-      "carried_by": [
-        "The Intercept"
       ],
       "rule_score": 6,
       "why_ranked": {

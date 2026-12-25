@@ -430,6 +430,47 @@ def picked_only(articles):
     return [a for a in articles if is_picked(a)]
 
 
+# ------------------------------------------------------- the fence
+# THE FENCE (the pick-step defect cure, 2026-12-25): the Space's
+# refresh step re-marks barred records as picked, site_pick standing
+# true with a fresh date, and a builder that trusts the mark lets
+# the barred set back into build sets and censuses run after run.
+# The barred set of record stands in two parts: the fence eight
+# (623, 675, 667, 660, 622, 662, 720, 724: the refresh feed's twin
+# of a standing story and the Nature CHD3 retraction copies of the
+# standing story 747) and the duplicate seven (791, 797, 816, 843,
+# 850, the Utz v. Parikh ruling standing live as 786; 767 and 746,
+# the Nature CHD3 retraction standing live as 747). A fenced record
+# never renders a page, never enters a hub, and never counts as an
+# admission, whatever its mark says, and its ledger standing is a
+# defect artifact by definition, so no census check may fail a run
+# on a fenced id's name. Records 623 and 622 have left the Space
+# entirely; the fence stands regardless, so a record that returns
+# carrying one of these ids is fenced on sight.
+FENCED_IDS = {
+    623, 675, 667, 660, 622, 662, 720, 724,
+    791, 797, 816, 843, 850, 767, 746,
+}
+
+
+def apply_fence(articles):
+    """Force the fence at the dataset's edge: a fenced record's
+    pick mark is struck in the build's own dataset, exactly as if
+    the desk had never picked it, before any pick or render logic
+    reads the marks. The record itself still loads whole, for
+    reference and for the census's naming; only its standing in
+    the picked set changes. Returns the ids the fence struck, in
+    dataset order, so the run's report can name each forced
+    exclusion and the refresh step's firing stays visible."""
+    struck = []
+    for art in articles:
+        if art["id"] in FENCED_IDS and is_picked(art):
+            art["site_pick"] = False
+            art["picked_date"] = None
+            struck.append(art["id"])
+    return struck
+
+
 # ------------------------------------------------------- publish ledger
 
 def load_ledger():
@@ -4619,6 +4660,21 @@ def main():
     if not articles_all:
         print(f"FAIL: no articles loaded ({source})")
         return 1
+    # The fence (the pick-step defect cure, 2026-12-25): the
+    # refresh step's re-marks are struck at the dataset's edge,
+    # before slugs, the bench, the pick filter, and every
+    # admission road read the marks, so a barred record the
+    # refresh marked picked this morning enters no build set.
+    # Each struck id is named on the run's face, so the firing
+    # stays visible instead of passing in silence.
+    fenced_struck = apply_fence(articles_all)
+    if fenced_struck:
+        print(
+            "FENCE: the refresh step's marks on barred records "
+            "stood struck at the dataset's edge, by id: "
+            + ", ".join(str(i) for i in fenced_struck)
+            + "; no fenced record renders, enters a hub, or "
+            "counts as an admission in this run")
     # The standing exclusion (Will's order GZ-2026-12-08-0003, story
     # 263 deleted permanently, scope "everywhere"): an id named in
     # the settings file's EXCLUDED_IDS leaves the dataset at its
@@ -5251,6 +5307,15 @@ def main():
     for art in articles_all:
         if is_picked(art):
             continue
+        # The fence (2026-12-25): a fenced id never fails the
+        # run. Its absence from the render is the fence's own
+        # doing, and a standing page's source link to its
+        # address (a self-sourced copy's receipt line, the
+        # standing case of 879 pointing at 843) is the defect's
+        # artifact, not this run's fault; the link-integrity
+        # census below skips the same addresses by name.
+        if art["id"] in FENCED_IDS:
+            continue
         link = f'/stories/{art["slug"]}/'
         if (stories_dir / art["slug"]).exists():
             failures.append(f'{art["id"]}:unpicked-page-present')
@@ -5277,6 +5342,21 @@ def main():
         p.relative_to(SITE_DIR).as_posix()
         for p in SITE_DIR.rglob("*") if p.is_file()
     }
+    # The fence (2026-12-25): a link whose target is a fenced
+    # story's own address is the pick-step defect's artifact (the
+    # standing case: the self-sourced copy 879 carries 843's story
+    # address as its source, so its pages, its hub, and its weave
+    # neighbours all link to a page the fence rightly keeps
+    # unrendered). Such a link never fails the run; each one the
+    # census passes over is counted and named after the loop, so
+    # the defect stays visible. Every other address keeps the
+    # check at full strength.
+    fenced_targets = set()
+    for art in articles_all:
+        if art["id"] in FENCED_IDS:
+            fenced_targets.add(f'stories/{art["slug"]}/index.html')
+            fenced_targets.add(f'articles/{art["slug"]}/index.html')
+    fenced_link_skips = []
 
     def _linked_file(raw):
         href = raw.strip()
@@ -5307,14 +5387,30 @@ def main():
             target = _linked_file(raw)
             if target is None:
                 continue
+            if target in fenced_targets:
+                fenced_link_skips.append(f"{page_rel}:{raw}")
+                continue
             link_integrity_checked += 1
             if target not in rendered_files:
                 failures.append(f"link-integrity:{page_rel}:{raw}")
+    if fenced_link_skips:
+        print(
+            "FENCE: link-integrity passed over "
+            f"{len(fenced_link_skips)} link(s) to fenced "
+            "addresses, the defect's artifacts, named here so "
+            "they stay visible: "
+            + "; ".join(fenced_link_skips))
 
     # Admission census: a picked story the ledger has not admitted
     # renders nowhere, the same bar the picked-set census sets for
-    # unpicked stories, applied to the held half of the pick.
+    # unpicked stories, applied to the held half of the pick. A
+    # fenced id stands outside the check by name (the fence,
+    # 2026-12-25): the fence already keeps it out of the picked
+    # set whole, and its ledger standing is a defect artifact,
+    # never a ground to fail the run.
     for art in picked_all:
+        if art["id"] in FENCED_IDS:
+            continue
         if art["id"] in standing_ids:
             continue
         link = f'/stories/{art["slug"]}/'

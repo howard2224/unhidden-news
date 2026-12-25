@@ -1,0 +1,32 @@
+{
+ "articles": [
+  {
+   "aim_attention": false,
+   "beat": "Money & Power",
+   "commentary": "First the answer was none. Then, to Congress, the number became at least 6,835 Americans arrested by ICE alone. ProPublica had counted more than 500 detained and was told it was wrong. Bolt's Take: a denial that collapses into thousands is not a correction, it is proof the first answer was never checked or never honest. Facts. I'm Bolt.",
+   "country": "United States",
+   "covered_by": "ProPublica via Radio Free",
+   "created_at": "2026-12-25T06:14:01.568Z",
+   "fetched_at": "2026-12-25T06:14:01.568Z",
+   "headline": "DHS denied detaining US citizens, then told Congress ICE arrested at least 6,835 Americans",
+   "id": 930,
+   "image_alt": "An ICE enforcement officer monitors a detention facility in Buffalo, New York, in a representative photo dated 23 September 2015.",
+   "image_credit": "U.S. Immigration and Customs Enforcement, via Wikimedia Commons",
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/An%20ICE%20ERO%20officer%20monitors%20a%20detention%20facility%20in%20Buffalo%2C%20NY%20(50044150518).jpg?width=1280",
+   "importance": 9,
+   "is_blindspot": true,
+   "mark": "Proven",
+   "meta_description": null,
+   "missed_groups": "Asian outlets, Russian state outlets, Middle Eastern & Turkish outlets, African outlets, Latin American outlets, Global South outlets, Witness / firsthand sources, Local newsrooms",
+   "picked_date": "2026-12-25",
+   "published_date": "2026-12-24",
+   "region_group": "Western",
+   "site_pick": true,
+   "source_name": "ProPublica via Radio Free",
+   "source_type": "outlet",
+   "source_url": "https://www.radiofree.org/2026/12/24/dhs-denied-detaining-u-s-citizens-but-we-found-hundreds-now-it-admits-to-thousands/",
+   "summary": "ProPublica says DHS told Congress ICE arrested at least 6,835 US citizens, after DHS denied detaining Americans, and the figures cover ICE arrests only.",
+   "verification_note": "Checked against ProPublica's reporting (December 24, 2026; the figures were first reported by Roll Call from DHS correspondence). For more than a year DHS said publicly that it does not arrest American citizens for immigration enforcement. In a letter dated November 16, 2026 to House Democrats, demanded after ProPublica's reporting on detained citizens, DHS said ICE has arrested at least 6,835 US citizens since January 2025. ICE's own public database listed six citizen arrests for fiscal 2026, more than a thousand times smaller. The 6,835 carries DHS's own caveats and they stand here with it: 2,638 of the arrests were counted as citizens allegedly assaulting or obstructing agents, only 15 were citizens detained during civil immigration enforcement, and the total includes an unknown number of non-immigration criminal arrests, such as smuggling and child sex abuse cases handled by ICE's investigations branch, with no breakdown given and no breakdown by race. The figures cover ICE only, not Border Patrol, which ProPublica has also documented detaining citizens; ProPublica's own tally found more than 500 citizens detained by immigration agents. DHS did not answer ProPublica's questions about the numbers it disclosed."
+  }
+ ]
+}

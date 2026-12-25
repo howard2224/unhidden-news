@@ -1,6 +1,6 @@
-# Unhidden News shortlist 2026-12-25T23:28Z
+# Unhidden News shortlist 2026-12-25T23:54Z
 
-Made 2026-12-25T23:28:34Z by the rules in `pipeline/rules.json` (no AI). 30 of 165 new finds. Full instructions: `PICKS.md` on the `main` branch.
+Made 2026-12-25T23:54:13Z by the rules in `pipeline/rules.json` (no AI). 30 of 165 new finds. Full instructions: `PICKS.md` on the `main` branch.
 
 ## Your job: pick up to 12 stories, best first
 
@@ -55,15 +55,15 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 
 ## Candidates (rule rank order, most hidden first)
 
-### 1. Court accuses Kwankwaso’s son, NDC supporters of holding officials hostage
-- key: `c1958b2c46ba9bb4`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-25T14:51:03Z
+### 1. Take the peace of Christmas into 2027 election, Mbah charges politicians
+- key: `20dbfe48a59e4da9`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-25T21:26:02Z
 - carried by: Premium Times
-- link: https://www.premiumtimesng.com/news/top-news/934761-court-accuses-kwankwasos-son-ndc-supporters-of-holding-officials-hostage.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2026/01/1001400987-e1769445266346.jpg
+- link: https://www.premiumtimesng.com/promoted/934857-take-the-peace-of-christmas-into-2027-election-mbah-charges-politicians.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2026/12/588b75f7-070d-4781-8b02-b8013a7609a0-e1798233789194.jpeg
 - rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
-- text: The registrar, Illiyasu Mohammad, said Mr Kwankwaso and his entourage invaded the court’s offices and held officials hostage while demanding copies of the judgment barring the NDC from fielding a candidate in the 2027 Kano State governorship election. The post Court accuses Kwankwaso’s son, NDC supporters of holding officials hostage appeared first on Premium Times Nigeria .
+- text: The governor urged Nigerians to rise above political, ethnic, and religious divides to embrace peaceful coexistence and love for one another. The post Take the peace of Christmas into 2027 election, Mbah charges politicians appeared first on Premium Times Nigeria .
 
 ### 2. “I Just See Cover-Up Here”: Trump Kept FBI Surveillance Violations Secret While Pushing to Extend Spy Law
 - key: `baa62db972290159`
@@ -75,7 +75,17 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The FBI violated a privacy safeguard untold times, said a secret court opinion that Trump refused to release despite a passed deadline. The post “I Just See Cover-Up Here”: Trump Kept FBI Surveillance Violations Secret While Pushing to Extend Spy Law appeared first on The Intercept .
 
-### 3. Christmas Day Tragedy: 19 dead, 12 injured in stampede at rice distribution event
+### 3. Court accuses Kwankwaso’s son, NDC supporters of holding officials hostage
+- key: `c1958b2c46ba9bb4`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-25T14:51:03Z
+- carried by: Premium Times
+- link: https://www.premiumtimesng.com/news/top-news/934761-court-accuses-kwankwasos-son-ndc-supporters-of-holding-officials-hostage.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2026/01/1001400987-e1769445266346.jpg
+- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: The registrar, Illiyasu Mohammad, said Mr Kwankwaso and his entourage invaded the court’s offices and held officials hostage while demanding copies of the judgment barring the NDC from fielding a candidate in the 2027 Kano State governorship election. The post Court accuses Kwankwaso’s son, NDC supporters of holding officials hostage appeared first on Premium Times Nigeria .
+
+### 4. Christmas Day Tragedy: 19 dead, 12 injured in stampede at rice distribution event
 - key: `a184b905e3f7be02`
 - source: Premium Times (ground), beat World & Underreported, published 2026-12-25T13:18:51Z
 - carried by: Premium Times
@@ -85,7 +95,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The incident, which has been confirmed by the police, happened at the City Boy Movement Secretariat, Calabar, on Christmas Day. The post Christmas Day Tragedy: 19 dead, 12 injured in stampede at rice distribution event appeared first on Premium Times Nigeria .
 
-### 4. Police arrest four in separate fraud, gunrunning investigations
+### 5. Police arrest four in separate fraud, gunrunning investigations
 - key: `4123227b387f2ede`
 - source: Premium Times (ground), beat World & Underreported, published 2026-12-25T11:24:58Z
 - carried by: Premium Times
@@ -95,7 +105,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The arrests followed investigations into allegations that two suspects defrauded a complainant of ₦10.25 million under the guise of providing spiritual interventions to attract wealth, while two others allegedly attempted to procure firearms for criminal activities The post Police arrest four in separate fraud, gunrunning investigations appeared first on Premium Times Nigeria .
 
-### 5. Education in 2026: Reforms take shape, challenges remain
+### 6. Education in 2026: Reforms take shape, challenges remain
 - key: `ced22a5d356135d6`
 - source: Malaysiakini (ground), beat World & Underreported, published 2026-12-25T02:42:12Z
 - carried by: Malaysiakini
@@ -105,7 +115,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Despite progress, bullying cases and leaked exam papers marred Education Ministry's achievements.
 
-### 6. ADC insists Atiku’s nomination stands despite court ruling on party leadership
+### 7. ADC insists Atiku’s nomination stands despite court ruling on party leadership
 - key: `42dff4d4a616677b`
 - source: Premium Times (ground), beat World & Underreported, published 2026-12-24T21:01:44Z
 - carried by: Premium Times
@@ -115,7 +125,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The ADC cited five passages of Wednesday’s judgement to defend its candidates’ nominations but omitted a judge’s findings on the consequences of the unlawful emergence of its leadership. The post ADC insists Atiku’s nomination stands despite court ruling on party leadership appeared first on Premium Times Nigeria .
 
-### 7. Court sentences seven Chinese nationals, fines two firms over illegal lithium mining
+### 8. Court sentences seven Chinese nationals, fines two firms over illegal lithium mining
 - key: `62ab0134b9dfac36`
 - source: Premium Times (ground), beat World & Underreported, published 2026-12-24T20:05:08Z
 - carried by: Premium Times
@@ -125,7 +135,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The arrests followed an EFCC operation in October, during which 14 Chinese nationals and one Nigerian were arrested at four suspected illegal lithium processing plants in Ogere The post Court sentences seven Chinese nationals, fines two firms over illegal lithium mining appeared first on Premium Times Nigeria .
 
-### 8. Meeting the Moment: Standing Up to Online Intimidation
+### 9. Meeting the Moment: Standing Up to Online Intimidation
 - key: `b406574157089e3d`
 - source: EFF (independent), beat Science & Tech, published 2026-12-24T17:16:02Z
 - carried by: EFF
@@ -135,7 +145,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Intellectual property is supposed to incentivize creativity and innovation by allowing artists and inventors to make money off a limited-time exclusive right to their work. Today, copyright especially is used to limit expression rather than promote it. Copyright has become a quick, easy, and effective mechanism for censorship. And, more and more, it is used to discover the identity and personal information of critics. We at EFF will always fight for your right to speak and to not be retaliated against. A digital future without these freedoms would serve only the powerful. EFF pushes back against that future in the courts and legislatures, to defend everyone’s power to learn, speak up, share, and remake our common culture. There are a couple of ways that copyright claims are specifically used for unmasking, retaliation, and harassment, which we’ll continue to fight against. Wielding...
 
-### 9. When lavish private residence becomes prison: Who foots the bill for Najib's house arrest?
+### 10. When lavish private residence becomes prison: Who foots the bill for Najib's house arrest?
 - key: `7e6a0120041482a9`
 - source: Malaysiakini (ground), beat World & Underreported, published 2026-12-25T23:00:00Z
 - carried by: Malaysiakini
@@ -145,7 +155,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Ex-PM's Langgak Duta arrangement raises several important questions over costs, oversight and others.
 
-### 10. Israel Bombs Homes Near Gaza’s Holy Family Church on Christmas Eve
+### 11. Israel Bombs Homes Near Gaza’s Holy Family Church on Christmas Eve
 - key: `b6f1607f87d1bed5`
 - source: Drop Site News (investigative), beat World & Underreported, published 2026-12-25T22:12:39Z
 - carried by: Drop Site News
@@ -154,16 +164,6 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - rule score: 9 (tier +3, controversy words +1, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
 - text: Over the past week alone, more than 40 Palestinians have been killed in Israeli attacks as a continued blockade leaves families exposed to the winter cold.
-
-### 11. Take the peace of Christmas into 2027 election, Mbah charges politicians
-- key: `20dbfe48a59e4da9`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-25T21:26:02Z
-- carried by: Premium Times
-- link: https://www.premiumtimesng.com/promoted/934857-take-the-peace-of-christmas-into-2027-election-mbah-charges-politicians.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2026/12/588b75f7-070d-4781-8b02-b8013a7609a0-e1798233789194.jpeg
-- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: The governor urged Nigerians to rise above political, ethnic, and religious divides to embrace peaceful coexistence and love for one another. The post Take the peace of Christmas into 2027 election, Mbah charges politicians appeared first on Premium Times Nigeria .
 
 ### 12. Marcos speaks hope, Duterte rejects reconciliation | The wRap
 - key: `07c71b6e78e41a1a`

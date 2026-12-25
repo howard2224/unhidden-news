@@ -2530,6 +2530,42 @@
       "story_published": null,
       "story_stretch": null
     },
+    "911": {
+      "article_basis": null,
+      "article_published": null,
+      "pick_day": "2026-12-25",
+      "pick_day_basis": "record picked_date",
+      "story_basis": null,
+      "story_published": null,
+      "story_stretch": null
+    },
+    "917": {
+      "article_basis": null,
+      "article_published": null,
+      "pick_day": "2026-12-25",
+      "pick_day_basis": "record picked_date",
+      "story_basis": null,
+      "story_published": null,
+      "story_stretch": null
+    },
+    "920": {
+      "article_basis": null,
+      "article_published": null,
+      "pick_day": "2026-12-25",
+      "pick_day_basis": "record picked_date",
+      "story_basis": null,
+      "story_published": null,
+      "story_stretch": null
+    },
+    "929": {
+      "article_basis": "admitted by cycle, riding with its story",
+      "article_published": "2026-12-25",
+      "pick_day": "2026-12-25",
+      "pick_day_basis": "record picked_date",
+      "story_basis": "admitted by cycle",
+      "story_published": "2026-12-25",
+      "story_stretch": "overnight"
+    },
     "93": {
       "article_basis": "admitted by cycle, catalogue completion",
       "article_published": "2026-12-03",
@@ -2538,6 +2574,15 @@
       "story_basis": "standing sitemap lastmod 2026-11-26T22:17:15.136Z",
       "story_published": "2026-11-26",
       "story_stretch": null
+    },
+    "930": {
+      "article_basis": null,
+      "article_published": null,
+      "pick_day": "2026-12-25",
+      "pick_day_basis": "record picked_date",
+      "story_basis": "admitted by cycle",
+      "story_published": "2026-12-25",
+      "story_stretch": "overnight"
     },
     "98": {
       "article_basis": "admitted by cycle, catalogue completion",

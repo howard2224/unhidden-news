@@ -2749,6 +2749,28 @@
   ],
   "url": "https://www.votebeat.org/resizer/v2/4643LLDF5BGFJMB4JLZEJBGSTM.jpg?smart=true&auth=ec7d7554df547175e5ba46cec33fe1009f56060b2ba45736ba06ddf6f6a04ae1&width=1200&height=630"
  },
+ "917": {
+  "card": [
+   900,
+   600
+  ],
+  "head": [
+   1280,
+   720
+  ],
+  "url": "https://zmina.info/wp-content/uploads/2024/02/harkiv_fire_ataka.jpg"
+ },
+ "929": {
+  "card": [
+   900,
+   600
+  ],
+  "head": [
+   1280,
+   720
+  ],
+  "url": "https://lifeeds.com/media/2026/12/762c89eca99bb39c2f97.jpg"
+ },
  "93": {
   "card": [
    900,
@@ -2759,5 +2781,16 @@
    720
   ],
   "url": "https://substackcdn.com/image/fetch/$s_!7M4y!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc7f78a33-314a-4d02-932b-0ef9dc468ad7_1200x800.png"
+ },
+ "930": {
+  "card": [
+   900,
+   600
+  ],
+  "head": [
+   1280,
+   720
+  ],
+  "url": "https://www.radiofree.org/wp-content/uploads/2021/03/rf-radiofree.png"
  }
 }

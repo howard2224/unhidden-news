@@ -1,6 +1,6 @@
-# Unhidden News shortlist 2026-12-25T05:48Z
+# Unhidden News shortlist 2026-12-25T07:42Z
 
-Made 2026-12-25T05:48:48Z by the rules in `pipeline/rules.json` (no AI). 30 of 211 new finds. Full instructions: `PICKS.md` on the `main` branch.
+Made 2026-12-25T07:42:22Z by the rules in `pipeline/rules.json` (no AI). 30 of 207 new finds. Full instructions: `PICKS.md` on the `main` branch.
 
 ## Your job: pick up to 12 stories, best first
 
@@ -155,17 +155,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The circular prohibits magistrates, upper area court judges and area court judges from entertaining suits, complaints, motions and other applications involving commercial banks, microfinance banks and other financial institutions where the subject matter or relief sought falls outside their jurisdiction The post Chief Judge prohibits unauthorised bank account orders appeared first on Premium Times Nigeria .
 
-### 11. Court dismisses Mikati’s suit, affirms Ashiru as Kaduna ADC governorship candidate
-- key: `a987b690af4292a9`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-24T07:01:46Z
-- carried by: Premium Times
-- link: https://www.premiumtimesng.com/news/more-news/934494-court-dismisses-mikatis-suit-affirms-ashiru-as-kaduna-adc-governorship-candidate.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2026/07/IMG_9411.jpeg
-- rule score: 10 (tier +4, controversy words +2, few outlets +2, fresh +1, photo +1)
-- status: Unconfirmed until checked
-- text: The ruling is the latest development in the protracted dispute over the ADC’s governorship ticket, which has produced conflicting positions within the party and separate court proceedings in Abuja and Kaduna. The post Court dismisses Mikati’s suit, affirms Ashiru as Kaduna ADC governorship candidate appeared first on Premium Times Nigeria .
-
-### 12. 2027 Politics Watch: Court rulings unsettle governorship tickets in Kano, Gombe, Niger
+### 11. 2027 Politics Watch: Court rulings unsettle governorship tickets in Kano, Gombe, Niger
 - key: `5a729bd620bce893`
 - source: Premium Times (ground), beat World & Underreported, published 2026-12-23T10:43:26Z
 - carried by: Premium Times
@@ -175,7 +165,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Four nominees affected by court rulings appeared on INEC’s Gombe and Niger governorship lists on 22 December. A PREMIUM TIMES investigation found that Peter Obi omitted interests in 12 companies from his 2006 and 2010 asset declarations The post 2027 Politics Watch: Court rulings unsettle governorship tickets in Kano, Gombe, Niger appeared first on Premium Times Nigeria .
 
-### 13. Hegseth Picks Loyalist Who Called Abortion “Demonic Human Sacrifice” to Run Pentagon Religious Office
+### 12. Hegseth Picks Loyalist Who Called Abortion “Demonic Human Sacrifice” to Run Pentagon Religious Office
 - key: `27efee8db7b366d5`
 - source: The Intercept (investigative), beat Money & Power, published 2026-12-24T21:41:09Z
 - carried by: The Intercept
@@ -185,15 +175,25 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: After a Christmas speech cheering civilian killings, Hegseth’s latest move shows the entrenchment of far-right Christian ideology within the Pentagon. The post Hegseth Picks Loyalist Who Called Abortion “Demonic Human Sacrifice” to Run Pentagon Religious Office appeared first on The Intercept .
 
-### 14. On Christmas, Marcos preaches kindness, while Sara shuts door on reconciliation
-- key: `8c149c781d24ab35`
-- source: Rappler (ground), beat World & Underreported, published 2026-12-25T04:59:45Z
-- carried by: Rappler
-- link: https://www.rappler.com/philippines/christmas-day-2026-messages-marcos-jr-sara-duterte-tito-sotto/
-- photo: https://www.rappler.com/tachyon/2026/12/2026-12-24T222238Z_294816196_RC2LEPA447BQ_RTRMADP_3_CHRISTMAS-SEASON-POPE-EVE.jpg
+### 13. From Two Customers to Nationwide Reach: Trustlub marks 10 years of growth
+- key: `ef8dbeb102f726ad`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-25T07:14:55Z
+- carried by: Premium Times
+- link: https://www.premiumtimesng.com/promoted/934650-from-two-customers-to-nationwide-reach-trustlub-marks-10-years-of-growth.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2026/12/IMG_4171.jpeg
+- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Trustlub Fluid Resources Limited which began as a small lubricant business in Port Harcourt, with just two employees and two customers, has grown into a Nigerian manufacturing conglomerate with over 330 employees, a nationwide distribution network and ambitious expansion plans. The post From Two Customers to Nationwide Reach: Trustlub marks 10 years of growth appeared first on Premium Times Nigeria .
+
+### 14. No question of 'derhaka', Agong just giving his 'views' - Hadi
+- key: `a9185d3b131d4ecc`
+- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-25T06:48:19Z
+- carried by: Malaysiakini
+- link: https://www.malaysiakini.com/news/917185-no-question-of-derhaka-agong-just-giving-his-views-hadi
+- photo: https://s.malaysiakini.com/i/BdhTYqIS6jyDvAmzQnWDtFaXfz4=/900x0/filters:strip_exif()/file/attachments/orphans/AbdulHadiAwang1_317199.jpg
 - rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
-- text: 'I cannot be friends with a corrupt president, and I cannot be friends with a president who, to this day, still refuses to take a drug test,' Sara Duterte says of Marcos
+- text: PAS president says monarch doesn't take political sides.
 
 ### 15. Campaign Workers Sue Former NYC Mayoral Candidate Curtis Sliwa for Unpaid Wages
 - key: `bb384bac69b742d3`
@@ -205,17 +205,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The beret-clad vigilante and also-ran GOP mayoral candidate Curtis Sliwa owes tens of thousands of dollars in back pay, former staffers allege. The post Campaign Workers Sue Former NYC Mayoral Candidate Curtis Sliwa for Unpaid Wages appeared first on The Intercept .
 
-### 16. DHS Denied Detaining U.S. Citizens, But We Found Hundreds. Now It Admits to Thousands.
-- key: `f556b946dbd50ab0`
-- source: ProPublica (investigative), beat Money & Power, published 2026-12-24T19:15:00Z
-- carried by: ProPublica
-- link: https://www.propublica.org/article/american-citizens-ice-detention-update
-- photo: https://www.propublica.org/wp-content/uploads/2026/12/CitizensImpact-122226_maxHeight_3000_maxWidth_3000.jpg?resize=2000,1333
-- rule score: 8 (tier +3, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: The post DHS Denied Detaining U.S. Citizens, But We Found Hundreds. Now It Admits to Thousands. appeared first on ProPublica .
-
-### 17. Appeals Court Affirms Compensation Owed for Arlington National Cemetery Expansion
+### 16. Appeals Court Affirms Compensation Owed for Arlington National Cemetery Expansion
 - key: `9780027f392c2924`
 - source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-23T12:00:00Z
 - carried by: U.S. Department of Justice
@@ -225,7 +215,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: This week, an appeals court affirmed a decision on the amount of compensation owed for the expansion of Arlington National Cemetery, concluding that new roadways being built by the United States constitute full payment for property taken from Arlington County. The taking supports the broader Arlington National Cemetery Southern Expansion Project that will increase the cemetery’s burial capacity by approximately 80,000.
 
-### 18. The Dead Internet Is Worse Than We Could Have Ever Imagined
+### 17. The Dead Internet Is Worse Than We Could Have Ever Imagined
 - key: `842c6e20052ee21d`
 - source: 404 Media (investigative), beat Science & Tech, published 2026-12-24T14:01:00Z
 - carried by: 404 Media
@@ -235,7 +225,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: New dead internet just dropped.
 
-### 19. Meta Has Created a Circular Dead Internet of AI Advertising Hell
+### 18. Meta Has Created a Circular Dead Internet of AI Advertising Hell
 - key: `47edcb05fd5eb986`
 - source: 404 Media (investigative), beat Science & Tech, published 2026-12-24T14:00:00Z
 - carried by: 404 Media
@@ -244,6 +234,16 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - rule score: 7 (tier +3, few outlets +2, fresh +1, photo +1)
 - status: Unconfirmed until checked
 - text: Social media companies are not just incentivizing AI slop, it is now actively helping advertisers make it.
+
+### 19. DHS Denied Detaining U.S. Citizens, But We Found Hundreds. Now It Admits to Thousands.
+- key: `f556b946dbd50ab0`
+- source: ProPublica (investigative), beat Money & Power, published 2026-12-24T19:15:00Z
+- carried by: ProPublica
+- link: https://www.propublica.org/article/american-citizens-ice-detention-update
+- photo: https://www.propublica.org/wp-content/uploads/2026/12/CitizensImpact-122226_maxHeight_3000_maxWidth_3000.jpg?resize=2000,1333
+- rule score: 7 (tier +3, few outlets +2, fresh +1, photo +1)
+- status: Unconfirmed until checked
+- text: The post DHS Denied Detaining U.S. Citizens, But We Found Hundreds. Now It Admits to Thousands. appeared first on ProPublica .
 
 ### 20. Meeting the Moment: A Secure Internet Is a Free Internet
 - key: `7ec8f53bae16a6bb`

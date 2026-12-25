@@ -1,9 +1,9 @@
 {
-  "shortlist_id": "2026-12-24T23:26Z",
-  "made_at": "2026-12-24T23:26:15Z",
+  "shortlist_id": "2026-12-25T05:48Z",
+  "made_at": "2026-12-25T05:48:48Z",
   "pick_count": 12,
   "how_to_pick": "Read PICKS.md on the main branch. Pick up to pick_count stories, best first, write picks.json on the news-picks branch, add a line to PICKS-LOG.md there, push.",
-  "candidate_count": 233,
+  "candidate_count": 211,
   "candidates": [
     {
       "key": "42dff4d4a616677b",
@@ -34,22 +34,21 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "b406574157089e3d",
-      "title": "Meeting the Moment: Standing Up to Online Intimidation",
-      "text": "Intellectual property is supposed to incentivize creativity and innovation by allowing artists and inventors to make money off a limited-time exclusive right to their work. Today, copyright especially is used to limit expression rather than promote it. Copyright has become a quick, easy, and effective mechanism for censorship. And, more and more, it is used to discover the identity and personal information of critics. We at EFF will always fight for your right to speak and to not be retaliated against. A digital future without these freedoms would serve only the powerful. EFF pushes back against that future in the courts and legislatures, to defend everyone’s power to learn, speak up, share, and remake our common culture. There are a couple of ways that copyright claims are specifically used for unmasking, retaliation, and harassment, which we’ll continue to fight against. Wielding...",
-      "source": "EFF",
-      "source_kind": "independent",
-      "beat": "Science & Tech",
-      "published": "2026-12-24T17:16:02Z",
-      "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-standing-online-intimidation",
-      "image_url": "https://www.eff.org/files/banner_library/2027-year-review-banners-meetingthemoment1_creativity.jpg",
+      "key": "62ab0134b9dfac36",
+      "title": "Court sentences seven Chinese nationals, fines two firms over illegal lithium mining",
+      "text": "The arrests followed an EFCC operation in October, during which 14 Chinese nationals and one Nigerian were arrested at four suspected illegal lithium processing plants in Ogere The post Court sentences seven Chinese nationals, fines two firms over illegal lithium mining appeared first on Premium Times Nigeria .",
+      "source": "Premium Times",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-24T20:05:08Z",
+      "url": "https://www.premiumtimesng.com/news/top-news/934607-court-sentences-seven-chinese-nationals-fines-two-firms-over-illegal-lithium-mining.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/12/MixCollage-24-Dec-2026-09-02-PM-3065.jpg",
       "carried_by": [
-        "EFF"
+        "Premium Times"
       ],
-      "rule_score": 11,
+      "rule_score": 12,
       "why_ranked": {
-        "tier": 2,
-        "hidden words": 1,
+        "tier": 4,
         "controversy words": 3,
         "few outlets": 2,
         "fresh": 2,
@@ -92,22 +91,79 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "62ab0134b9dfac36",
-      "title": "Court sentences seven Chinese nationals, fines two firms over illegal lithium mining",
-      "text": "The arrests followed an EFCC operation in October, during which 14 Chinese nationals and one Nigerian were arrested at four suspected illegal lithium processing plants in Ogere The post Court sentences seven Chinese nationals, fines two firms over illegal lithium mining appeared first on Premium Times Nigeria .",
-      "source": "Premium Times",
+      "key": "ced22a5d356135d6",
+      "title": "Education in 2026: Reforms take shape, challenges remain",
+      "text": "Despite progress, bullying cases and leaked exam papers marred Education Ministry's achievements.",
+      "source": "Malaysiakini",
       "source_kind": "ground",
       "beat": "World & Underreported",
-      "published": "2026-12-24T20:05:08Z",
-      "url": "https://www.premiumtimesng.com/news/top-news/934607-court-sentences-seven-chinese-nationals-fines-two-firms-over-illegal-lithium-mining.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/12/MixCollage-24-Dec-2026-09-02-PM-3065.jpg",
+      "published": "2026-12-25T02:42:12Z",
+      "url": "https://www.malaysiakini.com/news/917177-education-in-2026-reforms-take-shape-challenges-remain",
+      "image_url": "https://s.malaysiakini.com/i/gH9mvO6Y9ZrjKYc9Qylvdpt6eFQ=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2020/01/3a6c8f5f5e30f0732d3b89c96459dbb0.jpg",
       "carried_by": [
-        "Premium Times"
+        "Malaysiakini"
       ],
-      "rule_score": 12,
+      "rule_score": 11,
       "why_ranked": {
         "tier": 4,
+        "controversy words": 2,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "b406574157089e3d",
+      "title": "Meeting the Moment: Standing Up to Online Intimidation",
+      "text": "Intellectual property is supposed to incentivize creativity and innovation by allowing artists and inventors to make money off a limited-time exclusive right to their work. Today, copyright especially is used to limit expression rather than promote it. Copyright has become a quick, easy, and effective mechanism for censorship. And, more and more, it is used to discover the identity and personal information of critics. We at EFF will always fight for your right to speak and to not be retaliated against. A digital future without these freedoms would serve only the powerful. EFF pushes back against that future in the courts and legislatures, to defend everyone’s power to learn, speak up, share, and remake our common culture. There are a couple of ways that copyright claims are specifically used for unmasking, retaliation, and harassment, which we’ll continue to fight against. Wielding...",
+      "source": "EFF",
+      "source_kind": "independent",
+      "beat": "Science & Tech",
+      "published": "2026-12-24T17:16:02Z",
+      "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-standing-online-intimidation",
+      "image_url": "https://www.eff.org/files/banner_library/2027-year-review-banners-meetingthemoment1_creativity.jpg",
+      "carried_by": [
+        "EFF"
+      ],
+      "rule_score": 10,
+      "why_ranked": {
+        "tier": 2,
+        "hidden words": 1,
         "controversy words": 3,
+        "few outlets": 2,
+        "fresh": 1,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "fc04ddd1fa370f09",
+      "title": "'Sabah's status is settled' - Wisma Putra rebuffs Manila's renewed claim",
+      "text": "Putrajaya asserts its right to enforce Malaysian laws following the jailing of seven Filipinos.",
+      "source": "Malaysiakini",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-25T02:57:07Z",
+      "url": "https://www.malaysiakini.com/news/917178-sabahs-status-is-settled-wisma-putra-rebuffs-manilas-renewed-claim",
+      "image_url": "https://s.malaysiakini.com/i/s7_nbFDH-0s8YAfdhl1UU8fGfwE=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2024/07/62cba6f3ed9ac7f1ac77029dfb656db0.jpg",
+      "carried_by": [
+        "Malaysiakini"
+      ],
+      "rule_score": 10,
+      "why_ranked": {
+        "tier": 4,
+        "controversy words": 1,
         "few outlets": 2,
         "fresh": 2,
         "photo": 1
@@ -132,12 +188,12 @@
       "carried_by": [
         "Premium Times"
       ],
-      "rule_score": 11,
+      "rule_score": 10,
       "why_ranked": {
         "tier": 4,
         "controversy words": 2,
         "few outlets": 2,
-        "fresh": 2,
+        "fresh": 1,
         "photo": 1
       },
       "found_by": "feed",
@@ -160,13 +216,13 @@
       "carried_by": [
         "Premium Times"
       ],
-      "rule_score": 11,
+      "rule_score": 10,
       "why_ranked": {
         "tier": 4,
         "hidden words": 1,
         "controversy words": 1,
         "few outlets": 2,
-        "fresh": 2,
+        "fresh": 1,
         "photo": 1
       },
       "found_by": "feed",
@@ -261,34 +317,6 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "0f564c20081066e2",
-      "title": "FACT CHECK: Sara Duterte’s conviction has not been declared invalid",
-      "text": "There is no ruling from any court invalidating the conviction verdict against ousted vice president Sara Duterte, contrary to the claim",
-      "source": "Rappler",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-24T03:00:00Z",
-      "url": "https://www.rappler.com/newsbreak/fact-check/sara-duterte-conviction-not-declared-invalid/",
-      "image_url": "https://www.rappler.com/tachyon/2026/12/fact-check-inline-02.jpg",
-      "carried_by": [
-        "Rappler"
-      ],
-      "rule_score": 10,
-      "why_ranked": {
-        "tier": 4,
-        "controversy words": 2,
-        "few outlets": 2,
-        "fresh": 1,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
       "key": "5a729bd620bce893",
       "title": "2027 Politics Watch: Court rulings unsettle governorship tickets in Kano, Gombe, Niger",
       "text": "Four nominees affected by court rulings appeared on INEC’s Gombe and Niger governorship lists on 22 December. A PREMIUM TIMES investigation found that Peter Obi omitted interests in 12 companies from his 2006 and 2010 asset declarations The post 2027 Politics Watch: Court rulings unsettle governorship tickets in Kano, Gombe, Niger appeared first on Premium Times Nigeria .",
@@ -344,103 +372,21 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "97c937bf9963a315",
-      "title": "Merry Christmas from Malaysiakini",
-      "text": "The Malaysiakini team wishes all our readers a Merry Christmas!May this festive season bring you and your loved ones joy, glad tidings, and many blessings.…",
-      "source": "Malaysiakini",
+      "key": "8c149c781d24ab35",
+      "title": "On Christmas, Marcos preaches kindness, while Sara shuts door on reconciliation",
+      "text": "'I cannot be friends with a corrupt president, and I cannot be friends with a president who, to this day, still refuses to take a drug test,' Sara Duterte says of Marcos",
+      "source": "Rappler",
       "source_kind": "ground",
       "beat": "World & Underreported",
-      "published": "2026-12-24T16:01:00Z",
-      "url": "https://www.malaysiakini.com/news/917139-merry-christmas-from-malaysiakini",
-      "image_url": "https://s.malaysiakini.com/i/l-WZv8UKZkAc8NpZOX074RkWvBw=/900x0/filters:strip_exif()/file/attachments/orphans/435342342_781920.jpg",
+      "published": "2026-12-25T04:59:45Z",
+      "url": "https://www.rappler.com/philippines/christmas-day-2026-messages-marcos-jr-sara-duterte-tito-sotto/",
+      "image_url": "https://www.rappler.com/tachyon/2026/12/2026-12-24T222238Z_294816196_RC2LEPA447BQ_RTRMADP_3_CHRISTMAS-SEASON-POPE-EVE.jpg",
       "carried_by": [
-        "Malaysiakini"
+        "Rappler"
       ],
       "rule_score": 9,
       "why_ranked": {
         "tier": 4,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "cd02ac8575718f7e",
-      "title": "How Nigeria’s political class benefits from violence, disorder – Author",
-      "text": "The author, Hussaini Abudu, says the political class has deliberately blurred the distinction between legality and illegality, making it difficult for citizens to distinguish between lawful and unlawful conduct. The post How Nigeria’s political class benefits from violence, disorder – Author appeared first on Premium Times Nigeria .",
-      "source": "Premium Times",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-24T15:10:23Z",
-      "url": "https://www.premiumtimesng.com/news/more-news/934578-how-nigerias-political-class-benefits-from-violence-disorder-author.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/12/WhatsApp-Image-2026-12-23-at-8.17.42-PM-e1798124871950.jpeg",
-      "carried_by": [
-        "Premium Times"
-      ],
-      "rule_score": 10,
-      "why_ranked": {
-        "tier": 4,
-        "controversy words": 1,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "842c6e20052ee21d",
-      "title": "The Dead Internet Is Worse Than We Could Have Ever Imagined",
-      "text": "New dead internet just dropped.",
-      "source": "404 Media",
-      "source_kind": "investigative",
-      "beat": "Science & Tech",
-      "published": "2026-12-24T14:01:00Z",
-      "url": "https://www.404media.co/the-dead-internet-is-worse-than-we-could-have-ever-imagined/",
-      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/hairads-pink-dither.png",
-      "carried_by": [
-        "404 Media"
-      ],
-      "rule_score": 8,
-      "why_ranked": {
-        "tier": 3,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "47edcb05fd5eb986",
-      "title": "Meta Has Created a Circular Dead Internet of AI Advertising Hell",
-      "text": "Social media companies are not just incentivizing AI slop, it is now actively helping advertisers make it.",
-      "source": "404 Media",
-      "source_kind": "investigative",
-      "beat": "Science & Tech",
-      "published": "2026-12-24T14:00:00Z",
-      "url": "https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell/",
-      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/hairads.png",
-      "carried_by": [
-        "404 Media"
-      ],
-      "rule_score": 8,
-      "why_ranked": {
-        "tier": 3,
         "few outlets": 2,
         "fresh": 2,
         "photo": 1
@@ -464,6 +410,33 @@
       "image_url": "https://theintercept.com/wp-content/uploads/2026/12/AP26180708533638-e1798132820277.jpg?fit=3910%2C1955",
       "carried_by": [
         "The Intercept"
+      ],
+      "rule_score": 8,
+      "why_ranked": {
+        "tier": 3,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "f556b946dbd50ab0",
+      "title": "DHS Denied Detaining U.S. Citizens, But We Found Hundreds. Now It Admits to Thousands.",
+      "text": "The post DHS Denied Detaining U.S. Citizens, But We Found Hundreds. Now It Admits to Thousands. appeared first on ProPublica .",
+      "source": "ProPublica",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2026-12-24T19:15:00Z",
+      "url": "https://www.propublica.org/article/american-citizens-ice-detention-update",
+      "image_url": "https://www.propublica.org/wp-content/uploads/2026/12/CitizensImpact-122226_maxHeight_3000_maxWidth_3000.jpg?resize=2000,1333",
+      "carried_by": [
+        "ProPublica"
       ],
       "rule_score": 8,
       "why_ranked": {
@@ -507,6 +480,60 @@
       "confirmation": "Unconfirmed"
     },
     {
+      "key": "842c6e20052ee21d",
+      "title": "The Dead Internet Is Worse Than We Could Have Ever Imagined",
+      "text": "New dead internet just dropped.",
+      "source": "404 Media",
+      "source_kind": "investigative",
+      "beat": "Science & Tech",
+      "published": "2026-12-24T14:01:00Z",
+      "url": "https://www.404media.co/the-dead-internet-is-worse-than-we-could-have-ever-imagined/",
+      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/hairads-pink-dither.png",
+      "carried_by": [
+        "404 Media"
+      ],
+      "rule_score": 7,
+      "why_ranked": {
+        "tier": 3,
+        "few outlets": 2,
+        "fresh": 1,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "47edcb05fd5eb986",
+      "title": "Meta Has Created a Circular Dead Internet of AI Advertising Hell",
+      "text": "Social media companies are not just incentivizing AI slop, it is now actively helping advertisers make it.",
+      "source": "404 Media",
+      "source_kind": "investigative",
+      "beat": "Science & Tech",
+      "published": "2026-12-24T14:00:00Z",
+      "url": "https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell/",
+      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/hairads.png",
+      "carried_by": [
+        "404 Media"
+      ],
+      "rule_score": 7,
+      "why_ranked": {
+        "tier": 3,
+        "few outlets": 2,
+        "fresh": 1,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
       "key": "7ec8f53bae16a6bb",
       "title": "Meeting the Moment: A Secure Internet Is a Free Internet",
       "text": "Even if you’ve only been half-paying attention, you know this has been a landmark year in computer security. We’ve seen days-long outages , the discovery of more critical security bugs than anyone knows what to do with, another round of compromised Android devices available for purchase at major retailers like Amazon, and zero-click spyware delivered through behavioral ads . These issues are only going to get more prevalent in the coming year, but EFF is here to explain what is going on, build tools to help you protect yourself, and cut through the hyperbole to deliver sensible advice. Computer security is the linchpin of so much of how we interact with the internet. It protects our personal privacy, allows us to shop online without fear of identity theft, safeguards our ability to speak anonymously, speak privately, speak without censorship, and so much more. If these issues are...",
@@ -524,33 +551,6 @@
         "tier": 2,
         "controversy words": 2,
         "few outlets": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "f556b946dbd50ab0",
-      "title": "DHS Denied Detaining U.S. Citizens, But We Found Hundreds. Now It Admits to Thousands.",
-      "text": "The post DHS Denied Detaining U.S. Citizens, But We Found Hundreds. Now It Admits to Thousands. appeared first on ProPublica .",
-      "source": "ProPublica",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-24T19:15:00Z",
-      "url": "https://www.propublica.org/article/american-citizens-ice-detention-update",
-      "image_url": "https://www.propublica.org/wp-content/uploads/2026/12/CitizensImpact-122226_maxHeight_3000_maxWidth_3000.jpg?resize=2000,1333",
-      "carried_by": [
-        "ProPublica"
-      ],
-      "rule_score": 8,
-      "why_ranked": {
-        "tier": 3,
-        "few outlets": 2,
-        "fresh": 2,
         "photo": 1
       },
       "found_by": "feed",

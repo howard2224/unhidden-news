@@ -1,6 +1,6 @@
-# Unhidden News shortlist 2026-12-25T19:45Z
+# Unhidden News shortlist 2026-12-25T23:28Z
 
-Made 2026-12-25T19:45:33Z by the rules in `pipeline/rules.json` (no AI). 30 of 173 new finds. Full instructions: `PICKS.md` on the `main` branch.
+Made 2026-12-25T23:28:34Z by the rules in `pipeline/rules.json` (no AI). 30 of 165 new finds. Full instructions: `PICKS.md` on the `main` branch.
 
 ## Your job: pick up to 12 stories, best first
 
@@ -55,47 +55,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 
 ## Candidates (rule rank order, most hidden first)
 
-### 1. Police arrest four in separate fraud, gunrunning investigations
-- key: `4123227b387f2ede`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-25T11:24:58Z
-- carried by: Premium Times
-- link: https://www.premiumtimesng.com/news/top-news/934715-police-arrest-four-in-separate-fraud-gunrunning-investigations.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2026/06/nigeria-police-1.webp
-- rule score: 11 (tier +4, controversy words +2, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: The arrests followed investigations into allegations that two suspects defrauded a complainant of ₦10.25 million under the guise of providing spiritual interventions to attract wealth, while two others allegedly attempted to procure firearms for criminal activities The post Police arrest four in separate fraud, gunrunning investigations appeared first on Premium Times Nigeria .
-
-### 2. ADC insists Atiku’s nomination stands despite court ruling on party leadership
-- key: `42dff4d4a616677b`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-24T21:01:44Z
-- carried by: Premium Times
-- link: https://www.premiumtimesng.com/news/top-news/934623-adc-insists-atikus-nomination-stands-despite-court-ruling-on-party-leadership.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2026/11/WhatsApp-Image-2026-11-05-at-13.09.21.jpeg
-- rule score: 11 (tier +4, controversy words +3, few outlets +2, fresh +1, photo +1)
-- status: Unconfirmed until checked
-- text: The ADC cited five passages of Wednesday’s judgement to defend its candidates’ nominations but omitted a judge’s findings on the consequences of the unlawful emergence of its leadership. The post ADC insists Atiku’s nomination stands despite court ruling on party leadership appeared first on Premium Times Nigeria .
-
-### 3. Court sentences seven Chinese nationals, fines two firms over illegal lithium mining
-- key: `62ab0134b9dfac36`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-24T20:05:08Z
-- carried by: Premium Times
-- link: https://www.premiumtimesng.com/news/top-news/934607-court-sentences-seven-chinese-nationals-fines-two-firms-over-illegal-lithium-mining.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2026/12/MixCollage-24-Dec-2026-09-02-PM-3065.jpg
-- rule score: 11 (tier +4, controversy words +3, few outlets +2, fresh +1, photo +1)
-- status: Unconfirmed until checked
-- text: The arrests followed an EFCC operation in October, during which 14 Chinese nationals and one Nigerian were arrested at four suspected illegal lithium processing plants in Ogere The post Court sentences seven Chinese nationals, fines two firms over illegal lithium mining appeared first on Premium Times Nigeria .
-
-### 4. “I Just See Cover-Up Here”: Trump Kept FBI Surveillance Violations Secret While Pushing to Extend Spy Law
-- key: `baa62db972290159`
-- source: The Intercept (investigative), beat Money & Power, published 2026-12-24T10:00:00Z
-- carried by: The Intercept
-- link: https://theintercept.com/2026/12/24/fisa-fbi-surveillance-violations-trump-secret/
-- photo: https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2310067889-e1798055871174.jpg?fit=4827%2C2414
-- rule score: 10 (tier +3, hidden words +1, controversy words +3, few outlets +2, photo +1)
-- status: Unconfirmed until checked
-- text: The FBI violated a privacy safeguard untold times, said a secret court opinion that Trump refused to release despite a passed deadline. The post “I Just See Cover-Up Here”: Trump Kept FBI Surveillance Violations Secret While Pushing to Extend Spy Law appeared first on The Intercept .
-
-### 5. Court accuses Kwankwaso’s son, NDC supporters of holding officials hostage
+### 1. Court accuses Kwankwaso’s son, NDC supporters of holding officials hostage
 - key: `c1958b2c46ba9bb4`
 - source: Premium Times (ground), beat World & Underreported, published 2026-12-25T14:51:03Z
 - carried by: Premium Times
@@ -105,7 +65,17 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The registrar, Illiyasu Mohammad, said Mr Kwankwaso and his entourage invaded the court’s offices and held officials hostage while demanding copies of the judgment barring the NDC from fielding a candidate in the 2027 Kano State governorship election. The post Court accuses Kwankwaso’s son, NDC supporters of holding officials hostage appeared first on Premium Times Nigeria .
 
-### 6. Christmas Day Tragedy: 19 dead, 12 injured in stampede at rice distribution event
+### 2. “I Just See Cover-Up Here”: Trump Kept FBI Surveillance Violations Secret While Pushing to Extend Spy Law
+- key: `baa62db972290159`
+- source: The Intercept (investigative), beat Money & Power, published 2026-12-24T10:00:00Z
+- carried by: The Intercept
+- link: https://theintercept.com/2026/12/24/fisa-fbi-surveillance-violations-trump-secret/
+- photo: https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2310067889-e1798055871174.jpg?fit=4827%2C2414
+- rule score: 10 (tier +3, hidden words +1, controversy words +3, few outlets +2, photo +1)
+- status: Unconfirmed until checked
+- text: The FBI violated a privacy safeguard untold times, said a secret court opinion that Trump refused to release despite a passed deadline. The post “I Just See Cover-Up Here”: Trump Kept FBI Surveillance Violations Secret While Pushing to Extend Spy Law appeared first on The Intercept .
+
+### 3. Christmas Day Tragedy: 19 dead, 12 injured in stampede at rice distribution event
 - key: `a184b905e3f7be02`
 - source: Premium Times (ground), beat World & Underreported, published 2026-12-25T13:18:51Z
 - carried by: Premium Times
@@ -115,37 +85,17 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The incident, which has been confirmed by the police, happened at the City Boy Movement Secretariat, Calabar, on Christmas Day. The post Christmas Day Tragedy: 19 dead, 12 injured in stampede at rice distribution event appeared first on Premium Times Nigeria .
 
-### 7. Police arrest three vigilantes over man’s disappearance, death
-- key: `616f9d591173209c`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-25T09:42:52Z
+### 4. Police arrest four in separate fraud, gunrunning investigations
+- key: `4123227b387f2ede`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-25T11:24:58Z
 - carried by: Premium Times
-- link: https://www.premiumtimesng.com/regional/north-central/934702-police-arrest-three-vigilantes-over-mans-disappearance-death.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2026/12/unnamed-6-1-1.jpg
-- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
+- link: https://www.premiumtimesng.com/news/top-news/934715-police-arrest-four-in-separate-fraud-gunrunning-investigations.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2026/06/nigeria-police-1.webp
+- rule score: 10 (tier +4, controversy words +2, few outlets +2, fresh +1, photo +1)
 - status: Unconfirmed until checked
-- text: Three suspected community vigilantes have been arrested over the alleged murder of a man in Omu-Aran, Kwara State, after police investigations into his disappearance led to the recovery of his remains The post Police arrest three vigilantes over man’s disappearance, death appeared first on Premium Times Nigeria .
+- text: The arrests followed investigations into allegations that two suspects defrauded a complainant of ₦10.25 million under the guise of providing spiritual interventions to attract wealth, while two others allegedly attempted to procure firearms for criminal activities The post Police arrest four in separate fraud, gunrunning investigations appeared first on Premium Times Nigeria .
 
-### 8. Oyo Chief Judge constitutes LG election petition tribunal
-- key: `2b0b5ec1547f7aad`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-25T09:37:19Z
-- carried by: Premium Times
-- link: https://www.premiumtimesng.com/regional/ssouth-west/934696-oyo-chief-judge-constitutes-lg-election-petition-tribunal.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2015/03/Nigeria_Oyo_State_map.png
-- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: He added that the composition of the election petition tribunal underscored OYSIEC's preparedness for the elections. The post Oyo Chief Judge constitutes LG election petition tribunal appeared first on Premium Times Nigeria .
-
-### 9. PM says no need to dissolve Parliament, govt still has majority support
-- key: `f20561ad13fbda3f`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-25T08:43:45Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/917196-pm-says-no-need-to-dissolve-parliament-govt-still-has-majority-mp-support
-- photo: https://s.malaysiakini.com/i/8I3Ozxs83lvDCxO6WvNHPwuPqEU=/900x0/filters:strip_exif()/file/attachments/orphans/jo1dd_310873.jpg
-- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: 'Calls to dissolve Parliament due to my firm stance on certain issues.'
-
-### 10. Education in 2026: Reforms take shape, challenges remain
+### 5. Education in 2026: Reforms take shape, challenges remain
 - key: `ced22a5d356135d6`
 - source: Malaysiakini (ground), beat World & Underreported, published 2026-12-25T02:42:12Z
 - carried by: Malaysiakini
@@ -155,7 +105,27 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Despite progress, bullying cases and leaked exam papers marred Education Ministry's achievements.
 
-### 11. Meeting the Moment: Standing Up to Online Intimidation
+### 6. ADC insists Atiku’s nomination stands despite court ruling on party leadership
+- key: `42dff4d4a616677b`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-24T21:01:44Z
+- carried by: Premium Times
+- link: https://www.premiumtimesng.com/news/top-news/934623-adc-insists-atikus-nomination-stands-despite-court-ruling-on-party-leadership.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2026/11/WhatsApp-Image-2026-11-05-at-13.09.21.jpeg
+- rule score: 10 (tier +4, controversy words +3, few outlets +2, photo +1)
+- status: Unconfirmed until checked
+- text: The ADC cited five passages of Wednesday’s judgement to defend its candidates’ nominations but omitted a judge’s findings on the consequences of the unlawful emergence of its leadership. The post ADC insists Atiku’s nomination stands despite court ruling on party leadership appeared first on Premium Times Nigeria .
+
+### 7. Court sentences seven Chinese nationals, fines two firms over illegal lithium mining
+- key: `62ab0134b9dfac36`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-24T20:05:08Z
+- carried by: Premium Times
+- link: https://www.premiumtimesng.com/news/top-news/934607-court-sentences-seven-chinese-nationals-fines-two-firms-over-illegal-lithium-mining.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2026/12/MixCollage-24-Dec-2026-09-02-PM-3065.jpg
+- rule score: 10 (tier +4, controversy words +3, few outlets +2, photo +1)
+- status: Unconfirmed until checked
+- text: The arrests followed an EFCC operation in October, during which 14 Chinese nationals and one Nigerian were arrested at four suspected illegal lithium processing plants in Ogere The post Court sentences seven Chinese nationals, fines two firms over illegal lithium mining appeared first on Premium Times Nigeria .
+
+### 8. Meeting the Moment: Standing Up to Online Intimidation
 - key: `b406574157089e3d`
 - source: EFF (independent), beat Science & Tech, published 2026-12-24T17:16:02Z
 - carried by: EFF
@@ -164,6 +134,36 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - rule score: 9 (tier +2, hidden words +1, controversy words +3, few outlets +2, photo +1)
 - status: Unconfirmed until checked
 - text: Intellectual property is supposed to incentivize creativity and innovation by allowing artists and inventors to make money off a limited-time exclusive right to their work. Today, copyright especially is used to limit expression rather than promote it. Copyright has become a quick, easy, and effective mechanism for censorship. And, more and more, it is used to discover the identity and personal information of critics. We at EFF will always fight for your right to speak and to not be retaliated against. A digital future without these freedoms would serve only the powerful. EFF pushes back against that future in the courts and legislatures, to defend everyone’s power to learn, speak up, share, and remake our common culture. There are a couple of ways that copyright claims are specifically used for unmasking, retaliation, and harassment, which we’ll continue to fight against. Wielding...
+
+### 9. When lavish private residence becomes prison: Who foots the bill for Najib's house arrest?
+- key: `7e6a0120041482a9`
+- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-25T23:00:00Z
+- carried by: Malaysiakini
+- link: https://www.malaysiakini.com/news/917167-when-lavish-private-residence-becomes-prison-who-foots-the-bill-for-najibs-house-arrest
+- photo: https://s.malaysiakini.com/i/4BN1qsHKiQ_Hkme26MWL4UMgviA=/900x0/filters:strip_exif()/file/attachments/orphans/najib23121_480507.png
+- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Ex-PM's Langgak Duta arrangement raises several important questions over costs, oversight and others.
+
+### 10. Israel Bombs Homes Near Gaza’s Holy Family Church on Christmas Eve
+- key: `b6f1607f87d1bed5`
+- source: Drop Site News (investigative), beat World & Underreported, published 2026-12-25T22:12:39Z
+- carried by: Drop Site News
+- link: https://www.dropsitenews.com/p/gaza-christmas-church-israel-strikes-displacement
+- photo: https://substackcdn.com/image/fetch/$s_!j8zc!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2c1c33dc-a34c-4c85-9e19-e93594328db7_2934x1640.heic
+- rule score: 9 (tier +3, controversy words +1, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Over the past week alone, more than 40 Palestinians have been killed in Israeli attacks as a continued blockade leaves families exposed to the winter cold.
+
+### 11. Take the peace of Christmas into 2027 election, Mbah charges politicians
+- key: `20dbfe48a59e4da9`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-25T21:26:02Z
+- carried by: Premium Times
+- link: https://www.premiumtimesng.com/promoted/934857-take-the-peace-of-christmas-into-2027-election-mbah-charges-politicians.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2026/12/588b75f7-070d-4781-8b02-b8013a7609a0-e1798233789194.jpeg
+- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: The governor urged Nigerians to rise above political, ethnic, and religious divides to embrace peaceful coexistence and love for one another. The post Take the peace of Christmas into 2027 election, Mbah charges politicians appeared first on Premium Times Nigeria .
 
 ### 12. Marcos speaks hope, Duterte rejects reconciliation | The wRap
 - key: `07c71b6e78e41a1a`
@@ -185,35 +185,35 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Group challenges reliance on ISO-certified procedures amid unresolved environmental concerns.
 
-### 14. PM: I advised Agong to accept Zahid's resignation, no other choice
-- key: `3b085d12e6b33bc9`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-25T10:18:25Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/917202-pm-i-advised-agong-to-accept-zahids-resignation-says-he-had-no-choice
-- photo: https://s.malaysiakini.com/i/FBiQEs5boxHvF3ghhkQMenY41AY=/900x0/filters:strip_exif()/file/attachments/orphans/AnwarIbrahim1_117313.jpg
-- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+### 14. Police arrest three vigilantes over man’s disappearance, death
+- key: `616f9d591173209c`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-25T09:42:52Z
+- carried by: Premium Times
+- link: https://www.premiumtimesng.com/regional/north-central/934702-police-arrest-three-vigilantes-over-mans-disappearance-death.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2026/12/unnamed-6-1-1.jpg
+- rule score: 9 (tier +4, controversy words +1, few outlets +2, fresh +1, photo +1)
 - status: Unconfirmed until checked
-- text: Umno president stated he had lost confidence in my leadership, Anwar says.
+- text: Three suspected community vigilantes have been arrested over the alleged murder of a man in Omu-Aran, Kwara State, after police investigations into his disappearance led to the recovery of his remains The post Police arrest three vigilantes over man’s disappearance, death appeared first on Premium Times Nigeria .
 
-### 15. Take leave as Umno president to resolve political impasse, Mahfuz tells Zahid
-- key: `4aba99a85579383f`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-25T09:09:34Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/917197-take-leave-as-umno-president-to-resolve-political-impasse-mahfuz-tells-zahid
-- photo: https://s.malaysiakini.com/i/QNyBGB49aPL-CJZl9lHJ6BTvQRQ=/900x0/filters:strip_exif()/file/attachments/orphans/MahfuzOmar7_758434.png
-- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+### 15. Oyo Chief Judge constitutes LG election petition tribunal
+- key: `2b0b5ec1547f7aad`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-25T09:37:19Z
+- carried by: Premium Times
+- link: https://www.premiumtimesng.com/regional/ssouth-west/934696-oyo-chief-judge-constitutes-lg-election-petition-tribunal.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2015/03/Nigeria_Oyo_State_map.png
+- rule score: 9 (tier +4, controversy words +1, few outlets +2, fresh +1, photo +1)
 - status: Unconfirmed until checked
-- text: Amanah veep invokes Zahid's 2018 precedent amid differences over Umno's continued participation in the cabinet.
+- text: He added that the composition of the election petition tribunal underscored OYSIEC's preparedness for the elections. The post Oyo Chief Judge constitutes LG election petition tribunal appeared first on Premium Times Nigeria .
 
-### 16. Sabah claim: Putrajaya urged to summon Philippine envoy, issue protest note
-- key: `a17a926b98b9fb10`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-25T08:01:58Z
+### 16. PM says no need to dissolve Parliament, govt still has majority support
+- key: `f20561ad13fbda3f`
+- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-25T08:43:45Z
 - carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/917192-sabah-claim-putrajaya-urged-to-summon-philippine-envoy-issue-protest-note
-- photo: https://s.malaysiakini.com/i/5jo38AFI_OZItMO7PSN-z8U1-Fs=/900x0/filters:strip_exif()/file/attachments/885/7c985bf627606be1cd2920a9b62da61d_965671.jpg
-- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+- link: https://www.malaysiakini.com/news/917196-pm-says-no-need-to-dissolve-parliament-govt-still-has-majority-mp-support
+- photo: https://s.malaysiakini.com/i/8I3Ozxs83lvDCxO6WvNHPwuPqEU=/900x0/filters:strip_exif()/file/attachments/orphans/jo1dd_310873.jpg
+- rule score: 9 (tier +4, controversy words +1, few outlets +2, fresh +1, photo +1)
 - status: Unconfirmed until checked
-- text: Warisan rep calls for Sabah to be involved in all discussions concerning state’s sovereignty.
+- text: 'Calls to dissolve Parliament due to my firm stance on certain issues.'
 
 ### 17. From Two Customers to Nationwide Reach: Trustlub marks 10 years of growth
 - key: `ef8dbeb102f726ad`
@@ -265,17 +265,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The defendants were arraigned on 23 December before the Enugu North Magistrate Court on charges bordering on conspiracy, murder and stealing The post Court remands couple for alleged murder of mother, 71 appeared first on Premium Times Nigeria .
 
-### 22. Got a New Phone? Here’s How to Melt Your Old One With Thermite
-- key: `9005d7ad8355237a`
-- source: The Intercept (investigative), beat Money & Power, published 2026-12-25T11:00:00Z
-- carried by: The Intercept
-- link: https://theintercept.com/2026/12/25/how-to-erase-data-destroy-old-phone/
-- photo: https://theintercept.com/wp-content/uploads/2026/12/Picture2-e1797536313560.jpg?fit=1466%2C733
-- rule score: 8 (tier +3, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: We tested several ways to remove personal information from old phones, including resetting the devices and melting them with thermite. The post Got a New Phone? Here’s How to Melt Your Old One With Thermite appeared first on The Intercept .
-
-### 23. Christmas Open Thread: What Is Your Family Using AI For?
+### 22. Christmas Open Thread: What Is Your Family Using AI For?
 - key: `8552b0879574b9ad`
 - source: 404 Media (investigative), beat Science & Tech, published 2026-12-25T17:24:22Z
 - carried by: 404 Media
@@ -285,27 +275,27 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Let us know about your holiday conversations about AI!
 
+### 23. Got a New Phone? Here’s How to Melt Your Old One With Thermite
+- key: `9005d7ad8355237a`
+- source: The Intercept (investigative), beat Money & Power, published 2026-12-25T11:00:00Z
+- carried by: The Intercept
+- link: https://theintercept.com/2026/12/25/how-to-erase-data-destroy-old-phone/
+- photo: https://theintercept.com/wp-content/uploads/2026/12/Picture2-e1797536313560.jpg?fit=1466%2C733
+- rule score: 7 (tier +3, few outlets +2, fresh +1, photo +1)
+- status: Unconfirmed until checked
+- text: We tested several ways to remove personal information from old phones, including resetting the devices and melting them with thermite. The post Got a New Phone? Here’s How to Melt Your Old One With Thermite appeared first on The Intercept .
+
 ### 24. Hegseth Picks Loyalist Who Called Abortion “Demonic Human Sacrifice” to Run Pentagon Religious Office
 - key: `27efee8db7b366d5`
 - source: The Intercept (investigative), beat Money & Power, published 2026-12-24T21:41:09Z
 - carried by: The Intercept
 - link: https://theintercept.com/2026/12/24/pete-hegseth-ryan-higgins-christian-nationalism-pentagon/
 - photo: https://theintercept.com/wp-content/uploads/2026/12/10176975-e1798131785769.jpg?fit=8256%2C4128
-- rule score: 8 (tier +3, controversy words +1, few outlets +2, fresh +1, photo +1)
+- rule score: 7 (tier +3, controversy words +1, few outlets +2, photo +1)
 - status: Unconfirmed until checked
 - text: After a Christmas speech cheering civilian killings, Hegseth’s latest move shows the entrenchment of far-right Christian ideology within the Pentagon. The post Hegseth Picks Loyalist Who Called Abortion “Demonic Human Sacrifice” to Run Pentagon Religious Office appeared first on The Intercept .
 
-### 25. Campaign Workers Sue Former NYC Mayoral Candidate Curtis Sliwa for Unpaid Wages
-- key: `bb384bac69b742d3`
-- source: The Intercept (investigative), beat Money & Power, published 2026-12-24T20:33:40Z
-- carried by: The Intercept
-- link: https://theintercept.com/2026/12/24/curtis-sliwa-nyc-mayor-lawsuit/
-- photo: https://theintercept.com/wp-content/uploads/2026/12/AP26180708533638-e1798132820277.jpg?fit=3910%2C1955
-- rule score: 7 (tier +3, few outlets +2, fresh +1, photo +1)
-- status: Unconfirmed until checked
-- text: The beret-clad vigilante and also-ran GOP mayoral candidate Curtis Sliwa owes tens of thousands of dollars in back pay, former staffers allege. The post Campaign Workers Sue Former NYC Mayoral Candidate Curtis Sliwa for Unpaid Wages appeared first on The Intercept .
-
-### 26. The Dead Internet Is Worse Than We Could Have Ever Imagined
+### 25. The Dead Internet Is Worse Than We Could Have Ever Imagined
 - key: `842c6e20052ee21d`
 - source: 404 Media (investigative), beat Science & Tech, published 2026-12-24T14:01:00Z
 - carried by: 404 Media
@@ -314,6 +304,16 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - rule score: 6 (tier +3, few outlets +2, photo +1)
 - status: Unconfirmed until checked
 - text: New dead internet just dropped.
+
+### 26. Campaign Workers Sue Former NYC Mayoral Candidate Curtis Sliwa for Unpaid Wages
+- key: `bb384bac69b742d3`
+- source: The Intercept (investigative), beat Money & Power, published 2026-12-24T20:33:40Z
+- carried by: The Intercept
+- link: https://theintercept.com/2026/12/24/curtis-sliwa-nyc-mayor-lawsuit/
+- photo: https://theintercept.com/wp-content/uploads/2026/12/AP26180708533638-e1798132820277.jpg?fit=3910%2C1955
+- rule score: 6 (tier +3, few outlets +2, photo +1)
+- status: Unconfirmed until checked
+- text: The beret-clad vigilante and also-ran GOP mayoral candidate Curtis Sliwa owes tens of thousands of dollars in back pay, former staffers allege. The post Campaign Workers Sue Former NYC Mayoral Candidate Curtis Sliwa for Unpaid Wages appeared first on The Intercept .
 
 ### 27. Meta Has Created a Circular Dead Internet of AI Advertising Hell
 - key: `47edcb05fd5eb986`

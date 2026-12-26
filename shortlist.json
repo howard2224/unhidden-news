@@ -1,10 +1,38 @@
 {
-  "shortlist_id": "2026-12-26T14:16Z",
-  "made_at": "2026-12-26T14:16:43Z",
+  "shortlist_id": "2026-12-26T18:00Z",
+  "made_at": "2026-12-26T18:00:31Z",
   "pick_count": 12,
   "how_to_pick": "Read PICKS.md on the main branch. Pick up to pick_count stories, best first, write picks.json on the news-picks branch, add a line to PICKS-LOG.md there, push.",
-  "candidate_count": 128,
+  "candidate_count": 129,
   "candidates": [
+    {
+      "key": "146a0981ddaec57c",
+      "title": "Atiku accuses Tinubu of using EFCC against opposition, demands update on Okowa probe",
+      "text": "The Atiku Media Office questioned the treatment of opposition politicians by anti-corruption agencies and demanded an update on investigations involving politicians who have defected to the ruling APC The post Atiku accuses Tinubu of using EFCC against opposition, demands update on Okowa probe appeared first on Premium Times Nigeria .",
+      "source": "Premium Times",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-26T16:51:04Z",
+      "url": "https://www.premiumtimesng.com/news/top-news/934993-atiku-accuses-tinubu-of-using-efcc-against-opposition-demands-update-on-okowa-probe.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/12/939674241_1909421050539630_775353427082715109_n.jpg",
+      "carried_by": [
+        "Premium Times"
+      ],
+      "rule_score": 12,
+      "why_ranked": {
+        "tier": 4,
+        "controversy words": 3,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
     {
       "key": "3dd976d4b878025e",
       "title": "Tinubu condoles with Cross River over deadly Christmas stampede",
@@ -174,118 +202,6 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "c215f3d4af22d735",
-      "title": "Sara Duterte must be the one to practice delicadeza — Castro",
-      "text": "Palace press officer Undersecretary Claire Castro also reacts to former vice president Sara Duterte’s rejection of reconciliation, saying President Marcos is not offering friendship anyway",
-      "source": "Rappler",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-26T05:37:53Z",
-      "url": "https://www.rappler.com/philippines/sara-duterte-must-practice-delicadeza-claire-castro/",
-      "image_url": "https://www.rappler.com/tachyon/2026/12/senate.jpeg",
-      "carried_by": [
-        "Rappler"
-      ],
-      "rule_score": 10,
-      "why_ranked": {
-        "tier": 4,
-        "hidden words": 1,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "ecbcbc1edaaca3bb",
-      "title": "'Foreigners are people too': Latest local film explores migrant workers' plight through the big screen",
-      "text": "Movie addresses issues such as migrant workers' rights, graft and others.",
-      "source": "Malaysiakini",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-26T04:20:01Z",
-      "url": "https://www.malaysiakini.com/news/917213-foreigners-are-people-too-latest-local-film-explores-migrant-workers-plight-through-the-big-screen",
-      "image_url": "https://s.malaysiakini.com/i/mKJU1MjPdICHZKJFepJrQt2ihaE=/900x0/filters:strip_exif()/file/attachments/orphans/tuntut12_770072.jpg",
-      "carried_by": [
-        "Malaysiakini"
-      ],
-      "rule_score": 10,
-      "why_ranked": {
-        "tier": 4,
-        "controversy words": 1,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "1431d5b304b9af30",
-      "title": "Remembering Myca Ulpina, the 3-year-old killed in buy-bust under Duterte",
-      "text": "More than seven years after 3-year-old Kateleen Myca Ulpina was killed in Rodriguez, Rizal, her mother Lee wants people to remember her daughter beyond the circumstances of her death.",
-      "source": "Rappler",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-26T03:56:38Z",
-      "url": "https://www.rappler.com/people/newsmakers/memory-myca-ulpina-child-killed-duterte-drug-war/",
-      "image_url": "https://www.rappler.com/tachyon/2026/12/MYCA-ULPINA-DEC-19-2026.jpg",
-      "carried_by": [
-        "Rappler"
-      ],
-      "rule_score": 10,
-      "why_ranked": {
-        "tier": 4,
-        "controversy words": 1,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "f272943414a6250e",
-      "title": "Ex-justice secretary Hernando Perez dies at 87",
-      "text": "(1st UPDATE) Perez was a former justice chief under the Arroyo administration, and a seasoned lawmaker from Batangas",
-      "source": "Rappler",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-26T02:42:40Z",
-      "url": "https://www.rappler.com/people/obituary/former-justice-secretary-hernando-perez-dies/",
-      "image_url": "https://www.rappler.com/tachyon/2025/06/HERNANDO-PEREZ-JUNE-20-2025.jpg",
-      "carried_by": [
-        "Rappler"
-      ],
-      "rule_score": 10,
-      "why_ranked": {
-        "tier": 4,
-        "hidden words": 1,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
       "key": "42dff4d4a616677b",
       "title": "ADC insists Atiku’s nomination stands despite court ruling on party leadership",
       "text": "The ADC cited five passages of Wednesday’s judgement to defend its candidates’ nominations but omitted a judge’s findings on the consequences of the unlawful emergence of its leadership. The post ADC insists Atiku’s nomination stands despite court ruling on party leadership appeared first on Premium Times Nigeria .",
@@ -340,24 +256,52 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "b406574157089e3d",
-      "title": "Meeting the Moment: Standing Up to Online Intimidation",
-      "text": "Intellectual property is supposed to incentivize creativity and innovation by allowing artists and inventors to make money off a limited-time exclusive right to their work. Today, copyright especially is used to limit expression rather than promote it. Copyright has become a quick, easy, and effective mechanism for censorship. And, more and more, it is used to discover the identity and personal information of critics. We at EFF will always fight for your right to speak and to not be retaliated against. A digital future without these freedoms would serve only the powerful. EFF pushes back against that future in the courts and legislatures, to defend everyone’s power to learn, speak up, share, and remake our common culture. There are a couple of ways that copyright claims are specifically used for unmasking, retaliation, and harassment, which we’ll continue to fight against. Wielding...",
-      "source": "EFF",
-      "source_kind": "independent",
-      "beat": "Science & Tech",
-      "published": "2026-12-24T17:16:02Z",
-      "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-standing-online-intimidation",
-      "image_url": "https://www.eff.org/files/banner_library/2027-year-review-banners-meetingthemoment1_creativity.jpg",
+      "key": "8052f2fe73fb1ada",
+      "title": "Peter Obi’s spokesperson responds to PREMIUM TIMES property investigation, leaves key findings unanswered",
+      "text": "Valentine Obienyem, spokesperson to Peter Obi, has responded to a PREMIUM TIMES investigation that found four Abuja properties linked to the former Anambra governor. The post Peter Obi’s spokesperson responds to PREMIUM TIMES property investigation, leaves key findings unanswered appeared first on Premium Times Nigeria .",
+      "source": "Premium Times",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-26T17:04:22Z",
+      "url": "https://www.premiumtimesng.com/news/headlines/935002-peter-obis-spokesperson-responds-to-premium-times-property-investigation-leaves-key-findings-unanswered.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/12/G2LhUWXXsAEvRax.jpg",
       "carried_by": [
-        "EFF"
+        "Premium Times"
       ],
-      "rule_score": 9,
+      "rule_score": 10,
       "why_ranked": {
-        "tier": 2,
-        "hidden words": 1,
-        "controversy words": 3,
+        "tier": 4,
+        "controversy words": 1,
         "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "8f24db8bbfb8d99a",
+      "title": "Atiku accuses Kebbi governor of political intimidation over ADC candidate’s arrest",
+      "text": "Atiku accused Governor Nasir Idris of directing the arrest to intimidate political opponents, but the police said Mr Mera ignored several invitations over his alleged role in an attack on an APC officer The post Atiku accuses Kebbi governor of political intimidation over ADC candidate’s arrest appeared first on Premium Times Nigeria .",
+      "source": "Premium Times",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-26T14:29:06Z",
+      "url": "https://www.premiumtimesng.com/news/top-news/934959-atiku-accuses-kebbi-governor-of-political-intimidation-over-adc-candidates-arrest.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/12/MixCollage-26-Dec-2026-03-25-PM-2029.jpg",
+      "carried_by": [
+        "Premium Times"
+      ],
+      "rule_score": 10,
+      "why_ranked": {
+        "tier": 4,
+        "hidden words": 1,
+        "few outlets": 2,
+        "fresh": 2,
         "photo": 1
       },
       "found_by": "feed",
@@ -476,77 +420,24 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "f8937c579b697871",
-      "title": "Johari: Abiding by royal decree is an obligation",
-      "text": "This comes after Umno leader Lokman chastised Johari for resuming cabinet duties.",
-      "source": "Malaysiakini",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-26T05:16:53Z",
-      "url": "https://www.malaysiakini.com/news/917219-johari-abiding-by-royal-decree-is-an-obligation",
-      "image_url": "https://s.malaysiakini.com/i/3LQDJjGsRDInTGfgG_Duycihejk=/900x0/filters:strip_exif()/file/attachments/orphans/56463534_908580.jpg",
-      "carried_by": [
-        "Malaysiakini"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 4,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "3af36ce19e4538df",
-      "title": "Banking system remains strong, depositors' savings safe: BNM",
-      "text": "Central bank says financial institutions are taking proactive measures to safeguard cybersecurity.",
-      "source": "Malaysiakini",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-26T04:36:32Z",
-      "url": "https://www.malaysiakini.com/news/917217-banking-system-remains-strong-depositors-savings-safe-bnm",
-      "image_url": "https://s.malaysiakini.com/i/83SKvPom_bphzEyQ7I-MEtbyeNk=/900x0/filters:strip_exif()/file/1084/c3726315f17e9df2e098426de93b14a8.jpg",
-      "carried_by": [
-        "Malaysiakini"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 4,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "457d8a10dafda042",
-      "title": "Filipinos pick US, Japan as top allies in defending PH waters – Pulse survey",
-      "text": "China ranks a low 9th in the Pulse Asia survey, with the highest support coming from respondents in Mindanao at 28% compared to only 8% in Balance Luzon",
+      "key": "c215f3d4af22d735",
+      "title": "Sara Duterte must be the one to practice delicadeza — Castro",
+      "text": "Palace press officer Undersecretary Claire Castro also reacts to former vice president Sara Duterte’s rejection of reconciliation, saying President Marcos is not offering friendship anyway",
       "source": "Rappler",
       "source_kind": "ground",
       "beat": "World & Underreported",
-      "published": "2026-12-26T04:21:28Z",
-      "url": "https://www.rappler.com/philippines/united-states-japan-top-allies-defending-waters-pulse-asia-december-2026-survey/",
-      "image_url": "https://www.rappler.com/tachyon/2026/12/Screenshot-2026-12-26-at-11.55.27-AM.png",
+      "published": "2026-12-26T05:37:53Z",
+      "url": "https://www.rappler.com/philippines/sara-duterte-must-practice-delicadeza-claire-castro/",
+      "image_url": "https://www.rappler.com/tachyon/2026/12/senate.jpeg",
       "carried_by": [
         "Rappler"
       ],
       "rule_score": 9,
       "why_ranked": {
         "tier": 4,
+        "hidden words": 1,
         "few outlets": 2,
-        "fresh": 2,
+        "fresh": 1,
         "photo": 1
       },
       "found_by": "feed",
@@ -557,23 +448,24 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "773582e2464347a4",
-      "title": "Higher Education Ministry unaffected by minister's resignation, says deputy",
-      "text": "Ministry staff had already been briefed to ensure smooth operations, says Adam.",
+      "key": "ecbcbc1edaaca3bb",
+      "title": "'Foreigners are people too': Latest local film explores migrant workers' plight through the big screen",
+      "text": "Movie addresses issues such as migrant workers' rights, graft and others.",
       "source": "Malaysiakini",
       "source_kind": "ground",
       "beat": "World & Underreported",
-      "published": "2026-12-26T04:10:15Z",
-      "url": "https://www.malaysiakini.com/news/917212-higher-education-ministry-unaffected-by-ministers-resignation-says-deputy",
-      "image_url": "https://s.malaysiakini.com/i/zb3wiFEwhZPnTT6GW4vzBzpDtp4=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/05/895e8bcac4204e97f0eea3316b59404a.jpg",
+      "published": "2026-12-26T04:20:01Z",
+      "url": "https://www.malaysiakini.com/news/917213-foreigners-are-people-too-latest-local-film-explores-migrant-workers-plight-through-the-big-screen",
+      "image_url": "https://s.malaysiakini.com/i/mKJU1MjPdICHZKJFepJrQt2ihaE=/900x0/filters:strip_exif()/file/attachments/orphans/tuntut12_770072.jpg",
       "carried_by": [
         "Malaysiakini"
       ],
       "rule_score": 9,
       "why_ranked": {
         "tier": 4,
+        "controversy words": 1,
         "few outlets": 2,
-        "fresh": 2,
+        "fresh": 1,
         "photo": 1
       },
       "found_by": "feed",
@@ -584,23 +476,52 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "0c3c9b1ed9dffe78",
-      "title": "Asyraf wants attacks on Johari to cease; Lokman expects eventual U-turn",
-      "text": "Johari has come under fire from party colleagues for staying in government.",
-      "source": "Malaysiakini",
+      "key": "1431d5b304b9af30",
+      "title": "Remembering Myca Ulpina, the 3-year-old killed in buy-bust under Duterte",
+      "text": "More than seven years after 3-year-old Kateleen Myca Ulpina was killed in Rodriguez, Rizal, her mother Lee wants people to remember her daughter beyond the circumstances of her death.",
+      "source": "Rappler",
       "source_kind": "ground",
       "beat": "World & Underreported",
-      "published": "2026-12-26T03:07:52Z",
-      "url": "https://www.malaysiakini.com/news/917208-asyraf-wants-attacks-on-johari-to-cease-lokman-expects-eventual-u-turn",
-      "image_url": "https://s.malaysiakini.com/i/mk4hJW1b4uQIUPI65X83JaL1Ogo=/900x0/filters:strip_exif()/file/attachments/orphans/UMNOOnlined_169013.jpg",
+      "published": "2026-12-26T03:56:38Z",
+      "url": "https://www.rappler.com/people/newsmakers/memory-myca-ulpina-child-killed-duterte-drug-war/",
+      "image_url": "https://www.rappler.com/tachyon/2026/12/MYCA-ULPINA-DEC-19-2026.jpg",
       "carried_by": [
-        "Malaysiakini"
+        "Rappler"
       ],
       "rule_score": 9,
       "why_ranked": {
         "tier": 4,
+        "controversy words": 1,
         "few outlets": 2,
-        "fresh": 2,
+        "fresh": 1,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "f272943414a6250e",
+      "title": "Ex-justice secretary Hernando Perez dies at 87",
+      "text": "(1st UPDATE) Perez was a former justice chief under the Arroyo administration, and a seasoned lawmaker from Batangas",
+      "source": "Rappler",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-26T02:42:40Z",
+      "url": "https://www.rappler.com/people/obituary/former-justice-secretary-hernando-perez-dies/",
+      "image_url": "https://www.rappler.com/tachyon/2025/06/HERNANDO-PEREZ-JUNE-20-2025.jpg",
+      "carried_by": [
+        "Rappler"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 4,
+        "hidden words": 1,
+        "few outlets": 2,
+        "fresh": 1,
         "photo": 1
       },
       "found_by": "feed",
@@ -629,6 +550,89 @@
         "controversy words": 1,
         "few outlets": 2,
         "fresh": 1,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "20dbfe48a59e4da9",
+      "title": "Take the peace of Christmas into 2027 election, Mbah charges politicians",
+      "text": "The governor urged Nigerians to rise above political, ethnic, and religious divides to embrace peaceful coexistence and love for one another. The post Take the peace of Christmas into 2027 election, Mbah charges politicians appeared first on Premium Times Nigeria .",
+      "source": "Premium Times",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-25T21:26:02Z",
+      "url": "https://www.premiumtimesng.com/promoted/934857-take-the-peace-of-christmas-into-2027-election-mbah-charges-politicians.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/12/588b75f7-070d-4781-8b02-b8013a7609a0-e1798233789194.jpeg",
+      "carried_by": [
+        "Premium Times"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 4,
+        "controversy words": 1,
+        "few outlets": 2,
+        "fresh": 1,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "4123227b387f2ede",
+      "title": "Police arrest four in separate fraud, gunrunning investigations",
+      "text": "The arrests followed investigations into allegations that two suspects defrauded a complainant of ₦10.25 million under the guise of providing spiritual interventions to attract wealth, while two others allegedly attempted to procure firearms for criminal activities The post Police arrest four in separate fraud, gunrunning investigations appeared first on Premium Times Nigeria .",
+      "source": "Premium Times",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-25T11:24:58Z",
+      "url": "https://www.premiumtimesng.com/news/top-news/934715-police-arrest-four-in-separate-fraud-gunrunning-investigations.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/06/nigeria-police-1.webp",
+      "carried_by": [
+        "Premium Times"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 4,
+        "controversy words": 2,
+        "few outlets": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "171936b38ca01530",
+      "title": "Meeting the Moment: Reclaiming Control of Your Data",
+      "text": "We know that managing your privacy can feel overwhelming in a world where companies are hungry for every scrap of your information. And the truth is you shouldn’t have to work so hard to protect it on your own. That’s why EFF provides tools and guides to make the job easier right now. It’s why we fight in court to uphold everyone’s rights and protect people who’ve suffered privacy harms. It’s also why we advocate for changes to laws everywhere to create a world in which you have more control over your personal information. Looking forward, the battles over privacy across the globe will only intensify in 2027. If you care about work that gives you more power over how companies use your personal information, consider supporting us by becoming an EFF member this year. Everyone needs privacy, because knowing when no one is watching gives us the space to speak freely, challenge power, and...",
+      "source": "EFF",
+      "source_kind": "independent",
+      "beat": "Science & Tech",
+      "published": "2026-12-26T13:46:05Z",
+      "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-consumer-privacy",
+      "image_url": "https://www.eff.org/files/banner_library/2027-year-review-banners-meetingthemoment1_privacy.jpg",
+      "carried_by": [
+        "EFF"
+      ],
+      "rule_score": 8,
+      "why_ranked": {
+        "tier": 2,
+        "controversy words": 1,
+        "few outlets": 2,
+        "fresh": 2,
         "photo": 1
       },
       "found_by": "feed",
@@ -732,11 +736,10 @@
       "carried_by": [
         "404 Media"
       ],
-      "rule_score": 7,
+      "rule_score": 6,
       "why_ranked": {
         "tier": 3,
         "few outlets": 2,
-        "fresh": 1,
         "photo": 1
       },
       "found_by": "feed",

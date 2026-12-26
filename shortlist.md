@@ -1,6 +1,6 @@
-# Unhidden News shortlist 2026-12-26T14:16Z
+# Unhidden News shortlist 2026-12-26T18:00Z
 
-Made 2026-12-26T14:16:43Z by the rules in `pipeline/rules.json` (no AI). 30 of 128 new finds. Full instructions: `PICKS.md` on the `main` branch.
+Made 2026-12-26T18:00:31Z by the rules in `pipeline/rules.json` (no AI). 30 of 129 new finds. Full instructions: `PICKS.md` on the `main` branch.
 
 ## Your job: pick up to 12 stories, best first
 
@@ -55,7 +55,17 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 
 ## Candidates (rule rank order, most hidden first)
 
-### 1. Tinubu condoles with Cross River over deadly Christmas stampede
+### 1. Atiku accuses Tinubu of using EFCC against opposition, demands update on Okowa probe
+- key: `146a0981ddaec57c`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-26T16:51:04Z
+- carried by: Premium Times
+- link: https://www.premiumtimesng.com/news/top-news/934993-atiku-accuses-tinubu-of-using-efcc-against-opposition-demands-update-on-okowa-probe.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2026/12/939674241_1909421050539630_775353427082715109_n.jpg
+- rule score: 12 (tier +4, controversy words +3, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: The Atiku Media Office questioned the treatment of opposition politicians by anti-corruption agencies and demanded an update on investigations involving politicians who have defected to the ruling APC The post Atiku accuses Tinubu of using EFCC against opposition, demands update on Okowa probe appeared first on Premium Times Nigeria .
+
+### 2. Tinubu condoles with Cross River over deadly Christmas stampede
 - key: `3dd976d4b878025e`
 - source: Premium Times (ground), beat World & Underreported, published 2026-12-26T11:43:58Z
 - carried by: Premium Times
@@ -65,7 +75,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The police earlier confirmed 19 people dead and 12 injured in a stampede during a rice distribution exercise at the City Boy Movement Secretariat, Calabar, on Christmas Day. The post Tinubu condoles with Cross River over deadly Christmas stampede appeared first on Premium Times Nigeria .
 
-### 2. S'gor ruler to decide on new MB after returning from holiday, secretary says
+### 3. S'gor ruler to decide on new MB after returning from holiday, secretary says
 - key: `1f4b95bc3454c78e`
 - source: Malaysiakini (ground), beat World & Underreported, published 2026-12-26T09:57:33Z
 - carried by: Malaysiakini
@@ -75,7 +85,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Munir urges public not to speculate, allow room for process to proceed smoothly.
 
-### 3. DOTr investigates holiday fare surges on ride-hailing apps
+### 4. DOTr investigates holiday fare surges on ride-hailing apps
 - key: `c694f2ad78357842`
 - source: Rappler (ground), beat World & Underreported, published 2026-12-26T09:25:02Z
 - carried by: Rappler
@@ -85,7 +95,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: To address the high demand for rides and help bring down fares, Transportation Secretary Vince Dizon says the government is considering increasing the allowable fleet size for transport network vehicle services
 
-### 4. Kukah honours imam for sheltering 262 Christians, remembers abducted Leah, martyred Deborah, others
+### 5. Kukah honours imam for sheltering 262 Christians, remembers abducted Leah, martyred Deborah, others
 - key: `e2457bcfc4215446`
 - source: Premium Times (ground), beat World & Underreported, published 2026-12-26T09:03:02Z
 - carried by: Premium Times
@@ -95,7 +105,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Bishop Matthew Hassan Kukah has honoured Imam Abdullahi Abubakar for sheltering 262 Christians during the 2018 Plateau attacks and paid tribute to Leah Sharibu, Deborah Samuel and Christian clerics killed or abducted across Nigeria The post Kukah honours imam for sheltering 262 Christians, remembers abducted Leah, martyred Deborah, others appeared first on Premium Times Nigeria .
 
-### 5. Kukah tackles leaders for poverty, corruption, urges voters to choose wisely
+### 6. Kukah tackles leaders for poverty, corruption, urges voters to choose wisely
 - key: `53e59b10acaa213b`
 - source: Premium Times (ground), beat World & Underreported, published 2026-12-26T08:28:13Z
 - carried by: Premium Times
@@ -105,7 +115,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Bishop Matthew Hassan Kukah has criticised Nigeria’s political leadership over poverty, corruption and poor governance, urging politicians to serve citizens and voters to protect democracy ahead of the 2027 elections The post Kukah tackles leaders for poverty, corruption, urges voters to choose wisely appeared first on Premium Times Nigeria .
 
-### 6. INVESTIGATION: Peter Obi says he owns no land in Abuja; we found three in his name
+### 7. INVESTIGATION: Peter Obi says he owns no land in Abuja; we found three in his name
 - key: `da780a26d0f4c71b`
 - source: Premium Times (ground), beat World & Underreported, published 2026-12-26T06:40:47Z
 - carried by: Premium Times
@@ -115,47 +125,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Contrary to Peter Obi's claim that he has no property in Abuja, this PREMIUM TIMES investigation found four properties in his name. The post INVESTIGATION: Peter Obi says he owns no land in Abuja; we found three in his name appeared first on Premium Times Nigeria .
 
-### 7. Sara Duterte must be the one to practice delicadeza — Castro
-- key: `c215f3d4af22d735`
-- source: Rappler (ground), beat World & Underreported, published 2026-12-26T05:37:53Z
-- carried by: Rappler
-- link: https://www.rappler.com/philippines/sara-duterte-must-practice-delicadeza-claire-castro/
-- photo: https://www.rappler.com/tachyon/2026/12/senate.jpeg
-- rule score: 10 (tier +4, hidden words +1, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: Palace press officer Undersecretary Claire Castro also reacts to former vice president Sara Duterte’s rejection of reconciliation, saying President Marcos is not offering friendship anyway
-
-### 8. 'Foreigners are people too': Latest local film explores migrant workers' plight through the big screen
-- key: `ecbcbc1edaaca3bb`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-26T04:20:01Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/917213-foreigners-are-people-too-latest-local-film-explores-migrant-workers-plight-through-the-big-screen
-- photo: https://s.malaysiakini.com/i/mKJU1MjPdICHZKJFepJrQt2ihaE=/900x0/filters:strip_exif()/file/attachments/orphans/tuntut12_770072.jpg
-- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: Movie addresses issues such as migrant workers' rights, graft and others.
-
-### 9. Remembering Myca Ulpina, the 3-year-old killed in buy-bust under Duterte
-- key: `1431d5b304b9af30`
-- source: Rappler (ground), beat World & Underreported, published 2026-12-26T03:56:38Z
-- carried by: Rappler
-- link: https://www.rappler.com/people/newsmakers/memory-myca-ulpina-child-killed-duterte-drug-war/
-- photo: https://www.rappler.com/tachyon/2026/12/MYCA-ULPINA-DEC-19-2026.jpg
-- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: More than seven years after 3-year-old Kateleen Myca Ulpina was killed in Rodriguez, Rizal, her mother Lee wants people to remember her daughter beyond the circumstances of her death.
-
-### 10. Ex-justice secretary Hernando Perez dies at 87
-- key: `f272943414a6250e`
-- source: Rappler (ground), beat World & Underreported, published 2026-12-26T02:42:40Z
-- carried by: Rappler
-- link: https://www.rappler.com/people/obituary/former-justice-secretary-hernando-perez-dies/
-- photo: https://www.rappler.com/tachyon/2025/06/HERNANDO-PEREZ-JUNE-20-2025.jpg
-- rule score: 10 (tier +4, hidden words +1, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: (1st UPDATE) Perez was a former justice chief under the Arroyo administration, and a seasoned lawmaker from Batangas
-
-### 11. ADC insists Atiku’s nomination stands despite court ruling on party leadership
+### 8. ADC insists Atiku’s nomination stands despite court ruling on party leadership
 - key: `42dff4d4a616677b`
 - source: Premium Times (ground), beat World & Underreported, published 2026-12-24T21:01:44Z
 - carried by: Premium Times
@@ -165,7 +135,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The ADC cited five passages of Wednesday’s judgement to defend its candidates’ nominations but omitted a judge’s findings on the consequences of the unlawful emergence of its leadership. The post ADC insists Atiku’s nomination stands despite court ruling on party leadership appeared first on Premium Times Nigeria .
 
-### 12. Court sentences seven Chinese nationals, fines two firms over illegal lithium mining
+### 9. Court sentences seven Chinese nationals, fines two firms over illegal lithium mining
 - key: `62ab0134b9dfac36`
 - source: Premium Times (ground), beat World & Underreported, published 2026-12-24T20:05:08Z
 - carried by: Premium Times
@@ -175,17 +145,27 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The arrests followed an EFCC operation in October, during which 14 Chinese nationals and one Nigerian were arrested at four suspected illegal lithium processing plants in Ogere The post Court sentences seven Chinese nationals, fines two firms over illegal lithium mining appeared first on Premium Times Nigeria .
 
-### 13. Meeting the Moment: Standing Up to Online Intimidation
-- key: `b406574157089e3d`
-- source: EFF (independent), beat Science & Tech, published 2026-12-24T17:16:02Z
-- carried by: EFF
-- link: https://www.eff.org/deeplinks/2026/12/meeting-moment-standing-online-intimidation
-- photo: https://www.eff.org/files/banner_library/2027-year-review-banners-meetingthemoment1_creativity.jpg
-- rule score: 9 (tier +2, hidden words +1, controversy words +3, few outlets +2, photo +1)
+### 10. Peter Obi’s spokesperson responds to PREMIUM TIMES property investigation, leaves key findings unanswered
+- key: `8052f2fe73fb1ada`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-26T17:04:22Z
+- carried by: Premium Times
+- link: https://www.premiumtimesng.com/news/headlines/935002-peter-obis-spokesperson-responds-to-premium-times-property-investigation-leaves-key-findings-unanswered.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2026/12/G2LhUWXXsAEvRax.jpg
+- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
-- text: Intellectual property is supposed to incentivize creativity and innovation by allowing artists and inventors to make money off a limited-time exclusive right to their work. Today, copyright especially is used to limit expression rather than promote it. Copyright has become a quick, easy, and effective mechanism for censorship. And, more and more, it is used to discover the identity and personal information of critics. We at EFF will always fight for your right to speak and to not be retaliated against. A digital future without these freedoms would serve only the powerful. EFF pushes back against that future in the courts and legislatures, to defend everyone’s power to learn, speak up, share, and remake our common culture. There are a couple of ways that copyright claims are specifically used for unmasking, retaliation, and harassment, which we’ll continue to fight against. Wielding...
+- text: Valentine Obienyem, spokesperson to Peter Obi, has responded to a PREMIUM TIMES investigation that found four Abuja properties linked to the former Anambra governor. The post Peter Obi’s spokesperson responds to PREMIUM TIMES property investigation, leaves key findings unanswered appeared first on Premium Times Nigeria .
 
-### 14. National Artist for Music Alfredo Buenaventura dies at 98
+### 11. Atiku accuses Kebbi governor of political intimidation over ADC candidate’s arrest
+- key: `8f24db8bbfb8d99a`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-26T14:29:06Z
+- carried by: Premium Times
+- link: https://www.premiumtimesng.com/news/top-news/934959-atiku-accuses-kebbi-governor-of-political-intimidation-over-adc-candidates-arrest.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2026/12/MixCollage-26-Dec-2026-03-25-PM-2029.jpg
+- rule score: 10 (tier +4, hidden words +1, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Atiku accused Governor Nasir Idris of directing the arrest to intimidate political opponents, but the police said Mr Mera ignored several invitations over his alleged role in an attack on an APC officer The post Atiku accuses Kebbi governor of political intimidation over ADC candidate’s arrest appeared first on Premium Times Nigeria .
+
+### 12. National Artist for Music Alfredo Buenaventura dies at 98
 - key: `04645c6b3e91872f`
 - source: Rappler (ground), beat World & Underreported, published 2026-12-26T12:36:48Z
 - carried by: Rappler
@@ -195,7 +175,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The composer and conductor's passing comes just weeks after the conferment of the Order of National Artists
 
-### 15. Nationwide immigration system crash hits thousands, raises tourism concerns
+### 13. Nationwide immigration system crash hits thousands, raises tourism concerns
 - key: `6a065513ad0499ca`
 - source: Malaysiakini (ground), beat World & Underreported, published 2026-12-26T09:29:40Z
 - carried by: Malaysiakini
@@ -205,7 +185,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: MCA warns recurring breakdowns could undermine Visit Malaysia campaign.
 
-### 16. Maszlee urges PM to intervene in dismissal of 5 Utem academics
+### 14. Maszlee urges PM to intervene in dismissal of 5 Utem academics
 - key: `905aaca8009c5f82`
 - source: Malaysiakini (ground), beat World & Underreported, published 2026-12-26T07:17:49Z
 - carried by: Malaysiakini
@@ -215,7 +195,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Ex-education minister wants a dismissal process that everyone can see is fair.
 
-### 17. Abang Jo denies meeting Zahid, reaffirms GPS backing for Anwar
+### 15. Abang Jo denies meeting Zahid, reaffirms GPS backing for Anwar
 - key: `8afbbc34baa5378c`
 - source: Malaysiakini (ground), beat World & Underreported, published 2026-12-26T06:46:49Z
 - carried by: Malaysiakini
@@ -225,57 +205,47 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: 'We abide by the decision and decree of the Yang di-Pertuan Agong.'
 
-### 18. Johari: Abiding by royal decree is an obligation
-- key: `f8937c579b697871`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-26T05:16:53Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/917219-johari-abiding-by-royal-decree-is-an-obligation
-- photo: https://s.malaysiakini.com/i/3LQDJjGsRDInTGfgG_Duycihejk=/900x0/filters:strip_exif()/file/attachments/orphans/56463534_908580.jpg
-- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: This comes after Umno leader Lokman chastised Johari for resuming cabinet duties.
-
-### 19. Banking system remains strong, depositors' savings safe: BNM
-- key: `3af36ce19e4538df`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-26T04:36:32Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/917217-banking-system-remains-strong-depositors-savings-safe-bnm
-- photo: https://s.malaysiakini.com/i/83SKvPom_bphzEyQ7I-MEtbyeNk=/900x0/filters:strip_exif()/file/1084/c3726315f17e9df2e098426de93b14a8.jpg
-- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: Central bank says financial institutions are taking proactive measures to safeguard cybersecurity.
-
-### 20. Filipinos pick US, Japan as top allies in defending PH waters – Pulse survey
-- key: `457d8a10dafda042`
-- source: Rappler (ground), beat World & Underreported, published 2026-12-26T04:21:28Z
+### 16. Sara Duterte must be the one to practice delicadeza — Castro
+- key: `c215f3d4af22d735`
+- source: Rappler (ground), beat World & Underreported, published 2026-12-26T05:37:53Z
 - carried by: Rappler
-- link: https://www.rappler.com/philippines/united-states-japan-top-allies-defending-waters-pulse-asia-december-2026-survey/
-- photo: https://www.rappler.com/tachyon/2026/12/Screenshot-2026-12-26-at-11.55.27-AM.png
-- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+- link: https://www.rappler.com/philippines/sara-duterte-must-practice-delicadeza-claire-castro/
+- photo: https://www.rappler.com/tachyon/2026/12/senate.jpeg
+- rule score: 9 (tier +4, hidden words +1, few outlets +2, fresh +1, photo +1)
 - status: Unconfirmed until checked
-- text: China ranks a low 9th in the Pulse Asia survey, with the highest support coming from respondents in Mindanao at 28% compared to only 8% in Balance Luzon
+- text: Palace press officer Undersecretary Claire Castro also reacts to former vice president Sara Duterte’s rejection of reconciliation, saying President Marcos is not offering friendship anyway
 
-### 21. Higher Education Ministry unaffected by minister's resignation, says deputy
-- key: `773582e2464347a4`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-26T04:10:15Z
+### 17. 'Foreigners are people too': Latest local film explores migrant workers' plight through the big screen
+- key: `ecbcbc1edaaca3bb`
+- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-26T04:20:01Z
 - carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/917212-higher-education-ministry-unaffected-by-ministers-resignation-says-deputy
-- photo: https://s.malaysiakini.com/i/zb3wiFEwhZPnTT6GW4vzBzpDtp4=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/05/895e8bcac4204e97f0eea3316b59404a.jpg
-- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+- link: https://www.malaysiakini.com/news/917213-foreigners-are-people-too-latest-local-film-explores-migrant-workers-plight-through-the-big-screen
+- photo: https://s.malaysiakini.com/i/mKJU1MjPdICHZKJFepJrQt2ihaE=/900x0/filters:strip_exif()/file/attachments/orphans/tuntut12_770072.jpg
+- rule score: 9 (tier +4, controversy words +1, few outlets +2, fresh +1, photo +1)
 - status: Unconfirmed until checked
-- text: Ministry staff had already been briefed to ensure smooth operations, says Adam.
+- text: Movie addresses issues such as migrant workers' rights, graft and others.
 
-### 22. Asyraf wants attacks on Johari to cease; Lokman expects eventual U-turn
-- key: `0c3c9b1ed9dffe78`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-26T03:07:52Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/917208-asyraf-wants-attacks-on-johari-to-cease-lokman-expects-eventual-u-turn
-- photo: https://s.malaysiakini.com/i/mk4hJW1b4uQIUPI65X83JaL1Ogo=/900x0/filters:strip_exif()/file/attachments/orphans/UMNOOnlined_169013.jpg
-- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+### 18. Remembering Myca Ulpina, the 3-year-old killed in buy-bust under Duterte
+- key: `1431d5b304b9af30`
+- source: Rappler (ground), beat World & Underreported, published 2026-12-26T03:56:38Z
+- carried by: Rappler
+- link: https://www.rappler.com/people/newsmakers/memory-myca-ulpina-child-killed-duterte-drug-war/
+- photo: https://www.rappler.com/tachyon/2026/12/MYCA-ULPINA-DEC-19-2026.jpg
+- rule score: 9 (tier +4, controversy words +1, few outlets +2, fresh +1, photo +1)
 - status: Unconfirmed until checked
-- text: Johari has come under fire from party colleagues for staying in government.
+- text: More than seven years after 3-year-old Kateleen Myca Ulpina was killed in Rodriguez, Rizal, her mother Lee wants people to remember her daughter beyond the circumstances of her death.
 
-### 23. [Vantage Point] JG Summit petrochem, Ayala’s IMI exits: PH industrial ambitions unravel
+### 19. Ex-justice secretary Hernando Perez dies at 87
+- key: `f272943414a6250e`
+- source: Rappler (ground), beat World & Underreported, published 2026-12-26T02:42:40Z
+- carried by: Rappler
+- link: https://www.rappler.com/people/obituary/former-justice-secretary-hernando-perez-dies/
+- photo: https://www.rappler.com/tachyon/2025/06/HERNANDO-PEREZ-JUNE-20-2025.jpg
+- rule score: 9 (tier +4, hidden words +1, few outlets +2, fresh +1, photo +1)
+- status: Unconfirmed until checked
+- text: (1st UPDATE) Perez was a former justice chief under the Arroyo administration, and a seasoned lawmaker from Batangas
+
+### 20. [Vantage Point] JG Summit petrochem, Ayala’s IMI exits: PH industrial ambitions unravel
 - key: `6d79dac10b5f17ad`
 - source: Rappler (ground), beat World & Underreported, published 2026-12-26T01:50:36Z
 - carried by: Rappler
@@ -284,6 +254,36 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - rule score: 9 (tier +4, controversy words +1, few outlets +2, fresh +1, photo +1)
 - status: Unconfirmed until checked
 - text: When two conglomerates decide to step away, their choices warrant scrutiny as a referendum on the Philippines' manufacturing ambitions
+
+### 21. Take the peace of Christmas into 2027 election, Mbah charges politicians
+- key: `20dbfe48a59e4da9`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-25T21:26:02Z
+- carried by: Premium Times
+- link: https://www.premiumtimesng.com/promoted/934857-take-the-peace-of-christmas-into-2027-election-mbah-charges-politicians.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2026/12/588b75f7-070d-4781-8b02-b8013a7609a0-e1798233789194.jpeg
+- rule score: 9 (tier +4, controversy words +1, few outlets +2, fresh +1, photo +1)
+- status: Unconfirmed until checked
+- text: The governor urged Nigerians to rise above political, ethnic, and religious divides to embrace peaceful coexistence and love for one another. The post Take the peace of Christmas into 2027 election, Mbah charges politicians appeared first on Premium Times Nigeria .
+
+### 22. Police arrest four in separate fraud, gunrunning investigations
+- key: `4123227b387f2ede`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-25T11:24:58Z
+- carried by: Premium Times
+- link: https://www.premiumtimesng.com/news/top-news/934715-police-arrest-four-in-separate-fraud-gunrunning-investigations.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2026/06/nigeria-police-1.webp
+- rule score: 9 (tier +4, controversy words +2, few outlets +2, photo +1)
+- status: Unconfirmed until checked
+- text: The arrests followed investigations into allegations that two suspects defrauded a complainant of ₦10.25 million under the guise of providing spiritual interventions to attract wealth, while two others allegedly attempted to procure firearms for criminal activities The post Police arrest four in separate fraud, gunrunning investigations appeared first on Premium Times Nigeria .
+
+### 23. Meeting the Moment: Reclaiming Control of Your Data
+- key: `171936b38ca01530`
+- source: EFF (independent), beat Science & Tech, published 2026-12-26T13:46:05Z
+- carried by: EFF
+- link: https://www.eff.org/deeplinks/2026/12/meeting-moment-consumer-privacy
+- photo: https://www.eff.org/files/banner_library/2027-year-review-banners-meetingthemoment1_privacy.jpg
+- rule score: 8 (tier +2, controversy words +1, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: We know that managing your privacy can feel overwhelming in a world where companies are hungry for every scrap of your information. And the truth is you shouldn’t have to work so hard to protect it on your own. That’s why EFF provides tools and guides to make the job easier right now. It’s why we fight in court to uphold everyone’s rights and protect people who’ve suffered privacy harms. It’s also why we advocate for changes to laws everywhere to create a world in which you have more control over your personal information. Looking forward, the battles over privacy across the globe will only intensify in 2027. If you care about work that gives you more power over how companies use your personal information, consider supporting us by becoming an EFF member this year. Everyone needs privacy, because knowing when no one is watching gives us the space to speak freely, challenge power, and...
 
 ### 24. Lame Ducks Rush Through AI Data Center Approvals After Losing Their Seats
 - key: `b03d115b5af2886d`
@@ -321,7 +321,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - carried by: 404 Media
 - link: https://www.404media.co/christmas-open-thread-what-is-your-family-using-ai-for/
 - photo: https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/lia-bekyan-_f5wnODUooU-unsplash.jpg
-- rule score: 7 (tier +3, few outlets +2, fresh +1, photo +1)
+- rule score: 6 (tier +3, few outlets +2, photo +1)
 - status: Unconfirmed until checked
 - text: Let us know about your holiday conversations about AI!
 

@@ -961,5 +961,9 @@
  "930": {
   "meta_description": "DHS told the public it does not arrest American citizens, then told Congress ICE arrested at least 6,835 of them since January 2025, ProPublica reported.",
   "source": "Description: the News desk's cure filing (Bolt, 2026-12-25), news-story-930-cure-bolt-2026-12-25.md, counted by script at 153 in the 150-160 served band."
+ },
+ "879": {
+  "headline": "Ohio's High Court Puts Court Records Under the Public Records Act",
+  "source": "Headline cure: the News desk's ruling (Bolt, 2026-12-25), news-website-fix-cures-bolt-2026-12-25.md item 1: 843 keeps the shared title as the earlier record, 879 takes this distinct headline for the same ruling."
  }
 }

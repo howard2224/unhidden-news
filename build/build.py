@@ -438,9 +438,9 @@ def picked_only(articles):
 # The barred set of record stands in two parts: the fence eight
 # (623, 675, 667, 660, 622, 662, 720, 724: the refresh feed's twin
 # of a standing story and the Nature CHD3 retraction copies of the
-# standing story 747) and the duplicate seven (791, 797, 816, 843,
-# 850, the Utz v. Parikh ruling standing live as 786; 767 and 746,
-# the Nature CHD3 retraction standing live as 747). A fenced record
+# standing story 747) and the duplicate eight (791, 797, 816, 843,
+# 850, the Utz v. Parikh ruling standing live as 786; 767, 746 and
+# 924, the Nature CHD3 retraction standing live as 747). A fenced record
 # never renders a page, never enters a hub, and never counts as an
 # admission, whatever its mark says, and its ledger standing is a
 # defect artifact by definition, so no census check may fail a run
@@ -449,7 +449,7 @@ def picked_only(articles):
 # carrying one of these ids is fenced on sight.
 FENCED_IDS = {
     623, 675, 667, 660, 622, 662, 720, 724,
-    791, 797, 816, 843, 850, 767, 746,
+    791, 797, 816, 843, 850, 767, 746, 924,
 }
 
 
@@ -4059,6 +4059,7 @@ def render_story(art, articles, settings, build_now, article_ids=None):
 <div class="stack" style="max-width:576px">{coverage_html(art, True)}</div>
 <div class="stack" style="max-width:672px">{take_html(art, "lead")}</div>
 <div class="stack" style="max-width:768px">{receipt_html(art, True)}</div>
+{sources_list_html(art)}
 <p class="addr">This story\u2019s address: <a href="/stories/{art['slug']}/">{esc(story_url(art))}</a></p>
 {article_link}
 </article>
@@ -4711,6 +4712,32 @@ def main():
     # catch-up, and a render-only pass.
     bench = bench_state(articles_all, picked_all, ledger,
                         build_now.astimezone(CT).strftime("%Y-%m-%d"))
+    # The missing-record naming (the website fix, 2026-12-25):
+    # the Space's pull carries only its newest records, so a
+    # ledger-standing story whose record has aged out of the
+    # pull leaves the dataset in silence, and its pages drop
+    # out of the render and the sitemaps while the pages
+    # themselves still stand live (stories 626, 629 and 630,
+    # found by the Search desk's check of 2026-12-25). The run
+    # names every such id on its face, so the drop is never
+    # silent again and the carry-in cure has its list. Fenced
+    # ids stand outside the naming: their ledger entries are
+    # defect artifacts by definition, not standing stories.
+    _today = build_now.astimezone(CT).strftime("%Y-%m-%d")
+    _dataset_ids = {a["id"] for a in articles_all}
+    missing_records = sorted(
+        int(sid) for sid, entry in ledger.get("stories", {}).items()
+        if entry.get("story_published")
+        and entry["story_published"] <= _today
+        and int(sid) not in _dataset_ids
+        and int(sid) not in FENCED_IDS)
+    if missing_records:
+        print(
+            "MISSING RECORDS: ledger-standing stories whose "
+            "records stand outside this run's pull, by id: "
+            + ", ".join(str(i) for i in missing_records)
+            + "; their pages render nowhere in this run and "
+            "stand in no sitemap it writes")
     if render_only:
         articles, article_ids, cycle = standing_from_ledger(
             picked_all, ledger, build_now, bench=bench)
@@ -5123,6 +5150,16 @@ def main():
                 failures.append(f'{art["id"]}:reader-date-not-in-metaline')
         if '<meta property="og:type" content="article">' not in text:
             failures.append(f'{art["id"]}:og-type-not-article')
+        # The Sources standard on story pages (the website fix,
+        # 2026-12-25): a standing full story page carries the
+        # sources list its record builds, the same list the
+        # article page carries. Story pages rendered without the
+        # list until this cure, so the Search desk's check found
+        # every standing story page bare of Sources while every
+        # article carried one. The census asserts the list here
+        # so a render that drops it fails by name.
+        if '<div class="sources">' not in text:
+            failures.append(f'{art["id"]}:story-sources-missing')
         if len(summary_of(art)) > 300:
             desc_truncated_before += 1
         m = re.search(

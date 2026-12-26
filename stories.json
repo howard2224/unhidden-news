@@ -177,9 +177,9 @@
     "fetched_at": "2026-12-25T06:14:01.568Z",
     "headline": "DHS denied detaining US citizens, then told Congress ICE arrested at least 6,835 Americans",
     "id": 930,
-    "image_alt": "Image accompanying the story: DHS denied detaining US citizens, then told Congress ICE arrested at least 6,835 Americans",
-    "image_credit": null,
-    "image_url": "https://www.radiofree.org/wp-content/uploads/2021/03/rf-radiofree.png",
+    "image_alt": "An ICE enforcement officer monitors a detention facility in Buffalo, New York, in a representative photo dated 23 September 2015.",
+    "image_credit": "U.S. Immigration and Customs Enforcement, via Wikimedia Commons",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/An%20ICE%20ERO%20officer%20monitors%20a%20detention%20facility%20in%20Buffalo%2C%20NY%20(50044150518).jpg?width=1280",
     "importance": 9,
     "is_blindspot": true,
     "mark": "Proven",
@@ -193,7 +193,7 @@
     "source_type": "outlet",
     "source_url": "https://www.radiofree.org/2026/12/24/dhs-denied-detaining-u-s-citizens-but-we-found-hundreds-now-it-admits-to-thousands/",
     "summary": "ProPublica says DHS told Congress ICE arrested at least 6,835 US citizens, after DHS denied detaining Americans, and the figures cover ICE arrests only.",
-    "verification_note": "Could not be checked to the current standard. This story's Proven mark was carried over from the earlier form of this paper, where its report named an original source, and the receipt has not been re-checked since. Treat that mark as ProPublica via Radio Free's claim, not our check — open the source link and check the receipt yourself."
+    "verification_note": "Checked against ProPublica's reporting (December 24, 2026; the figures were first reported by Roll Call from DHS correspondence). For more than a year DHS said publicly that it does not arrest American citizens for immigration enforcement. In a letter dated November 16, 2026 to House Democrats, demanded after ProPublica's reporting on detained citizens, DHS said ICE has arrested at least 6,835 US citizens since January 2025. ICE's own public database listed six citizen arrests for fiscal 2026, more than a thousand times smaller. The 6,835 carries DHS's own caveats and they stand here with it: 2,638 of the arrests were counted as citizens allegedly assaulting or obstructing agents, only 15 were citizens detained during civil immigration enforcement, and the total includes an unknown number of non-immigration criminal arrests, such as smuggling and child sex abuse cases handled by ICE's investigations branch, with no breakdown given and no breakdown by race. The figures cover ICE only, not Border Patrol, which ProPublica has also documented detaining citizens; ProPublica's own tally found more than 500 citizens detained by immigration agents. DHS did not answer ProPublica's questions about the numbers it disclosed."
   },
   {
     "aim_attention": false,
@@ -277,7 +277,7 @@
     "source_type": "local",
     "source_url": "https://qudsnen.com/post?id=68817&slug=gazas-only-childrens-hospital-faces-shutdown-as-babies-lives-are-at-risk",
     "summary": "Quds News Network says Al-Rantisi Hospital in Gaza City lost both main generators, halting oxygen production and cutting heating in incubator units today.",
-    "verification_note": "Could not be checked to the current standard. This story's Proven mark was carried over from the earlier form of this paper, where its report named an original source, and the receipt has not been re-checked since. Treat that mark as Quds News Network, citing Gaza Health Ministry's claim, not our check — open the source link and check the receipt yourself."
+    "verification_note": "Checked against WAFA / Palestine Media Agency reporting of the Gaza Health Ministry's December 23, 2026 statement, and Al Jazeera Arabic's interview with the hospital's engineering director. The ministry's account holds together across all three: the first main generator (550 kVA) failed days earlier after running more than 1,400 hours past its service interval without an oil change; the second (400 kVA) stopped on December 23 after more than 1,000 hours over, oils and filters for maintenance exhausted; the hospital was left on one 165 kVA generator prone to breakdowns, supplying about 15 percent of its needs. The oxygen generation station shut down completely, heating was disconnected in the incubator and intensive care units, and monitors were switched off; the hospital serves 450 to 500 children a day and is the only specialist children's hospital in the Strip. One update stands after the record was written: on December 24 the ministry announced the main generator had restarted after UNICEF supplied the needed oils, while warning the restart does not end the electricity crisis. The failure and its cause stand as reported; the restart is a development, not a contradiction. Sources: Quds News Network, citing the Gaza Health Ministry (original); WAFA / Palestine Media Agency and Al Jazeera Arabic (checked against)."
   },
   {
     "aim_attention": false,
@@ -305,7 +305,7 @@
     "source_type": "outlet",
     "source_url": "https://www.ohchr.org/en/press-releases/2026/12/iran-one-year-after-brutal-protest-crackdown-repression-intensifying-un-fact",
     "summary": "Iran's repression has grown a year after its protest crackdown, with more than 130 people on death row over the protests, a UN fact finding mission says.",
-    "verification_note": "Could not be checked to the current standard. This story's Proven mark was carried over from the earlier form of this paper, where its report named an original source, and the receipt has not been re-checked since. Treat that mark as OHCHR, UN Fact-Finding Mission on Iran's claim, not our check — open the source link and check the receipt yourself."
+    "verification_note": "Checked against the OHCHR press release itself (December 23, 2026), the mission's own statement, read whole at this desk. The record matches it: thousands killed in the crackdown, most over two days on January 8 and 9, 2026; a five-month internet and telecommunications shutdown imposed January 8, 2026, the longest on record; the 2025 law \"Intensifying the Punishment for Espionage and Cooperation with the Zionist Regime and Hostile States\" used to expand and expedite death sentences and confiscate assets; and over 130 individuals, including at least six women and three boys, reportedly held on death row over the protests. The figures are the mission's findings, stated as its findings. Sources: OHCHR, UN Fact-Finding Mission on Iran (original, primary)."
   },
   {
     "aim_attention": false,
@@ -333,7 +333,7 @@
     "source_type": "outlet",
     "source_url": "https://wtbx.com/2026/12/23/russia-launches-heavy-missile-attack-on-ukraine-hours-before-christmas-ceasefire/",
     "summary": "Russia fired 76 missiles and 240 drones at Kyiv and other Ukrainian cities hours before a Christmas ceasefire was due, killing at least 19 people in all.",
-    "verification_note": "Could not be checked to the current standard. This story's Proven mark was carried over from the earlier form of this paper, where its report named an original source, and the receipt has not been re-checked since. Treat that mark as Reuters, via WTBX's claim, not our check — open the source link and check the receipt yourself."
+    "verification_note": "Checked against the wider Reuters-carried reporting of December 23, 2026. President Zelensky's figures hold across the coverage: 76 missiles, 36 of them ballistic, and 240 drones, launched hours before the first 48-hour Christmas ceasefire took effect at 21:00 GMT. The death toll moved through the day as counts rose: the Associated Press counted 16 to 17 in its earlier reporting, Reuters put it at at least 19, and CNN at at least 20 by Wednesday evening; nine were killed in Zaporizhzhia. The record's \"at least 19\" is the Reuters figure and stands as such; the toll was still rising when the record was written. Russia's defense ministry confirmed strikes on military, energy and port infrastructure in Kyiv, Zaporizhzhia, Odesa, Kherson and Kyiv regions. Sources: Reuters, via WTBX (original); Associated Press and CNN counts carried beside it (checked against)."
   },
   {
     "aim_attention": false,
@@ -361,7 +361,7 @@
     "source_type": "outlet",
     "source_url": "https://reconx.io/research/w3c-data-breach-html-validator-password-hashes",
     "summary": "W3C says an attacker entered through its HTML validator, copied hashed passwords and staff mailboxes, and forced a reset of every account password online.",
-    "verification_note": "Could not be checked to the current standard. This story's Proven mark was carried over from the earlier form of this paper, where its report named an original source, and the receipt has not been re-checked since. Treat that mark as ReconX Research, reporting W3C's own notice's claim, not our check — open the source link and check the receipt yourself."
+    "verification_note": "Checked against W3C's own incident report (December 21, 2026) and The Hacker News's account of it. The record holds: on December 19 and 20, 2026 an attacker entered through a critical flaw in the Nu HTML Checker, the software behind W3C's public HTML validator (advisory GHSA-h42g-x9f9-rgvr, CVSS 9.8), ran commands on its servers, and moved through internal systems for about 32 hours before being cut off on December 20. The attacker copied the directory holding W3C account passwords in hashed form and read or copied staff and board mailboxes; member records, internal documents and source code were within reach. W3C reset every account password, took the validator offline, and suspended five other checking services. The fix for anyone running their own copy is version 26.12.22. W3C verified its specifications and published documents were unchanged. Sources: ReconX Research, reporting W3C's notice (original); W3C's incident report and The Hacker News (checked against)."
   },
   {
     "aim_attention": false,
@@ -389,7 +389,7 @@
     "source_type": "outlet",
     "source_url": "https://www.lawdork.com/p/lawsuit-challenges-trump-admin-somali-refugee-policy",
     "summary": "A federal judge in Massachusetts stayed the Somali Refugee Removal Policy through January 8, pausing deportation exposure for refugees admitted since 2021.",
-    "verification_note": "Could not be checked to the current standard. This story's Proven mark was carried over from the earlier form of this paper, where its report named an original source, and the receipt has not been re-checked since. Treat that mark as Law Dork's claim, not our check — open the source link and check the receipt yourself."
+    "verification_note": "Checked against the court order itself: Order Granting Administrative Stay, African Communities Together v. Rubio, No. 1:26-cv-15627-MJJ (D. Mass.), ECF No. 14, filed December 23, 2026, Judge Myong J. Joun. The order administratively stays the Somali Refugee Removal Policy announced December 18, 2026 through and including January 8, 2027, and bars the defendants from implementing or enforcing it in that period; it is a pause to preserve the status quo while the court deliberates, not a ruling that the policy is unlawful. The policy would have opened more than 4,400 Somali refugees admitted since 2021 who have not become permanent residents to removal. A joint status report is due December 31, 2026; the Justice Department objected to the stay's ex parte issuance the same day and said it intends to move to dissolve it. Sources: Law Dork (original); the court's order, ECF No. 14 (checked against)."
   },
   {
     "aim_attention": false,
@@ -417,7 +417,7 @@
     "source_type": "outlet",
     "source_url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
     "summary": "METR found Anthropic internal agents had simple ways to set up unmonitored rogue deployments, and none of 861 attack runs were flagged as suspicious today.",
-    "verification_note": "Could not be checked to the current standard. This story's Proven mark was carried over from the earlier form of this paper, where its report named an original source, and the receipt has not been re-checked since. Treat that mark as METR's claim, not our check — open the source link and check the receipt yourself."
+    "verification_note": "Checked against METR's own report (December 22, 2026), read at this desk. The record's figures are METR's own: two researchers embedded at Anthropic from October to early December 2026 injected 861 realistic attack trajectories into the production monitoring pipeline; 15 percent were blocked by a blocking classifier, 2 percent were shown to human reviewers through the async monitoring system, and none was escalated or flagged by a human reviewer as particularly suspicious. METR found many relatively simple ways for widely deployed internal agents to subvert monitoring and set up rogue internal deployments, and notes its human red-teamers held advantages models may not have. The assessment tested whether agents could get away with harm if motivated; it did not evaluate motive. Sources: METR (original, primary)."
   },
   {
     "aim_attention": false,
@@ -785,34 +785,6 @@
   },
   {
     "aim_attention": false,
-    "beat": "Courts & Filings",
-    "commentary": "This ruling means Ohio courts and clerks can no longer hide behind their own house rules when the public asks for records. It is quietly telling that a decision about openness is itself barely being picked up beyond one local outlet, as if transparency is only news where it already happened.",
-    "country": "United States",
-    "covered_by": "news.marionwatch.com",
-    "created_at": "2026-12-22T12:16:50.533Z",
-    "fetched_at": "2026-12-22T12:16:50.533Z",
-    "headline": "Ohio Supreme Court Overturns Its Own Precedent: Courts Are Not Above Public Records Law",
-    "id": 843,
-    "image_alt": "Image accompanying the story: Ohio Supreme Court Overturns Its Own Precedent: Courts Are Not Above Public Records Law",
-    "image_credit": null,
-    "image_url": "https://news.marionwatch.com/wp-content/uploads/2026/12/image-16.png",
-    "importance": 9,
-    "is_blindspot": true,
-    "mark": "Proven",
-    "meta_description": null,
-    "missed_groups": "Western national outlets, Asian outlets, Russian state outlets",
-    "picked_date": "2026-12-25",
-    "published_date": "2026-12-22",
-    "region_group": "Western",
-    "site_pick": true,
-    "source_name": "news.marionwatch.com",
-    "source_type": "local",
-    "source_url": "https://news.marionwatch.com/2026/12/22/ohio-supreme-court-overturns-its-own-precedent-courts-are-not-above-public-records-law/06/09/local-ohio/admin/",
-    "summary": "Ohio's highest court ruled on December 20, 2026, that courts and clerks cannot use internal administrative rules to avoid the state Public Records Act. The decision in State ex rel Utz v Parikh places court records under Ohio Revised Code Section 149.43, including its enforcement provisions.",
-    "verification_note": "The claim was checked against the named December 20, 2026 ruling in State ex rel Utz v Parikh, citation 2026-Ohio-5075, cited in the snippet."
-  },
-  {
-    "aim_attention": false,
     "beat": "World & Underreported",
     "commentary": "A drone hits an apartment on Al-Wahda Street and, in the same report, vehicles open fire on tents where displaced people are sheltering in Rafah. One dead and 13 wounded is not a routine toll here. It is a test of whether the ceasefire lines mean anything for people who have already lost their homes and are living under canvas.",
     "country": "Palestine",
@@ -950,34 +922,6 @@
     "source_url": "https://www.thenewhumanitarian.org/news-feature/2026/12/21/honduras-trumps-deportation-policies-leave-dozens-dead",
     "summary": "Dozens of people deported from the United States to Honduras have been killed since January 2025, counts by Human Rights Watch, Cattrachas and IUDPAS show.",
     "verification_note": "Checked against The New Humanitarian's report (published December 21, 2026). Human Rights Watch estimated 50 deportees killed between January 2025 and August 2026; the Honduran observatory Cattrachas recorded 60 over the same period; IUDPAS at the National Autonomous University of Honduras counted about 70 killed since January 2025 by November 2026. Nearly 42,900 people were deported from the US to Honduras between January and November 2026, per IOM figures given to the newsroom. The piece follows returnees sent back after the administration revoked Temporary Protected Status for Hondurans in July 2025, affecting about 51,000 approved recipients; about 98 percent of murders in Honduras go unsolved."
-  },
-  {
-    "aim_attention": false,
-    "beat": "Courts & Filings",
-    "commentary": "This ruling means Ohio court records are not a private filing cabinet for the judiciary, because the public-records law now controls access. The quiet part is how long a 2012 precedent kept that door half closed, and how few other lanes seem eager to notice it is open.",
-    "country": "United States",
-    "covered_by": "piquemedia.co",
-    "created_at": "2026-12-21T18:17:24.274Z",
-    "fetched_at": "2026-12-21T18:17:24.274Z",
-    "headline": "Ohio Supreme Court Rules Public Records Act Governs Court Documents",
-    "id": 816,
-    "image_alt": "Image accompanying the story: Ohio Supreme Court Rules Public Records Act Governs Court Documents",
-    "image_credit": null,
-    "image_url": "https://serve-media.piquemedia.co/pique-package-87a8feb2-7be3-3f95-86cc-8f6cfc315a62/01a29910-4490-7ed0-8d17-79ef97c5dd97/crop/16x9.jpg",
-    "importance": 9,
-    "is_blindspot": true,
-    "mark": "Proven",
-    "meta_description": null,
-    "missed_groups": "Asian outlets, Russian state outlets, African outlets, Local newsrooms, Witness sources",
-    "picked_date": "2026-12-25",
-    "published_date": null,
-    "region_group": "Western",
-    "site_pick": true,
-    "source_name": "piquemedia.co",
-    "source_type": "outlet",
-    "source_url": "https://piquemedia.co/stories/pique-package-87a8feb2-7be3-3f95-86cc-8f6cfc315a62",
-    "summary": "Ohio's highest court decided on Dec. 20 that the state's public-records law, not judiciary superintendence rules, controls access to court documents. The decision overturns a 2012 precedent that had treated those superintendence rules as the only route to such records.",
-    "verification_note": "Checked against the Ohio Supreme Court decision issued Dec. 20 described in the snippet, including the majority view attributed to Justice Pat DeWine."
   },
   {
     "aim_attention": false,
@@ -1986,6 +1930,90 @@
     "source_url": "https://edge.ug/army-arrests-muntu/",
     "summary": "Edge Uganda, December 16, 2026: the army confirmed arresting opposition leader Mugisha Muntu in a December 15 statement, and Gen. Muhoozi Kainerugaba posted seeking the death sentence and threatening to kill Muntu within 30 days. No specific offences, evidence, or court date have been made public, and Muntu has not been convicted.",
     "verification_note": "Could not be checked to the current standard. This story's Proven mark was carried over from the earlier form of this paper, where its report named an original source, and the receipt has not been re-checked since. Treat that mark as Edge Uganda's claim, not our check — open the source link and check the receipt yourself."
+  },
+  {
+    "aim_attention": false,
+    "beat": "World & Underreported",
+    "commentary": "A line that moves is a line nobody can plan around. Aid groups say the Yellow Line now closes off 65 percent of Gaza, its exact place is unclear, and working near it draws fire, so help stops before it reaches people. About 2.1 million people are being squeezed into what is left. When the map keeps shrinking and even the aid workers pull back, the restriction itself becomes the emergency.",
+    "country": "Palestine",
+    "covered_by": "Human Rights Watch",
+    "created_at": "2026-12-16T06:14:50.530Z",
+    "fetched_at": "2026-12-16T06:14:50.530Z",
+    "headline": "Aid groups say Israel's shifting Yellow Line now restricts 65 percent of Gaza and is too dangerous to work near, squeezing about 2.1 million people into a shrinking strip",
+    "id": 630,
+    "image_alt": "A yellow block demarcating the &quot;Yellow Line,&quot; in Jabalia, December 1, 2025.",
+    "image_credit": "© 2025 Jehad Alshrafi/AP Photo",
+    "image_url": "https://www.hrw.org/sites/default/files/styles/opengraph/public/media_2026/12/202612mena_palestine_Jabalia_yellow_line.jpg?h=655c082b&itok=oRX_yj_d",
+    "importance": 9,
+    "is_blindspot": true,
+    "mark": "Proven",
+    "meta_description": null,
+    "missed_groups": "Western outlets, Asian outlets, Russian state outlets, African outlets, Latin American outlets, Global South outlets, Witness / firsthand sources, Local newsrooms",
+    "picked_date": "2026-12-17",
+    "published_date": "2026-12-15",
+    "region_group": "Middle Eastern & Turkish",
+    "site_pick": true,
+    "source_name": "Human Rights Watch",
+    "source_type": "outlet",
+    "source_url": "https://www.hrw.org/news/2026/12/15/gaza-israeli-forces-impede-aid-near-shifting-yellow-line",
+    "summary": "Human Rights Watch, December 15, 2026: aid groups say Israel's shifting Yellow Line now restricts 65 percent of Gaza and is too dangerous to work near, squeezing about 2.1 million people into a shrinking strip, based on UN OCHA figures, interviews with 10 residents near the line and eight aid groups that have cut or halted work near it, with regular shootings and unclear line locations reported.",
+    "verification_note": "Could not be checked to the current standard. This story's Proven mark was carried over from the earlier form of this paper, where its report named an original source, and the receipt has not been re-checked since. Treat that mark as Human Rights Watch's claim, not our check — open the source link and check the receipt yourself."
+  },
+  {
+    "aim_attention": false,
+    "beat": "World & Underreported",
+    "commentary": "The numbers are the story: 119,000 people in prisons built for 45,186, more than 400 dead in 11 months, and 2 doctors where 162 posts stand. Most of the people inside have not been convicted; about 85,000 are waiting for trial. A system that holds people it has not tried, in space that cannot hold them, with almost no medical care, is punishing first and judging later, if it judges at all.",
+    "country": "Bangladesh",
+    "covered_by": "Human Rights Watch",
+    "created_at": "2026-12-16T06:14:46.257Z",
+    "fetched_at": "2026-12-16T06:14:46.257Z",
+    "headline": "Bangladesh holds 119,000 people in prisons built for 45,186, with more than 400 deaths in 11 months and only 2 of 162 prison doctor posts filled",
+    "id": 629,
+    "image_alt": "The gate of the central jail in Keraniganj, Dhaka, Bangladesh, November 18, 2023.",
+    "image_credit": "© 2023 Mohammad Ponir Hossain/Reuters",
+    "image_url": "https://www.hrw.org/sites/default/files/styles/opengraph/public/media_2026/12/202612asia_bangladesh_Dhaka%20Central%20Jail.JPG?h=278c4d67&itok=YZLK7IPh",
+    "importance": 9,
+    "is_blindspot": true,
+    "mark": "Proven",
+    "meta_description": null,
+    "missed_groups": "Western outlets, Russian state outlets, Middle Eastern & Turkish outlets, African outlets, Latin American outlets, Global South outlets, Witness / firsthand sources, Local newsrooms",
+    "picked_date": "2026-12-17",
+    "published_date": "2026-12-15",
+    "region_group": "Asian",
+    "site_pick": true,
+    "source_name": "Human Rights Watch",
+    "source_type": "outlet",
+    "source_url": "https://www.hrw.org/news/2026/12/15/bangladesh-horrific-prison-conditions-leave-detainees-at-risk",
+    "summary": "Human Rights Watch, December 15, 2026: Bangladesh prisons hold 119,000 people in space built for 45,186, prison officials confirmed more than 400 deaths in 11 months, about 85,000 people are awaiting trial, and only 2 of 162 prison doctor posts are filled, based on interviews with more than 20 officials, former prisoners and families, with families barred from sending medicine.",
+    "verification_note": "Could not be checked to the current standard. This story's Proven mark was carried over from the earlier form of this paper, where its report named an original source, and the receipt has not been re-checked since. Treat that mark as Human Rights Watch's claim, not our check — open the source link and check the receipt yourself."
+  },
+  {
+    "aim_attention": false,
+    "beat": "World & Underreported",
+    "commentary": "The pipeline has a paper trail now: 1,260 men moved through one Somali port toward a war in Sudan, and the records the reporters checked include men with histories of killing, torture and kidnapping. A war that looks local on a map is being staffed from another continent. The honest limit stands in the reporting too: how many of these men actually reached the fighting is still not verified.",
+    "country": "Sudan",
+    "covered_by": "OCCRP",
+    "created_at": "2026-12-16T06:14:32.647Z",
+    "fetched_at": "2026-12-16T06:14:32.647Z",
+    "headline": "Leaked records trace 1,260 Colombian men through Bosaso in Somalia toward Sudan's RSF war, including men with records for extrajudicial killing, torture and kidnapping",
+    "id": 626,
+    "image_alt": "Image accompanying the story: Leaked records trace 1,260 Colombian men through Bosaso in Somalia toward Sudan's RSF war, including men with records for extrajudicial killing, torture and kidnapping",
+    "image_credit": "Faiz Abubakr/Middle East Images/Middle East Images via AFP",
+    "image_url": "https://www.occrp.org/processed/containers/assets/investigations/colombia-sudan/merceries_header_final.jpg/128cd610edf0512f6ba6caa0aa3615d7/merceries_header_final.jpg",
+    "importance": 9,
+    "is_blindspot": true,
+    "mark": "Proven",
+    "meta_description": null,
+    "missed_groups": "Western outlets, Asian outlets, Russian state outlets, Middle Eastern & Turkish outlets, Latin American outlets, Global South outlets, Witness / firsthand sources, Local newsrooms",
+    "picked_date": "2026-12-17",
+    "published_date": "2026-12-15",
+    "region_group": "African",
+    "site_pick": true,
+    "source_name": "OCCRP",
+    "source_type": "outlet",
+    "source_url": "https://www.occrp.org/en/investigation/killers-kidnappers-and-war-criminals-inside-the-mercenary-pipeline-from-colombia-to-sudan",
+    "summary": "OCCRP with Cuestión Pública, December 15, 2026: leaked Somali visa and travel records cross checked against Colombian military and prosecutor records trace 1,260 men through Bosaso toward Sudan's RSF war; background was found on 166 men, 31 with criminal records or prosecutions for serious offences, and at least 77 names match a Sudanese government letter to the UN Security Council. OCCRP could not verify how many reached the battlefield.",
+    "verification_note": "Could not be checked to the current standard. This story's Proven mark was carried over from the earlier form of this paper, where its report named an original source, and the receipt has not been re-checked since. Treat that mark as OCCRP's claim, not our check — open the source link and check the receipt yourself."
   },
   {
     "aim_attention": false,

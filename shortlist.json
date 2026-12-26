@@ -1,9 +1,9 @@
 {
-  "shortlist_id": "2026-12-26T21:42Z",
-  "made_at": "2026-12-26T21:42:17Z",
+  "shortlist_id": "2026-12-26T22:49Z",
+  "made_at": "2026-12-26T22:49:35Z",
   "pick_count": 12,
   "how_to_pick": "Read PICKS.md on the main branch. Pick up to pick_count stories, best first, write picks.json on the news-picks branch, add a line to PICKS-LOG.md there, push.",
-  "candidate_count": 122,
+  "candidate_count": 121,
   "candidates": [
     {
       "key": "146a0981ddaec57c",
@@ -22,6 +22,34 @@
       "why_ranked": {
         "tier": 4,
         "controversy words": 3,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "d2267f6c0d87a3c7",
+      "title": "Canada-based research firm challenges Peter Obi to provide evidence against asset declaration allegations",
+      "text": "The organisation said Mr Obi’s Wednesday press conference in Abuja failed to adequately address questions raised by recent investigations into his financial records, insisting that his claims of political persecution could not substitute for documentary evidence. The post Canada-based research firm challenges Peter Obi to provide evidence against asset declaration allegations appeared first on Premium Times Nigeria .",
+      "source": "Premium Times",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-26T18:38:36Z",
+      "url": "https://www.premiumtimesng.com/news/top-news/935014-canada-based-research-firm-challenges-peter-obi-to-provide-evidence-against-asset-declaration-allegations.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2025/11/peter-scaled-e1762940965661.jpeg",
+      "carried_by": [
+        "Premium Times"
+      ],
+      "rule_score": 10,
+      "why_ranked": {
+        "tier": 4,
+        "controversy words": 1,
         "few outlets": 2,
         "fresh": 2,
         "photo": 1
@@ -118,22 +146,21 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "1f4b95bc3454c78e",
-      "title": "S'gor ruler to decide on new MB after returning from holiday, secretary says",
-      "text": "Munir urges public not to speculate, allow room for process to proceed smoothly.",
-      "source": "Malaysiakini",
+      "key": "e61bb6d09484be08",
+      "title": "2027 Elections: NPFL extends mid-season break to 14 February",
+      "text": "The league will resume after Nigeria's presidential, National Assembly, governorship and state assembly elections, with Rivers United leading the standings ahead of Rangers and Kano Pillars. The post 2027 Elections: NPFL extends mid-season break to 14 February appeared first on Premium Times Nigeria .",
+      "source": "Premium Times",
       "source_kind": "ground",
       "beat": "World & Underreported",
-      "published": "2026-12-26T09:57:33Z",
-      "url": "https://www.malaysiakini.com/news/917236-sgor-ruler-to-decide-on-new-mb-after-returning-from-holiday-secretary-says",
-      "image_url": "https://s.malaysiakini.com/i/uw44PSSj6JOB_7phOL8bM2h2dAc=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/09/1084c0563cfce3df26a1973be653546c.jpg",
+      "published": "2026-12-26T21:08:21Z",
+      "url": "https://www.premiumtimesng.com/news/more-news/935028-2027-elections-npfl-extends-mid-season-break-to-14-february.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/12/FB_IMG_1798315859475.jpg",
       "carried_by": [
-        "Malaysiakini"
+        "Premium Times"
       ],
-      "rule_score": 10,
+      "rule_score": 9,
       "why_ranked": {
         "tier": 4,
-        "hidden words": 1,
         "few outlets": 2,
         "fresh": 2,
         "photo": 1
@@ -146,22 +173,156 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "d2267f6c0d87a3c7",
-      "title": "Canada-based research firm challenges Peter Obi to provide evidence against asset declaration allegations",
-      "text": "The organisation said Mr Obi’s Wednesday press conference in Abuja failed to adequately address questions raised by recent investigations into his financial records, insisting that his claims of political persecution could not substitute for documentary evidence. The post Canada-based research firm challenges Peter Obi to provide evidence against asset declaration allegations appeared first on Premium Times Nigeria .",
+      "key": "b323bce5cf7efff9",
+      "title": "Pakistan bans Al Jazeera from operating in its territory",
+      "text": "The report concerns an attack on the Reko Diq copper-and-gold mining project in Balochistan, southwestern Pakistan, on 4 December. The post Pakistan bans Al Jazeera from operating in its territory appeared first on Premium Times Nigeria .",
       "source": "Premium Times",
       "source_kind": "ground",
       "beat": "World & Underreported",
-      "published": "2026-12-26T18:38:36Z",
-      "url": "https://www.premiumtimesng.com/news/top-news/935014-canada-based-research-firm-challenges-peter-obi-to-provide-evidence-against-asset-declaration-allegations.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2025/11/peter-scaled-e1762940965661.jpeg",
+      "published": "2026-12-26T20:31:33Z",
+      "url": "https://www.premiumtimesng.com/foreign/world-foreign/935026-pakistan-bans-al-jazeera-from-operating-in-its-territory.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2019/08/al-jazeera.jpg",
       "carried_by": [
         "Premium Times"
       ],
-      "rule_score": 10,
+      "rule_score": 9,
       "why_ranked": {
         "tier": 4,
-        "controversy words": 1,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "e251348ff2d9ec5c",
+      "title": "2027 Politics Watch: Christmas stampedes expose Nigeria’s hunger and public safety crisis",
+      "text": "At least 39 people died in Christmas gatherings in Calabar and Bauchi. Amnesty International says more than 180 people have died in rice distribution stampedes across Nigeria since May 2023, raising fresh questions about hunger, public safety and the politics of food assistance ahead of the 2027 elections. The post 2027 Politics Watch: Christmas stampedes expose Nigeria’s hunger and public safety crisis appeared first on Premium Times Nigeria .",
+      "source": "Premium Times",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-26T19:04:33Z",
+      "url": "https://www.premiumtimesng.com/news/headlines/935023-2027-politics-watch-christmas-stampedes-expose-nigerias-hunger-and-public-safety-crisis.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/12/1d27a598-87c8-48b6-8951-7557435de1c0.jpg",
+      "carried_by": [
+        "Premium Times"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 4,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "cd1ada9f53914dda",
+      "title": "Bauchi Stampede: Governor declares three-day mourning, to cover burial costs",
+      "text": "The governor commiserated with the bereaved families and prayed that God would grant them the strength to bear the loss and show mercy to the deceased The post Bauchi Stampede: Governor declares three-day mourning, to cover burial costs appeared first on Premium Times Nigeria .",
+      "source": "Premium Times",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-26T18:50:31Z",
+      "url": "https://www.premiumtimesng.com/news/top-news/935019-bauchi-stampede-governor-declares-three-day-mourning-to-cover-burial-costs.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/04/586728242_18303283969249643_1225264573086310291_n.jpg",
+      "carried_by": [
+        "Premium Times"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 4,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "e4e323fdfe83c4e1",
+      "title": "How ex-Nigeria U-23 defender Stephen Bitok died during football training",
+      "text": "The 26-year-old former Olympic Eagles defender collapsed during a training session in Jos, cutting short a career that took him from a local academy to professional clubs across Europe and Asia. The post How ex-Nigeria U-23 defender Stephen Bitok died during football training appeared first on Premium Times Nigeria .",
+      "source": "Premium Times",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-26T18:46:17Z",
+      "url": "https://www.premiumtimesng.com/sports/football/935016-how-ex-nigeria-u-23-defender-stephen-bitok-died-during-football-training.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/12/IMG-20261226-WA0042.jpg",
+      "carried_by": [
+        "Premium Times"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 4,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "cc4e90d8c269c20d",
+      "title": "EPL: Aluko makes history, ends Ipswich’s four-match losing run",
+      "text": "The former Super Eagles forward marked his historic debut in the Ipswich Town dugout with a goalless draw against Brentford, ending the club's four-match losing run and securing its first clean sheet of the season The post EPL: Aluko makes history, ends Ipswich’s four-match losing run appeared first on Premium Times Nigeria .",
+      "source": "Premium Times",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-26T18:15:34Z",
+      "url": "https://www.premiumtimesng.com/sports/football/935011-epl-aluko-makes-history-ends-ipswichs-four-match-losing-run.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/12/FB_IMG_1798307412646.jpg",
+      "carried_by": [
+        "Premium Times"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 4,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "4a82e9ec368e8f35",
+      "title": "Hypertension tops illnesses at group’s free medical programme in Abuja",
+      "text": "Other illnesses detected by doctors at the programme were diabetics and malaria. The post Hypertension tops illnesses at group’s free medical programme in Abuja appeared first on Premium Times Nigeria .",
+      "source": "Premium Times",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-26T17:46:35Z",
+      "url": "https://www.premiumtimesng.com/regional/north-central/935008-hypertension-tops-illnesses-at-groups-free-medical-programme-in-abuja.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/12/DSC_0956.jpg",
+      "carried_by": [
+        "Premium Times"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 4,
         "few outlets": 2,
         "fresh": 2,
         "photo": 1
@@ -191,6 +352,34 @@
         "tier": 4,
         "few outlets": 2,
         "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "1f4b95bc3454c78e",
+      "title": "S'gor ruler to decide on new MB after returning from holiday, secretary says",
+      "text": "Munir urges public not to speculate, allow room for process to proceed smoothly.",
+      "source": "Malaysiakini",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-26T09:57:33Z",
+      "url": "https://www.malaysiakini.com/news/917236-sgor-ruler-to-decide-on-new-mb-after-returning-from-holiday-secretary-says",
+      "image_url": "https://s.malaysiakini.com/i/uw44PSSj6JOB_7phOL8bM2h2dAc=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/09/1084c0563cfce3df26a1973be653546c.jpg",
+      "carried_by": [
+        "Malaysiakini"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 4,
+        "hidden words": 1,
+        "few outlets": 2,
+        "fresh": 1,
         "photo": 1
       },
       "found_by": "feed",
@@ -577,195 +766,6 @@
       "rule_score": 8,
       "why_ranked": {
         "tier": 3,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "e61bb6d09484be08",
-      "title": "2027 Elections: NPFL extends mid-season break to 14 February",
-      "text": "The league will resume after Nigeria's presidential, National Assembly, governorship and state assembly elections, with Rivers United leading the standings ahead of Rangers and Kano Pillars. The post 2027 Elections: NPFL extends mid-season break to 14 February appeared first on Premium Times Nigeria .",
-      "source": "Premium Times",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-26T21:08:21Z",
-      "url": "https://www.premiumtimesng.com/news/more-news/935028-2027-elections-npfl-extends-mid-season-break-to-14-february.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/12/FB_IMG_1798315859475.jpg",
-      "carried_by": [
-        "Premium Times"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 4,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "b323bce5cf7efff9",
-      "title": "Pakistan bans Al Jazeera from operating in its territory",
-      "text": "The report concerns an attack on the Reko Diq copper-and-gold mining project in Balochistan, southwestern Pakistan, on 4 December. The post Pakistan bans Al Jazeera from operating in its territory appeared first on Premium Times Nigeria .",
-      "source": "Premium Times",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-26T20:31:33Z",
-      "url": "https://www.premiumtimesng.com/foreign/world-foreign/935026-pakistan-bans-al-jazeera-from-operating-in-its-territory.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2019/08/al-jazeera.jpg",
-      "carried_by": [
-        "Premium Times"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 4,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "e251348ff2d9ec5c",
-      "title": "2027 Politics Watch: Christmas stampedes expose Nigeria’s hunger and public safety crisis",
-      "text": "At least 39 people died in Christmas gatherings in Calabar and Bauchi. Amnesty International says more than 180 people have died in rice distribution stampedes across Nigeria since May 2023, raising fresh questions about hunger, public safety and the politics of food assistance ahead of the 2027 elections. The post 2027 Politics Watch: Christmas stampedes expose Nigeria’s hunger and public safety crisis appeared first on Premium Times Nigeria .",
-      "source": "Premium Times",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-26T19:04:33Z",
-      "url": "https://www.premiumtimesng.com/news/headlines/935023-2027-politics-watch-christmas-stampedes-expose-nigerias-hunger-and-public-safety-crisis.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/12/1d27a598-87c8-48b6-8951-7557435de1c0.jpg",
-      "carried_by": [
-        "Premium Times"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 4,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "cd1ada9f53914dda",
-      "title": "Bauchi Stampede: Governor declares three-day mourning, to cover burial costs",
-      "text": "The governor commiserated with the bereaved families and prayed that God would grant them the strength to bear the loss and show mercy to the deceased The post Bauchi Stampede: Governor declares three-day mourning, to cover burial costs appeared first on Premium Times Nigeria .",
-      "source": "Premium Times",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-26T18:50:31Z",
-      "url": "https://www.premiumtimesng.com/news/top-news/935019-bauchi-stampede-governor-declares-three-day-mourning-to-cover-burial-costs.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/04/586728242_18303283969249643_1225264573086310291_n.jpg",
-      "carried_by": [
-        "Premium Times"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 4,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "e4e323fdfe83c4e1",
-      "title": "How ex-Nigeria U-23 defender Stephen Bitok died during football training",
-      "text": "The 26-year-old former Olympic Eagles defender collapsed during a training session in Jos, cutting short a career that took him from a local academy to professional clubs across Europe and Asia. The post How ex-Nigeria U-23 defender Stephen Bitok died during football training appeared first on Premium Times Nigeria .",
-      "source": "Premium Times",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-26T18:46:17Z",
-      "url": "https://www.premiumtimesng.com/sports/football/935016-how-ex-nigeria-u-23-defender-stephen-bitok-died-during-football-training.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/12/IMG-20261226-WA0042.jpg",
-      "carried_by": [
-        "Premium Times"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 4,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "cc4e90d8c269c20d",
-      "title": "EPL: Aluko makes history, ends Ipswich’s four-match losing run",
-      "text": "The former Super Eagles forward marked his historic debut in the Ipswich Town dugout with a goalless draw against Brentford, ending the club's four-match losing run and securing its first clean sheet of the season The post EPL: Aluko makes history, ends Ipswich’s four-match losing run appeared first on Premium Times Nigeria .",
-      "source": "Premium Times",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-26T18:15:34Z",
-      "url": "https://www.premiumtimesng.com/sports/football/935011-epl-aluko-makes-history-ends-ipswichs-four-match-losing-run.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/12/FB_IMG_1798307412646.jpg",
-      "carried_by": [
-        "Premium Times"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 4,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "4a82e9ec368e8f35",
-      "title": "Hypertension tops illnesses at group’s free medical programme in Abuja",
-      "text": "Other illnesses detected by doctors at the programme were diabetics and malaria. The post Hypertension tops illnesses at group’s free medical programme in Abuja appeared first on Premium Times Nigeria .",
-      "source": "Premium Times",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-26T17:46:35Z",
-      "url": "https://www.premiumtimesng.com/regional/north-central/935008-hypertension-tops-illnesses-at-groups-free-medical-programme-in-abuja.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/12/DSC_0956.jpg",
-      "carried_by": [
-        "Premium Times"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 4,
         "few outlets": 2,
         "fresh": 2,
         "photo": 1

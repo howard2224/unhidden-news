@@ -1,6 +1,6 @@
-# Unhidden News shortlist 2026-12-26T07:18Z
+# Unhidden News shortlist 2026-12-26T12:52Z
 
-Made 2026-12-26T07:18:59Z by the rules in `pipeline/rules.json` (no AI). 30 of 149 new finds. Full instructions: `PICKS.md` on the `main` branch.
+Made 2026-12-26T12:52:40Z by the rules in `pipeline/rules.json` (no AI). 30 of 130 new finds. Full instructions: `PICKS.md` on the `main` branch.
 
 ## Your job: pick up to 12 stories, best first
 
@@ -55,7 +55,37 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 
 ## Candidates (rule rank order, most hidden first)
 
-### 1. Sara Duterte must be the one to practice delicadeza — Castro
+### 1. S'gor ruler to decide on new MB after returning from holiday, secretary says
+- key: `1f4b95bc3454c78e`
+- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-26T09:57:33Z
+- carried by: Malaysiakini
+- link: https://www.malaysiakini.com/news/917236-sgor-ruler-to-decide-on-new-mb-after-returning-from-holiday-secretary-says
+- photo: https://s.malaysiakini.com/i/uw44PSSj6JOB_7phOL8bM2h2dAc=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/09/1084c0563cfce3df26a1973be653546c.jpg
+- rule score: 10 (tier +4, hidden words +1, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Munir urges public not to speculate, allow room for process to proceed smoothly.
+
+### 2. DOTr investigates holiday fare surges on ride-hailing apps
+- key: `c694f2ad78357842`
+- source: Rappler (ground), beat World & Underreported, published 2026-12-26T09:25:02Z
+- carried by: Rappler
+- link: https://www.rappler.com/philippines/dotr-investigates-fare-surges-ride-hailing-apps-december-2026/
+- photo: https://www.rappler.com/tachyon/2026/03/tnvs-dswd-cash-assistance-oil-price-hike-march-24-2026-007-scaled.jpg
+- rule score: 10 (tier +4, hidden words +1, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: To address the high demand for rides and help bring down fares, Transportation Secretary Vince Dizon says the government is considering increasing the allowable fleet size for transport network vehicle services
+
+### 3. INVESTIGATION: Peter Obi says he owns no land in Abuja; we found three in his name
+- key: `da780a26d0f4c71b`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-26T06:40:47Z
+- carried by: Premium Times
+- link: https://www.premiumtimesng.com/news/headlines/934883-investigation-peter-obi-says-he-owns-no-land-in-abuja-we-found-three-in-his-name.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2026/05/Peter-Obi.webp
+- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Contrary to Peter Obi's claim that he has no property in Abuja, this PREMIUM TIMES investigation found four properties in his name. The post INVESTIGATION: Peter Obi says he owns no land in Abuja; we found three in his name appeared first on Premium Times Nigeria .
+
+### 4. Sara Duterte must be the one to practice delicadeza — Castro
 - key: `c215f3d4af22d735`
 - source: Rappler (ground), beat World & Underreported, published 2026-12-26T05:37:53Z
 - carried by: Rappler
@@ -65,17 +95,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Palace press officer Undersecretary Claire Castro also reacts to former vice president Sara Duterte’s rejection of reconciliation, saying President Marcos is not offering friendship anyway
 
-### 2. “I Just See Cover-Up Here”: Trump Kept FBI Surveillance Violations Secret While Pushing to Extend Spy Law
-- key: `baa62db972290159`
-- source: The Intercept (investigative), beat Money & Power, published 2026-12-24T10:00:00Z
-- carried by: The Intercept
-- link: https://theintercept.com/2026/12/24/fisa-fbi-surveillance-violations-trump-secret/
-- photo: https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2310067889-e1798055871174.jpg?fit=4827%2C2414
-- rule score: 10 (tier +3, hidden words +1, controversy words +3, few outlets +2, photo +1)
-- status: Unconfirmed until checked
-- text: The FBI violated a privacy safeguard untold times, said a secret court opinion that Trump refused to release despite a passed deadline. The post “I Just See Cover-Up Here”: Trump Kept FBI Surveillance Violations Secret While Pushing to Extend Spy Law appeared first on The Intercept .
-
-### 3. 'Foreigners are people too': Latest local film explores migrant workers' plight through the big screen
+### 5. 'Foreigners are people too': Latest local film explores migrant workers' plight through the big screen
 - key: `ecbcbc1edaaca3bb`
 - source: Malaysiakini (ground), beat World & Underreported, published 2026-12-26T04:20:01Z
 - carried by: Malaysiakini
@@ -85,7 +105,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Movie addresses issues such as migrant workers' rights, graft and others.
 
-### 4. Remembering Myca Ulpina, the 3-year-old killed in buy-bust under Duterte
+### 6. Remembering Myca Ulpina, the 3-year-old killed in buy-bust under Duterte
 - key: `1431d5b304b9af30`
 - source: Rappler (ground), beat World & Underreported, published 2026-12-26T03:56:38Z
 - carried by: Rappler
@@ -95,7 +115,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: More than seven years after 3-year-old Kateleen Myca Ulpina was killed in Rodriguez, Rizal, her mother Lee wants people to remember her daughter beyond the circumstances of her death.
 
-### 5. Ex-justice secretary Hernando Perez dies at 87
+### 7. Ex-justice secretary Hernando Perez dies at 87
 - key: `f272943414a6250e`
 - source: Rappler (ground), beat World & Underreported, published 2026-12-26T02:42:40Z
 - carried by: Rappler
@@ -105,7 +125,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: (1st UPDATE) Perez was a former justice chief under the Arroyo administration, and a seasoned lawmaker from Batangas
 
-### 6. [Vantage Point] JG Summit petrochem, Ayala’s IMI exits: PH industrial ambitions unravel
+### 8. [Vantage Point] JG Summit petrochem, Ayala’s IMI exits: PH industrial ambitions unravel
 - key: `6d79dac10b5f17ad`
 - source: Rappler (ground), beat World & Underreported, published 2026-12-26T01:50:36Z
 - carried by: Rappler
@@ -114,26 +134,6 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
 - text: When two conglomerates decide to step away, their choices warrant scrutiny as a referendum on the Philippines' manufacturing ambitions
-
-### 7. Take the peace of Christmas into 2027 election, Mbah charges politicians
-- key: `20dbfe48a59e4da9`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-25T21:26:02Z
-- carried by: Premium Times
-- link: https://www.premiumtimesng.com/promoted/934857-take-the-peace-of-christmas-into-2027-election-mbah-charges-politicians.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2026/12/588b75f7-070d-4781-8b02-b8013a7609a0-e1798233789194.jpeg
-- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: The governor urged Nigerians to rise above political, ethnic, and religious divides to embrace peaceful coexistence and love for one another. The post Take the peace of Christmas into 2027 election, Mbah charges politicians appeared first on Premium Times Nigeria .
-
-### 8. Police arrest four in separate fraud, gunrunning investigations
-- key: `4123227b387f2ede`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-25T11:24:58Z
-- carried by: Premium Times
-- link: https://www.premiumtimesng.com/news/top-news/934715-police-arrest-four-in-separate-fraud-gunrunning-investigations.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2026/06/nigeria-police-1.webp
-- rule score: 10 (tier +4, controversy words +2, few outlets +2, fresh +1, photo +1)
-- status: Unconfirmed until checked
-- text: The arrests followed investigations into allegations that two suspects defrauded a complainant of ₦10.25 million under the guise of providing spiritual interventions to attract wealth, while two others allegedly attempted to procure firearms for criminal activities The post Police arrest four in separate fraud, gunrunning investigations appeared first on Premium Times Nigeria .
 
 ### 9. ADC insists Atiku’s nomination stands despite court ruling on party leadership
 - key: `42dff4d4a616677b`
@@ -165,7 +165,67 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Intellectual property is supposed to incentivize creativity and innovation by allowing artists and inventors to make money off a limited-time exclusive right to their work. Today, copyright especially is used to limit expression rather than promote it. Copyright has become a quick, easy, and effective mechanism for censorship. And, more and more, it is used to discover the identity and personal information of critics. We at EFF will always fight for your right to speak and to not be retaliated against. A digital future without these freedoms would serve only the powerful. EFF pushes back against that future in the courts and legislatures, to defend everyone’s power to learn, speak up, share, and remake our common culture. There are a couple of ways that copyright claims are specifically used for unmasking, retaliation, and harassment, which we’ll continue to fight against. Wielding...
 
-### 12. Abang Jo denies meeting Zahid, reaffirms GPS backing for Anwar
+### 12. National Artist for Music Alfredo Buenaventura dies at 98
+- key: `04645c6b3e91872f`
+- source: Rappler (ground), beat World & Underreported, published 2026-12-26T12:36:48Z
+- carried by: Rappler
+- link: https://www.rappler.com/people/obituary/alfredo-buenaventura-dies/
+- photo: https://www.rappler.com/tachyon/2026/09/national-artists-2026.jpg
+- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: The composer and conductor's passing comes just weeks after the conferment of the Order of National Artists
+
+### 13. Tinubu condoles with Cross River over deadly Christmas stampede
+- key: `3dd976d4b878025e`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-26T11:43:58Z
+- carried by: Premium Times
+- link: https://www.premiumtimesng.com/news/top-news/934929-tinubu-condoles-with-cross-river-over-deadly-christmas-stampede.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2026/04/Bola-Tinubu.jpg
+- rule score: 10 (tier +4, hidden words +1, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: The police earlier confirmed 19 people dead and 12 injured in a stampede during a rice distribution exercise at the City Boy Movement Secretariat, Calabar, on Christmas Day. The post Tinubu condoles with Cross River over deadly Christmas stampede appeared first on Premium Times Nigeria .
+
+### 14. Nationwide immigration system crash hits thousands, raises tourism concerns
+- key: `6a065513ad0499ca`
+- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-26T09:29:40Z
+- carried by: Malaysiakini
+- link: https://www.malaysiakini.com/news/917233-nationwide-immigration-system-crash-hits-thousands-raises-tourism-concerns
+- photo: https://s.malaysiakini.com/i/Sd6KypIrMrUPO-1Xp-p1v8C8noI=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2023/07/149c118bf9b23131fefa5db703441889.jpg
+- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: MCA warns recurring breakdowns could undermine Visit Malaysia campaign.
+
+### 15. Kukah honours imam for sheltering 262 Christians, remembers abducted Leah, martyred Deborah, others
+- key: `e2457bcfc4215446`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-26T09:03:02Z
+- carried by: Premium Times
+- link: https://www.premiumtimesng.com/news/top-news/934895-kukah-honours-imam-for-sheltering-262-christians-remembers-abducted-leah-martyred-deborah-others.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2026/12/WhatsApp-Image-2026-12-26-at-10.01.26.jpeg
+- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Bishop Matthew Hassan Kukah has honoured Imam Abdullahi Abubakar for sheltering 262 Christians during the 2018 Plateau attacks and paid tribute to Leah Sharibu, Deborah Samuel and Christian clerics killed or abducted across Nigeria The post Kukah honours imam for sheltering 262 Christians, remembers abducted Leah, martyred Deborah, others appeared first on Premium Times Nigeria .
+
+### 16. Kukah tackles leaders for poverty, corruption, urges voters to choose wisely
+- key: `53e59b10acaa213b`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-26T08:28:13Z
+- carried by: Premium Times
+- link: https://www.premiumtimesng.com/news/top-news/934896-kukah-tackles-leaders-for-poverty-corruption-urges-voters-to-choose-wisely.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2025/04/Add-a-subheading-scaled.jpg
+- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Bishop Matthew Hassan Kukah has criticised Nigeria’s political leadership over poverty, corruption and poor governance, urging politicians to serve citizens and voters to protect democracy ahead of the 2027 elections The post Kukah tackles leaders for poverty, corruption, urges voters to choose wisely appeared first on Premium Times Nigeria .
+
+### 17. Maszlee urges PM to intervene in dismissal of 5 Utem academics
+- key: `905aaca8009c5f82`
+- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-26T07:17:49Z
+- carried by: Malaysiakini
+- link: https://www.malaysiakini.com/news/917225-maszlee-urges-pm-to-intervene-in-dismissal-of-5-utem-academics
+- photo: https://s.malaysiakini.com/i/O1RzrRdZ1MK9ENh4JS2t92bfkEw=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/b098ea2ba07afe1fe3e79a6a1559a5c0.jpg
+- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Ex-education minister wants a dismissal process that everyone can see is fair.
+
+### 18. Abang Jo denies meeting Zahid, reaffirms GPS backing for Anwar
 - key: `8afbbc34baa5378c`
 - source: Malaysiakini (ground), beat World & Underreported, published 2026-12-26T06:46:49Z
 - carried by: Malaysiakini
@@ -175,17 +235,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: 'We abide by the decision and decree of the Yang di-Pertuan Agong.'
 
-### 13. INVESTIGATION: Peter Obi says he owns no land in Abuja; we found three in his name
-- key: `da780a26d0f4c71b`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-26T06:40:47Z
-- carried by: Premium Times
-- link: https://www.premiumtimesng.com/news/headlines/934883-investigation-peter-obi-says-he-owns-no-land-in-abuja-we-found-three-in-his-name.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2026/05/Peter-Obi.webp
-- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: Contrary to Peter Obi's claim that he has no property in Abuja, this PREMIUM TIMES investigation found four properties in his name. The post INVESTIGATION: Peter Obi says he owns no land in Abuja; we found three in his name appeared first on Premium Times Nigeria .
-
-### 14. Johari: Abiding by royal decree is an obligation
+### 19. Johari: Abiding by royal decree is an obligation
 - key: `f8937c579b697871`
 - source: Malaysiakini (ground), beat World & Underreported, published 2026-12-26T05:16:53Z
 - carried by: Malaysiakini
@@ -195,7 +245,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: This comes after Umno leader Lokman chastised Johari for resuming cabinet duties.
 
-### 15. Banking system remains strong, depositors' savings safe: BNM
+### 20. Banking system remains strong, depositors' savings safe: BNM
 - key: `3af36ce19e4538df`
 - source: Malaysiakini (ground), beat World & Underreported, published 2026-12-26T04:36:32Z
 - carried by: Malaysiakini
@@ -205,7 +255,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Central bank says financial institutions are taking proactive measures to safeguard cybersecurity.
 
-### 16. Filipinos pick US, Japan as top allies in defending PH waters – Pulse survey
+### 21. Filipinos pick US, Japan as top allies in defending PH waters – Pulse survey
 - key: `457d8a10dafda042`
 - source: Rappler (ground), beat World & Underreported, published 2026-12-26T04:21:28Z
 - carried by: Rappler
@@ -215,7 +265,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: China ranks a low 9th in the Pulse Asia survey, with the highest support coming from respondents in Mindanao at 28% compared to only 8% in Balance Luzon
 
-### 17. Higher Education Ministry unaffected by minister's resignation, says deputy
+### 22. Higher Education Ministry unaffected by minister's resignation, says deputy
 - key: `773582e2464347a4`
 - source: Malaysiakini (ground), beat World & Underreported, published 2026-12-26T04:10:15Z
 - carried by: Malaysiakini
@@ -225,57 +275,17 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Ministry staff had already been briefed to ensure smooth operations, says Adam.
 
-### 18. Asyraf wants attacks on Johari to cease; Lokman expects eventual U-turn
-- key: `0c3c9b1ed9dffe78`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-26T03:07:52Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/917208-asyraf-wants-attacks-on-johari-to-cease-lokman-expects-eventual-u-turn
-- photo: https://s.malaysiakini.com/i/mk4hJW1b4uQIUPI65X83JaL1Ogo=/900x0/filters:strip_exif()/file/attachments/orphans/UMNOOnlined_169013.jpg
-- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: Johari has come under fire from party colleagues for staying in government.
-
-### 19. YOURSAY | Can AI do a better job than our politicians?
-- key: `9d5e4c4f63c3d7ab`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-26T01:06:25Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/917206-yoursay-can-ai-do-a-better-job-than-our-politicians
-- photo: https://s.malaysiakini.com/i/arVW2SifXHgy0QOtgMNYKXqleB0=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2023/12/5ba1d518eef72a57aa1e9f994a46efb1.jpg
-- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: Even John Rambo admitted in the movie Rambo: First Blood, 'I am expendable'.
-
-### 20. When lavish private residence becomes prison: Who foots the bill for Najib's house arrest?
-- key: `7e6a0120041482a9`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-25T23:00:00Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/917167-when-lavish-private-residence-becomes-prison-who-foots-the-bill-for-najibs-house-arrest
-- photo: https://s.malaysiakini.com/i/4BN1qsHKiQ_Hkme26MWL4UMgviA=/900x0/filters:strip_exif()/file/attachments/orphans/najib23121_480507.png
-- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: Ex-PM's Langgak Duta arrangement raises several important questions over costs, oversight and others.
-
-### 21. Israel Bombs Homes Near Gaza’s Holy Family Church on Christmas Eve
-- key: `b6f1607f87d1bed5`
-- source: Drop Site News (investigative), beat World & Underreported, published 2026-12-25T22:12:39Z
-- carried by: Drop Site News
-- link: https://www.dropsitenews.com/p/gaza-christmas-church-israel-strikes-displacement
-- photo: https://substackcdn.com/image/fetch/$s_!j8zc!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2c1c33dc-a34c-4c85-9e19-e93594328db7_2934x1640.heic
-- rule score: 9 (tier +3, controversy words +1, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: Over the past week alone, more than 40 Palestinians have been killed in Israeli attacks as a continued blockade leaves families exposed to the winter cold.
-
-### 22. Got a New Phone? Here’s How to Melt Your Old One With Thermite
-- key: `9005d7ad8355237a`
-- source: The Intercept (investigative), beat Money & Power, published 2026-12-25T11:00:00Z
+### 23. Lame Ducks Rush Through AI Data Center Approvals After Losing Their Seats
+- key: `b03d115b5af2886d`
+- source: The Intercept (investigative), beat Money & Power, published 2026-12-26T11:00:00Z
 - carried by: The Intercept
-- link: https://theintercept.com/2026/12/25/how-to-erase-data-destroy-old-phone/
-- photo: https://theintercept.com/wp-content/uploads/2026/12/Picture2-e1797536313560.jpg?fit=1466%2C733
-- rule score: 7 (tier +3, few outlets +2, fresh +1, photo +1)
+- link: https://theintercept.com/2026/12/26/ai-data-center-permits-tax-breaks/
+- photo: https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2305949982-e1797358427525.jpg?fit=7317%2C3660
+- rule score: 8 (tier +3, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
-- text: We tested several ways to remove personal information from old phones, including resetting the devices and melting them with thermite. The post Got a New Phone? Here’s How to Melt Your Old One With Thermite appeared first on The Intercept .
+- text: “The election happened. It was obviously in many ways related to data centers. And for these folks to be doing this is very inappropriate.” The post Lame Ducks Rush Through AI Data Center Approvals After Losing Their Seats appeared first on The Intercept .
 
-### 23. Christmas Open Thread: What Is Your Family Using AI For?
+### 24. Christmas Open Thread: What Is Your Family Using AI For?
 - key: `8552b0879574b9ad`
 - source: 404 Media (investigative), beat Science & Tech, published 2026-12-25T17:24:22Z
 - carried by: 404 Media
@@ -285,7 +295,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Let us know about your holiday conversations about AI!
 
-### 24. Hegseth Picks Loyalist Who Called Abortion “Demonic Human Sacrifice” to Run Pentagon Religious Office
+### 25. Hegseth Picks Loyalist Who Called Abortion “Demonic Human Sacrifice” to Run Pentagon Religious Office
 - key: `27efee8db7b366d5`
 - source: The Intercept (investigative), beat Money & Power, published 2026-12-24T21:41:09Z
 - carried by: The Intercept
@@ -295,7 +305,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: After a Christmas speech cheering civilian killings, Hegseth’s latest move shows the entrenchment of far-right Christian ideology within the Pentagon. The post Hegseth Picks Loyalist Who Called Abortion “Demonic Human Sacrifice” to Run Pentagon Religious Office appeared first on The Intercept .
 
-### 25. The Dead Internet Is Worse Than We Could Have Ever Imagined
+### 26. The Dead Internet Is Worse Than We Could Have Ever Imagined
 - key: `842c6e20052ee21d`
 - source: 404 Media (investigative), beat Science & Tech, published 2026-12-24T14:01:00Z
 - carried by: 404 Media
@@ -305,17 +315,17 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: New dead internet just dropped.
 
-### 26. Campaign Workers Sue Former NYC Mayoral Candidate Curtis Sliwa for Unpaid Wages
-- key: `bb384bac69b742d3`
-- source: The Intercept (investigative), beat Money & Power, published 2026-12-24T20:33:40Z
+### 27. Got a New Phone? Here’s How to Melt Your Old One With Thermite
+- key: `9005d7ad8355237a`
+- source: The Intercept (investigative), beat Money & Power, published 2026-12-25T11:00:00Z
 - carried by: The Intercept
-- link: https://theintercept.com/2026/12/24/curtis-sliwa-nyc-mayor-lawsuit/
-- photo: https://theintercept.com/wp-content/uploads/2026/12/AP26180708533638-e1798132820277.jpg?fit=3910%2C1955
+- link: https://theintercept.com/2026/12/25/how-to-erase-data-destroy-old-phone/
+- photo: https://theintercept.com/wp-content/uploads/2026/12/Picture2-e1797536313560.jpg?fit=1466%2C733
 - rule score: 6 (tier +3, few outlets +2, photo +1)
 - status: Unconfirmed until checked
-- text: The beret-clad vigilante and also-ran GOP mayoral candidate Curtis Sliwa owes tens of thousands of dollars in back pay, former staffers allege. The post Campaign Workers Sue Former NYC Mayoral Candidate Curtis Sliwa for Unpaid Wages appeared first on The Intercept .
+- text: We tested several ways to remove personal information from old phones, including resetting the devices and melting them with thermite. The post Got a New Phone? Here’s How to Melt Your Old One With Thermite appeared first on The Intercept .
 
-### 27. Meta Has Created a Circular Dead Internet of AI Advertising Hell
+### 28. Meta Has Created a Circular Dead Internet of AI Advertising Hell
 - key: `47edcb05fd5eb986`
 - source: 404 Media (investigative), beat Science & Tech, published 2026-12-24T14:00:00Z
 - carried by: 404 Media
@@ -325,7 +335,17 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Social media companies are not just incentivizing AI slop, it is now actively helping advertisers make it.
 
-### 28. DHS Denied Detaining U.S. Citizens, But We Found Hundreds. Now It Admits to Thousands.
+### 29. Campaign Workers Sue Former NYC Mayoral Candidate Curtis Sliwa for Unpaid Wages
+- key: `bb384bac69b742d3`
+- source: The Intercept (investigative), beat Money & Power, published 2026-12-24T20:33:40Z
+- carried by: The Intercept
+- link: https://theintercept.com/2026/12/24/curtis-sliwa-nyc-mayor-lawsuit/
+- photo: https://theintercept.com/wp-content/uploads/2026/12/AP26180708533638-e1798132820277.jpg?fit=3910%2C1955
+- rule score: 6 (tier +3, few outlets +2, photo +1)
+- status: Unconfirmed until checked
+- text: The beret-clad vigilante and also-ran GOP mayoral candidate Curtis Sliwa owes tens of thousands of dollars in back pay, former staffers allege. The post Campaign Workers Sue Former NYC Mayoral Candidate Curtis Sliwa for Unpaid Wages appeared first on The Intercept .
+
+### 30. DHS Denied Detaining U.S. Citizens, But We Found Hundreds. Now It Admits to Thousands.
 - key: `f556b946dbd50ab0`
 - source: ProPublica (investigative), beat Money & Power, published 2026-12-24T19:15:00Z
 - carried by: ProPublica
@@ -334,24 +354,4 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - rule score: 6 (tier +3, few outlets +2, photo +1)
 - status: Unconfirmed until checked
 - text: The post DHS Denied Detaining U.S. Citizens, But We Found Hundreds. Now It Admits to Thousands. appeared first on ProPublica .
-
-### 29. The CIA Still Doesn’t Want You to Know About What It Did in Mexico
-- key: `c28d06a6528407a1`
-- source: The Intercept (investigative), beat Money & Power, published 2026-12-24T11:00:00Z
-- carried by: The Intercept
-- link: https://theintercept.com/2026/12/24/cia-mexico-jfk-classified/
-- photo: https://theintercept.com/wp-content/uploads/2026/12/Tlatelolco-Web.jpg?fit=2000%2C1000
-- rule score: 6 (tier +3, few outlets +2, photo +1)
-- status: Unconfirmed until checked
-- text: The fight to declassify records from the agency’s decades of meddling in Mexico continues. The post The CIA Still Doesn’t Want You to Know About What It Did in Mexico appeared first on The Intercept .
-
-### 30. The Most Read ProPublica Stories of 2026
-- key: `b05613a2b5f969ad`
-- source: ProPublica (investigative), beat Money & Power, published 2026-12-24T10:00:00Z
-- carried by: ProPublica
-- link: https://www.propublica.org/article/propublica-most-read-stories-2026
-- photo: https://www.propublica.org/wp-content/uploads/2026/12/20261217-eoy-most-read-01.jpg?resize=2000,1333
-- rule score: 6 (tier +3, few outlets +2, photo +1)
-- status: Unconfirmed until checked
-- text: The post The Most Read ProPublica Stories of 2026 appeared first on ProPublica .
 

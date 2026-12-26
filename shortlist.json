@@ -1,20 +1,48 @@
 {
-  "shortlist_id": "2026-12-26T07:18Z",
-  "made_at": "2026-12-26T07:18:59Z",
+  "shortlist_id": "2026-12-26T12:52Z",
+  "made_at": "2026-12-26T12:52:40Z",
   "pick_count": 12,
   "how_to_pick": "Read PICKS.md on the main branch. Pick up to pick_count stories, best first, write picks.json on the news-picks branch, add a line to PICKS-LOG.md there, push.",
-  "candidate_count": 149,
+  "candidate_count": 130,
   "candidates": [
     {
-      "key": "c215f3d4af22d735",
-      "title": "Sara Duterte must be the one to practice delicadeza — Castro",
-      "text": "Palace press officer Undersecretary Claire Castro also reacts to former vice president Sara Duterte’s rejection of reconciliation, saying President Marcos is not offering friendship anyway",
+      "key": "1f4b95bc3454c78e",
+      "title": "S'gor ruler to decide on new MB after returning from holiday, secretary says",
+      "text": "Munir urges public not to speculate, allow room for process to proceed smoothly.",
+      "source": "Malaysiakini",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-26T09:57:33Z",
+      "url": "https://www.malaysiakini.com/news/917236-sgor-ruler-to-decide-on-new-mb-after-returning-from-holiday-secretary-says",
+      "image_url": "https://s.malaysiakini.com/i/uw44PSSj6JOB_7phOL8bM2h2dAc=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/09/1084c0563cfce3df26a1973be653546c.jpg",
+      "carried_by": [
+        "Malaysiakini"
+      ],
+      "rule_score": 10,
+      "why_ranked": {
+        "tier": 4,
+        "hidden words": 1,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "c694f2ad78357842",
+      "title": "DOTr investigates holiday fare surges on ride-hailing apps",
+      "text": "To address the high demand for rides and help bring down fares, Transportation Secretary Vince Dizon says the government is considering increasing the allowable fleet size for transport network vehicle services",
       "source": "Rappler",
       "source_kind": "ground",
       "beat": "World & Underreported",
-      "published": "2026-12-26T05:37:53Z",
-      "url": "https://www.rappler.com/philippines/sara-duterte-must-practice-delicadeza-claire-castro/",
-      "image_url": "https://www.rappler.com/tachyon/2026/12/senate.jpeg",
+      "published": "2026-12-26T09:25:02Z",
+      "url": "https://www.rappler.com/philippines/dotr-investigates-fare-surges-ride-hailing-apps-december-2026/",
+      "image_url": "https://www.rappler.com/tachyon/2026/03/tnvs-dswd-cash-assistance-oil-price-hike-march-24-2026-007-scaled.jpg",
       "carried_by": [
         "Rappler"
       ],
@@ -34,24 +62,52 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "baa62db972290159",
-      "title": "“I Just See Cover-Up Here”: Trump Kept FBI Surveillance Violations Secret While Pushing to Extend Spy Law",
-      "text": "The FBI violated a privacy safeguard untold times, said a secret court opinion that Trump refused to release despite a passed deadline. The post “I Just See Cover-Up Here”: Trump Kept FBI Surveillance Violations Secret While Pushing to Extend Spy Law appeared first on The Intercept .",
-      "source": "The Intercept",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-24T10:00:00Z",
-      "url": "https://theintercept.com/2026/12/24/fisa-fbi-surveillance-violations-trump-secret/",
-      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2310067889-e1798055871174.jpg?fit=4827%2C2414",
+      "key": "da780a26d0f4c71b",
+      "title": "INVESTIGATION: Peter Obi says he owns no land in Abuja; we found three in his name",
+      "text": "Contrary to Peter Obi's claim that he has no property in Abuja, this PREMIUM TIMES investigation found four properties in his name. The post INVESTIGATION: Peter Obi says he owns no land in Abuja; we found three in his name appeared first on Premium Times Nigeria .",
+      "source": "Premium Times",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-26T06:40:47Z",
+      "url": "https://www.premiumtimesng.com/news/headlines/934883-investigation-peter-obi-says-he-owns-no-land-in-abuja-we-found-three-in-his-name.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/05/Peter-Obi.webp",
       "carried_by": [
-        "The Intercept"
+        "Premium Times"
       ],
       "rule_score": 10,
       "why_ranked": {
-        "tier": 3,
-        "hidden words": 1,
-        "controversy words": 3,
+        "tier": 4,
+        "controversy words": 1,
         "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "c215f3d4af22d735",
+      "title": "Sara Duterte must be the one to practice delicadeza — Castro",
+      "text": "Palace press officer Undersecretary Claire Castro also reacts to former vice president Sara Duterte’s rejection of reconciliation, saying President Marcos is not offering friendship anyway",
+      "source": "Rappler",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-26T05:37:53Z",
+      "url": "https://www.rappler.com/philippines/sara-duterte-must-practice-delicadeza-claire-castro/",
+      "image_url": "https://www.rappler.com/tachyon/2026/12/senate.jpeg",
+      "carried_by": [
+        "Rappler"
+      ],
+      "rule_score": 10,
+      "why_ranked": {
+        "tier": 4,
+        "hidden words": 1,
+        "few outlets": 2,
+        "fresh": 2,
         "photo": 1
       },
       "found_by": "feed",
@@ -174,62 +230,6 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "20dbfe48a59e4da9",
-      "title": "Take the peace of Christmas into 2027 election, Mbah charges politicians",
-      "text": "The governor urged Nigerians to rise above political, ethnic, and religious divides to embrace peaceful coexistence and love for one another. The post Take the peace of Christmas into 2027 election, Mbah charges politicians appeared first on Premium Times Nigeria .",
-      "source": "Premium Times",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-25T21:26:02Z",
-      "url": "https://www.premiumtimesng.com/promoted/934857-take-the-peace-of-christmas-into-2027-election-mbah-charges-politicians.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/12/588b75f7-070d-4781-8b02-b8013a7609a0-e1798233789194.jpeg",
-      "carried_by": [
-        "Premium Times"
-      ],
-      "rule_score": 10,
-      "why_ranked": {
-        "tier": 4,
-        "controversy words": 1,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "4123227b387f2ede",
-      "title": "Police arrest four in separate fraud, gunrunning investigations",
-      "text": "The arrests followed investigations into allegations that two suspects defrauded a complainant of ₦10.25 million under the guise of providing spiritual interventions to attract wealth, while two others allegedly attempted to procure firearms for criminal activities The post Police arrest four in separate fraud, gunrunning investigations appeared first on Premium Times Nigeria .",
-      "source": "Premium Times",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-25T11:24:58Z",
-      "url": "https://www.premiumtimesng.com/news/top-news/934715-police-arrest-four-in-separate-fraud-gunrunning-investigations.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/06/nigeria-police-1.webp",
-      "carried_by": [
-        "Premium Times"
-      ],
-      "rule_score": 10,
-      "why_ranked": {
-        "tier": 4,
-        "controversy words": 2,
-        "few outlets": 2,
-        "fresh": 1,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
       "key": "42dff4d4a616677b",
       "title": "ADC insists Atiku’s nomination stands despite court ruling on party leadership",
       "text": "The ADC cited five passages of Wednesday’s judgement to defend its candidates’ nominations but omitted a judge’s findings on the consequences of the unlawful emergence of its leadership. The post ADC insists Atiku’s nomination stands despite court ruling on party leadership appeared first on Premium Times Nigeria .",
@@ -312,15 +312,70 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "8afbbc34baa5378c",
-      "title": "Abang Jo denies meeting Zahid, reaffirms GPS backing for Anwar",
-      "text": "'We abide by the decision and decree of the Yang di-Pertuan Agong.'",
+      "key": "04645c6b3e91872f",
+      "title": "National Artist for Music Alfredo Buenaventura dies at 98",
+      "text": "The composer and conductor's passing comes just weeks after the conferment of the Order of National Artists",
+      "source": "Rappler",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-26T12:36:48Z",
+      "url": "https://www.rappler.com/people/obituary/alfredo-buenaventura-dies/",
+      "image_url": "https://www.rappler.com/tachyon/2026/09/national-artists-2026.jpg",
+      "carried_by": [
+        "Rappler"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 4,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "3dd976d4b878025e",
+      "title": "Tinubu condoles with Cross River over deadly Christmas stampede",
+      "text": "The police earlier confirmed 19 people dead and 12 injured in a stampede during a rice distribution exercise at the City Boy Movement Secretariat, Calabar, on Christmas Day. The post Tinubu condoles with Cross River over deadly Christmas stampede appeared first on Premium Times Nigeria .",
+      "source": "Premium Times",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-26T11:43:58Z",
+      "url": "https://www.premiumtimesng.com/news/top-news/934929-tinubu-condoles-with-cross-river-over-deadly-christmas-stampede.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/04/Bola-Tinubu.jpg",
+      "carried_by": [
+        "Premium Times"
+      ],
+      "rule_score": 10,
+      "why_ranked": {
+        "tier": 4,
+        "hidden words": 1,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "6a065513ad0499ca",
+      "title": "Nationwide immigration system crash hits thousands, raises tourism concerns",
+      "text": "MCA warns recurring breakdowns could undermine Visit Malaysia campaign.",
       "source": "Malaysiakini",
       "source_kind": "ground",
       "beat": "World & Underreported",
-      "published": "2026-12-26T06:46:49Z",
-      "url": "https://www.malaysiakini.com/news/917223-abang-jo-denies-meeting-zahid-reaffirms-gps-backing-for-anwar",
-      "image_url": "https://s.malaysiakini.com/i/ILLPmXb6SSlMbz0_5fjjV-xxsMc=/900x0/filters:strip_exif()/file/attachments/orphans/jojo_327028.jpeg",
+      "published": "2026-12-26T09:29:40Z",
+      "url": "https://www.malaysiakini.com/news/917233-nationwide-immigration-system-crash-hits-thousands-raises-tourism-concerns",
+      "image_url": "https://s.malaysiakini.com/i/Sd6KypIrMrUPO-1Xp-p1v8C8noI=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2023/07/149c118bf9b23131fefa5db703441889.jpg",
       "carried_by": [
         "Malaysiakini"
       ],
@@ -339,15 +394,15 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "da780a26d0f4c71b",
-      "title": "INVESTIGATION: Peter Obi says he owns no land in Abuja; we found three in his name",
-      "text": "Contrary to Peter Obi's claim that he has no property in Abuja, this PREMIUM TIMES investigation found four properties in his name. The post INVESTIGATION: Peter Obi says he owns no land in Abuja; we found three in his name appeared first on Premium Times Nigeria .",
+      "key": "e2457bcfc4215446",
+      "title": "Kukah honours imam for sheltering 262 Christians, remembers abducted Leah, martyred Deborah, others",
+      "text": "Bishop Matthew Hassan Kukah has honoured Imam Abdullahi Abubakar for sheltering 262 Christians during the 2018 Plateau attacks and paid tribute to Leah Sharibu, Deborah Samuel and Christian clerics killed or abducted across Nigeria The post Kukah honours imam for sheltering 262 Christians, remembers abducted Leah, martyred Deborah, others appeared first on Premium Times Nigeria .",
       "source": "Premium Times",
       "source_kind": "ground",
       "beat": "World & Underreported",
-      "published": "2026-12-26T06:40:47Z",
-      "url": "https://www.premiumtimesng.com/news/headlines/934883-investigation-peter-obi-says-he-owns-no-land-in-abuja-we-found-three-in-his-name.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/05/Peter-Obi.webp",
+      "published": "2026-12-26T09:03:02Z",
+      "url": "https://www.premiumtimesng.com/news/top-news/934895-kukah-honours-imam-for-sheltering-262-christians-remembers-abducted-leah-martyred-deborah-others.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/12/WhatsApp-Image-2026-12-26-at-10.01.26.jpeg",
       "carried_by": [
         "Premium Times"
       ],
@@ -355,6 +410,88 @@
       "why_ranked": {
         "tier": 4,
         "controversy words": 1,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "53e59b10acaa213b",
+      "title": "Kukah tackles leaders for poverty, corruption, urges voters to choose wisely",
+      "text": "Bishop Matthew Hassan Kukah has criticised Nigeria’s political leadership over poverty, corruption and poor governance, urging politicians to serve citizens and voters to protect democracy ahead of the 2027 elections The post Kukah tackles leaders for poverty, corruption, urges voters to choose wisely appeared first on Premium Times Nigeria .",
+      "source": "Premium Times",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-26T08:28:13Z",
+      "url": "https://www.premiumtimesng.com/news/top-news/934896-kukah-tackles-leaders-for-poverty-corruption-urges-voters-to-choose-wisely.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2025/04/Add-a-subheading-scaled.jpg",
+      "carried_by": [
+        "Premium Times"
+      ],
+      "rule_score": 10,
+      "why_ranked": {
+        "tier": 4,
+        "controversy words": 1,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "905aaca8009c5f82",
+      "title": "Maszlee urges PM to intervene in dismissal of 5 Utem academics",
+      "text": "Ex-education minister wants a dismissal process that everyone can see is fair.",
+      "source": "Malaysiakini",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-26T07:17:49Z",
+      "url": "https://www.malaysiakini.com/news/917225-maszlee-urges-pm-to-intervene-in-dismissal-of-5-utem-academics",
+      "image_url": "https://s.malaysiakini.com/i/O1RzrRdZ1MK9ENh4JS2t92bfkEw=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/b098ea2ba07afe1fe3e79a6a1559a5c0.jpg",
+      "carried_by": [
+        "Malaysiakini"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 4,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "8afbbc34baa5378c",
+      "title": "Abang Jo denies meeting Zahid, reaffirms GPS backing for Anwar",
+      "text": "'We abide by the decision and decree of the Yang di-Pertuan Agong.'",
+      "source": "Malaysiakini",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-26T06:46:49Z",
+      "url": "https://www.malaysiakini.com/news/917223-abang-jo-denies-meeting-zahid-reaffirms-gps-backing-for-anwar",
+      "image_url": "https://s.malaysiakini.com/i/ILLPmXb6SSlMbz0_5fjjV-xxsMc=/900x0/filters:strip_exif()/file/attachments/orphans/jojo_327028.jpeg",
+      "carried_by": [
+        "Malaysiakini"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 4,
         "few outlets": 2,
         "fresh": 2,
         "photo": 1
@@ -475,132 +612,23 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "0c3c9b1ed9dffe78",
-      "title": "Asyraf wants attacks on Johari to cease; Lokman expects eventual U-turn",
-      "text": "Johari has come under fire from party colleagues for staying in government.",
-      "source": "Malaysiakini",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-26T03:07:52Z",
-      "url": "https://www.malaysiakini.com/news/917208-asyraf-wants-attacks-on-johari-to-cease-lokman-expects-eventual-u-turn",
-      "image_url": "https://s.malaysiakini.com/i/mk4hJW1b4uQIUPI65X83JaL1Ogo=/900x0/filters:strip_exif()/file/attachments/orphans/UMNOOnlined_169013.jpg",
-      "carried_by": [
-        "Malaysiakini"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 4,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "9d5e4c4f63c3d7ab",
-      "title": "YOURSAY | Can AI do a better job than our politicians?",
-      "text": "Even John Rambo admitted in the movie Rambo: First Blood, 'I am expendable'.",
-      "source": "Malaysiakini",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-26T01:06:25Z",
-      "url": "https://www.malaysiakini.com/news/917206-yoursay-can-ai-do-a-better-job-than-our-politicians",
-      "image_url": "https://s.malaysiakini.com/i/arVW2SifXHgy0QOtgMNYKXqleB0=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2023/12/5ba1d518eef72a57aa1e9f994a46efb1.jpg",
-      "carried_by": [
-        "Malaysiakini"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 4,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "7e6a0120041482a9",
-      "title": "When lavish private residence becomes prison: Who foots the bill for Najib's house arrest?",
-      "text": "Ex-PM's Langgak Duta arrangement raises several important questions over costs, oversight and others.",
-      "source": "Malaysiakini",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-25T23:00:00Z",
-      "url": "https://www.malaysiakini.com/news/917167-when-lavish-private-residence-becomes-prison-who-foots-the-bill-for-najibs-house-arrest",
-      "image_url": "https://s.malaysiakini.com/i/4BN1qsHKiQ_Hkme26MWL4UMgviA=/900x0/filters:strip_exif()/file/attachments/orphans/najib23121_480507.png",
-      "carried_by": [
-        "Malaysiakini"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 4,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "b6f1607f87d1bed5",
-      "title": "Israel Bombs Homes Near Gaza’s Holy Family Church on Christmas Eve",
-      "text": "Over the past week alone, more than 40 Palestinians have been killed in Israeli attacks as a continued blockade leaves families exposed to the winter cold.",
-      "source": "Drop Site News",
-      "source_kind": "investigative",
-      "beat": "World & Underreported",
-      "published": "2026-12-25T22:12:39Z",
-      "url": "https://www.dropsitenews.com/p/gaza-christmas-church-israel-strikes-displacement",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!j8zc!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2c1c33dc-a34c-4c85-9e19-e93594328db7_2934x1640.heic",
-      "carried_by": [
-        "Drop Site News"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 1,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "9005d7ad8355237a",
-      "title": "Got a New Phone? Here’s How to Melt Your Old One With Thermite",
-      "text": "We tested several ways to remove personal information from old phones, including resetting the devices and melting them with thermite. The post Got a New Phone? Here’s How to Melt Your Old One With Thermite appeared first on The Intercept .",
+      "key": "b03d115b5af2886d",
+      "title": "Lame Ducks Rush Through AI Data Center Approvals After Losing Their Seats",
+      "text": "“The election happened. It was obviously in many ways related to data centers. And for these folks to be doing this is very inappropriate.” The post Lame Ducks Rush Through AI Data Center Approvals After Losing Their Seats appeared first on The Intercept .",
       "source": "The Intercept",
       "source_kind": "investigative",
       "beat": "Money & Power",
-      "published": "2026-12-25T11:00:00Z",
-      "url": "https://theintercept.com/2026/12/25/how-to-erase-data-destroy-old-phone/",
-      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/Picture2-e1797536313560.jpg?fit=1466%2C733",
+      "published": "2026-12-26T11:00:00Z",
+      "url": "https://theintercept.com/2026/12/26/ai-data-center-permits-tax-breaks/",
+      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2305949982-e1797358427525.jpg?fit=7317%2C3660",
       "carried_by": [
         "The Intercept"
       ],
-      "rule_score": 7,
+      "rule_score": 8,
       "why_ranked": {
         "tier": 3,
         "few outlets": 2,
-        "fresh": 1,
+        "fresh": 2,
         "photo": 1
       },
       "found_by": "feed",
@@ -691,15 +719,15 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "bb384bac69b742d3",
-      "title": "Campaign Workers Sue Former NYC Mayoral Candidate Curtis Sliwa for Unpaid Wages",
-      "text": "The beret-clad vigilante and also-ran GOP mayoral candidate Curtis Sliwa owes tens of thousands of dollars in back pay, former staffers allege. The post Campaign Workers Sue Former NYC Mayoral Candidate Curtis Sliwa for Unpaid Wages appeared first on The Intercept .",
+      "key": "9005d7ad8355237a",
+      "title": "Got a New Phone? Here’s How to Melt Your Old One With Thermite",
+      "text": "We tested several ways to remove personal information from old phones, including resetting the devices and melting them with thermite. The post Got a New Phone? Here’s How to Melt Your Old One With Thermite appeared first on The Intercept .",
       "source": "The Intercept",
       "source_kind": "investigative",
       "beat": "Money & Power",
-      "published": "2026-12-24T20:33:40Z",
-      "url": "https://theintercept.com/2026/12/24/curtis-sliwa-nyc-mayor-lawsuit/",
-      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/AP26180708533638-e1798132820277.jpg?fit=3910%2C1955",
+      "published": "2026-12-25T11:00:00Z",
+      "url": "https://theintercept.com/2026/12/25/how-to-erase-data-destroy-old-phone/",
+      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/Picture2-e1797536313560.jpg?fit=1466%2C733",
       "carried_by": [
         "The Intercept"
       ],
@@ -743,41 +771,15 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "f556b946dbd50ab0",
-      "title": "DHS Denied Detaining U.S. Citizens, But We Found Hundreds. Now It Admits to Thousands.",
-      "text": "The post DHS Denied Detaining U.S. Citizens, But We Found Hundreds. Now It Admits to Thousands. appeared first on ProPublica .",
-      "source": "ProPublica",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-24T19:15:00Z",
-      "url": "https://www.propublica.org/article/american-citizens-ice-detention-update",
-      "image_url": "https://www.propublica.org/wp-content/uploads/2026/12/CitizensImpact-122226_maxHeight_3000_maxWidth_3000.jpg?resize=2000,1333",
-      "carried_by": [
-        "ProPublica"
-      ],
-      "rule_score": 6,
-      "why_ranked": {
-        "tier": 3,
-        "few outlets": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "c28d06a6528407a1",
-      "title": "The CIA Still Doesn’t Want You to Know About What It Did in Mexico",
-      "text": "The fight to declassify records from the agency’s decades of meddling in Mexico continues. The post The CIA Still Doesn’t Want You to Know About What It Did in Mexico appeared first on The Intercept .",
+      "key": "bb384bac69b742d3",
+      "title": "Campaign Workers Sue Former NYC Mayoral Candidate Curtis Sliwa for Unpaid Wages",
+      "text": "The beret-clad vigilante and also-ran GOP mayoral candidate Curtis Sliwa owes tens of thousands of dollars in back pay, former staffers allege. The post Campaign Workers Sue Former NYC Mayoral Candidate Curtis Sliwa for Unpaid Wages appeared first on The Intercept .",
       "source": "The Intercept",
       "source_kind": "investigative",
       "beat": "Money & Power",
-      "published": "2026-12-24T11:00:00Z",
-      "url": "https://theintercept.com/2026/12/24/cia-mexico-jfk-classified/",
-      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/Tlatelolco-Web.jpg?fit=2000%2C1000",
+      "published": "2026-12-24T20:33:40Z",
+      "url": "https://theintercept.com/2026/12/24/curtis-sliwa-nyc-mayor-lawsuit/",
+      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/AP26180708533638-e1798132820277.jpg?fit=3910%2C1955",
       "carried_by": [
         "The Intercept"
       ],
@@ -795,15 +797,15 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "b05613a2b5f969ad",
-      "title": "The Most Read ProPublica Stories of 2026",
-      "text": "The post The Most Read ProPublica Stories of 2026 appeared first on ProPublica .",
+      "key": "f556b946dbd50ab0",
+      "title": "DHS Denied Detaining U.S. Citizens, But We Found Hundreds. Now It Admits to Thousands.",
+      "text": "The post DHS Denied Detaining U.S. Citizens, But We Found Hundreds. Now It Admits to Thousands. appeared first on ProPublica .",
       "source": "ProPublica",
       "source_kind": "investigative",
       "beat": "Money & Power",
-      "published": "2026-12-24T10:00:00Z",
-      "url": "https://www.propublica.org/article/propublica-most-read-stories-2026",
-      "image_url": "https://www.propublica.org/wp-content/uploads/2026/12/20261217-eoy-most-read-01.jpg?resize=2000,1333",
+      "published": "2026-12-24T19:15:00Z",
+      "url": "https://www.propublica.org/article/american-citizens-ice-detention-update",
+      "image_url": "https://www.propublica.org/wp-content/uploads/2026/12/CitizensImpact-122226_maxHeight_3000_maxWidth_3000.jpg?resize=2000,1333",
       "carried_by": [
         "ProPublica"
       ],

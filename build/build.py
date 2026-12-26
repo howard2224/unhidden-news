@@ -438,9 +438,9 @@ def picked_only(articles):
 # The barred set of record stands in two parts: the fence eight
 # (623, 675, 667, 660, 622, 662, 720, 724: the refresh feed's twin
 # of a standing story and the Nature CHD3 retraction copies of the
-# standing story 747) and the duplicate eight (791, 797, 816, 843,
-# 850, the Utz v. Parikh ruling standing live as 786; 767, 746 and
-# 924, the Nature CHD3 retraction standing live as 747). A fenced record
+# standing story 747) and the duplicate nine (791, 797, 816, 843,
+# 850, the Utz v. Parikh ruling standing live as 786; 767, 746, 924
+# and 736, the Nature CHD3 retraction standing live as 747). A fenced record
 # never renders a page, never enters a hub, and never counts as an
 # admission, whatever its mark says, and its ledger standing is a
 # defect artifact by definition, so no census check may fail a run
@@ -449,7 +449,7 @@ def picked_only(articles):
 # carrying one of these ids is fenced on sight.
 FENCED_IDS = {
     623, 675, 667, 660, 622, 662, 720, 724,
-    791, 797, 816, 843, 850, 767, 746, 924,
+    791, 797, 816, 843, 850, 767, 746, 924, 736,
 }
 
 

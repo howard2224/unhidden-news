@@ -1,9 +1,9 @@
 {
-  "shortlist_id": "2026-12-26T05:42Z",
-  "made_at": "2026-12-26T05:42:27Z",
+  "shortlist_id": "2026-12-26T07:18Z",
+  "made_at": "2026-12-26T07:18:59Z",
   "pick_count": 12,
   "how_to_pick": "Read PICKS.md on the main branch. Pick up to pick_count stories, best first, write picks.json on the news-picks branch, add a line to PICKS-LOG.md there, push.",
-  "candidate_count": 161,
+  "candidate_count": 149,
   "candidates": [
     {
       "key": "c215f3d4af22d735",
@@ -78,6 +78,62 @@
       "why_ranked": {
         "tier": 4,
         "controversy words": 1,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "1431d5b304b9af30",
+      "title": "Remembering Myca Ulpina, the 3-year-old killed in buy-bust under Duterte",
+      "text": "More than seven years after 3-year-old Kateleen Myca Ulpina was killed in Rodriguez, Rizal, her mother Lee wants people to remember her daughter beyond the circumstances of her death.",
+      "source": "Rappler",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-26T03:56:38Z",
+      "url": "https://www.rappler.com/people/newsmakers/memory-myca-ulpina-child-killed-duterte-drug-war/",
+      "image_url": "https://www.rappler.com/tachyon/2026/12/MYCA-ULPINA-DEC-19-2026.jpg",
+      "carried_by": [
+        "Rappler"
+      ],
+      "rule_score": 10,
+      "why_ranked": {
+        "tier": 4,
+        "controversy words": 1,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "f272943414a6250e",
+      "title": "Ex-justice secretary Hernando Perez dies at 87",
+      "text": "(1st UPDATE) Perez was a former justice chief under the Arroyo administration, and a seasoned lawmaker from Batangas",
+      "source": "Rappler",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-26T02:42:40Z",
+      "url": "https://www.rappler.com/people/obituary/former-justice-secretary-hernando-perez-dies/",
+      "image_url": "https://www.rappler.com/tachyon/2025/06/HERNANDO-PEREZ-JUNE-20-2025.jpg",
+      "carried_by": [
+        "Rappler"
+      ],
+      "rule_score": 10,
+      "why_ranked": {
+        "tier": 4,
+        "hidden words": 1,
         "few outlets": 2,
         "fresh": 2,
         "photo": 1
@@ -256,6 +312,61 @@
       "confirmation": "Unconfirmed"
     },
     {
+      "key": "8afbbc34baa5378c",
+      "title": "Abang Jo denies meeting Zahid, reaffirms GPS backing for Anwar",
+      "text": "'We abide by the decision and decree of the Yang di-Pertuan Agong.'",
+      "source": "Malaysiakini",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-26T06:46:49Z",
+      "url": "https://www.malaysiakini.com/news/917223-abang-jo-denies-meeting-zahid-reaffirms-gps-backing-for-anwar",
+      "image_url": "https://s.malaysiakini.com/i/ILLPmXb6SSlMbz0_5fjjV-xxsMc=/900x0/filters:strip_exif()/file/attachments/orphans/jojo_327028.jpeg",
+      "carried_by": [
+        "Malaysiakini"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 4,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "da780a26d0f4c71b",
+      "title": "INVESTIGATION: Peter Obi says he owns no land in Abuja; we found three in his name",
+      "text": "Contrary to Peter Obi's claim that he has no property in Abuja, this PREMIUM TIMES investigation found four properties in his name. The post INVESTIGATION: Peter Obi says he owns no land in Abuja; we found three in his name appeared first on Premium Times Nigeria .",
+      "source": "Premium Times",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-26T06:40:47Z",
+      "url": "https://www.premiumtimesng.com/news/headlines/934883-investigation-peter-obi-says-he-owns-no-land-in-abuja-we-found-three-in-his-name.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/05/Peter-Obi.webp",
+      "carried_by": [
+        "Premium Times"
+      ],
+      "rule_score": 10,
+      "why_ranked": {
+        "tier": 4,
+        "controversy words": 1,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
       "key": "f8937c579b697871",
       "title": "Johari: Abiding by royal decree is an obligation",
       "text": "This comes after Umno leader Lokman chastised Johari for resuming cabinet duties.",
@@ -364,34 +475,6 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "1431d5b304b9af30",
-      "title": "Remembering Myca Ulpina, the 3-year-old killed in buy-bust under Duterte",
-      "text": "More than seven years after 3-year-old Kateleen Myca Ulpina was killed in Rodriguez, Rizal, her mother Lee wants people to remember her daughter beyond the circumstances of her death.",
-      "source": "Rappler",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-26T03:56:38Z",
-      "url": "https://www.rappler.com/people/newsmakers/memory-myca-ulpina-child-killed-duterte-drug-war/",
-      "image_url": "https://www.rappler.com/tachyon/2026/12/MYCA-ULPINA-DEC-19-2026.jpg",
-      "carried_by": [
-        "Rappler"
-      ],
-      "rule_score": 10,
-      "why_ranked": {
-        "tier": 4,
-        "controversy words": 1,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
       "key": "0c3c9b1ed9dffe78",
       "title": "Asyraf wants attacks on Johari to cease; Lokman expects eventual U-turn",
       "text": "Johari has come under fire from party colleagues for staying in government.",
@@ -407,34 +490,6 @@
       "rule_score": 9,
       "why_ranked": {
         "tier": 4,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "f272943414a6250e",
-      "title": "Ex-justice secretary Hernando Perez dies at 87",
-      "text": "(1st UPDATE) Perez was a former justice chief under the Arroyo administration, and a seasoned lawmaker from Batangas",
-      "source": "Rappler",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-26T02:42:40Z",
-      "url": "https://www.rappler.com/people/obituary/former-justice-secretary-hernando-perez-dies/",
-      "image_url": "https://www.rappler.com/tachyon/2025/06/HERNANDO-PEREZ-JUNE-20-2025.jpg",
-      "carried_by": [
-        "Rappler"
-      ],
-      "rule_score": 10,
-      "why_ranked": {
-        "tier": 4,
-        "hidden words": 1,
         "few outlets": 2,
         "fresh": 2,
         "photo": 1
@@ -519,62 +574,6 @@
         "controversy words": 1,
         "few outlets": 2,
         "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "c1958b2c46ba9bb4",
-      "title": "Court accuses Kwankwaso’s son, NDC supporters of holding officials hostage",
-      "text": "The registrar, Illiyasu Mohammad, said Mr Kwankwaso and his entourage invaded the court’s offices and held officials hostage while demanding copies of the judgment barring the NDC from fielding a candidate in the 2027 Kano State governorship election. The post Court accuses Kwankwaso’s son, NDC supporters of holding officials hostage appeared first on Premium Times Nigeria .",
-      "source": "Premium Times",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-25T14:51:03Z",
-      "url": "https://www.premiumtimesng.com/news/top-news/934761-court-accuses-kwankwasos-son-ndc-supporters-of-holding-officials-hostage.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/01/1001400987-e1769445266346.jpg",
-      "carried_by": [
-        "Premium Times"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 4,
-        "controversy words": 1,
-        "few outlets": 2,
-        "fresh": 1,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "a184b905e3f7be02",
-      "title": "Christmas Day Tragedy: 19 dead, 12 injured in stampede at rice distribution event",
-      "text": "The incident, which has been confirmed by the police, happened at the City Boy Movement Secretariat, Calabar, on Christmas Day. The post Christmas Day Tragedy: 19 dead, 12 injured in stampede at rice distribution event appeared first on Premium Times Nigeria .",
-      "source": "Premium Times",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-25T13:18:51Z",
-      "url": "https://www.premiumtimesng.com/regional/south-south-regional/934737-christmas-day-tragedy-19-dead-12-injured-in-stampede-at-rice-distribution-event.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/12/Cross-River-residents-at-the-scene-of-the-incident-1-e1798204637989.jpg",
-      "carried_by": [
-        "Premium Times"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 4,
-        "hidden words": 1,
-        "few outlets": 2,
-        "fresh": 1,
         "photo": 1
       },
       "found_by": "feed",

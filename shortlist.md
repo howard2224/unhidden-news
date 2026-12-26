@@ -1,6 +1,6 @@
-# Unhidden News shortlist 2026-12-25T23:54Z
+# Unhidden News shortlist 2026-12-26T05:42Z
 
-Made 2026-12-25T23:54:13Z by the rules in `pipeline/rules.json` (no AI). 30 of 165 new finds. Full instructions: `PICKS.md` on the `main` branch.
+Made 2026-12-26T05:42:27Z by the rules in `pipeline/rules.json` (no AI). 30 of 161 new finds. Full instructions: `PICKS.md` on the `main` branch.
 
 ## Your job: pick up to 12 stories, best first
 
@@ -55,15 +55,15 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 
 ## Candidates (rule rank order, most hidden first)
 
-### 1. Take the peace of Christmas into 2027 election, Mbah charges politicians
-- key: `20dbfe48a59e4da9`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-25T21:26:02Z
-- carried by: Premium Times
-- link: https://www.premiumtimesng.com/promoted/934857-take-the-peace-of-christmas-into-2027-election-mbah-charges-politicians.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2026/12/588b75f7-070d-4781-8b02-b8013a7609a0-e1798233789194.jpeg
-- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
+### 1. Sara Duterte must be the one to practice delicadeza — Castro
+- key: `c215f3d4af22d735`
+- source: Rappler (ground), beat World & Underreported, published 2026-12-26T05:37:53Z
+- carried by: Rappler
+- link: https://www.rappler.com/philippines/sara-duterte-must-practice-delicadeza-claire-castro/
+- photo: https://www.rappler.com/tachyon/2026/12/senate.jpeg
+- rule score: 10 (tier +4, hidden words +1, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
-- text: The governor urged Nigerians to rise above political, ethnic, and religious divides to embrace peaceful coexistence and love for one another. The post Take the peace of Christmas into 2027 election, Mbah charges politicians appeared first on Premium Times Nigeria .
+- text: Palace press officer Undersecretary Claire Castro also reacts to former vice president Sara Duterte’s rejection of reconciliation, saying President Marcos is not offering friendship anyway
 
 ### 2. “I Just See Cover-Up Here”: Trump Kept FBI Surveillance Violations Secret While Pushing to Extend Spy Law
 - key: `baa62db972290159`
@@ -75,27 +75,37 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The FBI violated a privacy safeguard untold times, said a secret court opinion that Trump refused to release despite a passed deadline. The post “I Just See Cover-Up Here”: Trump Kept FBI Surveillance Violations Secret While Pushing to Extend Spy Law appeared first on The Intercept .
 
-### 3. Court accuses Kwankwaso’s son, NDC supporters of holding officials hostage
-- key: `c1958b2c46ba9bb4`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-25T14:51:03Z
-- carried by: Premium Times
-- link: https://www.premiumtimesng.com/news/top-news/934761-court-accuses-kwankwasos-son-ndc-supporters-of-holding-officials-hostage.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2026/01/1001400987-e1769445266346.jpg
+### 3. 'Foreigners are people too': Latest local film explores migrant workers' plight through the big screen
+- key: `ecbcbc1edaaca3bb`
+- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-26T04:20:01Z
+- carried by: Malaysiakini
+- link: https://www.malaysiakini.com/news/917213-foreigners-are-people-too-latest-local-film-explores-migrant-workers-plight-through-the-big-screen
+- photo: https://s.malaysiakini.com/i/mKJU1MjPdICHZKJFepJrQt2ihaE=/900x0/filters:strip_exif()/file/attachments/orphans/tuntut12_770072.jpg
 - rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
-- text: The registrar, Illiyasu Mohammad, said Mr Kwankwaso and his entourage invaded the court’s offices and held officials hostage while demanding copies of the judgment barring the NDC from fielding a candidate in the 2027 Kano State governorship election. The post Court accuses Kwankwaso’s son, NDC supporters of holding officials hostage appeared first on Premium Times Nigeria .
+- text: Movie addresses issues such as migrant workers' rights, graft and others.
 
-### 4. Christmas Day Tragedy: 19 dead, 12 injured in stampede at rice distribution event
-- key: `a184b905e3f7be02`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-25T13:18:51Z
-- carried by: Premium Times
-- link: https://www.premiumtimesng.com/regional/south-south-regional/934737-christmas-day-tragedy-19-dead-12-injured-in-stampede-at-rice-distribution-event.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2026/12/Cross-River-residents-at-the-scene-of-the-incident-1-e1798204637989.jpg
-- rule score: 10 (tier +4, hidden words +1, few outlets +2, fresh +2, photo +1)
+### 4. [Vantage Point] JG Summit petrochem, Ayala’s IMI exits: PH industrial ambitions unravel
+- key: `6d79dac10b5f17ad`
+- source: Rappler (ground), beat World & Underreported, published 2026-12-26T01:50:36Z
+- carried by: Rappler
+- link: https://www.rappler.com/voices/thought-leaders/vantage-point-jg-summit-petrochem-ayala-imi-exits-ph-industrial-ambitions-unravel/
+- photo: https://www.youtube.com/embed/4GeUJrNNa94
+- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
-- text: The incident, which has been confirmed by the police, happened at the City Boy Movement Secretariat, Calabar, on Christmas Day. The post Christmas Day Tragedy: 19 dead, 12 injured in stampede at rice distribution event appeared first on Premium Times Nigeria .
+- text: When two conglomerates decide to step away, their choices warrant scrutiny as a referendum on the Philippines' manufacturing ambitions
 
-### 5. Police arrest four in separate fraud, gunrunning investigations
+### 5. Take the peace of Christmas into 2027 election, Mbah charges politicians
+- key: `20dbfe48a59e4da9`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-25T21:26:02Z
+- carried by: Premium Times
+- link: https://www.premiumtimesng.com/promoted/934857-take-the-peace-of-christmas-into-2027-election-mbah-charges-politicians.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2026/12/588b75f7-070d-4781-8b02-b8013a7609a0-e1798233789194.jpeg
+- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: The governor urged Nigerians to rise above political, ethnic, and religious divides to embrace peaceful coexistence and love for one another. The post Take the peace of Christmas into 2027 election, Mbah charges politicians appeared first on Premium Times Nigeria .
+
+### 6. Police arrest four in separate fraud, gunrunning investigations
 - key: `4123227b387f2ede`
 - source: Premium Times (ground), beat World & Underreported, published 2026-12-25T11:24:58Z
 - carried by: Premium Times
@@ -104,16 +114,6 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - rule score: 10 (tier +4, controversy words +2, few outlets +2, fresh +1, photo +1)
 - status: Unconfirmed until checked
 - text: The arrests followed investigations into allegations that two suspects defrauded a complainant of ₦10.25 million under the guise of providing spiritual interventions to attract wealth, while two others allegedly attempted to procure firearms for criminal activities The post Police arrest four in separate fraud, gunrunning investigations appeared first on Premium Times Nigeria .
-
-### 6. Education in 2026: Reforms take shape, challenges remain
-- key: `ced22a5d356135d6`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-25T02:42:12Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/917177-education-in-2026-reforms-take-shape-challenges-remain
-- photo: https://s.malaysiakini.com/i/gH9mvO6Y9ZrjKYc9Qylvdpt6eFQ=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2020/01/3a6c8f5f5e30f0732d3b89c96459dbb0.jpg
-- rule score: 10 (tier +4, controversy words +2, few outlets +2, fresh +1, photo +1)
-- status: Unconfirmed until checked
-- text: Despite progress, bullying cases and leaked exam papers marred Education Ministry's achievements.
 
 ### 7. ADC insists Atiku’s nomination stands despite court ruling on party leadership
 - key: `42dff4d4a616677b`
@@ -145,7 +145,87 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Intellectual property is supposed to incentivize creativity and innovation by allowing artists and inventors to make money off a limited-time exclusive right to their work. Today, copyright especially is used to limit expression rather than promote it. Copyright has become a quick, easy, and effective mechanism for censorship. And, more and more, it is used to discover the identity and personal information of critics. We at EFF will always fight for your right to speak and to not be retaliated against. A digital future without these freedoms would serve only the powerful. EFF pushes back against that future in the courts and legislatures, to defend everyone’s power to learn, speak up, share, and remake our common culture. There are a couple of ways that copyright claims are specifically used for unmasking, retaliation, and harassment, which we’ll continue to fight against. Wielding...
 
-### 10. When lavish private residence becomes prison: Who foots the bill for Najib's house arrest?
+### 10. Johari: Abiding by royal decree is an obligation
+- key: `f8937c579b697871`
+- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-26T05:16:53Z
+- carried by: Malaysiakini
+- link: https://www.malaysiakini.com/news/917219-johari-abiding-by-royal-decree-is-an-obligation
+- photo: https://s.malaysiakini.com/i/3LQDJjGsRDInTGfgG_Duycihejk=/900x0/filters:strip_exif()/file/attachments/orphans/56463534_908580.jpg
+- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: This comes after Umno leader Lokman chastised Johari for resuming cabinet duties.
+
+### 11. Banking system remains strong, depositors' savings safe: BNM
+- key: `3af36ce19e4538df`
+- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-26T04:36:32Z
+- carried by: Malaysiakini
+- link: https://www.malaysiakini.com/news/917217-banking-system-remains-strong-depositors-savings-safe-bnm
+- photo: https://s.malaysiakini.com/i/83SKvPom_bphzEyQ7I-MEtbyeNk=/900x0/filters:strip_exif()/file/1084/c3726315f17e9df2e098426de93b14a8.jpg
+- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Central bank says financial institutions are taking proactive measures to safeguard cybersecurity.
+
+### 12. Filipinos pick US, Japan as top allies in defending PH waters – Pulse survey
+- key: `457d8a10dafda042`
+- source: Rappler (ground), beat World & Underreported, published 2026-12-26T04:21:28Z
+- carried by: Rappler
+- link: https://www.rappler.com/philippines/united-states-japan-top-allies-defending-waters-pulse-asia-december-2026-survey/
+- photo: https://www.rappler.com/tachyon/2026/12/Screenshot-2026-12-26-at-11.55.27-AM.png
+- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: China ranks a low 9th in the Pulse Asia survey, with the highest support coming from respondents in Mindanao at 28% compared to only 8% in Balance Luzon
+
+### 13. Higher Education Ministry unaffected by minister's resignation, says deputy
+- key: `773582e2464347a4`
+- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-26T04:10:15Z
+- carried by: Malaysiakini
+- link: https://www.malaysiakini.com/news/917212-higher-education-ministry-unaffected-by-ministers-resignation-says-deputy
+- photo: https://s.malaysiakini.com/i/zb3wiFEwhZPnTT6GW4vzBzpDtp4=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/05/895e8bcac4204e97f0eea3316b59404a.jpg
+- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Ministry staff had already been briefed to ensure smooth operations, says Adam.
+
+### 14. Remembering Myca Ulpina, the 3-year-old killed in buy-bust under Duterte
+- key: `1431d5b304b9af30`
+- source: Rappler (ground), beat World & Underreported, published 2026-12-26T03:56:38Z
+- carried by: Rappler
+- link: https://www.rappler.com/people/newsmakers/memory-myca-ulpina-child-killed-duterte-drug-war/
+- photo: https://www.rappler.com/tachyon/2026/12/MYCA-ULPINA-DEC-19-2026.jpg
+- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: More than seven years after 3-year-old Kateleen Myca Ulpina was killed in Rodriguez, Rizal, her mother Lee wants people to remember her daughter beyond the circumstances of her death.
+
+### 15. Asyraf wants attacks on Johari to cease; Lokman expects eventual U-turn
+- key: `0c3c9b1ed9dffe78`
+- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-26T03:07:52Z
+- carried by: Malaysiakini
+- link: https://www.malaysiakini.com/news/917208-asyraf-wants-attacks-on-johari-to-cease-lokman-expects-eventual-u-turn
+- photo: https://s.malaysiakini.com/i/mk4hJW1b4uQIUPI65X83JaL1Ogo=/900x0/filters:strip_exif()/file/attachments/orphans/UMNOOnlined_169013.jpg
+- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Johari has come under fire from party colleagues for staying in government.
+
+### 16. Ex-justice secretary Hernando Perez dies at 87
+- key: `f272943414a6250e`
+- source: Rappler (ground), beat World & Underreported, published 2026-12-26T02:42:40Z
+- carried by: Rappler
+- link: https://www.rappler.com/people/obituary/former-justice-secretary-hernando-perez-dies/
+- photo: https://www.rappler.com/tachyon/2025/06/HERNANDO-PEREZ-JUNE-20-2025.jpg
+- rule score: 10 (tier +4, hidden words +1, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: (1st UPDATE) Perez was a former justice chief under the Arroyo administration, and a seasoned lawmaker from Batangas
+
+### 17. YOURSAY | Can AI do a better job than our politicians?
+- key: `9d5e4c4f63c3d7ab`
+- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-26T01:06:25Z
+- carried by: Malaysiakini
+- link: https://www.malaysiakini.com/news/917206-yoursay-can-ai-do-a-better-job-than-our-politicians
+- photo: https://s.malaysiakini.com/i/arVW2SifXHgy0QOtgMNYKXqleB0=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2023/12/5ba1d518eef72a57aa1e9f994a46efb1.jpg
+- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Even John Rambo admitted in the movie Rambo: First Blood, 'I am expendable'.
+
+### 18. When lavish private residence becomes prison: Who foots the bill for Najib's house arrest?
 - key: `7e6a0120041482a9`
 - source: Malaysiakini (ground), beat World & Underreported, published 2026-12-25T23:00:00Z
 - carried by: Malaysiakini
@@ -155,7 +235,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Ex-PM's Langgak Duta arrangement raises several important questions over costs, oversight and others.
 
-### 11. Israel Bombs Homes Near Gaza’s Holy Family Church on Christmas Eve
+### 19. Israel Bombs Homes Near Gaza’s Holy Family Church on Christmas Eve
 - key: `b6f1607f87d1bed5`
 - source: Drop Site News (investigative), beat World & Underreported, published 2026-12-25T22:12:39Z
 - carried by: Drop Site News
@@ -165,117 +245,27 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Over the past week alone, more than 40 Palestinians have been killed in Israeli attacks as a continued blockade leaves families exposed to the winter cold.
 
-### 12. Marcos speaks hope, Duterte rejects reconciliation | The wRap
-- key: `07c71b6e78e41a1a`
-- source: Rappler (ground), beat World & Underreported, published 2026-12-25T13:52:26Z
-- carried by: Rappler
-- link: https://www.rappler.com/video/daily-wrap/december-25-2026/
-- photo: https://www.youtube.com/embed/jx1FrRzxMfQ
-- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: Today's headlines: Bongbong & Sara, Pope Leo, Sarah & Matteo
-
-### 13. Labis-Bekok REE: DOE urged to hold public dialogue, justify deadline decision
-- key: `4ba1193bf7ca7dbf`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-25T12:00:00Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/917200-labis-bekok-ree-doe-urged-to-hold-public-dialogue-justify-deadline-decision
-- photo: https://s.malaysiakini.com/i/uOfAPTHs_V867Vu7VPnA9nzfAzM=/900x0/filters:strip_exif()/file/attachments/orphans/LabisREEEIAreportchart2026121909bigpix_575683.png
-- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: Group challenges reliance on ISO-certified procedures amid unresolved environmental concerns.
-
-### 14. Police arrest three vigilantes over man’s disappearance, death
-- key: `616f9d591173209c`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-25T09:42:52Z
+### 20. Court accuses Kwankwaso’s son, NDC supporters of holding officials hostage
+- key: `c1958b2c46ba9bb4`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-25T14:51:03Z
 - carried by: Premium Times
-- link: https://www.premiumtimesng.com/regional/north-central/934702-police-arrest-three-vigilantes-over-mans-disappearance-death.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2026/12/unnamed-6-1-1.jpg
+- link: https://www.premiumtimesng.com/news/top-news/934761-court-accuses-kwankwasos-son-ndc-supporters-of-holding-officials-hostage.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2026/01/1001400987-e1769445266346.jpg
 - rule score: 9 (tier +4, controversy words +1, few outlets +2, fresh +1, photo +1)
 - status: Unconfirmed until checked
-- text: Three suspected community vigilantes have been arrested over the alleged murder of a man in Omu-Aran, Kwara State, after police investigations into his disappearance led to the recovery of his remains The post Police arrest three vigilantes over man’s disappearance, death appeared first on Premium Times Nigeria .
+- text: The registrar, Illiyasu Mohammad, said Mr Kwankwaso and his entourage invaded the court’s offices and held officials hostage while demanding copies of the judgment barring the NDC from fielding a candidate in the 2027 Kano State governorship election. The post Court accuses Kwankwaso’s son, NDC supporters of holding officials hostage appeared first on Premium Times Nigeria .
 
-### 15. Oyo Chief Judge constitutes LG election petition tribunal
-- key: `2b0b5ec1547f7aad`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-25T09:37:19Z
+### 21. Christmas Day Tragedy: 19 dead, 12 injured in stampede at rice distribution event
+- key: `a184b905e3f7be02`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-25T13:18:51Z
 - carried by: Premium Times
-- link: https://www.premiumtimesng.com/regional/ssouth-west/934696-oyo-chief-judge-constitutes-lg-election-petition-tribunal.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2015/03/Nigeria_Oyo_State_map.png
-- rule score: 9 (tier +4, controversy words +1, few outlets +2, fresh +1, photo +1)
+- link: https://www.premiumtimesng.com/regional/south-south-regional/934737-christmas-day-tragedy-19-dead-12-injured-in-stampede-at-rice-distribution-event.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2026/12/Cross-River-residents-at-the-scene-of-the-incident-1-e1798204637989.jpg
+- rule score: 9 (tier +4, hidden words +1, few outlets +2, fresh +1, photo +1)
 - status: Unconfirmed until checked
-- text: He added that the composition of the election petition tribunal underscored OYSIEC's preparedness for the elections. The post Oyo Chief Judge constitutes LG election petition tribunal appeared first on Premium Times Nigeria .
+- text: The incident, which has been confirmed by the police, happened at the City Boy Movement Secretariat, Calabar, on Christmas Day. The post Christmas Day Tragedy: 19 dead, 12 injured in stampede at rice distribution event appeared first on Premium Times Nigeria .
 
-### 16. PM says no need to dissolve Parliament, govt still has majority support
-- key: `f20561ad13fbda3f`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-25T08:43:45Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/917196-pm-says-no-need-to-dissolve-parliament-govt-still-has-majority-mp-support
-- photo: https://s.malaysiakini.com/i/8I3Ozxs83lvDCxO6WvNHPwuPqEU=/900x0/filters:strip_exif()/file/attachments/orphans/jo1dd_310873.jpg
-- rule score: 9 (tier +4, controversy words +1, few outlets +2, fresh +1, photo +1)
-- status: Unconfirmed until checked
-- text: 'Calls to dissolve Parliament due to my firm stance on certain issues.'
-
-### 17. From Two Customers to Nationwide Reach: Trustlub marks 10 years of growth
-- key: `ef8dbeb102f726ad`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-25T07:14:55Z
-- carried by: Premium Times
-- link: https://www.premiumtimesng.com/promoted/934650-from-two-customers-to-nationwide-reach-trustlub-marks-10-years-of-growth.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2026/12/IMG_4171.jpeg
-- rule score: 9 (tier +4, controversy words +1, few outlets +2, fresh +1, photo +1)
-- status: Unconfirmed until checked
-- text: Trustlub Fluid Resources Limited which began as a small lubricant business in Port Harcourt, with just two employees and two customers, has grown into a Nigerian manufacturing conglomerate with over 330 employees, a nationwide distribution network and ambitious expansion plans. The post From Two Customers to Nationwide Reach: Trustlub marks 10 years of growth appeared first on Premium Times Nigeria .
-
-### 18. 'Sabah's status is settled' - Wisma Putra rebuffs Manila's renewed claim
-- key: `fc04ddd1fa370f09`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-25T02:57:07Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/917178-sabahs-status-is-settled-wisma-putra-rebuffs-manilas-renewed-claim
-- photo: https://s.malaysiakini.com/i/s7_nbFDH-0s8YAfdhl1UU8fGfwE=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2024/07/62cba6f3ed9ac7f1ac77029dfb656db0.jpg
-- rule score: 9 (tier +4, controversy words +1, few outlets +2, fresh +1, photo +1)
-- status: Unconfirmed until checked
-- text: Putrajaya asserts its right to enforce Malaysian laws following the jailing of seven Filipinos.
-
-### 19. 2027 Politics Watch: ADC’s legal battle, Obi’s unanswered asset questions, Damagum’s Tinubu pledge
-- key: `cb4910039e0e7bb5`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-24T17:05:47Z
-- carried by: Premium Times
-- link: https://www.premiumtimesng.com/news/headlines/934582-2027-politics-watch-adcs-legal-battle-obis-unanswered-asset-questions-damagums-tinubu-pledge.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2026/12/Nigerian-Leaders-with-ADC-Logo.png
-- rule score: 9 (tier +4, controversy words +2, few outlets +2, photo +1)
-- status: Unconfirmed until checked
-- text: The Court of Appeal judgement on Wednesday leaves unresolved who can lawfully administer the ADC and oversee the formation of a new leadership. Company records cited by PREMIUM TIMES indicate that Peter Obi remained a UK company director more than two years after becoming governor. The post 2027 Politics Watch: ADC’s legal battle, Obi’s unanswered asset questions, Damagum’s Tinubu pledge appeared first on Premium Times Nigeria .
-
-### 20. Lagos APC criticises Obi over response to PREMIUM TIMES’ asset declaration findings
-- key: `5f997d28a44b163f`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-24T12:46:29Z
-- carried by: Premium Times
-- link: https://www.premiumtimesng.com/news/more-news/934556-lagos-apc-criticises-obi-over-response-to-premium-times-asset-declaration-findings.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2026/05/Peter-Obi.webp
-- rule score: 9 (tier +4, hidden words +1, controversy words +1, few outlets +2, photo +1)
-- status: Unconfirmed until checked
-- text: Mr Obi’s press conference failed to directly address PREMIUM TIMES’ investigation findings of declarations of fake accounts and undisclosed overseas businesses. The post Lagos APC criticises Obi over response to PREMIUM TIMES’ asset declaration findings appeared first on Premium Times Nigeria .
-
-### 21. Court remands couple for alleged murder of mother, 71
-- key: `1699cd80b0952faa`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-24T11:05:21Z
-- carried by: Premium Times
-- link: https://www.premiumtimesng.com/news/top-news/934551-court-remands-couple-for-alleged-murder-of-mother-71.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2026/12/The-couple-remanded-for-murder-PHOTO-Police-in-Enugu-e1798110271566.jpg
-- rule score: 9 (tier +4, controversy words +2, few outlets +2, photo +1)
-- status: Unconfirmed until checked
-- text: The defendants were arraigned on 23 December before the Enugu North Magistrate Court on charges bordering on conspiracy, murder and stealing The post Court remands couple for alleged murder of mother, 71 appeared first on Premium Times Nigeria .
-
-### 22. Christmas Open Thread: What Is Your Family Using AI For?
-- key: `8552b0879574b9ad`
-- source: 404 Media (investigative), beat Science & Tech, published 2026-12-25T17:24:22Z
-- carried by: 404 Media
-- link: https://www.404media.co/christmas-open-thread-what-is-your-family-using-ai-for/
-- photo: https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/lia-bekyan-_f5wnODUooU-unsplash.jpg
-- rule score: 8 (tier +3, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: Let us know about your holiday conversations about AI!
-
-### 23. Got a New Phone? Here’s How to Melt Your Old One With Thermite
+### 22. Got a New Phone? Here’s How to Melt Your Old One With Thermite
 - key: `9005d7ad8355237a`
 - source: The Intercept (investigative), beat Money & Power, published 2026-12-25T11:00:00Z
 - carried by: The Intercept
@@ -284,6 +274,16 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - rule score: 7 (tier +3, few outlets +2, fresh +1, photo +1)
 - status: Unconfirmed until checked
 - text: We tested several ways to remove personal information from old phones, including resetting the devices and melting them with thermite. The post Got a New Phone? Here’s How to Melt Your Old One With Thermite appeared first on The Intercept .
+
+### 23. Christmas Open Thread: What Is Your Family Using AI For?
+- key: `8552b0879574b9ad`
+- source: 404 Media (investigative), beat Science & Tech, published 2026-12-25T17:24:22Z
+- carried by: 404 Media
+- link: https://www.404media.co/christmas-open-thread-what-is-your-family-using-ai-for/
+- photo: https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/lia-bekyan-_f5wnODUooU-unsplash.jpg
+- rule score: 7 (tier +3, few outlets +2, fresh +1, photo +1)
+- status: Unconfirmed until checked
+- text: Let us know about your holiday conversations about AI!
 
 ### 24. Hegseth Picks Loyalist Who Called Abortion “Demonic Human Sacrifice” to Run Pentagon Religious Office
 - key: `27efee8db7b366d5`

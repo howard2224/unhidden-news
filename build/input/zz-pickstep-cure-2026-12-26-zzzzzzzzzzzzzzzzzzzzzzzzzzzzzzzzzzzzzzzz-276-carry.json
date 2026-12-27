@@ -1,0 +1,34 @@
+{
+ "data": {
+  "articles": [
+   {
+    "aim_attention": false,
+    "beat": "Courts & Filings",
+    "commentary": "Over a year in detention, as a legal resident, with no bond hearing. The judge's order puts the burden where it belongs: the government must prove danger or flight risk, clearly, or let him go. A year of a man's life should never rest on an untested say-so.",
+    "country": "United States",
+    "covered_by": "Cuba Headlines",
+    "created_at": "2026-12-07T18:14:17.494Z",
+    "fetched_at": "2026-12-07T18:14:17.494Z",
+    "headline": "Federal judge orders a bond hearing within 30 days for Antonio Companioni, a legal resident held by ICE for over a year, or his immediate release",
+    "id": 276,
+    "image_alt": "Image accompanying the story: Federal judge orders a bond hearing within 30 days for Antonio Companioni, a legal resident held by ICE for over a year, or his immediate release",
+    "image_credit": "&#xA9; CiberCuba",
+    "image_url": "https://cdn0.celebritax.com/sites/default/files/styles/watermark_100/public/1796598541-cubano-nacido-ucrania-residente-permanente-eeuu-consigue-audiencia-fianza-tras-ano.jpg",
+    "importance": 8,
+    "is_blindspot": true,
+    "mark": "Proven",
+    "meta_description": null,
+    "missed_groups": "Asian outlets, Russian state outlets, Middle Eastern & Turkish outlets, African outlets, Latin American outlets, Global South outlets, Witness / firsthand sources, Local newsrooms",
+    "picked_date": "2026-12-07",
+    "published_date": "2026-12-03",
+    "region_group": "Western",
+    "site_pick": true,
+    "source_name": "Cuba Headlines",
+    "source_type": "outlet",
+    "source_url": "https://www.cubaheadlines.com/articles/347561",
+    "summary": "Judge Rebecca L. Pennell, in an order dated December 3 and filed December 4 in the Eastern District of California, partially granted Antonio Companioni's habeas petition. Companioni, a legal resident held by ICE for over a year at Mesa Verde in Bakersfield, gets a bond hearing within 30 days or his immediate release, and the government must prove danger or flight risk by clear and convincing evidence.",
+    "verification_note": "Could not be checked to the current standard: this story carries a Proven mark from the earlier feed, where its report named a primary source, but the receipt itself has not been re-checked here. Treat that mark as Cuba Headlines's claim, not our check — open the source link and check the receipt yourself."
+   }
+  ]
+ }
+}

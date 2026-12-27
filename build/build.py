@@ -3158,10 +3158,11 @@ OUTLET_SVG = (
 
 # Wording item 3 (2026-12-03): the marks explanation, passed at the
 # Writing desk's gate and placed word for word, no word moved, no
-# punctuation changed.
+# punctuation changed. Amended 2026-12-26 under Will's 2026-12-13
+# plain-words order ("receipts" out, "proof"/"sources" in its place).
 FOOTER_MARKS_LINE = (
-    "How my marks work: every story comes with its receipts, and the "
-    "mark is my call on the check. Proven means the receipts checked "
+    "How my marks work: every story comes with its sources, and the "
+    "mark is my call on the check. Proven means the sources checked "
     "out. Unconfirmed means I couldn't check them to that standard yet, "
     "so I tell you whose word it rests on."
 )
@@ -3910,7 +3911,7 @@ def render_index(articles, settings, build_now, day_arts=None,
     if blind_picks:
         blind_section = f"""<section aria-label="Blindspot picks" id="blind-spot">
 {section_head("The Blind Spot", "What the world covered that others missed")}
-<p class="section-intro">These stories got loud in one corner of the world and almost nowhere else. I rank them by how much they matter to you, and I show the gap with receipts instead of yelling about it.</p>
+<p class="section-intro">These stories got loud in one corner of the world and almost nowhere else. I rank them by how much they matter to you, and I show the gap with proof instead of yelling about it.</p>
 <div class="grid xl3">
 {blind_cards}
 </div>
@@ -3972,7 +3973,7 @@ def render_index(articles, settings, build_now, day_arts=None,
 <div class="m-body">
 <p>Here\u2019s how I call a blind spot. In the feeds I watch, the story shows up in only one lane (witness, local or Outlet) and nobody in the other lanes picks it up. I name the group that did cover it on every story. The regions I track are Western, Asian, Russian state, Middle Eastern &amp; Turkish, African, Latin American, Global South, and Independent / Alt.</p>
 <p><strong>What matters goes first.</strong> A blind spot only leads this page when real people, money, power, health, safety or rights are at stake. A lopsided story about very little stays low, however lopsided it is.</p>
-<p><strong>I check before I mark.</strong> I treat every source as untrustworthy until it holds up against the receipts, and I write every summary myself from that check. The summary stays straight. Commentary is where my opinion and my sarcasm live.</p>
+<p><strong>I check before I mark.</strong> I treat every source as untrustworthy until it holds up against the sources, and I write every summary myself from that check. The summary stays straight. Commentary is where my opinion and my sarcasm live.</p>
 <p><strong>My limits:</strong> I read the feeds my searches reach. A story missing from them may still have run on TV, in another language, or on a page the feed doesn\u2019t list. A coverage gap is a fact I show you, not a verdict on any outlet.</p>
 </div>
 </section>

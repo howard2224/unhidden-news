@@ -2780,7 +2780,7 @@
    1280,
    720
   ],
-  "url": "https://zmina.info/wp-content/uploads/2024/02/harkiv_fire_ataka.jpg"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Destructions%20in%20Kivsharivka%20after%20Russian%20attack,%202025-03-01%20(01).jpg?width=1280"
  },
  "924": {
   "card": [
@@ -2825,5 +2825,60 @@
    720
   ],
   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/An%20ICE%20ERO%20officer%20monitors%20a%20detention%20facility%20in%20Buffalo%2C%20NY%20(50044150518).jpg?width=1280"
+ },
+ "962": {
+  "card": [
+   900,
+   600
+  ],
+  "head": [
+   1280,
+   720
+  ],
+  "url": "https://image.theregister.com/254465.jpg?imageId=254465&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683"
+ },
+ "964": {
+  "card": [
+   900,
+   600
+  ],
+  "head": [
+   1280,
+   720
+  ],
+  "url": "https://www.middleeasteye.net/sites/default/files/images-story/AFP__20261101__D63C9YJ__v1__HighRes__PalestinianIsraelConflictWestBank%20%281%29.jpg"
+ },
+ "966": {
+  "card": [
+   900,
+   600
+  ],
+  "head": [
+   1280,
+   720
+  ],
+  "url": "https://www.middleeasteye.net/sites/default/files/images-story/Pakistan%E2%80%99s%20Prime%20Minister%20Shehbaz%20Sharif%20arrives%20to%20address%20the%2081st%20UN%20General%20Assembly%20in%20New%20York%2C%2025%20September%202026%20%28Leonardo%20Munoz%20AFP%29.jpg"
+ },
+ "967": {
+  "card": [
+   900,
+   600
+  ],
+  "head": [
+   1280,
+   720
+  ],
+  "url": "https://image-service.radiocms.mwcradio.com/resize/1200/https://storage.googleapis.com/media.mwcradio.com/mimesis/2026-12/26/2026-12-26T084842Z_1_LYNXMPEMBP03T_RTROPTP_3_HEALTH-EBOLA-CONGO.JPG?upscale=False"
+ },
+ "971": {
+  "card": [
+   900,
+   600
+  ],
+  "head": [
+   1280,
+   720
+  ],
+  "url": "https://www.middleeasteye.net/sites/default/files/images-story/An%20Iraqi%20army%20armoured%20vehicle%20is%20deployed%20near%20the%20Tigris%20River%20to%20protect%20the%20US%20embassy%20in%20Baghdad%E2%80%99s%20fortified%20Green%20Zone%2C%208%20March%202026%20%28Ahmad%20al-Rubaye%20AFP%29.jpg"
  }
 }

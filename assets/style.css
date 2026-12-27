@@ -196,7 +196,7 @@ figure.story-img figcaption{margin-top:6px;font-size:12px;color:var(--dim)}
 .coverage .lane-labels b{font-weight:600;color:var(--body)}
 .coverage .cov-line{margin-top:6px}
 
-/* Bolt's Take: the ink panel (lead form) and the ruled column (feed form) */
+/* Commentary: the ink panel (lead form) and the ruled column (feed form) */
 .take-lead{background:var(--ink);color:#fff;padding:14px 16px}
 .take-lead .tk-kicker,.take-feed .tk-kicker{font-size:12px;font-weight:700;
   letter-spacing:.14em;text-transform:uppercase;color:var(--accent);

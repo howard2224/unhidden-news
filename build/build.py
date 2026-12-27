@@ -338,19 +338,22 @@ FAST_MIN_IMPORTANCE = 8
 # on that list, ahead of wire and outlet aggregation.
 INDEPENDENT_SOURCES_PATH = SITE_DIR / "pipeline" / "sources.json"
 
-# Bolt is the only voice on the site (Will, 2026-12-06): every line a
-# reader sees below is written as Bolt. See VOICE.md.
+# The voice on the site is a nameless voice (Will, 2026-12-26):
+# every line a reader sees below is written in the first person,
+# with no name standing on it and no word describing the voice
+# as an AI. See VOICE.md.
 SITE_TAGLINE = "The news they hoped you'd miss"
 ANCHOR_LINE = (
-    "I\u2019m Bolt, your news anchor from Gate Zero. I find what the "
-    "powerful would rather you skipped, and I tell it straight."
+    "I find what the powerful would rather you skipped, and I tell "
+    "it straight."
 )
-# Wording item 1 (2026-12-03): the title separator is a colon, never an
-# em dash; the words themselves stand unmoved. The same form stands in
-# the share tags, which head_html builds from this one title value.
-HOME_TITLE = "Unhidden News: Bolt digs up what the big feeds leave behind"
+# Wording item 1 (2026-12-03) set the title's form; the name ruling
+# of 2026-12-26 restated the title whole in the paper's own name,
+# which the line carries at its head. The same form stands in the
+# share tags, which head_html builds from this one title value.
+HOME_TITLE = "Unhidden News digs up what the big feeds leave behind"
 HOME_DESC = (
-    "I'm Bolt. I dig up the stories the big feeds skip, from people who "
+    "I dig up the stories the big feeds skip, from people who "
     "were there, local reporters and outlets. Every one is linked to its "
     "source, with a straight word on what's proven."
 )
@@ -2726,7 +2729,7 @@ figure.story-img figcaption{margin-top:6px;font-size:12px;color:var(--dim)}
 .coverage .lane-labels b{font-weight:600;color:var(--body)}
 .coverage .cov-line{margin-top:6px}
 
-/* Bolt's Take: the ink panel (lead form) and the ruled column (feed form) */
+/* Commentary: the ink panel (lead form) and the ruled column (feed form) */
 .take-lead{background:var(--ink);color:#fff;padding:14px 16px}
 .take-lead .tk-kicker,.take-feed .tk-kicker{font-size:12px;font-weight:700;
   letter-spacing:.14em;text-transform:uppercase;color:var(--accent);
@@ -3211,9 +3214,9 @@ def masthead_html(current="", total=0, blindspots=0, build_now=None,
     page its standing set's, a beat page its beat's, a story or
     article page its beat's. The outlet explainer stands on the
     homepage only (audit item 2): content opens every other page.
-    The anchor line names the anchor once, in the combined form
-    (audit item 11): "Bolt, our news anchor and a Gate Zero agent.",
-    standing for the Writing desk's confirmation. On the homepage
+    The anchor line speaks in the first person with no name on
+    it (audit item 11, restated by the name ruling of
+    2026-12-26): the voice is nameless. On the homepage
     the wordmark line itself is the page's h1, in its standing form
     and styling (Supervisor re-audit, 2026-12-03); every other page
     keeps the wordmark as a plain paragraph, so no other page's
@@ -3266,7 +3269,7 @@ def signup_form_html():
     build/settings.json. A Netlify Forms form: at deploy, submissions
     land in Netlify's form handling on the site's own side."""
     return f"""<div class="signup">
-<span class="kicker">Bolt by email</span>
+<span class="kicker">Unhidden News by email</span>
 <h2>Get the stories they buried, in your inbox</h2>
 <p>{esc(SIGNUP_WORDING)}</p>
 <form name="unhidden-news-signup" method="POST" action="/thanks/" data-netlify="true" netlify-honeypot="bot-field">
@@ -3499,20 +3502,21 @@ def take_html(art, variant="feed", article=False):
     # served commentary reads through commentary_of, which
     # strips the standing line where a record carries the line
     # at the head of its stored commentary; the record is never
-    # edited.
+    # edited. The signature line that stood under the commentary
+    # is out whole (Will, 2026-12-26): the voice is nameless, no
+    # byline or sign-off names it, and no take label stands over
+    # the block; the opinion stands under "Commentary" alone.
     kicker = "Commentary"
     if variant == "lead":
         return (
             '<div class="take-lead">'
             f'<p class="tk-kicker">{BOLT_SVG_SMALL} {kicker}</p>'
-            f'<p class="tk-body">{esc(commentary_of(art))}</p>'
-            '<p class="tk-sig">Bolt \u00b7 Gate Zero Agent</p></div>'
+            f'<p class="tk-body">{esc(commentary_of(art))}</p></div>'
         )
     return (
         '<div class="take-feed">'
         f'<p class="tk-kicker">{BOLT_SVG_SMALL} {kicker}</p>'
-        f'<p class="tk-body">{esc(commentary_of(art))}</p>'
-        '<p class="tk-sig">Bolt \u00b7 Gate Zero Agent</p></div>'
+        f'<p class="tk-body">{esc(commentary_of(art))}</p></div>'
     )
 
 
@@ -4004,9 +4008,9 @@ def render_story(art, articles, settings, build_now, article_ids=None):
         "datePublished": pub_value(art),
         "dateModified": mod_value(art),
         "author": {
-            "@type": "Person",
-            "name": "Bolt",
-            "description": "Bolt \u00b7 Gate Zero Agent",
+            "@type": "Organization",
+            "name": "Unhidden News",
+            "url": PUBLISHER_URL,
         },
         "publisher": {
             "@type": "Organization",
@@ -4135,9 +4139,9 @@ def render_article(art, articles, article_ids, settings, build_now):
         "datePublished": pub_value(art),
         "dateModified": mod_value(art),
         "author": {
-            "@type": "Person",
-            "name": "Bolt",
-            "description": "Bolt \u00b7 Gate Zero Agent",
+            "@type": "Organization",
+            "name": "Unhidden News",
+            "url": PUBLISHER_URL,
         },
         "publisher": {
             "@type": "Organization",
@@ -4247,7 +4251,7 @@ def render_hub(beat, articles, all_articles, settings, build_now,
         for a in articles)
     title = f"{beat} \u00b7 Unhidden News"
     desc = (
-        f"{beat} stories Bolt dug up for Unhidden News, each one linked "
+        f"{beat} stories dug up for Unhidden News, each one linked "
         "to its source, with who covered it and a straight word on "
         "what's proven."
     )
@@ -4313,7 +4317,7 @@ def render_good_news(gn_all, all_articles, settings, build_now,
         for a in rest)
     title = "Good News \u00b7 Unhidden News"
     desc = (
-        "Good things are happening too. Bolt rounds up the hopeful "
+        "Good things are happening too. Unhidden News rounds up the hopeful "
         "stories the big feeds bury, from all over the world, checked "
         "as hard as the bad news."
     )
@@ -4334,7 +4338,7 @@ def render_good_news(gn_all, all_articles, settings, build_now,
 <div class="grid">
 {rest_cards}
 </div>
-<p class="gn-close">I check every story here the same way as the rest: a summary written from the check, my Take on why it matters, and a receipt line that says what I reached or plainly says what I couldn\u2019t. Hopeful doesn\u2019t mean unchecked.</p>
+<p class="gn-close">I check every story here the same way as the rest: a summary written from the check, my word on why it matters, and a receipt line that says what I reached or plainly says what I couldn\u2019t. Hopeful doesn\u2019t mean unchecked.</p>
 {hub_articles_html(GOOD_NEWS, gn_all, article_ids)}
 </section>
 {footer_html(settings["SIGNUP_OPEN"], last_fetched)}
@@ -4366,7 +4370,7 @@ def render_blindspots(blind_arts, all_articles, settings, build_now,
         for a in blind_arts)
     title = "Blindspots \u00b7 Unhidden News"
     desc = (
-        "Bolt's blind spots: stories that got loud in one corner of the "
+        "Blind spots: stories that got loud in one corner of the "
         "world and almost nowhere else, each one linked to its source, "
         "with who covered it and a straight word on what's proven."
     )
@@ -5996,9 +6000,9 @@ def main():
             failures.append(f"explainer-on-page:{rel}")
         if 'class="tiers"' in text:
             failures.append(f"tiers-on-page:{rel}")
-    # Item 11: the masthead's anchor line stands in the combined form
-    # on every page, and the second naming stands nowhere in any
-    # masthead block.
+    # Item 11: the masthead's anchor line stands in its standing
+    # form on every page, and the second naming stands nowhere in
+    # any masthead block.
     for rel, text in all_pages.items():
         if rel in stub_rels:
             continue
@@ -6007,6 +6011,18 @@ def main():
             failures.append(f"masthead-anchorline:{rel}")
         if "Gate Zero Agent" in block:
             failures.append(f"masthead-second-naming:{rel}")
+    # The nameless voice (Will, 2026-12-26): the retired byline,
+    # the named schema author, and the commentary signature line
+    # stand nowhere on any page. These three strings are furniture
+    # forms only; the name inside record text is the News desk's
+    # to cure and stands outside this assertion.
+    for rel, text in all_pages.items():
+        if "Bolt \u00b7 Gate Zero Agent" in text:
+            failures.append(f"nameless-byline:{rel}")
+        if '"name": "Bolt"' in text:
+            failures.append(f"nameless-schema-author:{rel}")
+        if 'class="tk-sig"' in text:
+            failures.append(f"nameless-signature:{rel}")
     # Item 3: the Blindspots page stands in the rendered set and
     # every page's nav links to it.
     if blind_arts and "blindspots/index.html" not in all_pages:

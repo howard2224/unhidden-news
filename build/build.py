@@ -4464,6 +4464,40 @@ def feed_pub_dt(art, ledger_dates=None):
     return None
 
 
+def news_pub_dt(art, ledger_dates=None):
+    """The story's news-sitemap moment (the GAP 9 cure,
+    2026-12-26): when the story's publication on this site
+    was completed. The record's publish value can predate
+    this site by days -- a story the ledger admitted today
+    may carry a record date from the day its source ran it
+    (story 917: record date 2026-12-24, admitted 2026-12-26;
+    story 736: record date 2026-12-19, admitted 2026-12-26)
+    -- so a two-day window keyed on the record date alone
+    drops every late-admitted story, and once the last
+    same-day batch ages past the window the build writes an
+    empty news sitemap while the site itself stands full.
+    The moment is the latest of the three standings the
+    record gives for the story standing published: its
+    publish value, its created_at, and the publish ledger's
+    admission day. Each standing is fixed, so the moment
+    never rolls forward on a later build: a story leaves
+    the window two days after the last of them, exactly as
+    a same-day story does. None where no road lands, and
+    such a story stands outside the window."""
+    candidates = []
+    for value in (pub_value(art), art.get("created_at")):
+        dt = parse_dt(value)
+        if dt is not None:
+            candidates.append(dt)
+    if ledger_dates:
+        dt = parse_dt(
+            ledger_dates.get(art["id"])
+            or ledger_dates.get(str(art["id"])) or "")
+        if dt is not None:
+            candidates.append(dt)
+    return max(candidates) if candidates else None
+
+
 def reader_date(art, ledger_dates=None):
     """The story's date as a reader meets it, in the MetaLine's
     short form ("Nov 25, 2026"): the visible date (cure,
@@ -4528,7 +4562,7 @@ def render_feed(articles, article_ids=None, ledger_dates=None):
 
 
 def render_sitemaps(articles, beats_with_counts, build_now,
-                    article_ids=None):
+                    article_ids=None, ledger_dates=None):
     article_ids = article_ids or set()
     entries = [(f"{BASE_URL}/", mod_value(articles[0]))]
     for beat in BEAT_ORDER:
@@ -4565,12 +4599,14 @@ def render_sitemaps(articles, beats_with_counts, build_now,
     ]
     news_count = 0
     for art in articles:
-        dt = parse_dt(pub_value(art))
+        dt = news_pub_dt(art, ledger_dates)
         if dt is None or dt < window_start:
             continue
         # One entry per story inside the window, at its canonical
         # address (the one URL shape, MOVE 2, 2026-12-03),
-        # carrying the publication date its own schema states.
+        # carrying the publication date of its news moment
+        # (news_pub_dt: the moment its publication on this
+        # site was completed, the GAP 9 cure, 2026-12-26).
         news_lines.append(
             "<url>"
             f"<loc>{canonical_url_for(art, article_ids)}</loc>"
@@ -4578,7 +4614,7 @@ def render_sitemaps(articles, beats_with_counts, build_now,
             "<news:name>Unhidden News</news:name>"
             "<news:language>en</news:language>"
             "</news:publication>"
-            f"<news:publication_date>{iso_full(pub_value(art))}</news:publication_date>"
+            f"<news:publication_date>{dt.strftime('%Y-%m-%dT%H:%M:%S+00:00')}</news:publication_date>"
             f"<news:title>{esc(headline_of(art))}</news:title>"
             "</news:news></url>"
         )
@@ -4926,7 +4962,8 @@ def main():
         render_feed(articles, article_ids, ledger_dates),
         encoding="utf-8")
     sitemap, news_sitemap, sitemap_entries, news_count = render_sitemaps(
-        articles, beats_with_counts, build_now, article_ids)
+        articles, beats_with_counts, build_now, article_ids,
+        ledger_dates)
     (SITE_DIR / "sitemap.xml").write_text(sitemap, encoding="utf-8")
     (SITE_DIR / "news-sitemap.xml").write_text(news_sitemap, encoding="utf-8")
     (SITE_DIR / "robots.txt").write_text(render_robots(), encoding="utf-8")
@@ -5733,7 +5770,7 @@ def main():
     window_start = build_now - timedelta(days=2)
     news_window = []
     for a in articles:
-        _dt = parse_dt(pub_value(a))
+        _dt = news_pub_dt(a, ledger_dates)
         if _dt is not None and _dt >= window_start:
             news_window.append(a)
     if news_sitemap.count("/stories/") != sum(

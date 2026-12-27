@@ -1,9 +1,9 @@
 {
-  "shortlist_id": "2026-12-27T07:18Z",
-  "made_at": "2026-12-27T07:18:41Z",
+  "shortlist_id": "2026-12-27T08:43Z",
+  "made_at": "2026-12-27T08:43:07Z",
   "pick_count": 12,
   "how_to_pick": "Read PICKS.md on the main branch. Pick up to pick_count stories, best first, write picks.json on the news-picks branch, add a line to PICKS-LOG.md there, push.",
-  "candidate_count": 118,
+  "candidate_count": 114,
   "candidates": [
     {
       "key": "eb7beb9344ac301c",
@@ -52,6 +52,34 @@
         "controversy words": 3,
         "few outlets": 2,
         "fresh": 1,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "5c1e12ed70447b3d",
+      "title": "Sotto: Ex-OVP admin must answer for P70.2-million disallowances",
+      "text": "Vice President Tito Sotto says disallowed funds and other issues must be addressed so his new office can start on a clean slate",
+      "source": "Rappler",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-27T08:22:19Z",
+      "url": "https://www.rappler.com/philippines/tito-sotto-says-ex-ovp-admin-must-answer-disallowances/",
+      "image_url": "https://www.rappler.com/tachyon/2026/12/tito-sotto-December-23-2026-2.jpg",
+      "carried_by": [
+        "Rappler"
+      ],
+      "rule_score": 10,
+      "why_ranked": {
+        "tier": 4,
+        "controversy words": 1,
+        "few outlets": 2,
+        "fresh": 2,
         "photo": 1
       },
       "found_by": "feed",
@@ -555,34 +583,6 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "53e59b10acaa213b",
-      "title": "Kukah tackles leaders for poverty, corruption, urges voters to choose wisely",
-      "text": "Bishop Matthew Hassan Kukah has criticised Nigeria’s political leadership over poverty, corruption and poor governance, urging politicians to serve citizens and voters to protect democracy ahead of the 2027 elections The post Kukah tackles leaders for poverty, corruption, urges voters to choose wisely appeared first on Premium Times Nigeria .",
-      "source": "Premium Times",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-26T08:28:13Z",
-      "url": "https://www.premiumtimesng.com/news/top-news/934896-kukah-tackles-leaders-for-poverty-corruption-urges-voters-to-choose-wisely.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2025/04/Add-a-subheading-scaled.jpg",
-      "carried_by": [
-        "Premium Times"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 4,
-        "controversy words": 1,
-        "few outlets": 2,
-        "fresh": 1,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
       "key": "4123227b387f2ede",
       "title": "Police arrest four in separate fraud, gunrunning investigations",
       "text": "The arrests followed investigations into allegations that two suspects defrauded a complainant of ₦10.25 million under the guise of providing spiritual interventions to attract wealth, while two others allegedly attempted to procure firearms for criminal activities The post Police arrest four in separate fraud, gunrunning investigations appeared first on Premium Times Nigeria .",
@@ -600,6 +600,33 @@
         "tier": 4,
         "controversy words": 2,
         "few outlets": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "517cae5fa534e9b4",
+      "title": "Donate to ICIJ",
+      "text": "Support our journalism.",
+      "source": "ICIJ",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": null,
+      "url": "https://www.icij.org/donate/",
+      "image_url": "https://media.icij.org/uploads/2023/12/Give.jpg",
+      "carried_by": [
+        "ICIJ"
+      ],
+      "rule_score": 8,
+      "why_ranked": {
+        "tier": 3,
+        "few outlets": 2,
+        "fresh": 2,
         "photo": 1
       },
       "found_by": "feed",
@@ -664,23 +691,23 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "517cae5fa534e9b4",
-      "title": "Donate to ICIJ",
-      "text": "Support our journalism.",
-      "source": "ICIJ",
+      "key": "b03d115b5af2886d",
+      "title": "Lame Ducks Rush Through AI Data Center Approvals After Losing Their Seats",
+      "text": "“The election happened. It was obviously in many ways related to data centers. And for these folks to be doing this is very inappropriate.” The post Lame Ducks Rush Through AI Data Center Approvals After Losing Their Seats appeared first on The Intercept .",
+      "source": "The Intercept",
       "source_kind": "investigative",
       "beat": "Money & Power",
-      "published": null,
-      "url": "https://www.icij.org/donate/",
-      "image_url": "https://media.icij.org/uploads/2023/12/Give.jpg",
+      "published": "2026-12-26T11:00:00Z",
+      "url": "https://theintercept.com/2026/12/26/ai-data-center-permits-tax-breaks/",
+      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2305949982-e1797358427525.jpg?fit=7317%2C3660",
       "carried_by": [
-        "ICIJ"
+        "The Intercept"
       ],
-      "rule_score": 8,
+      "rule_score": 7,
       "why_ranked": {
         "tier": 3,
         "few outlets": 2,
-        "fresh": 2,
+        "fresh": 1,
         "photo": 1
       },
       "found_by": "feed",
@@ -707,33 +734,6 @@
       "why_ranked": {
         "tier": 2,
         "controversy words": 1,
-        "few outlets": 2,
-        "fresh": 1,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "b03d115b5af2886d",
-      "title": "Lame Ducks Rush Through AI Data Center Approvals After Losing Their Seats",
-      "text": "“The election happened. It was obviously in many ways related to data centers. And for these folks to be doing this is very inappropriate.” The post Lame Ducks Rush Through AI Data Center Approvals After Losing Their Seats appeared first on The Intercept .",
-      "source": "The Intercept",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-26T11:00:00Z",
-      "url": "https://theintercept.com/2026/12/26/ai-data-center-permits-tax-breaks/",
-      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2305949982-e1797358427525.jpg?fit=7317%2C3660",
-      "carried_by": [
-        "The Intercept"
-      ],
-      "rule_score": 7,
-      "why_ranked": {
-        "tier": 3,
         "few outlets": 2,
         "fresh": 1,
         "photo": 1

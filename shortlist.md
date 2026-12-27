@@ -1,6 +1,6 @@
-# Unhidden News shortlist 2026-12-27T07:18Z
+# Unhidden News shortlist 2026-12-27T08:43Z
 
-Made 2026-12-27T07:18:41Z by the rules in `pipeline/rules.json` (no AI). 30 of 118 new finds. Full instructions: `PICKS.md` on the `main` branch.
+Made 2026-12-27T08:43:07Z by the rules in `pipeline/rules.json` (no AI). 30 of 114 new finds. Full instructions: `PICKS.md` on the `main` branch.
 
 ## Your job: pick up to 12 stories, best first
 
@@ -75,7 +75,17 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The Atiku Media Office questioned the treatment of opposition politicians by anti-corruption agencies and demanded an update on investigations involving politicians who have defected to the ruling APC The post Atiku accuses Tinubu of using EFCC against opposition, demands update on Okowa probe appeared first on Premium Times Nigeria .
 
-### 3. GPS willing to take more ministerial posts, no offer yet, says Abang Jo
+### 3. Sotto: Ex-OVP admin must answer for P70.2-million disallowances
+- key: `5c1e12ed70447b3d`
+- source: Rappler (ground), beat World & Underreported, published 2026-12-27T08:22:19Z
+- carried by: Rappler
+- link: https://www.rappler.com/philippines/tito-sotto-says-ex-ovp-admin-must-answer-disallowances/
+- photo: https://www.rappler.com/tachyon/2026/12/tito-sotto-December-23-2026-2.jpg
+- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Vice President Tito Sotto says disallowed funds and other issues must be addressed so his new office can start on a clean slate
+
+### 4. GPS willing to take more ministerial posts, no offer yet, says Abang Jo
 - key: `d46056bc4e4df83f`
 - source: Malaysiakini (ground), beat World & Underreported, published 2026-12-27T06:25:24Z
 - carried by: Malaysiakini
@@ -85,7 +95,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Sarawak premier says coalition won't reject any opportunities.
 
-### 4. BN ministers, deputies to resume duties; Zahid claims Agong decrees GE16 by June 2027
+### 5. BN ministers, deputies to resume duties; Zahid claims Agong decrees GE16 by June 2027
 - key: `64aadd3920c8114e`
 - source: Malaysiakini (ground), beat World & Underreported, published 2026-12-27T05:56:06Z
 - carried by: Malaysiakini
@@ -95,7 +105,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Umno will uphold timeline for GE16 as the king decreed, says Zahid.
 
-### 5. Johari: Don't let politics jeopardise stability, we can fight at ballot box soon
+### 6. Johari: Don't let politics jeopardise stability, we can fight at ballot box soon
 - key: `7b21c2039cbe8513`
 - source: Malaysiakini (ground), beat World & Underreported, published 2026-12-27T05:39:39Z
 - carried by: Malaysiakini
@@ -105,7 +115,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Next general election is less than a year away, Umno veep says.
 
-### 6. Senate urged to pass measure abolishing travel tax
+### 7. Senate urged to pass measure abolishing travel tax
 - key: `3117a1c4fde2a339`
 - source: Rappler (ground), beat World & Underreported, published 2026-12-27T05:20:23Z
 - carried by: Rappler
@@ -115,7 +125,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Tax reform advocate Mon Abrea questions the delay in passing the proposed legislation, and urges senators to honor their commitment to scrap the travel tax
 
-### 7. Sarawak premier unveils expanded cabinet with 14 ministers, 32 deputies
+### 8. Sarawak premier unveils expanded cabinet with 14 ministers, 32 deputies
 - key: `131527de12d990d4`
 - source: Malaysiakini (ground), beat World & Underreported, published 2026-12-27T05:06:15Z
 - carried by: Malaysiakini
@@ -125,7 +135,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Abang Jo heads Energy and New Economy Ministry, establishes Digital and Communication Ministry.
 
-### 8. Analysts warn Sara ouster doesn’t extinguish Duterte base
+### 9. Analysts warn Sara ouster doesn’t extinguish Duterte base
 - key: `1c42b9fc0e22b220`
 - source: Rappler (ground), beat World & Underreported, published 2026-12-27T04:47:32Z
 - carried by: Rappler
@@ -135,7 +145,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: 'Sara Duterte’s conviction resolves a potential constitutional crisis in the Senate, but it does nothing to heal the deep cleavages between Imperial Manila and the south,' academics Julio Teehankee and Mark Thompson write
 
-### 9. 4D shops return in parts of Kedah, but face new council conditions
+### 10. 4D shops return in parts of Kedah, but face new council conditions
 - key: `c54a6a26598326c6`
 - source: Malaysiakini (ground), beat World & Underreported, published 2026-12-27T03:32:57Z
 - carried by: Malaysiakini
@@ -145,7 +155,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: In Alor Setar, operators must pay RM150k deposit when applying to renew their licences starting next year.
 
-### 10. Political differences should not be matters of 'aqidah' - Nurul Izzah
+### 11. Political differences should not be matters of 'aqidah' - Nurul Izzah
 - key: `71fe2ed8e7d499dd`
 - source: Malaysiakini (ground), beat World & Underreported, published 2026-12-27T03:01:05Z
 - carried by: Malaysiakini
@@ -155,7 +165,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: 'Muslims can hold different views without their faith being called into question.'
 
-### 11. Until when do we pay the price of resilience?
+### 12. Until when do we pay the price of resilience?
 - key: `5752d910308d01cb`
 - source: Rappler (ground), beat World & Underreported, published 2026-12-27T03:00:00Z
 - carried by: Rappler
@@ -165,7 +175,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Let us picture a Philippines where we do not need to adjust ourselves to a rotten system that always asks for more, yet doesn't give us what we deserve
 
-### 12. Sabah BN minister tells PM he will stay in cabinet, cites Agong's decree
+### 13. Sabah BN minister tells PM he will stay in cabinet, cites Agong's decree
 - key: `a3974cfd7c809093`
 - source: Malaysiakini (ground), beat World & Underreported, published 2026-12-27T02:10:43Z
 - carried by: Malaysiakini
@@ -175,7 +185,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Arthur frames decision as one of loyalty to the king and country.
 
-### 13. 2027 Elections: NPFL extends mid-season break to 14 February
+### 14. 2027 Elections: NPFL extends mid-season break to 14 February
 - key: `e61bb6d09484be08`
 - source: Premium Times (ground), beat World & Underreported, published 2026-12-26T21:08:21Z
 - carried by: Premium Times
@@ -185,7 +195,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The league will resume after Nigeria's presidential, National Assembly, governorship and state assembly elections, with Rivers United leading the standings ahead of Rangers and Kano Pillars. The post 2027 Elections: NPFL extends mid-season break to 14 February appeared first on Premium Times Nigeria .
 
-### 14. Canada-based research firm challenges Peter Obi to provide evidence against asset declaration allegations
+### 15. Canada-based research firm challenges Peter Obi to provide evidence against asset declaration allegations
 - key: `d2267f6c0d87a3c7`
 - source: Premium Times (ground), beat World & Underreported, published 2026-12-26T18:38:36Z
 - carried by: Premium Times
@@ -195,7 +205,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The organisation said Mr Obi’s Wednesday press conference in Abuja failed to adequately address questions raised by recent investigations into his financial records, insisting that his claims of political persecution could not substitute for documentary evidence. The post Canada-based research firm challenges Peter Obi to provide evidence against asset declaration allegations appeared first on Premium Times Nigeria .
 
-### 15. Peter Obi’s spokesperson responds to PREMIUM TIMES property investigation, leaves key findings unanswered
+### 16. Peter Obi’s spokesperson responds to PREMIUM TIMES property investigation, leaves key findings unanswered
 - key: `8052f2fe73fb1ada`
 - source: Premium Times (ground), beat World & Underreported, published 2026-12-26T17:04:22Z
 - carried by: Premium Times
@@ -205,7 +215,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Valentine Obienyem, spokesperson to Peter Obi, has responded to a PREMIUM TIMES investigation that found four Abuja properties linked to the former Anambra governor. The post Peter Obi’s spokesperson responds to PREMIUM TIMES property investigation, leaves key findings unanswered appeared first on Premium Times Nigeria .
 
-### 16. Atiku accuses Kebbi governor of political intimidation over ADC candidate’s arrest
+### 17. Atiku accuses Kebbi governor of political intimidation over ADC candidate’s arrest
 - key: `8f24db8bbfb8d99a`
 - source: Premium Times (ground), beat World & Underreported, published 2026-12-26T14:29:06Z
 - carried by: Premium Times
@@ -215,7 +225,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Atiku accused Governor Nasir Idris of directing the arrest to intimidate political opponents, but the police said Mr Mera ignored several invitations over his alleged role in an attack on an APC officer The post Atiku accuses Kebbi governor of political intimidation over ADC candidate’s arrest appeared first on Premium Times Nigeria .
 
-### 17. Tinubu condoles with Cross River over deadly Christmas stampede
+### 18. Tinubu condoles with Cross River over deadly Christmas stampede
 - key: `3dd976d4b878025e`
 - source: Premium Times (ground), beat World & Underreported, published 2026-12-26T11:43:58Z
 - carried by: Premium Times
@@ -225,7 +235,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The police earlier confirmed 19 people dead and 12 injured in a stampede during a rice distribution exercise at the City Boy Movement Secretariat, Calabar, on Christmas Day. The post Tinubu condoles with Cross River over deadly Christmas stampede appeared first on Premium Times Nigeria .
 
-### 18. S'gor ruler to decide on new MB after returning from holiday, secretary says
+### 19. S'gor ruler to decide on new MB after returning from holiday, secretary says
 - key: `1f4b95bc3454c78e`
 - source: Malaysiakini (ground), beat World & Underreported, published 2026-12-26T09:57:33Z
 - carried by: Malaysiakini
@@ -235,7 +245,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Munir urges public not to speculate, allow room for process to proceed smoothly.
 
-### 19. DOTr investigates holiday fare surges on ride-hailing apps
+### 20. DOTr investigates holiday fare surges on ride-hailing apps
 - key: `c694f2ad78357842`
 - source: Rappler (ground), beat World & Underreported, published 2026-12-26T09:25:02Z
 - carried by: Rappler
@@ -245,7 +255,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: To address the high demand for rides and help bring down fares, Transportation Secretary Vince Dizon says the government is considering increasing the allowable fleet size for transport network vehicle services
 
-### 20. Kukah honours imam for sheltering 262 Christians, remembers abducted Leah, martyred Deborah, others
+### 21. Kukah honours imam for sheltering 262 Christians, remembers abducted Leah, martyred Deborah, others
 - key: `e2457bcfc4215446`
 - source: Premium Times (ground), beat World & Underreported, published 2026-12-26T09:03:02Z
 - carried by: Premium Times
@@ -254,16 +264,6 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - rule score: 9 (tier +4, controversy words +1, few outlets +2, fresh +1, photo +1)
 - status: Unconfirmed until checked
 - text: Bishop Matthew Hassan Kukah has honoured Imam Abdullahi Abubakar for sheltering 262 Christians during the 2018 Plateau attacks and paid tribute to Leah Sharibu, Deborah Samuel and Christian clerics killed or abducted across Nigeria The post Kukah honours imam for sheltering 262 Christians, remembers abducted Leah, martyred Deborah, others appeared first on Premium Times Nigeria .
-
-### 21. Kukah tackles leaders for poverty, corruption, urges voters to choose wisely
-- key: `53e59b10acaa213b`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-26T08:28:13Z
-- carried by: Premium Times
-- link: https://www.premiumtimesng.com/news/top-news/934896-kukah-tackles-leaders-for-poverty-corruption-urges-voters-to-choose-wisely.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2025/04/Add-a-subheading-scaled.jpg
-- rule score: 9 (tier +4, controversy words +1, few outlets +2, fresh +1, photo +1)
-- status: Unconfirmed until checked
-- text: Bishop Matthew Hassan Kukah has criticised Nigeria’s political leadership over poverty, corruption and poor governance, urging politicians to serve citizens and voters to protect democracy ahead of the 2027 elections The post Kukah tackles leaders for poverty, corruption, urges voters to choose wisely appeared first on Premium Times Nigeria .
 
 ### 22. Police arrest four in separate fraud, gunrunning investigations
 - key: `4123227b387f2ede`
@@ -275,27 +275,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The arrests followed investigations into allegations that two suspects defrauded a complainant of ₦10.25 million under the guise of providing spiritual interventions to attract wealth, while two others allegedly attempted to procure firearms for criminal activities The post Police arrest four in separate fraud, gunrunning investigations appeared first on Premium Times Nigeria .
 
-### 23. Weekend reads: Vaccine-autism paper retracted; the legacy of a 1978 joke; more stolen identities
-- key: `9cbdd1dd5a460619`
-- source: Retraction Watch (independent), beat Science & Tech, published 2026-12-26T11:00:00Z
-- carried by: Retraction Watch
-- link: https://retractionwatch.com/2026/12/26/weekend-reads-vaccine-autism-paper-retracted-the-legacy-of-a-1978-joke-more-stolen-identities/
-- photo: https://retractionwatch.com/wp-content/uploads/2024/01/rw.jpeg
-- rule score: 8 (tier +2, controversy words +2, few outlets +2, fresh +1, photo +1)
-- status: Unconfirmed until checked
-- text: If your week flew by — we know ours did — catch up here with what you might have missed. The week at Retraction Watch featured: Cancer researcher to appeal Swedish board’s misconduct finding as another paper comes under scrutiny. How did 11 authors of a study become 11 different people? ‘They stole my identity’: … Continue reading Weekend reads: Vaccine-autism paper retracted; the legacy of a 1978 joke; more stolen identities
-
-### 24. Marcos signs measure creating specialty hospital for seniors
-- key: `1926686c519c626d`
-- source: Rappler (ground), beat World & Underreported, published 2026-12-27T07:14:15Z
-- carried by: Rappler
-- link: https://www.rappler.com/philippines/marcos-signs-geriatric-center-act/
-- photo: none
-- rule score: 8 (tier +4, few outlets +2, fresh +2)
-- status: Unconfirmed until checked
-- text: The Philippine Geriatric Center Act establishes the Philippine Geriatric Center under the Department of Health's supervision
-
-### 25. Donate to ICIJ
+### 23. Donate to ICIJ
 - key: `517cae5fa534e9b4`
 - source: ICIJ (investigative), beat Money & Power, published unknown
 - carried by: ICIJ
@@ -305,17 +285,27 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Support our journalism.
 
-### 26. Meeting the Moment: Reclaiming Control of Your Data
-- key: `171936b38ca01530`
-- source: EFF (independent), beat Science & Tech, published 2026-12-26T13:46:05Z
-- carried by: EFF
-- link: https://www.eff.org/deeplinks/2026/12/meeting-moment-consumer-privacy
-- photo: https://www.eff.org/files/banner_library/2027-year-review-banners-meetingthemoment1_privacy.jpg
-- rule score: 7 (tier +2, controversy words +1, few outlets +2, fresh +1, photo +1)
+### 24. Weekend reads: Vaccine-autism paper retracted; the legacy of a 1978 joke; more stolen identities
+- key: `9cbdd1dd5a460619`
+- source: Retraction Watch (independent), beat Science & Tech, published 2026-12-26T11:00:00Z
+- carried by: Retraction Watch
+- link: https://retractionwatch.com/2026/12/26/weekend-reads-vaccine-autism-paper-retracted-the-legacy-of-a-1978-joke-more-stolen-identities/
+- photo: https://retractionwatch.com/wp-content/uploads/2024/01/rw.jpeg
+- rule score: 8 (tier +2, controversy words +2, few outlets +2, fresh +1, photo +1)
 - status: Unconfirmed until checked
-- text: We know that managing your privacy can feel overwhelming in a world where companies are hungry for every scrap of your information. And the truth is you shouldn’t have to work so hard to protect it on your own. That’s why EFF provides tools and guides to make the job easier right now. It’s why we fight in court to uphold everyone’s rights and protect people who’ve suffered privacy harms. It’s also why we advocate for changes to laws everywhere to create a world in which you have more control over your personal information. Looking forward, the battles over privacy across the globe will only intensify in 2027. If you care about work that gives you more power over how companies use your personal information, consider supporting us by becoming an EFF member this year. Everyone needs privacy, because knowing when no one is watching gives us the space to speak freely, challenge power, and...
+- text: If your week flew by — we know ours did — catch up here with what you might have missed. The week at Retraction Watch featured: Cancer researcher to appeal Swedish board’s misconduct finding as another paper comes under scrutiny. How did 11 authors of a study become 11 different people? ‘They stole my identity’: … Continue reading Weekend reads: Vaccine-autism paper retracted; the legacy of a 1978 joke; more stolen identities
 
-### 27. Lame Ducks Rush Through AI Data Center Approvals After Losing Their Seats
+### 25. Marcos signs measure creating specialty hospital for seniors
+- key: `1926686c519c626d`
+- source: Rappler (ground), beat World & Underreported, published 2026-12-27T07:14:15Z
+- carried by: Rappler
+- link: https://www.rappler.com/philippines/marcos-signs-geriatric-center-act/
+- photo: none
+- rule score: 8 (tier +4, few outlets +2, fresh +2)
+- status: Unconfirmed until checked
+- text: The Philippine Geriatric Center Act establishes the Philippine Geriatric Center under the Department of Health's supervision
+
+### 26. Lame Ducks Rush Through AI Data Center Approvals After Losing Their Seats
 - key: `b03d115b5af2886d`
 - source: The Intercept (investigative), beat Money & Power, published 2026-12-26T11:00:00Z
 - carried by: The Intercept
@@ -324,6 +314,16 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - rule score: 7 (tier +3, few outlets +2, fresh +1, photo +1)
 - status: Unconfirmed until checked
 - text: “The election happened. It was obviously in many ways related to data centers. And for these folks to be doing this is very inappropriate.” The post Lame Ducks Rush Through AI Data Center Approvals After Losing Their Seats appeared first on The Intercept .
+
+### 27. Meeting the Moment: Reclaiming Control of Your Data
+- key: `171936b38ca01530`
+- source: EFF (independent), beat Science & Tech, published 2026-12-26T13:46:05Z
+- carried by: EFF
+- link: https://www.eff.org/deeplinks/2026/12/meeting-moment-consumer-privacy
+- photo: https://www.eff.org/files/banner_library/2027-year-review-banners-meetingthemoment1_privacy.jpg
+- rule score: 7 (tier +2, controversy words +1, few outlets +2, fresh +1, photo +1)
+- status: Unconfirmed until checked
+- text: We know that managing your privacy can feel overwhelming in a world where companies are hungry for every scrap of your information. And the truth is you shouldn’t have to work so hard to protect it on your own. That’s why EFF provides tools and guides to make the job easier right now. It’s why we fight in court to uphold everyone’s rights and protect people who’ve suffered privacy harms. It’s also why we advocate for changes to laws everywhere to create a world in which you have more control over your personal information. Looking forward, the battles over privacy across the globe will only intensify in 2027. If you care about work that gives you more power over how companies use your personal information, consider supporting us by becoming an EFF member this year. Everyone needs privacy, because knowing when no one is watching gives us the space to speak freely, challenge power, and...
 
 ### 28. Scientists Discover ‘Giant Ring’ In Space That Defies the Laws of the Universe
 - key: `16f7fa95d5242f86`

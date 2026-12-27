@@ -1,9 +1,9 @@
 {
-  "shortlist_id": "2026-12-27T14:39Z",
-  "made_at": "2026-12-27T14:39:39Z",
+  "shortlist_id": "2026-12-27T16:03Z",
+  "made_at": "2026-12-27T16:03:03Z",
   "pick_count": 12,
   "how_to_pick": "Read PICKS.md on the main branch. Pick up to pick_count stories, best first, write picks.json on the news-picks branch, add a line to PICKS-LOG.md there, push.",
-  "candidate_count": 115,
+  "candidate_count": 109,
   "candidates": [
     {
       "key": "83df5dfe0dd3b0e3",
@@ -80,62 +80,6 @@
         "controversy words": 3,
         "few outlets": 2,
         "fresh": 1,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "5c1e12ed70447b3d",
-      "title": "Sotto: Ex-OVP admin must answer for P70.2-million disallowances",
-      "text": "Vice President Tito Sotto says disallowed funds and other issues must be addressed so his new office can start on a clean slate",
-      "source": "Rappler",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-27T08:22:19Z",
-      "url": "https://www.rappler.com/philippines/tito-sotto-says-ex-ovp-admin-must-answer-disallowances/",
-      "image_url": "https://www.rappler.com/tachyon/2026/12/tito-sotto-December-23-2026-2.jpg",
-      "carried_by": [
-        "Rappler"
-      ],
-      "rule_score": 10,
-      "why_ranked": {
-        "tier": 4,
-        "controversy words": 1,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "52aaf32a870aa63a",
-      "title": "Immigration Agents Can Use Facial Recognition on Kids, Document Reveals",
-      "text": "Internal “talking points” obtained by The Intercept reveal “CBP and ICE agents may use the Mobile Fortify app to identify minors.” The post Immigration Agents Can Use Facial Recognition on Kids, Document Reveals appeared first on The Intercept .",
-      "source": "The Intercept",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-27T11:00:00Z",
-      "url": "https://theintercept.com/2026/12/27/immigration-facial-recognition-children-ice/",
-      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/AP26027660428358-e1797536184934.jpg?fit=5608%2C2804",
-      "carried_by": [
-        "The Intercept"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 3,
-        "hidden words": 1,
-        "few outlets": 2,
-        "fresh": 2,
         "photo": 1
       },
       "found_by": "feed",
@@ -230,33 +174,6 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "02e14a12e03cb57e",
-      "title": "Only PM can initiate Dewan Rakyat dissolution, Zahid told after GE16 by June remark",
-      "text": "Several personalities question Umno president's alleged move to pre-empt PM's constitutional authority.",
-      "source": "Malaysiakini",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-27T11:27:40Z",
-      "url": "https://www.malaysiakini.com/news/917274-only-pm-can-initiate-dewan-rakyat-dissolution-zahid-told-after-ge16-by-june-remark",
-      "image_url": "https://s.malaysiakini.com/i/F3VVAT6AGocpA-wVPQDM_E9frDQ=/900x0/filters:strip_exif()/file/attachments/orphans/zahid13_684918.jpg",
-      "carried_by": [
-        "Malaysiakini"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 4,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
       "key": "0e1a81f7fac3d026",
       "title": "Inside Abuja’s decaying Federal Secretariat where workers pay to print documents, use toilets",
       "text": "Federal civil servants in Abuja say broken elevators, foul toilets, unreliable electricity and a shortage of basic office supplies have worsened their working conditions, increased daily stress and aggravated health challenges, while forcing some to spend their own money to keep government offices running. The post Inside Abuja’s decaying Federal Secretariat where workers pay to print documents, use toilets appeared first on Premium Times Nigeria .",
@@ -273,6 +190,89 @@
       "why_ranked": {
         "tier": 4,
         "hidden words": 1,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "5c1e12ed70447b3d",
+      "title": "Sotto: Ex-OVP admin must answer for P70.2-million disallowances",
+      "text": "Vice President Tito Sotto says disallowed funds and other issues must be addressed so his new office can start on a clean slate",
+      "source": "Rappler",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-27T08:22:19Z",
+      "url": "https://www.rappler.com/philippines/tito-sotto-says-ex-ovp-admin-must-answer-disallowances/",
+      "image_url": "https://www.rappler.com/tachyon/2026/12/tito-sotto-December-23-2026-2.jpg",
+      "carried_by": [
+        "Rappler"
+      ],
+      "rule_score": 10,
+      "why_ranked": {
+        "tier": 4,
+        "controversy words": 1,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "52aaf32a870aa63a",
+      "title": "Immigration Agents Can Use Facial Recognition on Kids, Document Reveals",
+      "text": "Internal “talking points” obtained by The Intercept reveal “CBP and ICE agents may use the Mobile Fortify app to identify minors.” The post Immigration Agents Can Use Facial Recognition on Kids, Document Reveals appeared first on The Intercept .",
+      "source": "The Intercept",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2026-12-27T11:00:00Z",
+      "url": "https://theintercept.com/2026/12/27/immigration-facial-recognition-children-ice/",
+      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/AP26027660428358-e1797536184934.jpg?fit=5608%2C2804",
+      "carried_by": [
+        "The Intercept"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 3,
+        "hidden words": 1,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "02e14a12e03cb57e",
+      "title": "Only PM can initiate Dewan Rakyat dissolution, Zahid told after GE16 by June remark",
+      "text": "Several personalities question Umno president's alleged move to pre-empt PM's constitutional authority.",
+      "source": "Malaysiakini",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-27T11:27:40Z",
+      "url": "https://www.malaysiakini.com/news/917274-only-pm-can-initiate-dewan-rakyat-dissolution-zahid-told-after-ge16-by-june-remark",
+      "image_url": "https://s.malaysiakini.com/i/F3VVAT6AGocpA-wVPQDM_E9frDQ=/900x0/filters:strip_exif()/file/attachments/orphans/zahid13_684918.jpg",
+      "carried_by": [
+        "Malaysiakini"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 4,
         "few outlets": 2,
         "fresh": 2,
         "photo": 1
@@ -501,87 +501,6 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "c54a6a26598326c6",
-      "title": "4D shops return in parts of Kedah, but face new council conditions",
-      "text": "In Alor Setar, operators must pay RM150k deposit when applying to renew their licences starting next year.",
-      "source": "Malaysiakini",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-27T03:32:57Z",
-      "url": "https://www.malaysiakini.com/news/917247-4d-shops-return-in-parts-of-kedah-but-face-new-council-conditions",
-      "image_url": "https://s.malaysiakini.com/i/9jchqHepQ3plCxmf3scSgSIbX5k=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2021/02/32946666029d5ff25c7bfcf7ee2068c6.jpg",
-      "carried_by": [
-        "Malaysiakini"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 4,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "71fe2ed8e7d499dd",
-      "title": "Political differences should not be matters of 'aqidah' - Nurul Izzah",
-      "text": "'Muslims can hold different views without their faith being called into question.'",
-      "source": "Malaysiakini",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-27T03:01:05Z",
-      "url": "https://www.malaysiakini.com/news/917244-political-differences-should-not-be-matters-of-aqidah-nurul-izzah",
-      "image_url": "https://s.malaysiakini.com/i/nTTBcGavy9CTXQkyeBlhhToaN9I=/900x0/filters:strip_exif()/file/attachments/orphans/izzah1dsds_212892.png",
-      "carried_by": [
-        "Malaysiakini"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 4,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "5752d910308d01cb",
-      "title": "Until when do we pay the price of resilience?",
-      "text": "Let us picture a Philippines where we do not need to adjust ourselves to a rotten system that always asks for more, yet doesn't give us what we deserve",
-      "source": "Rappler",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-27T03:00:00Z",
-      "url": "https://www.rappler.com/people/neighbors/stop-exploiting-filipinos-resilience-deliver-better-services/",
-      "image_url": "https://www.rappler.com/tachyon/2023/03/tl-kids-tired.jpg",
-      "carried_by": [
-        "Rappler"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 4,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
       "key": "d2267f6c0d87a3c7",
       "title": "Canada-based research firm challenges Peter Obi to provide evidence against asset declaration allegations",
       "text": "The organisation said Mr Obi’s Wednesday press conference in Abuja failed to adequately address questions raised by recent investigations into his financial records, insisting that his claims of political persecution could not substitute for documentary evidence. The post Canada-based research firm challenges Peter Obi to provide evidence against asset declaration allegations appeared first on Premium Times Nigeria .",
@@ -681,6 +600,87 @@
       "rule_score": 8,
       "why_ranked": {
         "tier": 3,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "964e6db517844ebe",
+      "title": "2027: Why Tinubu will win in Northern Nigeria — ex-Governor",
+      "text": "The former Katsina governor, who backed Atiku Abubakar in 2023, speaks on President Bola Tinubu's reelection prospects The post 2027: Why Tinubu will win in Northern Nigeria — ex-Governor appeared first on Premium Times Nigeria .",
+      "source": "Premium Times",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-27T14:36:50Z",
+      "url": "https://www.premiumtimesng.com/politics/935105-2027-why-tinubu-will-win-in-northern-nigeria-ex-governor.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/01/b8ea0f99-7a0c-476a-8df0-67df9b261fbd.jpeg",
+      "carried_by": [
+        "Premium Times"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 4,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "7f07ef59ba47f1c6",
+      "title": "‘I have so much respect for this group’: Aluko reflects on historic EPL debut",
+      "text": "Sone Aluko began his interim spell as Ipswich Town manager with a goalless draw against Brentford, becoming the first Nigerian to manage a team in a Premier League match. The post ‘I have so much respect for this group’: Aluko reflects on historic EPL debut appeared first on Premium Times Nigeria .",
+      "source": "Premium Times",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-27T12:37:20Z",
+      "url": "https://www.premiumtimesng.com/sports/football/935089-i-have-so-much-respect-for-this-group-aluko-reflects-on-historic-epl-debut.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/12/FB_IMG_1798307412646-1-scaled-e1798374925666.jpg",
+      "carried_by": [
+        "Premium Times"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 4,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "e55751e3dba492ee",
+      "title": "Blog psychology: For youth’s mental health, no need to log off, just write safely",
+      "text": "Writing honestly online is a cheap source of resilience. Schools and NGOs should teach it, and teach it safely.",
+      "source": "Rappler",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-27T12:30:00Z",
+      "url": "https://www.rappler.com/science/life-health/blog-psychology-youth-writing-safe-spaces/",
+      "image_url": "http://www.rappler.com/tachyon/2026/12/Blog-psychologY.jpg",
+      "carried_by": [
+        "Rappler"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 4,
         "few outlets": 2,
         "fresh": 2,
         "photo": 1

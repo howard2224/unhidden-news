@@ -1,6 +1,6 @@
-# Unhidden News shortlist 2026-12-27T14:39Z
+# Unhidden News shortlist 2026-12-27T16:03Z
 
-Made 2026-12-27T14:39:39Z by the rules in `pipeline/rules.json` (no AI). 30 of 115 new finds. Full instructions: `PICKS.md` on the `main` branch.
+Made 2026-12-27T16:03:03Z by the rules in `pipeline/rules.json` (no AI). 30 of 109 new finds. Full instructions: `PICKS.md` on the `main` branch.
 
 ## Your job: pick up to 12 stories, best first
 
@@ -85,27 +85,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The Atiku Media Office questioned the treatment of opposition politicians by anti-corruption agencies and demanded an update on investigations involving politicians who have defected to the ruling APC The post Atiku accuses Tinubu of using EFCC against opposition, demands update on Okowa probe appeared first on Premium Times Nigeria .
 
-### 4. Sotto: Ex-OVP admin must answer for P70.2-million disallowances
-- key: `5c1e12ed70447b3d`
-- source: Rappler (ground), beat World & Underreported, published 2026-12-27T08:22:19Z
-- carried by: Rappler
-- link: https://www.rappler.com/philippines/tito-sotto-says-ex-ovp-admin-must-answer-disallowances/
-- photo: https://www.rappler.com/tachyon/2026/12/tito-sotto-December-23-2026-2.jpg
-- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: Vice President Tito Sotto says disallowed funds and other issues must be addressed so his new office can start on a clean slate
-
-### 5. Immigration Agents Can Use Facial Recognition on Kids, Document Reveals
-- key: `52aaf32a870aa63a`
-- source: The Intercept (investigative), beat Money & Power, published 2026-12-27T11:00:00Z
-- carried by: The Intercept
-- link: https://theintercept.com/2026/12/27/immigration-facial-recognition-children-ice/
-- photo: https://theintercept.com/wp-content/uploads/2026/12/AP26027660428358-e1797536184934.jpg?fit=5608%2C2804
-- rule score: 9 (tier +3, hidden words +1, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: Internal “talking points” obtained by The Intercept reveal “CBP and ICE agents may use the Mobile Fortify app to identify minors.” The post Immigration Agents Can Use Facial Recognition on Kids, Document Reveals appeared first on The Intercept .
-
-### 6. 12 killed during stampede as Ebonyi residents struggle for Christmas rice
+### 4. 12 killed during stampede as Ebonyi residents struggle for Christmas rice
 - key: `6f9c6c6d885fe6c4`
 - source: Premium Times (ground), beat World & Underreported, published 2026-12-27T14:04:32Z
 - carried by: Premium Times
@@ -115,7 +95,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: PREMIUM TIMES gathered that the incident occurred on Saturday at Nsurakpa, a village in Ezzangbo Community in Ojukwu Local Government Area of the South-east state. The post 12 killed during stampede as Ebonyi residents struggle for Christmas rice appeared first on Premium Times Nigeria .
 
-### 7. Nine women killed in stampede at concert in Cameroon
+### 5. Nine women killed in stampede at concert in Cameroon
 - key: `90f20a773867d01c`
 - source: Premium Times (ground), beat World & Underreported, published 2026-12-27T13:50:15Z
 - carried by: Premium Times
@@ -125,7 +105,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Witnesses said panic and overcrowding broke out as concertgoers struggled to enter the stadium, according to the BBC. The post Nine women killed in stampede at concert in Cameroon appeared first on Premium Times Nigeria .
 
-### 8. ADC warns Tinubu against excluding Atiku, other candidates from elections
+### 6. ADC warns Tinubu against excluding Atiku, other candidates from elections
 - key: `a27a2d1a7f29757f`
 - source: Premium Times (ground), beat World & Underreported, published 2026-12-27T12:07:49Z
 - carried by: Premium Times
@@ -135,17 +115,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The ADC National Caucus said its legal team had completed applications for a stay of execution and an injunction pending its appeal to the Supreme Court over the party’s leadership dispute. The post ADC warns Tinubu against excluding Atiku, other candidates from elections appeared first on Premium Times Nigeria .
 
-### 9. Only PM can initiate Dewan Rakyat dissolution, Zahid told after GE16 by June remark
-- key: `02e14a12e03cb57e`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-27T11:27:40Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/917274-only-pm-can-initiate-dewan-rakyat-dissolution-zahid-told-after-ge16-by-june-remark
-- photo: https://s.malaysiakini.com/i/F3VVAT6AGocpA-wVPQDM_E9frDQ=/900x0/filters:strip_exif()/file/attachments/orphans/zahid13_684918.jpg
-- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: Several personalities question Umno president's alleged move to pre-empt PM's constitutional authority.
-
-### 10. Inside Abuja’s decaying Federal Secretariat where workers pay to print documents, use toilets
+### 7. Inside Abuja’s decaying Federal Secretariat where workers pay to print documents, use toilets
 - key: `0e1a81f7fac3d026`
 - source: Premium Times (ground), beat World & Underreported, published 2026-12-27T10:05:43Z
 - carried by: Premium Times
@@ -154,6 +124,36 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - rule score: 10 (tier +4, hidden words +1, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
 - text: Federal civil servants in Abuja say broken elevators, foul toilets, unreliable electricity and a shortage of basic office supplies have worsened their working conditions, increased daily stress and aggravated health challenges, while forcing some to spend their own money to keep government offices running. The post Inside Abuja’s decaying Federal Secretariat where workers pay to print documents, use toilets appeared first on Premium Times Nigeria .
+
+### 8. Sotto: Ex-OVP admin must answer for P70.2-million disallowances
+- key: `5c1e12ed70447b3d`
+- source: Rappler (ground), beat World & Underreported, published 2026-12-27T08:22:19Z
+- carried by: Rappler
+- link: https://www.rappler.com/philippines/tito-sotto-says-ex-ovp-admin-must-answer-disallowances/
+- photo: https://www.rappler.com/tachyon/2026/12/tito-sotto-December-23-2026-2.jpg
+- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Vice President Tito Sotto says disallowed funds and other issues must be addressed so his new office can start on a clean slate
+
+### 9. Immigration Agents Can Use Facial Recognition on Kids, Document Reveals
+- key: `52aaf32a870aa63a`
+- source: The Intercept (investigative), beat Money & Power, published 2026-12-27T11:00:00Z
+- carried by: The Intercept
+- link: https://theintercept.com/2026/12/27/immigration-facial-recognition-children-ice/
+- photo: https://theintercept.com/wp-content/uploads/2026/12/AP26027660428358-e1797536184934.jpg?fit=5608%2C2804
+- rule score: 9 (tier +3, hidden words +1, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Internal “talking points” obtained by The Intercept reveal “CBP and ICE agents may use the Mobile Fortify app to identify minors.” The post Immigration Agents Can Use Facial Recognition on Kids, Document Reveals appeared first on The Intercept .
+
+### 10. Only PM can initiate Dewan Rakyat dissolution, Zahid told after GE16 by June remark
+- key: `02e14a12e03cb57e`
+- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-27T11:27:40Z
+- carried by: Malaysiakini
+- link: https://www.malaysiakini.com/news/917274-only-pm-can-initiate-dewan-rakyat-dissolution-zahid-told-after-ge16-by-june-remark
+- photo: https://s.malaysiakini.com/i/F3VVAT6AGocpA-wVPQDM_E9frDQ=/900x0/filters:strip_exif()/file/attachments/orphans/zahid13_684918.jpg
+- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Several personalities question Umno president's alleged move to pre-empt PM's constitutional authority.
 
 ### 11. Beyond the Dutertes: Mindanao belongs to diverse people, not one family
 - key: `c724294b31b3c0ae`
@@ -235,37 +235,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: 'Sara Duterte’s conviction resolves a potential constitutional crisis in the Senate, but it does nothing to heal the deep cleavages between Imperial Manila and the south,' academics Julio Teehankee and Mark Thompson write
 
-### 19. 4D shops return in parts of Kedah, but face new council conditions
-- key: `c54a6a26598326c6`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-27T03:32:57Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/917247-4d-shops-return-in-parts-of-kedah-but-face-new-council-conditions
-- photo: https://s.malaysiakini.com/i/9jchqHepQ3plCxmf3scSgSIbX5k=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2021/02/32946666029d5ff25c7bfcf7ee2068c6.jpg
-- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: In Alor Setar, operators must pay RM150k deposit when applying to renew their licences starting next year.
-
-### 20. Political differences should not be matters of 'aqidah' - Nurul Izzah
-- key: `71fe2ed8e7d499dd`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-27T03:01:05Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/917244-political-differences-should-not-be-matters-of-aqidah-nurul-izzah
-- photo: https://s.malaysiakini.com/i/nTTBcGavy9CTXQkyeBlhhToaN9I=/900x0/filters:strip_exif()/file/attachments/orphans/izzah1dsds_212892.png
-- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: 'Muslims can hold different views without their faith being called into question.'
-
-### 21. Until when do we pay the price of resilience?
-- key: `5752d910308d01cb`
-- source: Rappler (ground), beat World & Underreported, published 2026-12-27T03:00:00Z
-- carried by: Rappler
-- link: https://www.rappler.com/people/neighbors/stop-exploiting-filipinos-resilience-deliver-better-services/
-- photo: https://www.rappler.com/tachyon/2023/03/tl-kids-tired.jpg
-- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: Let us picture a Philippines where we do not need to adjust ourselves to a rotten system that always asks for more, yet doesn't give us what we deserve
-
-### 22. Canada-based research firm challenges Peter Obi to provide evidence against asset declaration allegations
+### 19. Canada-based research firm challenges Peter Obi to provide evidence against asset declaration allegations
 - key: `d2267f6c0d87a3c7`
 - source: Premium Times (ground), beat World & Underreported, published 2026-12-26T18:38:36Z
 - carried by: Premium Times
@@ -275,7 +245,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The organisation said Mr Obi’s Wednesday press conference in Abuja failed to adequately address questions raised by recent investigations into his financial records, insisting that his claims of political persecution could not substitute for documentary evidence. The post Canada-based research firm challenges Peter Obi to provide evidence against asset declaration allegations appeared first on Premium Times Nigeria .
 
-### 23. Peter Obi’s spokesperson responds to PREMIUM TIMES property investigation, leaves key findings unanswered
+### 20. Peter Obi’s spokesperson responds to PREMIUM TIMES property investigation, leaves key findings unanswered
 - key: `8052f2fe73fb1ada`
 - source: Premium Times (ground), beat World & Underreported, published 2026-12-26T17:04:22Z
 - carried by: Premium Times
@@ -285,7 +255,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Valentine Obienyem, spokesperson to Peter Obi, has responded to a PREMIUM TIMES investigation that found four Abuja properties linked to the former Anambra governor. The post Peter Obi’s spokesperson responds to PREMIUM TIMES property investigation, leaves key findings unanswered appeared first on Premium Times Nigeria .
 
-### 24. Meeting the Moment: Building a Future Without Mass Surveillance
+### 21. Meeting the Moment: Building a Future Without Mass Surveillance
 - key: `57738b63cdbcbbbc`
 - source: EFF (independent), beat Science & Tech, published 2026-12-27T11:48:05Z
 - carried by: EFF
@@ -295,7 +265,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: We live in a world where corporations and the government are constantly collecting information about us and developing new ways to extract even more of our data. In both the physical world and online, rapidly advancing digital technology has become the engine that drives surveillance as we communicate, work, shop, travel, see a doctor, and advocate for political change. This surveillance can make us vulnerable to unwanted influence over our lives and open us up to reprisals for what we do, say, and stand up for. That kind of society is not a free society. When we know we’re being watched, we speak less freely, organize less boldly, and trust our own devices less. This year, the march toward mass surveillance continued at a pace we’ve never seen before. Enhanced by AI, an out-of-control for-profit surveillance tech industry, and, in the United States, Constitution-trampling government...
 
-### 25. Donate to ICIJ
+### 22. Donate to ICIJ
 - key: `517cae5fa534e9b4`
 - source: ICIJ (investigative), beat Money & Power, published unknown
 - carried by: ICIJ
@@ -304,6 +274,36 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - rule score: 8 (tier +3, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
 - text: Support our journalism.
+
+### 23. 2027: Why Tinubu will win in Northern Nigeria — ex-Governor
+- key: `964e6db517844ebe`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-27T14:36:50Z
+- carried by: Premium Times
+- link: https://www.premiumtimesng.com/politics/935105-2027-why-tinubu-will-win-in-northern-nigeria-ex-governor.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2026/01/b8ea0f99-7a0c-476a-8df0-67df9b261fbd.jpeg
+- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: The former Katsina governor, who backed Atiku Abubakar in 2023, speaks on President Bola Tinubu's reelection prospects The post 2027: Why Tinubu will win in Northern Nigeria — ex-Governor appeared first on Premium Times Nigeria .
+
+### 24. ‘I have so much respect for this group’: Aluko reflects on historic EPL debut
+- key: `7f07ef59ba47f1c6`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-27T12:37:20Z
+- carried by: Premium Times
+- link: https://www.premiumtimesng.com/sports/football/935089-i-have-so-much-respect-for-this-group-aluko-reflects-on-historic-epl-debut.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2026/12/FB_IMG_1798307412646-1-scaled-e1798374925666.jpg
+- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Sone Aluko began his interim spell as Ipswich Town manager with a goalless draw against Brentford, becoming the first Nigerian to manage a team in a Premier League match. The post ‘I have so much respect for this group’: Aluko reflects on historic EPL debut appeared first on Premium Times Nigeria .
+
+### 25. Blog psychology: For youth’s mental health, no need to log off, just write safely
+- key: `e55751e3dba492ee`
+- source: Rappler (ground), beat World & Underreported, published 2026-12-27T12:30:00Z
+- carried by: Rappler
+- link: https://www.rappler.com/science/life-health/blog-psychology-youth-writing-safe-spaces/
+- photo: http://www.rappler.com/tachyon/2026/12/Blog-psychologY.jpg
+- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Writing honestly online is a cheap source of resilience. Schools and NGOs should teach it, and teach it safely.
 
 ### 26. Weekend reads: Vaccine-autism paper retracted; the legacy of a 1978 joke; more stolen identities
 - key: `9cbdd1dd5a460619`

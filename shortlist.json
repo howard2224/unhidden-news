@@ -1,27 +1,27 @@
 {
-  "shortlist_id": "2026-12-28T08:11Z",
-  "made_at": "2026-12-28T08:11:37Z",
+  "shortlist_id": "2026-12-28T18:57Z",
+  "made_at": "2026-12-28T18:57:29Z",
   "pick_count": 12,
   "how_to_pick": "Read PICKS.md on the main branch. Pick up to pick_count stories, best first, write picks.json on the news-picks branch, add a line to PICKS-LOG.md there, push.",
-  "candidate_count": 124,
+  "candidate_count": 111,
   "candidates": [
     {
-      "key": "9b795202d3c8eb36",
-      "title": "After Sara’s ouster: What next for the anti-corruption movement?",
-      "text": "The anti-corruption movement should make elections, rather than the courts, its primary focus. Because of the country’s broken legal system, many politicians, especially the big fish, get away with corruption and just get back into the game.",
+      "key": "45efb3222ff85e9d",
+      "title": "Court allows Gawad Kalinga founder Tony Meloto to post bail",
+      "text": "'The court allowed the accused to post bail of P500,000 for each of the two qualified trafficking in persons cases, or P1 million in total,' says Department of Justice spokesperson Raphael Martinez",
       "source": "Rappler",
       "source_kind": "ground",
       "beat": "World & Underreported",
-      "published": "2026-12-28T05:31:59Z",
-      "url": "https://www.rappler.com/voices/thought-leaders/after-sara-duterte-ouster-next-steps-anti-corruption-movement/",
-      "image_url": "https://www.rappler.com/tachyon/2026/12/AFTER-SARAS-OUSTER-DEC-28-2026.jpg",
+      "published": "2026-12-28T11:10:22Z",
+      "url": "https://www.rappler.com/philippines/court-resolution-allows-gawad-kalinga-founder-tony-meloto-bail/",
+      "image_url": "https://www.rappler.com/tachyon/2025/06/Tony-Meloto-sex-abuse-in-depth.jpg",
       "carried_by": [
         "Rappler"
       ],
-      "rule_score": 11,
+      "rule_score": 10,
       "why_ranked": {
         "tier": 4,
-        "controversy words": 2,
+        "controversy words": 1,
         "few outlets": 2,
         "fresh": 2,
         "photo": 1
@@ -34,24 +34,51 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "83df5dfe0dd3b0e3",
-      "title": "Judge twice sanctioned by NJC gives controversial ruling in case involving Otedola, Obiejesi",
-      "text": "On Thursday, Mr Ekwo directed the Attorney General of the Federation and the Nigerian Police Force to refrain from apprehending, detaining, or prosecuting Mr Obiejesi. The post Judge twice sanctioned by NJC gives controversial ruling in case involving Otedola, Obiejesi appeared first on Premium Times Nigeria .",
-      "source": "Premium Times",
+      "key": "fe917cc7630bddbd",
+      "title": "US strikes Cuban military targets in long-threatened operation",
+      "text": "(1st UPDATE) Cuba, which has for decades withstood severe US economic sanctions, condemns the strikes as unjustified aggression in breach of international law",
+      "source": "Rappler",
       "source_kind": "ground",
       "beat": "World & Underreported",
-      "published": "2026-12-27T11:23:48Z",
-      "url": "https://www.premiumtimesng.com/business/business-news/935083-judge-twice-sanctioned-by-njc-gives-controversial-ruling-in-case-involving-otedola-obiejesi.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2023/09/Screenshot-2023-09-15-at-4.36.43-PM-e1798370508650.png",
+      "published": "2026-12-28T10:15:38Z",
+      "url": "https://www.rappler.com/world/latin-america/donald-trump-united-states-hit-military-targets-cuba/",
+      "image_url": null,
       "carried_by": [
-        "Premium Times"
+        "Rappler"
       ],
-      "rule_score": 11,
+      "rule_score": 10,
       "why_ranked": {
         "tier": 4,
-        "controversy words": 3,
+        "controversy words": 2,
         "few outlets": 2,
-        "fresh": 1,
+        "fresh": 2
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "49d4aa5fba260ba8",
+      "title": "NGCP’s 10-year proposal seeks to halve electricity rates by 2036",
+      "text": "‘It’s a good proposal, but we just have to go with caution because EPIRA has some safeguards on the cross-ownership [of batteries],’ Energy Secretary Sharon Garin says",
+      "source": "Rappler",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-28T08:04:53Z",
+      "url": "https://www.rappler.com/business/national-grid-corporation-philippines-proposal-halve-electricity-rates-2036/",
+      "image_url": "https://www.rappler.com/tachyon/2026/12/Image.jpeg",
+      "carried_by": [
+        "Rappler"
+      ],
+      "rule_score": 10,
+      "why_ranked": {
+        "tier": 4,
+        "hidden words": 1,
+        "few outlets": 2,
+        "fresh": 2,
         "photo": 1
       },
       "found_by": "feed",
@@ -90,108 +117,24 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "132642ec1c07eb7c",
-      "title": "Devid, four others detained under Sosma in RMAF-linked drug probe",
-      "text": "It follows expiry of remand orders today.",
-      "source": "Malaysiakini",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-28T06:36:30Z",
-      "url": "https://www.malaysiakini.com/news/917309-devid-four-others-detained-under-sosma-in-rmaf-linked-drug-probe",
-      "image_url": "https://s.malaysiakini.com/i/OL-R8UGVFQb5hQNaUJjDxNti6w4=/900x0/filters:strip_exif()/file/attachments/orphans/563453534_174417.jpg",
-      "carried_by": [
-        "Malaysiakini"
-      ],
-      "rule_score": 10,
-      "why_ranked": {
-        "tier": 4,
-        "controversy words": 1,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "7c05f12c7432fe38",
-      "title": "Maybank Singapore says cybersecurity breach led to S$227,000 in unauthorised transfers",
-      "text": "Breach detected on Dec 24, bank to reimburse affected customers.",
-      "source": "Malaysiakini",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-28T01:59:33Z",
-      "url": "https://www.malaysiakini.com/news/917283-maybank-singapore-says-cybersecurity-breach-led-to-s227000-in-unauthorised-transfers",
-      "image_url": "https://s.malaysiakini.com/i/v3WsbcLYSz5D4KkRiBTnO8VhM9E=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2020/02/68af872498dcc3524913d2954eb3baea.jpg",
-      "carried_by": [
-        "Malaysiakini"
-      ],
-      "rule_score": 10,
-      "why_ranked": {
-        "tier": 4,
-        "controversy words": 1,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "5e72dffde8a0fae9",
-      "title": "US Democrats, some Republicans warn against Trump attack on Cuba",
-      "text": "The lawmakers say an attack without congressional approval would be illegal and could plunge the United States into another costly war",
+      "key": "9b795202d3c8eb36",
+      "title": "After Sara’s ouster: What next for the anti-corruption movement?",
+      "text": "The anti-corruption movement should make elections, rather than the courts, its primary focus. Because of the country’s broken legal system, many politicians, especially the big fish, get away with corruption and just get back into the game.",
       "source": "Rappler",
       "source_kind": "ground",
       "beat": "World & Underreported",
-      "published": "2026-12-28T01:18:47Z",
-      "url": "https://www.rappler.com/world/us-canada/democrats-republicans-warn-against-trump-attack-cuba/",
-      "image_url": "https://www.rappler.com/tachyon/2026/06/2026-06-22T220457Z_1916522193_RC29ZLA28NZ3_RTRMADP_3_USA-TRUMP.jpg",
+      "published": "2026-12-28T05:31:59Z",
+      "url": "https://www.rappler.com/voices/thought-leaders/after-sara-duterte-ouster-next-steps-anti-corruption-movement/",
+      "image_url": "https://www.rappler.com/tachyon/2026/12/AFTER-SARAS-OUSTER-DEC-28-2026.jpg",
       "carried_by": [
         "Rappler"
       ],
       "rule_score": 10,
       "why_ranked": {
         "tier": 4,
-        "controversy words": 1,
+        "controversy words": 2,
         "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "753796382f63a2e8",
-      "title": "APC accuses Obi of diverting attention from asset declaration controversy",
-      "text": "Describing the allegations against Mr Obi as an integrity issue, the APC campaign council urged him to acknowledge any breach of the law on asset declaration by public officers and apologise to Nigerians The post APC accuses Obi of diverting attention from asset declaration controversy appeared first on Premium Times Nigeria .",
-      "source": "Premium Times",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-27T20:17:30Z",
-      "url": "https://www.premiumtimesng.com/news/top-news/935173-apc-accuses-obi-of-diverting-attention-from-asset-declaration-controversy.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/12/733195291_1441527984692903_2068128411519013385_n.jpg",
-      "carried_by": [
-        "Premium Times"
-      ],
-      "rule_score": 10,
-      "why_ranked": {
-        "tier": 4,
-        "controversy words": 1,
-        "few outlets": 2,
-        "fresh": 2,
+        "fresh": 1,
         "photo": 1
       },
       "found_by": "feed",
@@ -231,15 +174,15 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "146a0981ddaec57c",
-      "title": "Atiku accuses Tinubu of using EFCC against opposition, demands update on Okowa probe",
-      "text": "The Atiku Media Office questioned the treatment of opposition politicians by anti-corruption agencies and demanded an update on investigations involving politicians who have defected to the ruling APC The post Atiku accuses Tinubu of using EFCC against opposition, demands update on Okowa probe appeared first on Premium Times Nigeria .",
+      "key": "83df5dfe0dd3b0e3",
+      "title": "Judge twice sanctioned by NJC gives controversial ruling in case involving Otedola, Obiejesi",
+      "text": "On Thursday, Mr Ekwo directed the Attorney General of the Federation and the Nigerian Police Force to refrain from apprehending, detaining, or prosecuting Mr Obiejesi. The post Judge twice sanctioned by NJC gives controversial ruling in case involving Otedola, Obiejesi appeared first on Premium Times Nigeria .",
       "source": "Premium Times",
       "source_kind": "ground",
       "beat": "World & Underreported",
-      "published": "2026-12-26T16:51:04Z",
-      "url": "https://www.premiumtimesng.com/news/top-news/934993-atiku-accuses-tinubu-of-using-efcc-against-opposition-demands-update-on-okowa-probe.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/12/939674241_1909421050539630_775353427082715109_n.jpg",
+      "published": "2026-12-27T11:23:48Z",
+      "url": "https://www.premiumtimesng.com/business/business-news/935083-judge-twice-sanctioned-by-njc-gives-controversial-ruling-in-case-involving-otedola-obiejesi.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2023/09/Screenshot-2023-09-15-at-4.36.43-PM-e1798370508650.png",
       "carried_by": [
         "Premium Times"
       ],
@@ -258,22 +201,184 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "49d4aa5fba260ba8",
-      "title": "NGCP’s 10-year proposal seeks to halve electricity rates by 2036",
-      "text": "‘It’s a good proposal, but we just have to go with caution because EPIRA has some safeguards on the cross-ownership [of batteries],’ Energy Secretary Sharon Garin says",
+      "key": "622361f3e37e3d97",
+      "title": "U.S. strikes Cuba; Israel has killed at least 75,000 Palestinians in Gaza; Congo tops 7,000 Ebola deaths",
+      "text": "Drop Site Daily: December 28, 2026",
+      "source": "Drop Site News",
+      "source_kind": "investigative",
+      "beat": "World & Underreported",
+      "published": "2026-12-28T15:24:45Z",
+      "url": "https://www.dropsitenews.com/p/us-attacks-cuba-israeli-genocide-75000-dead-democratic-republic-congo-ebola",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!ctyU!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F640db32d-e81e-4b84-a83a-4b79305699f6_8256x5504.jpeg",
+      "carried_by": [
+        "Drop Site News"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 1,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "6d7b6df9d5a7a0de",
+      "title": "Learn from 2020-2022 political turmoil, focus on reforms, Bersih tells leaders",
+      "text": "Excessive power struggles left people fed up with politicians, Faisal says.",
+      "source": "Malaysiakini",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-28T13:05:47Z",
+      "url": "https://www.malaysiakini.com/news/917345-learn-from-2020-2022-political-turmoil-focus-on-reforms-bersih-tells-leaders",
+      "image_url": "https://s.malaysiakini.com/i/_y0mBIxuB_KcqJ7Djbxy9dVWQQc=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2024/03/027036ac528c52e299288c778e8d8135.jpg",
+      "carried_by": [
+        "Malaysiakini"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 4,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "ee50d0e51ba3f5b4",
+      "title": "Anwar to announce minor cabinet reshuffle in Ipoh tomorrow",
+      "text": "PM set to clarify on cabinet line-up amid uncertainty over positions of Zahid, other BN leaders.",
+      "source": "Malaysiakini",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-28T10:14:29Z",
+      "url": "https://www.malaysiakini.com/news/917331-anwar-to-announce-minor-cabinet-reshuffle-in-ipoh-tomorrow",
+      "image_url": "https://s.malaysiakini.com/i/SCbvBi8Q2U3_90CQ3JxRZGtBrsI=/900x0/filters:strip_exif()/file/attachments/orphans/5345345345_721877.png",
+      "carried_by": [
+        "Malaysiakini"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 4,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "b7c0b83e2bbe2a6f",
+      "title": "Anwar warns against own interpretations of Agong's statement, mum on Zahid's return",
+      "text": "'Ministerial appointments, removal is PM's prerogative, subject to Agong's consent.'",
+      "source": "Malaysiakini",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-28T10:05:21Z",
+      "url": "https://www.malaysiakini.com/news/917330-anwar-warns-against-own-interpretations-of-agongs-statement-mum-on-zahids-return",
+      "image_url": "https://s.malaysiakini.com/i/HuZpfrLyY-4_CwOoc5zzeGPXIas=/900x0/filters:strip_exif()/file/attachments/orphans/tv4654_789566.jpg",
+      "carried_by": [
+        "Malaysiakini"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 4,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "611be00cd09873e0",
+      "title": "PH urges Russia to withdraw Filipinos from military front lines",
+      "text": "'Russian authorities indicated that cases are under review, with verification of some names already underway,' says the Department of Foreign Affairs amid the alleged recruitment of Filipinos into the Russian military",
       "source": "Rappler",
       "source_kind": "ground",
       "beat": "World & Underreported",
-      "published": "2026-12-28T08:04:53Z",
-      "url": "https://www.rappler.com/business/national-grid-corporation-philippines-proposal-halve-electricity-rates-2036/",
-      "image_url": "https://www.rappler.com/tachyon/2026/12/Image.jpeg",
+      "published": "2026-12-28T10:01:34Z",
+      "url": "https://www.rappler.com/philippines/dfa-urges-russia-withdraw-filipinos-military-front-lines/",
+      "image_url": "https://www.rappler.com/tachyon/2026/12/filipinos-recruited-russia.jpg",
       "carried_by": [
         "Rappler"
       ],
-      "rule_score": 10,
+      "rule_score": 9,
       "why_ranked": {
         "tier": 4,
-        "hidden words": 1,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "c2ecbcc23d1732cb",
+      "title": "Trump says US strike on Cuba successful, offensive weapons destroyed",
+      "text": "US president accuses Cuba of pursuing 'offensive drone and missile programme'.",
+      "source": "Malaysiakini",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-28T09:51:45Z",
+      "url": "https://www.malaysiakini.com/news/917326-trump-says-us-strike-on-cuba-successful-offensive-weapons-destroyed",
+      "image_url": "https://s.malaysiakini.com/i/5uYSfvKDohvF6bAs2CtWgBhu4e8=/900x0/filters:strip_exif()/file/attachments/orphans/POTUS1_596784.jpg",
+      "carried_by": [
+        "Malaysiakini"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 4,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "08a3d039985bf1b0",
+      "title": "‘Asked to be there’: Mar-Leni reunite at Tricia Robredo’s church wedding",
+      "text": "‘We were so touched to have him there, and we will always be grateful,’ says former vice president Leni Robredo of Mar Roxas’ attendance in her daughter’s wedding",
+      "source": "Rappler",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-28T08:37:34Z",
+      "url": "https://www.rappler.com/newsbreak/inside-track/mar-roxas-leni-robredo-reunion-tricia-church-wedding/",
+      "image_url": "https://www.rappler.com/tachyon/2025/05/newsbreak-inside-track.jpeg",
+      "carried_by": [
+        "Rappler"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 4,
         "few outlets": 2,
         "fresh": 2,
         "photo": 1
@@ -313,23 +418,24 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "b33f5e1afc1b66bb",
-      "title": "Umno reads Agong's remarks as backing status quo for party in govt",
-      "text": "Asyraf's statement does not address how interpretation would affect 'minor' cabinet reshuffle.",
+      "key": "132642ec1c07eb7c",
+      "title": "Devid, four others detained under Sosma in RMAF-linked drug probe",
+      "text": "It follows expiry of remand orders today.",
       "source": "Malaysiakini",
       "source_kind": "ground",
       "beat": "World & Underreported",
-      "published": "2026-12-28T06:56:14Z",
-      "url": "https://www.malaysiakini.com/news/917310-umno-reads-agongs-remarks-as-backing-status-quo-for-party-in-govt",
-      "image_url": "https://s.malaysiakini.com/i/mk4hJW1b4uQIUPI65X83JaL1Ogo=/900x0/filters:strip_exif()/file/attachments/orphans/UMNOOnlined_169013.jpg",
+      "published": "2026-12-28T06:36:30Z",
+      "url": "https://www.malaysiakini.com/news/917309-devid-four-others-detained-under-sosma-in-rmaf-linked-drug-probe",
+      "image_url": "https://s.malaysiakini.com/i/OL-R8UGVFQb5hQNaUJjDxNti6w4=/900x0/filters:strip_exif()/file/attachments/orphans/563453534_174417.jpg",
       "carried_by": [
         "Malaysiakini"
       ],
       "rule_score": 9,
       "why_ranked": {
         "tier": 4,
+        "controversy words": 1,
         "few outlets": 2,
-        "fresh": 2,
+        "fresh": 1,
         "photo": 1
       },
       "found_by": "feed",
@@ -340,50 +446,24 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "a831534dc36c3808",
-      "title": "SM Mall of Asia and GMA Network to ring in 2027 with star-studded Kapuso Countdown",
-      "text": "December Avenue, ALAMAT, KAIA, Angela Ken, and the much-awaited return of Alden Richards headline a milestone New Year's Eve celebration at MOA",
-      "source": "Rappler",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-28T05:59:46Z",
-      "url": "https://www.rappler.com/brandrap/sm-mall-of-asia-gma-network-kapuso-new-year-countdown-2027/",
-      "image_url": "https://www.rappler.com/tachyon/2026/12/kv-portrait.jpg",
-      "carried_by": [
-        "Rappler"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 4,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "fac566e0381bafaa",
-      "title": "Agong consents to 'minor reshuffle', will wait for PM's advice before dissolving Parliament",
-      "text": "UPDATED 2.32PM | Statement doesn't mention Umno president's cabinet portfolio.",
+      "key": "7c05f12c7432fe38",
+      "title": "Maybank Singapore says cybersecurity breach led to S$227,000 in unauthorised transfers",
+      "text": "Breach detected on Dec 24, bank to reimburse affected customers.",
       "source": "Malaysiakini",
       "source_kind": "ground",
       "beat": "World & Underreported",
-      "published": "2026-12-28T05:56:55Z",
-      "url": "https://www.malaysiakini.com/news/917308-agong-consents-to-minor-reshuffle-will-wait-for-pms-advice-before-dissolving-parliament",
-      "image_url": "https://s.malaysiakini.com/i/yuesoX2gDZcYYrsb3k6lowvtoww=/900x0/filters:strip_exif()/file/attachments/orphans/New-Big-Picture-template-10_735315.jpg",
+      "published": "2026-12-28T01:59:33Z",
+      "url": "https://www.malaysiakini.com/news/917283-maybank-singapore-says-cybersecurity-breach-led-to-s227000-in-unauthorised-transfers",
+      "image_url": "https://s.malaysiakini.com/i/v3WsbcLYSz5D4KkRiBTnO8VhM9E=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2020/02/68af872498dcc3524913d2954eb3baea.jpg",
       "carried_by": [
         "Malaysiakini"
       ],
       "rule_score": 9,
       "why_ranked": {
         "tier": 4,
+        "controversy words": 1,
         "few outlets": 2,
-        "fresh": 2,
+        "fresh": 1,
         "photo": 1
       },
       "found_by": "feed",
@@ -394,50 +474,24 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "03a9226d9aba80a6",
-      "title": "N Sembilan ruler revokes Tunku Nadzaruddin and sister's state honours",
-      "text": "They are among 17 individuals affected.",
-      "source": "Malaysiakini",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-28T04:23:28Z",
-      "url": "https://www.malaysiakini.com/news/917296-n-sembilan-ruler-revokes-tunku-nadzaruddin-and-sisters-state-honours",
-      "image_url": "https://s.malaysiakini.com/i/CMle6uQTuH8gdIdRQ4Qc0fXvTAQ=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/06/3b7ead7651953033baa52e58bd9c8ee2.jpg",
-      "carried_by": [
-        "Malaysiakini"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 4,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "8c015b106c7e476b",
-      "title": "Can a senator run a private business? The Camille Villar case",
-      "text": "How far can a senator go in running a private business while serving the public?",
+      "key": "5e72dffde8a0fae9",
+      "title": "US Democrats, some Republicans warn against Trump attack on Cuba",
+      "text": "The lawmakers say an attack without congressional approval would be illegal and could plunge the United States into another costly war",
       "source": "Rappler",
       "source_kind": "ground",
       "beat": "World & Underreported",
-      "published": "2026-12-28T04:14:43Z",
-      "url": "https://www.rappler.com/business/can-senator-run-private-camille-villar-vista-land-malls-case/",
-      "image_url": "https://www.youtube.com/embed/mYXtrIXIxfY",
+      "published": "2026-12-28T01:18:47Z",
+      "url": "https://www.rappler.com/world/us-canada/democrats-republicans-warn-against-trump-attack-cuba/",
+      "image_url": "https://www.rappler.com/tachyon/2026/06/2026-06-22T220457Z_1916522193_RC29ZLA28NZ3_RTRMADP_3_USA-TRUMP.jpg",
       "carried_by": [
         "Rappler"
       ],
       "rule_score": 9,
       "why_ranked": {
         "tier": 4,
+        "controversy words": 1,
         "few outlets": 2,
-        "fresh": 2,
+        "fresh": 1,
         "photo": 1
       },
       "found_by": "feed",
@@ -448,156 +502,49 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "27dfe01eea457dc8",
-      "title": "Saifuddin clocks in at 'Zahid's' ministry",
-      "text": "UPDATED 12.08PM | This comes despite Zahid announcing he would return to his old portfolio.",
-      "source": "Malaysiakini",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-28T03:36:34Z",
-      "url": "https://www.malaysiakini.com/news/917295-saifuddin-clocks-in-at-zahids-ministry",
-      "image_url": "https://s.malaysiakini.com/i/e8t9igGLBlZKEMSe6AoLde47tag=/900x0/filters:strip_exif()/file/attachments/orphans/New-Big-Picture-template-03_998938.jpg",
-      "carried_by": [
-        "Malaysiakini"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 4,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "78359dc783dcc94a",
-      "title": "Villar’s Vista Land gets last-minute extension on P8.2-B debt",
-      "text": "(1st UPDATE) The Villars have been dogged by debt, with Vista Land missing a separate P3.17-billion bond payment deadline before settling it on the very last day of its grace period",
-      "source": "Rappler",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-28T02:49:29Z",
-      "url": "https://www.rappler.com/business/villar-vista-land-debt-corporate-note-extension/",
-      "image_url": "https://www.rappler.com/tachyon/2026/12/vista-land-paolo-villar-dec-15-2026.jpg",
-      "carried_by": [
-        "Rappler"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 4,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "229ec375893bfe70",
-      "title": "FACT CHECK: Reports of Marcos suffering a stroke not true, says Malacañang",
-      "text": "Speculation about the President’s health started to spread after Marcos skipped the Armed Forces of the Philippines’ anniversary celebration on December 21, 2026",
-      "source": "Rappler",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-28T02:48:36Z",
-      "url": "https://www.rappler.com/newsbreak/fact-check/reports-ferdinand-marcos-jr-suffering-stroke-not-true/",
-      "image_url": "https://www.rappler.com/tachyon/2026/12/fact-check-full-post-reports-ferdinand-marcos-jr-suffering-stroke-not-true.jpg",
-      "carried_by": [
-        "Rappler"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 4,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "648fcdfc8a4aa57e",
-      "title": "Four M'sians held in China after 230kg of suspected cocaine found on yacht",
-      "text": "Skipper and 3 crew members nabbed by Chinese authorities, Rosli says.",
-      "source": "Malaysiakini",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-28T02:20:00Z",
-      "url": "https://www.malaysiakini.com/news/917287-four-msians-held-in-china-after-230kg-of-suspected-cocaine-found-on-yacht",
-      "image_url": "https://s.malaysiakini.com/i/X9DT2QJw9rbcAr-Euu5RSQbMQ4o=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2024/10/0647d8a00e9db4545a08a3f023f3eca5.jpg",
-      "carried_by": [
-        "Malaysiakini"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 4,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "e26a8285a3ac445b",
-      "title": "[New Rx] From DOH reforms to zero balance billing, and what Taiwan can teach us",
-      "text": "Prioritizing discretionary medical ayuda over health infrastructure, institutions, and productive capacity may soon haunt the Philippines",
-      "source": "Rappler",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-28T01:00:00Z",
-      "url": "https://www.rappler.com/voices/thought-leaders/new-rx-doh-reforms-healthcare-investment-services-lessons-taiwan/",
-      "image_url": "https://www.rappler.com/tachyon/2026/12/Evolution-of-hospital-protection.jpg",
-      "carried_by": [
-        "Rappler"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 4,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "5ac0414dcbffc07a",
-      "title": "Abiodun warns youths against political violence, calls for peace",
-      "text": "The governor said that Ogun’s development must transcend individual political ambitions The post Abiodun warns youths against political violence, calls for peace appeared first on Premium Times Nigeria .",
+      "key": "753796382f63a2e8",
+      "title": "APC accuses Obi of diverting attention from asset declaration controversy",
+      "text": "Describing the allegations against Mr Obi as an integrity issue, the APC campaign council urged him to acknowledge any breach of the law on asset declaration by public officers and apologise to Nigerians The post APC accuses Obi of diverting attention from asset declaration controversy appeared first on Premium Times Nigeria .",
       "source": "Premium Times",
       "source_kind": "ground",
       "beat": "World & Underreported",
-      "published": "2026-12-27T23:18:19Z",
-      "url": "https://www.premiumtimesng.com/news/935189-abiodun-warns-youths-against-political-violence-calls-for-peace.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/12/d16c80f6-7795-4736-9435-baf80f521320.jpeg",
+      "published": "2026-12-27T20:17:30Z",
+      "url": "https://www.premiumtimesng.com/news/top-news/935173-apc-accuses-obi-of-diverting-attention-from-asset-declaration-controversy.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/12/733195291_1441527984692903_2068128411519013385_n.jpg",
       "carried_by": [
         "Premium Times"
       ],
       "rule_score": 9,
       "why_ranked": {
         "tier": 4,
+        "controversy words": 1,
+        "few outlets": 2,
+        "fresh": 1,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "e1a06d4fed0be8b0",
+      "title": "Top Democrats Respond to Trump’s Cuba Attack by Arguing About Procedure",
+      "text": "Chuck Schumer and Hakeem Jeffries vowed to rein in Trump with process. Critics argue they should cut off war funding. The post Top Democrats Respond to Trump’s Cuba Attack by Arguing About Procedure appeared first on The Intercept .",
+      "source": "The Intercept",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2026-12-28T18:06:53Z",
+      "url": "https://theintercept.com/2026/12/28/trump-cuba-airstrikes-democrats-congress/",
+      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2309450771-e1798474603290.jpg?fit=4000%2C2000",
+      "carried_by": [
+        "The Intercept"
+      ],
+      "rule_score": 8,
+      "why_ranked": {
+        "tier": 3,
         "few outlets": 2,
         "fresh": 2,
         "photo": 1
@@ -610,21 +557,186 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "112620a71d852f18",
-      "title": "Bakura has benefited from projects in health, education, infrastructure, security worth N30bn- Gov Lawal",
-      "text": "The governor urged the people of Bakura to vote for the APC from top to bottom in the upcoming general election. The post Bakura has benefited from projects in health, education, infrastructure, security worth N30bn- Gov Lawal appeared first on Premium Times Nigeria .",
-      "source": "Premium Times",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-27T23:16:27Z",
-      "url": "https://www.premiumtimesng.com/promoted/935184-bakura-has-benefited-from-projects-in-health-education-infrastructure-security-worth-n30bn-gov-lawal.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/12/51297a6e-a26e-4972-b87a-c8a354df5236-1.jpeg",
+      "key": "13f2e27d1ad97b4c",
+      "title": "Meeting the Moment: Building a Future Where Artificial Intelligence Serves All of Us",
+      "text": "We’re at an inflection point for AI, and its future is still being decided. The real question isn’t whether AI is good or bad; it’s who gets to decide whether and how it shapes our lives, with what consequences. All of us, not just a handful of companies and officials, need to have a say in the answer. AI can be invaluable for scientists looking at everything from the inner workings of our biology to cosmic bodies in outer space . AI tools can improve accessibility for people with disabilities , facilitate police accountability initiatives , help artists express themselves , and much more. To protect those benefits, EFF intervened in several AI cases to make sure the courts hear the public interest perspective. The precedents set there must protect fair use and shield small creators so that a backlash against big AI companies doesn’t end up hurting artists, researchers, and everyday...",
+      "source": "EFF",
+      "source_kind": "independent",
+      "beat": "Science & Tech",
+      "published": "2026-12-28T17:31:10Z",
+      "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-building-future-where-artificial-intelligence-serves-all-us",
+      "image_url": "https://www.eff.org/files/banner_library/2027-year-review-banners-meetingthemoment1_ai.jpg",
       "carried_by": [
-        "Premium Times"
+        "EFF"
+      ],
+      "rule_score": 8,
+      "why_ranked": {
+        "tier": 2,
+        "controversy words": 1,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "a05a83767a34db1a",
+      "title": "U.S. Official Condemns Trump Attack: “In No Universe Is Cuba a Threat”",
+      "text": "The self-proclaimed peace president has attacked more than 20 countries in his two terms. A U.S. official called his rationale for striking Cuba “an outright lie.” The post U.S. Official Condemns Trump Attack: “In No Universe Is Cuba a Threat” appeared first on The Intercept .",
+      "source": "The Intercept",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2026-12-28T15:12:44Z",
+      "url": "https://theintercept.com/2026/12/28/trump-attack-cuba-airstrike/",
+      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2311013134-e1798470583179.jpg?fit=6515%2C3258",
+      "carried_by": [
+        "The Intercept"
+      ],
+      "rule_score": 8,
+      "why_ranked": {
+        "tier": 3,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "5ae6b7b8f4292c8b",
+      "title": "How We Made a Riso-Printed Zine",
+      "text": "A short, behind-the-scenes documentary of the riso printing process.",
+      "source": "404 Media",
+      "source_kind": "investigative",
+      "beat": "Science & Tech",
+      "published": "2026-12-28T14:00:00Z",
+      "url": "https://www.404media.co/how-we-made-a-riso-printed-zine/",
+      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/CleanShot-2026-12-27-at-7.58.20-AM.png",
+      "carried_by": [
+        "404 Media"
+      ],
+      "rule_score": 8,
+      "why_ranked": {
+        "tier": 3,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "ac53342486f6797c",
+      "title": "Bosnia Frees Former Federation PM on Parole",
+      "text": "Fadil Novalić left state prison under supervision after serving two-thirds of a four-year term over a Chinese ventilator deal funneled through a raspberry farm—though his defense is still pressing its case in Strasbourg.",
+      "source": "OCCRP",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2026-12-28T12:48:00Z",
+      "url": "https://www.occrp.org/en/news/bosnia-frees-former-federation-pm-on-parole",
+      "image_url": "https://www.occrp.org/processed/containers/assets/news/bosnia-novalic-prison.jpg/c3d8639244903c0df309945e101c6bad/bosnia-novalic-prison.jpg",
+      "carried_by": [
+        "OCCRP"
+      ],
+      "rule_score": 8,
+      "why_ranked": {
+        "tier": 3,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "fa9e251efcb926e2",
+      "title": "Three lifetime bans among the penalties announced by China’s health agency in 2026",
+      "text": "Nearly 200 researchers in China committed misconduct related to paper mill activity, including buying experimental data, paying for manuscripts and granting unearned authorship, according to notices about 95 papers issued this year by the country’s National Health Commission. The penalties for the individual researchers range from listing them in a national misconduct database to barring … Continue reading Three lifetime bans among the penalties announced by China’s health agency in 2026",
+      "source": "Retraction Watch",
+      "source_kind": "independent",
+      "beat": "Science & Tech",
+      "published": "2026-12-28T08:00:00Z",
+      "url": "https://retractionwatch.com/2026/12/28/national-health-commission-china-paper-mill-activity-lifetime-bans/",
+      "image_url": "https://retractionwatch.com/wp-content/uploads/2026/12/nhc-china-paper-mill-reports.png",
+      "carried_by": [
+        "Retraction Watch"
       ],
       "rule_score": 9,
       "why_ranked": {
-        "tier": 4,
+        "tier": 2,
+        "controversy words": 2,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "59c6ab569d261e21",
+      "title": "Trump Promised to “Take Good Care” of Veterans. My Investigation at a VA Hospital Shows Otherwise.",
+      "text": "The post Trump Promised to “Take Good Care” of Veterans. My Investigation at a VA Hospital Shows Otherwise. appeared first on ProPublica .",
+      "source": "ProPublica",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2026-12-28T10:00:00Z",
+      "url": "https://www.propublica.org/article/va-hospital-staff-shortages-propublica-investigation",
+      "image_url": "https://www.propublica.org/wp-content/uploads/2026/12/GettyImages-2304624546_preview_maxWidth_3000_maxHeight_3000_ppi_72_embedColorProfile_true_quality_95.jpg?resize=2000,1333",
+      "carried_by": [
+        "ProPublica"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 1,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "2ab1f29859a0f263",
+      "title": "David Ortiz Claims He Was a Victim in Partnership That Made Him Millions",
+      "text": "The post David Ortiz Claims He Was a Victim in Partnership That Made Him Millions appeared first on ProPublica .",
+      "source": "ProPublica",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2026-12-28T11:00:00Z",
+      "url": "https://www.propublica.org/article/david-ortiz-interview-dominican-baseball-santo-caraballo",
+      "image_url": "https://www.propublica.org/wp-content/uploads/2026/12/GettyImages-2301782036_preview_maxWidth_3000_maxHeight_3000_ppi_72_embedColorProfile_true_quality_95.jpg?resize=2000,1333",
+      "carried_by": [
+        "ProPublica"
+      ],
+      "rule_score": 8,
+      "why_ranked": {
+        "tier": 3,
         "few outlets": 2,
         "fresh": 2,
         "photo": 1
@@ -649,12 +761,11 @@
       "carried_by": [
         "The Intercept"
       ],
-      "rule_score": 8,
+      "rule_score": 7,
       "why_ranked": {
         "tier": 3,
         "hidden words": 1,
         "few outlets": 2,
-        "fresh": 1,
         "photo": 1
       },
       "found_by": "feed",
@@ -677,38 +788,10 @@
       "carried_by": [
         "EFF"
       ],
-      "rule_score": 7,
+      "rule_score": 6,
       "why_ranked": {
         "tier": 2,
         "controversy words": 1,
-        "few outlets": 2,
-        "fresh": 1,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "9cbdd1dd5a460619",
-      "title": "Weekend reads: Vaccine-autism paper retracted; the legacy of a 1978 joke; more stolen identities",
-      "text": "If your week flew by — we know ours did — catch up here with what you might have missed. The week at Retraction Watch featured: Cancer researcher to appeal Swedish board’s misconduct finding as another paper comes under scrutiny. How did 11 authors of a study become 11 different people? ‘They stole my identity’: … Continue reading Weekend reads: Vaccine-autism paper retracted; the legacy of a 1978 joke; more stolen identities",
-      "source": "Retraction Watch",
-      "source_kind": "independent",
-      "beat": "Science & Tech",
-      "published": "2026-12-26T11:00:00Z",
-      "url": "https://retractionwatch.com/2026/12/26/weekend-reads-vaccine-autism-paper-retracted-the-legacy-of-a-1978-joke-more-stolen-identities/",
-      "image_url": "https://retractionwatch.com/wp-content/uploads/2024/01/rw.jpeg",
-      "carried_by": [
-        "Retraction Watch"
-      ],
-      "rule_score": 7,
-      "why_ranked": {
-        "tier": 2,
-        "controversy words": 2,
         "few outlets": 2,
         "photo": 1
       },
@@ -731,85 +814,6 @@
       "image_url": "https://media.icij.org/uploads/2023/12/Give.jpg",
       "carried_by": [
         "ICIJ"
-      ],
-      "rule_score": 6,
-      "why_ranked": {
-        "tier": 3,
-        "few outlets": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "b03d115b5af2886d",
-      "title": "Lame Ducks Rush Through AI Data Center Approvals After Losing Their Seats",
-      "text": "“The election happened. It was obviously in many ways related to data centers. And for these folks to be doing this is very inappropriate.” The post Lame Ducks Rush Through AI Data Center Approvals After Losing Their Seats appeared first on The Intercept .",
-      "source": "The Intercept",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-26T11:00:00Z",
-      "url": "https://theintercept.com/2026/12/26/ai-data-center-permits-tax-breaks/",
-      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2305949982-e1797358427525.jpg?fit=7317%2C3660",
-      "carried_by": [
-        "The Intercept"
-      ],
-      "rule_score": 6,
-      "why_ranked": {
-        "tier": 3,
-        "few outlets": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "171936b38ca01530",
-      "title": "Meeting the Moment: Reclaiming Control of Your Data",
-      "text": "We know that managing your privacy can feel overwhelming in a world where companies are hungry for every scrap of your information. And the truth is you shouldn’t have to work so hard to protect it on your own. That’s why EFF provides tools and guides to make the job easier right now. It’s why we fight in court to uphold everyone’s rights and protect people who’ve suffered privacy harms. It’s also why we advocate for changes to laws everywhere to create a world in which you have more control over your personal information. Looking forward, the battles over privacy across the globe will only intensify in 2027. If you care about work that gives you more power over how companies use your personal information, consider supporting us by becoming an EFF member this year. Everyone needs privacy, because knowing when no one is watching gives us the space to speak freely, challenge power, and...",
-      "source": "EFF",
-      "source_kind": "independent",
-      "beat": "Science & Tech",
-      "published": "2026-12-26T13:46:05Z",
-      "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-consumer-privacy",
-      "image_url": "https://www.eff.org/files/banner_library/2027-year-review-banners-meetingthemoment1_privacy.jpg",
-      "carried_by": [
-        "EFF"
-      ],
-      "rule_score": 6,
-      "why_ranked": {
-        "tier": 2,
-        "controversy words": 1,
-        "few outlets": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "16f7fa95d5242f86",
-      "title": "Scientists Discover ‘Giant Ring’ In Space That Defies the Laws of the Universe",
-      "text": "Scientists have spotted a “Giant Ring” of matter in space that stretches across hundreds of millions of light years, a discovery with “profound implications for cosmology,” according to a new study.",
-      "source": "404 Media",
-      "source_kind": "investigative",
-      "beat": "Science & Tech",
-      "published": "2026-12-26T13:00:00Z",
-      "url": "https://www.404media.co/scientists-discover-giant-ring-in-space-that-defies-the-laws-of-the-universe/",
-      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/data-src-image-28cf8b50-3ab9-4afd-bcb9-96c87b3b5b8b-1-1.jpeg",
-      "carried_by": [
-        "404 Media"
       ],
       "rule_score": 6,
       "why_ranked": {

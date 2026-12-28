@@ -1,10 +1,38 @@
 {
-  "shortlist_id": "2026-12-28T07:59Z",
-  "made_at": "2026-12-28T07:59:10Z",
+  "shortlist_id": "2026-12-28T08:11Z",
+  "made_at": "2026-12-28T08:11:37Z",
   "pick_count": 12,
   "how_to_pick": "Read PICKS.md on the main branch. Pick up to pick_count stories, best first, write picks.json on the news-picks branch, add a line to PICKS-LOG.md there, push.",
-  "candidate_count": 123,
+  "candidate_count": 124,
   "candidates": [
+    {
+      "key": "9b795202d3c8eb36",
+      "title": "After Sara’s ouster: What next for the anti-corruption movement?",
+      "text": "The anti-corruption movement should make elections, rather than the courts, its primary focus. Because of the country’s broken legal system, many politicians, especially the big fish, get away with corruption and just get back into the game.",
+      "source": "Rappler",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-28T05:31:59Z",
+      "url": "https://www.rappler.com/voices/thought-leaders/after-sara-duterte-ouster-next-steps-anti-corruption-movement/",
+      "image_url": "https://www.rappler.com/tachyon/2026/12/AFTER-SARAS-OUSTER-DEC-28-2026.jpg",
+      "carried_by": [
+        "Rappler"
+      ],
+      "rule_score": 11,
+      "why_ranked": {
+        "tier": 4,
+        "controversy words": 2,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
     {
       "key": "83df5dfe0dd3b0e3",
       "title": "Judge twice sanctioned by NJC gives controversial ruling in case involving Otedola, Obiejesi",
@@ -24,6 +52,34 @@
         "controversy words": 3,
         "few outlets": 2,
         "fresh": 1,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "9e166d5d50a7a767",
+      "title": "Singapore prosecutors charge Megaspeed in case linked to Nvidia chips",
+      "text": "Singapore's Megaspeed faces criminal charges for allegedly smuggling $160 million worth of Nvidia chips to China, raising international scrutiny over export violations and AI technology access",
+      "source": "Rappler",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-28T07:10:33Z",
+      "url": "https://www.rappler.com/technology/singapore-prosecutors-charge-megaspeed-case-nvidia-chips/",
+      "image_url": "https://www.rappler.com/tachyon/2026/01/nvidia-logo-china-flag-august-27-2025-reuters.jpg",
+      "carried_by": [
+        "Rappler"
+      ],
+      "rule_score": 10,
+      "why_ranked": {
+        "tier": 4,
+        "controversy words": 1,
+        "few outlets": 2,
+        "fresh": 2,
         "photo": 1
       },
       "found_by": "feed",
@@ -62,22 +118,22 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "9b795202d3c8eb36",
-      "title": "After Sara’s ouster: What next for the anti-corruption movement?",
-      "text": "The anti-corruption movement should make elections, rather than the courts, its primary focus. Because of the country’s broken legal system, many politicians, especially the big fish, get away with corruption and just get back into the game.",
-      "source": "Rappler",
+      "key": "7c05f12c7432fe38",
+      "title": "Maybank Singapore says cybersecurity breach led to S$227,000 in unauthorised transfers",
+      "text": "Breach detected on Dec 24, bank to reimburse affected customers.",
+      "source": "Malaysiakini",
       "source_kind": "ground",
       "beat": "World & Underreported",
-      "published": "2026-12-28T05:31:59Z",
-      "url": "https://www.rappler.com/voices/thought-leaders/after-sara-duterte-ouster-next-steps-anti-corruption-movement/",
-      "image_url": "https://www.rappler.com/tachyon/2026/12/AFTER-SARAS-OUSTER-DEC-28-2026.jpg",
+      "published": "2026-12-28T01:59:33Z",
+      "url": "https://www.malaysiakini.com/news/917283-maybank-singapore-says-cybersecurity-breach-led-to-s227000-in-unauthorised-transfers",
+      "image_url": "https://s.malaysiakini.com/i/v3WsbcLYSz5D4KkRiBTnO8VhM9E=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2020/02/68af872498dcc3524913d2954eb3baea.jpg",
       "carried_by": [
-        "Rappler"
+        "Malaysiakini"
       ],
-      "rule_score": 11,
+      "rule_score": 10,
       "why_ranked": {
         "tier": 4,
-        "controversy words": 2,
+        "controversy words": 1,
         "few outlets": 2,
         "fresh": 2,
         "photo": 1
@@ -90,17 +146,17 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "7c05f12c7432fe38",
-      "title": "Maybank Singapore says cybersecurity breach led to S$227,000 in unauthorised transfers",
-      "text": "Breach detected on Dec 24, bank to reimburse affected customers.",
-      "source": "Malaysiakini",
+      "key": "5e72dffde8a0fae9",
+      "title": "US Democrats, some Republicans warn against Trump attack on Cuba",
+      "text": "The lawmakers say an attack without congressional approval would be illegal and could plunge the United States into another costly war",
+      "source": "Rappler",
       "source_kind": "ground",
       "beat": "World & Underreported",
-      "published": "2026-12-28T01:59:33Z",
-      "url": "https://www.malaysiakini.com/news/917283-maybank-singapore-says-cybersecurity-breach-led-to-s227000-in-unauthorised-transfers",
-      "image_url": "https://s.malaysiakini.com/i/v3WsbcLYSz5D4KkRiBTnO8VhM9E=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2020/02/68af872498dcc3524913d2954eb3baea.jpg",
+      "published": "2026-12-28T01:18:47Z",
+      "url": "https://www.rappler.com/world/us-canada/democrats-republicans-warn-against-trump-attack-cuba/",
+      "image_url": "https://www.rappler.com/tachyon/2026/06/2026-06-22T220457Z_1916522193_RC29ZLA28NZ3_RTRMADP_3_USA-TRUMP.jpg",
       "carried_by": [
-        "Malaysiakini"
+        "Rappler"
       ],
       "rule_score": 10,
       "why_ranked": {
@@ -202,22 +258,22 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "9e166d5d50a7a767",
-      "title": "Singapore prosecutors charge Megaspeed in case linked to Nvidia chips",
-      "text": "Singapore's Megaspeed faces criminal charges for allegedly smuggling $160 million worth of Nvidia chips to China, raising international scrutiny over export violations and AI technology access",
+      "key": "49d4aa5fba260ba8",
+      "title": "NGCP’s 10-year proposal seeks to halve electricity rates by 2036",
+      "text": "‘It’s a good proposal, but we just have to go with caution because EPIRA has some safeguards on the cross-ownership [of batteries],’ Energy Secretary Sharon Garin says",
       "source": "Rappler",
       "source_kind": "ground",
       "beat": "World & Underreported",
-      "published": "2026-12-28T07:10:33Z",
-      "url": "https://www.rappler.com/technology/singapore-prosecutors-charge-megaspeed-case-nvidia-chips/",
-      "image_url": "https://www.rappler.com/tachyon/2026/01/nvidia-logo-china-flag-august-27-2025-reuters.jpg",
+      "published": "2026-12-28T08:04:53Z",
+      "url": "https://www.rappler.com/business/national-grid-corporation-philippines-proposal-halve-electricity-rates-2036/",
+      "image_url": "https://www.rappler.com/tachyon/2026/12/Image.jpeg",
       "carried_by": [
         "Rappler"
       ],
       "rule_score": 10,
       "why_ranked": {
         "tier": 4,
-        "controversy words": 1,
+        "hidden words": 1,
         "few outlets": 2,
         "fresh": 2,
         "photo": 1
@@ -500,34 +556,6 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "5e72dffde8a0fae9",
-      "title": "US Democrats, some Republicans warn against Trump attack on Cuba",
-      "text": "The lawmakers say an attack without congressional approval would be illegal and could plunge the United States into another costly war",
-      "source": "Rappler",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-28T01:18:47Z",
-      "url": "https://www.rappler.com/world/us-canada/democrats-republicans-warn-against-trump-attack-cuba/",
-      "image_url": "https://www.rappler.com/tachyon/2026/06/2026-06-22T220457Z_1916522193_RC29ZLA28NZ3_RTRMADP_3_USA-TRUMP.jpg",
-      "carried_by": [
-        "Rappler"
-      ],
-      "rule_score": 10,
-      "why_ranked": {
-        "tier": 4,
-        "controversy words": 1,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
       "key": "e26a8285a3ac445b",
       "title": "[New Rx] From DOH reforms to zero balance billing, and what Taiwan can teach us",
       "text": "Prioritizing discretionary medical ayuda over health infrastructure, institutions, and productive capacity may soon haunt the Philippines",
@@ -591,33 +619,6 @@
       "published": "2026-12-27T23:16:27Z",
       "url": "https://www.premiumtimesng.com/promoted/935184-bakura-has-benefited-from-projects-in-health-education-infrastructure-security-worth-n30bn-gov-lawal.html",
       "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/12/51297a6e-a26e-4972-b87a-c8a354df5236-1.jpeg",
-      "carried_by": [
-        "Premium Times"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 4,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "0511caf20f8801f1",
-      "title": "High airfares reflect airline costs, not failed economic policy – Budget Office DG",
-      "text": "According to Tanimu Yakubu, foreign exchange exposure, fuel prices and other operating costs influence airline fares. The post High airfares reflect airline costs, not failed economic policy – Budget Office DG appeared first on Premium Times Nigeria .",
-      "source": "Premium Times",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-27T20:55:39Z",
-      "url": "https://www.premiumtimesng.com/business/business-news/935178-high-airfares-reflect-airline-costs-not-failed-economic-policy-budget-office-dg.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2024/09/images-4.jpeg",
       "carried_by": [
         "Premium Times"
       ],

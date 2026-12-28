@@ -1,6 +1,6 @@
-# Unhidden News shortlist 2026-12-28T07:59Z
+# Unhidden News shortlist 2026-12-28T08:11Z
 
-Made 2026-12-28T07:59:10Z by the rules in `pipeline/rules.json` (no AI). 30 of 123 new finds. Full instructions: `PICKS.md` on the `main` branch.
+Made 2026-12-28T08:11:37Z by the rules in `pipeline/rules.json` (no AI). 30 of 124 new finds. Full instructions: `PICKS.md` on the `main` branch.
 
 ## Your job: pick up to 12 stories, best first
 
@@ -55,27 +55,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 
 ## Candidates (rule rank order, most hidden first)
 
-### 1. Judge twice sanctioned by NJC gives controversial ruling in case involving Otedola, Obiejesi
-- key: `83df5dfe0dd3b0e3`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-27T11:23:48Z
-- carried by: Premium Times
-- link: https://www.premiumtimesng.com/business/business-news/935083-judge-twice-sanctioned-by-njc-gives-controversial-ruling-in-case-involving-otedola-obiejesi.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2023/09/Screenshot-2023-09-15-at-4.36.43-PM-e1798370508650.png
-- rule score: 11 (tier +4, controversy words +3, few outlets +2, fresh +1, photo +1)
-- status: Unconfirmed until checked
-- text: On Thursday, Mr Ekwo directed the Attorney General of the Federation and the Nigerian Police Force to refrain from apprehending, detaining, or prosecuting Mr Obiejesi. The post Judge twice sanctioned by NJC gives controversial ruling in case involving Otedola, Obiejesi appeared first on Premium Times Nigeria .
-
-### 2. Devid, four others detained under Sosma in RMAF-linked drug probe
-- key: `132642ec1c07eb7c`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-28T06:36:30Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/917309-devid-four-others-detained-under-sosma-in-rmaf-linked-drug-probe
-- photo: https://s.malaysiakini.com/i/OL-R8UGVFQb5hQNaUJjDxNti6w4=/900x0/filters:strip_exif()/file/attachments/orphans/563453534_174417.jpg
-- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: It follows expiry of remand orders today.
-
-### 3. After Sara’s ouster: What next for the anti-corruption movement?
+### 1. After Sara’s ouster: What next for the anti-corruption movement?
 - key: `9b795202d3c8eb36`
 - source: Rappler (ground), beat World & Underreported, published 2026-12-28T05:31:59Z
 - carried by: Rappler
@@ -85,47 +65,17 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The anti-corruption movement should make elections, rather than the courts, its primary focus. Because of the country’s broken legal system, many politicians, especially the big fish, get away with corruption and just get back into the game.
 
-### 4. Maybank Singapore says cybersecurity breach led to S$227,000 in unauthorised transfers
-- key: `7c05f12c7432fe38`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-28T01:59:33Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/917283-maybank-singapore-says-cybersecurity-breach-led-to-s227000-in-unauthorised-transfers
-- photo: https://s.malaysiakini.com/i/v3WsbcLYSz5D4KkRiBTnO8VhM9E=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2020/02/68af872498dcc3524913d2954eb3baea.jpg
-- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: Breach detected on Dec 24, bank to reimburse affected customers.
-
-### 5. APC accuses Obi of diverting attention from asset declaration controversy
-- key: `753796382f63a2e8`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-27T20:17:30Z
+### 2. Judge twice sanctioned by NJC gives controversial ruling in case involving Otedola, Obiejesi
+- key: `83df5dfe0dd3b0e3`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-27T11:23:48Z
 - carried by: Premium Times
-- link: https://www.premiumtimesng.com/news/top-news/935173-apc-accuses-obi-of-diverting-attention-from-asset-declaration-controversy.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2026/12/733195291_1441527984692903_2068128411519013385_n.jpg
-- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
+- link: https://www.premiumtimesng.com/business/business-news/935083-judge-twice-sanctioned-by-njc-gives-controversial-ruling-in-case-involving-otedola-obiejesi.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2023/09/Screenshot-2023-09-15-at-4.36.43-PM-e1798370508650.png
+- rule score: 11 (tier +4, controversy words +3, few outlets +2, fresh +1, photo +1)
 - status: Unconfirmed until checked
-- text: Describing the allegations against Mr Obi as an integrity issue, the APC campaign council urged him to acknowledge any breach of the law on asset declaration by public officers and apologise to Nigerians The post APC accuses Obi of diverting attention from asset declaration controversy appeared first on Premium Times Nigeria .
+- text: On Thursday, Mr Ekwo directed the Attorney General of the Federation and the Nigerian Police Force to refrain from apprehending, detaining, or prosecuting Mr Obiejesi. The post Judge twice sanctioned by NJC gives controversial ruling in case involving Otedola, Obiejesi appeared first on Premium Times Nigeria .
 
-### 6. Data laundering and deniable amplification: A threat to Nigeria’s 2027 elections, By Gbemisola Animasawun
-- key: `2a59346b03bcbbb8`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-27T19:10:56Z
-- carried by: Premium Times
-- link: https://www.premiumtimesng.com/opinion/935150-data-laundering-and-deniable-amplification-a-threat-to-nigerias-2027-elections-by-gbemisola-animasawun.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2023/02/Gbemisola-Animasawun-.png
-- rule score: 10 (tier +4, hidden words +1, controversy words +1, few outlets +2, fresh +1, photo +1)
-- status: Unconfirmed until checked
-- text: General Enenche submitted that the ACLED report understates insecurity, and did not hide his opinion that Nigeria should come first going by unreported deaths. The post Data laundering and deniable amplification: A threat to Nigeria’s 2027 elections, By Gbemisola Animasawun appeared first on Premium Times Nigeria .
-
-### 7. Atiku accuses Tinubu of using EFCC against opposition, demands update on Okowa probe
-- key: `146a0981ddaec57c`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-26T16:51:04Z
-- carried by: Premium Times
-- link: https://www.premiumtimesng.com/news/top-news/934993-atiku-accuses-tinubu-of-using-efcc-against-opposition-demands-update-on-okowa-probe.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2026/12/939674241_1909421050539630_775353427082715109_n.jpg
-- rule score: 10 (tier +4, controversy words +3, few outlets +2, photo +1)
-- status: Unconfirmed until checked
-- text: The Atiku Media Office questioned the treatment of opposition politicians by anti-corruption agencies and demanded an update on investigations involving politicians who have defected to the ruling APC The post Atiku accuses Tinubu of using EFCC against opposition, demands update on Okowa probe appeared first on Premium Times Nigeria .
-
-### 8. Singapore prosecutors charge Megaspeed in case linked to Nvidia chips
+### 3. Singapore prosecutors charge Megaspeed in case linked to Nvidia chips
 - key: `9e166d5d50a7a767`
 - source: Rappler (ground), beat World & Underreported, published 2026-12-28T07:10:33Z
 - carried by: Rappler
@@ -135,107 +85,27 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Singapore's Megaspeed faces criminal charges for allegedly smuggling $160 million worth of Nvidia chips to China, raising international scrutiny over export violations and AI technology access
 
-### 9. In Kalinga’s Awichon, a village preserves ancestral life for its youth
-- key: `c439e22ab2135f69`
-- source: Rappler (ground), beat World & Underreported, published 2026-12-28T07:10:18Z
-- carried by: Rappler
-- link: https://www.rappler.com/people/human-interest/kalinga-awichon-cultural-village-preserves-ancestral-life/
-- photo: https://www.rappler.com/tachyon/2026/12/Kalinga-Awichon-2-scaled.jpeg
-- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: The family of National Living Treasure Alonzo Saclag never intended to build a tourist attraction. They wanted younger generations of Kalinga to know how their ancestors lived.
-
-### 10. Umno reads Agong's remarks as backing status quo for party in govt
-- key: `b33f5e1afc1b66bb`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-28T06:56:14Z
+### 4. Devid, four others detained under Sosma in RMAF-linked drug probe
+- key: `132642ec1c07eb7c`
+- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-28T06:36:30Z
 - carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/917310-umno-reads-agongs-remarks-as-backing-status-quo-for-party-in-govt
-- photo: https://s.malaysiakini.com/i/mk4hJW1b4uQIUPI65X83JaL1Ogo=/900x0/filters:strip_exif()/file/attachments/orphans/UMNOOnlined_169013.jpg
-- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+- link: https://www.malaysiakini.com/news/917309-devid-four-others-detained-under-sosma-in-rmaf-linked-drug-probe
+- photo: https://s.malaysiakini.com/i/OL-R8UGVFQb5hQNaUJjDxNti6w4=/900x0/filters:strip_exif()/file/attachments/orphans/563453534_174417.jpg
+- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
-- text: Asyraf's statement does not address how interpretation would affect 'minor' cabinet reshuffle.
+- text: It follows expiry of remand orders today.
 
-### 11. SM Mall of Asia and GMA Network to ring in 2027 with star-studded Kapuso Countdown
-- key: `a831534dc36c3808`
-- source: Rappler (ground), beat World & Underreported, published 2026-12-28T05:59:46Z
-- carried by: Rappler
-- link: https://www.rappler.com/brandrap/sm-mall-of-asia-gma-network-kapuso-new-year-countdown-2027/
-- photo: https://www.rappler.com/tachyon/2026/12/kv-portrait.jpg
-- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: December Avenue, ALAMAT, KAIA, Angela Ken, and the much-awaited return of Alden Richards headline a milestone New Year's Eve celebration at MOA
-
-### 12. Agong consents to 'minor reshuffle', will wait for PM's advice before dissolving Parliament
-- key: `fac566e0381bafaa`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-28T05:56:55Z
+### 5. Maybank Singapore says cybersecurity breach led to S$227,000 in unauthorised transfers
+- key: `7c05f12c7432fe38`
+- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-28T01:59:33Z
 - carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/917308-agong-consents-to-minor-reshuffle-will-wait-for-pms-advice-before-dissolving-parliament
-- photo: https://s.malaysiakini.com/i/yuesoX2gDZcYYrsb3k6lowvtoww=/900x0/filters:strip_exif()/file/attachments/orphans/New-Big-Picture-template-10_735315.jpg
-- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+- link: https://www.malaysiakini.com/news/917283-maybank-singapore-says-cybersecurity-breach-led-to-s227000-in-unauthorised-transfers
+- photo: https://s.malaysiakini.com/i/v3WsbcLYSz5D4KkRiBTnO8VhM9E=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2020/02/68af872498dcc3524913d2954eb3baea.jpg
+- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
-- text: UPDATED 2.32PM | Statement doesn't mention Umno president's cabinet portfolio.
+- text: Breach detected on Dec 24, bank to reimburse affected customers.
 
-### 13. N Sembilan ruler revokes Tunku Nadzaruddin and sister's state honours
-- key: `03a9226d9aba80a6`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-28T04:23:28Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/917296-n-sembilan-ruler-revokes-tunku-nadzaruddin-and-sisters-state-honours
-- photo: https://s.malaysiakini.com/i/CMle6uQTuH8gdIdRQ4Qc0fXvTAQ=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/06/3b7ead7651953033baa52e58bd9c8ee2.jpg
-- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: They are among 17 individuals affected.
-
-### 14. Can a senator run a private business? The Camille Villar case
-- key: `8c015b106c7e476b`
-- source: Rappler (ground), beat World & Underreported, published 2026-12-28T04:14:43Z
-- carried by: Rappler
-- link: https://www.rappler.com/business/can-senator-run-private-camille-villar-vista-land-malls-case/
-- photo: https://www.youtube.com/embed/mYXtrIXIxfY
-- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: How far can a senator go in running a private business while serving the public?
-
-### 15. Saifuddin clocks in at 'Zahid's' ministry
-- key: `27dfe01eea457dc8`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-28T03:36:34Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/917295-saifuddin-clocks-in-at-zahids-ministry
-- photo: https://s.malaysiakini.com/i/e8t9igGLBlZKEMSe6AoLde47tag=/900x0/filters:strip_exif()/file/attachments/orphans/New-Big-Picture-template-03_998938.jpg
-- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: UPDATED 12.08PM | This comes despite Zahid announcing he would return to his old portfolio.
-
-### 16. Villar’s Vista Land gets last-minute extension on P8.2-B debt
-- key: `78359dc783dcc94a`
-- source: Rappler (ground), beat World & Underreported, published 2026-12-28T02:49:29Z
-- carried by: Rappler
-- link: https://www.rappler.com/business/villar-vista-land-debt-corporate-note-extension/
-- photo: https://www.rappler.com/tachyon/2026/12/vista-land-paolo-villar-dec-15-2026.jpg
-- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: (1st UPDATE) The Villars have been dogged by debt, with Vista Land missing a separate P3.17-billion bond payment deadline before settling it on the very last day of its grace period
-
-### 17. FACT CHECK: Reports of Marcos suffering a stroke not true, says Malacañang
-- key: `229ec375893bfe70`
-- source: Rappler (ground), beat World & Underreported, published 2026-12-28T02:48:36Z
-- carried by: Rappler
-- link: https://www.rappler.com/newsbreak/fact-check/reports-ferdinand-marcos-jr-suffering-stroke-not-true/
-- photo: https://www.rappler.com/tachyon/2026/12/fact-check-full-post-reports-ferdinand-marcos-jr-suffering-stroke-not-true.jpg
-- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: Speculation about the President’s health started to spread after Marcos skipped the Armed Forces of the Philippines’ anniversary celebration on December 21, 2026
-
-### 18. Four M'sians held in China after 230kg of suspected cocaine found on yacht
-- key: `648fcdfc8a4aa57e`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-28T02:20:00Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/917287-four-msians-held-in-china-after-230kg-of-suspected-cocaine-found-on-yacht
-- photo: https://s.malaysiakini.com/i/X9DT2QJw9rbcAr-Euu5RSQbMQ4o=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2024/10/0647d8a00e9db4545a08a3f023f3eca5.jpg
-- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: Skipper and 3 crew members nabbed by Chinese authorities, Rosli says.
-
-### 19. US Democrats, some Republicans warn against Trump attack on Cuba
+### 6. US Democrats, some Republicans warn against Trump attack on Cuba
 - key: `5e72dffde8a0fae9`
 - source: Rappler (ground), beat World & Underreported, published 2026-12-28T01:18:47Z
 - carried by: Rappler
@@ -245,7 +115,147 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The lawmakers say an attack without congressional approval would be illegal and could plunge the United States into another costly war
 
-### 20. [New Rx] From DOH reforms to zero balance billing, and what Taiwan can teach us
+### 7. APC accuses Obi of diverting attention from asset declaration controversy
+- key: `753796382f63a2e8`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-27T20:17:30Z
+- carried by: Premium Times
+- link: https://www.premiumtimesng.com/news/top-news/935173-apc-accuses-obi-of-diverting-attention-from-asset-declaration-controversy.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2026/12/733195291_1441527984692903_2068128411519013385_n.jpg
+- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Describing the allegations against Mr Obi as an integrity issue, the APC campaign council urged him to acknowledge any breach of the law on asset declaration by public officers and apologise to Nigerians The post APC accuses Obi of diverting attention from asset declaration controversy appeared first on Premium Times Nigeria .
+
+### 8. Data laundering and deniable amplification: A threat to Nigeria’s 2027 elections, By Gbemisola Animasawun
+- key: `2a59346b03bcbbb8`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-27T19:10:56Z
+- carried by: Premium Times
+- link: https://www.premiumtimesng.com/opinion/935150-data-laundering-and-deniable-amplification-a-threat-to-nigerias-2027-elections-by-gbemisola-animasawun.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2023/02/Gbemisola-Animasawun-.png
+- rule score: 10 (tier +4, hidden words +1, controversy words +1, few outlets +2, fresh +1, photo +1)
+- status: Unconfirmed until checked
+- text: General Enenche submitted that the ACLED report understates insecurity, and did not hide his opinion that Nigeria should come first going by unreported deaths. The post Data laundering and deniable amplification: A threat to Nigeria’s 2027 elections, By Gbemisola Animasawun appeared first on Premium Times Nigeria .
+
+### 9. Atiku accuses Tinubu of using EFCC against opposition, demands update on Okowa probe
+- key: `146a0981ddaec57c`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-26T16:51:04Z
+- carried by: Premium Times
+- link: https://www.premiumtimesng.com/news/top-news/934993-atiku-accuses-tinubu-of-using-efcc-against-opposition-demands-update-on-okowa-probe.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2026/12/939674241_1909421050539630_775353427082715109_n.jpg
+- rule score: 10 (tier +4, controversy words +3, few outlets +2, photo +1)
+- status: Unconfirmed until checked
+- text: The Atiku Media Office questioned the treatment of opposition politicians by anti-corruption agencies and demanded an update on investigations involving politicians who have defected to the ruling APC The post Atiku accuses Tinubu of using EFCC against opposition, demands update on Okowa probe appeared first on Premium Times Nigeria .
+
+### 10. NGCP’s 10-year proposal seeks to halve electricity rates by 2036
+- key: `49d4aa5fba260ba8`
+- source: Rappler (ground), beat World & Underreported, published 2026-12-28T08:04:53Z
+- carried by: Rappler
+- link: https://www.rappler.com/business/national-grid-corporation-philippines-proposal-halve-electricity-rates-2036/
+- photo: https://www.rappler.com/tachyon/2026/12/Image.jpeg
+- rule score: 10 (tier +4, hidden words +1, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: ‘It’s a good proposal, but we just have to go with caution because EPIRA has some safeguards on the cross-ownership [of batteries],’ Energy Secretary Sharon Garin says
+
+### 11. In Kalinga’s Awichon, a village preserves ancestral life for its youth
+- key: `c439e22ab2135f69`
+- source: Rappler (ground), beat World & Underreported, published 2026-12-28T07:10:18Z
+- carried by: Rappler
+- link: https://www.rappler.com/people/human-interest/kalinga-awichon-cultural-village-preserves-ancestral-life/
+- photo: https://www.rappler.com/tachyon/2026/12/Kalinga-Awichon-2-scaled.jpeg
+- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: The family of National Living Treasure Alonzo Saclag never intended to build a tourist attraction. They wanted younger generations of Kalinga to know how their ancestors lived.
+
+### 12. Umno reads Agong's remarks as backing status quo for party in govt
+- key: `b33f5e1afc1b66bb`
+- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-28T06:56:14Z
+- carried by: Malaysiakini
+- link: https://www.malaysiakini.com/news/917310-umno-reads-agongs-remarks-as-backing-status-quo-for-party-in-govt
+- photo: https://s.malaysiakini.com/i/mk4hJW1b4uQIUPI65X83JaL1Ogo=/900x0/filters:strip_exif()/file/attachments/orphans/UMNOOnlined_169013.jpg
+- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Asyraf's statement does not address how interpretation would affect 'minor' cabinet reshuffle.
+
+### 13. SM Mall of Asia and GMA Network to ring in 2027 with star-studded Kapuso Countdown
+- key: `a831534dc36c3808`
+- source: Rappler (ground), beat World & Underreported, published 2026-12-28T05:59:46Z
+- carried by: Rappler
+- link: https://www.rappler.com/brandrap/sm-mall-of-asia-gma-network-kapuso-new-year-countdown-2027/
+- photo: https://www.rappler.com/tachyon/2026/12/kv-portrait.jpg
+- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: December Avenue, ALAMAT, KAIA, Angela Ken, and the much-awaited return of Alden Richards headline a milestone New Year's Eve celebration at MOA
+
+### 14. Agong consents to 'minor reshuffle', will wait for PM's advice before dissolving Parliament
+- key: `fac566e0381bafaa`
+- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-28T05:56:55Z
+- carried by: Malaysiakini
+- link: https://www.malaysiakini.com/news/917308-agong-consents-to-minor-reshuffle-will-wait-for-pms-advice-before-dissolving-parliament
+- photo: https://s.malaysiakini.com/i/yuesoX2gDZcYYrsb3k6lowvtoww=/900x0/filters:strip_exif()/file/attachments/orphans/New-Big-Picture-template-10_735315.jpg
+- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: UPDATED 2.32PM | Statement doesn't mention Umno president's cabinet portfolio.
+
+### 15. N Sembilan ruler revokes Tunku Nadzaruddin and sister's state honours
+- key: `03a9226d9aba80a6`
+- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-28T04:23:28Z
+- carried by: Malaysiakini
+- link: https://www.malaysiakini.com/news/917296-n-sembilan-ruler-revokes-tunku-nadzaruddin-and-sisters-state-honours
+- photo: https://s.malaysiakini.com/i/CMle6uQTuH8gdIdRQ4Qc0fXvTAQ=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/06/3b7ead7651953033baa52e58bd9c8ee2.jpg
+- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: They are among 17 individuals affected.
+
+### 16. Can a senator run a private business? The Camille Villar case
+- key: `8c015b106c7e476b`
+- source: Rappler (ground), beat World & Underreported, published 2026-12-28T04:14:43Z
+- carried by: Rappler
+- link: https://www.rappler.com/business/can-senator-run-private-camille-villar-vista-land-malls-case/
+- photo: https://www.youtube.com/embed/mYXtrIXIxfY
+- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: How far can a senator go in running a private business while serving the public?
+
+### 17. Saifuddin clocks in at 'Zahid's' ministry
+- key: `27dfe01eea457dc8`
+- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-28T03:36:34Z
+- carried by: Malaysiakini
+- link: https://www.malaysiakini.com/news/917295-saifuddin-clocks-in-at-zahids-ministry
+- photo: https://s.malaysiakini.com/i/e8t9igGLBlZKEMSe6AoLde47tag=/900x0/filters:strip_exif()/file/attachments/orphans/New-Big-Picture-template-03_998938.jpg
+- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: UPDATED 12.08PM | This comes despite Zahid announcing he would return to his old portfolio.
+
+### 18. Villar’s Vista Land gets last-minute extension on P8.2-B debt
+- key: `78359dc783dcc94a`
+- source: Rappler (ground), beat World & Underreported, published 2026-12-28T02:49:29Z
+- carried by: Rappler
+- link: https://www.rappler.com/business/villar-vista-land-debt-corporate-note-extension/
+- photo: https://www.rappler.com/tachyon/2026/12/vista-land-paolo-villar-dec-15-2026.jpg
+- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: (1st UPDATE) The Villars have been dogged by debt, with Vista Land missing a separate P3.17-billion bond payment deadline before settling it on the very last day of its grace period
+
+### 19. FACT CHECK: Reports of Marcos suffering a stroke not true, says Malacañang
+- key: `229ec375893bfe70`
+- source: Rappler (ground), beat World & Underreported, published 2026-12-28T02:48:36Z
+- carried by: Rappler
+- link: https://www.rappler.com/newsbreak/fact-check/reports-ferdinand-marcos-jr-suffering-stroke-not-true/
+- photo: https://www.rappler.com/tachyon/2026/12/fact-check-full-post-reports-ferdinand-marcos-jr-suffering-stroke-not-true.jpg
+- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Speculation about the President’s health started to spread after Marcos skipped the Armed Forces of the Philippines’ anniversary celebration on December 21, 2026
+
+### 20. Four M'sians held in China after 230kg of suspected cocaine found on yacht
+- key: `648fcdfc8a4aa57e`
+- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-28T02:20:00Z
+- carried by: Malaysiakini
+- link: https://www.malaysiakini.com/news/917287-four-msians-held-in-china-after-230kg-of-suspected-cocaine-found-on-yacht
+- photo: https://s.malaysiakini.com/i/X9DT2QJw9rbcAr-Euu5RSQbMQ4o=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2024/10/0647d8a00e9db4545a08a3f023f3eca5.jpg
+- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Skipper and 3 crew members nabbed by Chinese authorities, Rosli says.
+
+### 21. [New Rx] From DOH reforms to zero balance billing, and what Taiwan can teach us
 - key: `e26a8285a3ac445b`
 - source: Rappler (ground), beat World & Underreported, published 2026-12-28T01:00:00Z
 - carried by: Rappler
@@ -255,7 +265,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Prioritizing discretionary medical ayuda over health infrastructure, institutions, and productive capacity may soon haunt the Philippines
 
-### 21. Abiodun warns youths against political violence, calls for peace
+### 22. Abiodun warns youths against political violence, calls for peace
 - key: `5ac0414dcbffc07a`
 - source: Premium Times (ground), beat World & Underreported, published 2026-12-27T23:18:19Z
 - carried by: Premium Times
@@ -265,7 +275,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The governor said that Ogun’s development must transcend individual political ambitions The post Abiodun warns youths against political violence, calls for peace appeared first on Premium Times Nigeria .
 
-### 22. Bakura has benefited from projects in health, education, infrastructure, security worth N30bn- Gov Lawal
+### 23. Bakura has benefited from projects in health, education, infrastructure, security worth N30bn- Gov Lawal
 - key: `112620a71d852f18`
 - source: Premium Times (ground), beat World & Underreported, published 2026-12-27T23:16:27Z
 - carried by: Premium Times
@@ -274,16 +284,6 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
 - text: The governor urged the people of Bakura to vote for the APC from top to bottom in the upcoming general election. The post Bakura has benefited from projects in health, education, infrastructure, security worth N30bn- Gov Lawal appeared first on Premium Times Nigeria .
-
-### 23. High airfares reflect airline costs, not failed economic policy – Budget Office DG
-- key: `0511caf20f8801f1`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-27T20:55:39Z
-- carried by: Premium Times
-- link: https://www.premiumtimesng.com/business/business-news/935178-high-airfares-reflect-airline-costs-not-failed-economic-policy-budget-office-dg.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2024/09/images-4.jpeg
-- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: According to Tanimu Yakubu, foreign exchange exposure, fuel prices and other operating costs influence airline fares. The post High airfares reflect airline costs, not failed economic policy – Budget Office DG appeared first on Premium Times Nigeria .
 
 ### 24. Immigration Agents Can Use Facial Recognition on Kids, Document Reveals
 - key: `52aaf32a870aa63a`

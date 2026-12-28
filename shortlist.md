@@ -1,6 +1,6 @@
-# Unhidden News shortlist 2026-12-28T00:57Z
+# Unhidden News shortlist 2026-12-28T07:59Z
 
-Made 2026-12-28T00:57:23Z by the rules in `pipeline/rules.json` (no AI). 30 of 116 new finds. Full instructions: `PICKS.md` on the `main` branch.
+Made 2026-12-28T07:59:10Z by the rules in `pipeline/rules.json` (no AI). 30 of 123 new finds. Full instructions: `PICKS.md` on the `main` branch.
 
 ## Your job: pick up to 12 stories, best first
 
@@ -55,17 +55,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 
 ## Candidates (rule rank order, most hidden first)
 
-### 1. Data laundering and deniable amplification: A threat to Nigeria’s 2027 elections, By Gbemisola Animasawun
-- key: `2a59346b03bcbbb8`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-27T19:10:56Z
-- carried by: Premium Times
-- link: https://www.premiumtimesng.com/opinion/935150-data-laundering-and-deniable-amplification-a-threat-to-nigerias-2027-elections-by-gbemisola-animasawun.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2023/02/Gbemisola-Animasawun-.png
-- rule score: 11 (tier +4, hidden words +1, controversy words +1, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: General Enenche submitted that the ACLED report understates insecurity, and did not hide his opinion that Nigeria should come first going by unreported deaths. The post Data laundering and deniable amplification: A threat to Nigeria’s 2027 elections, By Gbemisola Animasawun appeared first on Premium Times Nigeria .
-
-### 2. Judge twice sanctioned by NJC gives controversial ruling in case involving Otedola, Obiejesi
+### 1. Judge twice sanctioned by NJC gives controversial ruling in case involving Otedola, Obiejesi
 - key: `83df5dfe0dd3b0e3`
 - source: Premium Times (ground), beat World & Underreported, published 2026-12-27T11:23:48Z
 - carried by: Premium Times
@@ -75,7 +65,37 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: On Thursday, Mr Ekwo directed the Attorney General of the Federation and the Nigerian Police Force to refrain from apprehending, detaining, or prosecuting Mr Obiejesi. The post Judge twice sanctioned by NJC gives controversial ruling in case involving Otedola, Obiejesi appeared first on Premium Times Nigeria .
 
-### 3. APC accuses Obi of diverting attention from asset declaration controversy
+### 2. Devid, four others detained under Sosma in RMAF-linked drug probe
+- key: `132642ec1c07eb7c`
+- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-28T06:36:30Z
+- carried by: Malaysiakini
+- link: https://www.malaysiakini.com/news/917309-devid-four-others-detained-under-sosma-in-rmaf-linked-drug-probe
+- photo: https://s.malaysiakini.com/i/OL-R8UGVFQb5hQNaUJjDxNti6w4=/900x0/filters:strip_exif()/file/attachments/orphans/563453534_174417.jpg
+- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: It follows expiry of remand orders today.
+
+### 3. After Sara’s ouster: What next for the anti-corruption movement?
+- key: `9b795202d3c8eb36`
+- source: Rappler (ground), beat World & Underreported, published 2026-12-28T05:31:59Z
+- carried by: Rappler
+- link: https://www.rappler.com/voices/thought-leaders/after-sara-duterte-ouster-next-steps-anti-corruption-movement/
+- photo: https://www.rappler.com/tachyon/2026/12/AFTER-SARAS-OUSTER-DEC-28-2026.jpg
+- rule score: 11 (tier +4, controversy words +2, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: The anti-corruption movement should make elections, rather than the courts, its primary focus. Because of the country’s broken legal system, many politicians, especially the big fish, get away with corruption and just get back into the game.
+
+### 4. Maybank Singapore says cybersecurity breach led to S$227,000 in unauthorised transfers
+- key: `7c05f12c7432fe38`
+- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-28T01:59:33Z
+- carried by: Malaysiakini
+- link: https://www.malaysiakini.com/news/917283-maybank-singapore-says-cybersecurity-breach-led-to-s227000-in-unauthorised-transfers
+- photo: https://s.malaysiakini.com/i/v3WsbcLYSz5D4KkRiBTnO8VhM9E=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2020/02/68af872498dcc3524913d2954eb3baea.jpg
+- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Breach detected on Dec 24, bank to reimburse affected customers.
+
+### 5. APC accuses Obi of diverting attention from asset declaration controversy
 - key: `753796382f63a2e8`
 - source: Premium Times (ground), beat World & Underreported, published 2026-12-27T20:17:30Z
 - carried by: Premium Times
@@ -85,67 +105,17 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Describing the allegations against Mr Obi as an integrity issue, the APC campaign council urged him to acknowledge any breach of the law on asset declaration by public officers and apologise to Nigerians The post APC accuses Obi of diverting attention from asset declaration controversy appeared first on Premium Times Nigeria .
 
-### 4. 2027 Politics Watch: INEC records contradict Yobe reports, Obi’s asset declaration under scrutiny
-- key: `849d69c29eee7c71`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-27T19:49:19Z
+### 6. Data laundering and deniable amplification: A threat to Nigeria’s 2027 elections, By Gbemisola Animasawun
+- key: `2a59346b03bcbbb8`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-27T19:10:56Z
 - carried by: Premium Times
-- link: https://www.premiumtimesng.com/news/headlines/935168-2027-politics-watch-inec-records-contradict-yobe-reports-obis-asset-declaration-under-scrutiny.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2026/12/Untitled-Design-41-1.jpg
-- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
+- link: https://www.premiumtimesng.com/opinion/935150-data-laundering-and-deniable-amplification-a-threat-to-nigerias-2027-elections-by-gbemisola-animasawun.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2023/02/Gbemisola-Animasawun-.png
+- rule score: 10 (tier +4, hidden words +1, controversy words +1, few outlets +2, fresh +1, photo +1)
 - status: Unconfirmed until checked
-- text: PREMIUM TIMES’ investigation found that Peter Obi omitted an Abuja property from his 2010 asset declaration, while INEC records raise questions about reported withdrawals by 10 Yobe senatorial candidates. The roundup also examines disputes over Atiku Abubakar’s candidacy, campaign vote targets and responses to the Christmas stampedes The post 2027 Politics Watch: INEC records contradict Yobe reports, Obi’s asset declaration under scrutiny appeared first on Premium Times Nigeria .
+- text: General Enenche submitted that the ACLED report understates insecurity, and did not hide his opinion that Nigeria should come first going by unreported deaths. The post Data laundering and deniable amplification: A threat to Nigeria’s 2027 elections, By Gbemisola Animasawun appeared first on Premium Times Nigeria .
 
-### 5. Open Letter (V) to His Excellency, President Bola Ahmed Tinubu, GCFR: Nigeria’s refineries and the lessons we must not forget, By Dan D. Kunle
-- key: `06f37dc6a2c57c62`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-27T19:19:36Z
-- carried by: Premium Times
-- link: https://www.premiumtimesng.com/opinion/935154-open-letter-v-to-his-excellency-president-bola-ahmed-tinubu-gcfr-nigerias-refineries-and-the-lessons-we-must-not-forget-by-dan-d-kunle.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2026/08/Dan-Kunle.png
-- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: Ajaokuta, with its substantial Soviet technical participation, remains perhaps the most painful illustration of our unfulfilled industrial ambitions. The post Open Letter (V) to His Excellency, President Bola Ahmed Tinubu, GCFR: Nigeria’s refineries and the lessons we must not forget, By Dan D. Kunle appeared first on Premium Times Nigeria .
-
-### 6. Nigeria’s Season of Courts, Cutlasses, and Cudgels, By Chidi Anselm Odinkalu
-- key: `ef60bab705aaf32f`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-27T19:02:56Z
-- carried by: Premium Times
-- link: https://www.premiumtimesng.com/opinion/935145-nigerias-season-of-courts-cutlasses-and-cudgels-by-chidi-anselm-odinkalu.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2024/04/Chidi-Odinkalu.png
-- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: A president who chooses violence as the territory on which to fight his re-election concedes ground in two vital respects. The post Nigeria’s Season of Courts, Cutlasses, and Cudgels, By Chidi Anselm Odinkalu appeared first on Premium Times Nigeria .
-
-### 7. 12 killed during stampede as Ebonyi residents struggle for Christmas rice
-- key: `6f9c6c6d885fe6c4`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-27T14:04:32Z
-- carried by: Premium Times
-- link: https://www.premiumtimesng.com/news/headlines/935099-12-killed-during-stampede-as-ebonyi-residents-struggle-for-christmas-rice.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2024/05/Map-of-Ebonyi-State.jpg
-- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: PREMIUM TIMES gathered that the incident occurred on Saturday at Nsurakpa, a village in Ezzangbo Community in Ojukwu Local Government Area of the South-east state. The post 12 killed during stampede as Ebonyi residents struggle for Christmas rice appeared first on Premium Times Nigeria .
-
-### 8. Nine women killed in stampede at concert in Cameroon
-- key: `90f20a773867d01c`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-27T13:50:15Z
-- carried by: Premium Times
-- link: https://www.premiumtimesng.com/foreign/935093-nine-women-killed-in-stampede-at-concert-in-cameroon.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2026/12/MixCollage-27-Dec-2026-02-48-PM-2868.jpg
-- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: Witnesses said panic and overcrowding broke out as concertgoers struggled to enter the stadium, according to the BBC. The post Nine women killed in stampede at concert in Cameroon appeared first on Premium Times Nigeria .
-
-### 9. Arrest warrant out for PAS lawmaker over RM2m EPF arrears for footballers
-- key: `eb7beb9344ac301c`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-27T05:18:10Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/917253-arrest-warrant-out-for-pas-lawmaker-over-rm2m-epf-arrears-for-footballers
-- photo: https://i.malaysiakini.com/1034/79e84e73c6e44e9d700603a33f98fc2e.jpg
-- rule score: 10 (tier +4, controversy words +2, few outlets +2, fresh +1, photo +1)
-- status: Unconfirmed until checked
-- text: Warrant issued against rep in his capacity as a director of the football club.
-
-### 10. Atiku accuses Tinubu of using EFCC against opposition, demands update on Okowa probe
+### 7. Atiku accuses Tinubu of using EFCC against opposition, demands update on Okowa probe
 - key: `146a0981ddaec57c`
 - source: Premium Times (ground), beat World & Underreported, published 2026-12-26T16:51:04Z
 - carried by: Premium Times
@@ -155,117 +125,137 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The Atiku Media Office questioned the treatment of opposition politicians by anti-corruption agencies and demanded an update on investigations involving politicians who have defected to the ruling APC The post Atiku accuses Tinubu of using EFCC against opposition, demands update on Okowa probe appeared first on Premium Times Nigeria .
 
-### 11. High airfares reflect airline costs, not failed economic policy – Budget Office DG
-- key: `0511caf20f8801f1`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-27T20:55:39Z
-- carried by: Premium Times
-- link: https://www.premiumtimesng.com/business/business-news/935178-high-airfares-reflect-airline-costs-not-failed-economic-policy-budget-office-dg.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2024/09/images-4.jpeg
-- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: According to Tanimu Yakubu, foreign exchange exposure, fuel prices and other operating costs influence airline fares. The post High airfares reflect airline costs, not failed economic policy – Budget Office DG appeared first on Premium Times Nigeria .
-
-### 12. Abuja residents groan under rising house rents
-- key: `a4382803bc96b093`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-27T20:30:36Z
-- carried by: Premium Times
-- link: https://www.premiumtimesng.com/news/more-news/935175-abuja-residents-groan-under-rising-house-rents.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2025/05/The_City_Gate_of_Abuja.jpg
-- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: The astronomical increase has left many tenants struggling to cope with the financial pressure. The post Abuja residents groan under rising house rents appeared first on Premium Times Nigeria .
-
-### 13. 2027: Election will hold peacefully without Atiku on ballot – PDP
-- key: `0f0e39e42c045d3c`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-27T19:55:01Z
-- carried by: Premium Times
-- link: https://www.premiumtimesng.com/news/more-news/935170-2027-election-will-hold-peacefully-without-atiku-on-ballot-pdp.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2026/09/770847082_1781868006628269_3522904946522460499_n-e1790285376528.jpg
-- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: The PDP maintained that ADC cannot threaten the smooth conduct of the 2027 elections after failing to carry out proper due diligence before commencing the process of registering candidates for the elections The post 2027: Election will hold peacefully without Atiku on ballot – PDP appeared first on Premium Times Nigeria .
-
-### 14. CPPE projects 5.5% GDP growth for Nigeria in 2027, warns of election risks
-- key: `1117fe68b9b63747`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-27T19:38:31Z
-- carried by: Premium Times
-- link: https://www.premiumtimesng.com/business/business-news/935166-cppe-projects-5-5-gdp-growth-for-nigeria-in-2027-warns-of-election-risks.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2025/12/468939862_570688608903404_8583644854384931658_n.jpg
-- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: However, high living costs, expensive credit and weak purchasing power continue to weigh on households and businesses, despite improved government revenues and macroeconomic stability The post CPPE projects 5.5% GDP growth for Nigeria in 2027, warns of election risks appeared first on Premium Times Nigeria .
-
-### 15. Rebuilding Abia began with clearing inherited problems — Otti
-- key: `c29be86db6972be7`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-27T19:31:40Z
-- carried by: Premium Times
-- link: https://www.premiumtimesng.com/regional/ssouth-east/935162-rebuilding-abia-began-with-clearing-inherited-problems-otti.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2026/08/IMG_0226.jpeg
-- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: The governor emphasised that many years of neglect required substantial efforts before meaningful development projects could commence The post Rebuilding Abia began with clearing inherited problems — Otti appeared first on Premium Times Nigeria .
-
-### 16. Christmas: Omo-Agege urges end to violence, demands government accountability
-- key: `062aa894066d9d97`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-27T19:26:33Z
-- carried by: Premium Times
-- link: https://www.premiumtimesng.com/regional/south-south-regional/935159-christmas-omo-agege-urges-end-to-violence-demands-government-accountability.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2026/11/910232473_4427003454230462_8787500957308829248_n-e1795493218682.jpg
-- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: He expressed concern over persistent insecurity and the suffering of families affected by violence. The post Christmas: Omo-Agege urges end to violence, demands government accountability appeared first on Premium Times Nigeria .
-
-### 17. 2027: Why Tinubu will win in Northern Nigeria — ex-Governor
-- key: `964e6db517844ebe`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-27T14:36:50Z
-- carried by: Premium Times
-- link: https://www.premiumtimesng.com/politics/935105-2027-why-tinubu-will-win-in-northern-nigeria-ex-governor.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2026/01/b8ea0f99-7a0c-476a-8df0-67df9b261fbd.jpeg
-- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: The former Katsina governor, who backed Atiku Abubakar in 2023, speaks on President Bola Tinubu's reelection prospects The post 2027: Why Tinubu will win in Northern Nigeria — ex-Governor appeared first on Premium Times Nigeria .
-
-### 18. ADC warns Tinubu against excluding Atiku, other candidates from elections
-- key: `a27a2d1a7f29757f`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-27T12:07:49Z
-- carried by: Premium Times
-- link: https://www.premiumtimesng.com/news/top-news/935086-adc-warns-tinubu-against-excluding-atiku-other-candidates-from-elections.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2025/11/Atiku-and-Tinubu.webp
-- rule score: 9 (tier +4, controversy words +1, few outlets +2, fresh +1, photo +1)
-- status: Unconfirmed until checked
-- text: The ADC National Caucus said its legal team had completed applications for a stay of execution and an injunction pending its appeal to the Supreme Court over the party’s leadership dispute. The post ADC warns Tinubu against excluding Atiku, other candidates from elections appeared first on Premium Times Nigeria .
-
-### 19. Inside Abuja’s decaying Federal Secretariat where workers pay to print documents, use toilets
-- key: `0e1a81f7fac3d026`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-27T10:05:43Z
-- carried by: Premium Times
-- link: https://www.premiumtimesng.com/news/top-news/935066-inside-abujas-decaying-federal-secretariat-where-workers-pay-to-print-documents-use-toilets.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2026/12/FEATURED-IMAGE.jpg
-- rule score: 9 (tier +4, hidden words +1, few outlets +2, fresh +1, photo +1)
-- status: Unconfirmed until checked
-- text: Federal civil servants in Abuja say broken elevators, foul toilets, unreliable electricity and a shortage of basic office supplies have worsened their working conditions, increased daily stress and aggravated health challenges, while forcing some to spend their own money to keep government offices running. The post Inside Abuja’s decaying Federal Secretariat where workers pay to print documents, use toilets appeared first on Premium Times Nigeria .
-
-### 20. Sotto: Ex-OVP admin must answer for P70.2-million disallowances
-- key: `5c1e12ed70447b3d`
-- source: Rappler (ground), beat World & Underreported, published 2026-12-27T08:22:19Z
+### 8. Singapore prosecutors charge Megaspeed in case linked to Nvidia chips
+- key: `9e166d5d50a7a767`
+- source: Rappler (ground), beat World & Underreported, published 2026-12-28T07:10:33Z
 - carried by: Rappler
-- link: https://www.rappler.com/philippines/tito-sotto-says-ex-ovp-admin-must-answer-disallowances/
-- photo: https://www.rappler.com/tachyon/2026/12/tito-sotto-December-23-2026-2.jpg
-- rule score: 9 (tier +4, controversy words +1, few outlets +2, fresh +1, photo +1)
+- link: https://www.rappler.com/technology/singapore-prosecutors-charge-megaspeed-case-nvidia-chips/
+- photo: https://www.rappler.com/tachyon/2026/01/nvidia-logo-china-flag-august-27-2025-reuters.jpg
+- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
-- text: Vice President Tito Sotto says disallowed funds and other issues must be addressed so his new office can start on a clean slate
+- text: Singapore's Megaspeed faces criminal charges for allegedly smuggling $160 million worth of Nvidia chips to China, raising international scrutiny over export violations and AI technology access
 
-### 21. Immigration Agents Can Use Facial Recognition on Kids, Document Reveals
-- key: `52aaf32a870aa63a`
-- source: The Intercept (investigative), beat Money & Power, published 2026-12-27T11:00:00Z
-- carried by: The Intercept
-- link: https://theintercept.com/2026/12/27/immigration-facial-recognition-children-ice/
-- photo: https://theintercept.com/wp-content/uploads/2026/12/AP26027660428358-e1797536184934.jpg?fit=5608%2C2804
-- rule score: 8 (tier +3, hidden words +1, few outlets +2, fresh +1, photo +1)
+### 9. In Kalinga’s Awichon, a village preserves ancestral life for its youth
+- key: `c439e22ab2135f69`
+- source: Rappler (ground), beat World & Underreported, published 2026-12-28T07:10:18Z
+- carried by: Rappler
+- link: https://www.rappler.com/people/human-interest/kalinga-awichon-cultural-village-preserves-ancestral-life/
+- photo: https://www.rappler.com/tachyon/2026/12/Kalinga-Awichon-2-scaled.jpeg
+- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
-- text: Internal “talking points” obtained by The Intercept reveal “CBP and ICE agents may use the Mobile Fortify app to identify minors.” The post Immigration Agents Can Use Facial Recognition on Kids, Document Reveals appeared first on The Intercept .
+- text: The family of National Living Treasure Alonzo Saclag never intended to build a tourist attraction. They wanted younger generations of Kalinga to know how their ancestors lived.
 
-### 22. Abiodun warns youths against political violence, calls for peace
+### 10. Umno reads Agong's remarks as backing status quo for party in govt
+- key: `b33f5e1afc1b66bb`
+- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-28T06:56:14Z
+- carried by: Malaysiakini
+- link: https://www.malaysiakini.com/news/917310-umno-reads-agongs-remarks-as-backing-status-quo-for-party-in-govt
+- photo: https://s.malaysiakini.com/i/mk4hJW1b4uQIUPI65X83JaL1Ogo=/900x0/filters:strip_exif()/file/attachments/orphans/UMNOOnlined_169013.jpg
+- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Asyraf's statement does not address how interpretation would affect 'minor' cabinet reshuffle.
+
+### 11. SM Mall of Asia and GMA Network to ring in 2027 with star-studded Kapuso Countdown
+- key: `a831534dc36c3808`
+- source: Rappler (ground), beat World & Underreported, published 2026-12-28T05:59:46Z
+- carried by: Rappler
+- link: https://www.rappler.com/brandrap/sm-mall-of-asia-gma-network-kapuso-new-year-countdown-2027/
+- photo: https://www.rappler.com/tachyon/2026/12/kv-portrait.jpg
+- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: December Avenue, ALAMAT, KAIA, Angela Ken, and the much-awaited return of Alden Richards headline a milestone New Year's Eve celebration at MOA
+
+### 12. Agong consents to 'minor reshuffle', will wait for PM's advice before dissolving Parliament
+- key: `fac566e0381bafaa`
+- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-28T05:56:55Z
+- carried by: Malaysiakini
+- link: https://www.malaysiakini.com/news/917308-agong-consents-to-minor-reshuffle-will-wait-for-pms-advice-before-dissolving-parliament
+- photo: https://s.malaysiakini.com/i/yuesoX2gDZcYYrsb3k6lowvtoww=/900x0/filters:strip_exif()/file/attachments/orphans/New-Big-Picture-template-10_735315.jpg
+- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: UPDATED 2.32PM | Statement doesn't mention Umno president's cabinet portfolio.
+
+### 13. N Sembilan ruler revokes Tunku Nadzaruddin and sister's state honours
+- key: `03a9226d9aba80a6`
+- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-28T04:23:28Z
+- carried by: Malaysiakini
+- link: https://www.malaysiakini.com/news/917296-n-sembilan-ruler-revokes-tunku-nadzaruddin-and-sisters-state-honours
+- photo: https://s.malaysiakini.com/i/CMle6uQTuH8gdIdRQ4Qc0fXvTAQ=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/06/3b7ead7651953033baa52e58bd9c8ee2.jpg
+- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: They are among 17 individuals affected.
+
+### 14. Can a senator run a private business? The Camille Villar case
+- key: `8c015b106c7e476b`
+- source: Rappler (ground), beat World & Underreported, published 2026-12-28T04:14:43Z
+- carried by: Rappler
+- link: https://www.rappler.com/business/can-senator-run-private-camille-villar-vista-land-malls-case/
+- photo: https://www.youtube.com/embed/mYXtrIXIxfY
+- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: How far can a senator go in running a private business while serving the public?
+
+### 15. Saifuddin clocks in at 'Zahid's' ministry
+- key: `27dfe01eea457dc8`
+- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-28T03:36:34Z
+- carried by: Malaysiakini
+- link: https://www.malaysiakini.com/news/917295-saifuddin-clocks-in-at-zahids-ministry
+- photo: https://s.malaysiakini.com/i/e8t9igGLBlZKEMSe6AoLde47tag=/900x0/filters:strip_exif()/file/attachments/orphans/New-Big-Picture-template-03_998938.jpg
+- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: UPDATED 12.08PM | This comes despite Zahid announcing he would return to his old portfolio.
+
+### 16. Villar’s Vista Land gets last-minute extension on P8.2-B debt
+- key: `78359dc783dcc94a`
+- source: Rappler (ground), beat World & Underreported, published 2026-12-28T02:49:29Z
+- carried by: Rappler
+- link: https://www.rappler.com/business/villar-vista-land-debt-corporate-note-extension/
+- photo: https://www.rappler.com/tachyon/2026/12/vista-land-paolo-villar-dec-15-2026.jpg
+- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: (1st UPDATE) The Villars have been dogged by debt, with Vista Land missing a separate P3.17-billion bond payment deadline before settling it on the very last day of its grace period
+
+### 17. FACT CHECK: Reports of Marcos suffering a stroke not true, says Malacañang
+- key: `229ec375893bfe70`
+- source: Rappler (ground), beat World & Underreported, published 2026-12-28T02:48:36Z
+- carried by: Rappler
+- link: https://www.rappler.com/newsbreak/fact-check/reports-ferdinand-marcos-jr-suffering-stroke-not-true/
+- photo: https://www.rappler.com/tachyon/2026/12/fact-check-full-post-reports-ferdinand-marcos-jr-suffering-stroke-not-true.jpg
+- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Speculation about the President’s health started to spread after Marcos skipped the Armed Forces of the Philippines’ anniversary celebration on December 21, 2026
+
+### 18. Four M'sians held in China after 230kg of suspected cocaine found on yacht
+- key: `648fcdfc8a4aa57e`
+- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-28T02:20:00Z
+- carried by: Malaysiakini
+- link: https://www.malaysiakini.com/news/917287-four-msians-held-in-china-after-230kg-of-suspected-cocaine-found-on-yacht
+- photo: https://s.malaysiakini.com/i/X9DT2QJw9rbcAr-Euu5RSQbMQ4o=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2024/10/0647d8a00e9db4545a08a3f023f3eca5.jpg
+- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Skipper and 3 crew members nabbed by Chinese authorities, Rosli says.
+
+### 19. US Democrats, some Republicans warn against Trump attack on Cuba
+- key: `5e72dffde8a0fae9`
+- source: Rappler (ground), beat World & Underreported, published 2026-12-28T01:18:47Z
+- carried by: Rappler
+- link: https://www.rappler.com/world/us-canada/democrats-republicans-warn-against-trump-attack-cuba/
+- photo: https://www.rappler.com/tachyon/2026/06/2026-06-22T220457Z_1916522193_RC29ZLA28NZ3_RTRMADP_3_USA-TRUMP.jpg
+- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: The lawmakers say an attack without congressional approval would be illegal and could plunge the United States into another costly war
+
+### 20. [New Rx] From DOH reforms to zero balance billing, and what Taiwan can teach us
+- key: `e26a8285a3ac445b`
+- source: Rappler (ground), beat World & Underreported, published 2026-12-28T01:00:00Z
+- carried by: Rappler
+- link: https://www.rappler.com/voices/thought-leaders/new-rx-doh-reforms-healthcare-investment-services-lessons-taiwan/
+- photo: https://www.rappler.com/tachyon/2026/12/Evolution-of-hospital-protection.jpg
+- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Prioritizing discretionary medical ayuda over health infrastructure, institutions, and productive capacity may soon haunt the Philippines
+
+### 21. Abiodun warns youths against political violence, calls for peace
 - key: `5ac0414dcbffc07a`
 - source: Premium Times (ground), beat World & Underreported, published 2026-12-27T23:18:19Z
 - carried by: Premium Times
@@ -275,7 +265,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The governor said that Ogun’s development must transcend individual political ambitions The post Abiodun warns youths against political violence, calls for peace appeared first on Premium Times Nigeria .
 
-### 23. Bakura has benefited from projects in health, education, infrastructure, security worth N30bn- Gov Lawal
+### 22. Bakura has benefited from projects in health, education, infrastructure, security worth N30bn- Gov Lawal
 - key: `112620a71d852f18`
 - source: Premium Times (ground), beat World & Underreported, published 2026-12-27T23:16:27Z
 - carried by: Premium Times
@@ -285,15 +275,25 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The governor urged the people of Bakura to vote for the APC from top to bottom in the upcoming general election. The post Bakura has benefited from projects in health, education, infrastructure, security worth N30bn- Gov Lawal appeared first on Premium Times Nigeria .
 
-### 24. HEDA demands prosecution over deadly Lagos, Bauchi, Cross River stampedes
-- key: `4a7286217a26de4d`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-27T19:21:53Z
+### 23. High airfares reflect airline costs, not failed economic policy – Budget Office DG
+- key: `0511caf20f8801f1`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-27T20:55:39Z
 - carried by: Premium Times
-- link: https://www.premiumtimesng.com/regional/ssouth-west/935151-heda-demands-prosecution-over-deadly-lagos-bauchi-cross-river-stampedes.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2026/12/1d27a598-87c8-48b6-8951-7557435de1c0.jpg
+- link: https://www.premiumtimesng.com/business/business-news/935178-high-airfares-reflect-airline-costs-not-failed-economic-policy-budget-office-dg.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2024/09/images-4.jpeg
 - rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
-- text: HEDA said the deaths should serve as a warning to authorities that Nigerians must be able to receive food assistance without putting their lives in danger. The post HEDA demands prosecution over deadly Lagos, Bauchi, Cross River stampedes appeared first on Premium Times Nigeria .
+- text: According to Tanimu Yakubu, foreign exchange exposure, fuel prices and other operating costs influence airline fares. The post High airfares reflect airline costs, not failed economic policy – Budget Office DG appeared first on Premium Times Nigeria .
+
+### 24. Immigration Agents Can Use Facial Recognition on Kids, Document Reveals
+- key: `52aaf32a870aa63a`
+- source: The Intercept (investigative), beat Money & Power, published 2026-12-27T11:00:00Z
+- carried by: The Intercept
+- link: https://theintercept.com/2026/12/27/immigration-facial-recognition-children-ice/
+- photo: https://theintercept.com/wp-content/uploads/2026/12/AP26027660428358-e1797536184934.jpg?fit=5608%2C2804
+- rule score: 8 (tier +3, hidden words +1, few outlets +2, fresh +1, photo +1)
+- status: Unconfirmed until checked
+- text: Internal “talking points” obtained by The Intercept reveal “CBP and ICE agents may use the Mobile Fortify app to identify minors.” The post Immigration Agents Can Use Facial Recognition on Kids, Document Reveals appeared first on The Intercept .
 
 ### 25. Meeting the Moment: Building a Future Without Mass Surveillance
 - key: `57738b63cdbcbbbc`
@@ -305,17 +305,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: We live in a world where corporations and the government are constantly collecting information about us and developing new ways to extract even more of our data. In both the physical world and online, rapidly advancing digital technology has become the engine that drives surveillance as we communicate, work, shop, travel, see a doctor, and advocate for political change. This surveillance can make us vulnerable to unwanted influence over our lives and open us up to reprisals for what we do, say, and stand up for. That kind of society is not a free society. When we know we’re being watched, we speak less freely, organize less boldly, and trust our own devices less. This year, the march toward mass surveillance continued at a pace we’ve never seen before. Enhanced by AI, an out-of-control for-profit surveillance tech industry, and, in the United States, Constitution-trampling government...
 
-### 26. Donate to ICIJ
-- key: `517cae5fa534e9b4`
-- source: ICIJ (investigative), beat Money & Power, published unknown
-- carried by: ICIJ
-- link: https://www.icij.org/donate/
-- photo: https://media.icij.org/uploads/2023/12/Give.jpg
-- rule score: 7 (tier +3, few outlets +2, fresh +1, photo +1)
-- status: Unconfirmed until checked
-- text: Support our journalism.
-
-### 27. Weekend reads: Vaccine-autism paper retracted; the legacy of a 1978 joke; more stolen identities
+### 26. Weekend reads: Vaccine-autism paper retracted; the legacy of a 1978 joke; more stolen identities
 - key: `9cbdd1dd5a460619`
 - source: Retraction Watch (independent), beat Science & Tech, published 2026-12-26T11:00:00Z
 - carried by: Retraction Watch
@@ -324,6 +314,16 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - rule score: 7 (tier +2, controversy words +2, few outlets +2, photo +1)
 - status: Unconfirmed until checked
 - text: If your week flew by — we know ours did — catch up here with what you might have missed. The week at Retraction Watch featured: Cancer researcher to appeal Swedish board’s misconduct finding as another paper comes under scrutiny. How did 11 authors of a study become 11 different people? ‘They stole my identity’: … Continue reading Weekend reads: Vaccine-autism paper retracted; the legacy of a 1978 joke; more stolen identities
+
+### 27. Donate to ICIJ
+- key: `517cae5fa534e9b4`
+- source: ICIJ (investigative), beat Money & Power, published unknown
+- carried by: ICIJ
+- link: https://www.icij.org/donate/
+- photo: https://media.icij.org/uploads/2023/12/Give.jpg
+- rule score: 6 (tier +3, few outlets +2, photo +1)
+- status: Unconfirmed until checked
+- text: Support our journalism.
 
 ### 28. Lame Ducks Rush Through AI Data Center Approvals After Losing Their Seats
 - key: `b03d115b5af2886d`

@@ -1,6 +1,6 @@
-# Unhidden News shortlist 2026-12-28T18:57Z
+# Unhidden News shortlist 2026-12-28T23:24Z
 
-Made 2026-12-28T18:57:29Z by the rules in `pipeline/rules.json` (no AI). 30 of 111 new finds. Full instructions: `PICKS.md` on the `main` branch.
+Made 2026-12-28T23:24:16Z by the rules in `pipeline/rules.json` (no AI). 30 of 138 new finds. Full instructions: `PICKS.md` on the `main` branch.
 
 ## Your job: pick up to 12 stories, best first
 
@@ -55,47 +55,27 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 
 ## Candidates (rule rank order, most hidden first)
 
-### 1. Court allows Gawad Kalinga founder Tony Meloto to post bail
-- key: `45efb3222ff85e9d`
-- source: Rappler (ground), beat World & Underreported, published 2026-12-28T11:10:22Z
-- carried by: Rappler
-- link: https://www.rappler.com/philippines/court-resolution-allows-gawad-kalinga-founder-tony-meloto-bail/
-- photo: https://www.rappler.com/tachyon/2025/06/Tony-Meloto-sex-abuse-in-depth.jpg
-- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
+### 1. 2027 Politics Watch: ADC court dispute, Obi’s bank account controversy dominate election developments
+- key: `8843142507fca828`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-28T20:44:44Z
+- carried by: Premium Times
+- link: https://www.premiumtimesng.com/news/headlines/935339-2027-politics-watch-adc-court-dispute-obis-bank-account-controversy-dominate-election-developments.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2026/11/WhatsApp-Image-2026-11-21-at-10.54.01.jpeg
+- rule score: 11 (tier +4, controversy words +2, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
-- text: 'The court allowed the accused to post bail of P500,000 for each of the two qualified trafficking in persons cases, or P1 million in total,' says Department of Justice spokesperson Raphael Martinez
+- text: INEC said it was awaiting a certified judgement on the ADC’s leadership dispute before deciding on Atiku Abubakar’s candidacy. Peter Obi’s aide released a letter disputing PREMIUM TIMES findings on a declared bank account, while SERAP’s appeal against electoral violence retained the names of two former presidential candidates The post 2027 Politics Watch: ADC court dispute, Obi’s bank account controversy dominate election developments appeared first on Premium Times Nigeria .
 
-### 2. US strikes Cuban military targets in long-threatened operation
-- key: `fe917cc7630bddbd`
-- source: Rappler (ground), beat World & Underreported, published 2026-12-28T10:15:38Z
-- carried by: Rappler
-- link: https://www.rappler.com/world/latin-america/donald-trump-united-states-hit-military-targets-cuba/
-- photo: none
-- rule score: 10 (tier +4, controversy words +2, few outlets +2, fresh +2)
+### 2. Georgian National Pleads Guilty to Money Laundering in Connection with Operation Gold Rush
+- key: `b5b3ca0f1f3ed68b`
+- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-28T12:00:00Z
+- carried by: U.S. Department of Justice
+- link: https://www.justice.gov/opa/pr/georgian-national-pleads-guilty-money-laundering-connection-operation-gold-rush
+- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
+- rule score: 11 (tier +3, controversy words +3, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
-- text: (1st UPDATE) Cuba, which has for decades withstood severe US economic sanctions, condemns the strikes as unjustified aggression in breach of international law
+- text: A Georgian national pleaded guilty today in the Southern District of Florida to charges originating out of the District of New Hampshire arising from a nearly $3 billion health care fraud scheme.
 
-### 3. NGCP’s 10-year proposal seeks to halve electricity rates by 2036
-- key: `49d4aa5fba260ba8`
-- source: Rappler (ground), beat World & Underreported, published 2026-12-28T08:04:53Z
-- carried by: Rappler
-- link: https://www.rappler.com/business/national-grid-corporation-philippines-proposal-halve-electricity-rates-2036/
-- photo: https://www.rappler.com/tachyon/2026/12/Image.jpeg
-- rule score: 10 (tier +4, hidden words +1, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: ‘It’s a good proposal, but we just have to go with caution because EPIRA has some safeguards on the cross-ownership [of batteries],’ Energy Secretary Sharon Garin says
-
-### 4. Singapore prosecutors charge Megaspeed in case linked to Nvidia chips
-- key: `9e166d5d50a7a767`
-- source: Rappler (ground), beat World & Underreported, published 2026-12-28T07:10:33Z
-- carried by: Rappler
-- link: https://www.rappler.com/technology/singapore-prosecutors-charge-megaspeed-case-nvidia-chips/
-- photo: https://www.rappler.com/tachyon/2026/01/nvidia-logo-china-flag-august-27-2025-reuters.jpg
-- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: Singapore's Megaspeed faces criminal charges for allegedly smuggling $160 million worth of Nvidia chips to China, raising international scrutiny over export violations and AI technology access
-
-### 5. After Sara’s ouster: What next for the anti-corruption movement?
+### 3. After Sara’s ouster: What next for the anti-corruption movement?
 - key: `9b795202d3c8eb36`
 - source: Rappler (ground), beat World & Underreported, published 2026-12-28T05:31:59Z
 - carried by: Rappler
@@ -105,17 +85,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The anti-corruption movement should make elections, rather than the courts, its primary focus. Because of the country’s broken legal system, many politicians, especially the big fish, get away with corruption and just get back into the game.
 
-### 6. Data laundering and deniable amplification: A threat to Nigeria’s 2027 elections, By Gbemisola Animasawun
-- key: `2a59346b03bcbbb8`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-27T19:10:56Z
-- carried by: Premium Times
-- link: https://www.premiumtimesng.com/opinion/935150-data-laundering-and-deniable-amplification-a-threat-to-nigerias-2027-elections-by-gbemisola-animasawun.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2023/02/Gbemisola-Animasawun-.png
-- rule score: 10 (tier +4, hidden words +1, controversy words +1, few outlets +2, fresh +1, photo +1)
-- status: Unconfirmed until checked
-- text: General Enenche submitted that the ACLED report understates insecurity, and did not hide his opinion that Nigeria should come first going by unreported deaths. The post Data laundering and deniable amplification: A threat to Nigeria’s 2027 elections, By Gbemisola Animasawun appeared first on Premium Times Nigeria .
-
-### 7. Judge twice sanctioned by NJC gives controversial ruling in case involving Otedola, Obiejesi
+### 4. Judge twice sanctioned by NJC gives controversial ruling in case involving Otedola, Obiejesi
 - key: `83df5dfe0dd3b0e3`
 - source: Premium Times (ground), beat World & Underreported, published 2026-12-27T11:23:48Z
 - carried by: Premium Times
@@ -125,7 +95,47 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: On Thursday, Mr Ekwo directed the Attorney General of the Federation and the Nigerian Police Force to refrain from apprehending, detaining, or prosecuting Mr Obiejesi. The post Judge twice sanctioned by NJC gives controversial ruling in case involving Otedola, Obiejesi appeared first on Premium Times Nigeria .
 
-### 8. U.S. strikes Cuba; Israel has killed at least 75,000 Palestinians in Gaza; Congo tops 7,000 Ebola deaths
+### 5. Hadi likens Harapan's political tactics to Quraisy's bid to stop prophet
+- key: `1de07feda2d84876`
+- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-28T23:00:00Z
+- carried by: Malaysiakini
+- link: https://www.malaysiakini.com/news/917347-hadi-likens-harapans-political-tactics-to-quraisys-bid-to-stop-prophet
+- photo: https://s.malaysiakini.com/i/6j7Ql5am4AByL6rGO4GW1EHaCxc=/900x0/filters:strip_exif()/file/attachments/orphans/4353454343_893297.jpg
+- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: He accuses Harapan of trying to secure political support by offering positions to individuals.
+
+### 6. Authorities raise concern over fatal Cholera outbreak in Abuja, Nasarawa
+- key: `a39b5883d54fde08`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-28T21:31:48Z
+- carried by: Premium Times
+- link: https://www.premiumtimesng.com/health/health-news/935358-authorities-raise-concern-over-fatal-cholera-outbreak-in-abuja-nasarawa.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2024/09/pixelcut-export-25.png
+- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: In Abuja, the FCTA said preliminary investigations had identified 21 suspected cholera cases, including three reported deaths. The post Authorities raise concern over fatal Cholera outbreak in Abuja, Nasarawa appeared first on Premium Times Nigeria .
+
+### 7. Rivers of Blood: Beyond the probe, By Dakuku Peterside
+- key: `6a3b2c21b0be24de`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-28T16:26:04Z
+- carried by: Premium Times
+- link: https://www.premiumtimesng.com/opinion/columns/935321-rivers-of-blood-beyond-the-probe-by-dakuku-peterside.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2021/02/Dr.-Dakuku-Peterside.jpg
+- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Rivers State must not become a river of blood because leaders cannot manage differences or subordinate ambition to the collective interest. The state belongs to its citizens, not the political class; its peace outweighs any individual, party or coalition. The post Rivers of Blood: Beyond the probe, By Dakuku Peterside appeared first on Premium Times Nigeria .
+
+### 8. Beyond Airfares: The economics of affordable travel, By Tanimu Yakubu
+- key: `ccc5bb45c0dc1196`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-28T16:21:20Z
+- carried by: Premium Times
+- link: https://www.premiumtimesng.com/opinion/935319-beyond-airfares-the-economics-of-affordable-travel-by-tanimu-yakubu.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2025/09/tanimu-yakubu-kufir-copy.png
+- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Airlines still face high operating costs, multiple charges and foreign exchange risks. Households have lost purchasing power. Both problems demand attention. The post Beyond Airfares: The economics of affordable travel, By Tanimu Yakubu appeared first on Premium Times Nigeria .
+
+### 9. U.S. strikes Cuba; Israel has killed at least 75,000 Palestinians in Gaza; Congo tops 7,000 Ebola deaths
 - key: `622361f3e37e3d97`
 - source: Drop Site News (investigative), beat World & Underreported, published 2026-12-28T15:24:45Z
 - carried by: Drop Site News
@@ -135,7 +145,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Drop Site Daily: December 28, 2026
 
-### 9. Learn from 2020-2022 political turmoil, focus on reforms, Bersih tells leaders
+### 10. Learn from 2020-2022 political turmoil, focus on reforms, Bersih tells leaders
 - key: `6d7b6df9d5a7a0de`
 - source: Malaysiakini (ground), beat World & Underreported, published 2026-12-28T13:05:47Z
 - carried by: Malaysiakini
@@ -145,67 +155,47 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Excessive power struggles left people fed up with politicians, Faisal says.
 
-### 10. Anwar to announce minor cabinet reshuffle in Ipoh tomorrow
-- key: `ee50d0e51ba3f5b4`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-28T10:14:29Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/917331-anwar-to-announce-minor-cabinet-reshuffle-in-ipoh-tomorrow
-- photo: https://s.malaysiakini.com/i/SCbvBi8Q2U3_90CQ3JxRZGtBrsI=/900x0/filters:strip_exif()/file/attachments/orphans/5345345345_721877.png
-- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: PM set to clarify on cabinet line-up amid uncertainty over positions of Zahid, other BN leaders.
-
-### 11. Anwar warns against own interpretations of Agong's statement, mum on Zahid's return
-- key: `b7c0b83e2bbe2a6f`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-28T10:05:21Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/917330-anwar-warns-against-own-interpretations-of-agongs-statement-mum-on-zahids-return
-- photo: https://s.malaysiakini.com/i/HuZpfrLyY-4_CwOoc5zzeGPXIas=/900x0/filters:strip_exif()/file/attachments/orphans/tv4654_789566.jpg
-- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: 'Ministerial appointments, removal is PM's prerogative, subject to Agong's consent.'
-
-### 12. PH urges Russia to withdraw Filipinos from military front lines
-- key: `611be00cd09873e0`
-- source: Rappler (ground), beat World & Underreported, published 2026-12-28T10:01:34Z
+### 11. Court allows Gawad Kalinga founder Tony Meloto to post bail
+- key: `45efb3222ff85e9d`
+- source: Rappler (ground), beat World & Underreported, published 2026-12-28T11:10:22Z
 - carried by: Rappler
-- link: https://www.rappler.com/philippines/dfa-urges-russia-withdraw-filipinos-military-front-lines/
-- photo: https://www.rappler.com/tachyon/2026/12/filipinos-recruited-russia.jpg
-- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+- link: https://www.rappler.com/philippines/court-resolution-allows-gawad-kalinga-founder-tony-meloto-bail/
+- photo: https://www.rappler.com/tachyon/2025/06/Tony-Meloto-sex-abuse-in-depth.jpg
+- rule score: 9 (tier +4, controversy words +1, few outlets +2, fresh +1, photo +1)
 - status: Unconfirmed until checked
-- text: 'Russian authorities indicated that cases are under review, with verification of some names already underway,' says the Department of Foreign Affairs amid the alleged recruitment of Filipinos into the Russian military
+- text: 'The court allowed the accused to post bail of P500,000 for each of the two qualified trafficking in persons cases, or P1 million in total,' says Department of Justice spokesperson Raphael Martinez
 
-### 13. Trump says US strike on Cuba successful, offensive weapons destroyed
-- key: `c2ecbcc23d1732cb`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-28T09:51:45Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/917326-trump-says-us-strike-on-cuba-successful-offensive-weapons-destroyed
-- photo: https://s.malaysiakini.com/i/5uYSfvKDohvF6bAs2CtWgBhu4e8=/900x0/filters:strip_exif()/file/attachments/orphans/POTUS1_596784.jpg
-- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: US president accuses Cuba of pursuing 'offensive drone and missile programme'.
-
-### 14. ‘Asked to be there’: Mar-Leni reunite at Tricia Robredo’s church wedding
-- key: `08a3d039985bf1b0`
-- source: Rappler (ground), beat World & Underreported, published 2026-12-28T08:37:34Z
+### 12. US strikes Cuban military targets in long-threatened operation
+- key: `fe917cc7630bddbd`
+- source: Rappler (ground), beat World & Underreported, published 2026-12-28T10:15:38Z
 - carried by: Rappler
-- link: https://www.rappler.com/newsbreak/inside-track/mar-roxas-leni-robredo-reunion-tricia-church-wedding/
-- photo: https://www.rappler.com/tachyon/2025/05/newsbreak-inside-track.jpeg
-- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+- link: https://www.rappler.com/world/latin-america/donald-trump-united-states-hit-military-targets-cuba/
+- photo: https://www.rappler.com/tachyon/2026/12/Drone-image-US-strike-on-Cuba.jpg
+- rule score: 10 (tier +4, controversy words +2, few outlets +2, fresh +1, photo +1)
 - status: Unconfirmed until checked
-- text: ‘We were so touched to have him there, and we will always be grateful,’ says former vice president Leni Robredo of Mar Roxas’ attendance in her daughter’s wedding
+- text: (1st UPDATE) Cuba, which has for decades withstood severe US economic sanctions, condemns the strikes as unjustified aggression in breach of international law
 
-### 15. In Kalinga’s Awichon, a village preserves ancestral life for its youth
-- key: `c439e22ab2135f69`
-- source: Rappler (ground), beat World & Underreported, published 2026-12-28T07:10:18Z
+### 13. NGCP’s 10-year proposal seeks to halve electricity rates by 2036
+- key: `49d4aa5fba260ba8`
+- source: Rappler (ground), beat World & Underreported, published 2026-12-28T08:04:53Z
 - carried by: Rappler
-- link: https://www.rappler.com/people/human-interest/kalinga-awichon-cultural-village-preserves-ancestral-life/
-- photo: https://www.rappler.com/tachyon/2026/12/Kalinga-Awichon-2-scaled.jpeg
-- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+- link: https://www.rappler.com/business/national-grid-corporation-philippines-proposal-halve-electricity-rates-2036/
+- photo: https://www.rappler.com/tachyon/2026/12/Image.jpeg
+- rule score: 9 (tier +4, hidden words +1, few outlets +2, fresh +1, photo +1)
 - status: Unconfirmed until checked
-- text: The family of National Living Treasure Alonzo Saclag never intended to build a tourist attraction. They wanted younger generations of Kalinga to know how their ancestors lived.
+- text: ‘It’s a good proposal, but we just have to go with caution because EPIRA has some safeguards on the cross-ownership [of batteries],’ Energy Secretary Sharon Garin says
 
-### 16. Devid, four others detained under Sosma in RMAF-linked drug probe
+### 14. Singapore prosecutors charge Megaspeed in case linked to Nvidia chips
+- key: `9e166d5d50a7a767`
+- source: Rappler (ground), beat World & Underreported, published 2026-12-28T07:10:33Z
+- carried by: Rappler
+- link: https://www.rappler.com/technology/singapore-prosecutors-charge-megaspeed-case-nvidia-chips/
+- photo: https://www.rappler.com/tachyon/2026/01/nvidia-logo-china-flag-august-27-2025-reuters.jpg
+- rule score: 9 (tier +4, controversy words +1, few outlets +2, fresh +1, photo +1)
+- status: Unconfirmed until checked
+- text: Singapore's Megaspeed faces criminal charges for allegedly smuggling $160 million worth of Nvidia chips to China, raising international scrutiny over export violations and AI technology access
+
+### 15. Devid, four others detained under Sosma in RMAF-linked drug probe
 - key: `132642ec1c07eb7c`
 - source: Malaysiakini (ground), beat World & Underreported, published 2026-12-28T06:36:30Z
 - carried by: Malaysiakini
@@ -215,7 +205,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: It follows expiry of remand orders today.
 
-### 17. Maybank Singapore says cybersecurity breach led to S$227,000 in unauthorised transfers
+### 16. Maybank Singapore says cybersecurity breach led to S$227,000 in unauthorised transfers
 - key: `7c05f12c7432fe38`
 - source: Malaysiakini (ground), beat World & Underreported, published 2026-12-28T01:59:33Z
 - carried by: Malaysiakini
@@ -225,7 +215,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Breach detected on Dec 24, bank to reimburse affected customers.
 
-### 18. US Democrats, some Republicans warn against Trump attack on Cuba
+### 17. US Democrats, some Republicans warn against Trump attack on Cuba
 - key: `5e72dffde8a0fae9`
 - source: Rappler (ground), beat World & Underreported, published 2026-12-28T01:18:47Z
 - carried by: Rappler
@@ -235,27 +225,27 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The lawmakers say an attack without congressional approval would be illegal and could plunge the United States into another costly war
 
-### 19. APC accuses Obi of diverting attention from asset declaration controversy
-- key: `753796382f63a2e8`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-27T20:17:30Z
+### 18. Data laundering and deniable amplification: A threat to Nigeria’s 2027 elections, By Gbemisola Animasawun
+- key: `2a59346b03bcbbb8`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-27T19:10:56Z
 - carried by: Premium Times
-- link: https://www.premiumtimesng.com/news/top-news/935173-apc-accuses-obi-of-diverting-attention-from-asset-declaration-controversy.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2026/12/733195291_1441527984692903_2068128411519013385_n.jpg
-- rule score: 9 (tier +4, controversy words +1, few outlets +2, fresh +1, photo +1)
+- link: https://www.premiumtimesng.com/opinion/935150-data-laundering-and-deniable-amplification-a-threat-to-nigerias-2027-elections-by-gbemisola-animasawun.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2023/02/Gbemisola-Animasawun-.png
+- rule score: 9 (tier +4, hidden words +1, controversy words +1, few outlets +2, photo +1)
 - status: Unconfirmed until checked
-- text: Describing the allegations against Mr Obi as an integrity issue, the APC campaign council urged him to acknowledge any breach of the law on asset declaration by public officers and apologise to Nigerians The post APC accuses Obi of diverting attention from asset declaration controversy appeared first on Premium Times Nigeria .
+- text: General Enenche submitted that the ACLED report understates insecurity, and did not hide his opinion that Nigeria should come first going by unreported deaths. The post Data laundering and deniable amplification: A threat to Nigeria’s 2027 elections, By Gbemisola Animasawun appeared first on Premium Times Nigeria .
 
-### 20. Top Democrats Respond to Trump’s Cuba Attack by Arguing About Procedure
-- key: `e1a06d4fed0be8b0`
-- source: The Intercept (investigative), beat Money & Power, published 2026-12-28T18:06:53Z
+### 19. Trump Claims Island He Starved and Bombed “Spent a Lot of Money” Funding Left-Wing Protests in U.S.
+- key: `4d07befead4728b9`
+- source: The Intercept (investigative), beat Money & Power, published 2026-12-28T20:20:31Z
 - carried by: The Intercept
-- link: https://theintercept.com/2026/12/28/trump-cuba-airstrikes-democrats-congress/
-- photo: https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2309450771-e1798474603290.jpg?fit=4000%2C2000
+- link: https://theintercept.com/2026/12/28/trump-cuba-black-lives-matter-minnesota/
+- photo: https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2312016998-e1798474406654.jpg?fit=6000%2C3000
 - rule score: 8 (tier +3, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
-- text: Chuck Schumer and Hakeem Jeffries vowed to rein in Trump with process. Critics argue they should cut off war funding. The post Top Democrats Respond to Trump’s Cuba Attack by Arguing About Procedure appeared first on The Intercept .
+- text: Trump plunged Cuba into rolling blackouts with a blockade before he attacked. He accused the cash-strapped country of “funding and fueling” anti-ICE protests in Minnesota and Black Lives Matter. The post Trump Claims Island He Starved and Bombed “Spent a Lot of Money” Funding Left-Wing Protests in U.S. appeared first on The Intercept .
 
-### 21. Meeting the Moment: Building a Future Where Artificial Intelligence Serves All of Us
+### 20. Meeting the Moment: Building a Future Where Artificial Intelligence Serves All of Us
 - key: `13f2e27d1ad97b4c`
 - source: EFF (independent), beat Science & Tech, published 2026-12-28T17:31:10Z
 - carried by: EFF
@@ -265,17 +255,17 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: We’re at an inflection point for AI, and its future is still being decided. The real question isn’t whether AI is good or bad; it’s who gets to decide whether and how it shapes our lives, with what consequences. All of us, not just a handful of companies and officials, need to have a say in the answer. AI can be invaluable for scientists looking at everything from the inner workings of our biology to cosmic bodies in outer space . AI tools can improve accessibility for people with disabilities , facilitate police accountability initiatives , help artists express themselves , and much more. To protect those benefits, EFF intervened in several AI cases to make sure the courts hear the public interest perspective. The precedents set there must protect fair use and shield small creators so that a backlash against big AI companies doesn’t end up hurting artists, researchers, and everyday...
 
-### 22. U.S. Official Condemns Trump Attack: “In No Universe Is Cuba a Threat”
-- key: `a05a83767a34db1a`
-- source: The Intercept (investigative), beat Money & Power, published 2026-12-28T15:12:44Z
+### 21. Top Democrats Respond to Trump’s Cuba Attack by Arguing About Procedure
+- key: `e1a06d4fed0be8b0`
+- source: The Intercept (investigative), beat Money & Power, published 2026-12-28T18:06:53Z
 - carried by: The Intercept
-- link: https://theintercept.com/2026/12/28/trump-attack-cuba-airstrike/
-- photo: https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2311013134-e1798470583179.jpg?fit=6515%2C3258
+- link: https://theintercept.com/2026/12/28/trump-cuba-airstrikes-democrats-congress/
+- photo: https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2309450771-e1798474603290.jpg?fit=4000%2C2000
 - rule score: 8 (tier +3, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
-- text: The self-proclaimed peace president has attacked more than 20 countries in his two terms. A U.S. official called his rationale for striking Cuba “an outright lie.” The post U.S. Official Condemns Trump Attack: “In No Universe Is Cuba a Threat” appeared first on The Intercept .
+- text: Chuck Schumer and Hakeem Jeffries vowed to rein in Trump with process. Critics argue they should cut off war funding. The post Top Democrats Respond to Trump’s Cuba Attack by Arguing About Procedure appeared first on The Intercept .
 
-### 23. How We Made a Riso-Printed Zine
+### 22. How We Made a Riso-Printed Zine
 - key: `5ae6b7b8f4292c8b`
 - source: 404 Media (investigative), beat Science & Tech, published 2026-12-28T14:00:00Z
 - carried by: 404 Media
@@ -285,7 +275,27 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: A short, behind-the-scenes documentary of the riso printing process.
 
-### 24. Bosnia Frees Former Federation PM on Parole
+### 23. U.S. Official Condemns Trump Attack: “In No Universe Is Cuba a Threat”
+- key: `a05a83767a34db1a`
+- source: The Intercept (investigative), beat Money & Power, published 2026-12-28T15:12:44Z
+- carried by: The Intercept
+- link: https://theintercept.com/2026/12/28/trump-attack-cuba-airstrike/
+- photo: https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2311013134-e1798470583179.jpg?fit=6515%2C3258
+- rule score: 8 (tier +3, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: The self-proclaimed peace president has attacked more than 20 countries in his two terms. A U.S. official called his rationale for striking Cuba “an outright lie.” The post U.S. Official Condemns Trump Attack: “In No Universe Is Cuba a Threat” appeared first on The Intercept .
+
+### 24. Three lifetime bans among the penalties announced by China’s health agency in 2026
+- key: `fa9e251efcb926e2`
+- source: Retraction Watch (independent), beat Science & Tech, published 2026-12-28T08:00:00Z
+- carried by: Retraction Watch
+- link: https://retractionwatch.com/2026/12/28/national-health-commission-china-paper-mill-activity-lifetime-bans/
+- photo: https://retractionwatch.com/wp-content/uploads/2026/12/nhc-china-paper-mill-reports.png
+- rule score: 8 (tier +2, controversy words +2, few outlets +2, fresh +1, photo +1)
+- status: Unconfirmed until checked
+- text: Nearly 200 researchers in China committed misconduct related to paper mill activity, including buying experimental data, paying for manuscripts and granting unearned authorship, according to notices about 95 papers issued this year by the country’s National Health Commission. The penalties for the individual researchers range from listing them in a national misconduct database to barring … Continue reading Three lifetime bans among the penalties announced by China’s health agency in 2026
+
+### 25. Bosnia Frees Former Federation PM on Parole
 - key: `ac53342486f6797c`
 - source: OCCRP (investigative), beat Money & Power, published 2026-12-28T12:48:00Z
 - carried by: OCCRP
@@ -295,23 +305,13 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Fadil Novalić left state prison under supervision after serving two-thirds of a four-year term over a Chinese ventilator deal funneled through a raspberry farm—though his defense is still pressing its case in Strasbourg.
 
-### 25. Three lifetime bans among the penalties announced by China’s health agency in 2026
-- key: `fa9e251efcb926e2`
-- source: Retraction Watch (independent), beat Science & Tech, published 2026-12-28T08:00:00Z
-- carried by: Retraction Watch
-- link: https://retractionwatch.com/2026/12/28/national-health-commission-china-paper-mill-activity-lifetime-bans/
-- photo: https://retractionwatch.com/wp-content/uploads/2026/12/nhc-china-paper-mill-reports.png
-- rule score: 9 (tier +2, controversy words +2, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: Nearly 200 researchers in China committed misconduct related to paper mill activity, including buying experimental data, paying for manuscripts and granting unearned authorship, according to notices about 95 papers issued this year by the country’s National Health Commission. The penalties for the individual researchers range from listing them in a national misconduct database to barring … Continue reading Three lifetime bans among the penalties announced by China’s health agency in 2026
-
 ### 26. Trump Promised to “Take Good Care” of Veterans. My Investigation at a VA Hospital Shows Otherwise.
 - key: `59c6ab569d261e21`
 - source: ProPublica (investigative), beat Money & Power, published 2026-12-28T10:00:00Z
 - carried by: ProPublica
 - link: https://www.propublica.org/article/va-hospital-staff-shortages-propublica-investigation
 - photo: https://www.propublica.org/wp-content/uploads/2026/12/GettyImages-2304624546_preview_maxWidth_3000_maxHeight_3000_ppi_72_embedColorProfile_true_quality_95.jpg?resize=2000,1333
-- rule score: 9 (tier +3, controversy words +1, few outlets +2, fresh +2, photo +1)
+- rule score: 8 (tier +3, controversy words +1, few outlets +2, fresh +1, photo +1)
 - status: Unconfirmed until checked
 - text: The post Trump Promised to “Take Good Care” of Veterans. My Investigation at a VA Hospital Shows Otherwise. appeared first on ProPublica .
 
@@ -321,7 +321,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - carried by: ProPublica
 - link: https://www.propublica.org/article/david-ortiz-interview-dominican-baseball-santo-caraballo
 - photo: https://www.propublica.org/wp-content/uploads/2026/12/GettyImages-2301782036_preview_maxWidth_3000_maxHeight_3000_ppi_72_embedColorProfile_true_quality_95.jpg?resize=2000,1333
-- rule score: 8 (tier +3, few outlets +2, fresh +2, photo +1)
+- rule score: 7 (tier +3, few outlets +2, fresh +1, photo +1)
 - status: Unconfirmed until checked
 - text: The post David Ortiz Claims He Was a Victim in Partnership That Made Him Millions appeared first on ProPublica .
 

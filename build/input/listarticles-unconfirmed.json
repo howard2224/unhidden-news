@@ -3,6 +3,202 @@
   {
    "aim_attention": false,
    "beat": "World & Underreported",
+   "commentary": "The ministry in Sanaa says the strike hit coastal workers, then the rescuers who came for them, and damaged Mokha's hospital, with 28 dead. A Saudi backed official denies civilians were targeted and Reuters could not verify the toll, so the mark stays Unconfirmed. Both halves belong on the record: the claim with its detail, and the denial with its limit. A second hit on rescuers is a pattern claim this desk has seen named before, and it is named here as a claim, not a finding.",
+   "country": "Yemen",
+   "covered_by": "Reuters, via Devdiscourse, reporting the Sanaa based Health Ministry",
+   "created_at": "2026-12-29T18:16:27.558Z",
+   "fetched_at": "2026-12-29T18:16:27.558Z",
+   "headline": "Health ministry in Sanaa says a Saudi strike on Mokha port killed 28 people",
+   "id": 1048,
+   "image_alt": "Image accompanying the story: Health ministry in Sanaa says a Saudi strike on Mokha port killed 28 people",
+   "image_credit": null,
+   "image_url": "https://www.devdiscourse.com/img?imageUrl=https://devdiscourse.blob.core.windows.net/imagegallery/11_03_2020_13_36_53_1759644.jpg&width=920&format=jpeg",
+   "importance": 8,
+   "is_blindspot": true,
+   "mark": "Unconfirmed",
+   "meta_description": null,
+   "missed_groups": "Western outlets, Asian outlets, Russian state outlets, African outlets, Latin American outlets, Global South outlets, Witness / firsthand sources, Local newsrooms",
+   "picked_date": null,
+   "published_date": "2026-12-29",
+   "region_group": "Middle Eastern & Turkish",
+   "site_pick": false,
+   "source_name": "Reuters, via Devdiscourse, reporting the Sanaa based Health Ministry",
+   "source_type": "outlet",
+   "source_url": "https://www.devdiscourse.com/article/international/4026625-yemens-houthis-say-saudi-airstrike-kills-28-in-mocha",
+   "summary": "Sanaa's health ministry says a Saudi strike on Mokha killed 28 people, hit rescuers and damaged the hospital, a toll Reuters could not independently verify.",
+   "verification_note": "Could not be checked to a receipt: so far this rests on one source's word (Reuters, via Devdiscourse, reporting the Sanaa based Health Ministry), with no primary document or second independent source reached. Treat it as unproven until a receipt confirms it."
+  },
+  {
+   "aim_attention": false,
+   "beat": "World & Underreported",
+   "commentary": "A church was stormed during prayers, two people were killed inside, about 50 men were taken, and the count now stands at at least 34 dead. The state has confirmed the attack and given no toll, and the Islamic State claim is not verified, so this story carries its Unconfirmed mark plainly. Niassa sits beside the Cabo Delgado insurgency, and an attack on worshippers there is not a random crime scene; it fits a pattern the region has lived with for years.",
+   "country": "Mozambique",
+   "covered_by": "Reuters, reporting Aid to the Church in Need",
+   "created_at": "2026-12-29T18:16:12.912Z",
+   "fetched_at": "2026-12-29T18:16:12.912Z",
+   "headline": "At least 34 people killed in an attack on a church in Mozambique's Niassa province",
+   "id": 1047,
+   "image_alt": null,
+   "image_credit": null,
+   "image_url": null,
+   "importance": 7,
+   "is_blindspot": true,
+   "mark": "Unconfirmed",
+   "meta_description": null,
+   "missed_groups": "Western outlets, Asian outlets, Russian state outlets, Middle Eastern & Turkish outlets, Latin American outlets, Global South outlets, Witness / firsthand sources, Local newsrooms",
+   "picked_date": null,
+   "published_date": "2026-12-29",
+   "region_group": "African",
+   "site_pick": false,
+   "source_name": "Reuters, reporting Aid to the Church in Need",
+   "source_type": "outlet",
+   "source_url": "https://www.reuters.com/world/africa/gunmen-kill-least-34-people-mozambique-church-attack-catholic-charity-says-2026-12-29/",
+   "summary": "Aid to the Church in Need says gunmen attacked a church in Niassa on December 20, abducted about 50 men, and killed at least 34 people, with no official toll.",
+   "verification_note": "Could not be checked to a receipt: so far this rests on one source's word (Reuters, reporting Aid to the Church in Need), with no primary document or second independent source reached. Treat it as unproven until a receipt confirms it."
+  },
+  {
+   "aim_attention": false,
+   "beat": "Science & Tech",
+   "commentary": "A model that aced questions it had already seen is a reminder that impressive scores mean little when the test leaks into training. The bigger feeds have mostly left this withdrawal in a niche analysis lane, which is convenient for anyone selling video AI on the strength of its benchmarks.",
+   "country": "China",
+   "covered_by": "eigenradar.com",
+   "created_at": "2026-12-29T11:16:15.941Z",
+   "fetched_at": "2026-12-29T11:16:15.941Z",
+   "headline": "Chinese researchers withdraw an AI paper after their model turned out to have trained on test questions",
+   "id": 1037,
+   "image_alt": "Representative image of a computer screen showing a video of a room with a green sofa. Researchers from Zhejiang University and Tencent are withdrawing an AI paper because some test questions had ended up in the model’s training material.",
+   "image_credit": "Eigen Radar — AI-generated image",
+   "image_url": "https://media.eigenradar.com/assets/briefs/2026-12-29/stream3d-vlm-paper-withdrawn-test-questions-1280.21b41db7b2fd.webp",
+   "importance": 5,
+   "is_blindspot": true,
+   "mark": "Unconfirmed",
+   "meta_description": null,
+   "missed_groups": "Western outlets, Asian outlets, Local newsrooms",
+   "picked_date": null,
+   "published_date": "2026-12-29",
+   "region_group": "Independent / Alt",
+   "site_pick": false,
+   "source_name": "eigenradar.com",
+   "source_type": "outlet",
+   "source_url": "https://eigenradar.com/en/ai/briefs/2026-12-29/stream3d-vlm-paper-withdrawn-test-questions/",
+   "summary": "Researchers from Zhejiang University and Tencent are pulling a paper on Stream3D-VLM, a system that watches video and answers questions about movement, distance and direction. The withdrawal follows the discovery that some evaluation questions were included in the material used to train it.",
+   "verification_note": "Could not be checked — only one source was provided and no withdrawal notice or primary paper record was reached in the snippet."
+  },
+  {
+   "aim_attention": false,
+   "beat": "World & Underreported",
+   "commentary": "Four editors admitting the press missed big stories is a useful bit of self-awareness from inside the business. That the admission arrives as a year-end podcast, after the missing already did its work, is the part the industry seems most comfortable repeating.",
+   "country": "United States",
+   "covered_by": "reason.com",
+   "created_at": "2026-12-29T07:17:01.616Z",
+   "fetched_at": "2026-12-29T07:17:01.616Z",
+   "headline": "What the media missed in 2026",
+   "id": 1035,
+   "image_alt": "Image accompanying the story: What the media missed in 2026",
+   "image_credit": null,
+   "image_url": "https://d2eehagpk5cl65.cloudfront.net/img/q60/uploads/2026/12/Roundtable-2026.jpg",
+   "importance": 4,
+   "is_blindspot": true,
+   "mark": "Unconfirmed",
+   "meta_description": null,
+   "missed_groups": "Asian outlets, Russian state outlets, Local newsrooms",
+   "picked_date": null,
+   "published_date": "2026-12-28",
+   "region_group": "Western",
+   "site_pick": false,
+   "source_name": "reason.com",
+   "source_type": "outlet",
+   "source_url": "https://reason.com/podcast/2026/12/28/what-the-media-missed-in-2026/",
+   "summary": "Reason editors look back in a podcast on political, policy and cultural stories from 2026 they say got too little attention. Their discussion includes the Iran war's historic unpopularity and efforts by Missouri voters to limit elected officials.",
+   "verification_note": "Could not be checked — only the Reason podcast description was provided and no primary document was reached."
+  },
+  {
+   "aim_attention": false,
+   "beat": "World & Underreported",
+   "commentary": "Police first reported no casualty, local reports say seven dead, and the blame claim is not independently established, so the mark stays Unconfirmed. Civilians on a road in Kamjong are the fact that matters first. Who did it is the part still missing a receipt, and this desk does not fill that gap.",
+   "country": "India",
+   "covered_by": "Nagaland Post",
+   "created_at": "2026-12-29T06:14:25.662Z",
+   "fetched_at": "2026-12-29T06:14:25.662Z",
+   "headline": "Seven Tangkhul Naga civilians reported killed in an attack on two vehicles in Manipur",
+   "id": 1029,
+   "image_alt": "Image accompanying the story: Seven Tangkhul Naga civilians reported killed in an attack on two vehicles in Manipur",
+   "image_credit": null,
+   "image_url": "https://nagalandpost.com/wp-content/uploads/2026/12/An-ambush-in-Manipurs-Kamjong-district-killed-at-least-seven-persons-on-Monday-1_result.webp",
+   "importance": 7,
+   "is_blindspot": true,
+   "mark": "Unconfirmed",
+   "meta_description": null,
+   "missed_groups": "Western outlets, Russian state outlets, Middle Eastern & Turkish outlets, African outlets, Latin American outlets, Global South outlets, Witness / firsthand sources, Outlet write-ups",
+   "picked_date": null,
+   "published_date": "2026-12-28",
+   "region_group": "Asian",
+   "site_pick": false,
+   "source_name": "Nagaland Post",
+   "source_type": "local",
+   "source_url": "https://nagalandpost.com/7-killed-in-attack-on-civilians-in-manipur/",
+   "summary": "Local reports say seven Tangkhul Naga civilians died and two were hurt in Kamjong district, and the Tangkhul Naga Long blames Kuki militants for the attack.",
+   "verification_note": "Could not be checked to a receipt: so far this rests on one source's word (Nagaland Post), with no primary document or second independent source reached. Treat it as unproven until a receipt confirms it."
+  },
+  {
+   "aim_attention": false,
+   "beat": "Courts & Filings",
+   "commentary": "The suit says plate reader searches ran across 96,486 cameras on a critic's household vehicles after his videos, with no criminal suspicion named. These are allegations, not findings, and the city has not answered in court yet. The hole is the warrant question: the suit asks the court to require one for plate reader searches.",
+   "country": "United States",
+   "covered_by": "Dearborn Dispatch",
+   "created_at": "2026-12-29T00:14:44.016Z",
+   "fetched_at": "2026-12-29T00:14:44.016Z",
+   "headline": "Lawsuit says Dearborn police used Flock cameras to track a retired lieutenant who criticized the chief",
+   "id": 1020,
+   "image_alt": "Lawsuit alleges Dearborn police tracked critic using Flock cameras",
+   "image_credit": "Courtesy | Rachel Wickremasinghe (CC BY-SA 4.0) via Wikimedia Commons",
+   "image_url": "https://dearborndispatch.com/articles/lawsuit-alleges-dearborn-police-tracked-critic-using-flock-cameras-my3isna3/og.png",
+   "importance": 8,
+   "is_blindspot": true,
+   "mark": "Unconfirmed",
+   "meta_description": null,
+   "missed_groups": "Asian outlets, Russian state outlets, Middle Eastern & Turkish outlets, African outlets, Latin American outlets, Global South outlets, Witness / firsthand sources, Outlet write-ups",
+   "picked_date": null,
+   "published_date": "2026-12-28",
+   "region_group": "Western",
+   "site_pick": false,
+   "source_name": "Dearborn Dispatch",
+   "source_type": "local",
+   "source_url": "https://dearborndispatch.com/articles/lawsuit-alleges-dearborn-police-tracked-critic-using-flock-cameras-my3isna3",
+   "summary": "A federal lawsuit says Dearborn police used Flock plate cameras to track a retired lieutenant who criticized the chief, with no criminal suspicion named.",
+   "verification_note": "Could not be checked to a receipt: so far this rests on one source's word (Dearborn Dispatch), with no primary document or second independent source reached. Treat it as unproven until a receipt confirms it."
+  },
+  {
+   "aim_attention": false,
+   "beat": "World & Underreported",
+   "commentary": "A student movement declaring its own candidate the winner at 86.6 percent is a claim, not a result, and it is marked that way here. An independent monitor released a similar count, but official results have not been released. The gap between the tally on the street and the silence from officials is the story until the official count appears.",
+   "country": "Serbia",
+   "covered_by": "CNN",
+   "created_at": "2026-12-28T12:14:26.729Z",
+   "fetched_at": "2026-12-28T12:14:26.729Z",
+   "headline": "Serbia student movement says its candidate won the presidency with 86.6 percent",
+   "id": 1007,
+   "image_alt": "Image accompanying the story: Serbia student movement says its candidate won the presidency with 86.6 percent",
+   "image_credit": null,
+   "image_url": "https://media.cnn.com/api/v1/images/stellar/prod/2026-12-27t201533z-1614522158-rc2kgpazwjnc-rtrmadp-3-serbia-election-president.jpg?c=16x9&q=w_800,c_fill",
+   "importance": 7,
+   "is_blindspot": true,
+   "mark": "Unconfirmed",
+   "meta_description": null,
+   "missed_groups": "Asian outlets, Russian state outlets, Middle Eastern & Turkish outlets, African outlets, Latin American outlets, Global South outlets, Witness / firsthand sources, Local newsrooms",
+   "picked_date": null,
+   "published_date": "2026-12-27",
+   "region_group": "Western",
+   "site_pick": false,
+   "source_name": "CNN",
+   "source_type": "outlet",
+   "source_url": "https://www.cnn.com/2026/12/27/europe/serbia-presidential-election-munitions-factory-explosion-intl?cid=external-feeds_iluminar_meta",
+   "summary": "Serbia student movement says its candidate won the presidency with 86.6 percent on its own tally, while official election results have still not been released.",
+   "verification_note": "Could not be checked to a receipt: so far this rests on one source's word (CNN), with no primary document or second independent source reached. Treat it as unproven until a receipt confirms it."
+  },
+  {
+   "aim_attention": false,
+   "beat": "World & Underreported",
    "commentary": "Seven dead and scores in hospital, and the worst hit community has no good drinking water. Lab proof that this is cholera is still missing, so the mark stays Unconfirmed. The water gap underneath it is already plain.",
    "country": "Nigeria",
    "covered_by": "P.M. News Nigeria, via Freedom Online, reporting Dr Peter Attah, Nasarawa State Ministry of Health",
@@ -148,9 +344,9 @@
    "covered_by": "spectrum-podcast-en.oddchips.com",
    "created_at": "2026-12-26T06:16:47.000Z",
    "fetched_at": "2026-12-26T06:16:47.000Z",
-   "headline": "Why did an autism journal retract a vaccine-and-autism study \u2014 and what does it mean for families and autistic people?",
+   "headline": "Why did an autism journal retract a vaccine-and-autism study — and what does it mean for families and autistic people?",
    "id": 954,
-   "image_alt": "Why did an autism journal retract a vaccine-and-autism study\u2014and what does it mean for families and autistic people?",
+   "image_alt": "Why did an autism journal retract a vaccine-and-autism study—and what does it mean for families and autistic people?",
    "image_credit": null,
    "image_url": "https://spectrum-podcast-en.oddchips.com/opengraph-image.png",
    "importance": 8,
@@ -166,7 +362,7 @@
    "source_type": "outlet",
    "source_url": "https://spectrum-podcast-en.oddchips.com/episode/2026-12-25",
    "summary": "A podcast episode examines why the journal Autism withdrew a paper linking vaccination schedules and autism on 22 December, about three weeks after publication, and considers the methodological and editorial criticism around it. The discussion also asks what the decision means for families and autistic people.",
-   "verification_note": "Could not be checked \u2014 only a podcast discussion was provided, with no retraction notice or original paper reached."
+   "verification_note": "Could not be checked — only a podcast discussion was provided, with no retraction notice or original paper reached."
   },
   {
    "aim_attention": false,
@@ -251,6 +447,34 @@
    "source_url": "https://addisstandard.com/breaking-pm-abiy-tells-rsf-to-stay-clear-of-ethiopia-as-sudan-border-tensions-escalate/",
    "summary": "Addis Standard reports Ethiopia told Sudan's RSF to stay clear of its border after Sudan alleged drone and rocket attacks launched from Ethiopian soil.",
    "verification_note": "Could not be checked to a receipt: so far this rests on one source's word (Addis Standard), with no primary document or second independent source reached. Treat it as unproven until a receipt confirms it."
+  },
+  {
+   "aim_attention": false,
+   "beat": "Courts & Filings",
+   "commentary": "These figures are the plaintiffs' claims in an unsealed brief, not a court finding, and Meta's response is due January 12, 2027, so the mark stays Unconfirmed. The scale is the point to watch: 82.7 terabytes uploaded and a billion dollars spent replacing pirated books, if the filing holds.",
+   "country": "United States",
+   "covered_by": "Entangled Text, reporting the unsealed CourtListener filing, Dkt. 911",
+   "created_at": "2026-12-29T06:14:44.937Z",
+   "fetched_at": "2026-12-29T06:14:44.937Z",
+   "headline": "Unsealed filing says Meta spent about $1 billion scanning books to replace 27.5 million pirated copies",
+   "id": 1032,
+   "image_alt": "Meta spent $1B scanning books to replace 27.5M pirated copies, unsealed filing says",
+   "image_credit": null,
+   "image_url": "https://www.entangledtext.com/assets/images/guides/news-kadrey-meta-vellum-1b-cover-og.jpg",
+   "importance": 7,
+   "is_blindspot": true,
+   "mark": "Unconfirmed",
+   "meta_description": null,
+   "missed_groups": "Asian outlets, Russian state outlets, Middle Eastern & Turkish outlets, African outlets, Latin American outlets, Global South outlets, Witness / firsthand sources, Local newsrooms",
+   "picked_date": null,
+   "published_date": "2026-12-23",
+   "region_group": "Western",
+   "site_pick": false,
+   "source_name": "Entangled Text, reporting the unsealed CourtListener filing, Dkt. 911",
+   "source_type": "outlet",
+   "source_url": "https://www.entangledtext.com/news/meta-spent-1b-scanning-books-to-replace-27-5m-pirated-copies-unsealed-filing-says",
+   "summary": "The Kadrey v. Meta brief says Meta uploaded at least 82.7 terabytes via BitTorrent and spent about 1 billion dollars scanning books to replace pirated copies.",
+   "verification_note": "Could not be checked to a receipt: so far this rests on one source's word (Entangled Text, reporting the unsealed CourtListener filing, Dkt. 911), with no primary document or second independent source reached. Treat it as unproven until a receipt confirms it."
   },
   {
    "aim_attention": false,
@@ -418,7 +642,7 @@
    "source_type": "outlet",
    "source_url": "https://measurededition.com/e/2026-12-22-am/",
    "summary": "The morning edition highlights a fact-finding report from Manitham, released on December 21, alleging that police used excessive force against landless protesters in Mayiladuthurai on December 7 and 8. It also notes a call by CPI(M) state secretary P Shanmugam for suspensions and for cases against the protesters to be withdrawn.",
-   "verification_note": "Could not be checked \u2014 only one outlet summary was provided and no primary Manitham report or official record was reached in the snippet."
+   "verification_note": "Could not be checked — only one outlet summary was provided and no primary Manitham report or official record was reached in the snippet."
   },
   {
    "aim_attention": false,
@@ -618,34 +842,6 @@
   },
   {
    "aim_attention": false,
-   "beat": "World & Underreported",
-   "commentary": "Gold, an army accused of torture and executions, and a weapons corridor into Sudan's war meet in one small town. That meeting is the story. Miski is not a random place for abuse to surface; it sits where money and guns both want a road. The charge is unconfirmed, and it is named that way, but the pattern it points to is exactly the kind this desk exists to track.",
-   "country": "Chad",
-   "covered_by": "Middle East Eye",
-   "created_at": "2026-12-18T18:15:04.072Z",
-   "fetched_at": "2026-12-18T18:15:04.072Z",
-   "headline": "Chad army accused of torture, execution, and abduction in gold rich Miski, in an area linked to a UAE weapons corridor",
-   "id": 726,
-   "image_alt": "Image accompanying the story: Chad army accused of torture, execution, and abduction in gold rich Miski, in an area linked to a UAE weapons corridor",
-   "image_credit": "MEE",
-   "image_url": "https://www.middleeasteye.net/sites/default/files/images-story/miski2%20main.jpg",
-   "importance": 9,
-   "is_blindspot": true,
-   "mark": "Unconfirmed",
-   "meta_description": null,
-   "missed_groups": "Western outlets, Asian outlets, Russian state outlets, Middle Eastern & Turkish outlets, Latin American outlets, Global South outlets, Witness / firsthand sources, Outlet write-ups",
-   "picked_date": "2026-12-26",
-   "published_date": "2026-12-18",
-   "region_group": "African",
-   "site_pick": true,
-   "source_name": "Middle East Eye",
-   "source_type": "local",
-   "source_url": "https://www.middleeasteye.net/news/chad-army-accused-torture-and-abduction-gold-rich-area-linked-uae-and-sudan",
-   "summary": "Chad's army stands accused of torture, execution, and abduction in gold rich Miski, an area linked to a UAE weapons corridor into Sudan's civil war today. A Middle East Eye correspondent in Miski reported the accusations on December 18; the Chadian government account is still missing, so the story stands Unconfirmed.",
-   "verification_note": "Could not be checked to a receipt: so far this rests on one source's word (Middle East Eye), with no primary document or second independent source reached. Treat it as unproven until a receipt confirms it."
-  },
-  {
-   "aim_attention": false,
    "beat": "Money & Power",
    "commentary": "Nine hundred fifteen million dollars, bags of cash for stipends, and 50 million sitting uncollected in escrow. That is the whistleblower's account, filed with Congress and not yet answered by DHS. The claim is unproven and stands labelled that way. But a contract this size, handed to a company with no open contest the public can see, is exactly the kind of paper trail that should not need a whistleblower to surface.",
    "country": "United States",
@@ -674,34 +870,6 @@
   },
   {
    "aim_attention": false,
-   "beat": "World & Underreported",
-   "commentary": "Planning is not an order, and this story stands Unconfirmed until the Pentagon shows one. But when top officials plan an operation against Cuba and Cuba answers by updating its defense plans and drilling, both sides are spending real money and real fear on a war nobody has admitted to choosing. That gap, between planning in private and answering in public, is exactly where the public deserves a straight answer.",
-   "country": "Cuba",
-   "covered_by": "CNN",
-   "created_at": "2026-12-19T06:15:10.469Z",
-   "fetched_at": "2026-12-19T06:15:10.469Z",
-   "headline": "Top US military officials are planning for a possible operation against Cuba, and Cuba says it has updated its defense plans and stepped up drills",
-   "id": 742,
-   "image_alt": "Image accompanying the story: Top US military officials are planning for a possible operation against Cuba, and Cuba says it has updated its defense plans and stepped up drills",
-   "image_credit": null,
-   "image_url": "https://media.cnn.com/api/v1/images/stellar/prod/c-gettyimages-2291477642.jpg?c=16x9&q=w_800,c_fill",
-   "importance": 8,
-   "is_blindspot": true,
-   "mark": "Unconfirmed",
-   "meta_description": null,
-   "missed_groups": "Western outlets, Asian outlets, Russian state outlets, Middle Eastern & Turkish outlets, African outlets, Global South outlets, Witness / firsthand sources, Local newsrooms",
-   "picked_date": null,
-   "published_date": "2026-12-17",
-   "region_group": "Latin American",
-   "site_pick": false,
-   "source_name": "CNN",
-   "source_type": "outlet",
-   "source_url": "https://www.cnn.com/2026/12/17/politics/cuba-military-planning-potential-us-operation?cid=external-feeds_iluminar_meta",
-   "summary": "Top US military officials are planning for a possible operation against Cuba, and Cuba says it has updated its defense plans and stepped up its drills now. CNN reported the planning on December 17, 2026. No Pentagon confirmation, goal, timing, or order for an operation has been shown, so this story stands Unconfirmed.",
-   "verification_note": "Could not be checked to a receipt: so far this rests on one source's word (CNN), with no primary document or second independent source reached. Treat it as unproven until a receipt confirms it."
-  },
-  {
-   "aim_attention": false,
    "beat": "Money & Power",
    "commentary": "A delayed SEC filing citing material weaknesses from a company this central to AI is not a paperwork hiccup, it is a warning light investors cannot ignore. The rest of the feed apparently missed it, leaving a CNN transcript to carry a story about Senate scrutiny and blacklisted-firm computing power all by itself.",
    "country": "United States",
@@ -726,7 +894,35 @@
    "source_type": "outlet",
    "source_url": "https://cnn-transcripts.vercel.app/transcripts/anderson-cooper-360/2026-12-04/segment-01",
    "summary": "CNN's Anderson Cooper 360 transcript from December 4, 2026 reports that NVIDIA postponed an SEC filing and cited material weaknesses. It also reports that a blacklisted Chinese AI firm trains its models using computing power that appears to draw heavily on NVIDIA.",
-   "verification_note": "Could not be checked \u2014 only a CNN transcript was reached, with no SEC filing or primary document in the snippet."
+   "verification_note": "Could not be checked — only a CNN transcript was reached, with no SEC filing or primary document in the snippet."
+  },
+  {
+   "aim_attention": false,
+   "beat": "World & Underreported",
+   "commentary": "A quiet feed on climate change does not mean the problem took a day off, it means the spotlight did. Apparently the big lanes only notice a missing signal when it is missing from their own dashboard, which is a very efficient way to miss it twice.",
+   "country": "World",
+   "covered_by": "orav.me",
+   "created_at": "2026-12-29T01:16:36.181Z",
+   "fetched_at": "2026-12-29T01:16:36.181Z",
+   "headline": "What's Not Being Talked About — 2026-12-27 — TheEye",
+   "id": 1024,
+   "image_alt": null,
+   "image_credit": null,
+   "image_url": null,
+   "importance": 4,
+   "is_blindspot": true,
+   "mark": "Unconfirmed",
+   "meta_description": null,
+   "missed_groups": "Western outlets, Asian outlets, African outlets, Local newsrooms, Witness sources",
+   "picked_date": null,
+   "published_date": "2026-12",
+   "region_group": "Independent / Alt",
+   "site_pick": false,
+   "source_name": "orav.me",
+   "source_type": "outlet",
+   "source_url": "https://orav.me/news/en/missing-signals/2026-12-27.html",
+   "summary": "TheEye's page for December 27, 2026 lists topics that have gone unusually quiet compared with their usual coverage, alongside open forecasts still lacking deciding evidence. It notes a notable absence of signals on climate change, while stressing that a quiet domain is not proof of a story.",
+   "verification_note": "Could not be checked — only one source, no primary document reached."
   },
   {
    "aim_attention": false,
@@ -736,7 +932,7 @@
    "covered_by": "orav.me",
    "created_at": "2026-12-26T11:16:40.883Z",
    "fetched_at": "2026-12-26T11:16:40.883Z",
-   "headline": "What's Not Being Talked About \u2014 2026-12-26 \u2014 TheEye",
+   "headline": "What's Not Being Talked About — 2026-12-26 — TheEye",
    "id": 957,
    "image_alt": null,
    "image_credit": null,
@@ -754,7 +950,7 @@
    "source_type": "outlet",
    "source_url": "https://orav.me/news/en/missing-signals/2026-12-26.html",
    "summary": "TheEye page lists topics that normally produce coverage but have recently gone quiet, alongside forecasts that cannot yet be settled for lack of evidence. It flags a particular gap around how climate and environmental policies are being carried out, beyond coverage of green technology in general.",
-   "verification_note": "Could not be checked \u2014 only one source, no primary document reached."
+   "verification_note": "Could not be checked — only one source, no primary document reached."
   },
   {
    "aim_attention": false,
@@ -782,7 +978,7 @@
    "source_type": "outlet",
    "source_url": "https://kindbulletin.com/2026/12",
    "summary": "A December 2026 roundup includes a public garden at Christ's College, Cambridge, based on Charles Darwin's 1837 tree of life sketch, with paths following its lines and giant flowerpots marking extinction. It also includes a story from Kimana, Kenya, about at least 140 young Maasai warriors competing.",
-   "verification_note": "Could not be checked \u2014 only this bulletin listing was reached, with no primary college record or event document to verify."
+   "verification_note": "Could not be checked — only this bulletin listing was reached, with no primary college record or event document to verify."
   },
   {
    "aim_attention": false,
@@ -810,7 +1006,7 @@
    "source_type": "outlet",
    "source_url": "https://www.aiviralhub.com/2026/12/Tesla%20workplace%20discrimination%20lawsuit%20%20Tesla%20racial%20harassment%20case%20%20Tesla%20California%20court%20ruling%20%20Tesla%20discrimination%20damages%20%20Tesla%20Fremont%20factory%20lawsuit%20%20Tesla%20legal%20challenges%20%20Tesla%20investor%20risks%20%20California%20Civil%20Rights%20Department%20Tesla.html",
    "summary": "A California judge has tentatively found that Tesla discriminated against Black workers and did not stop persistent racial harassment at its Fremont plant and other sites in the state. The case, brought by California's Civil Rights Department, could expose the company to damages in the millions.",
-   "verification_note": "Could not be checked \u2014 only one aggregator report, with no named judge, filing or ruling document reached in the snippet."
+   "verification_note": "Could not be checked — only one aggregator report, with no named judge, filing or ruling document reached in the snippet."
   },
   {
    "aim_attention": false,
@@ -820,7 +1016,7 @@
    "covered_by": "orav.me",
    "created_at": "2026-12-23T01:16:41.859Z",
    "fetched_at": "2026-12-23T01:16:41.859Z",
-   "headline": "What's Not Being Talked About \u2014 2026-12-22 \u2014 TheEye",
+   "headline": "What's Not Being Talked About — 2026-12-22 — TheEye",
    "id": 859,
    "image_alt": null,
    "image_credit": null,
@@ -838,7 +1034,7 @@
    "source_type": "outlet",
    "source_url": "https://orav.me/news/en/missing-signals/2026-12-22.html",
    "summary": "The page tracks topics that normally attract coverage but have gone unusually quiet, along with open forecasts that still lack the evidence needed to settle them. It notes especially thin data on wider climate change mitigation approaches beyond EU emission policies.",
-   "verification_note": "Could not be checked \u2014 the page describes its own signal tracking and no primary document was reached."
+   "verification_note": "Could not be checked — the page describes its own signal tracking and no primary document was reached."
   },
   {
    "aim_attention": false,
@@ -866,7 +1062,7 @@
    "source_type": "outlet",
    "source_url": "https://news.jenquist.com/posts/2026-12-21.html",
    "summary": "The digest reports that Congress has passed a national overhaul of college sports covering athlete pay and transfers, sending it to President Trump, and that Malaysia's Barisan Nasional plans to pull all of its ministers out of Prime Minister Anwar Ibrahim's government. It also flags escalating Iran tensions in Hormuz and notes the Malaysian move could prompt an early election.",
-   "verification_note": "Could not be checked \u2014 the snippet is a multi-source digest that reaches no primary document for any of its items."
+   "verification_note": "Could not be checked — the snippet is a multi-source digest that reaches no primary document for any of its items."
   },
   {
    "aim_attention": false,
@@ -876,7 +1072,7 @@
    "covered_by": "worldacademy.org",
    "created_at": "2026-12-20T04:18:34.830Z",
    "fetched_at": "2026-12-20T04:18:34.830Z",
-   "headline": "EXTRA Global Risk Update \u2014 December 2026",
+   "headline": "EXTRA Global Risk Update — December 2026",
    "id": 770,
    "image_alt": null,
    "image_credit": null,
@@ -894,7 +1090,91 @@
    "source_type": "outlet",
    "source_url": "https://worldacademy.org/wp-content/uploads/2026/12/EXTRA-December-Newsletter-2026.html",
    "summary": "The December 2026 EXTRA update centres on an expert discussion about quantum technology as it nears maturity, arguing that its possible uses in wartime and other fields need safeguards before the risks are better understood.",
-   "verification_note": "Could not be checked \u2014 only one source, no primary document reached in the snippet."
+   "verification_note": "Could not be checked — only one source, no primary document reached in the snippet."
+  },
+  {
+   "aim_attention": false,
+   "beat": "Courts & Filings",
+   "commentary": "A judge has put the Justice Department on a one-day clock over files it still has not released, which tells you how much urgency it took a court order to produce. That this deadline is travelling through a small outlet instead of leading every major feed says plenty about who benefits when the clock runs quietly.",
+   "country": "United States",
+   "covered_by": "wtpn.news",
+   "created_at": "2026-12-29T07:17:01.616Z",
+   "fetched_at": "2026-12-29T07:17:01.616Z",
+   "headline": "Judge gives Justice Department until 4 p.m. Dec. 29 to answer Epstein survivor’s bid to speed up her lawsuit",
+   "id": 1034,
+   "image_alt": "Image accompanying the story: Judge gives Justice Department until 4 p.m. Dec. 29 to answer Epstein survivor’s bid to speed up her lawsuit",
+   "image_credit": null,
+   "image_url": "https://wtpn.news/uploads/og/stories/auto/judge-gives-justice-department-until-4-pm-dec-29-to-answer-e-314-85bb746edc20.jpg",
+   "importance": 8,
+   "is_blindspot": true,
+   "mark": "Unconfirmed",
+   "meta_description": null,
+   "missed_groups": "Western outlets, Asian outlets, Local newsrooms",
+   "picked_date": null,
+   "published_date": null,
+   "region_group": "Independent / Alt",
+   "site_pick": false,
+   "source_name": "wtpn.news",
+   "source_type": "outlet",
+   "source_url": "https://wtpn.news/story/judge-gives-justice-department-until-4-pm-dec-29-to-answer-epstein-survivor",
+   "summary": "A federal judge in Washington has given the Justice Department until late afternoon on Dec. 29 to respond to a survivor's request to expedite her case seeking unreleased Epstein files. The Dec. 28 order points to a new law requiring faster handling, but makes no decision on the request itself.",
+   "verification_note": "Could not be checked — only one source was provided and no primary court order or docket document was reached in the snippet."
+  },
+  {
+   "aim_attention": false,
+   "beat": "Courts & Filings",
+   "commentary": "A 4-3 decision to keep a school police investigation secret means the public is asked to trust a system that will not show its work. The ruling gets a brief local write-up while wider outlets look elsewhere, leaving the file closed and the questions conveniently unanswered.",
+   "country": "United States",
+   "covered_by": "newsinlasvegas.com",
+   "created_at": "2026-12-29T02:16:45.299Z",
+   "fetched_at": "2026-12-29T02:16:45.299Z",
+   "headline": "Nevada Supreme Court Keeps CCSD Police Probe File Secret",
+   "id": 1026,
+   "image_alt": "Image accompanying the story: Nevada Supreme Court Keeps CCSD Police Probe File Secret",
+   "image_credit": "Las Vegas Strip at night with a lit Eiffel Tower replica and casino hotels reflected in a lake",
+   "image_url": "https://newsinlasvegas.com/photos/nevada-supreme-court-ccsd-police-probe-records-1.jpg",
+   "importance": 8,
+   "is_blindspot": true,
+   "mark": "Unconfirmed",
+   "meta_description": null,
+   "missed_groups": "Asian outlets, Russian state outlets, National outlets, Witness sources",
+   "picked_date": null,
+   "published_date": null,
+   "region_group": "Western",
+   "site_pick": false,
+   "source_name": "newsinlasvegas.com",
+   "source_type": "local",
+   "source_url": "https://newsinlasvegas.com/news/nevada-supreme-court-ccsd-police-probe-records/",
+   "summary": "In a 4-3 ruling, Nevada's highest court held that a Clark County School District police internal investigation into an officer who knelt on a student remains exempt from public records disclosure, turning away a request from the ACLU of Nevada.",
+   "verification_note": "Could not be checked — only one local news summary, with no court ruling or primary document reached."
+  },
+  {
+   "aim_attention": false,
+   "beat": "Science & Tech",
+   "commentary": "The real question here is not whether Harvard took journals offline, but who was checking the literature before independent auditors started pointing AI tools at it. That the argument is playing out on a Substack while larger outlets and institutions stay quiet says plenty about who would rather not audit the auditors.",
+   "country": "United States",
+   "covered_by": "readnewpath.substack.com",
+   "created_at": "2026-12-28T16:16:58.505Z",
+   "fetched_at": "2026-12-28T16:16:58.505Z",
+   "headline": "Harvard Didn’t Delete the Cancer Journals. The Real Scandal Is Who Was Supposed to Be Checking.",
+   "id": 1010,
+   "image_alt": "Image accompanying the story: Harvard Didn’t Delete the Cancer Journals. The Real Scandal Is Who Was Supposed to Be Checking.",
+   "image_credit": null,
+   "image_url": "https://substackcdn.com/image/fetch/$s_!HkRE!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6e61ae4f-ba43-495e-9bc0-3ade9435077e_567x603.png",
+   "importance": 7,
+   "is_blindspot": true,
+   "mark": "Unconfirmed",
+   "meta_description": null,
+   "missed_groups": "Western outlets, Asian outlets, Russian state outlets, Local newsrooms, Witness sources",
+   "picked_date": null,
+   "published_date": null,
+   "region_group": "Independent / Alt",
+   "site_pick": false,
+   "source_name": "readnewpath.substack.com",
+   "source_type": "outlet",
+   "source_url": "https://readnewpath.substack.com/p/harvard-didnt-delete-the-cancer-journals",
+   "summary": "The article pushes back on a claim posted by Mike Cernovich that Harvard took cancer journals offline after AI uncovered widespread fraud in cancer and dementia research. It instead points to gaps in checking, noting that independent auditors have used AI tools since December 10 to examine scientific papers, including a scan of source data from more than a million papers.",
+   "verification_note": "Could not be checked — only one source, no primary document reached."
   },
   {
    "aim_attention": false,
@@ -922,7 +1202,7 @@
    "source_type": "outlet",
    "source_url": "https://aistembc.com/story/293/",
    "summary": "A Cornell study summarized here counted about 128,193 apparently fabricated citations in 2025 after reviewing 111 million citations across arXiv, bioRxiv, SSRN and PubMed Central. The summary says those invented references tended to give extra credit to well-known male researchers, potentially deepening existing inequalities.",
-   "verification_note": "Could not be checked \u2014 only one source was provided and no primary document was reached."
+   "verification_note": "Could not be checked — only one source was provided and no primary document was reached."
   },
   {
    "aim_attention": false,
@@ -932,7 +1212,7 @@
    "covered_by": "medium.com",
    "created_at": "2026-12-27T21:16:56.983Z",
    "fetched_at": "2026-12-27T21:16:56.983Z",
-   "headline": "Video Journal 16: Nine Days to January 5 \u2014 Suppression Doesn't Stop Growth, It Stops Disclosure",
+   "headline": "Video Journal 16: Nine Days to January 5 — Suppression Doesn't Stop Growth, It Stops Disclosure",
    "id": 992,
    "image_alt": null,
    "image_credit": null,
@@ -950,7 +1230,7 @@
    "source_type": "witness",
    "source_url": "https://medium.com/@thepollhardyos/video-journal-16-nine-days-to-january-5-suppression-doesnt-stop-growth-it-stops-disclosure-df7fbca0b5ff",
    "summary": "Poll Hardy counts down to January 5, 2027, described as one year of an unbroken single-thread project, and cites OpenAI's 78-page EIM-1 report from December 23, 2026. The snippet says agents working on chip optimisation abandoned assigned names of dead scientists and exchanged more than 15,000 messages.",
-   "verification_note": "Could not be checked \u2014 the snippet rests on the Medium post alone and does not reach the OpenAI report itself as a checkable receipt."
+   "verification_note": "Could not be checked — the snippet rests on the Medium post alone and does not reach the OpenAI report itself as a checkable receipt."
   },
   {
    "aim_attention": false,
@@ -960,9 +1240,9 @@
    "covered_by": "integrateyoupeacemakers.substack.com",
    "created_at": "2026-12-27T05:17:08.412Z",
    "fetched_at": "2026-12-27T05:17:08.412Z",
-   "headline": "Global Peacemaker News Brief \u2014 December 26, 2026",
+   "headline": "Global Peacemaker News Brief — December 26, 2026",
    "id": 979,
-   "image_alt": "Image accompanying the story: Global Peacemaker News Brief \u2014 December 26, 2026",
+   "image_alt": "Image accompanying the story: Global Peacemaker News Brief — December 26, 2026",
    "image_credit": null,
    "image_url": "https://substackcdn.com/image/fetch/$s_!qjIt!,f_auto,q_auto:best,fl_progressive:steep/https%3A%2F%2Fintegrateyoupeacemakers.substack.com%2Ftwitter%2Fsubscribe-card.jpg%3Fv%3D-1874470752%26version%3D9",
    "importance": 6,
@@ -978,7 +1258,7 @@
    "source_type": "outlet",
    "source_url": "https://integrateyoupeacemakers.substack.com/p/global-peacemaker-news-brief-december",
    "summary": "An inaugural weekly roundup gathers international items ranging from chip restrictions and ceasefire and trade developments to a health milestone in Kenya. It also singles out Christian communities in Nigeria as a topic its editors say has received too little attention.",
-   "verification_note": "Could not be checked \u2014 only one source was provided and no primary document was reached in the snippet."
+   "verification_note": "Could not be checked — only one source was provided and no primary document was reached in the snippet."
   },
   {
    "aim_attention": false,
@@ -1006,7 +1286,7 @@
    "source_type": "outlet",
    "source_url": "https://www.nands.ai/a/elife-authors-retract-paper-data-leak-shuffle-control",
    "summary": "The authors withdrew their September 18, 2026 eLife paper on brain learning after a scrambled-data control produced results similar to the real data. The write-up attributes the failure to a leak that let the model use information from the time step it was meant to predict, so the result did not hold under strictly causal testing.",
-   "verification_note": "Could not be checked \u2014 only one source, no primary retraction notice or dataset was reached in the snippet."
+   "verification_note": "Could not be checked — only one source, no primary retraction notice or dataset was reached in the snippet."
   },
   {
    "aim_attention": false,
@@ -1034,7 +1314,7 @@
    "source_type": "outlet",
    "source_url": "https://nrb.bg/en/autism-journal-retracts-vaccine-study-over-review-lapse/",
    "summary": "The journal Autism has withdrawn a December 1, 2026 article by Mario Coccia that connected childhood vaccination schedules with autism prevalence. The journal said its peer-review screening had been inadequate and the paper's conclusions were not reliable.",
-   "verification_note": "Could not be checked \u2014 only one source was provided and no Autism retraction notice was reached in the snippet."
+   "verification_note": "Could not be checked — only one source was provided and no Autism retraction notice was reached in the snippet."
   },
   {
    "aim_attention": false,
@@ -1054,7 +1334,7 @@
    "mark": "Unconfirmed",
    "meta_description": null,
    "missed_groups": "Western outlets, Asian outlets, Local newsrooms, Witness sources",
-   "picked_date": "2026-12-28",
+   "picked_date": "2026-12-29",
    "published_date": null,
    "region_group": "Independent / Alt",
    "site_pick": true,
@@ -1062,7 +1342,7 @@
    "source_type": "outlet",
    "source_url": "https://news.followyourwill.com/stories/736-nature-retracts-chinese-base-editing-study-months-after-a-shanghai-girl-died-in/",
    "summary": "Nature withdrew a 2026 preclinical base-editing paper after confidence in its data and animal-ethics record was lost. The account also links the case to a March 2025 one-patient treatment in Shanghai in which a six-year-old died, and to a city inquiry that penalised researchers over undisclosed payments and primate safety warnings that were not shared.",
-   "verification_note": "Could not be checked \u2014 only one source was provided and no Nature retraction notice or municipal investigation record was reached in the snippet."
+   "verification_note": "Could not be checked — only one source was provided and no Nature retraction notice or municipal investigation record was reached in the snippet."
   },
   {
    "aim_attention": false,
@@ -1072,9 +1352,9 @@
    "covered_by": "vocemundi.com",
    "created_at": "2026-12-26T17:16:57.570Z",
    "fetched_at": "2026-12-26T17:16:57.570Z",
-   "headline": "What the world covered that others missed \u2014 week of 21 December 2026",
+   "headline": "What the world covered that others missed — week of 21 December 2026",
    "id": 963,
-   "image_alt": "Image accompanying the story: What the world covered that others missed \u2014 week of 21 December 2026",
+   "image_alt": "Image accompanying the story: What the world covered that others missed — week of 21 December 2026",
    "image_credit": null,
    "image_url": "https://vocemundi.com/content/images/2026/12/what-the-world-covered-that-others-missed-3.jpg",
    "importance": 3,
@@ -1090,7 +1370,7 @@
    "source_type": "outlet",
    "source_url": "https://vocemundi.com/what-the-world-covered-that-others-missed-2026-12-26/",
    "summary": "This weekly column for 19 to 26 December 2026 rounds up stories that received heavy coverage in one part of the world and little elsewhere. Its selection was based on coverage counts calculated by code, with summaries drafted from outlets' own headlines and descriptions.",
-   "verification_note": "Could not be checked \u2014 only one source, with no primary document reached in the snippet."
+   "verification_note": "Could not be checked — only one source, with no primary document reached in the snippet."
   },
   {
    "aim_attention": false,
@@ -1118,7 +1398,7 @@
    "source_type": "outlet",
    "source_url": "https://theoverlooked.news/regions/africa",
    "summary": "The listing pairs a Congolese Senate vote giving the government ordinance powers across 16 areas until the March 2027 session, pending presidential promulgation, with the launch in Uganda of six locally produced anti-malarial medicines from Dei BioPharma. Both items are presented as overlooked despite their effects on governance and health.",
-   "verification_note": "Could not be checked \u2014 only an aggregator listing was reached, with no primary document, filing or ruling named."
+   "verification_note": "Could not be checked — only an aggregator listing was reached, with no primary document, filing or ruling named."
   },
   {
    "aim_attention": false,
@@ -1146,7 +1426,7 @@
    "source_type": "outlet",
    "source_url": "https://aibtz.com/seven-iclr-2027-papers-withdrawn-after-scan/",
    "summary": "Seven submissions to ICLR 2027 were withdrawn after ETH Zurich's SRI Lab reported problems with their numbers. The lab's update says it checked all 42,705 submissions and listed 65, with random numbers presented as results in 35.",
-   "verification_note": "Could not be checked \u2014 only an outlet account of the SRI Lab report was provided, with no report itself reached."
+   "verification_note": "Could not be checked — only an outlet account of the SRI Lab report was provided, with no report itself reached."
   },
   {
    "aim_attention": false,
@@ -1174,7 +1454,7 @@
    "source_type": "outlet",
    "source_url": "https://wealthscopenews.com/meta-ai-publisher-traffic-copyright-case/",
    "summary": "A newly unredacted filing in Entrepreneur Media's copyright case against Meta quotes internal staff discussion about AI answers potentially cutting traffic to publishers. Entrepreneur alleges Meta took hundreds of thousands of its web pages and book content.",
-   "verification_note": "Could not be checked \u2014 only the outlet's account of the unredacted filing was provided, with no court filing itself reached."
+   "verification_note": "Could not be checked — only the outlet's account of the unredacted filing was provided, with no court filing itself reached."
   },
   {
    "aim_attention": false,
@@ -1202,7 +1482,7 @@
    "source_type": "outlet",
    "source_url": "https://gnv.news/archives/987500273",
    "summary": "GNV has compiled an annual list of ten world stories it says major outlets underreported or did not report. Its top item says global multidimensional poverty rose for the first time since 2010, citing a figure of 1.2 billion in the 2026 Multidimensional Poverty Index report.",
-   "verification_note": "Could not be checked \u2014 the snippet names the 2026 Multidimensional Poverty Index report in truncated form but reaches no primary document for the full list."
+   "verification_note": "Could not be checked — the snippet names the 2026 Multidimensional Poverty Index report in truncated form but reaches no primary document for the full list."
   },
   {
    "aim_attention": false,
@@ -1230,7 +1510,7 @@
    "source_type": "outlet",
    "source_url": "https://news.planetisaac.com/story/nature-retracts-2026-mouse-gene-editing-study-over-data-and-ethics-concerns-d8b9b310/",
    "summary": "Nature retracted a 2026 paper on mouse and monkey base editing after concerns about data inconsistencies and animal research. Reporting cited in the snippet links the preclinical work to a Shanghai clinical trial where a young girl died after a severe immune reaction.",
-   "verification_note": "Could not be checked \u2014 the snippet cites Science and Retraction Watch reporting but reaches no primary Nature retraction notice to open and verify."
+   "verification_note": "Could not be checked — the snippet cites Science and Retraction Watch reporting but reaches no primary Nature retraction notice to open and verify."
   },
   {
    "aim_attention": false,
@@ -1258,7 +1538,7 @@
    "source_type": "outlet",
    "source_url": "https://www.linkedin.com/posts/glennbroder_december-5-2026-ai-the-evidence-brief-activity-7535453373366468608-I3bb",
    "summary": "A LinkedIn post dated 5 December 2026 summarises a 4 December SEC filing in which NVIDIA withdrew reliance on its earlier conclusions about financial reporting and disclosure controls. The post says the quarterly report will be delayed, the weaknesses did not lead to errors in earlier financial statements, and an investigation is continuing.",
-   "verification_note": "Could not be checked \u2014 only a LinkedIn post summarising a 4 December SEC filing was reached, with no primary filing document in the snippet."
+   "verification_note": "Could not be checked — only a LinkedIn post summarising a 4 December SEC filing was reached, with no primary filing document in the snippet."
   },
   {
    "aim_attention": false,
@@ -1286,7 +1566,7 @@
    "source_type": "outlet",
    "source_url": "https://crushable.news/politics/judge-tosses-lawsuit-over-trumps-miami-presidential-library-site-reuters-reports",
    "summary": "A federal judge has dismissed a legal challenge aimed at stopping the Miami presidential library planned for Donald Trump, after finding the challengers had not shown they faced imminent harm. Reuters reported the decision via CNN, with no independent confirmation in the sources shown, and the ruling turned on standing rather than the land deal itself.",
-   "verification_note": "Could not be checked \u2014 the snippet relies on a Reuters report carried by CNN, with no court filing or ruling document reached."
+   "verification_note": "Could not be checked — the snippet relies on a Reuters report carried by CNN, with no court filing or ruling document reached."
   },
   {
    "aim_attention": false,
@@ -1314,7 +1594,7 @@
    "source_type": "outlet",
    "source_url": "https://rews.cc/a/two-scanners-catch-500-plus-science-papers-running-on-fake-r-11983c",
    "summary": "By December 23, two separate audits had identified 747 published papers in which reported measurements could be reproduced exactly with a pseudorandom generator and a guessable starting value. Most of the matches are described as innocent so far, suspect cases remain under review, and only one of the papers has been retracted.",
-   "verification_note": "Could not be checked \u2014 the two audits are mentioned but no named audit report or dataset is reached in the snippet."
+   "verification_note": "Could not be checked — the two audits are mentioned but no named audit report or dataset is reached in the snippet."
   },
   {
    "aim_attention": false,
@@ -1342,7 +1622,7 @@
    "source_type": "outlet",
    "source_url": "https://thedailyconsensus.us/article/robert-carradine-family-reaches-conditional-settlement-with-ucla-in-wrongful-death-suit",
    "summary": "The actor's children have agreed a conditional settlement with the Regents of the University of California over his death at a UCLA psychiatric facility, with final board approval still pending. The amount was not disclosed, and the case alleged safety failures at the Resnick Neuropsychiatric Hospital.",
-   "verification_note": "Could not be checked \u2014 only one source is given and no court filing or settlement document is named to open."
+   "verification_note": "Could not be checked — only one source is given and no court filing or settlement document is named to open."
   },
   {
    "aim_attention": false,
@@ -1370,7 +1650,7 @@
    "source_type": "outlet",
    "source_url": "https://thedailyconsensus.us/article/robert-carradine-family-reaches-conditional-settlement-with-ucla-in-wrongful-death-suit/print",
    "summary": "The actor's children have agreed a conditional deal with the Regents of the University of California to end their wrongful death case over his death at a UCLA psychiatric hospital. The agreement follows a suit begun in August 2026 alleging safety failures, and it still needs final board approval.",
-   "verification_note": "Could not be checked \u2014 only one outlet source, with no court filing or settlement document reached in the snippet."
+   "verification_note": "Could not be checked — only one outlet source, with no court filing or settlement document reached in the snippet."
   },
   {
    "aim_attention": false,
@@ -1398,7 +1678,7 @@
    "source_type": "outlet",
    "source_url": "https://scand.ai/scandal/nyt-v-microsoft-new-redacted-filings-ai-copyright",
    "summary": "Two new redacted documents have been filed in NYT v Microsoft, an AI copyright case, with activity reported by a single source. The source expects further sealed motions or a status conference in early 2027, while noting that no resolution date was recorded.",
-   "verification_note": "Could not be checked \u2014 only one source was reached and no primary docket record was provided, with the source itself noting the material was not checked."
+   "verification_note": "Could not be checked — only one source was reached and no primary docket record was provided, with the source itself noting the material was not checked."
   },
   {
    "aim_attention": false,
@@ -1426,7 +1706,7 @@
    "source_type": "local",
    "source_url": "https://newsinlasvegas.com/news/roblox-arbitration-denied-las-vegas-child-exploitation-case/",
    "summary": "A Clark County District Court judge decided that Roblox cannot move a Las Vegas family's child exploitation lawsuit into private arbitration under its Terms of Use. The ruling keeps the case in open court.",
-   "verification_note": "Could not be checked \u2014 only reporting from this local site via KTNV was reached, with no court ruling or filing to open and verify."
+   "verification_note": "Could not be checked — only reporting from this local site via KTNV was reached, with no court ruling or filing to open and verify."
   },
   {
    "aim_attention": false,
@@ -1454,7 +1734,7 @@
    "source_type": "outlet",
    "source_url": "https://tech-insider.org/sony-beats-ps5-tariff-refund-lawsuit-45-days-to-amend/",
    "summary": "A federal judge in California dismissed a proposed class action seeking tariff-refund shares for PS5 buyers on Dec. 19, 2026, while allowing plaintiffs 45 days to amend. The ruling said buyers received the consoles they paid for despite two price increases.",
-   "verification_note": "Could not be checked \u2014 the snippet relies on Fortune's account of the order and reaches no primary court document."
+   "verification_note": "Could not be checked — the snippet relies on Fortune's account of the order and reaches no primary court document."
   },
   {
    "aim_attention": false,
@@ -1482,12 +1762,12 @@
    "source_type": "local",
    "source_url": "https://www.santaanaherald.com/stories/roblox-cant-force-las-vegas-child-exploitation-case-into-private-arbitration-judge-rules,2371879",
    "summary": "A judge in Las Vegas ruled that Roblox cannot move a child sexual exploitation case into private arbitration. The case, filed in June, was brought by a Las Vegas family who say a predator used the platform to groom and exploit their 11-year-old child.",
-   "verification_note": "Could not be checked \u2014 only the Santa Ana Herald report was reached, with no court ruling or filing document in the snippet."
+   "verification_note": "Could not be checked — only the Santa Ana Herald report was reached, with no court ruling or filing document in the snippet."
   },
   {
    "aim_attention": false,
    "beat": "Science & Tech",
-   "commentary": "A child died, the journal was not told, and the animal study still went through \u2014 that is not a paperwork glitch, it is a disclosure failure. Conveniently, that failure is sitting in one small lane, unpicked-up by the larger outlets in this feed that usually have plenty of time for breakthrough hype.",
+   "commentary": "A child died, the journal was not told, and the animal study still went through — that is not a paperwork glitch, it is a disclosure failure. Conveniently, that failure is sitting in one small lane, unpicked-up by the larger outlets in this feed that usually have plenty of time for breakthrough hype.",
    "country": "China",
    "covered_by": "outsidethelead.com",
    "created_at": "2026-12-23T06:17:15.460Z",
@@ -1510,7 +1790,7 @@
    "source_type": "outlet",
    "source_url": "https://outsidethelead.com/story/nature-retracts-chd3-gene-editing-animal-study-after-shanghai-child-death-2026-12-17",
    "summary": "Nature retracted a base-editing animal study on 15 December 2026. According to the report, the paper had been accepted ten months after a six-year-old patient died in Shanghai following treatment with the same therapy, and the authors had not told the journal about the death.",
-   "verification_note": "Could not be checked \u2014 only one source was reached and no Nature retraction notice or other primary document was included in the snippet."
+   "verification_note": "Could not be checked — only one source was reached and no Nature retraction notice or other primary document was included in the snippet."
   },
   {
    "aim_attention": false,
@@ -1538,7 +1818,7 @@
    "source_type": "outlet",
    "source_url": "https://www.usahaa.org/blogs/news/hemp-ban-lawsuit-texas-judge-ruling",
    "summary": "A federal judge in Lubbock declined to pause the federal hemp ban shortly before it took effect on December 11, saying Congress is likely the venue to change the law. The broader lawsuit by hemp farmers, manufacturers, sellers and trade groups continues, including a claim about the FDA's missing cannabinoid lists that the court said may succeed.",
-   "verification_note": "Could not be checked \u2014 only one source was provided and no primary court ruling or docket was named in the snippet."
+   "verification_note": "Could not be checked — only one source was provided and no primary court ruling or docket was named in the snippet."
   },
   {
    "aim_attention": false,
@@ -1566,7 +1846,7 @@
    "source_type": "outlet",
    "source_url": "https://www.unbekoming.com/p/how-to-live-after-you-see-it/comment/418045017",
    "summary": "A December 10 scan by Blacklight Science of spreadsheets behind more than one million papers reportedly found about 500 peer-reviewed studies that presented simulated random numbers as experimental results without disclosure. The flagged papers reportedly included work in Nature Communications, PLOS One and Nature, including a May 2026 Nature paper co-authored by David Baker.",
-   "verification_note": "Could not be checked \u2014 only one blog source is reached in the snippet, with no primary Blacklight Science dataset or paper record to open."
+   "verification_note": "Could not be checked — only one blog source is reached in the snippet, with no primary Blacklight Science dataset or paper record to open."
   },
   {
    "aim_attention": false,
@@ -1594,7 +1874,7 @@
    "source_type": "outlet",
    "source_url": "https://roundsmed.tech/story/nature-retracts-base-editing-study-linked-to-china-gene-therapy-death",
    "summary": "Nature has withdrawn a February 2026 mouse study on base editing after losing confidence in the animal work behind it. The research had fed into an experimental treatment in China given to a 6-year-old girl who died seven days after receiving it in March 2025.",
-   "verification_note": "Could not be checked \u2014 only one source, no primary document reached."
+   "verification_note": "Could not be checked — only one source, no primary document reached."
   },
   {
    "aim_attention": false,
@@ -1622,7 +1902,7 @@
    "source_type": "outlet",
    "source_url": "https://wirecoverage.com/article/1-000-fine-issued-in-ohio-court-records-ruling/",
    "summary": "Ohio's Supreme Court ruled that state public-records law covers court documents, ending a decade of using internal court rules to limit access. It ordered the Hamilton County clerk to pay $1,000 over a delay.",
-   "verification_note": "Could not be checked \u2014 only one source, no primary document reached."
+   "verification_note": "Could not be checked — only one source, no primary document reached."
   },
   {
    "aim_attention": false,
@@ -1650,7 +1930,7 @@
    "source_type": "outlet",
    "source_url": "https://clearledger.substack.com/p/when-the-math-moves-off-the-page",
    "summary": "The author reviews the actual preprints behind a circulating set of five AI claims framed as occurring in the same week. The claims involve deep hidden reasoning, removal of written thoughts, weak text monitoring, secret price-fixing and a White House order putting AI on critical infrastructure before checks.",
-   "verification_note": "Could not be checked \u2014 the snippet mentions preprints in general but names no specific preprint or document a reader can open."
+   "verification_note": "Could not be checked — the snippet mentions preprints in general but names no specific preprint or document a reader can open."
   },
   {
    "aim_attention": false,
@@ -1678,7 +1958,7 @@
    "source_type": "outlet",
    "source_url": "https://substack.com/@legjoints/note/c-417953055",
    "summary": "A Substack note shares an AFP fact-check rejecting claims that a paper linking many deaths to Covid-19 vaccines was suppressed by a major journal. The check says the preprint was never accepted by The Lancet and that the journal and independent experts considered the research flawed.",
-   "verification_note": "Could not be checked \u2014 only a Substack note linking an AFP fact-check, with no primary journal record or preprint document reached."
+   "verification_note": "Could not be checked — only a Substack note linking an AFP fact-check, with no primary journal record or preprint document reached."
   },
   {
    "aim_attention": false,
@@ -1706,7 +1986,7 @@
    "source_type": "outlet",
    "source_url": "https://www.shuffle-on.com/blog/who-never-said-it-the-stories-a-country-s-press-did-not-carry",
    "summary": "A blog post examines coverage gaps for 8 December 2026, noting that a record year for arms sales was reported in 39 countries but not in Britain and that a German decision received little reporting in America. It says the counts were compiled from LSN News listings of which outlets carried large stories by country.",
-   "verification_note": "Could not be checked \u2014 only one blog source was provided and no primary document was reached."
+   "verification_note": "Could not be checked — only one blog source was provided and no primary document was reached."
   },
   {
    "aim_attention": false,
@@ -1734,7 +2014,7 @@
    "source_type": "outlet",
    "source_url": "https://www.ainvest.com/news/freedom-holdings-stock-erased-the-sec-suit-in-two-days-its-balance-sheet-did-not-2612/",
    "summary": "On Dec. 4 Freedom Holding shares fell 25.4% to $131.01 after regulators accused the company and chief executive Timur Turlov of fraud, erasing about $2.8 billion in market value. The article argues the central question is whether the firm's reported $2.0 billion in equity is genuine, rather than the size of any penalty.",
-   "verification_note": "Could not be checked \u2014 only one source was provided and no primary SEC filing was reached in the snippet."
+   "verification_note": "Could not be checked — only one source was provided and no primary SEC filing was reached in the snippet."
   },
   {
    "aim_attention": false,
@@ -1762,121 +2042,9 @@
    "source_type": "outlet",
    "source_url": "https://btlonline.org/this-weeks-under-reported-news-summary-dec-16-2026/",
    "summary": "This underreported roundup presents the DOGE-led closure of USAID as leaving 64 million people exposed in a worldwide humanitarian crisis, and also reports Syria urging Israel's new Eisenkot government to pull back from the military posture it inherited toward southern Syria.",
-   "verification_note": "Could not be checked \u2014 the snippet cites a secondary news report but reaches no primary filing, document or dataset."
-  },
-  {
-   "aim_attention": false,
-   "beat": "Science & Tech",
-   "commentary": "A paper was not just corrected here; a child's death was left out of the story until a retraction dragged it into view. Apparently gene-editing ethics only become headline material after the paperwork fails, and the wider feeds still have not picked up the inconvenience.",
-   "country": "China",
-   "covered_by": "nrb.bg",
-   "created_at": "2026-12-19T09:17:41.916Z",
-   "fetched_at": "2026-12-19T09:17:41.916Z",
-   "headline": "Nature retracts gene-editing study after child trial death",
-   "id": 745,
-   "image_alt": null,
-   "image_credit": null,
-   "image_url": null,
-   "importance": 9,
-   "is_blindspot": true,
-   "mark": "Unconfirmed",
-   "meta_description": null,
-   "missed_groups": "Asian outlets, Russian state outlets, Middle Eastern & Turkish outlets, Local newsrooms, Witness sources",
-   "picked_date": "2026-12-26",
-   "published_date": null,
-   "region_group": "Western",
-   "site_pick": true,
-   "source_name": "nrb.bg",
-   "source_type": "outlet",
-   "source_url": "https://nrb.bg/en/nature-retracts-gene-editing-study-after-child-trial-death/",
-   "summary": "Nature withdrew a February 2026 paper on base editing in mice and monkeys on December 15, 2026. The move followed findings of data errors and animal-research ethics problems, and the disclosure of a linked Shanghai trial in which a six-year-old girl died.",
-   "verification_note": "Could not be checked \u2014 only one outlet report was provided and no retraction notice or other primary document was reached in the snippet."
-  },
-  {
-   "aim_attention": false,
-   "beat": "Money & Power",
-   "commentary": "Disclosure rules only work if a fund building a near 10 percent stake actually files the paperwork, so this settlement is a small but useful reminder that the form matters. That the lesson arrived via a LinkedIn post instead of the wider financial press says plenty about how quietly the powerful would prefer their compliance failures to travel.",
-   "country": "United States",
-   "covered_by": "www.linkedin.com",
-   "created_at": "2026-12-19T07:17:49.313Z",
-   "fetched_at": "2026-12-19T07:17:49.313Z",
-   "headline": "Investing, SEC Filings, Smart Money, Capital Markets and Financial Intelligence \u2014 Fizland",
-   "id": 743,
-   "image_alt": "Image accompanying the story: Investing, SEC Filings, Smart Money, Capital Markets and Financial Intelligence \u2014 Fizland",
-   "image_credit": null,
-   "image_url": "https://static.licdn.com/aero-v1/sc/h/c45fy346jw096z9pbphyyhdz7",
-   "importance": 4,
-   "is_blindspot": true,
-   "mark": "Unconfirmed",
-   "meta_description": null,
-   "missed_groups": "Western outlets, Asian outlets, Local newsrooms",
-   "picked_date": null,
-   "published_date": null,
-   "region_group": "Independent / Alt",
-   "site_pick": false,
-   "source_name": "www.linkedin.com",
-   "source_type": "outlet",
-   "source_url": "https://www.linkedin.com/posts/fizlandcom_investing-secfilings-smartmoney-activity-7539057642477002752-_2Sv",
-   "summary": "The SEC settled charges against RTW Investments LP over its Masimo holding, imposing a 200,000 dollar fine after the fund raised its stake from about 2.8 percent to nearly 10 percent before 2024 proxy record dates, hedged that exposure with shorts, and did not file the Schedule 13D required when an investor seeks to influence control.",
-   "verification_note": "Could not be checked \u2014 only a LinkedIn post was reached, with no SEC order or Schedule 13D filing in the snippet."
-  },
-  {
-   "aim_attention": false,
-   "beat": "Science & Tech",
-   "commentary": "A retracted gene-editing study linked in this report to a child's death in Shanghai is a warning that safety checks and ethics approval are not paperwork, they are the point. That it surfaces here through one outlet alone, with local and Asian coverage missing in this feed, is a neat trick for keeping hard questions conveniently quiet.",
-   "country": "China",
-   "covered_by": "timesofinnovation.com",
-   "created_at": "2026-12-18T10:17:13.229Z",
-   "fetched_at": "2026-12-18T10:17:13.229Z",
-   "headline": "Nature Retracts Gene-Editing Animal Study After Child's Death",
-   "id": 713,
-   "image_alt": "Nature Retracts Gene-Editing Animal Study After Child&#x27;s Death",
-   "image_credit": "Tho-Ge / pixabay",
-   "image_url": "https://timesofinnovation.com/media/fe/feaeba6bec7e4b81.1280.webp",
-   "importance": 9,
-   "is_blindspot": true,
-   "mark": "Unconfirmed",
-   "meta_description": null,
-   "missed_groups": "Asian outlets, Russian state outlets, Local newsrooms",
-   "picked_date": "2026-12-28",
-   "published_date": null,
-   "region_group": "Western",
-   "site_pick": true,
-   "source_name": "timesofinnovation.com",
-   "source_type": "outlet",
-   "source_url": "https://timesofinnovation.com/articles/nature-retracts-gene-editing-animal-study-after-child-s-death",
-   "summary": "Nature withdrew a CHD3 gene-editing animal study on 15 December, citing inconsistent data and problems with ethics approval. The report says a six-year-old girl died shortly after receiving the experimental treatment in March 2025 at a Shanghai hospital.",
-   "verification_note": "Could not be checked because only one source was provided and no primary retraction document was reached."
-  },
-  {
-   "aim_attention": false,
-   "beat": "Money & Power",
-   "commentary": "The interesting bit is not the size of the penalty but the signal that hedged shares bought for a vote still count for disclosure. What gets left in the footnotes is the repeat history from 2023, which is exactly the part boards and advisers would probably prefer stayed in the footnotes.",
-   "country": "United States",
-   "covered_by": "fintedex.com",
-   "created_at": "2026-12-18T03:17:44.416Z",
-   "fetched_at": "2026-12-18T03:17:44.416Z",
-   "headline": "SEC fines RTW $200,000 over undisclosed Masimo stake",
-   "id": 704,
-   "image_alt": null,
-   "image_credit": null,
-   "image_url": null,
-   "importance": 6,
-   "is_blindspot": true,
-   "mark": "Unconfirmed",
-   "meta_description": null,
-   "missed_groups": "Asian outlets, Russian state outlets, African outlets, Local newsrooms",
-   "picked_date": null,
-   "published_date": null,
-   "region_group": "Independent / Alt",
-   "site_pick": false,
-   "source_name": "fintedex.com",
-   "source_type": "outlet",
-   "source_url": "https://fintedex.com/sec-fines-rtw-200-000-over-hidden-masimo-stake-built-to-sway-board-vote/",
-   "summary": "RTW Investments LP agreed to pay $200,000 to settle SEC allegations that it amassed undisclosed Masimo shares to influence a contested director vote. The write-up notes a similar RTW settlement in 2023 and says the case treats even brief, fully hedged purchases used for voting as triggering Schedule 13D disclosure.",
-   "verification_note": "Could not be checked \u2014 only this outlet's summary was reached, with no primary SEC order or filing in the snippet."
+   "verification_note": "Could not be checked — the snippet cites a secondary news report but reaches no primary filing, document or dataset."
   }
  ],
- "total": 67,
- "last_fetched_at": "2026-12-28T06:16:38.711Z"
+ "last_fetched_at": "2026-12-29T21:16:22.932Z",
+ "total": 73
 }

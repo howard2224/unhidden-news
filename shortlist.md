@@ -1,6 +1,6 @@
-# Unhidden News shortlist 2026-12-29T08:22Z
+# Unhidden News shortlist 2026-12-29T10:46Z
 
-Made 2026-12-29T08:22:42Z by the rules in `pipeline/rules.json` (no AI). 30 of 159 new finds. Full instructions: `PICKS.md` on the `main` branch.
+Made 2026-12-29T10:46:56Z by the rules in `pipeline/rules.json` (no AI). 30 of 166 new finds. Full instructions: `PICKS.md` on the `main` branch.
 
 ## Your job: pick up to 12 stories, best first
 
@@ -55,37 +55,17 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 
 ## Candidates (rule rank order, most hidden first)
 
-### 1. 2027 Politics Watch: ADC court dispute, Obi’s bank account controversy dominate election developments
-- key: `8843142507fca828`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-28T20:44:44Z
+### 1. NCAA pledges support for XEJet crash probe, says NSIB will lead investigation
+- key: `90950f661dc86ba2`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-29T10:16:33Z
 - carried by: Premium Times
-- link: https://www.premiumtimesng.com/news/headlines/935339-2027-politics-watch-adc-court-dispute-obis-bank-account-controversy-dominate-election-developments.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2026/11/WhatsApp-Image-2026-11-21-at-10.54.01.jpeg
-- rule score: 11 (tier +4, controversy words +2, few outlets +2, fresh +2, photo +1)
+- link: https://www.premiumtimesng.com/news/top-news/935429-ncaa-pledges-support-for-xejet-crash-probe-says-nsib-will-lead-investigation.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2024/01/Nigerian-Civil-Aviation-Authority-NCAA.jpg
+- rule score: 12 (tier +4, controversy words +3, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
-- text: INEC said it was awaiting a certified judgement on the ADC’s leadership dispute before deciding on Atiku Abubakar’s candidacy. Peter Obi’s aide released a letter disputing PREMIUM TIMES findings on a declared bank account, while SERAP’s appeal against electoral violence retained the names of two former presidential candidates The post 2027 Politics Watch: ADC court dispute, Obi’s bank account controversy dominate election developments appeared first on Premium Times Nigeria .
+- text: The aviation regulator says the NSIB will lead the investigation into the crash near Owerri that killed four people, while the NCAA will provide technical and regulatory support The post NCAA pledges support for XEJet crash probe, says NSIB will lead investigation appeared first on Premium Times Nigeria .
 
-### 2. Georgian National Pleads Guilty to Money Laundering in Connection with Operation Gold Rush
-- key: `b5b3ca0f1f3ed68b`
-- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-28T12:00:00Z
-- carried by: U.S. Department of Justice
-- link: https://www.justice.gov/opa/pr/georgian-national-pleads-guilty-money-laundering-connection-operation-gold-rush
-- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
-- rule score: 10 (tier +3, controversy words +3, few outlets +2, fresh +1, photo +1)
-- status: Unconfirmed until checked
-- text: A Georgian national pleaded guilty today in the Southern District of Florida to charges originating out of the District of New Hampshire arising from a nearly $3 billion health care fraud scheme.
-
-### 3. Illegal structure occupied by migrants demolished in Setia Alam: Immigration Department
-- key: `2289d166f2b115c2`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-29T07:25:50Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/917386-illegal-structure-occupied-by-migrants-demolished-in-setia-alam-immigration-department
-- photo: https://s.malaysiakini.com/i/Fhcacf8Fq3Qw8syiHzq64K3vbr8=/900x0/filters:strip_exif()/file/attachments/orphans/533452234_552680.jpg
-- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: This was after the structure was highlighted in social media posts.
-
-### 4. Court finds bank liable for discriminating against blind customer over ATM card issuance
+### 2. Court finds bank liable for discriminating against blind customer over ATM card issuance
 - key: `5565dbdd7cff2f0c`
 - source: Premium Times (ground), beat World & Underreported, published 2026-12-29T07:00:56Z
 - carried by: Premium Times
@@ -95,67 +75,17 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The judge ruled that the condition imposed on the blind customer to issue him an ATM card was discriminatory. The post Court finds bank liable for discriminating against blind customer over ATM card issuance appeared first on Premium Times Nigeria .
 
-### 5. Akmal mocks 'status quo' after Anwar's reshuffle, claims royal decree breached
-- key: `77a13f08ae922aab`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-29T06:49:27Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/917381-akmal-mocks-status-quo-after-anwars-reshuffle-claims-royal-decree-breached
-- photo: https://s.malaysiakini.com/i/U1vRu0o1RzodWfqxLheQX49-9ZI=/900x0/filters:strip_exif()/file/attachments/orphans/AkmalSalehFacebook1_520878.png
-- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
+### 3. Georgian National Pleads Guilty to Money Laundering in Connection with Operation Gold Rush
+- key: `b5b3ca0f1f3ed68b`
+- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-28T12:00:00Z
+- carried by: U.S. Department of Justice
+- link: https://www.justice.gov/opa/pr/georgian-national-pleads-guilty-money-laundering-connection-operation-gold-rush
+- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
+- rule score: 10 (tier +3, controversy words +3, few outlets +2, fresh +1, photo +1)
 - status: Unconfirmed until checked
-- text: Umno Youth chief says party reps may as well remain in opposition.
+- text: A Georgian national pleaded guilty today in the Southern District of Florida to charges originating out of the District of New Hampshire arising from a nearly $3 billion health care fraud scheme.
 
-### 6. US prepared for Cuba retaliation that never came
-- key: `904686f51745681b`
-- source: Rappler (ground), beat World & Underreported, published 2026-12-29T01:54:04Z
-- carried by: Rappler
-- link: https://www.rappler.com/world/latin-america/cuba-no-retaliation-against-united-states/
-- photo: https://www.rappler.com/tachyon/2026/12/2026-12-29T012303Z_1615976204_RC21HPAQLCN6_RTRMADP_3_CUBA-CRISIS-USA-MILITARY-FACILITY.jpg
-- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: Trump, who accused Cuba of possessing a sophisticated weapons program that included drones and torpedoes, delivered the order to bomb drone facilities to the commander overseeing US forces in Latin America
-
-### 7. Authorities raise concern over fatal Cholera outbreak in Abuja, Nasarawa
-- key: `a39b5883d54fde08`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-28T21:31:48Z
-- carried by: Premium Times
-- link: https://www.premiumtimesng.com/health/health-news/935358-authorities-raise-concern-over-fatal-cholera-outbreak-in-abuja-nasarawa.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2024/09/pixelcut-export-25.png
-- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: In Abuja, the FCTA said preliminary investigations had identified 21 suspected cholera cases, including three reported deaths. The post Authorities raise concern over fatal Cholera outbreak in Abuja, Nasarawa appeared first on Premium Times Nigeria .
-
-### 8. US strikes Cuban military targets in long-threatened operation
-- key: `fe917cc7630bddbd`
-- source: Rappler (ground), beat World & Underreported, published 2026-12-28T10:15:38Z
-- carried by: Rappler
-- link: https://www.rappler.com/world/latin-america/donald-trump-united-states-hit-military-targets-cuba/
-- photo: https://www.rappler.com/tachyon/2026/12/Drone-image-US-strike-on-Cuba.jpg
-- rule score: 10 (tier +4, controversy words +2, few outlets +2, fresh +1, photo +1)
-- status: Unconfirmed until checked
-- text: (1st UPDATE) Cuba, which has for decades withstood severe US economic sanctions, condemns the strikes as unjustified aggression in breach of international law
-
-### 9. Judge twice sanctioned by NJC gives controversial ruling in case involving Otedola, Obiejesi
-- key: `83df5dfe0dd3b0e3`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-27T11:23:48Z
-- carried by: Premium Times
-- link: https://www.premiumtimesng.com/business/business-news/935083-judge-twice-sanctioned-by-njc-gives-controversial-ruling-in-case-involving-otedola-obiejesi.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2023/09/Screenshot-2023-09-15-at-4.36.43-PM-e1798370508650.png
-- rule score: 10 (tier +4, controversy words +3, few outlets +2, photo +1)
-- status: Unconfirmed until checked
-- text: On Thursday, Mr Ekwo directed the Attorney General of the Federation and the Nigerian Police Force to refrain from apprehending, detaining, or prosecuting Mr Obiejesi. The post Judge twice sanctioned by NJC gives controversial ruling in case involving Otedola, Obiejesi appeared first on Premium Times Nigeria .
-
-### 10. ‘Patay ang hanapbuhay’: Pamarawan fishers hit by Super El Niño, bay projects
-- key: `59717aa0b6c8731f`
-- source: Rappler (ground), beat World & Underreported, published 2026-12-29T08:15:00Z
-- carried by: Rappler
-- link: https://www.rappler.com/people/human-interest/bulacan-isla-pamarawan-fishers-super-el-nino-bay-projects/
-- photo: https://www.rappler.com/tachyon/2026/12/Pamarawan-fishers-1.jpg
-- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: With Super El Niño shrinking their daily catch to 1.5 kilograms and infrastructure projects wiping out oyster beds, Isla Pamarawan fishers in Bulacan fight to keep their livelihoods afloat
-
-### 11. Owerri Plane Crash: Ukrainian pilot, three female crew members killed – Keyamo
+### 4. Owerri Plane Crash: Ukrainian pilot, three female crew members killed – Keyamo
 - key: `09f078ed41e49a51`
 - source: Premium Times (ground), beat World & Underreported, published 2026-12-29T07:42:00Z
 - carried by: Premium Times
@@ -165,67 +95,27 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The aviation minister says the female first officer was the only survivor of the XE Jet aircraft crash near Sam Mbakwe International Cargo Airport, Owerri. The post Owerri Plane Crash: Ukrainian pilot, three female crew members killed – Keyamo appeared first on Premium Times Nigeria .
 
-### 12. Cavite town remembers fallen 200-year-old landmark
-- key: `7be51544118e67c7`
-- source: Rappler (ground), beat World & Underreported, published 2026-12-29T07:00:00Z
-- carried by: Rappler
-- link: https://www.rappler.com/people/human-interest/mendez-cavite-200-year-old-balite-tree-landmark/
-- photo: https://www.rappler.com/tachyon/2026/12/Mendez-Cavite-Balite-tree-from-the-LGU.jpg
-- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: For centuries, the balite tree stood tall as a witness to the town’s life, becoming a symbol of protection and a cherished part of the identity of Mendez, Cavite
-
-### 13. PKR, group lodge reports over Umno sec-gen's interpretation of Agong's decree
-- key: `fb2aa8f75e569f39`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-29T06:54:21Z
+### 5. Illegal structure occupied by migrants demolished in Setia Alam: Immigration Department
+- key: `2289d166f2b115c2`
+- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-29T07:25:50Z
 - carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/917379-pkr-group-lodge-reports-over-umno-sec-gens-interpretation-of-agongs-decree
-- photo: https://s.malaysiakini.com/i/MtZx8y7WoZ82gNbqvqJERZsDVAM=/900x0/filters:strip_exif()/file/attachments/orphans/SuaraKeadilan1_832673.png
-- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+- link: https://www.malaysiakini.com/news/917386-illegal-structure-occupied-by-migrants-demolished-in-setia-alam-immigration-department
+- photo: https://s.malaysiakini.com/i/Fhcacf8Fq3Qw8syiHzq64K3vbr8=/900x0/filters:strip_exif()/file/attachments/orphans/533452234_552680.jpg
+- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
-- text: Palace didn't specify that party members' govt positions would be unchanged, Ng says.
+- text: This was after the structure was highlighted in social media posts.
 
-### 14. UnionDigital customers lose banking access during Christmas
-- key: `40b978d745069e3d`
-- source: Rappler (ground), beat World & Underreported, published 2026-12-29T06:10:28Z
-- carried by: Rappler
-- link: https://www.rappler.com/business/uniondigital-bank-outage-christmas/
-- photo: https://www.rappler.com/tachyon/2026/12/9819.jpg
-- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: (1st UPDATE) UnionDigital says it is rolling out a phased program for customers to transfer their money to a nominated bank account while it works on restoring its app
-
-### 15. Don't cherry-pick Prophet's life story for politics, Saifuddin schools Hadi
-- key: `f62f7a6f8f6d2086`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-29T05:55:29Z
+### 6. Akmal mocks 'status quo' after Anwar's reshuffle, claims royal decree breached
+- key: `77a13f08ae922aab`
+- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-29T06:49:27Z
 - carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/917376-dont-cherry-pick-prophets-life-story-for-politics-saifuddin-schools-hadi
-- photo: https://s.malaysiakini.com/i/Edg_858y_vMFhVtEEFYAmWLTse0=/900x0/filters:strip_exif()/file/attachments/orphans/New-Big-Picture-template-05_186115.jpg
-- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+- link: https://www.malaysiakini.com/news/917381-akmal-mocks-status-quo-after-anwars-reshuffle-claims-royal-decree-breached
+- photo: https://s.malaysiakini.com/i/U1vRu0o1RzodWfqxLheQX49-9ZI=/900x0/filters:strip_exif()/file/attachments/orphans/AkmalSalehFacebook1_520878.png
+- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
-- text: He says the PAS chief's analogy of the Prophet's struggles was inaccurate as well.
+- text: Umno Youth chief says party reps may as well remain in opposition.
 
-### 16. Amid dismissal row, Rafizi says 68pct of Utem academics signed petition
-- key: `1e12ddb9b5b2e70e`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-29T05:34:25Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/917368-amid-dismissal-row-rafizi-says-68pct-of-utem-academics-signed-petition
-- photo: https://s.malaysiakini.com/i/oWdaoobK_Kd3V7ED0FVUkW2edpE=/900x0/filters:strip_exif()/file/attachments/orphans/rafiziatpconUtemissue2026122901_538471.png
-- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: Bersama co-leader answers challenge from uni's board chairperson with proof.
-
-### 17. ABS-CBN gets SEC nod for its P6-B rescue, but P2-B remains unpaid
-- key: `c082bf29a8fc9774`
-- source: Rappler (ground), beat World & Underreported, published 2026-12-29T05:17:36Z
-- carried by: Rappler
-- link: https://www.rappler.com/business/abs-cbn-gets-sec-nod-six-billion-peso-rescue-two-remains-unpaid/
-- photo: https://www.rappler.com/tachyon/2026/08/ABS-CBN-IC-Holdings-August-17-2026.jpg
-- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: Four of ABS-CBN's five rescuers have fulfilled their financial commitments. Now the clock is on the fifth.
-
-### 18. Abiodun orders probe into Sagamu fatal accident, directs construction of speed breakers
+### 7. Abiodun orders probe into Sagamu fatal accident, directs construction of speed breakers
 - key: `0f84921b06700df2`
 - source: Premium Times (ground), beat World & Underreported, published 2026-12-29T04:33:55Z
 - carried by: Premium Times
@@ -235,27 +125,117 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The governor disclosed that the federal government has approved the construction of a flyover at Sagamu-Benin Expressway/Oba Erinwole Road intersection The post Abiodun orders probe into Sagamu fatal accident, directs construction of speed breakers appeared first on Premium Times Nigeria .
 
-### 19. Umno ministers have 48 hours to resume work, PM says time to focus on rakyat's problems
-- key: `35f774d24e8a3d0e`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-29T04:18:43Z
+### 8. US prepared for Cuba retaliation that never came
+- key: `904686f51745681b`
+- source: Rappler (ground), beat World & Underreported, published 2026-12-29T01:54:04Z
+- carried by: Rappler
+- link: https://www.rappler.com/world/latin-america/cuba-no-retaliation-against-united-states/
+- photo: https://www.rappler.com/tachyon/2026/12/2026-12-29T012303Z_1615976204_RC21HPAQLCN6_RTRMADP_3_CUBA-CRISIS-USA-MILITARY-FACILITY.jpg
+- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Trump, who accused Cuba of possessing a sophisticated weapons program that included drones and torpedoes, delivered the order to bomb drone facilities to the commander overseeing US forces in Latin America
+
+### 9. 2027 Politics Watch: ADC court dispute, Obi’s bank account controversy dominate election developments
+- key: `8843142507fca828`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-28T20:44:44Z
+- carried by: Premium Times
+- link: https://www.premiumtimesng.com/news/headlines/935339-2027-politics-watch-adc-court-dispute-obis-bank-account-controversy-dominate-election-developments.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2026/11/WhatsApp-Image-2026-11-21-at-10.54.01.jpeg
+- rule score: 10 (tier +4, controversy words +2, few outlets +2, fresh +1, photo +1)
+- status: Unconfirmed until checked
+- text: INEC said it was awaiting a certified judgement on the ADC’s leadership dispute before deciding on Atiku Abubakar’s candidacy. Peter Obi’s aide released a letter disputing PREMIUM TIMES findings on a declared bank account, while SERAP’s appeal against electoral violence retained the names of two former presidential candidates The post 2027 Politics Watch: ADC court dispute, Obi’s bank account controversy dominate election developments appeared first on Premium Times Nigeria .
+
+### 10. Judge twice sanctioned by NJC gives controversial ruling in case involving Otedola, Obiejesi
+- key: `83df5dfe0dd3b0e3`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-27T11:23:48Z
+- carried by: Premium Times
+- link: https://www.premiumtimesng.com/business/business-news/935083-judge-twice-sanctioned-by-njc-gives-controversial-ruling-in-case-involving-otedola-obiejesi.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2023/09/Screenshot-2023-09-15-at-4.36.43-PM-e1798370508650.png
+- rule score: 10 (tier +4, controversy words +3, few outlets +2, photo +1)
+- status: Unconfirmed until checked
+- text: On Thursday, Mr Ekwo directed the Attorney General of the Federation and the Nigerian Police Force to refrain from apprehending, detaining, or prosecuting Mr Obiejesi. The post Judge twice sanctioned by NJC gives controversial ruling in case involving Otedola, Obiejesi appeared first on Premium Times Nigeria .
+
+### 11. Dozens killed, scores injured in Niger trailer crash
+- key: `3272445d85e493ca`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-29T09:05:50Z
+- carried by: Premium Times
+- link: https://www.premiumtimesng.com/regional/north-central/935417-dozens-killed-scores-injured-in-niger-trailer-crash.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2024/03/FRSC-at-an-accident-scene.jpg
+- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: A trailer conveying passengers crashed along the Lapai-Lambata Road in Niger State, with the FRSC reporting 41 deaths and 71 injuries. The post Dozens killed, scores injured in Niger trailer crash appeared first on Premium Times Nigeria .
+
+### 12. Owerri Plane Crash: NSIB begins investigation, promises preliminary report within 30 days
+- key: `6ac7fd9ddd0e10bd`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-29T08:42:39Z
+- carried by: Premium Times
+- link: https://www.premiumtimesng.com/business/business-news/935411-owerri-plane-crash-nsib-begins-investigation-promises-preliminary-report-within-30-days.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2025/12/NSIB-1620x1080.jpg
+- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: The bureau says its investigation will examine the wreckage, air traffic control communications, flight records, aircraft maintenance documents and weather information. The post Owerri Plane Crash: NSIB begins investigation, promises preliminary report within 30 days appeared first on Premium Times Nigeria .
+
+### 13. UM student group urges new minister to repeal UUCA, introduce free higher education
+- key: `c17b8ffcf1d649e4`
+- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-29T08:36:16Z
 - carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/917363-umno-ministers-have-48-hours-to-resume-work-pm-says-time-to-focus-on-rakyats-problems
-- photo: https://s.malaysiakini.com/i/9qwsMqF5l8hpFbewYNtyLjYCmRM=/900x0/filters:strip_exif()/file/attachments/orphans/345345223_257059.jpg
+- link: https://www.malaysiakini.com/news/917388-um-student-group-urges-new-minister-to-repeal-uuca-introduce-free-higher-education
+- photo: https://s.malaysiakini.com/i/8lZpIeaMoeFMjyv5VpP2pbrRLM0=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2023/03/47be41ee564b9c223261401d2bdb2f9c.jpg
 - rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
-- text: Dec 31 deadline set to prevent uncertainty from dragging on, Anwar says.
+- text: NewGen UM also calls for more residential colleges and greater student autonomy.
 
-### 20. Trump Promised to “Take Good Care” of Veterans. My Investigation at a VA Hospital Shows Otherwise.
-- key: `59c6ab569d261e21`
-- source: ProPublica (investigative), beat Money & Power, published 2026-12-28T10:00:00Z
-- carried by: ProPublica
-- link: https://www.propublica.org/article/va-hospital-staff-shortages-propublica-investigation
-- photo: https://www.propublica.org/wp-content/uploads/2026/12/GettyImages-2304624546_preview_maxWidth_3000_maxHeight_3000_ppi_72_embedColorProfile_true_quality_95.jpg?resize=2000,1333
-- rule score: 8 (tier +3, controversy words +1, few outlets +2, fresh +1, photo +1)
+### 14. ‘Patay ang hanapbuhay’: Pamarawan fishers hit by Super El Niño, bay projects
+- key: `59717aa0b6c8731f`
+- source: Rappler (ground), beat World & Underreported, published 2026-12-29T08:15:00Z
+- carried by: Rappler
+- link: https://www.rappler.com/people/human-interest/bulacan-isla-pamarawan-fishers-super-el-nino-bay-projects/
+- photo: https://www.rappler.com/tachyon/2026/12/Pamarawan-fishers-1.jpg
+- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
-- text: The post Trump Promised to “Take Good Care” of Veterans. My Investigation at a VA Hospital Shows Otherwise. appeared first on ProPublica .
+- text: With Super El Niño shrinking their daily catch to 1.5 kilograms and infrastructure projects wiping out oyster beds, Isla Pamarawan fishers in Bulacan fight to keep their livelihoods afloat
 
-### 21. Meeting the Moment: Building a Future Where Artificial Intelligence Serves All of Us
+### 15. Cavite town remembers fallen 200-year-old landmark
+- key: `7be51544118e67c7`
+- source: Rappler (ground), beat World & Underreported, published 2026-12-29T07:00:00Z
+- carried by: Rappler
+- link: https://www.rappler.com/people/human-interest/mendez-cavite-200-year-old-balite-tree-landmark/
+- photo: https://www.rappler.com/tachyon/2026/12/Mendez-Cavite-Balite-tree-from-the-LGU.jpg
+- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: For centuries, the balite tree stood tall as a witness to the town’s life, becoming a symbol of protection and a cherished part of the identity of Mendez, Cavite
+
+### 16. PKR, group lodge reports over Umno sec-gen's interpretation of Agong's decree
+- key: `fb2aa8f75e569f39`
+- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-29T06:54:21Z
+- carried by: Malaysiakini
+- link: https://www.malaysiakini.com/news/917379-pkr-group-lodge-reports-over-umno-sec-gens-interpretation-of-agongs-decree
+- photo: https://s.malaysiakini.com/i/MtZx8y7WoZ82gNbqvqJERZsDVAM=/900x0/filters:strip_exif()/file/attachments/orphans/SuaraKeadilan1_832673.png
+- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Palace didn't specify that party members' govt positions would be unchanged, Ng says.
+
+### 17. UnionDigital customers lose banking access during Christmas
+- key: `40b978d745069e3d`
+- source: Rappler (ground), beat World & Underreported, published 2026-12-29T06:10:28Z
+- carried by: Rappler
+- link: https://www.rappler.com/business/uniondigital-bank-outage-christmas/
+- photo: https://www.rappler.com/tachyon/2026/12/9819.jpg
+- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: (1st UPDATE) UnionDigital says it is rolling out a phased program for customers to transfer their money to a nominated bank account while it works on restoring its app
+
+### 18. Some Parents Are Rejecting the Vitamin K Shot and Choosing Unapproved Drops. We Tested Them.
+- key: `0fbd9074f9ec44d3`
+- source: ProPublica (investigative), beat Money & Power, published 2026-12-29T10:30:00Z
+- carried by: ProPublica
+- link: https://www.propublica.org/article/vitamin-k-drops-testing
+- photo: https://www.propublica.org/wp-content/uploads/2026/12/26-09-18_Etheredge_VitaminK_-117-SOCIAL_maxHeight_3000_maxWidth_3000.jpg?w=1200
+- rule score: 8 (tier +3, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: The post Some Parents Are Rejecting the Vitamin K Shot and Choosing Unapproved Drops. We Tested Them. appeared first on ProPublica .
+
+### 19. Meeting the Moment: Building a Future Where Artificial Intelligence Serves All of Us
 - key: `13f2e27d1ad97b4c`
 - source: EFF (independent), beat Science & Tech, published 2026-12-28T17:31:10Z
 - carried by: EFF
@@ -264,6 +244,26 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - rule score: 7 (tier +2, controversy words +1, few outlets +2, fresh +1, photo +1)
 - status: Unconfirmed until checked
 - text: We’re at an inflection point for AI, and its future is still being decided. The real question isn’t whether AI is good or bad; it’s who gets to decide whether and how it shapes our lives, with what consequences. All of us, not just a handful of companies and officials, need to have a say in the answer. AI can be invaluable for scientists looking at everything from the inner workings of our biology to cosmic bodies in outer space . AI tools can improve accessibility for people with disabilities , facilitate police accountability initiatives , help artists express themselves , and much more. To protect those benefits, EFF intervened in several AI cases to make sure the courts hear the public interest perspective. The precedents set there must protect fair use and shield small creators so that a backlash against big AI companies doesn’t end up hurting artists, researchers, and everyday...
+
+### 20. 10 Stories Behind Our Journalism This Year
+- key: `346386b42731cf2f`
+- source: ProPublica (investigative), beat Money & Power, published 2026-12-29T10:00:00Z
+- carried by: ProPublica
+- link: https://www.propublica.org/article/propublica-saturday-story-newsletter-round-up
+- photo: https://www.propublica.org/wp-content/uploads/2026/12/20261217-eoy-newsletter-01.jpg?resize=2000,1333
+- rule score: 8 (tier +3, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: The post 10 Stories Behind Our Journalism This Year appeared first on ProPublica .
+
+### 21. How We Made a Riso-Printed Zine
+- key: `5ae6b7b8f4292c8b`
+- source: 404 Media (investigative), beat Science & Tech, published 2026-12-28T14:00:00Z
+- carried by: 404 Media
+- link: https://www.404media.co/how-we-made-a-riso-printed-zine/
+- photo: https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/CleanShot-2026-12-27-at-7.58.20-AM.png
+- rule score: 7 (tier +3, few outlets +2, fresh +1, photo +1)
+- status: Unconfirmed until checked
+- text: A short, behind-the-scenes documentary of the riso printing process.
 
 ### 22. Trump Claims Island He Starved and Bombed “Spent a Lot of Money” Funding Left-Wing Protests in U.S.
 - key: `4d07befead4728b9`
@@ -275,15 +275,15 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Trump plunged Cuba into rolling blackouts with a blockade before he attacked. He accused the cash-strapped country of “funding and fueling” anti-ICE protests in Minnesota and Black Lives Matter. The post Trump Claims Island He Starved and Bombed “Spent a Lot of Money” Funding Left-Wing Protests in U.S. appeared first on The Intercept .
 
-### 23. How We Made a Riso-Printed Zine
-- key: `5ae6b7b8f4292c8b`
-- source: 404 Media (investigative), beat Science & Tech, published 2026-12-28T14:00:00Z
-- carried by: 404 Media
-- link: https://www.404media.co/how-we-made-a-riso-printed-zine/
-- photo: https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/CleanShot-2026-12-27-at-7.58.20-AM.png
-- rule score: 7 (tier +3, few outlets +2, fresh +1, photo +1)
+### 23. Three lifetime bans among the penalties announced by China’s health agency in 2026
+- key: `fa9e251efcb926e2`
+- source: Retraction Watch (independent), beat Science & Tech, published 2026-12-28T08:00:00Z
+- carried by: Retraction Watch
+- link: https://retractionwatch.com/2026/12/28/national-health-commission-china-paper-mill-activity-lifetime-bans/
+- photo: https://retractionwatch.com/wp-content/uploads/2026/12/nhc-china-paper-mill-reports.png
+- rule score: 7 (tier +2, controversy words +2, few outlets +2, photo +1)
 - status: Unconfirmed until checked
-- text: A short, behind-the-scenes documentary of the riso printing process.
+- text: Nearly 200 researchers in China committed misconduct related to paper mill activity, including buying experimental data, paying for manuscripts and granting unearned authorship, according to notices about 95 papers issued this year by the country’s National Health Commission. The penalties for the individual researchers range from listing them in a national misconduct database to barring … Continue reading Three lifetime bans among the penalties announced by China’s health agency in 2026
 
 ### 24. Top Democrats Respond to Trump’s Cuba Attack by Arguing About Procedure
 - key: `e1a06d4fed0be8b0`
@@ -295,17 +295,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Chuck Schumer and Hakeem Jeffries vowed to rein in Trump with process. Critics argue they should cut off war funding. The post Top Democrats Respond to Trump’s Cuba Attack by Arguing About Procedure appeared first on The Intercept .
 
-### 25. Three lifetime bans among the penalties announced by China’s health agency in 2026
-- key: `fa9e251efcb926e2`
-- source: Retraction Watch (independent), beat Science & Tech, published 2026-12-28T08:00:00Z
-- carried by: Retraction Watch
-- link: https://retractionwatch.com/2026/12/28/national-health-commission-china-paper-mill-activity-lifetime-bans/
-- photo: https://retractionwatch.com/wp-content/uploads/2026/12/nhc-china-paper-mill-reports.png
-- rule score: 7 (tier +2, controversy words +2, few outlets +2, photo +1)
-- status: Unconfirmed until checked
-- text: Nearly 200 researchers in China committed misconduct related to paper mill activity, including buying experimental data, paying for manuscripts and granting unearned authorship, according to notices about 95 papers issued this year by the country’s National Health Commission. The penalties for the individual researchers range from listing them in a national misconduct database to barring … Continue reading Three lifetime bans among the penalties announced by China’s health agency in 2026
-
-### 26. U.S. Official Condemns Trump Attack: “In No Universe Is Cuba a Threat”
+### 25. U.S. Official Condemns Trump Attack: “In No Universe Is Cuba a Threat”
 - key: `a05a83767a34db1a`
 - source: The Intercept (investigative), beat Money & Power, published 2026-12-28T15:12:44Z
 - carried by: The Intercept
@@ -315,7 +305,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The self-proclaimed peace president has attacked more than 20 countries in his two terms. A U.S. official called his rationale for striking Cuba “an outright lie.” The post U.S. Official Condemns Trump Attack: “In No Universe Is Cuba a Threat” appeared first on The Intercept .
 
-### 27. Bosnia Frees Former Federation PM on Parole
+### 26. Bosnia Frees Former Federation PM on Parole
 - key: `ac53342486f6797c`
 - source: OCCRP (investigative), beat Money & Power, published 2026-12-28T12:48:00Z
 - carried by: OCCRP
@@ -325,7 +315,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Fadil Novalić left state prison under supervision after serving two-thirds of a four-year term over a Chinese ventilator deal funneled through a raspberry farm—though his defense is still pressing its case in Strasbourg.
 
-### 28. David Ortiz Claims He Was a Victim in Partnership That Made Him Millions
+### 27. David Ortiz Claims He Was a Victim in Partnership That Made Him Millions
 - key: `2ab1f29859a0f263`
 - source: ProPublica (investigative), beat Money & Power, published 2026-12-28T11:00:00Z
 - carried by: ProPublica
@@ -334,6 +324,16 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - rule score: 7 (tier +3, few outlets +2, fresh +1, photo +1)
 - status: Unconfirmed until checked
 - text: The post David Ortiz Claims He Was a Victim in Partnership That Made Him Millions appeared first on ProPublica .
+
+### 28. Trump Promised to “Take Good Care” of Veterans. My Investigation at a VA Hospital Shows Otherwise.
+- key: `59c6ab569d261e21`
+- source: ProPublica (investigative), beat Money & Power, published 2026-12-28T10:00:00Z
+- carried by: ProPublica
+- link: https://www.propublica.org/article/va-hospital-staff-shortages-propublica-investigation
+- photo: https://www.propublica.org/wp-content/uploads/2026/12/GettyImages-2304624546_preview_maxWidth_3000_maxHeight_3000_ppi_72_embedColorProfile_true_quality_95.jpg?resize=2000,1333
+- rule score: 7 (tier +3, controversy words +1, few outlets +2, photo +1)
+- status: Unconfirmed until checked
+- text: The post Trump Promised to “Take Good Care” of Veterans. My Investigation at a VA Hospital Shows Otherwise. appeared first on ProPublica .
 
 ### 29. Immigration Agents Can Use Facial Recognition on Kids, Document Reveals
 - key: `52aaf32a870aa63a`

@@ -5435,6 +5435,25 @@ def main():
         if art["id"] in FENCED_IDS:
             fenced_targets.add(f'stories/{art["slug"]}/index.html')
             fenced_targets.add(f'articles/{art["slug"]}/index.html')
+    # The exemption stands on the registry, not on the pull
+    # (the 736 cure, 2026-12-29): the set above is built from
+    # the records this run's pull happened to carry, and a
+    # fenced record ages out of the pull like any other, so
+    # the exemption for its address silently vanished on the
+    # first run whose pull no longer carried it, and the
+    # first self-sourced copy admitted after that (974,
+    # carrying fenced 736's address as its source) failed
+    # link-integrity on a fenced name, the one name the
+    # fence's own rule says no census may fail a run on.
+    # The registry carries every id's slug standing, pull
+    # or no pull, so every fenced id's address stands
+    # exempt on the registry's word as well; wherever both
+    # stand, the two sets name the same addresses.
+    for fid in FENCED_IDS:
+        fslug = registry.get(str(fid))
+        if fslug:
+            fenced_targets.add(f'stories/{fslug}/index.html')
+            fenced_targets.add(f'articles/{fslug}/index.html')
     fenced_link_skips = []
 
     def _linked_file(raw):

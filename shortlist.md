@@ -1,6 +1,6 @@
-# Unhidden News shortlist 2026-12-30T07:50Z
+# Unhidden News shortlist 2026-12-30T07:56Z
 
-Made 2026-12-30T07:50:47Z by the rules in `pipeline/rules.json` (no AI). 30 of 209 new finds. Full instructions: `PICKS.md` on the `main` branch.
+Made 2026-12-30T07:56:43Z by the rules in `pipeline/rules.json` (no AI). 30 of 209 new finds. Full instructions: `PICKS.md` on the `main` branch.
 
 ## Your job: pick up to 12 stories, best first
 
@@ -55,67 +55,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 
 ## Candidates (rule rank order, most hidden first)
 
-### 1. 2027: Court sacks NDC’s Reps candidate in Lagos
-- key: `f150c5507897dea7`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-29T22:03:42Z
-- carried by: Premium Times
-- link: https://www.premiumtimesng.com/regional/ssouth-west/935595-2027-court-sacks-ndcs-reps-candidate-in-lagos.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2026/05/ndc-logo2.jpeg
-- rule score: 11 (tier +4, controversy words +2, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: The judgement comes about three weeks to the National Assembly election scheduled for 16 January 2027. The post 2027: Court sacks NDC’s Reps candidate in Lagos appeared first on Premium Times Nigeria .
-
-### 2. 2027: ADC appeals leadership judgement at Supreme Court, warns INEC against delisting candidates
-- key: `a6bf0f2eb3cdb104`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-29T17:17:42Z
-- carried by: Premium Times
-- link: https://www.premiumtimesng.com/news/top-news/935547-2027-adc-appeals-leadership-judgement-at-supreme-court-warns-inec-against-delisting-candidates.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2026/04/admin-ajax.jpg
-- rule score: 11 (tier +4, hidden words +1, controversy words +2, few outlets +2, fresh +1, photo +1)
-- status: Unconfirmed until checked
-- text: Court documents show that the ADC filed its appeal on 24 December, excluding the portion of the judgement setting aside a relief granted to Nafiu Bala Gombe because his tenure had expired. The post 2027: ADC appeals leadership judgement at Supreme Court, warns INEC against delisting candidates appeared first on Premium Times Nigeria .
-
-### 3. NCAA pledges support for XEJet crash probe, says NSIB will lead investigation
-- key: `90950f661dc86ba2`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-29T10:16:33Z
-- carried by: Premium Times
-- link: https://www.premiumtimesng.com/news/top-news/935429-ncaa-pledges-support-for-xejet-crash-probe-says-nsib-will-lead-investigation.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2024/01/Nigerian-Civil-Aviation-Authority-NCAA.jpg
-- rule score: 11 (tier +4, controversy words +3, few outlets +2, fresh +1, photo +1)
-- status: Unconfirmed until checked
-- text: The aviation regulator says the NSIB will lead the investigation into the crash near Owerri that killed four people, while the NCAA will provide technical and regulatory support The post NCAA pledges support for XEJet crash probe, says NSIB will lead investigation appeared first on Premium Times Nigeria .
-
-### 4. Venezuelan Businessman with Ties to Maduro Regime Arrested by Homeland Security Task Force on Money Laundering Charges Involving Venezuelan Food Contracts and Oil
-- key: `be3d4a7c9860a119`
-- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-29T12:00:00Z
-- carried by: U.S. Department of Justice
-- link: https://www.justice.gov/opa/pr/venezuelan-businessman-ties-maduro-regime-arrested-homeland-security-task-force-money
-- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
-- rule score: 10 (tier +3, controversy words +3, few outlets +2, fresh +1, photo +1)
-- status: Unconfirmed until checked
-- text: Walid Badih El Hage, 38, a Venezuelan businessman with ties to ousted dictator Nicolás Maduro’s regime, made his initial appearance in federal court in Miami to face charges stemming from his alleged role in a sprawling international money laundering conspiracy.
-
-### 5. Can Sanctions on Israel Stop Illegal West Bank Settlements?
-- key: `6cf487d069cb6924`
-- source: The Intercept (investigative), beat Money & Power, published 2026-12-29T11:00:00Z
-- carried by: The Intercept
-- link: https://theintercept.com/2026/12/29/israel-palestine-west-bank-settlements-sanctions/
-- photo: https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2275240276-e1797873685343.jpg?fit=8192%2C4096
-- rule score: 10 (tier +3, controversy words +3, few outlets +2, fresh +1, photo +1)
-- status: Unconfirmed until checked
-- text: Sanctions on Israeli settlements in the occupied West Bank have shown early signs of success. The Eisenkot government presents a new test. The post Can Sanctions on Israel Stop Illegal West Bank Settlements? appeared first on The Intercept .
-
-### 6. Rashidi did not inform Penang Umno of decision to retract exco resignation – state party chief
-- key: `4a4561ce9ed78016`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-30T07:05:36Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/917440-rashidi-did-not-inform-penang-umno-of-decision-to-retract-exco-resignation-state-party-chief
-- photo: https://s.malaysiakini.com/i/kIMfyv1aFYqAh3uMQXj4CEPtRPs=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2022/11/e3d1e6395d0d5c831c798dcfa46ef97e.jpg
-- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: Musa says he only learnt of it through CM's statement.
-
-### 7. Appeal Court overturns judgment compelling INEC to reinstate Adebutu as PDP candidate
+### 1. Appeal Court overturns judgment compelling INEC to reinstate Adebutu as PDP candidate
 - key: `6680e8c6bfb474d2`
 - source: Premium Times (ground), beat World & Underreported, published 2026-12-30T04:09:10Z
 - carried by: Premium Times
@@ -125,77 +65,57 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The panel of judges held that excluding Mr Adebutu’s name was unconstitutional, unlawful, ultra vires, and of no effect. The post Appeal Court overturns judgment compelling INEC to reinstate Adebutu as PDP candidate appeared first on Premium Times Nigeria .
 
-### 8. Why the Sanjiang–New Future Refinery partnership is the pragmatic breakthrough Nigeria has waited for
-- key: `b2c94a2c277fa950`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-30T00:06:45Z
+### 2. 2027: Court sacks NDC’s Reps candidate in Lagos
+- key: `f150c5507897dea7`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-29T22:03:42Z
 - carried by: Premium Times
-- link: https://www.premiumtimesng.com/promoted/935598-why-the-sanjiang-new-future-refinery-partnership-is-the-pragmatic-breakthrough-nigeria-has-waited-for.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2024/12/WhatsApp-Image-2024-12-16-at-16.42.34_078d052a.jpg
-- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
+- link: https://www.premiumtimesng.com/regional/ssouth-west/935595-2027-court-sacks-ndcs-reps-candidate-in-lagos.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2026/05/ndc-logo2.jpeg
+- rule score: 11 (tier +4, controversy words +2, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
-- text: The key to the refineries is not being handed over blindly. It is being leveraged strategically—to stop the bleeding of public funds, unleash Nigeria’s gas-to-methanol potential, stabilise domestic fuel supply, and turn two historic monuments of frustration into engines of national prosperity. The post Why the Sanjiang–New Future Refinery partnership is the pragmatic breakthrough Nigeria has waited for appeared first on Premium Times Nigeria .
+- text: The judgement comes about three weeks to the National Assembly election scheduled for 16 January 2027. The post 2027: Court sacks NDC’s Reps candidate in Lagos appeared first on Premium Times Nigeria .
 
-### 9. Don’t work for me, other parties; no pressure should bend your judgement, Tinubu tells INEC
-- key: `78d56e519871d348`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-29T21:09:41Z
+### 3. 2027: ADC appeals leadership judgement at Supreme Court, warns INEC against delisting candidates
+- key: `a6bf0f2eb3cdb104`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-29T17:17:42Z
 - carried by: Premium Times
-- link: https://www.premiumtimesng.com/news/top-news/935584-dont-work-for-me-other-parties-no-pressure-should-bend-your-judgement-tinubu-tells-inec.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2026/10/849042420_1108530258300652_8365609071193353599_n-scaled.jpg
-- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
+- link: https://www.premiumtimesng.com/news/top-news/935547-2027-adc-appeals-leadership-judgement-at-supreme-court-warns-inec-against-delisting-candidates.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2026/04/admin-ajax.jpg
+- rule score: 11 (tier +4, hidden words +1, controversy words +2, few outlets +2, fresh +1, photo +1)
 - status: Unconfirmed until checked
-- text: "Independence is not just a word in your commission's name; it must be the measure of your conduct. Your loyalty is to the Constitution and the laws. We, the people, will do the rest. You do not work for any political party or candidate, not even for me. Your only constituency is the Nigerian voter." The post Don’t work for me, other parties; no pressure should bend your judgement, Tinubu tells INEC appeared first on Premium Times Nigeria .
+- text: Court documents show that the ADC filed its appeal on 24 December, excluding the portion of the judgement setting aside a relief granted to Nafiu Bala Gombe because his tenure had expired. The post 2027: ADC appeals leadership judgement at Supreme Court, warns INEC against delisting candidates appeared first on Premium Times Nigeria .
 
-### 10. How Pastor Jimmy Odukoya met, married his wife – Fountain of Life Church board secretary
-- key: `e9cf47293395375d`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-29T20:20:24Z
+### 4. NCAA pledges support for XEJet crash probe, says NSIB will lead investigation
+- key: `90950f661dc86ba2`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-29T10:16:33Z
 - carried by: Premium Times
-- link: https://www.premiumtimesng.com/news/935566-how-pastor-jimmy-odukoya-met-married-his-wife-fountain-of-life-church-board-secretary.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2026/11/Embattled-senior-pastor-Jimmy-Odukoya-Credit_PREMIUMTIMES.jpg
-- rule score: 10 (tier +4, hidden words +1, few outlets +2, fresh +2, photo +1)
+- link: https://www.premiumtimesng.com/news/top-news/935429-ncaa-pledges-support-for-xejet-crash-probe-says-nsib-will-lead-investigation.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2024/01/Nigerian-Civil-Aviation-Authority-NCAA.jpg
+- rule score: 11 (tier +4, controversy words +3, few outlets +2, fresh +1, photo +1)
 - status: Unconfirmed until checked
-- text: He also addressed allegations surrounding the cleric’s remarriage and explained the circumstances leading to his purported removal as senior pastor. The post How Pastor Jimmy Odukoya met, married his wife – Fountain of Life Church board secretary appeared first on Premium Times Nigeria .
+- text: The aviation regulator says the NSIB will lead the investigation into the crash near Owerri that killed four people, while the NCAA will provide technical and regulatory support The post NCAA pledges support for XEJet crash probe, says NSIB will lead investigation appeared first on Premium Times Nigeria .
 
-### 11. INEC seeks electoral offences task force as campaign violence persists
-- key: `ffecaf84c649d715`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-29T20:07:24Z
-- carried by: Premium Times
-- link: https://www.premiumtimesng.com/news/headlines/935563-inec-seeks-electoral-offences-task-force-as-campaign-violence-persists.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2026/10/Prof-Amupitan-INEC-Chairman-e1796198766144.png
-- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: INEC has requested police investigation files to prosecute electoral offenders and confirmed the suspension of 19 employees over alleged voter registration irregularities. In Zamfara, a campaign mobilisation programme involves 500 vehicles and 3,000 motorcycles. The post INEC seeks electoral offences task force as campaign violence persists appeared first on Premium Times Nigeria .
-
-### 12. Justice Department Secures Revocation of U.S. Citizenship of Convicted Cuban Spy
-- key: `9d2dd21ce309071f`
+### 5. Venezuelan Businessman with Ties to Maduro Regime Arrested by Homeland Security Task Force on Money Laundering Charges Involving Venezuelan Food Contracts and Oil
+- key: `be3d4a7c9860a119`
 - source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-29T12:00:00Z
 - carried by: U.S. Department of Justice
-- link: https://www.justice.gov/opa/pr/justice-department-secures-revocation-us-citizenship-convicted-cuban-spy
+- link: https://www.justice.gov/opa/pr/venezuelan-businessman-ties-maduro-regime-arrested-homeland-security-task-force-money
 - photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
-- rule score: 9 (tier +3, hidden words +2, few outlets +2, fresh +1, photo +1)
+- rule score: 10 (tier +3, controversy words +3, few outlets +2, fresh +1, photo +1)
 - status: Unconfirmed until checked
-- text: The U.S. Department of Justice has secured the revocation of the U.S. citizenship of Victor Manuel Rocha, a former U.S. ambassador and senior government official who secretly served as a Cuban spy for decades.
+- text: Walid Badih El Hage, 38, a Venezuelan businessman with ties to ousted dictator Nicolás Maduro’s regime, made his initial appearance in federal court in Miami to face charges stemming from his alleged role in a sprawling international money laundering conspiracy.
 
-### 13. Pentagon Admits U.S. Troops in Cuba Were Living in Squalor Before Attack
-- key: `b946391e21732b5f`
-- source: The Intercept (investigative), beat Money & Power, published 2026-12-29T23:30:48Z
+### 6. Can Sanctions on Israel Stop Illegal West Bank Settlements?
+- key: `6cf487d069cb6924`
+- source: The Intercept (investigative), beat Money & Power, published 2026-12-29T11:00:00Z
 - carried by: The Intercept
-- link: https://theintercept.com/2026/12/29/guantanamo-bay-cuba-troops-living-conditions-squalor/
-- photo: https://theintercept.com/wp-content/uploads/2026/12/AP26260655777913-e1798570168431.jpg?fit=5472%2C2736
-- rule score: 9 (tier +3, hidden words +1, few outlets +2, fresh +2, photo +1)
+- link: https://theintercept.com/2026/12/29/israel-palestine-west-bank-settlements-sanctions/
+- photo: https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2275240276-e1797873685343.jpg?fit=8192%2C4096
+- rule score: 10 (tier +3, controversy words +3, few outlets +2, fresh +1, photo +1)
 - status: Unconfirmed until checked
-- text: A U.S. defense official told The Intercept that War Secretary Pete Hegseth needs “to get his own house in order.” The post Pentagon Admits U.S. Troops in Cuba Were Living in Squalor Before Attack appeared first on The Intercept .
+- text: Sanctions on Israeli settlements in the occupied West Bank have shown early signs of success. The Eisenkot government presents a new test. The post Can Sanctions on Israel Stop Illegal West Bank Settlements? appeared first on The Intercept .
 
-### 14. Georgian National Pleads Guilty to Money Laundering in Connection with Operation Gold Rush
-- key: `b5b3ca0f1f3ed68b`
-- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-28T12:00:00Z
-- carried by: U.S. Department of Justice
-- link: https://www.justice.gov/opa/pr/georgian-national-pleads-guilty-money-laundering-connection-operation-gold-rush
-- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
-- rule score: 9 (tier +3, controversy words +3, few outlets +2, photo +1)
-- status: Unconfirmed until checked
-- text: A Georgian national pleaded guilty today in the Southern District of Florida to charges originating out of the District of New Hampshire arising from a nearly $3 billion health care fraud scheme.
-
-### 15. North Korea stole virtual assets worth $6.9B in 2026, Seoul says
+### 7. North Korea stole virtual assets worth $6.9B in 2026, Seoul says
 - key: `afe4c51527d73423`
 - source: Rappler (ground), beat World & Underreported, published 2026-12-30T07:15:00Z
 - carried by: Rappler
@@ -205,7 +125,17 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: North Korea continues to use hacking to raise foreign currency and evade international sanctions, South Korea's National Intelligence Service says
 
-### 16. Google says hacker stole code of two Gemini AI models in data breach
+### 8. Rashidi did not inform Penang Umno of decision to retract exco resignation – state party chief
+- key: `4a4561ce9ed78016`
+- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-30T07:05:36Z
+- carried by: Malaysiakini
+- link: https://www.malaysiakini.com/news/917440-rashidi-did-not-inform-penang-umno-of-decision-to-retract-exco-resignation-state-party-chief
+- photo: https://s.malaysiakini.com/i/kIMfyv1aFYqAh3uMQXj4CEPtRPs=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2022/11/e3d1e6395d0d5c831c798dcfa46ef97e.jpg
+- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Musa says he only learnt of it through CM's statement.
+
+### 9. Google says hacker stole code of two Gemini AI models in data breach
 - key: `1f54ad01768dd474`
 - source: Rappler (ground), beat World & Underreported, published 2026-12-30T06:58:40Z
 - carried by: Rappler
@@ -214,6 +144,76 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
 - text: Google says a hacker accessed a cloud testing environment and stole software code from two recently released Gemini AI models, raising concerns about espionage targeting the AI industry
+
+### 10. Why the Sanjiang–New Future Refinery partnership is the pragmatic breakthrough Nigeria has waited for
+- key: `b2c94a2c277fa950`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-30T00:06:45Z
+- carried by: Premium Times
+- link: https://www.premiumtimesng.com/promoted/935598-why-the-sanjiang-new-future-refinery-partnership-is-the-pragmatic-breakthrough-nigeria-has-waited-for.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2024/12/WhatsApp-Image-2024-12-16-at-16.42.34_078d052a.jpg
+- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: The key to the refineries is not being handed over blindly. It is being leveraged strategically—to stop the bleeding of public funds, unleash Nigeria’s gas-to-methanol potential, stabilise domestic fuel supply, and turn two historic monuments of frustration into engines of national prosperity. The post Why the Sanjiang–New Future Refinery partnership is the pragmatic breakthrough Nigeria has waited for appeared first on Premium Times Nigeria .
+
+### 11. Don’t work for me, other parties; no pressure should bend your judgement, Tinubu tells INEC
+- key: `78d56e519871d348`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-29T21:09:41Z
+- carried by: Premium Times
+- link: https://www.premiumtimesng.com/news/top-news/935584-dont-work-for-me-other-parties-no-pressure-should-bend-your-judgement-tinubu-tells-inec.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2026/10/849042420_1108530258300652_8365609071193353599_n-scaled.jpg
+- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: "Independence is not just a word in your commission's name; it must be the measure of your conduct. Your loyalty is to the Constitution and the laws. We, the people, will do the rest. You do not work for any political party or candidate, not even for me. Your only constituency is the Nigerian voter." The post Don’t work for me, other parties; no pressure should bend your judgement, Tinubu tells INEC appeared first on Premium Times Nigeria .
+
+### 12. How Pastor Jimmy Odukoya met, married his wife – Fountain of Life Church board secretary
+- key: `e9cf47293395375d`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-29T20:20:24Z
+- carried by: Premium Times
+- link: https://www.premiumtimesng.com/news/935566-how-pastor-jimmy-odukoya-met-married-his-wife-fountain-of-life-church-board-secretary.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2026/11/Embattled-senior-pastor-Jimmy-Odukoya-Credit_PREMIUMTIMES.jpg
+- rule score: 10 (tier +4, hidden words +1, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: He also addressed allegations surrounding the cleric’s remarriage and explained the circumstances leading to his purported removal as senior pastor. The post How Pastor Jimmy Odukoya met, married his wife – Fountain of Life Church board secretary appeared first on Premium Times Nigeria .
+
+### 13. INEC seeks electoral offences task force as campaign violence persists
+- key: `ffecaf84c649d715`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-29T20:07:24Z
+- carried by: Premium Times
+- link: https://www.premiumtimesng.com/news/headlines/935563-inec-seeks-electoral-offences-task-force-as-campaign-violence-persists.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2026/10/Prof-Amupitan-INEC-Chairman-e1796198766144.png
+- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: INEC has requested police investigation files to prosecute electoral offenders and confirmed the suspension of 19 employees over alleged voter registration irregularities. In Zamfara, a campaign mobilisation programme involves 500 vehicles and 3,000 motorcycles. The post INEC seeks electoral offences task force as campaign violence persists appeared first on Premium Times Nigeria .
+
+### 14. Justice Department Secures Revocation of U.S. Citizenship of Convicted Cuban Spy
+- key: `9d2dd21ce309071f`
+- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-29T12:00:00Z
+- carried by: U.S. Department of Justice
+- link: https://www.justice.gov/opa/pr/justice-department-secures-revocation-us-citizenship-convicted-cuban-spy
+- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
+- rule score: 9 (tier +3, hidden words +2, few outlets +2, fresh +1, photo +1)
+- status: Unconfirmed until checked
+- text: The U.S. Department of Justice has secured the revocation of the U.S. citizenship of Victor Manuel Rocha, a former U.S. ambassador and senior government official who secretly served as a Cuban spy for decades.
+
+### 15. Pentagon Admits U.S. Troops in Cuba Were Living in Squalor Before Attack
+- key: `b946391e21732b5f`
+- source: The Intercept (investigative), beat Money & Power, published 2026-12-29T23:30:48Z
+- carried by: The Intercept
+- link: https://theintercept.com/2026/12/29/guantanamo-bay-cuba-troops-living-conditions-squalor/
+- photo: https://theintercept.com/wp-content/uploads/2026/12/AP26260655777913-e1798570168431.jpg?fit=5472%2C2736
+- rule score: 9 (tier +3, hidden words +1, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: A U.S. defense official told The Intercept that War Secretary Pete Hegseth needs “to get his own house in order.” The post Pentagon Admits U.S. Troops in Cuba Were Living in Squalor Before Attack appeared first on The Intercept .
+
+### 16. Georgian National Pleads Guilty to Money Laundering in Connection with Operation Gold Rush
+- key: `b5b3ca0f1f3ed68b`
+- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-28T12:00:00Z
+- carried by: U.S. Department of Justice
+- link: https://www.justice.gov/opa/pr/georgian-national-pleads-guilty-money-laundering-connection-operation-gold-rush
+- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
+- rule score: 9 (tier +3, controversy words +3, few outlets +2, photo +1)
+- status: Unconfirmed until checked
+- text: A Georgian national pleaded guilty today in the Southern District of Florida to charges originating out of the District of New Hampshire arising from a nearly $3 billion health care fraud scheme.
 
 ### 17. Sure looks like insider trading
 - key: `580c9eb2349fb72b`

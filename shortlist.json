@@ -1,9 +1,9 @@
 {
-  "shortlist_id": "2026-12-30T07:56Z",
-  "made_at": "2026-12-30T07:56:43Z",
+  "shortlist_id": "2026-12-30T15:59Z",
+  "made_at": "2026-12-30T15:59:35Z",
   "pick_count": 12,
   "how_to_pick": "Read PICKS.md on the main branch. Pick up to pick_count stories, best first, write picks.json on the news-picks branch, add a line to PICKS-LOG.md there, push.",
-  "candidate_count": 209,
+  "candidate_count": 215,
   "candidates": [
     {
       "key": "6680e8c6bfb474d2",
@@ -15,34 +15,6 @@
       "published": "2026-12-30T04:09:10Z",
       "url": "https://www.premiumtimesng.com/news/top-news/935606-appeal-court-overturns-judgment-compelling-inec-to-reinstate-adebutu-as-pdp-candidate.html",
       "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/12/7e2ee1d2-1ca9-4206-9e98-cdd4314801f6-e1796904258781.jpeg",
-      "carried_by": [
-        "Premium Times"
-      ],
-      "rule_score": 11,
-      "why_ranked": {
-        "tier": 4,
-        "controversy words": 2,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "f150c5507897dea7",
-      "title": "2027: Court sacks NDC’s Reps candidate in Lagos",
-      "text": "The judgement comes about three weeks to the National Assembly election scheduled for 16 January 2027. The post 2027: Court sacks NDC’s Reps candidate in Lagos appeared first on Premium Times Nigeria .",
-      "source": "Premium Times",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-29T22:03:42Z",
-      "url": "https://www.premiumtimesng.com/regional/ssouth-west/935595-2027-court-sacks-ndcs-reps-candidate-in-lagos.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/05/ndc-logo2.jpeg",
       "carried_by": [
         "Premium Times"
       ],
@@ -91,24 +63,24 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "90950f661dc86ba2",
-      "title": "NCAA pledges support for XEJet crash probe, says NSIB will lead investigation",
-      "text": "The aviation regulator says the NSIB will lead the investigation into the crash near Owerri that killed four people, while the NCAA will provide technical and regulatory support The post NCAA pledges support for XEJet crash probe, says NSIB will lead investigation appeared first on Premium Times Nigeria .",
+      "key": "67c1cea2a5ccb64f",
+      "title": "Appeal court reserves judgement in SDP appeals over 2027 presidential ticket",
+      "text": "The Court of Appeal reserved judgement on Wednesday, after lawyers to the parties to the SDP presidential ticket dispute adopted their briefs of argument. The post Appeal court reserves judgement in SDP appeals over 2027 presidential ticket appeared first on Premium Times Nigeria .",
       "source": "Premium Times",
       "source_kind": "ground",
       "beat": "World & Underreported",
-      "published": "2026-12-29T10:16:33Z",
-      "url": "https://www.premiumtimesng.com/news/top-news/935429-ncaa-pledges-support-for-xejet-crash-probe-says-nsib-will-lead-investigation.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2024/01/Nigerian-Civil-Aviation-Authority-NCAA.jpg",
+      "published": "2026-12-30T15:22:15Z",
+      "url": "https://www.premiumtimesng.com/news/top-news/935829-appeal-court-reserves-judgement-in-sdp-appeals-over-2027-presidential-ticket.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/12/Untitled-Design-81.png",
       "carried_by": [
         "Premium Times"
       ],
       "rule_score": 11,
       "why_ranked": {
         "tier": 4,
-        "controversy words": 3,
+        "controversy words": 2,
         "few outlets": 2,
-        "fresh": 1,
+        "fresh": 2,
         "photo": 1
       },
       "found_by": "feed",
@@ -119,24 +91,24 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "be3d4a7c9860a119",
-      "title": "Venezuelan Businessman with Ties to Maduro Regime Arrested by Homeland Security Task Force on Money Laundering Charges Involving Venezuelan Food Contracts and Oil",
-      "text": "Walid Badih El Hage, 38, a Venezuelan businessman with ties to ousted dictator Nicolás Maduro’s regime, made his initial appearance in federal court in Miami to face charges stemming from his alleged role in a sprawling international money laundering conspiracy.",
-      "source": "U.S. Department of Justice",
-      "source_kind": "primary",
-      "beat": "Courts & Filings",
-      "published": "2026-12-29T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/venezuelan-businessman-ties-maduro-regime-arrested-homeland-security-task-force-money",
-      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
+      "key": "c5430fc7f949fc59",
+      "title": "PKR leader urges police probe into Akmal's Jalur Gemilang blunder",
+      "text": "Ng says authorities shouldn't give Umno leader special treatment.",
+      "source": "Malaysiakini",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-30T15:04:39Z",
+      "url": "https://www.malaysiakini.com/news/917472-pkr-leader-urges-police-probe-into-akmals-jalur-gemilang-blunder",
+      "image_url": "https://s.malaysiakini.com/i/xULxLncJvu89l9hHpS5aaBfpK80=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/05/72976b5ba2cb1d1ea24bc192c4cf9090.jpg",
       "carried_by": [
-        "U.S. Department of Justice"
+        "Malaysiakini"
       ],
       "rule_score": 10,
       "why_ranked": {
-        "tier": 3,
-        "controversy words": 3,
+        "tier": 4,
+        "controversy words": 1,
         "few outlets": 2,
-        "fresh": 1,
+        "fresh": 2,
         "photo": 1
       },
       "found_by": "feed",
@@ -147,24 +119,53 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "6cf487d069cb6924",
-      "title": "Can Sanctions on Israel Stop Illegal West Bank Settlements?",
-      "text": "Sanctions on Israeli settlements in the occupied West Bank have shown early signs of success. The Eisenkot government presents a new test. The post Can Sanctions on Israel Stop Illegal West Bank Settlements? appeared first on The Intercept .",
-      "source": "The Intercept",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-29T11:00:00Z",
-      "url": "https://theintercept.com/2026/12/29/israel-palestine-west-bank-settlements-sanctions/",
-      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2275240276-e1797873685343.jpg?fit=8192%2C4096",
+      "key": "9f8d1c4d36c8d11c",
+      "title": "MACC detains senior air force officer over alleged bribery in drug smuggling",
+      "text": "Suspect allegedly facilitated the transport of illicit goods using military assets.",
+      "source": "Malaysiakini",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-30T13:54:20Z",
+      "url": "https://www.malaysiakini.com/news/917470-macc-detains-senior-air-force-officer-over-alleged-bribery-in-drug-smuggling",
+      "image_url": "https://s.malaysiakini.com/i/e2m3jg6XtpOLCvGThMD1QuXDt_w=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/06/dbeef5273d23e342712ff1044abd667e.jpg",
       "carried_by": [
-        "The Intercept"
+        "Malaysiakini"
       ],
       "rule_score": 10,
       "why_ranked": {
-        "tier": 3,
-        "controversy words": 3,
+        "tier": 4,
+        "controversy words": 1,
         "few outlets": 2,
-        "fresh": 1,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "2e804bc60da30a38",
+      "title": "Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show",
+      "text": "AI companies face serious safety allegations as state attorneys general file declarations revealing reckless practices and inadequate safeguards in the development of advanced models, prompting calls for independent oversight",
+      "source": "Rappler",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-30T08:08:27Z",
+      "url": "https://www.rappler.com/technology/features/former-openai-anthropic-researchers-detail-effort-lower-safety-standards/",
+      "image_url": "https://www.rappler.com/tachyon/2026/10/anthropic-scaled.jpg",
+      "carried_by": [
+        "Rappler"
+      ],
+      "rule_score": 11,
+      "why_ranked": {
+        "tier": 4,
+        "hidden words": 1,
+        "controversy words": 1,
+        "few outlets": 2,
+        "fresh": 2,
         "photo": 1
       },
       "found_by": "feed",
@@ -259,15 +260,124 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "b2c94a2c277fa950",
-      "title": "Why the Sanjiang–New Future Refinery partnership is the pragmatic breakthrough Nigeria has waited for",
-      "text": "The key to the refineries is not being handed over blindly. It is being leveraged strategically—to stop the bleeding of public funds, unleash Nigeria’s gas-to-methanol potential, stabilise domestic fuel supply, and turn two historic monuments of frustration into engines of national prosperity. The post Why the Sanjiang–New Future Refinery partnership is the pragmatic breakthrough Nigeria has waited for appeared first on Premium Times Nigeria .",
+      "key": "f150c5507897dea7",
+      "title": "2027: Court sacks NDC’s Reps candidate in Lagos",
+      "text": "The judgement comes about three weeks to the National Assembly election scheduled for 16 January 2027. The post 2027: Court sacks NDC’s Reps candidate in Lagos appeared first on Premium Times Nigeria .",
       "source": "Premium Times",
       "source_kind": "ground",
       "beat": "World & Underreported",
-      "published": "2026-12-30T00:06:45Z",
-      "url": "https://www.premiumtimesng.com/promoted/935598-why-the-sanjiang-new-future-refinery-partnership-is-the-pragmatic-breakthrough-nigeria-has-waited-for.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2024/12/WhatsApp-Image-2024-12-16-at-16.42.34_078d052a.jpg",
+      "published": "2026-12-29T22:03:42Z",
+      "url": "https://www.premiumtimesng.com/regional/ssouth-west/935595-2027-court-sacks-ndcs-reps-candidate-in-lagos.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/05/ndc-logo2.jpeg",
+      "carried_by": [
+        "Premium Times"
+      ],
+      "rule_score": 10,
+      "why_ranked": {
+        "tier": 4,
+        "controversy words": 2,
+        "few outlets": 2,
+        "fresh": 1,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "90950f661dc86ba2",
+      "title": "NCAA pledges support for XEJet crash probe, says NSIB will lead investigation",
+      "text": "The aviation regulator says the NSIB will lead the investigation into the crash near Owerri that killed four people, while the NCAA will provide technical and regulatory support The post NCAA pledges support for XEJet crash probe, says NSIB will lead investigation appeared first on Premium Times Nigeria .",
+      "source": "Premium Times",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-29T10:16:33Z",
+      "url": "https://www.premiumtimesng.com/news/top-news/935429-ncaa-pledges-support-for-xejet-crash-probe-says-nsib-will-lead-investigation.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2024/01/Nigerian-Civil-Aviation-Authority-NCAA.jpg",
+      "carried_by": [
+        "Premium Times"
+      ],
+      "rule_score": 10,
+      "why_ranked": {
+        "tier": 4,
+        "controversy words": 3,
+        "few outlets": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "be3d4a7c9860a119",
+      "title": "Venezuelan Businessman with Ties to Maduro Regime Arrested by Homeland Security Task Force on Money Laundering Charges Involving Venezuelan Food Contracts and Oil",
+      "text": "Walid Badih El Hage, 38, a Venezuelan businessman with ties to ousted dictator Nicolás Maduro’s regime, made his initial appearance in federal court in Miami to face charges stemming from his alleged role in a sprawling international money laundering conspiracy.",
+      "source": "U.S. Department of Justice",
+      "source_kind": "primary",
+      "beat": "Courts & Filings",
+      "published": "2026-12-29T12:00:00Z",
+      "url": "https://www.justice.gov/opa/pr/venezuelan-businessman-ties-maduro-regime-arrested-homeland-security-task-force-money",
+      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
+      "carried_by": [
+        "U.S. Department of Justice"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 3,
+        "few outlets": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "6cf487d069cb6924",
+      "title": "Can Sanctions on Israel Stop Illegal West Bank Settlements?",
+      "text": "Sanctions on Israeli settlements in the occupied West Bank have shown early signs of success. The Eisenkot government presents a new test. The post Can Sanctions on Israel Stop Illegal West Bank Settlements? appeared first on The Intercept .",
+      "source": "The Intercept",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2026-12-29T11:00:00Z",
+      "url": "https://theintercept.com/2026/12/29/israel-palestine-west-bank-settlements-sanctions/",
+      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2275240276-e1797873685343.jpg?fit=8192%2C4096",
+      "carried_by": [
+        "The Intercept"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 3,
+        "few outlets": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "e8841bb6c3b431f5",
+      "title": "2027: Nigerians may vote before courts resolve disputed nominations",
+      "text": "Ahead of the 2027 elections, the statutory nomination lead time has shortened, but constitutional timelines for appeals can still extend beyond polling day. The post 2027: Nigerians may vote before courts resolve disputed nominations appeared first on Premium Times Nigeria .",
+      "source": "Premium Times",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-30T15:00:25Z",
+      "url": "https://www.premiumtimesng.com/news/headlines/935719-2027-nigerians-may-vote-before-courts-resolve-disputed-nominations.html",
+      "image_url": "https://i0.wp.com/media.premiumtimesng.com/wp-content/files/2026/12/admin-ajax-1-2.jpg?fit=600%2C450&ssl=1",
       "carried_by": [
         "Premium Times"
       ],
@@ -287,15 +397,15 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "78d56e519871d348",
-      "title": "Don’t work for me, other parties; no pressure should bend your judgement, Tinubu tells INEC",
-      "text": "\"Independence is not just a word in your commission's name; it must be the measure of your conduct. Your loyalty is to the Constitution and the laws. We, the people, will do the rest. You do not work for any political party or candidate, not even for me. Your only constituency is the Nigerian voter.\" The post Don’t work for me, other parties; no pressure should bend your judgement, Tinubu tells INEC appeared first on Premium Times Nigeria .",
+      "key": "4eccc437d4240f6a",
+      "title": "Reflections on Kingsley Chinda’s Pragmatic Politics By Ike Okonta",
+      "text": "When the Nigerian armed forces shamefully handed over power to civilians in 1999 and scurried back to the barracks, the debate within civil society organisations that had played a powerful role in bringing about this epochal event was whether they should participate in the politics of the Fourth Republic just dawned. Some, like Gani Fawehinmi […] The post Reflections on Kingsley Chinda’s Pragmatic Politics By Ike Okonta appeared first on Premium Times Nigeria .",
       "source": "Premium Times",
       "source_kind": "ground",
       "beat": "World & Underreported",
-      "published": "2026-12-29T21:09:41Z",
-      "url": "https://www.premiumtimesng.com/news/top-news/935584-dont-work-for-me-other-parties-no-pressure-should-bend-your-judgement-tinubu-tells-inec.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/10/849042420_1108530258300652_8365609071193353599_n-scaled.jpg",
+      "published": "2026-12-30T13:16:19Z",
+      "url": "https://www.premiumtimesng.com/business/business-insights/935787-reflections-on-kingsley-chindas-pragmatic-politics-by-ike-okonta.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/12/SnapInsta.to_601462722_18355825705204235_5119995442368996632_n-e1772872267426.webp",
       "carried_by": [
         "Premium Times"
       ],
@@ -315,22 +425,21 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "e9cf47293395375d",
-      "title": "How Pastor Jimmy Odukoya met, married his wife – Fountain of Life Church board secretary",
-      "text": "He also addressed allegations surrounding the cleric’s remarriage and explained the circumstances leading to his purported removal as senior pastor. The post How Pastor Jimmy Odukoya met, married his wife – Fountain of Life Church board secretary appeared first on Premium Times Nigeria .",
-      "source": "Premium Times",
+      "key": "b453e6d680d4ef48",
+      "title": "Zambry hits back at claims linking his cabinet removal to alleged GPS, GRS power play",
+      "text": "The BN sec-gen insists Anwar personally explained the decision, denies betraying PM.",
+      "source": "Malaysiakini",
       "source_kind": "ground",
       "beat": "World & Underreported",
-      "published": "2026-12-29T20:20:24Z",
-      "url": "https://www.premiumtimesng.com/news/935566-how-pastor-jimmy-odukoya-met-married-his-wife-fountain-of-life-church-board-secretary.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/11/Embattled-senior-pastor-Jimmy-Odukoya-Credit_PREMIUMTIMES.jpg",
+      "published": "2026-12-30T13:15:17Z",
+      "url": "https://www.malaysiakini.com/news/917469-zambry-hits-back-at-claims-linking-his-cabinet-removal-to-alleged-gps-grs-power-play",
+      "image_url": "https://s.malaysiakini.com/i/g_UHadKYDIaQFjaS_OPL960MsqA=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2023/01/34726d79e972f3c402c6aed828fcfccd.png",
       "carried_by": [
-        "Premium Times"
+        "Malaysiakini"
       ],
-      "rule_score": 10,
+      "rule_score": 9,
       "why_ranked": {
         "tier": 4,
-        "hidden words": 1,
         "few outlets": 2,
         "fresh": 2,
         "photo": 1
@@ -343,22 +452,21 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "ffecaf84c649d715",
-      "title": "INEC seeks electoral offences task force as campaign violence persists",
-      "text": "INEC has requested police investigation files to prosecute electoral offenders and confirmed the suspension of 19 employees over alleged voter registration irregularities. In Zamfara, a campaign mobilisation programme involves 500 vehicles and 3,000 motorcycles. The post INEC seeks electoral offences task force as campaign violence persists appeared first on Premium Times Nigeria .",
-      "source": "Premium Times",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-29T20:07:24Z",
-      "url": "https://www.premiumtimesng.com/news/headlines/935563-inec-seeks-electoral-offences-task-force-as-campaign-violence-persists.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/10/Prof-Amupitan-INEC-Chairman-e1796198766144.png",
+      "key": "73aa1a3482ee0431",
+      "title": "Relatable ‘Immortal’ Jellyfish Reverts to Younger Self When Stressed",
+      "text": "The immortal jellyfish is able to transform from an adult “medusa” back to juvenile “polyps” through a unique mechanism called reverse organismal transmorphosis, according to a new study.",
+      "source": "404 Media",
+      "source_kind": "investigative",
+      "beat": "Science & Tech",
+      "published": "2026-12-30T14:00:00Z",
+      "url": "https://www.404media.co/immortal-jellyfish-reverts-to-younger-self-when-stressed/",
+      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/data-src-image-a49868ca-6550-4c6d-af2b-6a3f374c228e-1-1.jpeg",
       "carried_by": [
-        "Premium Times"
+        "404 Media"
       ],
-      "rule_score": 10,
+      "rule_score": 8,
       "why_ranked": {
-        "tier": 4,
-        "controversy words": 1,
+        "tier": 3,
         "few outlets": 2,
         "fresh": 2,
         "photo": 1
@@ -383,12 +491,38 @@
       "carried_by": [
         "U.S. Department of Justice"
       ],
-      "rule_score": 9,
+      "rule_score": 8,
       "why_ranked": {
         "tier": 3,
         "hidden words": 2,
         "few outlets": 2,
-        "fresh": 1,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "96c80d4cc443808c",
+      "title": "The Millionaire Workers at the Heart of the Country’s Highest-Profile Labor Battle",
+      "text": "In the MLB lockout, the players are facing down even wealthier owners who want to implement a salary cap and break the union. The post The Millionaire Workers at the Heart of the Country’s Highest-Profile Labor Battle appeared first on The Intercept .",
+      "source": "The Intercept",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2026-12-30T11:00:00Z",
+      "url": "https://theintercept.com/2026/12/30/mlb-lockout-union-2027-season/",
+      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2291590301_52ba82-e1798060912951.jpg?fit=4525%2C2263",
+      "carried_by": [
+        "The Intercept"
+      ],
+      "rule_score": 8,
+      "why_ranked": {
+        "tier": 3,
+        "few outlets": 2,
+        "fresh": 2,
         "photo": 1
       },
       "found_by": "feed",
@@ -411,12 +545,12 @@
       "carried_by": [
         "The Intercept"
       ],
-      "rule_score": 9,
+      "rule_score": 8,
       "why_ranked": {
         "tier": 3,
         "hidden words": 1,
         "few outlets": 2,
-        "fresh": 2,
+        "fresh": 1,
         "photo": 1
       },
       "found_by": "feed",
@@ -427,23 +561,24 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "b5b3ca0f1f3ed68b",
-      "title": "Georgian National Pleads Guilty to Money Laundering in Connection with Operation Gold Rush",
-      "text": "A Georgian national pleaded guilty today in the Southern District of Florida to charges originating out of the District of New Hampshire arising from a nearly $3 billion health care fraud scheme.",
-      "source": "U.S. Department of Justice",
-      "source_kind": "primary",
-      "beat": "Courts & Filings",
-      "published": "2026-12-28T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/georgian-national-pleads-guilty-money-laundering-connection-operation-gold-rush",
-      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
+      "key": "46ca5e10e48ba373",
+      "title": "Study on lifeguard attention retracted, as publishers investigate author’s other work",
+      "text": "In August of this year, an attentive reader noticed some numbers in a 2024 paper on lifeguarding didn’t match up with the written conclusions. The study, published in Europe’s Journal of Psychology by cognitive scientist Benjamin Sharpe and other researchers at the University of Chichester in England, found experienced lifeguards keep their gazes fixed longer … Continue reading Study on lifeguard attention retracted, as publishers investigate author’s other work",
+      "source": "Retraction Watch",
+      "source_kind": "independent",
+      "beat": "Science & Tech",
+      "published": "2026-12-30T10:00:00Z",
+      "url": "https://retractionwatch.com/2026/12/30/lifeguard-attention-study-benjamin-sharpe-retracted-publishers-investigate-other-work/",
+      "image_url": "https://retractionwatch.com/wp-content/uploads/2026/12/pexels-marlon-trottmann-3904660-5843493-lifeguards.jpg",
       "carried_by": [
-        "U.S. Department of Justice"
+        "Retraction Watch"
       ],
-      "rule_score": 9,
+      "rule_score": 8,
       "why_ranked": {
-        "tier": 3,
-        "controversy words": 3,
+        "tier": 2,
+        "controversy words": 1,
         "few outlets": 2,
+        "fresh": 2,
         "photo": 1
       },
       "found_by": "feed",
@@ -466,12 +601,38 @@
       "carried_by": [
         "404 Media"
       ],
-      "rule_score": 8,
+      "rule_score": 7,
       "why_ranked": {
         "tier": 3,
         "controversy words": 1,
         "few outlets": 2,
-        "fresh": 1,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "020de622698beb53",
+      "title": "A Private School Network Created Its Own Accreditor. It’s Now Unlocked Millions in Taxpayer Dollars.",
+      "text": "The post A Private School Network Created Its Own Accreditor. It’s Now Unlocked Millions in Taxpayer Dollars. appeared first on ProPublica .",
+      "source": "ProPublica",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2026-12-30T11:00:00Z",
+      "url": "https://www.propublica.org/article/private-schools-accreditation-conflicts-acton-academies",
+      "image_url": "https://www.propublica.org/wp-content/uploads/2026/11/20261111-Gordon-vouchers-accreditation-featured_preview_maxWidth_3000_maxHeight_3000_ppi_72_embedColorProfile_true_quality_95.jpg?resize=2000,1333",
+      "carried_by": [
+        "ProPublica"
+      ],
+      "rule_score": 8,
+      "why_ranked": {
+        "tier": 3,
+        "few outlets": 2,
+        "fresh": 2,
         "photo": 1
       },
       "found_by": "feed",
@@ -494,12 +655,11 @@
       "carried_by": [
         "ProPublica"
       ],
-      "rule_score": 8,
+      "rule_score": 7,
       "why_ranked": {
         "tier": 3,
         "controversy words": 1,
         "few outlets": 2,
-        "fresh": 1,
         "photo": 1
       },
       "found_by": "feed",
@@ -522,118 +682,9 @@
       "carried_by": [
         "Retraction Watch"
       ],
-      "rule_score": 7,
+      "rule_score": 6,
       "why_ranked": {
         "tier": 2,
-        "controversy words": 1,
-        "few outlets": 2,
-        "fresh": 1,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "fa9e251efcb926e2",
-      "title": "Three lifetime bans among the penalties announced by China’s health agency in 2026",
-      "text": "Nearly 200 researchers in China committed misconduct related to paper mill activity, including buying experimental data, paying for manuscripts and granting unearned authorship, according to notices about 95 papers issued this year by the country’s National Health Commission. The penalties for the individual researchers range from listing them in a national misconduct database to barring … Continue reading Three lifetime bans among the penalties announced by China’s health agency in 2026",
-      "source": "Retraction Watch",
-      "source_kind": "independent",
-      "beat": "Science & Tech",
-      "published": "2026-12-28T08:00:00Z",
-      "url": "https://retractionwatch.com/2026/12/28/national-health-commission-china-paper-mill-activity-lifetime-bans/",
-      "image_url": "https://retractionwatch.com/wp-content/uploads/2026/12/nhc-china-paper-mill-reports.png",
-      "carried_by": [
-        "Retraction Watch"
-      ],
-      "rule_score": 7,
-      "why_ranked": {
-        "tier": 2,
-        "controversy words": 2,
-        "few outlets": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "0fbd9074f9ec44d3",
-      "title": "Some Parents Are Rejecting the Vitamin K Shot and Choosing Unapproved Drops. We Tested Them.",
-      "text": "The post Some Parents Are Rejecting the Vitamin K Shot and Choosing Unapproved Drops. We Tested Them. appeared first on ProPublica .",
-      "source": "ProPublica",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-29T10:30:00Z",
-      "url": "https://www.propublica.org/article/vitamin-k-drops-testing",
-      "image_url": "https://www.propublica.org/wp-content/uploads/2026/12/26-09-18_Etheredge_VitaminK_-117-SOCIAL_maxHeight_3000_maxWidth_3000.jpg?w=1200",
-      "carried_by": [
-        "ProPublica"
-      ],
-      "rule_score": 7,
-      "why_ranked": {
-        "tier": 3,
-        "few outlets": 2,
-        "fresh": 1,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "346386b42731cf2f",
-      "title": "10 Stories Behind Our Journalism This Year",
-      "text": "The post 10 Stories Behind Our Journalism This Year appeared first on ProPublica .",
-      "source": "ProPublica",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-29T10:00:00Z",
-      "url": "https://www.propublica.org/article/propublica-saturday-story-newsletter-round-up",
-      "image_url": "https://www.propublica.org/wp-content/uploads/2026/12/20261217-eoy-newsletter-01.jpg?resize=2000,1333",
-      "carried_by": [
-        "ProPublica"
-      ],
-      "rule_score": 7,
-      "why_ranked": {
-        "tier": 3,
-        "few outlets": 2,
-        "fresh": 1,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "59c6ab569d261e21",
-      "title": "Trump Promised to “Take Good Care” of Veterans. My Investigation at a VA Hospital Shows Otherwise.",
-      "text": "The post Trump Promised to “Take Good Care” of Veterans. My Investigation at a VA Hospital Shows Otherwise. appeared first on ProPublica .",
-      "source": "ProPublica",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-28T10:00:00Z",
-      "url": "https://www.propublica.org/article/va-hospital-staff-shortages-propublica-investigation",
-      "image_url": "https://www.propublica.org/wp-content/uploads/2026/12/GettyImages-2304624546_preview_maxWidth_3000_maxHeight_3000_ppi_72_embedColorProfile_true_quality_95.jpg?resize=2000,1333",
-      "carried_by": [
-        "ProPublica"
-      ],
-      "rule_score": 7,
-      "why_ranked": {
-        "tier": 3,
         "controversy words": 1,
         "few outlets": 2,
         "photo": 1
@@ -673,17 +724,43 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "5ae6b7b8f4292c8b",
-      "title": "How We Made a Riso-Printed Zine",
-      "text": "A short, behind-the-scenes documentary of the riso printing process.",
-      "source": "404 Media",
+      "key": "0fbd9074f9ec44d3",
+      "title": "Some Parents Are Rejecting the Vitamin K Shot and Choosing Unapproved Drops. We Tested Them.",
+      "text": "The post Some Parents Are Rejecting the Vitamin K Shot and Choosing Unapproved Drops. We Tested Them. appeared first on ProPublica .",
+      "source": "ProPublica",
       "source_kind": "investigative",
-      "beat": "Science & Tech",
-      "published": "2026-12-28T14:00:00Z",
-      "url": "https://www.404media.co/how-we-made-a-riso-printed-zine/",
-      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/CleanShot-2026-12-27-at-7.58.20-AM.png",
+      "beat": "Money & Power",
+      "published": "2026-12-29T10:30:00Z",
+      "url": "https://www.propublica.org/article/vitamin-k-drops-testing",
+      "image_url": "https://www.propublica.org/wp-content/uploads/2026/12/26-09-18_Etheredge_VitaminK_-117-SOCIAL_maxHeight_3000_maxWidth_3000.jpg?w=1200",
       "carried_by": [
-        "404 Media"
+        "ProPublica"
+      ],
+      "rule_score": 6,
+      "why_ranked": {
+        "tier": 3,
+        "few outlets": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "346386b42731cf2f",
+      "title": "10 Stories Behind Our Journalism This Year",
+      "text": "The post 10 Stories Behind Our Journalism This Year appeared first on ProPublica .",
+      "source": "ProPublica",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2026-12-29T10:00:00Z",
+      "url": "https://www.propublica.org/article/propublica-saturday-story-newsletter-round-up",
+      "image_url": "https://www.propublica.org/wp-content/uploads/2026/12/20261217-eoy-newsletter-01.jpg?resize=2000,1333",
+      "carried_by": [
+        "ProPublica"
       ],
       "rule_score": 6,
       "why_ranked": {
@@ -736,84 +813,6 @@
       "image_url": "https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2309450771-e1798474603290.jpg?fit=4000%2C2000",
       "carried_by": [
         "The Intercept"
-      ],
-      "rule_score": 6,
-      "why_ranked": {
-        "tier": 3,
-        "few outlets": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "a05a83767a34db1a",
-      "title": "U.S. Official Condemns Trump Attack: “In No Universe Is Cuba a Threat”",
-      "text": "The self-proclaimed peace president has attacked more than 20 countries in his two terms. A U.S. official called his rationale for striking Cuba “an outright lie.” The post U.S. Official Condemns Trump Attack: “In No Universe Is Cuba a Threat” appeared first on The Intercept .",
-      "source": "The Intercept",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-28T15:12:44Z",
-      "url": "https://theintercept.com/2026/12/28/trump-attack-cuba-airstrike/",
-      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2311013134-e1798470583179.jpg?fit=6515%2C3258",
-      "carried_by": [
-        "The Intercept"
-      ],
-      "rule_score": 6,
-      "why_ranked": {
-        "tier": 3,
-        "few outlets": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "ac53342486f6797c",
-      "title": "Bosnia Frees Former Federation PM on Parole",
-      "text": "Fadil Novalić left state prison under supervision after serving two-thirds of a four-year term over a Chinese ventilator deal funneled through a raspberry farm—though his defense is still pressing its case in Strasbourg.",
-      "source": "OCCRP",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-28T12:48:00Z",
-      "url": "https://www.occrp.org/en/news/bosnia-frees-former-federation-pm-on-parole",
-      "image_url": "https://www.occrp.org/processed/containers/assets/news/bosnia-novalic-prison.jpg/c3d8639244903c0df309945e101c6bad/bosnia-novalic-prison.jpg",
-      "carried_by": [
-        "OCCRP"
-      ],
-      "rule_score": 6,
-      "why_ranked": {
-        "tier": 3,
-        "few outlets": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "2ab1f29859a0f263",
-      "title": "David Ortiz Claims He Was a Victim in Partnership That Made Him Millions",
-      "text": "The post David Ortiz Claims He Was a Victim in Partnership That Made Him Millions appeared first on ProPublica .",
-      "source": "ProPublica",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-28T11:00:00Z",
-      "url": "https://www.propublica.org/article/david-ortiz-interview-dominican-baseball-santo-caraballo",
-      "image_url": "https://www.propublica.org/wp-content/uploads/2026/12/GettyImages-2301782036_preview_maxWidth_3000_maxHeight_3000_ppi_72_embedColorProfile_true_quality_95.jpg?resize=2000,1333",
-      "carried_by": [
-        "ProPublica"
       ],
       "rule_score": 6,
       "why_ranked": {

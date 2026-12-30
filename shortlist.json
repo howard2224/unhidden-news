@@ -1,10 +1,38 @@
 {
-  "shortlist_id": "2026-12-30T00:27Z",
-  "made_at": "2026-12-30T00:27:36Z",
+  "shortlist_id": "2026-12-30T07:50Z",
+  "made_at": "2026-12-30T07:50:47Z",
   "pick_count": 12,
   "how_to_pick": "Read PICKS.md on the main branch. Pick up to pick_count stories, best first, write picks.json on the news-picks branch, add a line to PICKS-LOG.md there, push.",
-  "candidate_count": 199,
+  "candidate_count": 209,
   "candidates": [
+    {
+      "key": "f150c5507897dea7",
+      "title": "2027: Court sacks NDC’s Reps candidate in Lagos",
+      "text": "The judgement comes about three weeks to the National Assembly election scheduled for 16 January 2027. The post 2027: Court sacks NDC’s Reps candidate in Lagos appeared first on Premium Times Nigeria .",
+      "source": "Premium Times",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-29T22:03:42Z",
+      "url": "https://www.premiumtimesng.com/regional/ssouth-west/935595-2027-court-sacks-ndcs-reps-candidate-in-lagos.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/05/ndc-logo2.jpeg",
+      "carried_by": [
+        "Premium Times"
+      ],
+      "rule_score": 11,
+      "why_ranked": {
+        "tier": 4,
+        "controversy words": 2,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
     {
       "key": "a6bf0f2eb3cdb104",
       "title": "2027: ADC appeals leadership judgement at Supreme Court, warns INEC against delisting candidates",
@@ -18,13 +46,13 @@
       "carried_by": [
         "Premium Times"
       ],
-      "rule_score": 12,
+      "rule_score": 11,
       "why_ranked": {
         "tier": 4,
         "hidden words": 1,
         "controversy words": 2,
         "few outlets": 2,
-        "fresh": 2,
+        "fresh": 1,
         "photo": 1
       },
       "found_by": "feed",
@@ -53,34 +81,6 @@
         "controversy words": 3,
         "few outlets": 2,
         "fresh": 1,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "dd56d28a7ba81f01",
-      "title": "Selling Access to Trump’s Truth Social Appears Unconstitutional, Judge Finds",
-      "text": "In response to a lawsuit brought by The Intercept, a federal judge said Truth Social likely violated the First and Fifth amendments. The post Selling Access to Trump’s Truth Social Appears Unconstitutional, Judge Finds appeared first on The Intercept .",
-      "source": "The Intercept",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-29T23:29:28Z",
-      "url": "https://theintercept.com/2026/12/29/trump-truth-social-lawsuit-intercept/",
-      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2215972994-e1798581517900.jpg?fit=3993%2C2000",
-      "carried_by": [
-        "The Intercept"
-      ],
-      "rule_score": 10,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 2,
-        "few outlets": 2,
-        "fresh": 2,
         "photo": 1
       },
       "found_by": "feed",
@@ -147,15 +147,43 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "f150c5507897dea7",
-      "title": "2027: Court sacks NDC’s Reps candidate in Lagos",
-      "text": "The judgement comes about three weeks to the National Assembly election scheduled for 16 January 2027. The post 2027: Court sacks NDC’s Reps candidate in Lagos appeared first on Premium Times Nigeria .",
+      "key": "4a4561ce9ed78016",
+      "title": "Rashidi did not inform Penang Umno of decision to retract exco resignation – state party chief",
+      "text": "Musa says he only learnt of it through CM's statement.",
+      "source": "Malaysiakini",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-30T07:05:36Z",
+      "url": "https://www.malaysiakini.com/news/917440-rashidi-did-not-inform-penang-umno-of-decision-to-retract-exco-resignation-state-party-chief",
+      "image_url": "https://s.malaysiakini.com/i/kIMfyv1aFYqAh3uMQXj4CEPtRPs=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2022/11/e3d1e6395d0d5c831c798dcfa46ef97e.jpg",
+      "carried_by": [
+        "Malaysiakini"
+      ],
+      "rule_score": 10,
+      "why_ranked": {
+        "tier": 4,
+        "controversy words": 1,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "6680e8c6bfb474d2",
+      "title": "Appeal Court overturns judgment compelling INEC to reinstate Adebutu as PDP candidate",
+      "text": "The panel of judges held that excluding Mr Adebutu’s name was unconstitutional, unlawful, ultra vires, and of no effect. The post Appeal Court overturns judgment compelling INEC to reinstate Adebutu as PDP candidate appeared first on Premium Times Nigeria .",
       "source": "Premium Times",
       "source_kind": "ground",
       "beat": "World & Underreported",
-      "published": "2026-12-29T22:03:42Z",
-      "url": "https://www.premiumtimesng.com/regional/ssouth-west/935595-2027-court-sacks-ndcs-reps-candidate-in-lagos.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/05/ndc-logo2.jpeg",
+      "published": "2026-12-30T04:09:10Z",
+      "url": "https://www.premiumtimesng.com/news/top-news/935606-appeal-court-overturns-judgment-compelling-inec-to-reinstate-adebutu-as-pdp-candidate.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/12/7e2ee1d2-1ca9-4206-9e98-cdd4314801f6-e1796904258781.jpeg",
       "carried_by": [
         "Premium Times"
       ],
@@ -163,6 +191,62 @@
       "why_ranked": {
         "tier": 4,
         "controversy words": 2,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "b2c94a2c277fa950",
+      "title": "Why the Sanjiang–New Future Refinery partnership is the pragmatic breakthrough Nigeria has waited for",
+      "text": "The key to the refineries is not being handed over blindly. It is being leveraged strategically—to stop the bleeding of public funds, unleash Nigeria’s gas-to-methanol potential, stabilise domestic fuel supply, and turn two historic monuments of frustration into engines of national prosperity. The post Why the Sanjiang–New Future Refinery partnership is the pragmatic breakthrough Nigeria has waited for appeared first on Premium Times Nigeria .",
+      "source": "Premium Times",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-30T00:06:45Z",
+      "url": "https://www.premiumtimesng.com/promoted/935598-why-the-sanjiang-new-future-refinery-partnership-is-the-pragmatic-breakthrough-nigeria-has-waited-for.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2024/12/WhatsApp-Image-2024-12-16-at-16.42.34_078d052a.jpg",
+      "carried_by": [
+        "Premium Times"
+      ],
+      "rule_score": 10,
+      "why_ranked": {
+        "tier": 4,
+        "controversy words": 1,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "78d56e519871d348",
+      "title": "Don’t work for me, other parties; no pressure should bend your judgement, Tinubu tells INEC",
+      "text": "\"Independence is not just a word in your commission's name; it must be the measure of your conduct. Your loyalty is to the Constitution and the laws. We, the people, will do the rest. You do not work for any political party or candidate, not even for me. Your only constituency is the Nigerian voter.\" The post Don’t work for me, other parties; no pressure should bend your judgement, Tinubu tells INEC appeared first on Premium Times Nigeria .",
+      "source": "Premium Times",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-29T21:09:41Z",
+      "url": "https://www.premiumtimesng.com/news/top-news/935584-dont-work-for-me-other-parties-no-pressure-should-bend-your-judgement-tinubu-tells-inec.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/10/849042420_1108530258300652_8365609071193353599_n-scaled.jpg",
+      "carried_by": [
+        "Premium Times"
+      ],
+      "rule_score": 10,
+      "why_ranked": {
+        "tier": 4,
+        "controversy words": 1,
         "few outlets": 2,
         "fresh": 2,
         "photo": 1
@@ -218,118 +302,6 @@
       "rule_score": 10,
       "why_ranked": {
         "tier": 4,
-        "controversy words": 1,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "b56a38a14e87c6bf",
-      "title": "Owerri Plane Crash: Black box recovered as survivor remains in ICU – Keyamo",
-      "text": "According to the Aviation Minister, investigators recovered the aircraft’s black box and returned to Abuja to begin a detailed investigation The post Owerri Plane Crash: Black box recovered as survivor remains in ICU – Keyamo appeared first on Premium Times Nigeria .",
-      "source": "Premium Times",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-29T14:14:10Z",
-      "url": "https://www.premiumtimesng.com/news/top-news/935493-owerri-plane-crash-black-box-recovered-as-survivor-remains-in-icu-keyamo.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2024/10/461171997_2444001225805963_4884145209830171913_n.jpg",
-      "carried_by": [
-        "Premium Times"
-      ],
-      "rule_score": 10,
-      "why_ranked": {
-        "tier": 4,
-        "controversy words": 1,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "e7a4c651e58e1ffe",
-      "title": "Household Winter Preparedness in Khersonska Oblast | Ukraine",
-      "text": "Country: Ukraine Source: REACH Initiative Please refer to the attached file. Introduction Residents of frontline areas of Khersonska Oblast are entering their fifth winter since the full-scale invasion, with damaged housing, frequent power outages and continued attacks on energy infrastructure. While existing assessments provide quantitative data on the scale of winter-related needs in the oblast, less is known about how households approach winter preparations, how they expect to cope with winter conditions and disruptions to heating and electricity, and how these conditions impact their decisions to stay in place or relocate. In November 2026, REACH, in partnership with the NGO The Tenth of April, conducted a qualitative assessment of winter preparedness among residents of unsafe areas of Khersonska Oblast, defined as within 0 to 30 kilometres of the front line. The assessment aims to...",
-      "source": "ReliefWeb",
-      "source_kind": "primary",
-      "beat": "World & Underreported",
-      "published": "2026-12-29T13:33:05Z",
-      "url": "https://reliefweb.int/report/ukraine/household-winter-preparedness-khersonska-oblast-ukraine",
-      "image_url": "https://reliefweb.int/sites/default/files/styles/large/public/previews/7b/4d/7b4d2661-f5c6-5957-b4c2-735499818b1a.png",
-      "carried_by": [
-        "ReliefWeb"
-      ],
-      "rule_score": 10,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 2,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "5565dbdd7cff2f0c",
-      "title": "Court finds bank liable for discriminating against blind customer over ATM card issuance",
-      "text": "The judge ruled that the condition imposed on the blind customer to issue him an ATM card was discriminatory. The post Court finds bank liable for discriminating against blind customer over ATM card issuance appeared first on Premium Times Nigeria .",
-      "source": "Premium Times",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-29T07:00:56Z",
-      "url": "https://www.premiumtimesng.com/news/top-news/935390-court-finds-bank-liable-for-discriminating-against-blind-customer-over-atm-card-issuance.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/12/Theophilus-Odaudu-e1798527632570.jpg",
-      "carried_by": [
-        "Premium Times"
-      ],
-      "rule_score": 10,
-      "why_ranked": {
-        "tier": 4,
-        "controversy words": 2,
-        "few outlets": 2,
-        "fresh": 1,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "580c9eb2349fb72b",
-      "title": "Sure looks like insider trading",
-      "text": "A bunch of fresh Polymarket accounts made bets on the U.S. striking Cuba. What amazing timing.",
-      "source": "404 Media",
-      "source_kind": "investigative",
-      "beat": "Science & Tech",
-      "published": "2026-12-29T15:22:03Z",
-      "url": "https://www.404media.co/sure-looks-like-insider-trading/",
-      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/HanBNB_XwAAEzQs.jpeg",
-      "carried_by": [
-        "404 Media"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 3,
         "controversy words": 1,
         "few outlets": 2,
         "fresh": 2,
@@ -426,17 +398,17 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "b2c94a2c277fa950",
-      "title": "Why the Sanjiang–New Future Refinery partnership is the pragmatic breakthrough Nigeria has waited for",
-      "text": "The key to the refineries is not being handed over blindly. It is being leveraged strategically—to stop the bleeding of public funds, unleash Nigeria’s gas-to-methanol potential, stabilise domestic fuel supply, and turn two historic monuments of frustration into engines of national prosperity. The post Why the Sanjiang–New Future Refinery partnership is the pragmatic breakthrough Nigeria has waited for appeared first on Premium Times Nigeria .",
-      "source": "Premium Times",
+      "key": "afe4c51527d73423",
+      "title": "North Korea stole virtual assets worth $6.9B in 2026, Seoul says",
+      "text": "North Korea continues to use hacking to raise foreign currency and evade international sanctions, South Korea's National Intelligence Service says",
+      "source": "Rappler",
       "source_kind": "ground",
       "beat": "World & Underreported",
-      "published": "2026-12-30T00:06:45Z",
-      "url": "https://www.premiumtimesng.com/promoted/935598-why-the-sanjiang-new-future-refinery-partnership-is-the-pragmatic-breakthrough-nigeria-has-waited-for.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2024/12/WhatsApp-Image-2024-12-16-at-16.42.34_078d052a.jpg",
+      "published": "2026-12-30T07:15:00Z",
+      "url": "https://www.rappler.com/world/asia-pacific/north-korea-stole-billions-virtual-assets-2026/",
+      "image_url": "http://www.rappler.com/tachyon/2026/05/north-korea-cyber-1.jpg",
       "carried_by": [
-        "Premium Times"
+        "Rappler"
       ],
       "rule_score": 10,
       "why_ranked": {
@@ -454,21 +426,22 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "cb121a8e1d1d350b",
-      "title": "Indonesian punk band draws thousands to KL, collecting rice for the needy instead of ticket fees",
-      "text": "Indonesian band Dongker accepted daily essentials instead of tickets for the price of admission.",
-      "source": "Malaysiakini",
+      "key": "1f54ad01768dd474",
+      "title": "Google says hacker stole code of two Gemini AI models in data breach",
+      "text": "Google says a hacker accessed a cloud testing environment and stole software code from two recently released Gemini AI models, raising concerns about espionage targeting the AI industry",
+      "source": "Rappler",
       "source_kind": "ground",
       "beat": "World & Underreported",
-      "published": "2026-12-29T23:00:00Z",
-      "url": "https://www.malaysiakini.com/news/917372-indonesian-punk-band-draws-thousands-to-kl-collecting-rice-for-the-needy-instead-of-ticket-fees",
-      "image_url": "https://s.malaysiakini.com/i/jGDcKfwPfWAAl9MeAmgnQPW8F88=/900x0/filters:strip_exif()/file/attachments/orphans/donker1_367317.jpg",
+      "published": "2026-12-30T06:58:40Z",
+      "url": "https://www.rappler.com/technology/google-says-hacker-stole-code-gemini-ai-models-data-breach/",
+      "image_url": "https://www.rappler.com/tachyon/2026/12/google-gemini-reuters-2026-scaled.jpg",
       "carried_by": [
-        "Malaysiakini"
+        "Rappler"
       ],
-      "rule_score": 9,
+      "rule_score": 10,
       "why_ranked": {
         "tier": 4,
+        "controversy words": 1,
         "few outlets": 2,
         "fresh": 2,
         "photo": 1
@@ -481,24 +454,24 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "78d56e519871d348",
-      "title": "Don’t work for me, other parties; no pressure should bend your judgement, Tinubu tells INEC",
-      "text": "\"Independence is not just a word in your commission's name; it must be the measure of your conduct. Your loyalty is to the Constitution and the laws. We, the people, will do the rest. You do not work for any political party or candidate, not even for me. Your only constituency is the Nigerian voter.\" The post Don’t work for me, other parties; no pressure should bend your judgement, Tinubu tells INEC appeared first on Premium Times Nigeria .",
-      "source": "Premium Times",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-29T21:09:41Z",
-      "url": "https://www.premiumtimesng.com/news/top-news/935584-dont-work-for-me-other-parties-no-pressure-should-bend-your-judgement-tinubu-tells-inec.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/10/849042420_1108530258300652_8365609071193353599_n-scaled.jpg",
+      "key": "580c9eb2349fb72b",
+      "title": "Sure looks like insider trading",
+      "text": "A bunch of fresh Polymarket accounts made bets on the U.S. striking Cuba. What amazing timing.",
+      "source": "404 Media",
+      "source_kind": "investigative",
+      "beat": "Science & Tech",
+      "published": "2026-12-29T15:22:03Z",
+      "url": "https://www.404media.co/sure-looks-like-insider-trading/",
+      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/HanBNB_XwAAEzQs.jpeg",
       "carried_by": [
-        "Premium Times"
+        "404 Media"
       ],
-      "rule_score": 10,
+      "rule_score": 8,
       "why_ranked": {
-        "tier": 4,
+        "tier": 3,
         "controversy words": 1,
         "few outlets": 2,
-        "fresh": 2,
+        "fresh": 1,
         "photo": 1
       },
       "found_by": "feed",
@@ -815,6 +788,32 @@
       "image_url": "https://www.occrp.org/processed/containers/assets/news/bosnia-novalic-prison.jpg/c3d8639244903c0df309945e101c6bad/bosnia-novalic-prison.jpg",
       "carried_by": [
         "OCCRP"
+      ],
+      "rule_score": 6,
+      "why_ranked": {
+        "tier": 3,
+        "few outlets": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "2ab1f29859a0f263",
+      "title": "David Ortiz Claims He Was a Victim in Partnership That Made Him Millions",
+      "text": "The post David Ortiz Claims He Was a Victim in Partnership That Made Him Millions appeared first on ProPublica .",
+      "source": "ProPublica",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2026-12-28T11:00:00Z",
+      "url": "https://www.propublica.org/article/david-ortiz-interview-dominican-baseball-santo-caraballo",
+      "image_url": "https://www.propublica.org/wp-content/uploads/2026/12/GettyImages-2301782036_preview_maxWidth_3000_maxHeight_3000_ppi_72_embedColorProfile_true_quality_95.jpg?resize=2000,1333",
+      "carried_by": [
+        "ProPublica"
       ],
       "rule_score": 6,
       "why_ranked": {

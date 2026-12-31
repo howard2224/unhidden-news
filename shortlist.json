@@ -1,20 +1,20 @@
 {
-  "shortlist_id": "2026-12-30T21:59Z",
-  "made_at": "2026-12-30T21:59:54Z",
+  "shortlist_id": "2026-12-31T02:31Z",
+  "made_at": "2026-12-31T02:31:46Z",
   "pick_count": 12,
   "how_to_pick": "Read PICKS.md on the main branch. Pick up to pick_count stories, best first, write picks.json on the news-picks branch, add a line to PICKS-LOG.md there, push.",
-  "candidate_count": 221,
+  "candidate_count": 227,
   "candidates": [
     {
-      "key": "67c1cea2a5ccb64f",
-      "title": "Appeal court reserves judgement in SDP appeals over 2027 presidential ticket",
-      "text": "The Court of Appeal reserved judgement on Wednesday, after lawyers to the parties to the SDP presidential ticket dispute adopted their briefs of argument. The post Appeal court reserves judgement in SDP appeals over 2027 presidential ticket appeared first on Premium Times Nigeria .",
+      "key": "353fc046d766b247",
+      "title": "Ogun 2027: Adebutu vows to challenge appeal court judgement on PDP ticket",
+      "text": "Mr Adebutu said the legal battle would proceed to the Supreme Court. The post Ogun 2027: Adebutu vows to challenge appeal court judgement on PDP ticket appeared first on Premium Times Nigeria .",
       "source": "Premium Times",
       "source_kind": "ground",
       "beat": "World & Underreported",
-      "published": "2026-12-30T15:22:15Z",
-      "url": "https://www.premiumtimesng.com/news/top-news/935829-appeal-court-reserves-judgement-in-sdp-appeals-over-2027-presidential-ticket.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/12/Untitled-Design-81.png",
+      "published": "2026-12-30T20:35:42Z",
+      "url": "https://www.premiumtimesng.com/news/top-news/935890-ogun-2027-adebutu-vows-to-challenge-appeal-court-judgement-on-pdp-ticket.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2023/05/ElfMa7XXIAAwpvp-e1791691590420.jpeg",
       "carried_by": [
         "Premium Times"
       ],
@@ -34,43 +34,15 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "69042f7314e499c1",
-      "title": "Justice Department Challenges California Laws Restricting Federal Law Enforcement Operations",
-      "text": "Today, the Department of Justice filed a lawsuit against the State of California, Governor Gavin Newsom, and Attorney General Rob Bonta to challenge six recently enacted laws that restrict federal law enforcement in the state: AB 1650, AB 2760, SB 747, SB 873, SB 937, and AB 1807. The filing follows the Department’s successful challenge to SB 627 (the federal law enforcement mask ban) and SB 805 (the federal law enforcement identification requirement). On November 17, 2026, a federal court permanently enjoined California from enforcing provisions of both laws against federal officers.",
-      "source": "U.S. Department of Justice",
-      "source_kind": "primary",
-      "beat": "Courts & Filings",
-      "published": "2026-12-30T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/justice-department-challenges-california-laws-restricting-federal-law-enforcement-operations",
-      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
-      "carried_by": [
-        "U.S. Department of Justice"
-      ],
-      "rule_score": 10,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 2,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "353fc046d766b247",
-      "title": "Ogun 2027: Adebutu vows to challenge appeal court judgement on PDP ticket",
-      "text": "Mr Adebutu said the legal battle would proceed to the Supreme Court. The post Ogun 2027: Adebutu vows to challenge appeal court judgement on PDP ticket appeared first on Premium Times Nigeria .",
+      "key": "67c1cea2a5ccb64f",
+      "title": "Appeal court reserves judgement in SDP appeals over 2027 presidential ticket",
+      "text": "The Court of Appeal reserved judgement on Wednesday, after lawyers to the parties to the SDP presidential ticket dispute adopted their briefs of argument. The post Appeal court reserves judgement in SDP appeals over 2027 presidential ticket appeared first on Premium Times Nigeria .",
       "source": "Premium Times",
       "source_kind": "ground",
       "beat": "World & Underreported",
-      "published": "2026-12-30T20:35:42Z",
-      "url": "https://www.premiumtimesng.com/news/top-news/935890-ogun-2027-adebutu-vows-to-challenge-appeal-court-judgement-on-pdp-ticket.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2023/05/ElfMa7XXIAAwpvp-e1791691590420.jpeg",
+      "published": "2026-12-30T15:22:15Z",
+      "url": "https://www.premiumtimesng.com/news/top-news/935829-appeal-court-reserves-judgement-in-sdp-appeals-over-2027-presidential-ticket.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/12/Untitled-Design-81.png",
       "carried_by": [
         "Premium Times"
       ],
@@ -202,62 +174,6 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "9f8d1c4d36c8d11c",
-      "title": "MACC detains senior air force officer over alleged bribery in drug smuggling",
-      "text": "Suspect allegedly facilitated the transport of illicit goods using military assets.",
-      "source": "Malaysiakini",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-30T13:54:20Z",
-      "url": "https://www.malaysiakini.com/news/917470-macc-detains-senior-air-force-officer-over-alleged-bribery-in-drug-smuggling",
-      "image_url": "https://s.malaysiakini.com/i/e2m3jg6XtpOLCvGThMD1QuXDt_w=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/06/dbeef5273d23e342712ff1044abd667e.jpg",
-      "carried_by": [
-        "Malaysiakini"
-      ],
-      "rule_score": 10,
-      "why_ranked": {
-        "tier": 4,
-        "controversy words": 1,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "4eccc437d4240f6a",
-      "title": "Reflections on Kingsley Chinda’s Pragmatic Politics By Ike Okonta",
-      "text": "When the Nigerian armed forces shamefully handed over power to civilians in 1999 and scurried back to the barracks, the debate within civil society organisations that had played a powerful role in bringing about this epochal event was whether they should participate in the politics of the Fourth Republic just dawned. Some, like Gani Fawehinmi […] The post Reflections on Kingsley Chinda’s Pragmatic Politics By Ike Okonta appeared first on Premium Times Nigeria .",
-      "source": "Premium Times",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-30T13:16:19Z",
-      "url": "https://www.premiumtimesng.com/business/business-insights/935787-reflections-on-kingsley-chindas-pragmatic-politics-by-ike-okonta.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/12/SnapInsta.to_601462722_18355825705204235_5119995442368996632_n-e1772872267426.webp",
-      "carried_by": [
-        "Premium Times"
-      ],
-      "rule_score": 10,
-      "why_ranked": {
-        "tier": 4,
-        "controversy words": 1,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
       "key": "2e804bc60da30a38",
       "title": "Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show",
       "text": "AI companies face serious safety allegations as state attorneys general file declarations revealing reckless practices and inadequate safeguards in the development of advanced models, prompting calls for independent oversight",
@@ -315,34 +231,6 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "f150c5507897dea7",
-      "title": "2027: Court sacks NDC’s Reps candidate in Lagos",
-      "text": "The judgement comes about three weeks to the National Assembly election scheduled for 16 January 2027. The post 2027: Court sacks NDC’s Reps candidate in Lagos appeared first on Premium Times Nigeria .",
-      "source": "Premium Times",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-29T22:03:42Z",
-      "url": "https://www.premiumtimesng.com/regional/ssouth-west/935595-2027-court-sacks-ndcs-reps-candidate-in-lagos.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/05/ndc-logo2.jpeg",
-      "carried_by": [
-        "Premium Times"
-      ],
-      "rule_score": 10,
-      "why_ranked": {
-        "tier": 4,
-        "controversy words": 2,
-        "few outlets": 2,
-        "fresh": 1,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
       "key": "a6bf0f2eb3cdb104",
       "title": "2027: ADC appeals leadership judgement at Supreme Court, warns INEC against delisting candidates",
       "text": "Court documents show that the ADC filed its appeal on 24 December, excluding the portion of the judgement setting aside a relief granted to Nafiu Bala Gombe because his tenure had expired. The post 2027: ADC appeals leadership judgement at Supreme Court, warns INEC against delisting candidates appeared first on Premium Times Nigeria .",
@@ -361,6 +249,34 @@
         "hidden words": 1,
         "controversy words": 2,
         "few outlets": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "69042f7314e499c1",
+      "title": "Justice Department Challenges California Laws Restricting Federal Law Enforcement Operations",
+      "text": "Today, the Department of Justice filed a lawsuit against the State of California, Governor Gavin Newsom, and Attorney General Rob Bonta to challenge six recently enacted laws that restrict federal law enforcement in the state: AB 1650, AB 2760, SB 747, SB 873, SB 937, and AB 1807. The filing follows the Department’s successful challenge to SB 627 (the federal law enforcement mask ban) and SB 805 (the federal law enforcement identification requirement). On November 17, 2026, a federal court permanently enjoined California from enforcing provisions of both laws against federal officers.",
+      "source": "U.S. Department of Justice",
+      "source_kind": "primary",
+      "beat": "Courts & Filings",
+      "published": "2026-12-30T12:00:00Z",
+      "url": "https://www.justice.gov/opa/pr/justice-department-challenges-california-laws-restricting-federal-law-enforcement-operations",
+      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
+      "carried_by": [
+        "U.S. Department of Justice"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 2,
+        "few outlets": 2,
+        "fresh": 1,
         "photo": 1
       },
       "found_by": "feed",
@@ -398,34 +314,6 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "fff81c65e986ee8e",
-      "title": "Hundreds of Dogs to be Treated After Court Orders Iowa Dog Breeder to Obtain Attending Veterinarian",
-      "text": "",
-      "source": "U.S. Department of Justice",
-      "source_kind": "primary",
-      "beat": "Courts & Filings",
-      "published": "2026-12-30T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/hundreds-dogs-be-treated-after-court-orders-iowa-dog-breeder-obtain-attending-veterinarian",
-      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
-      "carried_by": [
-        "U.S. Department of Justice"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 1,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
       "key": "be3d4a7c9860a119",
       "title": "Venezuelan Businessman with Ties to Maduro Regime Arrested by Homeland Security Task Force on Money Laundering Charges Involving Venezuelan Food Contracts and Oil",
       "text": "Walid Badih El Hage, 38, a Venezuelan businessman with ties to ousted dictator Nicolás Maduro’s regime, made his initial appearance in federal court in Miami to face charges stemming from his alleged role in a sprawling international money laundering conspiracy.",
@@ -453,23 +341,51 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "73aa1a3482ee0431",
-      "title": "Relatable ‘Immortal’ Jellyfish Reverts to Younger Self When Stressed",
-      "text": "The immortal jellyfish is able to transform from an adult “medusa” back to juvenile “polyps” through a unique mechanism called reverse organismal transmorphosis, according to a new study.",
-      "source": "404 Media",
+      "key": "3bbbb6942c6ecc83",
+      "title": "“Are You Kidding Me?”: Fetterman, Only Dem Who Supports Iran War, Gets Boost From Schumer",
+      "text": "The Blue Tsunami rode Democrats’ anti-war sentiment — but Chuck Schumer is making committee appointments like it didn’t happen. The post “Are You Kidding Me?”: Fetterman, Only Dem Who Supports Iran War, Gets Boost From Schumer appeared first on The Intercept .",
+      "source": "The Intercept",
       "source_kind": "investigative",
-      "beat": "Science & Tech",
-      "published": "2026-12-30T14:00:00Z",
-      "url": "https://www.404media.co/immortal-jellyfish-reverts-to-younger-self-when-stressed/",
-      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/data-src-image-a49868ca-6550-4c6d-af2b-6a3f374c228e-1-1.jpeg",
+      "beat": "Money & Power",
+      "published": "2026-12-30T22:10:27Z",
+      "url": "https://theintercept.com/2026/12/30/fetterman-schumer-senate-foreign-relations-israel-iran-war/",
+      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2308585822-e1798657454581.jpg?fit=5342%2C2670",
       "carried_by": [
-        "404 Media"
+        "The Intercept"
       ],
       "rule_score": 8,
       "why_ranked": {
         "tier": 3,
         "few outlets": 2,
         "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "fff81c65e986ee8e",
+      "title": "Hundreds of Dogs to be Treated After Court Orders Iowa Dog Breeder to Obtain Attending Veterinarian",
+      "text": "",
+      "source": "U.S. Department of Justice",
+      "source_kind": "primary",
+      "beat": "Courts & Filings",
+      "published": "2026-12-30T12:00:00Z",
+      "url": "https://www.justice.gov/opa/pr/hundreds-dogs-be-treated-after-court-orders-iowa-dog-breeder-obtain-attending-veterinarian",
+      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
+      "carried_by": [
+        "U.S. Department of Justice"
+      ],
+      "rule_score": 8,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 1,
+        "few outlets": 2,
+        "fresh": 1,
         "photo": 1
       },
       "found_by": "feed",
@@ -507,78 +423,24 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "46ca5e10e48ba373",
-      "title": "Study on lifeguard attention retracted, as publishers investigate author’s other work",
-      "text": "In August of this year, an attentive reader noticed some numbers in a 2024 paper on lifeguarding didn’t match up with the written conclusions. The study, published in Europe’s Journal of Psychology by cognitive scientist Benjamin Sharpe and other researchers at the University of Chichester in England, found experienced lifeguards keep their gazes fixed longer … Continue reading Study on lifeguard attention retracted, as publishers investigate author’s other work",
-      "source": "Retraction Watch",
-      "source_kind": "independent",
-      "beat": "Science & Tech",
-      "published": "2026-12-30T10:00:00Z",
-      "url": "https://retractionwatch.com/2026/12/30/lifeguard-attention-study-benjamin-sharpe-retracted-publishers-investigate-other-work/",
-      "image_url": "https://retractionwatch.com/wp-content/uploads/2026/12/pexels-marlon-trottmann-3904660-5843493-lifeguards.jpg",
-      "carried_by": [
-        "Retraction Watch"
-      ],
-      "rule_score": 8,
-      "why_ranked": {
-        "tier": 2,
-        "controversy words": 1,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "020de622698beb53",
-      "title": "A Private School Network Created Its Own Accreditor. It’s Now Unlocked Millions in Taxpayer Dollars.",
-      "text": "The post A Private School Network Created Its Own Accreditor. It’s Now Unlocked Millions in Taxpayer Dollars. appeared first on ProPublica .",
-      "source": "ProPublica",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-30T11:00:00Z",
-      "url": "https://www.propublica.org/article/private-schools-accreditation-conflicts-acton-academies",
-      "image_url": "https://www.propublica.org/wp-content/uploads/2026/11/20261111-Gordon-vouchers-accreditation-featured_preview_maxWidth_3000_maxHeight_3000_ppi_72_embedColorProfile_true_quality_95.jpg?resize=2000,1333",
-      "carried_by": [
-        "ProPublica"
-      ],
-      "rule_score": 8,
-      "why_ranked": {
-        "tier": 3,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "7c15d247b4724cdb",
-      "title": "Florida Man Pleads Guilty to Sexually Exploiting a Child Online While Working in Antarctica",
-      "text": "Justin Vancott-Harnish, 30, of St. Cloud, Florida, pleaded guilty today to sexually exploiting a child over the internet while he was working as a U.S. Antarctic Program subcontract employee.",
+      "key": "8b4999b62acc048a",
+      "title": "Department of Justice Secures Denaturalization of Kenya-Born Former Marine Discharged for Possessing Indecent Images of Minors",
+      "text": "The U.S. District Court for the Western District of Kentucky has entered an order revoking the U.S. citizenship of Abdallah Osman Sheikh, who naturalized based on his service in the U.S. Marine Corps, but who was discharged under other than honorable conditions after possessing nude images of minors.",
       "source": "U.S. Department of Justice",
       "source_kind": "primary",
       "beat": "Courts & Filings",
       "published": "2026-12-30T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/florida-man-pleads-guilty-sexually-exploiting-child-online-while-working-antarctica",
+      "url": "https://www.justice.gov/opa/pr/department-justice-secures-denaturalization-kenya-born-former-marine-discharged-possessing",
       "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
       "carried_by": [
         "U.S. Department of Justice"
       ],
-      "rule_score": 8,
+      "rule_score": 9,
       "why_ranked": {
         "tier": 3,
+        "controversy words": 2,
         "few outlets": 2,
-        "fresh": 2,
+        "fresh": 1,
         "photo": 1
       },
       "found_by": "feed",
@@ -589,23 +451,24 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "96c80d4cc443808c",
-      "title": "The Millionaire Workers at the Heart of the Country’s Highest-Profile Labor Battle",
-      "text": "In the MLB lockout, the players are facing down even wealthier owners who want to implement a salary cap and break the union. The post The Millionaire Workers at the Heart of the Country’s Highest-Profile Labor Battle appeared first on The Intercept .",
-      "source": "The Intercept",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-30T11:00:00Z",
-      "url": "https://theintercept.com/2026/12/30/mlb-lockout-union-2027-season/",
-      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2291590301_52ba82-e1798060912951.jpg?fit=4525%2C2263",
+      "key": "b0a111c53c30dedb",
+      "title": "Illegal Alien from Belize Charged With Illegally Possessing Firearm After Shooting a Woman Multiple Times in Southern Nevada",
+      "text": "An illegal alien from Belize was charged today with illegally possessing a firearm after shooting a woman three times at close range in the back as she fled from him in fear.",
+      "source": "U.S. Department of Justice",
+      "source_kind": "primary",
+      "beat": "Courts & Filings",
+      "published": "2026-12-30T12:00:00Z",
+      "url": "https://www.justice.gov/opa/pr/illegal-alien-belize-charged-illegally-possessing-firearm-after-shooting-woman-multiple",
+      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
       "carried_by": [
-        "The Intercept"
+        "U.S. Department of Justice"
       ],
-      "rule_score": 8,
+      "rule_score": 9,
       "why_ranked": {
         "tier": 3,
+        "controversy words": 2,
         "few outlets": 2,
-        "fresh": 2,
+        "fresh": 1,
         "photo": 1
       },
       "found_by": "feed",
@@ -643,22 +506,49 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "b946391e21732b5f",
-      "title": "Pentagon Admits U.S. Troops in Cuba Were Living in Squalor Before Attack",
-      "text": "A U.S. defense official told The Intercept that War Secretary Pete Hegseth needs “to get his own house in order.” The post Pentagon Admits U.S. Troops in Cuba Were Living in Squalor Before Attack appeared first on The Intercept .",
-      "source": "The Intercept",
+      "key": "73aa1a3482ee0431",
+      "title": "Relatable ‘Immortal’ Jellyfish Reverts to Younger Self When Stressed",
+      "text": "The immortal jellyfish is able to transform from an adult “medusa” back to juvenile “polyps” through a unique mechanism called reverse organismal transmorphosis, according to a new study.",
+      "source": "404 Media",
       "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-29T23:30:48Z",
-      "url": "https://theintercept.com/2026/12/29/guantanamo-bay-cuba-troops-living-conditions-squalor/",
-      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/AP26260655777913-e1798570168431.jpg?fit=5472%2C2736",
+      "beat": "Science & Tech",
+      "published": "2026-12-30T14:00:00Z",
+      "url": "https://www.404media.co/immortal-jellyfish-reverts-to-younger-self-when-stressed/",
+      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/data-src-image-a49868ca-6550-4c6d-af2b-6a3f374c228e-1-1.jpeg",
       "carried_by": [
-        "The Intercept"
+        "404 Media"
       ],
-      "rule_score": 8,
+      "rule_score": 7,
       "why_ranked": {
         "tier": 3,
-        "hidden words": 1,
+        "few outlets": 2,
+        "fresh": 1,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "46ca5e10e48ba373",
+      "title": "Study on lifeguard attention retracted, as publishers investigate author’s other work",
+      "text": "In August of this year, an attentive reader noticed some numbers in a 2024 paper on lifeguarding didn’t match up with the written conclusions. The study, published in Europe’s Journal of Psychology by cognitive scientist Benjamin Sharpe and other researchers at the University of Chichester in England, found experienced lifeguards keep their gazes fixed longer … Continue reading Study on lifeguard attention retracted, as publishers investigate author’s other work",
+      "source": "Retraction Watch",
+      "source_kind": "independent",
+      "beat": "Science & Tech",
+      "published": "2026-12-30T10:00:00Z",
+      "url": "https://retractionwatch.com/2026/12/30/lifeguard-attention-study-benjamin-sharpe-retracted-publishers-investigate-other-work/",
+      "image_url": "https://retractionwatch.com/wp-content/uploads/2026/12/pexels-marlon-trottmann-3904660-5843493-lifeguards.jpg",
+      "carried_by": [
+        "Retraction Watch"
+      ],
+      "rule_score": 7,
+      "why_ranked": {
+        "tier": 2,
+        "controversy words": 1,
         "few outlets": 2,
         "fresh": 1,
         "photo": 1
@@ -687,6 +577,87 @@
       "why_ranked": {
         "tier": 3,
         "controversy words": 1,
+        "few outlets": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "020de622698beb53",
+      "title": "A Private School Network Created Its Own Accreditor. It’s Now Unlocked Millions in Taxpayer Dollars.",
+      "text": "The post A Private School Network Created Its Own Accreditor. It’s Now Unlocked Millions in Taxpayer Dollars. appeared first on ProPublica .",
+      "source": "ProPublica",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2026-12-30T11:00:00Z",
+      "url": "https://www.propublica.org/article/private-schools-accreditation-conflicts-acton-academies",
+      "image_url": "https://www.propublica.org/wp-content/uploads/2026/11/20261111-Gordon-vouchers-accreditation-featured_preview_maxWidth_3000_maxHeight_3000_ppi_72_embedColorProfile_true_quality_95.jpg?resize=2000,1333",
+      "carried_by": [
+        "ProPublica"
+      ],
+      "rule_score": 7,
+      "why_ranked": {
+        "tier": 3,
+        "few outlets": 2,
+        "fresh": 1,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "96c80d4cc443808c",
+      "title": "The Millionaire Workers at the Heart of the Country’s Highest-Profile Labor Battle",
+      "text": "In the MLB lockout, the players are facing down even wealthier owners who want to implement a salary cap and break the union. The post The Millionaire Workers at the Heart of the Country’s Highest-Profile Labor Battle appeared first on The Intercept .",
+      "source": "The Intercept",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2026-12-30T11:00:00Z",
+      "url": "https://theintercept.com/2026/12/30/mlb-lockout-union-2027-season/",
+      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2291590301_52ba82-e1798060912951.jpg?fit=4525%2C2263",
+      "carried_by": [
+        "The Intercept"
+      ],
+      "rule_score": 7,
+      "why_ranked": {
+        "tier": 3,
+        "few outlets": 2,
+        "fresh": 1,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "b946391e21732b5f",
+      "title": "Pentagon Admits U.S. Troops in Cuba Were Living in Squalor Before Attack",
+      "text": "A U.S. defense official told The Intercept that War Secretary Pete Hegseth needs “to get his own house in order.” The post Pentagon Admits U.S. Troops in Cuba Were Living in Squalor Before Attack appeared first on The Intercept .",
+      "source": "The Intercept",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2026-12-29T23:30:48Z",
+      "url": "https://theintercept.com/2026/12/29/guantanamo-bay-cuba-troops-living-conditions-squalor/",
+      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/AP26260655777913-e1798570168431.jpg?fit=5472%2C2736",
+      "carried_by": [
+        "The Intercept"
+      ],
+      "rule_score": 7,
+      "why_ranked": {
+        "tier": 3,
+        "hidden words": 1,
         "few outlets": 2,
         "photo": 1
       },
@@ -751,6 +722,33 @@
       "confirmation": "Unconfirmed"
     },
     {
+      "key": "7c15d247b4724cdb",
+      "title": "Florida Man Pleads Guilty to Sexually Exploiting a Child Online While Working in Antarctica",
+      "text": "Justin Vancott-Harnish, 30, of St. Cloud, Florida, pleaded guilty today to sexually exploiting a child over the internet while he was working as a U.S. Antarctic Program subcontract employee.",
+      "source": "U.S. Department of Justice",
+      "source_kind": "primary",
+      "beat": "Courts & Filings",
+      "published": "2026-12-30T12:00:00Z",
+      "url": "https://www.justice.gov/opa/pr/florida-man-pleads-guilty-sexually-exploiting-child-online-while-working-antarctica",
+      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
+      "carried_by": [
+        "U.S. Department of Justice"
+      ],
+      "rule_score": 7,
+      "why_ranked": {
+        "tier": 3,
+        "few outlets": 2,
+        "fresh": 1,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
       "key": "1381b1792e7042d5",
       "title": "Group says legal interference blocked retraction of fourth paper by Monash economist",
       "text": "A developmental economist whose work has been criticized by a replication effort has notched a third retraction for “data discrepancies” and “implausible patterns” in his publications. A fourth paper slated for retraction was spared, the replication team says, after lawyers intervened. Asad Islam’s research has long promised cheap and easy fixes to weighty challenges in … Continue reading Group says legal interference blocked retraction of fourth paper by Monash economist",
@@ -804,21 +802,21 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "346386b42731cf2f",
-      "title": "10 Stories Behind Our Journalism This Year",
-      "text": "The post 10 Stories Behind Our Journalism This Year appeared first on ProPublica .",
-      "source": "ProPublica",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-29T10:00:00Z",
-      "url": "https://www.propublica.org/article/propublica-saturday-story-newsletter-round-up",
-      "image_url": "https://www.propublica.org/wp-content/uploads/2026/12/20261217-eoy-newsletter-01.jpg?resize=2000,1333",
+      "key": "495c660012701135",
+      "title": "Meeting the Moment: A Better Internet, Not a Smaller One",
+      "text": "This year, an unprecedented wave of proposals threatened to make the internet smaller, more surveilled, and less free. EFF fought back. The internet is where we learn, organize, and build community. Yet, across the world, lawmakers and corporations have pushed to wall off the open web in the name of protecting young people online or copyright enforcement. Laws like age-gating mandates and site-blocking bills, which we saw plenty of this year, hand governments and tech giants the power to decide what we can see, say, and share—while forcing everyone, including the young people in our lives, to give up more personal information to companies. We all deserve a better internet, not a smaller one. Here is how EFF met the moment in 2026 to keep the web free and open, what that means for you, and how you can join the fight. Protecting Your Right to Browse Without Forfeiting Privacy or Safety...",
+      "source": "EFF",
+      "source_kind": "independent",
+      "beat": "Science & Tech",
+      "published": "2026-12-29T17:27:16Z",
+      "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-better-internet-not-smaller-one",
+      "image_url": "https://www.eff.org/files/banner_library/2027-year-review-banners-meetingthemoment1_free_speech.jpg",
       "carried_by": [
-        "ProPublica"
+        "EFF"
       ],
-      "rule_score": 6,
+      "rule_score": 5,
       "why_ranked": {
-        "tier": 3,
+        "tier": 2,
         "few outlets": 2,
         "photo": 1
       },

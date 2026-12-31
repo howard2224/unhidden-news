@@ -4566,8 +4566,86 @@ def render_feed(articles, article_ids=None, ledger_dates=None):
     )
 
 
+def ledger_published_form(entry, today):
+    """The canonical form the ledger records for a story as of
+    today: "articles" where the article stands published on or
+    before today, "stories" where only the story stands
+    published, None where the ledger records no publication
+    standing yet. The one URL shape (MOVE 2, 2026-12-03) read
+    off the ledger alone, for a page whose record no longer
+    loads in the pull."""
+    entry = entry or {}
+    if entry.get("article_published") \
+            and entry["article_published"] <= today:
+        return "articles"
+    if entry.get("story_published") \
+            and entry["story_published"] <= today:
+        return "stories"
+    return None
+
+
+def ledger_sitemap_entries(ledger, registry, today, standing_ids,
+                           excluded_ids):
+    """The systemic sitemap cure (Bolt's desk decision,
+    2026-12-31): the sitemap writer draws ledger-standing
+    published pages from the slug registry and the ledger, so
+    a page the paper published stands in the sitemap whether
+    or not its record still loads in the pull. The root it
+    cures: render_sitemaps drew only from the loaded standing
+    set, so every ledger-standing story whose record aged or
+    pruned out of the pull (article 276, found 2026-12-31,
+    and about 110 ids beside it in the MISSING RECORDS
+    naming) dropped out of sitemap.xml while its page stood
+    live. Reconstructing each record from its live page was
+    the duct-tape road at scale; the registry road states
+    the truth directly: published and slug-registered means
+    in the sitemap. Entries stand only where the ledger says
+    published on or before today AND the slug stands
+    registered; nothing is invented, and no address is
+    constructed for an id the registry does not carry. The
+    canonical form and the lastmod both read off the ledger:
+    the article's address and its article_published date
+    where the article stands, the story page's address and
+    its story_published date where it does not. A story in
+    the loaded standing set is skipped here, because the
+    writer already writes it from its record, lastmod and
+    all, exactly as before. Fenced ids are skipped whole:
+    a fenced record never renders a page and its ledger
+    standing is a defect artifact by definition (the fence,
+    2026-12-25; 843's ledger admission is the standing
+    case), so the union never resurrects a fenced page into
+    the sitemap against the fence. The settings file's
+    EXCLUDED_IDS are skipped on the same ground: an id
+    deleted everywhere (story 263, Will's order
+    GZ-2026-12-08-0003) is never re-listed by any road.
+    Returns (id, loc, lastmod) rows in id order."""
+    restored = []
+    for sid, entry in (ledger.get("stories") or {}).items():
+        try:
+            iid = int(sid)
+        except (TypeError, ValueError):
+            continue
+        if iid in standing_ids or iid in FENCED_IDS \
+                or iid in excluded_ids:
+            continue
+        slug = registry.get(str(iid))
+        if not slug:
+            continue
+        form = ledger_published_form(entry, today)
+        if form is None:
+            continue
+        lastmod = entry.get(
+            "article_published" if form == "articles"
+            else "story_published")
+        restored.append(
+            (iid, f"{BASE_URL}/{form}/{slug}/", lastmod))
+    restored.sort(key=lambda row: row[0])
+    return restored
+
+
 def render_sitemaps(articles, beats_with_counts, build_now,
-                    article_ids=None, ledger_dates=None):
+                    article_ids=None, ledger_dates=None,
+                    restored_entries=None):
     article_ids = article_ids or set()
     entries = [(f"{BASE_URL}/", mod_value(articles[0]))]
     for beat in BEAT_ORDER:
@@ -4586,6 +4664,14 @@ def render_sitemaps(articles, beats_with_counts, build_now,
         # page's where it does not. No story stands twice.
         entries.append((canonical_url_for(art, article_ids),
                         mod_value(art)))
+    # The systemic sitemap cure (2026-12-31): the union with
+    # the ledger-standing published pages the loaded set
+    # missed, drawn from the registry and the ledger by
+    # ledger_sitemap_entries. The news sitemap below stands
+    # untouched: it is a two-day window over loaded records,
+    # and a restored page carries no record to title it.
+    for _iid, loc, lastmod in restored_entries or []:
+        entries.append((loc, lastmod))
     lines = [
         '<?xml version="1.0" encoding="UTF-8"?>',
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
@@ -4777,8 +4863,10 @@ def main():
             "MISSING RECORDS: ledger-standing stories whose "
             "records stand outside this run's pull, by id: "
             + ", ".join(str(i) for i in missing_records)
-            + "; their pages render nowhere in this run and "
-            "stand in no sitemap it writes")
+            + "; their pages render nowhere in this run, and "
+            "stand in the sitemap it writes on the ledger and "
+            "registry road alone (the systemic sitemap cure, "
+            "2026-12-31)")
     if render_only:
         articles, article_ids, cycle = standing_from_ledger(
             picked_all, ledger, build_now, bench=bench)
@@ -4966,9 +5054,26 @@ def main():
     (SITE_DIR / "feed.xml").write_text(
         render_feed(articles, article_ids, ledger_dates),
         encoding="utf-8")
+    # The systemic sitemap cure (2026-12-31): the ledger-
+    # standing published pages the loaded standing set
+    # missed, drawn from the registry and the ledger, so the
+    # sitemap the writer writes is the union and a published
+    # page stands in it whether or not its record still
+    # loads in the pull.
+    restored_sitemap = ledger_sitemap_entries(
+        ledger, registry, today_ct, standing_ids,
+        settings["EXCLUDED_IDS"])
+    if restored_sitemap:
+        print(
+            "SITEMAP: "
+            f"{len(restored_sitemap)} ledger-standing published "
+            "page(s) stand in sitemap.xml on the registry road, "
+            "their records outside this run's standing set, by "
+            "id: "
+            + ", ".join(str(i) for i, _loc, _lm in restored_sitemap))
     sitemap, news_sitemap, sitemap_entries, news_count = render_sitemaps(
         articles, beats_with_counts, build_now, article_ids,
-        ledger_dates)
+        ledger_dates, restored_entries=restored_sitemap)
     (SITE_DIR / "sitemap.xml").write_text(sitemap, encoding="utf-8")
     (SITE_DIR / "news-sitemap.xml").write_text(news_sitemap, encoding="utf-8")
     (SITE_DIR / "robots.txt").write_text(render_robots(), encoding="utf-8")
@@ -5366,8 +5471,52 @@ def main():
     # /articles/ entries (asserted in the article census below)
     # are exactly the stories whose article stands, so each story
     # stands in the sitemap once, at its canonical address.
-    if sitemap.count("/stories/") != len(articles) - len(article_ids):
+    _restored_story = sum(
+        1 for _i, loc, _lm in restored_sitemap
+        if "/stories/" in loc)
+    _restored_article = sum(
+        1 for _i, loc, _lm in restored_sitemap
+        if "/articles/" in loc)
+    if sitemap.count("/stories/") != len(articles) \
+            - len(article_ids) + _restored_story:
         failures.append("sitemap-story-count")
+    # The sitemap-to-ledger check (the systemic sitemap cure,
+    # 2026-12-31): every sitemap entry maps to a ledger-
+    # standing slug, or to a standing non-story page the
+    # sitemap legitimately carries. The exempt set is named
+    # here whole: the front page, every beat hub address
+    # (the Good News front among them), and the Blindspots
+    # page. Any other entry must read /stories/<slug>/ or
+    # /articles/<slug>/ with the slug registered to an id
+    # the ledger holds published in that same form on or
+    # before today, and not an id the settings file excludes
+    # everywhere; an entry mapping to neither fails the run
+    # by name. A fenced id's entry, should one ever stand,
+    # is passed over here: no census check may fail a run on
+    # a fenced id's name (the fence, 2026-12-25), and the
+    # writer excludes fenced ids whole, so the count checks
+    # above are the guard that catches such an entry.
+    _sitemap_exempt = {f"{BASE_URL}/", f"{BASE_URL}/blindspots/"}
+    _sitemap_exempt.update(beat_url(b) for b in BEAT_ORDER)
+    _slug_to_id = {slug: int(sid) for sid, slug in registry.items()}
+    _sitemap_locs = re.findall(r"<loc>([^<]+)</loc>", sitemap)
+    if len(_sitemap_locs) != len(set(_sitemap_locs)):
+        failures.append("sitemap-duplicate-loc")
+    for _loc in _sitemap_locs:
+        if _loc in _sitemap_exempt:
+            continue
+        _m = re.match(
+            re.escape(BASE_URL) + r"/(stories|articles)/([^/]+)/$",
+            _loc)
+        _iid = _slug_to_id.get(_m.group(2)) if _m else None
+        if _iid is not None and _iid in FENCED_IDS:
+            continue
+        if _m is None or _iid is None \
+                or _iid in settings["EXCLUDED_IDS"] \
+                or ledger_published_form(
+                    (ledger.get("stories") or {}).get(str(_iid)),
+                    today_ct) != _m.group(1):
+            failures.append(f"sitemap-entry-unmapped:{_loc}")
 
     # Picked-set filter census: an unpicked story renders nowhere (no
     # story page, no card or link on the index or a hub, no feed item,
@@ -5404,7 +5553,17 @@ def main():
             failures.append(f'{art["id"]}:unpicked-on-hub')
         if link in feed_text:
             failures.append(f'{art["id"]}:unpicked-in-feed')
-        if link in sitemap or link in news_sitemap:
+        # A ledger-standing published page stands in the
+        # sitemap on the registry road whether or not its
+        # record loads picked (the systemic sitemap cure,
+        # 2026-12-31); only the sitemap line is exempt, and
+        # only where the ledger itself records the
+        # publication. The page, hub, and feed lines above
+        # keep the check at full strength.
+        if (link in sitemap or link in news_sitemap) \
+                and ledger_published_form(
+                    (ledger.get("stories") or {}).get(
+                        str(art["id"])), today_ct) is None:
             failures.append(f'{art["id"]}:unpicked-in-sitemap')
 
     # Link integrity census: no internal address linked from any
@@ -5521,7 +5680,16 @@ def main():
             failures.append(f'{art["id"]}:unadmitted-on-hub')
         if link in feed_text or alink in feed_text:
             failures.append(f'{art["id"]}:unadmitted-in-feed')
-        if link in sitemap or alink in sitemap or link in news_sitemap or alink in news_sitemap:
+        # The same ledger exemption as the unpicked census
+        # above (the systemic sitemap cure, 2026-12-31): a
+        # page the ledger records published stands in the
+        # sitemap on the registry road; an unadmitted story
+        # the ledger has not published keeps the check whole.
+        if (link in sitemap or alink in sitemap
+                or link in news_sitemap or alink in news_sitemap) \
+                and ledger_published_form(
+                    (ledger.get("stories") or {}).get(
+                        str(art["id"])), today_ct) is None:
             failures.append(f'{art["id"]}:unadmitted-in-sitemap')
 
     # Article census: an article stands exactly where the ledger
@@ -5536,7 +5704,8 @@ def main():
     article_pages = len(list(articles_dir.glob("*/index.html")))
     if article_pages != len(article_ids):
         failures.append(f"article-pages-{article_pages}-of-{len(article_ids)}")
-    if sitemap.count("/articles/") != len(article_ids):
+    if sitemap.count("/articles/") != len(article_ids) \
+            + _restored_article:
         failures.append("sitemap-article-count")
     for art in articles:
         apath = articles_dir / art["slug"] / "index.html"
@@ -6225,6 +6394,8 @@ def main():
         "story_pages": story_pages,
         "hubs": {b: c for b, c in beats_with_counts.items() if c},
         "sitemap_entries": sitemap_entries,
+        "sitemap_restored_from_ledger": [
+            i for i, _loc, _lm in restored_sitemap],
         "news_sitemap_entries": news_count,
         "feed_items": min(30, len(articles)),
         "registry_size": len(registry),

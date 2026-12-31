@@ -4503,6 +4503,30 @@ def news_pub_dt(art, ledger_dates=None):
     return max(candidates) if candidates else None
 
 
+# The news sitemap 48-hour roll-out (2026-12-31, SEO check
+# cure): the 2026-12-31 07:12 CT check read the live
+# news-sitemap.xml at 22 entries with 19 past the 48-hour
+# window, oldest stories/1001 at 2026-12-28T06:14:16Z.
+# Entries past two days roll out of the news sitemap. The
+# one window rule, read by the writer and the census alike
+# so the two can never drift: a story stands in the news
+# sitemap only where its news moment (news_pub_dt, the
+# same moment the entry itself carries as its publication
+# date) stands inside the 48 hours ending at build time.
+# The boundary is inclusive at both ends: a moment exactly
+# 48 hours old still stands, and a moment at build time
+# stands; a moment older than 48 hours, or still in the
+# future at build time, stands outside. A build with zero
+# in-window stories writes a valid empty news sitemap (the
+# urlset with no url rows), never a failure.
+NEWS_SITEMAP_WINDOW = timedelta(hours=48)
+
+
+def news_sitemap_in_window(dt, build_now):
+    return dt is not None \
+        and build_now - NEWS_SITEMAP_WINDOW <= dt <= build_now
+
+
 def reader_date(art, ledger_dates=None):
     """The story's date as a reader meets it, in the MetaLine's
     short form ("Nov 25, 2026"): the visible date (cure,
@@ -4682,7 +4706,6 @@ def render_sitemaps(articles, beats_with_counts, build_now,
     lines.append("</urlset>")
     sitemap = "\n".join(lines) + "\n"
 
-    window_start = build_now - timedelta(days=2)
     news_lines = [
         '<?xml version="1.0" encoding="UTF-8"?>',
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
@@ -4691,7 +4714,10 @@ def render_sitemaps(articles, beats_with_counts, build_now,
     news_count = 0
     for art in articles:
         dt = news_pub_dt(art, ledger_dates)
-        if dt is None or dt < window_start:
+        # The 48-hour roll-out (2026-12-31): only a news
+        # moment inside the window at build time writes an
+        # entry; older entries roll out on this render.
+        if not news_sitemap_in_window(dt, build_now):
             continue
         # One entry per story inside the window, at its canonical
         # address (the one URL shape, MOVE 2, 2026-12-03),
@@ -5960,11 +5986,19 @@ def main():
         item_text = feed_items_by_guid.get(canon)
         if item_text is None or "<pubDate>" not in item_text:
             failures.append(f'{art["id"]}:feed-pubdate-missing')
-    window_start = build_now - timedelta(days=2)
+    # The 48-hour roll-out census (2026-12-31, SEO check
+    # cure): the expected set is the writer's own selection
+    # under the one window rule, and the checks below read
+    # the rendered file back against it -- every entry's
+    # own publication date inside the window at build
+    # time, and the entry addresses exactly the expected
+    # set, so no aged entry can stand and no in-window
+    # story can stand missing. No fixed count is asserted:
+    # zero in-window stories is a valid empty news sitemap.
     news_window = []
     for a in articles:
         _dt = news_pub_dt(a, ledger_dates)
-        if _dt is not None and _dt >= window_start:
+        if news_sitemap_in_window(_dt, build_now):
             news_window.append(a)
     if news_sitemap.count("/stories/") != sum(
             1 for a in news_window if a["id"] not in article_ids):
@@ -5979,6 +6013,26 @@ def main():
     news_locs = re.findall(r"<loc>([^<]+)</loc>", news_sitemap)
     if len(news_locs) != len(set(news_locs)):
         failures.append("news-sitemap-duplicate-loc")
+    if news_count != len(news_locs):
+        failures.append("news-sitemap-count")
+    for _entry in re.findall(r"<url>(.*?)</url>", news_sitemap, re.S):
+        _loc_m = re.search(r"<loc>([^<]+)</loc>", _entry)
+        _date_m = re.search(
+            r"<news:publication_date>([^<]+)</news:publication_date>",
+            _entry)
+        if _loc_m is None or _date_m is None:
+            failures.append("news-sitemap-entry-malformed")
+            continue
+        if not news_sitemap_in_window(
+                parse_dt(_date_m.group(1)), build_now):
+            failures.append(
+                f"news-sitemap-entry-outside-window:{_loc_m.group(1)}")
+    _expected_news_locs = {
+        canonical_url_for(a, article_ids) for a in news_window}
+    for _loc in sorted(_expected_news_locs - set(news_locs)):
+        failures.append(f"news-sitemap-entry-missing:{_loc}")
+    for _loc in sorted(set(news_locs) - _expected_news_locs):
+        failures.append(f"news-sitemap-entry-unexpected:{_loc}")
 
     # Weave census (W9): over the rendered set, no page stands alone
     # (every page but the homepage carries an inbound link), no page

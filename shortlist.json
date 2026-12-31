@@ -1,27 +1,84 @@
 {
-  "shortlist_id": "2026-12-31T07:58Z",
-  "made_at": "2026-12-31T07:58:38Z",
+  "shortlist_id": "2026-12-31T10:38Z",
+  "made_at": "2026-12-31T10:38:05Z",
   "pick_count": 12,
   "how_to_pick": "Read PICKS.md on the main branch. Pick up to pick_count stories, best first, write picks.json on the news-picks branch, add a line to PICKS-LOG.md there, push.",
-  "candidate_count": 228,
+  "candidate_count": 222,
   "candidates": [
     {
-      "key": "353fc046d766b247",
-      "title": "Ogun 2027: Adebutu vows to challenge appeal court judgement on PDP ticket",
-      "text": "Mr Adebutu said the legal battle would proceed to the Supreme Court. The post Ogun 2027: Adebutu vows to challenge appeal court judgement on PDP ticket appeared first on Premium Times Nigeria .",
-      "source": "Premium Times",
+      "key": "7adb5d2782cd3be4",
+      "title": "Top Atlanta Police Official Resigns Under Cloud of Corruption Probe",
+      "text": "Marshall Freeman, who didn’t disclose his interest in a surveillance tech firm, quietly left his job as Atlanta’s top civilian police official. The post Top Atlanta Police Official Resigns Under Cloud of Corruption Probe appeared first on The Intercept .",
+      "source": "The Intercept",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2026-12-31T10:00:00Z",
+      "url": "https://theintercept.com/2026/12/31/top-atlanta-police-official-resigns-under-cloud-of-corruption-probe/",
+      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/Blackett.jpg-e1798646660378.jpeg?fit=6867%2C3433",
+      "carried_by": [
+        "The Intercept"
+      ],
+      "rule_score": 12,
+      "why_ranked": {
+        "tier": 3,
+        "hidden words": 1,
+        "controversy words": 3,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "c0e727c17ec4cc52",
+      "title": "Activists protest at US embassy on New Year’s Eve, decry strike vs Cuba",
+      "text": "Protesters urge the Philippine government to join those seeking to impose sanctions on the US over what they call an illegal airstrike and imperialist aggression",
+      "source": "Rappler",
       "source_kind": "ground",
       "beat": "World & Underreported",
-      "published": "2026-12-30T20:35:42Z",
-      "url": "https://www.premiumtimesng.com/news/top-news/935890-ogun-2027-adebutu-vows-to-challenge-appeal-court-judgement-on-pdp-ticket.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2023/05/ElfMa7XXIAAwpvp-e1791691590420.jpeg",
+      "published": "2026-12-31T06:30:02Z",
+      "url": "https://www.rappler.com/philippines/activists-protest-us-embassy-new-year-eve-decry-strike-cuba/",
+      "image_url": "https://www.rappler.com/tachyon/2026/12/protest-us-attack-cuba-manila-december-31-2026-003-scaled.jpg",
       "carried_by": [
-        "Premium Times"
+        "Rappler"
       ],
       "rule_score": 11,
       "why_ranked": {
         "tier": 4,
         "controversy words": 2,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "90e96968ee051f93",
+      "title": "Anwar need not wait for Umno assembly to appoint ministers, says aide",
+      "text": "UPDATED 4.37PM | Kamil says deadline was a courtesy, administration must proceed.",
+      "source": "Malaysiakini",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2026-12-31T08:01:20Z",
+      "url": "https://www.malaysiakini.com/news/917520-anwar-need-not-wait-for-umno-assembly-to-appoint-ministers-says-aide",
+      "image_url": "https://s.malaysiakini.com/i/wd2_3AjQNZ9hjZVq5xku2sa24JY=/900x0/filters:strip_exif()/file/attachments/917/image1_986635.jpeg",
+      "carried_by": [
+        "Malaysiakini"
+      ],
+      "rule_score": 10,
+      "why_ranked": {
+        "tier": 4,
+        "controversy words": 1,
         "few outlets": 2,
         "fresh": 2,
         "photo": 1
@@ -90,34 +147,6 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "c0e727c17ec4cc52",
-      "title": "Activists protest at US embassy on New Year’s Eve, decry strike vs Cuba",
-      "text": "Protesters urge the Philippine government to join those seeking to impose sanctions on the US over what they call an illegal airstrike and imperialist aggression",
-      "source": "Rappler",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-31T06:30:02Z",
-      "url": "https://www.rappler.com/philippines/activists-protest-us-embassy-new-year-eve-decry-strike-cuba/",
-      "image_url": "https://www.rappler.com/tachyon/2026/12/protest-us-attack-cuba-manila-december-31-2026-003-scaled.jpg",
-      "carried_by": [
-        "Rappler"
-      ],
-      "rule_score": 11,
-      "why_ranked": {
-        "tier": 4,
-        "controversy words": 2,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
       "key": "49b9f19450ec5395",
       "title": "As politicians bicker, royal influence grows",
       "text": "The year 2026 sees monarchs flexing royal muscle on various issues, raising constitutional arguments.",
@@ -174,15 +203,15 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "67c1cea2a5ccb64f",
-      "title": "Appeal court reserves judgement in SDP appeals over 2027 presidential ticket",
-      "text": "The Court of Appeal reserved judgement on Wednesday, after lawyers to the parties to the SDP presidential ticket dispute adopted their briefs of argument. The post Appeal court reserves judgement in SDP appeals over 2027 presidential ticket appeared first on Premium Times Nigeria .",
+      "key": "353fc046d766b247",
+      "title": "Ogun 2027: Adebutu vows to challenge appeal court judgement on PDP ticket",
+      "text": "Mr Adebutu said the legal battle would proceed to the Supreme Court. The post Ogun 2027: Adebutu vows to challenge appeal court judgement on PDP ticket appeared first on Premium Times Nigeria .",
       "source": "Premium Times",
       "source_kind": "ground",
       "beat": "World & Underreported",
-      "published": "2026-12-30T15:22:15Z",
-      "url": "https://www.premiumtimesng.com/news/top-news/935829-appeal-court-reserves-judgement-in-sdp-appeals-over-2027-presidential-ticket.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/12/Untitled-Design-81.png",
+      "published": "2026-12-30T20:35:42Z",
+      "url": "https://www.premiumtimesng.com/news/top-news/935890-ogun-2027-adebutu-vows-to-challenge-appeal-court-judgement-on-pdp-ticket.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2023/05/ElfMa7XXIAAwpvp-e1791691590420.jpeg",
       "carried_by": [
         "Premium Times"
       ],
@@ -202,23 +231,22 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "2e804bc60da30a38",
-      "title": "Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show",
-      "text": "AI companies face serious safety allegations as state attorneys general file declarations revealing reckless practices and inadequate safeguards in the development of advanced models, prompting calls for independent oversight",
-      "source": "Rappler",
+      "key": "67c1cea2a5ccb64f",
+      "title": "Appeal court reserves judgement in SDP appeals over 2027 presidential ticket",
+      "text": "The Court of Appeal reserved judgement on Wednesday, after lawyers to the parties to the SDP presidential ticket dispute adopted their briefs of argument. The post Appeal court reserves judgement in SDP appeals over 2027 presidential ticket appeared first on Premium Times Nigeria .",
+      "source": "Premium Times",
       "source_kind": "ground",
       "beat": "World & Underreported",
-      "published": "2026-12-30T08:08:27Z",
-      "url": "https://www.rappler.com/technology/features/former-openai-anthropic-researchers-detail-effort-lower-safety-standards/",
-      "image_url": "https://www.rappler.com/tachyon/2026/10/anthropic-scaled.jpg",
+      "published": "2026-12-30T15:22:15Z",
+      "url": "https://www.premiumtimesng.com/news/top-news/935829-appeal-court-reserves-judgement-in-sdp-appeals-over-2027-presidential-ticket.html",
+      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/12/Untitled-Design-81.png",
       "carried_by": [
-        "Rappler"
+        "Premium Times"
       ],
       "rule_score": 10,
       "why_ranked": {
         "tier": 4,
-        "hidden words": 1,
-        "controversy words": 1,
+        "controversy words": 2,
         "few outlets": 2,
         "fresh": 1,
         "photo": 1
@@ -381,67 +409,13 @@
       "carried_by": [
         "Retraction Watch"
       ],
-      "rule_score": 9,
+      "rule_score": 8,
       "why_ranked": {
         "tier": 2,
         "hidden words": 1,
         "controversy words": 1,
         "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "3bbbb6942c6ecc83",
-      "title": "“Are You Kidding Me?”: Fetterman, Only Dem Who Supports Iran War, Gets Boost From Schumer",
-      "text": "The Blue Tsunami rode Democrats’ anti-war sentiment — but Chuck Schumer is making committee appointments like it didn’t happen. The post “Are You Kidding Me?”: Fetterman, Only Dem Who Supports Iran War, Gets Boost From Schumer appeared first on The Intercept .",
-      "source": "The Intercept",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-30T22:10:27Z",
-      "url": "https://theintercept.com/2026/12/30/fetterman-schumer-senate-foreign-relations-israel-iran-war/",
-      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2308585822-e1798657454581.jpg?fit=5342%2C2670",
-      "carried_by": [
-        "The Intercept"
-      ],
-      "rule_score": 8,
-      "why_ranked": {
-        "tier": 3,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "eb979509f8cab079",
-      "title": "AI Boosters Would Rather Not Discuss AI Slurping the Marrow Out of Humanity",
-      "text": "The tech world rallied to back Meta AI chief Alexandr Wang, who predicted AI would hollow out society, leaving it “as a dry bone.” The post AI Boosters Would Rather Not Discuss AI Slurping the Marrow Out of Humanity appeared first on The Intercept .",
-      "source": "The Intercept",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-30T21:41:29Z",
-      "url": "https://theintercept.com/2026/12/30/ai-alexandr-wang-slurp-marrow-humanity/",
-      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/AP26266839972577-e1798655921110.jpg?fit=5570%2C2785",
-      "carried_by": [
-        "The Intercept"
-      ],
-      "rule_score": 8,
-      "why_ranked": {
-        "tier": 3,
-        "few outlets": 2,
-        "fresh": 2,
+        "fresh": 1,
         "photo": 1
       },
       "found_by": "feed",
@@ -460,6 +434,34 @@
       "beat": "Courts & Filings",
       "published": "2026-12-30T12:00:00Z",
       "url": "https://www.justice.gov/opa/pr/hundreds-dogs-be-treated-after-court-orders-iowa-dog-breeder-obtain-attending-veterinarian",
+      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
+      "carried_by": [
+        "U.S. Department of Justice"
+      ],
+      "rule_score": 8,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 1,
+        "few outlets": 2,
+        "fresh": 1,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "f1f4b1698d28bf7f",
+      "title": "National Fraud Enforcement Division Delivers Landmark First-Year Results",
+      "text": "The Justice Department today announced the National Fraud Enforcement Division’s 2026 enforcement results.",
+      "source": "U.S. Department of Justice",
+      "source_kind": "primary",
+      "beat": "Courts & Filings",
+      "published": "2026-12-30T12:00:00Z",
+      "url": "https://www.justice.gov/opa/pr/national-fraud-enforcement-division-delivers-landmark-first-year-results",
       "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
       "carried_by": [
         "U.S. Department of Justice"
@@ -534,22 +536,102 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "46ca5e10e48ba373",
-      "title": "Study on lifeguard attention retracted, as publishers investigate author’s other work",
-      "text": "In August of this year, an attentive reader noticed some numbers in a 2024 paper on lifeguarding didn’t match up with the written conclusions. The study, published in Europe’s Journal of Psychology by cognitive scientist Benjamin Sharpe and other researchers at the University of Chichester in England, found experienced lifeguards keep their gazes fixed longer … Continue reading Study on lifeguard attention retracted, as publishers investigate author’s other work",
-      "source": "Retraction Watch",
-      "source_kind": "independent",
-      "beat": "Science & Tech",
-      "published": "2026-12-30T10:00:00Z",
-      "url": "https://retractionwatch.com/2026/12/30/lifeguard-attention-study-benjamin-sharpe-retracted-publishers-investigate-other-work/",
-      "image_url": "https://retractionwatch.com/wp-content/uploads/2026/12/pexels-marlon-trottmann-3904660-5843493-lifeguards.jpg",
+      "key": "b415d04c2b319b26",
+      "title": "I Investigated Child Deaths in a Faith-Healing Sect. Oregon Offers One Way to Prevent Them.",
+      "text": "The post I Investigated Child Deaths in a Faith-Healing Sect. Oregon Offers One Way to Prevent Them. appeared first on ProPublica .",
+      "source": "ProPublica",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2026-12-31T10:00:00Z",
+      "url": "https://www.propublica.org/article/faith-healing-child-deaths-oregon-idaho",
+      "image_url": "https://www.propublica.org/wp-content/uploads/2026/09/20260917-Gordon-faith-healing-OR-solutions-featured_maxHeight_3000_maxWidth_3000.jpg?resize=2000,1333",
       "carried_by": [
-        "Retraction Watch"
+        "ProPublica"
+      ],
+      "rule_score": 8,
+      "why_ranked": {
+        "tier": 3,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "580c9eb2349fb72b",
+      "title": "Sure looks like insider trading",
+      "text": "A bunch of fresh Polymarket accounts made bets on the U.S. striking Cuba. What amazing timing.",
+      "source": "404 Media",
+      "source_kind": "investigative",
+      "beat": "Science & Tech",
+      "published": "2026-12-29T15:22:03Z",
+      "url": "https://www.404media.co/sure-looks-like-insider-trading/",
+      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/HanBNB_XwAAEzQs.jpeg",
+      "carried_by": [
+        "404 Media"
       ],
       "rule_score": 7,
       "why_ranked": {
-        "tier": 2,
+        "tier": 3,
         "controversy words": 1,
+        "few outlets": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "3bbbb6942c6ecc83",
+      "title": "“Are You Kidding Me?”: Fetterman, Only Dem Who Supports Iran War, Gets Boost From Schumer",
+      "text": "The Blue Tsunami rode Democrats’ anti-war sentiment — but Chuck Schumer is making committee appointments like it didn’t happen. The post “Are You Kidding Me?”: Fetterman, Only Dem Who Supports Iran War, Gets Boost From Schumer appeared first on The Intercept .",
+      "source": "The Intercept",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2026-12-30T22:10:27Z",
+      "url": "https://theintercept.com/2026/12/30/fetterman-schumer-senate-foreign-relations-israel-iran-war/",
+      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2308585822-e1798657454581.jpg?fit=5342%2C2670",
+      "carried_by": [
+        "The Intercept"
+      ],
+      "rule_score": 7,
+      "why_ranked": {
+        "tier": 3,
+        "few outlets": 2,
+        "fresh": 1,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "eb979509f8cab079",
+      "title": "AI Boosters Would Rather Not Discuss AI Slurping the Marrow Out of Humanity",
+      "text": "The tech world rallied to back Meta AI chief Alexandr Wang, who predicted AI would hollow out society, leaving it “as a dry bone.” The post AI Boosters Would Rather Not Discuss AI Slurping the Marrow Out of Humanity appeared first on The Intercept .",
+      "source": "The Intercept",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2026-12-30T21:41:29Z",
+      "url": "https://theintercept.com/2026/12/30/ai-alexandr-wang-slurp-marrow-humanity/",
+      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/AP26266839972577-e1798655921110.jpg?fit=5570%2C2785",
+      "carried_by": [
+        "The Intercept"
+      ],
+      "rule_score": 7,
+      "why_ranked": {
+        "tier": 3,
         "few outlets": 2,
         "fresh": 1,
         "photo": 1
@@ -579,33 +661,6 @@
         "tier": 3,
         "few outlets": 2,
         "fresh": 1,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "580c9eb2349fb72b",
-      "title": "Sure looks like insider trading",
-      "text": "A bunch of fresh Polymarket accounts made bets on the U.S. striking Cuba. What amazing timing.",
-      "source": "404 Media",
-      "source_kind": "investigative",
-      "beat": "Science & Tech",
-      "published": "2026-12-29T15:22:03Z",
-      "url": "https://www.404media.co/sure-looks-like-insider-trading/",
-      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/HanBNB_XwAAEzQs.jpeg",
-      "carried_by": [
-        "404 Media"
-      ],
-      "rule_score": 7,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 1,
-        "few outlets": 2,
         "photo": 1
       },
       "found_by": "feed",
@@ -724,43 +779,15 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "f1f4b1698d28bf7f",
-      "title": "National Fraud Enforcement Division Delivers Landmark First-Year Results",
-      "text": "The Justice Department today announced the National Fraud Enforcement Division’s 2026 enforcement results.",
-      "source": "U.S. Department of Justice",
-      "source_kind": "primary",
-      "beat": "Courts & Filings",
-      "published": "2026-12-30T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/national-fraud-enforcement-division-delivers-landmark-first-year-results",
-      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
-      "carried_by": [
-        "U.S. Department of Justice"
-      ],
-      "rule_score": 8,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 1,
-        "few outlets": 2,
-        "fresh": 1,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "1381b1792e7042d5",
-      "title": "Group says legal interference blocked retraction of fourth paper by Monash economist",
-      "text": "A developmental economist whose work has been criticized by a replication effort has notched a third retraction for “data discrepancies” and “implausible patterns” in his publications. A fourth paper slated for retraction was spared, the replication team says, after lawyers intervened. Asad Islam’s research has long promised cheap and easy fixes to weighty challenges in … Continue reading Group says legal interference blocked retraction of fourth paper by Monash economist",
+      "key": "46ca5e10e48ba373",
+      "title": "Study on lifeguard attention retracted, as publishers investigate author’s other work",
+      "text": "In August of this year, an attentive reader noticed some numbers in a 2024 paper on lifeguarding didn’t match up with the written conclusions. The study, published in Europe’s Journal of Psychology by cognitive scientist Benjamin Sharpe and other researchers at the University of Chichester in England, found experienced lifeguards keep their gazes fixed longer … Continue reading Study on lifeguard attention retracted, as publishers investigate author’s other work",
       "source": "Retraction Watch",
       "source_kind": "independent",
       "beat": "Science & Tech",
-      "published": "2026-12-29T10:00:00Z",
-      "url": "https://retractionwatch.com/2026/12/29/group-says-legal-interference-blocked-retraction-monash-economist-asad-islam/",
-      "image_url": "https://retractionwatch.com/wp-content/uploads/2026/12/m_cover-review-of-economics-and-statistics-main.png",
+      "published": "2026-12-30T10:00:00Z",
+      "url": "https://retractionwatch.com/2026/12/30/lifeguard-attention-study-benjamin-sharpe-retracted-publishers-investigate-other-work/",
+      "image_url": "https://retractionwatch.com/wp-content/uploads/2026/12/pexels-marlon-trottmann-3904660-5843493-lifeguards.jpg",
       "carried_by": [
         "Retraction Watch"
       ],
@@ -768,32 +795,6 @@
       "why_ranked": {
         "tier": 2,
         "controversy words": 1,
-        "few outlets": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "0fbd9074f9ec44d3",
-      "title": "Some Parents Are Rejecting the Vitamin K Shot and Choosing Unapproved Drops. We Tested Them.",
-      "text": "The post Some Parents Are Rejecting the Vitamin K Shot and Choosing Unapproved Drops. We Tested Them. appeared first on ProPublica .",
-      "source": "ProPublica",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-29T10:30:00Z",
-      "url": "https://www.propublica.org/article/vitamin-k-drops-testing",
-      "image_url": "https://www.propublica.org/wp-content/uploads/2026/12/26-09-18_Etheredge_VitaminK_-117-SOCIAL_maxHeight_3000_maxWidth_3000.jpg?w=1200",
-      "carried_by": [
-        "ProPublica"
-      ],
-      "rule_score": 6,
-      "why_ranked": {
-        "tier": 3,
         "few outlets": 2,
         "photo": 1
       },

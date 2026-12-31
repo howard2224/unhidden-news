@@ -1,6 +1,6 @@
-# Unhidden News shortlist 2026-12-31T07:58Z
+# Unhidden News shortlist 2026-12-31T10:38Z
 
-Made 2026-12-31T07:58:38Z by the rules in `pipeline/rules.json` (no AI). 30 of 228 new finds. Full instructions: `PICKS.md` on the `main` branch.
+Made 2026-12-31T10:38:05Z by the rules in `pipeline/rules.json` (no AI). 30 of 222 new finds. Full instructions: `PICKS.md` on the `main` branch.
 
 ## Your job: pick up to 12 stories, best first
 
@@ -55,37 +55,17 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 
 ## Candidates (rule rank order, most hidden first)
 
-### 1. Ogun 2027: Adebutu vows to challenge appeal court judgement on PDP ticket
-- key: `353fc046d766b247`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-30T20:35:42Z
-- carried by: Premium Times
-- link: https://www.premiumtimesng.com/news/top-news/935890-ogun-2027-adebutu-vows-to-challenge-appeal-court-judgement-on-pdp-ticket.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2023/05/ElfMa7XXIAAwpvp-e1791691590420.jpeg
-- rule score: 11 (tier +4, controversy words +2, few outlets +2, fresh +2, photo +1)
+### 1. Top Atlanta Police Official Resigns Under Cloud of Corruption Probe
+- key: `7adb5d2782cd3be4`
+- source: The Intercept (investigative), beat Money & Power, published 2026-12-31T10:00:00Z
+- carried by: The Intercept
+- link: https://theintercept.com/2026/12/31/top-atlanta-police-official-resigns-under-cloud-of-corruption-probe/
+- photo: https://theintercept.com/wp-content/uploads/2026/12/Blackett.jpg-e1798646660378.jpeg?fit=6867%2C3433
+- rule score: 12 (tier +3, hidden words +1, controversy words +3, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
-- text: Mr Adebutu said the legal battle would proceed to the Supreme Court. The post Ogun 2027: Adebutu vows to challenge appeal court judgement on PDP ticket appeared first on Premium Times Nigeria .
+- text: Marshall Freeman, who didn’t disclose his interest in a surveillance tech firm, quietly left his job as Atlanta’s top civilian police official. The post Top Atlanta Police Official Resigns Under Cloud of Corruption Probe appeared first on The Intercept .
 
-### 2. Rafizi returns to Bukit Aman over Ramanan 'corporate mafia' claims
-- key: `884b904e6ae1007b`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-31T07:16:53Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/917517-rafizi-returns-to-bukit-aman-over-ramanan-corporate-mafia-claims
-- photo: https://s.malaysiakini.com/i/J9K3opuyly7PMDwParMTQHA3kGE=/900x0/filters:strip_exif()/file/attachments/orphans/RakyatBijak1_460909.jpg
-- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: Bersama co-leader says his phone has been seized as part of the probe.
-
-### 3. Air force lt-colonel remanded for 6 days over alleged drug syndicate bribes
-- key: `3697d3ad20d669eb`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-31T06:54:27Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/917512-air-force-lt-colonel-remanded-for-6-days-over-alleged-drug-syndicate-bribes
-- photo: https://s.malaysiakini.com/i/UUZgxkaZTpv3kjwnGsay_xWpvQw=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2022/01/9c33e792c1e96d0f70a1b45cb575dd90.jpg
-- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: Syndicate suspected of using military assets to move narcotics to Sabah and beyond.
-
-### 4. Activists protest at US embassy on New Year’s Eve, decry strike vs Cuba
+### 2. Activists protest at US embassy on New Year’s Eve, decry strike vs Cuba
 - key: `c0e727c17ec4cc52`
 - source: Rappler (ground), beat World & Underreported, published 2026-12-31T06:30:02Z
 - carried by: Rappler
@@ -95,7 +75,37 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Protesters urge the Philippine government to join those seeking to impose sanctions on the US over what they call an illegal airstrike and imperialist aggression
 
-### 5. As politicians bicker, royal influence grows
+### 3. Anwar need not wait for Umno assembly to appoint ministers, says aide
+- key: `90e96968ee051f93`
+- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-31T08:01:20Z
+- carried by: Malaysiakini
+- link: https://www.malaysiakini.com/news/917520-anwar-need-not-wait-for-umno-assembly-to-appoint-ministers-says-aide
+- photo: https://s.malaysiakini.com/i/wd2_3AjQNZ9hjZVq5xku2sa24JY=/900x0/filters:strip_exif()/file/attachments/917/image1_986635.jpeg
+- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: UPDATED 4.37PM | Kamil says deadline was a courtesy, administration must proceed.
+
+### 4. Rafizi returns to Bukit Aman over Ramanan 'corporate mafia' claims
+- key: `884b904e6ae1007b`
+- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-31T07:16:53Z
+- carried by: Malaysiakini
+- link: https://www.malaysiakini.com/news/917517-rafizi-returns-to-bukit-aman-over-ramanan-corporate-mafia-claims
+- photo: https://s.malaysiakini.com/i/J9K3opuyly7PMDwParMTQHA3kGE=/900x0/filters:strip_exif()/file/attachments/orphans/RakyatBijak1_460909.jpg
+- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Bersama co-leader says his phone has been seized as part of the probe.
+
+### 5. Air force lt-colonel remanded for 6 days over alleged drug syndicate bribes
+- key: `3697d3ad20d669eb`
+- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-31T06:54:27Z
+- carried by: Malaysiakini
+- link: https://www.malaysiakini.com/news/917512-air-force-lt-colonel-remanded-for-6-days-over-alleged-drug-syndicate-bribes
+- photo: https://s.malaysiakini.com/i/UUZgxkaZTpv3kjwnGsay_xWpvQw=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2022/01/9c33e792c1e96d0f70a1b45cb575dd90.jpg
+- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Syndicate suspected of using military assets to move narcotics to Sabah and beyond.
+
+### 6. As politicians bicker, royal influence grows
 - key: `49b9f19450ec5395`
 - source: Malaysiakini (ground), beat World & Underreported, published 2026-12-31T05:42:56Z
 - carried by: Malaysiakini
@@ -105,7 +115,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The year 2026 sees monarchs flexing royal muscle on various issues, raising constitutional arguments.
 
-### 6. Judge rejects Google, Meta, TikTok bid to block California youth social media law
+### 7. Judge rejects Google, Meta, TikTok bid to block California youth social media law
 - key: `6a674984e23e4c73`
 - source: Rappler (ground), beat World & Underreported, published 2026-12-31T03:23:56Z
 - carried by: Rappler
@@ -115,7 +125,17 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The judge ruled that the companies' arguments against the law did not demonstrate a violation of free speech protections, emphasizing that the law aims to protect children rather than infringe on parental rights
 
-### 7. Appeal court reserves judgement in SDP appeals over 2027 presidential ticket
+### 8. Ogun 2027: Adebutu vows to challenge appeal court judgement on PDP ticket
+- key: `353fc046d766b247`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-30T20:35:42Z
+- carried by: Premium Times
+- link: https://www.premiumtimesng.com/news/top-news/935890-ogun-2027-adebutu-vows-to-challenge-appeal-court-judgement-on-pdp-ticket.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2023/05/ElfMa7XXIAAwpvp-e1791691590420.jpeg
+- rule score: 10 (tier +4, controversy words +2, few outlets +2, fresh +1, photo +1)
+- status: Unconfirmed until checked
+- text: Mr Adebutu said the legal battle would proceed to the Supreme Court. The post Ogun 2027: Adebutu vows to challenge appeal court judgement on PDP ticket appeared first on Premium Times Nigeria .
+
+### 9. Appeal court reserves judgement in SDP appeals over 2027 presidential ticket
 - key: `67c1cea2a5ccb64f`
 - source: Premium Times (ground), beat World & Underreported, published 2026-12-30T15:22:15Z
 - carried by: Premium Times
@@ -125,17 +145,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The Court of Appeal reserved judgement on Wednesday, after lawyers to the parties to the SDP presidential ticket dispute adopted their briefs of argument. The post Appeal court reserves judgement in SDP appeals over 2027 presidential ticket appeared first on Premium Times Nigeria .
 
-### 8. Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show
-- key: `2e804bc60da30a38`
-- source: Rappler (ground), beat World & Underreported, published 2026-12-30T08:08:27Z
-- carried by: Rappler
-- link: https://www.rappler.com/technology/features/former-openai-anthropic-researchers-detail-effort-lower-safety-standards/
-- photo: https://www.rappler.com/tachyon/2026/10/anthropic-scaled.jpg
-- rule score: 10 (tier +4, hidden words +1, controversy words +1, few outlets +2, fresh +1, photo +1)
-- status: Unconfirmed until checked
-- text: AI companies face serious safety allegations as state attorneys general file declarations revealing reckless practices and inadequate safeguards in the development of advanced models, prompting calls for independent oversight
-
-### 9. Justice Department Challenges California Laws Restricting Federal Law Enforcement Operations
+### 10. Justice Department Challenges California Laws Restricting Federal Law Enforcement Operations
 - key: `69042f7314e499c1`
 - source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-30T12:00:00Z
 - carried by: U.S. Department of Justice
@@ -145,7 +155,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Today, the Department of Justice filed a lawsuit against the State of California, Governor Gavin Newsom, and Attorney General Rob Bonta to challenge six recently enacted laws that restrict federal law enforcement in the state: AB 1650, AB 2760, SB 747, SB 873, SB 937, and AB 1807. The filing follows the Department’s successful challenge to SB 627 (the federal law enforcement mask ban) and SB 805 (the federal law enforcement identification requirement). On November 17, 2026, a federal court permanently enjoined California from enforcing provisions of both laws against federal officers.
 
-### 10. Can Sanctions on Israel Stop Illegal West Bank Settlements?
+### 11. Can Sanctions on Israel Stop Illegal West Bank Settlements?
 - key: `6cf487d069cb6924`
 - source: The Intercept (investigative), beat Money & Power, published 2026-12-29T11:00:00Z
 - carried by: The Intercept
@@ -155,7 +165,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Sanctions on Israeli settlements in the occupied West Bank have shown early signs of success. The Eisenkot government presents a new test. The post Can Sanctions on Israel Stop Illegal West Bank Settlements? appeared first on The Intercept .
 
-### 11. Department of Justice Secures Denaturalization of Kenya-Born Former Marine Discharged for Possessing Indecent Images of Minors
+### 12. Department of Justice Secures Denaturalization of Kenya-Born Former Marine Discharged for Possessing Indecent Images of Minors
 - key: `8b4999b62acc048a`
 - source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-30T12:00:00Z
 - carried by: U.S. Department of Justice
@@ -165,7 +175,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The U.S. District Court for the Western District of Kentucky has entered an order revoking the U.S. citizenship of Abdallah Osman Sheikh, who naturalized based on his service in the U.S. Marine Corps, but who was discharged under other than honorable conditions after possessing nude images of minors.
 
-### 12. Illegal Alien from Belize Charged With Illegally Possessing Firearm After Shooting a Woman Multiple Times in Southern Nevada
+### 13. Illegal Alien from Belize Charged With Illegally Possessing Firearm After Shooting a Woman Multiple Times in Southern Nevada
 - key: `b0a111c53c30dedb`
 - source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-30T12:00:00Z
 - carried by: U.S. Department of Justice
@@ -175,7 +185,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: An illegal alien from Belize was charged today with illegally possessing a firearm after shooting a woman three times at close range in the back as she fled from him in fear.
 
-### 13. Venezuelan Businessman with Ties to Maduro Regime Arrested by Homeland Security Task Force on Money Laundering Charges Involving Venezuelan Food Contracts and Oil
+### 14. Venezuelan Businessman with Ties to Maduro Regime Arrested by Homeland Security Task Force on Money Laundering Charges Involving Venezuelan Food Contracts and Oil
 - key: `be3d4a7c9860a119`
 - source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-29T12:00:00Z
 - carried by: U.S. Department of Justice
@@ -185,37 +195,17 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Walid Badih El Hage, 38, a Venezuelan businessman with ties to ousted dictator Nicolás Maduro’s regime, made his initial appearance in federal court in Miami to face charges stemming from his alleged role in a sprawling international money laundering conspiracy.
 
-### 14. An Einstein Award, a hidden death revealed, 70,000: A look back at 2026
+### 15. An Einstein Award, a hidden death revealed, 70,000: A look back at 2026
 - key: `1f1ae6acc543b06e`
 - source: Retraction Watch (independent), beat Science & Tech, published 2026-12-30T21:49:29Z
 - carried by: Retraction Watch
 - link: https://retractionwatch.com/2026/12/30/einstein-award-hidden-death-revealed-70000-retractions-look-back-at-2026/
 - photo: https://retractionwatch.com/wp-content/uploads/2026/12/rw-2026-year-in-review.jpg
-- rule score: 9 (tier +2, hidden words +1, controversy words +1, few outlets +2, fresh +2, photo +1)
+- rule score: 8 (tier +2, hidden words +1, controversy words +1, few outlets +2, fresh +1, photo +1)
 - status: Unconfirmed until checked
 - text: In years past, our annual roundup has focused on the biggest Retraction Watch stories of the year. We’ve had some great ones, and we’ll get to them shortly. But our proudest moments this year span the projects of The Center for Scientific Integrity — including a big award recognizing the past and ongoing work of … Continue reading An Einstein Award, a hidden death revealed, 70,000: A look back at 2026
 
-### 15. “Are You Kidding Me?”: Fetterman, Only Dem Who Supports Iran War, Gets Boost From Schumer
-- key: `3bbbb6942c6ecc83`
-- source: The Intercept (investigative), beat Money & Power, published 2026-12-30T22:10:27Z
-- carried by: The Intercept
-- link: https://theintercept.com/2026/12/30/fetterman-schumer-senate-foreign-relations-israel-iran-war/
-- photo: https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2308585822-e1798657454581.jpg?fit=5342%2C2670
-- rule score: 8 (tier +3, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: The Blue Tsunami rode Democrats’ anti-war sentiment — but Chuck Schumer is making committee appointments like it didn’t happen. The post “Are You Kidding Me?”: Fetterman, Only Dem Who Supports Iran War, Gets Boost From Schumer appeared first on The Intercept .
-
-### 16. AI Boosters Would Rather Not Discuss AI Slurping the Marrow Out of Humanity
-- key: `eb979509f8cab079`
-- source: The Intercept (investigative), beat Money & Power, published 2026-12-30T21:41:29Z
-- carried by: The Intercept
-- link: https://theintercept.com/2026/12/30/ai-alexandr-wang-slurp-marrow-humanity/
-- photo: https://theintercept.com/wp-content/uploads/2026/12/AP26266839972577-e1798655921110.jpg?fit=5570%2C2785
-- rule score: 8 (tier +3, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: The tech world rallied to back Meta AI chief Alexandr Wang, who predicted AI would hollow out society, leaving it “as a dry bone.” The post AI Boosters Would Rather Not Discuss AI Slurping the Marrow Out of Humanity appeared first on The Intercept .
-
-### 17. Hundreds of Dogs to be Treated After Court Orders Iowa Dog Breeder to Obtain Attending Veterinarian
+### 16. Hundreds of Dogs to be Treated After Court Orders Iowa Dog Breeder to Obtain Attending Veterinarian
 - key: `fff81c65e986ee8e`
 - source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-30T12:00:00Z
 - carried by: U.S. Department of Justice
@@ -224,6 +214,16 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - rule score: 8 (tier +3, controversy words +1, few outlets +2, fresh +1, photo +1)
 - status: Unconfirmed until checked
 - text: 
+
+### 17. National Fraud Enforcement Division Delivers Landmark First-Year Results
+- key: `f1f4b1698d28bf7f`
+- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-30T12:00:00Z
+- carried by: U.S. Department of Justice
+- link: https://www.justice.gov/opa/pr/national-fraud-enforcement-division-delivers-landmark-first-year-results
+- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
+- rule score: 8 (tier +3, controversy words +1, few outlets +2, fresh +1, photo +1)
+- status: Unconfirmed until checked
+- text: The Justice Department today announced the National Fraud Enforcement Division’s 2026 enforcement results.
 
 ### 18. Justice Department Secures Revocation of U.S. Citizenship of Convicted Cuban Spy
 - key: `9d2dd21ce309071f`
@@ -245,27 +245,17 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The immortal jellyfish is able to transform from an adult “medusa” back to juvenile “polyps” through a unique mechanism called reverse organismal transmorphosis, according to a new study.
 
-### 20. Study on lifeguard attention retracted, as publishers investigate author’s other work
-- key: `46ca5e10e48ba373`
-- source: Retraction Watch (independent), beat Science & Tech, published 2026-12-30T10:00:00Z
-- carried by: Retraction Watch
-- link: https://retractionwatch.com/2026/12/30/lifeguard-attention-study-benjamin-sharpe-retracted-publishers-investigate-other-work/
-- photo: https://retractionwatch.com/wp-content/uploads/2026/12/pexels-marlon-trottmann-3904660-5843493-lifeguards.jpg
-- rule score: 7 (tier +2, controversy words +1, few outlets +2, fresh +1, photo +1)
-- status: Unconfirmed until checked
-- text: In August of this year, an attentive reader noticed some numbers in a 2024 paper on lifeguarding didn’t match up with the written conclusions. The study, published in Europe’s Journal of Psychology by cognitive scientist Benjamin Sharpe and other researchers at the University of Chichester in England, found experienced lifeguards keep their gazes fixed longer … Continue reading Study on lifeguard attention retracted, as publishers investigate author’s other work
-
-### 21. A Private School Network Created Its Own Accreditor. It’s Now Unlocked Millions in Taxpayer Dollars.
-- key: `020de622698beb53`
-- source: ProPublica (investigative), beat Money & Power, published 2026-12-30T11:00:00Z
+### 20. I Investigated Child Deaths in a Faith-Healing Sect. Oregon Offers One Way to Prevent Them.
+- key: `b415d04c2b319b26`
+- source: ProPublica (investigative), beat Money & Power, published 2026-12-31T10:00:00Z
 - carried by: ProPublica
-- link: https://www.propublica.org/article/private-schools-accreditation-conflicts-acton-academies
-- photo: https://www.propublica.org/wp-content/uploads/2026/11/20261111-Gordon-vouchers-accreditation-featured_preview_maxWidth_3000_maxHeight_3000_ppi_72_embedColorProfile_true_quality_95.jpg?resize=2000,1333
-- rule score: 7 (tier +3, few outlets +2, fresh +1, photo +1)
+- link: https://www.propublica.org/article/faith-healing-child-deaths-oregon-idaho
+- photo: https://www.propublica.org/wp-content/uploads/2026/09/20260917-Gordon-faith-healing-OR-solutions-featured_maxHeight_3000_maxWidth_3000.jpg?resize=2000,1333
+- rule score: 8 (tier +3, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
-- text: The post A Private School Network Created Its Own Accreditor. It’s Now Unlocked Millions in Taxpayer Dollars. appeared first on ProPublica .
+- text: The post I Investigated Child Deaths in a Faith-Healing Sect. Oregon Offers One Way to Prevent Them. appeared first on ProPublica .
 
-### 22. Sure looks like insider trading
+### 21. Sure looks like insider trading
 - key: `580c9eb2349fb72b`
 - source: 404 Media (investigative), beat Science & Tech, published 2026-12-29T15:22:03Z
 - carried by: 404 Media
@@ -275,7 +265,37 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: A bunch of fresh Polymarket accounts made bets on the U.S. striking Cuba. What amazing timing.
 
-### 23. The Millionaire Workers at the Heart of the Country’s Highest-Profile Labor Battle
+### 22. “Are You Kidding Me?”: Fetterman, Only Dem Who Supports Iran War, Gets Boost From Schumer
+- key: `3bbbb6942c6ecc83`
+- source: The Intercept (investigative), beat Money & Power, published 2026-12-30T22:10:27Z
+- carried by: The Intercept
+- link: https://theintercept.com/2026/12/30/fetterman-schumer-senate-foreign-relations-israel-iran-war/
+- photo: https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2308585822-e1798657454581.jpg?fit=5342%2C2670
+- rule score: 7 (tier +3, few outlets +2, fresh +1, photo +1)
+- status: Unconfirmed until checked
+- text: The Blue Tsunami rode Democrats’ anti-war sentiment — but Chuck Schumer is making committee appointments like it didn’t happen. The post “Are You Kidding Me?”: Fetterman, Only Dem Who Supports Iran War, Gets Boost From Schumer appeared first on The Intercept .
+
+### 23. AI Boosters Would Rather Not Discuss AI Slurping the Marrow Out of Humanity
+- key: `eb979509f8cab079`
+- source: The Intercept (investigative), beat Money & Power, published 2026-12-30T21:41:29Z
+- carried by: The Intercept
+- link: https://theintercept.com/2026/12/30/ai-alexandr-wang-slurp-marrow-humanity/
+- photo: https://theintercept.com/wp-content/uploads/2026/12/AP26266839972577-e1798655921110.jpg?fit=5570%2C2785
+- rule score: 7 (tier +3, few outlets +2, fresh +1, photo +1)
+- status: Unconfirmed until checked
+- text: The tech world rallied to back Meta AI chief Alexandr Wang, who predicted AI would hollow out society, leaving it “as a dry bone.” The post AI Boosters Would Rather Not Discuss AI Slurping the Marrow Out of Humanity appeared first on The Intercept .
+
+### 24. A Private School Network Created Its Own Accreditor. It’s Now Unlocked Millions in Taxpayer Dollars.
+- key: `020de622698beb53`
+- source: ProPublica (investigative), beat Money & Power, published 2026-12-30T11:00:00Z
+- carried by: ProPublica
+- link: https://www.propublica.org/article/private-schools-accreditation-conflicts-acton-academies
+- photo: https://www.propublica.org/wp-content/uploads/2026/11/20261111-Gordon-vouchers-accreditation-featured_preview_maxWidth_3000_maxHeight_3000_ppi_72_embedColorProfile_true_quality_95.jpg?resize=2000,1333
+- rule score: 7 (tier +3, few outlets +2, fresh +1, photo +1)
+- status: Unconfirmed until checked
+- text: The post A Private School Network Created Its Own Accreditor. It’s Now Unlocked Millions in Taxpayer Dollars. appeared first on ProPublica .
+
+### 25. The Millionaire Workers at the Heart of the Country’s Highest-Profile Labor Battle
 - key: `96c80d4cc443808c`
 - source: The Intercept (investigative), beat Money & Power, published 2026-12-30T11:00:00Z
 - carried by: The Intercept
@@ -285,7 +305,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: In the MLB lockout, the players are facing down even wealthier owners who want to implement a salary cap and break the union. The post The Millionaire Workers at the Heart of the Country’s Highest-Profile Labor Battle appeared first on The Intercept .
 
-### 24. Pentagon Admits U.S. Troops in Cuba Were Living in Squalor Before Attack
+### 26. Pentagon Admits U.S. Troops in Cuba Were Living in Squalor Before Attack
 - key: `b946391e21732b5f`
 - source: The Intercept (investigative), beat Money & Power, published 2026-12-29T23:30:48Z
 - carried by: The Intercept
@@ -295,7 +315,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: A U.S. defense official told The Intercept that War Secretary Pete Hegseth needs “to get his own house in order.” The post Pentagon Admits U.S. Troops in Cuba Were Living in Squalor Before Attack appeared first on The Intercept .
 
-### 25. Florida Man Pleads Guilty to Sexually Exploiting a Child Online While Working in Antarctica
+### 27. Florida Man Pleads Guilty to Sexually Exploiting a Child Online While Working in Antarctica
 - key: `7c15d247b4724cdb`
 - source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-30T12:00:00Z
 - carried by: U.S. Department of Justice
@@ -305,7 +325,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Justin Vancott-Harnish, 30, of St. Cloud, Florida, pleaded guilty today to sexually exploiting a child over the internet while he was working as a U.S. Antarctic Program subcontract employee.
 
-### 26. Life After Dilley: A Mom and Her Daughter Spent 50 Days in Detention. Once Home, They Still Didn’t Feel Free.
+### 28. Life After Dilley: A Mom and Her Daughter Spent 50 Days in Detention. Once Home, They Still Didn’t Feel Free.
 - key: `6dd8dd421cf40b96`
 - source: ProPublica (investigative), beat Money & Power, published 2026-12-29T11:00:00Z
 - carried by: ProPublica
@@ -315,35 +335,15 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The post Life After Dilley: A Mom and Her Daughter Spent 50 Days in Detention. Once Home, They Still Didn’t Feel Free. appeared first on ProPublica .
 
-### 27. National Fraud Enforcement Division Delivers Landmark First-Year Results
-- key: `f1f4b1698d28bf7f`
-- source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-30T12:00:00Z
-- carried by: U.S. Department of Justice
-- link: https://www.justice.gov/opa/pr/national-fraud-enforcement-division-delivers-landmark-first-year-results
-- photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
-- rule score: 8 (tier +3, controversy words +1, few outlets +2, fresh +1, photo +1)
-- status: Unconfirmed until checked
-- text: The Justice Department today announced the National Fraud Enforcement Division’s 2026 enforcement results.
-
-### 28. Group says legal interference blocked retraction of fourth paper by Monash economist
-- key: `1381b1792e7042d5`
-- source: Retraction Watch (independent), beat Science & Tech, published 2026-12-29T10:00:00Z
+### 29. Study on lifeguard attention retracted, as publishers investigate author’s other work
+- key: `46ca5e10e48ba373`
+- source: Retraction Watch (independent), beat Science & Tech, published 2026-12-30T10:00:00Z
 - carried by: Retraction Watch
-- link: https://retractionwatch.com/2026/12/29/group-says-legal-interference-blocked-retraction-monash-economist-asad-islam/
-- photo: https://retractionwatch.com/wp-content/uploads/2026/12/m_cover-review-of-economics-and-statistics-main.png
+- link: https://retractionwatch.com/2026/12/30/lifeguard-attention-study-benjamin-sharpe-retracted-publishers-investigate-other-work/
+- photo: https://retractionwatch.com/wp-content/uploads/2026/12/pexels-marlon-trottmann-3904660-5843493-lifeguards.jpg
 - rule score: 6 (tier +2, controversy words +1, few outlets +2, photo +1)
 - status: Unconfirmed until checked
-- text: A developmental economist whose work has been criticized by a replication effort has notched a third retraction for “data discrepancies” and “implausible patterns” in his publications. A fourth paper slated for retraction was spared, the replication team says, after lawyers intervened. Asad Islam’s research has long promised cheap and easy fixes to weighty challenges in … Continue reading Group says legal interference blocked retraction of fourth paper by Monash economist
-
-### 29. Some Parents Are Rejecting the Vitamin K Shot and Choosing Unapproved Drops. We Tested Them.
-- key: `0fbd9074f9ec44d3`
-- source: ProPublica (investigative), beat Money & Power, published 2026-12-29T10:30:00Z
-- carried by: ProPublica
-- link: https://www.propublica.org/article/vitamin-k-drops-testing
-- photo: https://www.propublica.org/wp-content/uploads/2026/12/26-09-18_Etheredge_VitaminK_-117-SOCIAL_maxHeight_3000_maxWidth_3000.jpg?w=1200
-- rule score: 6 (tier +3, few outlets +2, photo +1)
-- status: Unconfirmed until checked
-- text: The post Some Parents Are Rejecting the Vitamin K Shot and Choosing Unapproved Drops. We Tested Them. appeared first on ProPublica .
+- text: In August of this year, an attentive reader noticed some numbers in a 2024 paper on lifeguarding didn’t match up with the written conclusions. The study, published in Europe’s Journal of Psychology by cognitive scientist Benjamin Sharpe and other researchers at the University of Chichester in England, found experienced lifeguards keep their gazes fixed longer … Continue reading Study on lifeguard attention retracted, as publishers investigate author’s other work
 
 ### 30. Meeting the Moment: A Better Internet, Not a Smaller One
 - key: `495c660012701135`

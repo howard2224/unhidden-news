@@ -334,6 +334,231 @@
       "story_published": null,
       "story_stretch": null
     },
+    "1054": {
+      "article_basis": null,
+      "article_published": null,
+      "pick_day": "2026-12-31",
+      "pick_day_basis": "record picked_date",
+      "story_basis": null,
+      "story_published": null,
+      "story_stretch": null
+    },
+    "1056": {
+      "article_basis": null,
+      "article_published": null,
+      "pick_day": "2026-12-31",
+      "pick_day_basis": "record picked_date",
+      "story_basis": null,
+      "story_published": null,
+      "story_stretch": null
+    },
+    "1058": {
+      "article_basis": null,
+      "article_published": null,
+      "pick_day": "2026-12-30",
+      "pick_day_basis": "record picked_date",
+      "story_basis": "admitted by cycle",
+      "story_published": "2026-12-30",
+      "story_stretch": "overnight"
+    },
+    "1059": {
+      "article_basis": null,
+      "article_published": null,
+      "pick_day": "2026-12-30",
+      "pick_day_basis": "record picked_date",
+      "story_basis": null,
+      "story_published": null,
+      "story_stretch": null
+    },
+    "1060": {
+      "article_basis": null,
+      "article_published": null,
+      "pick_day": "2026-12-31",
+      "pick_day_basis": "record picked_date",
+      "story_basis": null,
+      "story_published": null,
+      "story_stretch": null
+    },
+    "1061": {
+      "article_basis": null,
+      "article_published": null,
+      "pick_day": "2026-12-30",
+      "pick_day_basis": "record picked_date",
+      "story_basis": "admitted by cycle",
+      "story_published": "2026-12-30",
+      "story_stretch": "overnight"
+    },
+    "1062": {
+      "article_basis": "admitted by fast road (order GZ-2026-12-06-0067), riding with its story",
+      "article_published": "2026-12-30",
+      "pick_day": "2026-12-30",
+      "pick_day_basis": "record picked_date",
+      "story_basis": "admitted by fast road (order GZ-2026-12-06-0067)",
+      "story_published": "2026-12-30",
+      "story_stretch": null
+    },
+    "1063": {
+      "article_basis": null,
+      "article_published": null,
+      "pick_day": "2026-12-30",
+      "pick_day_basis": "record picked_date",
+      "story_basis": null,
+      "story_published": null,
+      "story_stretch": null
+    },
+    "1067": {
+      "article_basis": null,
+      "article_published": null,
+      "pick_day": "2026-12-30",
+      "pick_day_basis": "record picked_date",
+      "story_basis": null,
+      "story_published": null,
+      "story_stretch": null
+    },
+    "1069": {
+      "article_basis": null,
+      "article_published": null,
+      "pick_day": "2026-12-30",
+      "pick_day_basis": "record picked_date",
+      "story_basis": null,
+      "story_published": null,
+      "story_stretch": null
+    },
+    "1070": {
+      "article_basis": null,
+      "article_published": null,
+      "pick_day": "2026-12-31",
+      "pick_day_basis": "record picked_date",
+      "story_basis": "admitted by cycle",
+      "story_published": "2026-12-31",
+      "story_stretch": "daytime"
+    },
+    "1072": {
+      "article_basis": "admitted by fast road (order GZ-2026-12-06-0067), riding with its story",
+      "article_published": "2026-12-30",
+      "pick_day": "2026-12-31",
+      "pick_day_basis": "record picked_date",
+      "story_basis": "admitted by fast road (order GZ-2026-12-06-0067)",
+      "story_published": "2026-12-30",
+      "story_stretch": null
+    },
+    "1074": {
+      "article_basis": "admitted by fast road (order GZ-2026-12-06-0067), riding with its story",
+      "article_published": "2026-12-30",
+      "pick_day": "2026-12-31",
+      "pick_day_basis": "record picked_date",
+      "story_basis": "admitted by fast road (order GZ-2026-12-06-0067)",
+      "story_published": "2026-12-30",
+      "story_stretch": null
+    },
+    "1075": {
+      "article_basis": null,
+      "article_published": null,
+      "pick_day": "2026-12-31",
+      "pick_day_basis": "record picked_date",
+      "story_basis": null,
+      "story_published": null,
+      "story_stretch": null
+    },
+    "1083": {
+      "article_basis": "admitted by fast road (order GZ-2026-12-06-0067), riding with its story",
+      "article_published": "2026-12-31",
+      "pick_day": "2026-12-31",
+      "pick_day_basis": "record picked_date",
+      "story_basis": "admitted by fast road (order GZ-2026-12-06-0067)",
+      "story_published": "2026-12-31",
+      "story_stretch": null
+    },
+    "1084": {
+      "article_basis": "admitted by fast road (order GZ-2026-12-06-0067), riding with its story",
+      "article_published": "2026-12-31",
+      "pick_day": "2026-12-31",
+      "pick_day_basis": "record picked_date",
+      "story_basis": "admitted by fast road (order GZ-2026-12-06-0067)",
+      "story_published": "2026-12-31",
+      "story_stretch": null
+    },
+    "1086": {
+      "article_basis": null,
+      "article_published": null,
+      "pick_day": "2026-12-31",
+      "pick_day_basis": "record picked_date",
+      "story_basis": null,
+      "story_published": null,
+      "story_stretch": null
+    },
+    "1087": {
+      "article_basis": null,
+      "article_published": null,
+      "pick_day": "2026-12-31",
+      "pick_day_basis": "record picked_date",
+      "story_basis": null,
+      "story_published": null,
+      "story_stretch": null
+    },
+    "1093": {
+      "article_basis": "admitted by fast road (order GZ-2026-12-06-0067), riding with its story",
+      "article_published": "2026-12-31",
+      "pick_day": "2026-12-31",
+      "pick_day_basis": "record picked_date",
+      "story_basis": "admitted by fast road (order GZ-2026-12-06-0067)",
+      "story_published": "2026-12-31",
+      "story_stretch": null
+    },
+    "1096": {
+      "article_basis": "admitted by cycle, riding with its story",
+      "article_published": "2026-12-31",
+      "pick_day": "2026-12-31",
+      "pick_day_basis": "record picked_date",
+      "story_basis": "admitted by cycle",
+      "story_published": "2026-12-31",
+      "story_stretch": "daytime"
+    },
+    "1098": {
+      "article_basis": null,
+      "article_published": null,
+      "pick_day": "2026-12-31",
+      "pick_day_basis": "record picked_date",
+      "story_basis": null,
+      "story_published": null,
+      "story_stretch": null
+    },
+    "1100": {
+      "article_basis": "admitted by fast road (order GZ-2026-12-06-0067), riding with its story",
+      "article_published": "2026-12-31",
+      "pick_day": "2026-12-31",
+      "pick_day_basis": "record picked_date",
+      "story_basis": "admitted by fast road (order GZ-2026-12-06-0067)",
+      "story_published": "2026-12-31",
+      "story_stretch": null
+    },
+    "1101": {
+      "article_basis": "admitted by fast road (order GZ-2026-12-06-0067), riding with its story",
+      "article_published": "2026-12-31",
+      "pick_day": "2026-12-31",
+      "pick_day_basis": "record picked_date",
+      "story_basis": "admitted by fast road (order GZ-2026-12-06-0067)",
+      "story_published": "2026-12-31",
+      "story_stretch": null
+    },
+    "1102": {
+      "article_basis": "admitted by cycle, riding with its story",
+      "article_published": "2026-12-31",
+      "pick_day": "2026-12-31",
+      "pick_day_basis": "record picked_date",
+      "story_basis": "admitted by cycle",
+      "story_published": "2026-12-31",
+      "story_stretch": "daytime"
+    },
+    "1104": {
+      "article_basis": "admitted by fast road (order GZ-2026-12-06-0067), riding with its story",
+      "article_published": "2026-12-31",
+      "pick_day": "2026-12-31",
+      "pick_day_basis": "record picked_date",
+      "story_basis": "admitted by fast road (order GZ-2026-12-06-0067)",
+      "story_published": "2026-12-31",
+      "story_stretch": null
+    },
     "119": {
       "article_basis": "admitted by cycle, catalogue completion",
       "article_published": "2026-12-03",
@@ -2346,9 +2571,9 @@
       "article_published": null,
       "pick_day": "2026-12-26",
       "pick_day_basis": "record picked_date",
-      "story_basis": null,
-      "story_published": null,
-      "story_stretch": null
+      "story_basis": "admitted by cycle",
+      "story_published": "2026-12-31",
+      "story_stretch": "daytime"
     },
     "774": {
       "article_basis": "admitted by named catch-up, catalogue completion",
@@ -2490,9 +2715,9 @@
       "article_published": null,
       "pick_day": "2026-12-26",
       "pick_day_basis": "record picked_date",
-      "story_basis": null,
-      "story_published": null,
-      "story_stretch": null
+      "story_basis": "admitted by cycle",
+      "story_published": "2026-12-31",
+      "story_stretch": "daytime"
     },
     "812": {
       "article_basis": null,

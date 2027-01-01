@@ -219,6 +219,14 @@ LINK_NOTES_PATH = BUILD_DIR / "source-link-notes.json"
 # measured stay one string. The road and its standing entries
 # are recorded in build/source-cures.md.
 CURES_PATH = BUILD_DIR / "source-cures.json"
+# The page-cure table (2026-12-31, the 19:12 SEO check cure):
+# description wordings for standing pages whose records load
+# from no input slice, keyed by story id in the record-cure
+# overlay's standing shape (meta_description with its source
+# named). The overlay road only reaches loaded records, so
+# these wordings land on the standing page files themselves
+# through the conform step below.
+PAGE_CURES_PATH = BUILD_DIR / "page-cures.json"
 CARDS_REL = "assets/cards"
 # Image resizing (Will's ruling, 2026-12-06: "The images always
 # need resizing."): every photograph placed on the site is
@@ -453,6 +461,28 @@ def picked_only(articles):
 FENCED_IDS = {
     623, 675, 667, 660, 622, 662, 720, 724,
     791, 797, 816, 843, 850, 767, 746, 924, 736,
+}
+
+
+# ------------------------------------------------- retired duplicates
+# RETIRED DUPLICATES (Bolt's desk ruling, 2026-12-31): a story
+# published whole and later ruled the duplicate of a standing
+# story of record retires to a forwarding stub at its own
+# address, leaves the sitemap and the archive, and carries no
+# indexable content of its own. The list stands apart from
+# FENCED_IDS on purpose: the fence bars pick-defect records
+# that never render and whose ledger standing is a defect
+# artifact no census may fail a run on, while a retired
+# duplicate was published in good standing, its ledger entry
+# and slug stand untouched, and the census must fail by name
+# if it ever re-enters a surface or its stub target stops
+# standing. The standing case: article 313, a self-sourced
+# copy of the Lancet codeine retraction standing live as
+# article 89, the story of record; 313's stub points at 89
+# and its self-source defect dies with the stub. Keys are
+# retired ids, values the story of record each forwards to.
+RETIRED_DUPLICATES = {
+    313: 89,
 }
 
 
@@ -3226,6 +3256,13 @@ def masthead_html(current="", total=0, blindspots=0, build_now=None,
     nav_beats = [b for b in NAV_ORDER if standing is None or b in standing]
     items = [("Front Page", "/")] + [(b, beat_href(b)) for b in nav_beats]
     items.append(("Blindspots", "/blindspots/"))
+    # The Archive road (2026-12-31, the 19:12 SEO check cure):
+    # every ledger-standing published page stands linked from
+    # the archive, so a restored page whose record no longer
+    # loads is never an orphan. The label is the one new nav
+    # word the cure carries; it stands named for the Writing
+    # gate in the cure's landing report.
+    items.append(("Archive", "/archive/"))
     nav = "\n".join(
         f'<a href="{href}"{" aria-current=\"page\"" if label == current else ""}>{esc(label)}</a>'
         for label, href in items
@@ -4094,18 +4131,29 @@ def render_story_stub(art):
     with a canonical as a permanent redirect. No schema and no
     masthead stand here: nothing indexable remains at the old
     address."""
+    return render_forwarding_stub(
+        headline_of(art), article_url(art), article_href(art))
+
+
+def render_forwarding_stub(headline, canonical, href):
+    """The forwarding stub's standing shape (MOVE 2,
+    2026-12-03), shared by the retired story address and the
+    retired duplicate (Bolt's desk ruling, 2026-12-31): a
+    canonical link and an instant meta refresh to the page
+    that stands, one visible line naming the story, no
+    schema and no masthead, nothing indexable remaining."""
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{esc(headline_of(art))} \u00b7 Unhidden News</title>
+<title>{esc(headline)} \u00b7 Unhidden News</title>
 <link rel="icon" type="image/x-icon" href="/favicon.ico">
-<link rel="canonical" href="{article_url(art)}">
-<meta http-equiv="refresh" content="0; url={article_href(art)}">
+<link rel="canonical" href="{canonical}">
+<meta http-equiv="refresh" content="0; url={href}">
 </head>
 <body>
-<p>This story moved. Here\u2019s where it lives now: <a href="{article_href(art)}">{esc(headline_of(art))}</a></p>
+<p>This story moved. Here\u2019s where it lives now: <a href="{href}">{esc(headline)}</a></p>
 </body>
 </html>
 """
@@ -4590,6 +4638,210 @@ def render_feed(articles, article_ids=None, ledger_dates=None):
     )
 
 
+_PAGE_CURES = None
+
+
+def load_page_cures():
+    """The page-cure table (build/page-cures.json): description
+    wordings for standing pages whose records load from no
+    input slice, one entry per story in the record-cure
+    overlay's standing shape. Pipeline state in the overlay
+    family's class, read fresh on first use in a run, never
+    written by the build."""
+    global _PAGE_CURES
+    if _PAGE_CURES is None:
+        _PAGE_CURES = {}
+        if PAGE_CURES_PATH.exists():
+            try:
+                doc = json.loads(
+                    PAGE_CURES_PATH.read_text(encoding="utf-8"))
+                if isinstance(doc, dict):
+                    _PAGE_CURES = doc
+            except ValueError:
+                _PAGE_CURES = {}
+    return _PAGE_CURES
+
+
+# The schema author of record, in the exact form the render
+# writes it (json.dumps of the author dict in render_story and
+# render_article), and the retired named form the conform step
+# cures on standing pages.
+AUTHOR_OF_RECORD = (
+    '"author": {"@type": "Organization", "name": "Unhidden News", '
+    f'"url": "{PUBLISHER_URL}"}}')
+AUTHOR_RETIRED_RE = re.compile(
+    r'"author": \{"@type": "Person", "name": "Bolt"[^}]*\}')
+
+
+def conform_restored_page(text, iid, stub_slugs):
+    """The page-level conform (2026-12-31, the 19:12 SEO check
+    cure): a ledger-standing published page whose record no
+    longer loads never re-renders, so furniture cures that
+    landed in the builder never reached its standing file.
+    The 19:12 check read the result whole: 107 restored
+    article pages carrying the retired named schema author,
+    the retired byline and commentary signature beside it,
+    and the old masthead anchor line naming the anchor. This
+    step brings a preserved page's furniture to the standing
+    forms on every run, idempotently, and rewrites the three
+    description slots (meta, og, twitter) where the page-cure
+    table names the story, the road for under-band
+    descriptions on pages no slice can reach. A link to a
+    standing article's retired story address is conformed to
+    the article's canonical address, the one URL shape read
+    at the link. Nothing else on the page moves: the story's
+    own text stands exactly as published."""
+    text = AUTHOR_RETIRED_RE.sub(AUTHOR_OF_RECORD, text)
+    text = text.replace(
+        '<p class="tk-sig">Bolt \u00b7 Gate Zero Agent</p>', "")
+    text = re.sub(
+        r'<p class="anchorline">[^<]*Gate Zero[^<]*</p>',
+        f'<p class="anchorline">{esc(ANCHOR_LINE)}</p>', text)
+    entry = load_page_cures().get(str(iid))
+    if isinstance(entry, dict):
+        wording = " ".join(
+            str(entry.get("meta_description") or "").split())
+        if wording:
+            served = esc(wording)
+            for pat in (
+                    r'(<meta name="description" content=").*?(">)',
+                    r'(<meta property="og:description" content=").*?(">)',
+                    r'(<meta name="twitter:description" content=").*?(">)'):
+                text = re.sub(
+                    pat, lambda m: m.group(1) + served + m.group(2),
+                    text, count=1, flags=re.S)
+    for slug in stub_slugs:
+        text = text.replace(
+            f'href="/stories/{slug}/"', f'href="/articles/{slug}/"')
+        text = text.replace(
+            f'href="{BASE_URL}/stories/{slug}/"',
+            f'href="{BASE_URL}/articles/{slug}/"')
+    return text
+
+
+def harvest_restored_pages(ledger, registry, today, standing_ids,
+                           excluded_ids):
+    """Preserve the ledger-standing published pages the loaded
+    standing set does not carry, read off the tree before the
+    render cleans the page trees (2026-12-31, the 19:12 SEO
+    check cure). The root the cure answers: the render cleans
+    stories/ and articles/ whole and re-renders only the
+    loaded set, so a published page whose record aged out of
+    the pull stood only in the repo, unreachable by every
+    builder cure, while the systemic sitemap cure listed it.
+    A page is preserved where the ledger records it published
+    in the form its file stands in, its slug is the registry
+    slug, and its id stands outside the standing set, the
+    fence, and the settings exclusions. A ledger entry whose
+    page file does not stand in the tree preserves nothing:
+    story 247, ledger-standing and slug-registered with no
+    page in the tree or the repo and no record in the pull,
+    is the standing case, and the sitemap union below skips
+    it on this harvest's word, so the sitemap never points
+    at a page that does not stand. Returns id -> row with the
+    page's form, slug, tree-relative path, and text as found;
+    the conform step runs when the page is written back."""
+    restored = {}
+    for form in ("articles", "stories"):
+        base = SITE_DIR / form
+        if not base.exists():
+            continue
+        for page in sorted(base.glob("*/index.html")):
+            slug = page.parent.name
+            m = re.match(r"^(\d+)-", slug)
+            if not m:
+                continue
+            iid = int(m.group(1))
+            if iid in standing_ids or iid in FENCED_IDS \
+                    or iid in RETIRED_DUPLICATES \
+                    or iid in excluded_ids:
+                continue
+            if registry.get(str(iid)) != slug:
+                continue
+            entry = (ledger.get("stories") or {}).get(str(iid))
+            if ledger_published_form(entry, today) != form:
+                continue
+            restored[iid] = {
+                "form": form,
+                "slug": slug,
+                "rel": f"{form}/{slug}/index.html",
+                "text": page.read_text(encoding="utf-8"),
+            }
+    return restored
+
+
+def page_date_modified(text):
+    """A standing page's own dateModified, read off its schema,
+    or an empty string where none stands."""
+    m = re.search(r'"dateModified": "([^"]+)"', text)
+    return m.group(1) if m else ""
+
+
+def page_headline(text):
+    """A standing page's headline as its h1 carries it, for the
+    archive listing; the title without its site suffix where
+    no h1 stands."""
+    m = re.search(r"<h1[^>]*>(.*?)</h1>", text, re.S)
+    if m:
+        return html.unescape(
+            re.sub(r"<[^>]+>", "", m.group(1))).strip()
+    m = re.search(r"<title>(.*?)</title>", text, re.S)
+    if m:
+        return html.unescape(m.group(1)).rsplit(
+            " \u00b7 Unhidden News", 1)[0].strip()
+    return ""
+
+
+def render_archive(entries, all_articles, settings, build_now):
+    """The Archive page (2026-12-31, the 19:12 SEO check cure):
+    every ledger-standing published page that stands, the
+    loaded standing set and the preserved restored pages
+    alike, linked by its headline in one list, so no published
+    page stands an orphan whatever its record's standing in
+    the pull. Entries arrive as (href, headline, date) rows in
+    listing order. The page's own wording stands in the hub
+    form; the new words it carries stand named for the
+    Writing gate in the cure's landing report."""
+    last_fetched = max(
+        (a.get("fetched_at") or "" for a in all_articles),
+        default="")
+    items = "\n".join(
+        f'<li><a href="{esc(href)}">{esc(headline)}</a>'
+        + (f' <span class="metaline">{esc(date)}</span>'
+           if date else "")
+        + "</li>"
+        for href, headline, date in entries)
+    # The wording as the Writing gate conformed it
+    # (2026-12-31): the pipe title separator of record and
+    # the description naming the full story and the source.
+    title = "Archive | Unhidden News"
+    desc = (
+        "Every story Unhidden News has published, each one "
+        "linked to its full story, with the source named, "
+        "who covered it, and a straight word on what's "
+        "proven."
+    )
+    return f"""<!DOCTYPE html>
+<html lang="en">
+{head_html(title, desc, BASE_URL + "/archive/", "", FRONT_CARD_URL)}
+<body>
+{masthead_html("Archive", 0, 0, build_now, standing_beats(all_articles))}
+<main class="wrap">
+<div class="hub-head">
+{section_head_h1("Archive", "Archive")}
+<p class="countline">{count_noun(len(entries), 'story', 'stories')}</p>
+</div>
+<section class="weave" aria-label="Every published story"><ul>
+{items}
+</ul></section>
+{footer_html(settings["SIGNUP_OPEN"], last_fetched)}
+</main>
+<script src="/assets/site.js"></script>
+</body>
+</html>
+"""
+
+
 def ledger_published_form(entry, today):
     """The canonical form the ledger records for a story as of
     today: "articles" where the article stands published on or
@@ -4609,7 +4861,7 @@ def ledger_published_form(entry, today):
 
 
 def ledger_sitemap_entries(ledger, registry, today, standing_ids,
-                           excluded_ids):
+                           excluded_ids, standing_pages=None):
     """The systemic sitemap cure (Bolt's desk decision,
     2026-12-31): the sitemap writer draws ledger-standing
     published pages from the slug registry and the ledger, so
@@ -4642,7 +4894,21 @@ def ledger_sitemap_entries(ledger, registry, today, standing_ids,
     EXCLUDED_IDS are skipped on the same ground: an id
     deleted everywhere (story 263, Will's order
     GZ-2026-12-08-0003) is never re-listed by any road.
-    Returns (id, loc, lastmod) rows in id order."""
+    Returns (id, loc, lastmod) rows in id order.
+
+    The 19:12 cure of the same day (2026-12-31) adds the
+    standing_pages road: where the caller passes the preserved
+    pages harvest (id -> the page's own dateModified), an
+    entry stands only where its page file stands in the tree,
+    so the sitemap never points at a page that does not stand
+    (story 247: ledger-standing, slug-registered, no page in
+    the tree or the repo, no record in the pull; its address
+    answered 404 live), and its lastmod reads the standing
+    page's own dateModified, so the sitemap and the page state
+    one fact (51 restored pages disagreed by day at the 19:12
+    check, the ledger's admission date against the page's own
+    modified moment). Where no page date stands, the ledger
+    date stands as before."""
     restored = []
     for sid, entry in (ledger.get("stories") or {}).items():
         try:
@@ -4650,6 +4916,7 @@ def ledger_sitemap_entries(ledger, registry, today, standing_ids,
         except (TypeError, ValueError):
             continue
         if iid in standing_ids or iid in FENCED_IDS \
+                or iid in RETIRED_DUPLICATES \
                 or iid in excluded_ids:
             continue
         slug = registry.get(str(iid))
@@ -4658,9 +4925,13 @@ def ledger_sitemap_entries(ledger, registry, today, standing_ids,
         form = ledger_published_form(entry, today)
         if form is None:
             continue
+        if standing_pages is not None and iid not in standing_pages:
+            continue
         lastmod = entry.get(
             "article_published" if form == "articles"
             else "story_published")
+        if standing_pages is not None and standing_pages.get(iid):
+            lastmod = standing_pages[iid]
         restored.append(
             (iid, f"{BASE_URL}/{form}/{slug}/", lastmod))
     restored.sort(key=lambda row: row[0])
@@ -4669,7 +4940,7 @@ def ledger_sitemap_entries(ledger, registry, today, standing_ids,
 
 def render_sitemaps(articles, beats_with_counts, build_now,
                     article_ids=None, ledger_dates=None,
-                    restored_entries=None):
+                    restored_entries=None, archive_lastmod=None):
     article_ids = article_ids or set()
     entries = [(f"{BASE_URL}/", mod_value(articles[0]))]
     for beat in BEAT_ORDER:
@@ -4696,6 +4967,11 @@ def render_sitemaps(articles, beats_with_counts, build_now,
     # and a restored page carries no record to title it.
     for _iid, loc, lastmod in restored_entries or []:
         entries.append((loc, lastmod))
+    if archive_lastmod:
+        # The Archive page (2026-12-31, the 19:12 SEO check
+        # cure) stands in the sitemap beside the hubs, its
+        # lastmod the newest listing it carries.
+        entries.append((f"{BASE_URL}/archive/", archive_lastmod))
     lines = [
         '<?xml version="1.0" encoding="UTF-8"?>',
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
@@ -4907,6 +5183,39 @@ def main():
     else:
         articles, article_ids, cycle = run_admissions(
             picked_all, ledger, build_now, bench=bench)
+    # Retired duplicates struck from the standing set (Bolt's
+    # desk ruling, 2026-12-31): a retired duplicate renders no
+    # page of its own whatever its record's standing in the
+    # pull, so the front page, hubs, feed, archive, and
+    # sitemap all pass it by on the one rule, and its address
+    # holds the forwarding stub written below. Its headline is
+    # read off the standing page before the render cleans the
+    # page trees, for the stub's one visible line; on later
+    # runs the stub itself carries the headline in its title.
+    retired_headlines = {}
+    for _rid in RETIRED_DUPLICATES:
+        _rslug = registry.get(str(_rid))
+        _rform = ledger_published_form(
+            (ledger.get("stories") or {}).get(str(_rid)),
+            build_now.astimezone(CT).strftime("%Y-%m-%d"))
+        if _rslug and _rform:
+            _rpage = SITE_DIR / _rform / _rslug / "index.html"
+            if _rpage.exists():
+                retired_headlines[_rid] = page_headline(
+                    _rpage.read_text(encoding="utf-8"))
+    _retired_struck = [a["id"] for a in articles
+                       if a["id"] in RETIRED_DUPLICATES]
+    if _retired_struck:
+        articles = [a for a in articles
+                    if a["id"] not in RETIRED_DUPLICATES]
+        article_ids = {i for i in article_ids
+                       if i not in RETIRED_DUPLICATES}
+        print(
+            "RETIRED DUPLICATES: "
+            + ", ".join(
+                f"{i} forwards to {RETIRED_DUPLICATES[i]}"
+                for i in _retired_struck)
+            + " (Bolt's desk ruling, 2026-12-31)")
     if not articles:
         print("FAIL: no picked story stands admitted; nothing to render")
         return 1
@@ -4924,6 +5233,24 @@ def main():
     day_arts = day_set_from_ledger(articles, ledger, today_ct)
     day_total = len(day_arts)
     standing_ids = {a["id"] for a in articles}
+    # The preserved restored pages (2026-12-31, the 19:12 SEO
+    # check cure): the ledger-standing published pages the
+    # loaded set does not carry, read off the tree before the
+    # render cleans the page trees, written back conformed
+    # after the standing render, and listed on the Archive
+    # page. The harvest is the sitemap union's standing proof:
+    # an entry whose page does not stand in the tree (story
+    # 247) enters neither the sitemap nor the archive.
+    restored_pages = harvest_restored_pages(
+        ledger, registry, today_ct, standing_ids,
+        settings["EXCLUDED_IDS"])
+    if restored_pages:
+        print(
+            "RESTORED PAGES: "
+            f"{len(restored_pages)} ledger-standing published "
+            "page(s) preserved from the tree and conformed on "
+            "write-back, by id: "
+            + ", ".join(str(i) for i in sorted(restored_pages)))
 
     # The ledger's admission standing per story, keyed by id as
     # the ledger carries it: the last-resort date road for the
@@ -5065,6 +5392,87 @@ def main():
         (blind_dir / "index.html").write_text(
             render_blindspots(blind_arts, articles, settings, build_now,
                               article_ids), encoding="utf-8")
+    # The restored pages written back (2026-12-31, the 19:12
+    # SEO check cure): each preserved page stands again at its
+    # canonical address with its furniture conformed, and the
+    # Archive page lists every ledger-standing published page
+    # that stands, the standing set's canonical pages and the
+    # restored pages alike, newest first on the ledger's
+    # dates, so every published page stands linked at shallow
+    # depth from the front page through the masthead nav.
+    stub_slugs = {a["slug"] for a in articles
+                  if a["id"] in article_ids}
+    for iid in sorted(restored_pages):
+        row = restored_pages[iid]
+        row["text"] = conform_restored_page(
+            row["text"], iid, stub_slugs)
+        out = SITE_DIR / row["rel"]
+        out.parent.mkdir(parents=True, exist_ok=True)
+        out.write_text(row["text"], encoding="utf-8")
+    # The retired duplicates' forwarding stubs (Bolt's desk
+    # ruling, 2026-12-31): each retired address holds the
+    # standing stub shape pointing at the story of record,
+    # written on every run so the stub stands whatever the
+    # record's standing in the pull. The story address holds
+    # the same stub where the canonical form is the article,
+    # so no address roads a reader through a second hop.
+    retired_stub_rels = set()
+    for _rid, _tid in sorted(RETIRED_DUPLICATES.items()):
+        _rslug = registry.get(str(_rid))
+        _tslug = registry.get(str(_tid))
+        if not _rslug or not _tslug:
+            continue
+        _rform = ledger_published_form(
+            (ledger.get("stories") or {}).get(str(_rid)),
+            today_ct) or "articles"
+        _tform = ledger_published_form(
+            (ledger.get("stories") or {}).get(str(_tid)),
+            today_ct) or "articles"
+        _thref = f"/{_tform}/{_tslug}/"
+        _headline = retired_headlines.get(_rid) or page_headline(
+            (SITE_DIR / _tform / _tslug / "index.html").read_text(
+                encoding="utf-8")
+            if (SITE_DIR / _tform / _tslug
+                / "index.html").exists() else "")
+        _stub = render_forwarding_stub(
+            _headline, BASE_URL + _thref, _thref)
+        for _form in {_rform, "stories"}:
+            _out = SITE_DIR / _form / _rslug / "index.html"
+            _out.parent.mkdir(parents=True, exist_ok=True)
+            _out.write_text(_stub, encoding="utf-8")
+            retired_stub_rels.add(f"{_form}/{_rslug}/index.html")
+    archive_rows = []
+    for art in articles:
+        entry = (ledger.get("stories") or {}).get(str(art["id"])) or {}
+        when = entry.get("article_published") \
+            if art["id"] in article_ids else None
+        when = when or entry.get("story_published") or ""
+        archive_rows.append((
+            when, art["id"],
+            f"/{'articles' if art['id'] in article_ids else 'stories'}"
+            f"/{art['slug']}/",
+            headline_of(art), short_date(when)))
+    for iid, row in restored_pages.items():
+        if iid in RETIRED_DUPLICATES:
+            continue
+        entry = (ledger.get("stories") or {}).get(str(iid)) or {}
+        when = entry.get(
+            "article_published" if row["form"] == "articles"
+            else "story_published") or ""
+        archive_rows.append((
+            when, iid, f"/{row['form']}/{row['slug']}/",
+            page_headline(row["text"]), short_date(when)))
+    archive_rows.sort(key=lambda r: (r[0], r[1]), reverse=True)
+    archive_dir = SITE_DIR / "archive"
+    if archive_dir.exists():
+        shutil.rmtree(archive_dir)
+    archive_dir.mkdir(parents=True)
+    (archive_dir / "index.html").write_text(
+        render_archive(
+            [(href, headline, date)
+             for _when, _iid, href, headline, date in archive_rows],
+            articles, settings, build_now), encoding="utf-8")
+    archive_lastmod = archive_rows[0][0] if archive_rows else None
     if settings["SIGNUP_OPEN"]:
         thanks = SITE_DIR / "thanks"
         thanks.mkdir(parents=True, exist_ok=True)
@@ -5088,7 +5496,10 @@ def main():
     # loads in the pull.
     restored_sitemap = ledger_sitemap_entries(
         ledger, registry, today_ct, standing_ids,
-        settings["EXCLUDED_IDS"])
+        settings["EXCLUDED_IDS"],
+        standing_pages={
+            iid: page_date_modified(row["text"])
+            for iid, row in restored_pages.items()})
     if restored_sitemap:
         print(
             "SITEMAP: "
@@ -5099,7 +5510,8 @@ def main():
             + ", ".join(str(i) for i, _loc, _lm in restored_sitemap))
     sitemap, news_sitemap, sitemap_entries, news_count = render_sitemaps(
         articles, beats_with_counts, build_now, article_ids,
-        ledger_dates, restored_entries=restored_sitemap)
+        ledger_dates, restored_entries=restored_sitemap,
+        archive_lastmod=archive_lastmod)
     (SITE_DIR / "sitemap.xml").write_text(sitemap, encoding="utf-8")
     (SITE_DIR / "news-sitemap.xml").write_text(news_sitemap, encoding="utf-8")
     (SITE_DIR / "robots.txt").write_text(render_robots(), encoding="utf-8")
@@ -5411,7 +5823,14 @@ def main():
     if len(registry) < len(articles):
         failures.append("registry-short")
     story_pages = len(list(stories_dir.glob("*/index.html")))
-    if story_pages != len(articles):
+    _restored_story_pages = sum(
+        1 for row in restored_pages.values()
+        if row["form"] == "stories")
+    _retired_story_stubs = sum(
+        1 for rel in retired_stub_rels
+        if rel.startswith("stories/"))
+    if story_pages != len(articles) + _restored_story_pages \
+            + _retired_story_stubs:
         failures.append(f"story-pages-{story_pages}-of-{len(articles)}")
 
     # The image fit census (the fit cure of 2026-12-05, restored
@@ -5522,7 +5941,8 @@ def main():
     # a fenced id's name (the fence, 2026-12-25), and the
     # writer excludes fenced ids whole, so the count checks
     # above are the guard that catches such an entry.
-    _sitemap_exempt = {f"{BASE_URL}/", f"{BASE_URL}/blindspots/"}
+    _sitemap_exempt = {f"{BASE_URL}/", f"{BASE_URL}/blindspots/",
+                       f"{BASE_URL}/archive/"}
     _sitemap_exempt.update(beat_url(b) for b in BEAT_ORDER)
     _slug_to_id = {slug: int(sid) for sid, slug in registry.items()}
     _sitemap_locs = re.findall(r"<loc>([^<]+)</loc>", sitemap)
@@ -5543,6 +5963,103 @@ def main():
                     (ledger.get("stories") or {}).get(str(_iid)),
                     today_ct) != _m.group(1):
             failures.append(f"sitemap-entry-unmapped:{_loc}")
+    # The sitemap standing checks (2026-12-31, the 19:12 SEO
+    # check cure): every sitemap entry's page stands in the
+    # tree, so the sitemap never points at a page that does
+    # not stand (story 247 answered 404 live from the union),
+    # and every entry whose page carries a dateModified
+    # agrees with that page by day, so the sitemap and the
+    # page state one fact (51 restored pages disagreed at the
+    # check). Both fail by name.
+    for _loc, _lastmod in re.findall(
+            r"<url><loc>([^<]+)</loc>"
+            r"(?:<lastmod>([^<]*)</lastmod>)?</url>", sitemap):
+        if not _loc.startswith(BASE_URL + "/"):
+            continue
+        _rel = _loc[len(BASE_URL) + 1:]
+        _rel = (_rel + "index.html") if _rel.endswith("/") \
+            or not _rel else _rel
+        if _rel == "index.html":
+            _page = SITE_DIR / "index.html"
+        else:
+            _page = SITE_DIR / _rel
+        if not _page.exists():
+            failures.append(f"sitemap-entry-page-missing:{_loc}")
+            continue
+        _dmod = page_date_modified(
+            _page.read_text(encoding="utf-8"))
+        if _dmod and _lastmod and _dmod[:10] != _lastmod[:10]:
+            failures.append(
+                f"sitemap-lastmod-dateModified-disagree:{_loc}")
+    # The retired-duplicate census (Bolt's desk ruling,
+    # 2026-12-31): a retired duplicate stands in neither the
+    # sitemap nor the archive, its address holds the
+    # forwarding stub to the story of record with nothing
+    # indexable of its own, and the stub target stands. Each
+    # failure names the retired id.
+    _archive_text = ""
+    _archive_path = SITE_DIR / "archive" / "index.html"
+    if _archive_path.exists():
+        _archive_text = _archive_path.read_text(encoding="utf-8")
+    for _rid, _tid in sorted(RETIRED_DUPLICATES.items()):
+        _rslug = registry.get(str(_rid))
+        _tslug = registry.get(str(_tid))
+        if not _rslug or not _tslug:
+            failures.append(f"{_rid}:retired-slug-missing")
+            continue
+        if any(f"/{_rslug}/" in loc for loc in _sitemap_locs):
+            failures.append(f"{_rid}:retired-in-sitemap")
+        if f'href="/articles/{_rslug}/"' in _archive_text \
+                or f'href="/stories/{_rslug}/"' in _archive_text:
+            failures.append(f"{_rid}:retired-in-archive")
+        _tform = ledger_published_form(
+            (ledger.get("stories") or {}).get(str(_tid)),
+            today_ct) or "articles"
+        _thref = f"/{_tform}/{_tslug}/"
+        if not (SITE_DIR / _tform / _tslug
+                / "index.html").exists():
+            failures.append(f"{_rid}:retired-target-not-standing")
+        for _rel in sorted(retired_stub_rels):
+            if f"/{_rslug}/" not in _rel:
+                continue
+            _stext = (SITE_DIR / _rel).read_text(
+                encoding="utf-8")
+            if f'<link rel="canonical" href="{BASE_URL}{_thref}">' \
+                    not in _stext:
+                failures.append(f"{_rid}:retired-stub-canonical")
+            if f'content="0; url={_thref}"' not in _stext:
+                failures.append(f"{_rid}:retired-stub-refresh")
+            if "application/ld+json" in _stext \
+                    or 'name="description"' in _stext:
+                failures.append(f"{_rid}:retired-stub-indexable")
+    # The page-cure table census (2026-12-31, the 19:12 SEO
+    # check cure, Addition A): every table entry names a page
+    # that stands, and that page carries the table wording in
+    # its meta, og, and twitter description slots, in band at
+    # 150 to 160 served characters. Fails by name.
+    for _sid, _entry in sorted(load_page_cures().items()):
+        _wording = " ".join(str(
+            (_entry or {}).get("meta_description") or "").split()) \
+            if isinstance(_entry, dict) else ""
+        _slug = registry.get(_sid)
+        _form = ledger_published_form(
+            (ledger.get("stories") or {}).get(_sid), today_ct)
+        _page = (SITE_DIR / _form / _slug / "index.html") \
+            if _slug and _form else None
+        if _page is None or not _page.exists():
+            failures.append(f"page-cure-page-missing:{_sid}")
+            continue
+        if not 150 <= len(esc(_wording)) <= 160:
+            failures.append(f"page-cure-out-of-band:{_sid}")
+        _ptext = _page.read_text(encoding="utf-8")
+        for _pat in (
+                r'<meta name="description" content="(.*?)">',
+                r'<meta property="og:description" content="(.*?)">',
+                r'<meta name="twitter:description" content="(.*?)">'):
+            _sm = re.search(_pat, _ptext, re.S)
+            if _sm is None or _sm.group(1) != esc(_wording):
+                failures.append(f"page-cure-slot-mismatch:{_sid}")
+                break
 
     # Picked-set filter census: an unpicked story renders nowhere (no
     # story page, no card or link on the index or a hub, no feed item,
@@ -5571,7 +6088,15 @@ def main():
         if art["id"] in FENCED_IDS:
             continue
         link = f'/stories/{art["slug"]}/'
-        if (stories_dir / art["slug"]).exists():
+        # A ledger-standing published page stands by the
+        # ledger's right whether or not its record loads
+        # picked (the preserved restored pages, 2026-12-31);
+        # only the page-presence line is exempt, and only
+        # where the ledger records the publication.
+        if (stories_dir / art["slug"]).exists() \
+                and ledger_published_form(
+                    (ledger.get("stories") or {}).get(
+                        str(art["id"])), today_ct) is None:
             failures.append(f'{art["id"]}:unpicked-page-present')
         if link in index_text:
             failures.append(f'{art["id"]}:unpicked-on-index')
@@ -5698,7 +6223,11 @@ def main():
             continue
         link = f'/stories/{art["slug"]}/'
         alink = article_href(art)
-        if (stories_dir / art["slug"]).exists() or (articles_dir / art["slug"]).exists():
+        if ((stories_dir / art["slug"]).exists()
+                or (articles_dir / art["slug"]).exists()) \
+                and ledger_published_form(
+                    (ledger.get("stories") or {}).get(
+                        str(art["id"])), today_ct) is None:
             failures.append(f'{art["id"]}:unadmitted-page-present')
         if link in index_text or alink in index_text:
             failures.append(f'{art["id"]}:unadmitted-on-index')
@@ -5728,7 +6257,14 @@ def main():
     # one URL shape (MOVE 2, 2026-12-03): the story address
     # forwards here, and this page links back nowhere to it.
     article_pages = len(list(articles_dir.glob("*/index.html")))
-    if article_pages != len(article_ids):
+    _restored_article_pages = sum(
+        1 for row in restored_pages.values()
+        if row["form"] == "articles")
+    _retired_article_stubs = sum(
+        1 for rel in retired_stub_rels
+        if rel.startswith("articles/"))
+    if article_pages != len(article_ids) \
+            + _restored_article_pages + _retired_article_stubs:
         failures.append(f"article-pages-{article_pages}-of-{len(article_ids)}")
     if sitemap.count("/articles/") != len(article_ids) \
             + _restored_article:
@@ -6054,6 +6590,13 @@ def main():
         f'/stories/{a["slug"]}/' for a in articles
         if a["id"] in article_ids
     }
+    # The retired duplicates' stubs stand outside the link
+    # graph on the same ground (Bolt's desk ruling,
+    # 2026-12-31); their target's standing is asserted by
+    # the retired census above.
+    stub_keys.update(
+        "/" + rel[: -len("index.html")]
+        for rel in retired_stub_rels)
     page_files = {}
     for p in SITE_DIR.rglob("*.html"):
         rel = p.relative_to(SITE_DIR).as_posix()
@@ -6067,8 +6610,13 @@ def main():
                 and article_href(art) not in page_files):
             failures.append(f'{art["id"]}:stub-target-not-standing')
     edges = {k: set() for k in page_files}
+    _titles = {}
     for key, p in page_files.items():
-        for raw in re.findall(r'href="([^"]+)"', p.read_text(encoding="utf-8")):
+        _ptext = p.read_text(encoding="utf-8")
+        _tm = re.search(r"<title>(.*?)</title>", _ptext, re.S)
+        if _tm:
+            _titles.setdefault(_tm.group(1), []).append(key)
+        for raw in re.findall(r'href="([^"]+)"', _ptext):
             target = _linked_file(raw)
             if target is None:
                 continue
@@ -6092,6 +6640,17 @@ def main():
         frontier = nxt
     weave_unreachable = [k for k in page_files if k not in depth]
     weave_max_depth = max(depth.values()) if depth else 0
+    # Title uniqueness across canonical pages (the
+    # duplicate-title cure, 2026-12-31): two canonical pages
+    # under one title is the duplicate shape the 313 ruling
+    # retired; stubs stand outside page_files and carry the
+    # story's title by design. Fails by title, naming the
+    # pages that share it.
+    for _title, _keys in sorted(_titles.items()):
+        if len(_keys) > 1:
+            failures.append(
+                f"duplicate-title:{_title}:"
+                + ",".join(sorted(_keys)))
     if weave_orphans:
         failures.append(f"weave-orphans-{len(weave_orphans)}")
     if weave_dead_ends:
@@ -6230,7 +6789,7 @@ def main():
     stub_rels = {
         f'stories/{a["slug"]}/index.html' for a in articles
         if a["id"] in article_ids
-    }
+    } | retired_stub_rels
 
     # Item 2: the explainers stand on the homepage only; content
     # opens every other page.
@@ -6450,6 +7009,14 @@ def main():
         "sitemap_entries": sitemap_entries,
         "sitemap_restored_from_ledger": [
             i for i, _loc, _lm in restored_sitemap],
+        "restored_pages_preserved": sorted(restored_pages),
+        "page_cures_applied": sorted(
+            int(s) for s in load_page_cures()
+            if s.isdigit() and int(s) in restored_pages),
+        "archive_entries": len(archive_rows),
+        "retired_duplicates": {
+            str(k): v
+            for k, v in sorted(RETIRED_DUPLICATES.items())},
         "news_sitemap_entries": news_count,
         "feed_items": min(30, len(articles)),
         "registry_size": len(registry),

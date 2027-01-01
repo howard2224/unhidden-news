@@ -1,6 +1,6 @@
-# Unhidden News shortlist 2027-01-01T20:53Z
+# Unhidden News shortlist 2027-01-01T23:30Z
 
-Made 2027-01-01T20:53:09Z by the rules in `pipeline/rules.json` (no AI). 30 of 103 new finds. Full instructions: `PICKS.md` on the `main` branch.
+Made 2027-01-01T23:30:20Z by the rules in `pipeline/rules.json` (no AI). 30 of 97 new finds. Full instructions: `PICKS.md` on the `main` branch.
 
 ## Your job: pick up to 12 stories, best first
 
@@ -65,15 +65,15 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Marshall Freeman, who didn’t disclose his interest in a surveillance tech firm, quietly left his job as Atlanta’s top civilian police official. The post Top Atlanta Police Official Resigns Under Cloud of Corruption Probe appeared first on The Intercept .
 
-### 2. Canadian PM Mark Carney includes Jollibee visit in 2026 highlights
-- key: `0dc876e263d081f0`
-- source: Rappler (ground), beat World & Underreported, published 2027-01-01T09:50:57Z
+### 2. Britain becomes first in Europe to enforce generational tobacco sales ban
+- key: `2f72236c38e3266e`
+- source: Rappler (ground), beat World & Underreported, published 2027-01-01T12:00:00Z
 - carried by: Rappler
-- link: https://www.rappler.com/philippines/canada-prime-minister-mark-carney-jollibee-visit-2026-highlights/
-- photo: https://www.youtube.com/embed/ZJ8JOxbGXnE
+- link: https://www.rappler.com/world/europe/britain-first-country-enforce-generational-tobacco-sales-ban/
+- photo: http://www.rappler.com/tachyon/2027/01/tobacco-file-photo.jpeg
 - rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
-- text: ‘I am now hooked on Jollibee’s, I have to admit,’ says Prime Minister Mark Carney as Canada becomes the fast-food chain’s second-largest export market for Philippine food products
+- text: The Tobacco and Vapes Act effectively raises the legal age for buying tobacco by one year every year from those turning 18 on this New Year's Day
 
 ### 3. Arrests Warrants for Iraq Oil Execs After Audit Reveals $771M Allegedly Lost to Waste and Corruption
 - key: `4fa1b19b10986b36`
@@ -135,77 +135,47 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Reviving the Communist Control Act is Trump's latest brazen effort to intimidate his political enemies, including the DSA. The post Trump Aims McCarthy-Era Law at America’s Political Left appeared first on The Intercept .
 
-### 9. Ranking All the Democrats Definitely, Probably, Maybe Not Running for President
-- key: `f393ea0e38a6b276`
-- source: The Intercept (investigative), beat Money & Power, published 2027-01-01T11:00:00Z
-- carried by: The Intercept
-- link: https://theintercept.com/2027/01/01/ranking-democrats-running-president-2028/
-- photo: https://theintercept.com/wp-content/uploads/2026/12/president-collage-3.jpg?fit=2400%2C1200
-- rule score: 8 (tier +3, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: No one wants to admit their 2028 presidential aspirations too early. But they’re running. The post Ranking All the Democrats Definitely, Probably, Maybe Not Running for President appeared first on The Intercept .
-
-### 10. Support for Capital Punishment Is Waning. What Does That Mean for the Prisoners Left on Death Row?
-- key: `e3dd436e43ab5599`
-- source: ProPublica (investigative), beat Money & Power, published 2027-01-01T10:00:00Z
-- carried by: ProPublica
-- link: https://www.propublica.org/article/death-penalty-future-florida-california
-- photo: https://www.propublica.org/wp-content/uploads/2026/12/GettyImages-1321976162_maxHeight_3000_maxWidth_3000.jpg?resize=2000,1264
-- rule score: 8 (tier +3, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: The post Support for Capital Punishment Is Waning. What Does That Mean for the Prisoners Left on Death Row? appeared first on ProPublica .
-
-### 11. Britain becomes first in Europe to enforce generational tobacco sales ban
-- key: `2f72236c38e3266e`
-- source: Rappler (ground), beat World & Underreported, published 2027-01-01T12:00:00Z
-- carried by: Rappler
-- link: https://www.rappler.com/world/europe/britain-first-country-enforce-generational-tobacco-sales-ban/
-- photo: http://www.rappler.com/tachyon/2027/01/tobacco-file-photo.jpeg
-- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: The Tobacco and Vapes Act effectively raises the legal age for buying tobacco by one year every year from those turning 18 on this New Year's Day
-
-### 12. A Treaty to Ban Nuclear Weapons Takes on the Threat of Artificial Intelligence
-- key: `3a29d0d255be38a1`
-- source: The Intercept (investigative), beat Money & Power, published 2027-01-01T10:00:00Z
-- carried by: The Intercept
-- link: https://theintercept.com/2027/01/01/nuclear-weapons-ban-treaty-ican/
-- photo: https://theintercept.com/wp-content/uploads/2026/12/55683464063_894bb00b39_o-e1798566174187.jpg?fit=6000%2C3000
-- rule score: 8 (tier +3, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: A majority of countries in the world have signed onto a nuclear weapons ban as the U.S. commits to record spending on its arsenal. The post A Treaty to Ban Nuclear Weapons Takes on the Threat of Artificial Intelligence appeared first on The Intercept .
-
-### 13. Pope warns against ‘worship of power’ in New Year homily
+### 9. Pope warns against ‘worship of power’ in New Year homily
 - key: `dc53f19b87d6e423`
 - source: Rappler (ground), beat World & Underreported, published 2027-01-01T11:00:00Z
 - carried by: Rappler
 - link: https://www.rappler.com/world/global-affairs/pope-leo-warning-worship-power-new-year-homily/
 - photo: http://www.rappler.com/tachyon/2027/01/pope-leo.jpeg
-- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+- rule score: 8 (tier +4, few outlets +2, fresh +1, photo +1)
 - status: Unconfirmed until checked
 - text: 'Throughout the world today we feel a profound need for salvation, which neither the worship of power nor the acceleration of technological progress can in any way guarantee,' Pope Leo says
 
-### 14. Hackers race to weaponize recently discovered iOS vulnerabilities, researchers say
+### 10. Hackers race to weaponize recently discovered iOS vulnerabilities, researchers say
 - key: `8c172657330aeb08`
 - source: Rappler (ground), beat World & Underreported, published 2027-01-01T09:59:59Z
 - carried by: Rappler
 - link: https://www.rappler.com/technology/hackers-race-weaponize-downpour-recently-discovered-ios-vulnerabilities/
 - photo: https://www.rappler.com/tachyon/2026/03/IPHONE-SPYWARE-MARCH-19-2026.jpg
-- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+- rule score: 8 (tier +4, few outlets +2, fresh +1, photo +1)
 - status: Unconfirmed until checked
 - text: The 'd0wnpour' exploit, if successfully developed, may affect iPhones not updated to iOS version 27.3, and could lead to attacks delivered via compromised websites, without the need for downloads or clicks, researchers say
 
-### 15. In 2027, higher PhilHealth benefit package for HIV takes effect
+### 11. Canadian PM Mark Carney includes Jollibee visit in 2026 highlights
+- key: `0dc876e263d081f0`
+- source: Rappler (ground), beat World & Underreported, published 2027-01-01T09:50:57Z
+- carried by: Rappler
+- link: https://www.rappler.com/philippines/canada-prime-minister-mark-carney-jollibee-visit-2026-highlights/
+- photo: https://www.youtube.com/embed/ZJ8JOxbGXnE
+- rule score: 8 (tier +4, few outlets +2, fresh +1, photo +1)
+- status: Unconfirmed until checked
+- text: ‘I am now hooked on Jollibee’s, I have to admit,’ says Prime Minister Mark Carney as Canada becomes the fast-food chain’s second-largest export market for Philippine food products
+
+### 12. In 2027, higher PhilHealth benefit package for HIV takes effect
 - key: `f4018efd08bdb51a`
 - source: Rappler (ground), beat World & Underreported, published 2027-01-01T09:15:19Z
 - carried by: Rappler
 - link: https://www.rappler.com/philippines/hiv-higher-philhealth-benefit-package-takes-effect/
 - photo: https://www.rappler.com/tachyon/2027/01/Ending-AIDS-gallery.jpeg
-- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+- rule score: 8 (tier +4, few outlets +2, fresh +1, photo +1)
 - status: Unconfirmed until checked
 - text: The Philippine Health Insurance Corporation increases the annual benefit rate to P58,500, from the previous P30,000
 
-### 16. Rizal Memorial Football Stadium eyes rebirth without erasing history
+### 13. Rizal Memorial Football Stadium eyes rebirth without erasing history
 - key: `0f09e5d0eab89a6b`
 - source: Rappler (ground), beat World & Underreported, published 2027-01-01T08:10:11Z
 - carried by: Rappler
@@ -215,7 +185,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Stadium modernization doesn’t have to erase history — many projects preserve architectural details, historic sites, and cultural ties so landmarks can evolve while still representing their communities
 
-### 17. 'Step down if unable to handle problems' - PAS mulls no-confidence motion
+### 14. 'Step down if unable to handle problems' - PAS mulls no-confidence motion
 - key: `db46850a10b1606d`
 - source: Malaysiakini (ground), beat World & Underreported, published 2027-01-01T06:30:00Z
 - carried by: Malaysiakini
@@ -225,7 +195,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Hadi says party to hold discussions before making a decision.
 
-### 18. 2026: The year the Lopez empire was redrawn
+### 15. 2026: The year the Lopez empire was redrawn
 - key: `cab70914e147f81b`
 - source: Rappler (ground), beat World & Underreported, published 2027-01-01T06:26:44Z
 - carried by: Rappler
@@ -235,7 +205,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The most consequential outcome of the Lopez war is that the cousins no longer have to agree on everything for the businesses their fathers built together to move forward
 
-### 19. S'gor MB race: Anwar has sent candidate's name to palace, says Amirudin
+### 16. S'gor MB race: Anwar has sent candidate's name to palace, says Amirudin
 - key: `8d58313a18f908fe`
 - source: Malaysiakini (ground), beat World & Underreported, published 2027-01-01T06:02:45Z
 - carried by: Malaysiakini
@@ -245,7 +215,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: He hopes successor would sustain state's development momentum.
 
-### 20. Hello, 2027! New Year celebrations around the world, in photos
+### 17. Hello, 2027! New Year celebrations around the world, in photos
 - key: `858df8dbd8742571`
 - source: Rappler (ground), beat World & Underreported, published 2027-01-01T05:13:37Z
 - carried by: Rappler
@@ -255,7 +225,27 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The night skies illuminate as millions worldwide gather to welcome 2027
 
-### 21. Appellate Court Upholds Federal Management Rule for Mexican Gray Wolves
+### 18. It’s time to act. While we still can.
+- key: `897df690de3b3176`
+- source: Rappler (ground), beat World & Underreported, published 2027-01-01T05:00:00Z
+- carried by: Rappler
+- link: https://www.rappler.com/voices/thought-leaders/maria-ressa-response-pope-leo-message-world-day-peace-2026/
+- photo: https://www.youtube.com/embed/fbCN1bri1BA
+- rule score: 8 (tier +4, few outlets +2, fresh +1, photo +1)
+- status: Unconfirmed until checked
+- text: 'The machines that decide what we see are learning to decide who lives or dies,' Nobel laureate Maria Ressa says in her response to Pope Leo XIV’s message for the 60th World Day of Peace
+
+### 19. Utem raid: Deputy minister decries intimidation, varsity cites drug report
+- key: `308bae0859ec0236`
+- source: Malaysiakini (ground), beat World & Underreported, published 2027-01-01T03:33:50Z
+- carried by: Malaysiakini
+- link: https://www.malaysiakini.com/news/917566-utem-raid-deputy-minister-decries-intimidation-varsity-cites-drug-report
+- photo: https://s.malaysiakini.com/i/H3YDVCfZvcambXQ4A4pTnhxiLYw=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/05/e03a9fa8b96ea62f172914f0a639dab6.jpg
+- rule score: 8 (tier +4, few outlets +2, fresh +1, photo +1)
+- status: Unconfirmed until checked
+- text: Striking fear into students an 'outdated approach', Adam says.
+
+### 20. Appellate Court Upholds Federal Management Rule for Mexican Gray Wolves
 - key: `6784e15ab9dda1aa`
 - source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-31T12:00:00Z
 - carried by: U.S. Department of Justice
@@ -265,7 +255,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The U.S. Court of Appeals for the Ninth Circuit today upheld the U.S. Fish and Wildlife Service’s (USFWS) designation of wild Mexican gray wolves in the United States as a “nonessential” population under the Endangered Species Act (ESA). That designation provides USFWS with additional management flexibility that is critical to balancing Mexican wolf recovery with the needs of communities in Arizona and New Mexico, including landowners and livestock producers.
 
-### 22. Earth’s Rotation is Becoming More Unstable, Scientists Discover
+### 21. Earth’s Rotation is Becoming More Unstable, Scientists Discover
 - key: `5c56514eeb46221a`
 - source: 404 Media (investigative), beat Science & Tech, published 2026-12-31T12:00:00Z
 - carried by: 404 Media
@@ -275,17 +265,37 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Scientists used tree rings to reconstruct a proxy of Earth’s rotation rate over the past 500 years, which revealed “an unprecedented intensification” of variation in Earth’s spin.
 
-### 23. An Einstein Award, a hidden death revealed, 70,000: A look back at 2026
-- key: `1f1ae6acc543b06e`
-- source: Retraction Watch (independent), beat Science & Tech, published 2026-12-30T21:49:29Z
-- carried by: Retraction Watch
-- link: https://retractionwatch.com/2026/12/30/einstein-award-hidden-death-revealed-70000-retractions-look-back-at-2026/
-- photo: https://retractionwatch.com/wp-content/uploads/2026/12/rw-2026-year-in-review.jpg
-- rule score: 7 (tier +2, hidden words +1, controversy words +1, few outlets +2, photo +1)
+### 22. Ranking All the Democrats Definitely, Probably, Maybe Not Running for President
+- key: `f393ea0e38a6b276`
+- source: The Intercept (investigative), beat Money & Power, published 2027-01-01T11:00:00Z
+- carried by: The Intercept
+- link: https://theintercept.com/2027/01/01/ranking-democrats-running-president-2028/
+- photo: https://theintercept.com/wp-content/uploads/2026/12/president-collage-3.jpg?fit=2400%2C1200
+- rule score: 7 (tier +3, few outlets +2, fresh +1, photo +1)
 - status: Unconfirmed until checked
-- text: In years past, our annual roundup has focused on the biggest Retraction Watch stories of the year. We’ve had some great ones, and we’ll get to them shortly. But our proudest moments this year span the projects of The Center for Scientific Integrity — including a big award recognizing the past and ongoing work of … Continue reading An Einstein Award, a hidden death revealed, 70,000: A look back at 2026
+- text: No one wants to admit their 2028 presidential aspirations too early. But they’re running. The post Ranking All the Democrats Definitely, Probably, Maybe Not Running for President appeared first on The Intercept .
 
-### 24. A Cop Killed an Unarmed Woman in a Parking Lot. Police Still Won’t Say Why
+### 23. Support for Capital Punishment Is Waning. What Does That Mean for the Prisoners Left on Death Row?
+- key: `e3dd436e43ab5599`
+- source: ProPublica (investigative), beat Money & Power, published 2027-01-01T10:00:00Z
+- carried by: ProPublica
+- link: https://www.propublica.org/article/death-penalty-future-florida-california
+- photo: https://www.propublica.org/wp-content/uploads/2026/12/GettyImages-1321976162_maxHeight_3000_maxWidth_3000.jpg?resize=2000,1264
+- rule score: 7 (tier +3, few outlets +2, fresh +1, photo +1)
+- status: Unconfirmed until checked
+- text: The post Support for Capital Punishment Is Waning. What Does That Mean for the Prisoners Left on Death Row? appeared first on ProPublica .
+
+### 24. A Treaty to Ban Nuclear Weapons Takes on the Threat of Artificial Intelligence
+- key: `3a29d0d255be38a1`
+- source: The Intercept (investigative), beat Money & Power, published 2027-01-01T10:00:00Z
+- carried by: The Intercept
+- link: https://theintercept.com/2027/01/01/nuclear-weapons-ban-treaty-ican/
+- photo: https://theintercept.com/wp-content/uploads/2026/12/55683464063_894bb00b39_o-e1798566174187.jpg?fit=6000%2C3000
+- rule score: 7 (tier +3, few outlets +2, fresh +1, photo +1)
+- status: Unconfirmed until checked
+- text: A majority of countries in the world have signed onto a nuclear weapons ban as the U.S. commits to record spending on its arsenal. The post A Treaty to Ban Nuclear Weapons Takes on the Threat of Artificial Intelligence appeared first on The Intercept .
+
+### 25. A Cop Killed an Unarmed Woman in a Parking Lot. Police Still Won’t Say Why
 - key: `9a3f993e10ca84fe`
 - source: The Intercept (investigative), beat Money & Power, published 2026-12-31T17:02:08Z
 - carried by: The Intercept
@@ -295,7 +305,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Authorities say a “confrontation” led an officer to shoot and kill 26-year-old Katie Timmerman. But their story doesn't add up. The post A Cop Killed an Unarmed Woman in a Parking Lot. Police Still Won’t Say Why appeared first on The Intercept .
 
-### 25. Trump Lost in Iran. He’s Trying to Hide It by Starting a New War in Cuba.
+### 26. Trump Lost in Iran. He’s Trying to Hide It by Starting a New War in Cuba.
 - key: `751c6cc99b6c792c`
 - source: The Intercept (investigative), beat Money & Power, published 2026-12-31T16:53:55Z
 - carried by: The Intercept
@@ -305,7 +315,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: America’s strikes on Cuba show this administration’s desperation to score a win for empire. The post Trump Lost in Iran. He’s Trying to Hide It by Starting a New War in Cuba. appeared first on The Intercept .
 
-### 26. Head of Lithuania's Public Broadcaster Ousted in Questionable Vote
+### 27. Head of Lithuania's Public Broadcaster Ousted in Questionable Vote
 - key: `78ec82d108b5354e`
 - source: OCCRP (investigative), beat Money & Power, published 2026-12-31T16:15:00Z
 - carried by: OCCRP
@@ -315,7 +325,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The director general of LRT, Lithuania's public broadcaster, has been fired in a move that critics say risks its independence.
 
-### 27. How a Journalist Covering the Black Panthers Fought for Press Freedom
+### 28. How a Journalist Covering the Black Panthers Fought for Press Freedom
 - key: `d40c12b1f75bbb3b`
 - source: The Intercept (investigative), beat Money & Power, published 2026-12-31T11:00:00Z
 - carried by: The Intercept
@@ -325,7 +335,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The story of Earl Caldwell taking on the Nixon DOJ and FBI to protect the identity of his sources and his journalistic integrity. The post How a Journalist Covering the Black Panthers Fought for Press Freedom appeared first on The Intercept .
 
-### 28. I Investigated Child Deaths in a Faith-Healing Sect. Oregon Offers One Way to Prevent Them.
+### 29. I Investigated Child Deaths in a Faith-Healing Sect. Oregon Offers One Way to Prevent Them.
 - key: `b415d04c2b319b26`
 - source: ProPublica (investigative), beat Money & Power, published 2026-12-31T10:00:00Z
 - carried by: ProPublica
@@ -335,7 +345,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The post I Investigated Child Deaths in a Faith-Healing Sect. Oregon Offers One Way to Prevent Them. appeared first on ProPublica .
 
-### 29. Trump’s Red Scare Suffers Another Defeat. Let’s Make 2027 the Year of Many More.
+### 30. Trump’s Red Scare Suffers Another Defeat. Let’s Make 2027 the Year of Many More.
 - key: `76f0ffc73ae44f78`
 - source: The Intercept (investigative), beat Money & Power, published 2026-12-31T10:00:00Z
 - carried by: The Intercept
@@ -344,14 +354,4 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - rule score: 6 (tier +3, few outlets +2, photo +1)
 - status: Unconfirmed until checked
 - text: The overturned Spokane 3 convictions are a glimmer of hope. We must free all Trump-era political prisoners, including the Prairieland defendants. The post Trump’s Red Scare Suffers Another Defeat. Let’s Make 2027 the Year of Many More. appeared first on The Intercept .
-
-### 30. “Are You Kidding Me?”: Fetterman, Only Dem Who Supports Iran War, Gets Boost From Schumer
-- key: `3bbbb6942c6ecc83`
-- source: The Intercept (investigative), beat Money & Power, published 2026-12-30T22:10:27Z
-- carried by: The Intercept
-- link: https://theintercept.com/2026/12/30/fetterman-schumer-senate-foreign-relations-israel-iran-war/
-- photo: https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2308585822-e1798657454581.jpg?fit=5342%2C2670
-- rule score: 6 (tier +3, few outlets +2, photo +1)
-- status: Unconfirmed until checked
-- text: The Blue Tsunami rode Democrats’ anti-war sentiment — but Chuck Schumer is making committee appointments like it didn’t happen. The post “Are You Kidding Me?”: Fetterman, Only Dem Who Supports Iran War, Gets Boost From Schumer appeared first on The Intercept .
 

@@ -1,9 +1,9 @@
 {
-  "shortlist_id": "2027-01-01T20:53Z",
-  "made_at": "2027-01-01T20:53:09Z",
+  "shortlist_id": "2027-01-01T23:30Z",
+  "made_at": "2027-01-01T23:30:20Z",
   "pick_count": 12,
   "how_to_pick": "Read PICKS.md on the main branch. Pick up to pick_count stories, best first, write picks.json on the news-picks branch, add a line to PICKS-LOG.md there, push.",
-  "candidate_count": 103,
+  "candidate_count": 97,
   "candidates": [
     {
       "key": "7adb5d2782cd3be4",
@@ -34,15 +34,15 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "0dc876e263d081f0",
-      "title": "Canadian PM Mark Carney includes Jollibee visit in 2026 highlights",
-      "text": "‘I am now hooked on Jollibee’s, I have to admit,’ says Prime Minister Mark Carney as Canada becomes the fast-food chain’s second-largest export market for Philippine food products",
+      "key": "2f72236c38e3266e",
+      "title": "Britain becomes first in Europe to enforce generational tobacco sales ban",
+      "text": "The Tobacco and Vapes Act effectively raises the legal age for buying tobacco by one year every year from those turning 18 on this New Year's Day",
       "source": "Rappler",
       "source_kind": "ground",
       "beat": "World & Underreported",
-      "published": "2027-01-01T09:50:57Z",
-      "url": "https://www.rappler.com/philippines/canada-prime-minister-mark-carney-jollibee-visit-2026-highlights/",
-      "image_url": "https://www.youtube.com/embed/ZJ8JOxbGXnE",
+      "published": "2027-01-01T12:00:00Z",
+      "url": "https://www.rappler.com/world/europe/britain-first-country-enforce-generational-tobacco-sales-ban/",
+      "image_url": "http://www.rappler.com/tachyon/2027/01/tobacco-file-photo.jpeg",
       "carried_by": [
         "Rappler"
       ],
@@ -225,114 +225,6 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "f393ea0e38a6b276",
-      "title": "Ranking All the Democrats Definitely, Probably, Maybe Not Running for President",
-      "text": "No one wants to admit their 2028 presidential aspirations too early. But they’re running. The post Ranking All the Democrats Definitely, Probably, Maybe Not Running for President appeared first on The Intercept .",
-      "source": "The Intercept",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2027-01-01T11:00:00Z",
-      "url": "https://theintercept.com/2027/01/01/ranking-democrats-running-president-2028/",
-      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/president-collage-3.jpg?fit=2400%2C1200",
-      "carried_by": [
-        "The Intercept"
-      ],
-      "rule_score": 8,
-      "why_ranked": {
-        "tier": 3,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "e3dd436e43ab5599",
-      "title": "Support for Capital Punishment Is Waning. What Does That Mean for the Prisoners Left on Death Row?",
-      "text": "The post Support for Capital Punishment Is Waning. What Does That Mean for the Prisoners Left on Death Row? appeared first on ProPublica .",
-      "source": "ProPublica",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2027-01-01T10:00:00Z",
-      "url": "https://www.propublica.org/article/death-penalty-future-florida-california",
-      "image_url": "https://www.propublica.org/wp-content/uploads/2026/12/GettyImages-1321976162_maxHeight_3000_maxWidth_3000.jpg?resize=2000,1264",
-      "carried_by": [
-        "ProPublica"
-      ],
-      "rule_score": 8,
-      "why_ranked": {
-        "tier": 3,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "2f72236c38e3266e",
-      "title": "Britain becomes first in Europe to enforce generational tobacco sales ban",
-      "text": "The Tobacco and Vapes Act effectively raises the legal age for buying tobacco by one year every year from those turning 18 on this New Year's Day",
-      "source": "Rappler",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2027-01-01T12:00:00Z",
-      "url": "https://www.rappler.com/world/europe/britain-first-country-enforce-generational-tobacco-sales-ban/",
-      "image_url": "http://www.rappler.com/tachyon/2027/01/tobacco-file-photo.jpeg",
-      "carried_by": [
-        "Rappler"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 4,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "3a29d0d255be38a1",
-      "title": "A Treaty to Ban Nuclear Weapons Takes on the Threat of Artificial Intelligence",
-      "text": "A majority of countries in the world have signed onto a nuclear weapons ban as the U.S. commits to record spending on its arsenal. The post A Treaty to Ban Nuclear Weapons Takes on the Threat of Artificial Intelligence appeared first on The Intercept .",
-      "source": "The Intercept",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2027-01-01T10:00:00Z",
-      "url": "https://theintercept.com/2027/01/01/nuclear-weapons-ban-treaty-ican/",
-      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/55683464063_894bb00b39_o-e1798566174187.jpg?fit=6000%2C3000",
-      "carried_by": [
-        "The Intercept"
-      ],
-      "rule_score": 8,
-      "why_ranked": {
-        "tier": 3,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
       "key": "dc53f19b87d6e423",
       "title": "Pope warns against ‘worship of power’ in New Year homily",
       "text": "'Throughout the world today we feel a profound need for salvation, which neither the worship of power nor the acceleration of technological progress can in any way guarantee,' Pope Leo says",
@@ -345,11 +237,11 @@
       "carried_by": [
         "Rappler"
       ],
-      "rule_score": 9,
+      "rule_score": 8,
       "why_ranked": {
         "tier": 4,
         "few outlets": 2,
-        "fresh": 2,
+        "fresh": 1,
         "photo": 1
       },
       "found_by": "feed",
@@ -372,11 +264,38 @@
       "carried_by": [
         "Rappler"
       ],
-      "rule_score": 9,
+      "rule_score": 8,
       "why_ranked": {
         "tier": 4,
         "few outlets": 2,
-        "fresh": 2,
+        "fresh": 1,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "0dc876e263d081f0",
+      "title": "Canadian PM Mark Carney includes Jollibee visit in 2026 highlights",
+      "text": "‘I am now hooked on Jollibee’s, I have to admit,’ says Prime Minister Mark Carney as Canada becomes the fast-food chain’s second-largest export market for Philippine food products",
+      "source": "Rappler",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2027-01-01T09:50:57Z",
+      "url": "https://www.rappler.com/philippines/canada-prime-minister-mark-carney-jollibee-visit-2026-highlights/",
+      "image_url": "https://www.youtube.com/embed/ZJ8JOxbGXnE",
+      "carried_by": [
+        "Rappler"
+      ],
+      "rule_score": 8,
+      "why_ranked": {
+        "tier": 4,
+        "few outlets": 2,
+        "fresh": 1,
         "photo": 1
       },
       "found_by": "feed",
@@ -399,11 +318,11 @@
       "carried_by": [
         "Rappler"
       ],
-      "rule_score": 9,
+      "rule_score": 8,
       "why_ranked": {
         "tier": 4,
         "few outlets": 2,
-        "fresh": 2,
+        "fresh": 1,
         "photo": 1
       },
       "found_by": "feed",
@@ -549,6 +468,60 @@
       "confirmation": "Unconfirmed"
     },
     {
+      "key": "897df690de3b3176",
+      "title": "It’s time to act. While we still can.",
+      "text": "'The machines that decide what we see are learning to decide who lives or dies,' Nobel laureate Maria Ressa says in her response to Pope Leo XIV’s message for the 60th World Day of Peace",
+      "source": "Rappler",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2027-01-01T05:00:00Z",
+      "url": "https://www.rappler.com/voices/thought-leaders/maria-ressa-response-pope-leo-message-world-day-peace-2026/",
+      "image_url": "https://www.youtube.com/embed/fbCN1bri1BA",
+      "carried_by": [
+        "Rappler"
+      ],
+      "rule_score": 8,
+      "why_ranked": {
+        "tier": 4,
+        "few outlets": 2,
+        "fresh": 1,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "308bae0859ec0236",
+      "title": "Utem raid: Deputy minister decries intimidation, varsity cites drug report",
+      "text": "Striking fear into students an 'outdated approach', Adam says.",
+      "source": "Malaysiakini",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2027-01-01T03:33:50Z",
+      "url": "https://www.malaysiakini.com/news/917566-utem-raid-deputy-minister-decries-intimidation-varsity-cites-drug-report",
+      "image_url": "https://s.malaysiakini.com/i/H3YDVCfZvcambXQ4A4pTnhxiLYw=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/05/e03a9fa8b96ea62f172914f0a639dab6.jpg",
+      "carried_by": [
+        "Malaysiakini"
+      ],
+      "rule_score": 8,
+      "why_ranked": {
+        "tier": 4,
+        "few outlets": 2,
+        "fresh": 1,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
       "key": "6784e15ab9dda1aa",
       "title": "Appellate Court Upholds Federal Management Rule for Mexican Gray Wolves",
       "text": "The U.S. Court of Appeals for the Ninth Circuit today upheld the U.S. Fish and Wildlife Service’s (USFWS) designation of wild Mexican gray wolves in the United States as a “nonessential” population under the Endangered Species Act (ESA). That designation provides USFWS with additional management flexibility that is critical to balancing Mexican wolf recovery with the needs of communities in Arizona and New Mexico, including landowners and livestock producers.",
@@ -603,24 +576,77 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "1f1ae6acc543b06e",
-      "title": "An Einstein Award, a hidden death revealed, 70,000: A look back at 2026",
-      "text": "In years past, our annual roundup has focused on the biggest Retraction Watch stories of the year. We’ve had some great ones, and we’ll get to them shortly. But our proudest moments this year span the projects of The Center for Scientific Integrity — including a big award recognizing the past and ongoing work of … Continue reading An Einstein Award, a hidden death revealed, 70,000: A look back at 2026",
-      "source": "Retraction Watch",
-      "source_kind": "independent",
-      "beat": "Science & Tech",
-      "published": "2026-12-30T21:49:29Z",
-      "url": "https://retractionwatch.com/2026/12/30/einstein-award-hidden-death-revealed-70000-retractions-look-back-at-2026/",
-      "image_url": "https://retractionwatch.com/wp-content/uploads/2026/12/rw-2026-year-in-review.jpg",
+      "key": "f393ea0e38a6b276",
+      "title": "Ranking All the Democrats Definitely, Probably, Maybe Not Running for President",
+      "text": "No one wants to admit their 2028 presidential aspirations too early. But they’re running. The post Ranking All the Democrats Definitely, Probably, Maybe Not Running for President appeared first on The Intercept .",
+      "source": "The Intercept",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2027-01-01T11:00:00Z",
+      "url": "https://theintercept.com/2027/01/01/ranking-democrats-running-president-2028/",
+      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/president-collage-3.jpg?fit=2400%2C1200",
       "carried_by": [
-        "Retraction Watch"
+        "The Intercept"
       ],
       "rule_score": 7,
       "why_ranked": {
-        "tier": 2,
-        "hidden words": 1,
-        "controversy words": 1,
+        "tier": 3,
         "few outlets": 2,
+        "fresh": 1,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "e3dd436e43ab5599",
+      "title": "Support for Capital Punishment Is Waning. What Does That Mean for the Prisoners Left on Death Row?",
+      "text": "The post Support for Capital Punishment Is Waning. What Does That Mean for the Prisoners Left on Death Row? appeared first on ProPublica .",
+      "source": "ProPublica",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2027-01-01T10:00:00Z",
+      "url": "https://www.propublica.org/article/death-penalty-future-florida-california",
+      "image_url": "https://www.propublica.org/wp-content/uploads/2026/12/GettyImages-1321976162_maxHeight_3000_maxWidth_3000.jpg?resize=2000,1264",
+      "carried_by": [
+        "ProPublica"
+      ],
+      "rule_score": 7,
+      "why_ranked": {
+        "tier": 3,
+        "few outlets": 2,
+        "fresh": 1,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "3a29d0d255be38a1",
+      "title": "A Treaty to Ban Nuclear Weapons Takes on the Threat of Artificial Intelligence",
+      "text": "A majority of countries in the world have signed onto a nuclear weapons ban as the U.S. commits to record spending on its arsenal. The post A Treaty to Ban Nuclear Weapons Takes on the Threat of Artificial Intelligence appeared first on The Intercept .",
+      "source": "The Intercept",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2027-01-01T10:00:00Z",
+      "url": "https://theintercept.com/2027/01/01/nuclear-weapons-ban-treaty-ican/",
+      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/55683464063_894bb00b39_o-e1798566174187.jpg?fit=6000%2C3000",
+      "carried_by": [
+        "The Intercept"
+      ],
+      "rule_score": 7,
+      "why_ranked": {
+        "tier": 3,
+        "few outlets": 2,
+        "fresh": 1,
         "photo": 1
       },
       "found_by": "feed",
@@ -771,32 +797,6 @@
       "published": "2026-12-31T10:00:00Z",
       "url": "https://theintercept.com/2026/12/31/spokane-prairieland-trump-antifa-ice-protest/",
       "image_url": "https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2212361476-e1798394073595.jpg?fit=3600%2C1800",
-      "carried_by": [
-        "The Intercept"
-      ],
-      "rule_score": 6,
-      "why_ranked": {
-        "tier": 3,
-        "few outlets": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "3bbbb6942c6ecc83",
-      "title": "“Are You Kidding Me?”: Fetterman, Only Dem Who Supports Iran War, Gets Boost From Schumer",
-      "text": "The Blue Tsunami rode Democrats’ anti-war sentiment — but Chuck Schumer is making committee appointments like it didn’t happen. The post “Are You Kidding Me?”: Fetterman, Only Dem Who Supports Iran War, Gets Boost From Schumer appeared first on The Intercept .",
-      "source": "The Intercept",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-30T22:10:27Z",
-      "url": "https://theintercept.com/2026/12/30/fetterman-schumer-senate-foreign-relations-israel-iran-war/",
-      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2308585822-e1798657454581.jpg?fit=5342%2C2670",
       "carried_by": [
         "The Intercept"
       ],

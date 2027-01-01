@@ -479,10 +479,18 @@ FENCED_IDS = {
 # standing. The standing case: article 313, a self-sourced
 # copy of the Lancet codeine retraction standing live as
 # article 89, the story of record; 313's stub points at 89
-# and its self-source defect dies with the stub. Keys are
+# and its self-source defect dies with the stub. Second
+# retirement (Bolt's desk ruling, 2027-01-01): story 1054,
+# a duplicate copy of the Nature gene-editing retraction
+# standing as article 747, the story of record, caught by
+# the duplicate-title census when the 06:42 cycle would
+# have admitted it; 1054 was never admitted, so the
+# retirement also bars it from the bench and every
+# admission road, and its stub points at 747. Keys are
 # retired ids, values the story of record each forwards to.
 RETIRED_DUPLICATES = {
     313: 89,
+    1054: 747,
 }
 
 
@@ -765,7 +773,8 @@ def bench_state(all_articles, picked, ledger, today):
     entries = ledger.get("stories", {}) or {}
     bench = [
         a for a in picked
-        if not (entries.get(str(a["id"])) or {}).get("story_published")
+        if a["id"] not in RETIRED_DUPLICATES
+        and not (entries.get(str(a["id"])) or {}).get("story_published")
     ]
     unpicked = [a for a in all_articles if not is_picked(a)]
     pictured = [
@@ -850,7 +859,8 @@ def run_admissions(picked, ledger, build_now, bench=None):
 
     candidates = admission_order([
         a for a in picked
-        if entries[str(a["id"])].get("story_published") is None
+        if a["id"] not in RETIRED_DUPLICATES
+        and entries[str(a["id"])].get("story_published") is None
     ])
     admitted_ids = []
     for art in candidates[:share]:
@@ -879,7 +889,8 @@ def run_admissions(picked, ledger, build_now, bench=None):
     # article consumes no completion slot; the slot passes on.
     queue = admission_order([
         a for a in picked
-        if entries[str(a["id"])].get("story_published") is not None
+        if a["id"] not in RETIRED_DUPLICATES
+        and entries[str(a["id"])].get("story_published") is not None
         and entries[str(a["id"])].get("article_published") is None
         and a["id"] not in held_for_record
     ])
@@ -970,6 +981,7 @@ def run_catch_up(picked, ledger, build_now, named_ids, all_ids=None,
     candidates = admission_order([
         picked_by_id[i] for i in named
         if i in picked_by_id
+        and i not in RETIRED_DUPLICATES
         and entries[str(i)].get("story_published") is None
     ])
     admitted_ids = []
@@ -998,7 +1010,8 @@ def run_catch_up(picked, ledger, build_now, named_ids, all_ids=None,
     # on this road, in the order named.
     for i in named:
         art = picked_by_id.get(i)
-        if art is None or i in admitted_ids:
+        if art is None or i in admitted_ids \
+                or i in RETIRED_DUPLICATES:
             continue
         entry = entries[str(i)]
         if (entry.get("story_published") is not None
@@ -1021,7 +1034,13 @@ def run_catch_up(picked, ledger, build_now, named_ids, all_ids=None,
     for i in named:
         if i in admitted_ids or i in already_standing:
             continue
-        if i not in picked_by_id:
+        if i in RETIRED_DUPLICATES:
+            not_admissible.append({
+                "id": i,
+                "reason": "retired duplicate; forwards to "
+                          f"{RETIRED_DUPLICATES[i]}",
+            })
+        elif i not in picked_by_id:
             not_admissible.append({
                 "id": i,
                 "reason": ("not picked" if i in all_ids
@@ -1177,6 +1196,13 @@ def run_fast(picked, ledger, build_now, named_id, all_ids=None,
             "id": named_id,
             "reason": ("not picked" if named_id in all_ids
                        else "not in the pull"),
+            "missing": [],
+        }
+    elif named_id in RETIRED_DUPLICATES:
+        refused = {
+            "id": named_id,
+            "reason": "retired duplicate; forwards to "
+                      f"{RETIRED_DUPLICATES[named_id]}",
             "missing": [],
         }
     else:
@@ -5413,9 +5439,9 @@ def main():
     # ruling, 2026-12-31): each retired address holds the
     # standing stub shape pointing at the story of record,
     # written on every run so the stub stands whatever the
-    # record's standing in the pull. The story address holds
-    # the same stub where the canonical form is the article,
-    # so no address roads a reader through a second hop.
+    # record's standing in the pull. Both addresses hold the
+    # same stub, article and story alike, so no address
+    # roads a reader through a second hop.
     retired_stub_rels = set()
     for _rid, _tid in sorted(RETIRED_DUPLICATES.items()):
         _rslug = registry.get(str(_rid))
@@ -5436,7 +5462,7 @@ def main():
                 / "index.html").exists() else "")
         _stub = render_forwarding_stub(
             _headline, BASE_URL + _thref, _thref)
-        for _form in {_rform, "stories"}:
+        for _form in {"articles", "stories"}:
             _out = SITE_DIR / _form / _rslug / "index.html"
             _out.parent.mkdir(parents=True, exist_ok=True)
             _out.write_text(_stub, encoding="utf-8")
@@ -6215,7 +6241,11 @@ def main():
     # fenced id stands outside the check by name (the fence,
     # 2026-12-25): the fence already keeps it out of the picked
     # set whole, and its ledger standing is a defect artifact,
-    # never a ground to fail the run.
+    # never a ground to fail the run. A retired duplicate's
+    # forwarding stub stands at its address by ruling even where
+    # the duplicate was never admitted (1054, 2027-01-01), so the
+    # page-present check passes over retired ids; the index, hub,
+    # feed, and sitemap checks below still bind them whole.
     for art in picked_all:
         if art["id"] in FENCED_IDS:
             continue
@@ -6223,7 +6253,8 @@ def main():
             continue
         link = f'/stories/{art["slug"]}/'
         alink = article_href(art)
-        if ((stories_dir / art["slug"]).exists()
+        if art["id"] not in RETIRED_DUPLICATES \
+                and ((stories_dir / art["slug"]).exists()
                 or (articles_dir / art["slug"]).exists()) \
                 and ledger_published_form(
                     (ledger.get("stories") or {}).get(

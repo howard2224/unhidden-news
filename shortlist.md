@@ -1,6 +1,6 @@
-# Unhidden News shortlist 2027-01-01T00:20Z
+# Unhidden News shortlist 2027-01-01T08:06Z
 
-Made 2027-01-01T00:20:25Z by the rules in `pipeline/rules.json` (no AI). 30 of 189 new finds. Full instructions: `PICKS.md` on the `main` branch.
+Made 2027-01-01T08:06:20Z by the rules in `pipeline/rules.json` (no AI). 30 of 154 new finds. Full instructions: `PICKS.md` on the `main` branch.
 
 ## Your job: pick up to 12 stories, best first
 
@@ -55,17 +55,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 
 ## Candidates (rule rank order, most hidden first)
 
-### 1. Arrests Warrants for Iraq Oil Execs After Audit Reveals $771M Allegedly Lost to Waste and Corruption
-- key: `4fa1b19b10986b36`
-- source: OCCRP (investigative), beat Money & Power, published 2026-12-31T16:51:00Z
-- carried by: OCCRP
-- link: https://www.occrp.org/en/news/iraq-announces-arrests-warrants-after-771m-was-allegedly-wasted-and-stolen-in-oil-field-rehabilitation-project
-- photo: https://www.occrp.org/processed/containers/assets/iraq-oil-field.jpg/808dbf07bf7448e6d0f427836b18f636/iraq-oil-field.jpg
-- rule score: 11 (tier +3, controversy words +3, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: Iraqi authorities issued arrest warrants for executives at a state company and a foreign firm, alleging that the companies failed to rehabilitate an oil field. An audit discovered $771 million slated for the project was allegedly lost to corruption and waste.
-
-### 2. Top Atlanta Police Official Resigns Under Cloud of Corruption Probe
+### 1. Top Atlanta Police Official Resigns Under Cloud of Corruption Probe
 - key: `7adb5d2782cd3be4`
 - source: The Intercept (investigative), beat Money & Power, published 2026-12-31T10:00:00Z
 - carried by: The Intercept
@@ -75,57 +65,57 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Marshall Freeman, who didn’t disclose his interest in a surveillance tech firm, quietly left his job as Atlanta’s top civilian police official. The post Top Atlanta Police Official Resigns Under Cloud of Corruption Probe appeared first on The Intercept .
 
-### 3. Activists protest at US embassy on New Year’s Eve, decry strike vs Cuba
-- key: `c0e727c17ec4cc52`
-- source: Rappler (ground), beat World & Underreported, published 2026-12-31T06:30:02Z
-- carried by: Rappler
-- link: https://www.rappler.com/philippines/activists-protest-us-embassy-new-year-eve-decry-strike-cuba/
-- photo: https://www.rappler.com/tachyon/2026/12/protest-us-attack-cuba-manila-december-31-2026-003-scaled.jpg
-- rule score: 10 (tier +4, controversy words +2, few outlets +2, fresh +1, photo +1)
-- status: Unconfirmed until checked
-- text: Protesters urge the Philippine government to join those seeking to impose sanctions on the US over what they call an illegal airstrike and imperialist aggression
-
-### 4. Happy New Year from Malaysiakini
-- key: `c7de9eed2979979c`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-31T16:00:00Z
+### 2. Beng Hock: UN experts seek clarity on murder probe, group accuses govt of sidestepping
+- key: `25033eb89a377065`
+- source: Malaysiakini (ground), beat World & Underreported, published 2027-01-01T04:44:42Z
 - carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/917559-happy-new-year-from-malaysiakini
-- photo: https://s.malaysiakini.com/i/XlPkehIAoLHb5edj_Lm0Dt0BW8c=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2019/12/08cba04ddd196f69d35d7d53472c893b.jpg
+- link: https://www.malaysiakini.com/news/917569-beng-hock-un-experts-seek-clarity-on-murder-probe-group-accuses-govt-of-sidestepping
+- photo: https://s.malaysiakini.com/i/jr-RmSAMysKal6REPY1i_F43SQQ=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2019/11/a39e1108ebf883e475d01bd0fa5d8882.jpg
+- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: It is one of eight questions posed to the govt after family's complaint in March 2026.
+
+### 3. Arrests Warrants for Iraq Oil Execs After Audit Reveals $771M Allegedly Lost to Waste and Corruption
+- key: `4fa1b19b10986b36`
+- source: OCCRP (investigative), beat Money & Power, published 2026-12-31T16:51:00Z
+- carried by: OCCRP
+- link: https://www.occrp.org/en/news/iraq-announces-arrests-warrants-after-771m-was-allegedly-wasted-and-stolen-in-oil-field-rehabilitation-project
+- photo: https://www.occrp.org/processed/containers/assets/iraq-oil-field.jpg/808dbf07bf7448e6d0f427836b18f636/iraq-oil-field.jpg
+- rule score: 10 (tier +3, controversy words +3, few outlets +2, fresh +1, photo +1)
+- status: Unconfirmed until checked
+- text: Iraqi authorities issued arrest warrants for executives at a state company and a foreign firm, alleging that the companies failed to rehabilitate an oil field. An audit discovered $771 million slated for the project was allegedly lost to corruption and waste.
+
+### 4. 'Step down if unable to handle problems' - PAS mulls no-confidence motion
+- key: `db46850a10b1606d`
+- source: Malaysiakini (ground), beat World & Underreported, published 2027-01-01T06:30:00Z
+- carried by: Malaysiakini
+- link: https://www.malaysiakini.com/news/917573-step-down-if-unable-to-handle-problems-pas-mulls-no-confidence-motion
+- photo: https://s.malaysiakini.com/i/6j7Ql5am4AByL6rGO4GW1EHaCxc=/900x0/filters:strip_exif()/file/attachments/orphans/4353454343_893297.jpg
 - rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
-- text: To a year of curiosity, courage, meaningful conversations, and positive change.
+- text: Hadi says party to hold discussions before making a decision.
 
-### 5. A Cop Killed an Unarmed Woman in a Parking Lot. Police Still Won’t Say Why
-- key: `9a3f993e10ca84fe`
-- source: The Intercept (investigative), beat Money & Power, published 2026-12-31T17:02:08Z
-- carried by: The Intercept
-- link: https://theintercept.com/2026/12/31/katie-timmerman-shooting-burns-oregon-police/
-- photo: https://theintercept.com/wp-content/uploads/2026/12/timmerman-e1798670347411.jpg?fit=1510%2C755
-- rule score: 9 (tier +3, controversy words +1, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: Authorities say a “confrontation” led an officer to shoot and kill 26-year-old Katie Timmerman. But their story doesn't add up. The post A Cop Killed an Unarmed Woman in a Parking Lot. Police Still Won’t Say Why appeared first on The Intercept .
-
-### 6. U.S. weighs new attacks on Iran; Israel to join UN Children’s Fund after killing 21,000+ Palestinian children; Al Jazeera journalist killed in Sudan
-- key: `ff013bd577f00f61`
-- source: Drop Site News (investigative), beat World & Underreported, published 2026-12-31T15:30:43Z
-- carried by: Drop Site News
-- link: https://www.dropsitenews.com/p/united-states-iran-israel-unicef-al-jazeera-journalist-sudan
-- photo: https://substackcdn.com/image/fetch/$s_!KZ_X!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F973602ea-9b74-4e1e-8765-d399344659ed_4620x3114.jpeg
-- rule score: 9 (tier +3, controversy words +1, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: Drop Site Daily: December 31, 2026
-
-### 7. PM relays Agong's call for greater accountability, warning against vested interests
-- key: `726ff95f2b07a949`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-31T14:08:21Z
+### 5. S'gor MB race: Anwar has sent candidate's name to palace, says Amirudin
+- key: `8d58313a18f908fe`
+- source: Malaysiakini (ground), beat World & Underreported, published 2027-01-01T06:02:45Z
 - carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/917556-pm-relays-agongs-call-for-greater-accountability-warning-against-vested-interests
-- photo: https://s.malaysiakini.com/i/-QE_cCpOJciavUvcCECyk6sLayc=/900x0/filters:strip_exif()/file/attachments/918/image3_257480.jpeg
+- link: https://www.malaysiakini.com/news/917571-sgor-mb-race-anwar-has-sent-candidates-name-to-palace-says-amirudin
+- photo: https://s.malaysiakini.com/i/usn-IhwIAZk9YOFqr9mZwqAUJac=/900x0/filters:strip_exif()/file/attachments/orphans/AmirudinShari22_348088.png
 - rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
-- text: UPDATED 10.16PM | Anwar says neglecting principles risks divisions, loss of national wealth.
+- text: He hopes successor would sustain state's development momentum.
 
-### 8. UNHCR Ukraine Operational Update - 11 December 2026
+### 6. Utem raid: Deputy minister decries intimidation, varsity cites drug report
+- key: `308bae0859ec0236`
+- source: Malaysiakini (ground), beat World & Underreported, published 2027-01-01T03:33:50Z
+- carried by: Malaysiakini
+- link: https://www.malaysiakini.com/news/917566-utem-raid-deputy-minister-decries-intimidation-varsity-cites-drug-report
+- photo: https://s.malaysiakini.com/i/H3YDVCfZvcambXQ4A4pTnhxiLYw=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/05/e03a9fa8b96ea62f172914f0a639dab6.jpg
+- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Striking fear into students an 'outdated approach', Adam says.
+
+### 7. UNHCR Ukraine Operational Update - 11 December 2026
 - key: `71028cb694ae261d`
 - source: ReliefWeb (primary), beat World & Underreported, published 2026-12-31T10:03:31Z
 - carried by: ReliefWeb
@@ -135,47 +125,47 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Country: Ukraine Source: UN High Commissioner for Refugees Please refer to the attached file. OPERATIONAL CONTEXT & HIGHLIGHTS: • Throughout November, the Russian Federation (RF) continued large-scale missile and drone attacks across Ukraine, repeatedly targeting energy, transport and other critical infrastructure and causing significant casualties. According to the UN HRMMU, at least 337 civilians were killed and 1,372 injured in November 2026. Intense attacks damaged power generation and transmission facilities, disrupted electricity, heating and water supplies, and affected transport links, including major bridges in Kyiv. As temperatures dropped, repeated power outages and heating disruptions made it increasingly difficult for people to keep their homes warm and meet basic daily needs. • UNHCR and NGO partners are assisting the most vulnerable during the cold winter season as part...
 
-### 9. Anwar need not wait for Umno assembly to appoint ministers, says aide
-- key: `90e96968ee051f93`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-31T08:01:20Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/917520-anwar-need-not-wait-for-umno-assembly-to-appoint-ministers-says-aide
-- photo: https://s.malaysiakini.com/i/wd2_3AjQNZ9hjZVq5xku2sa24JY=/900x0/filters:strip_exif()/file/attachments/917/image1_986635.jpeg
-- rule score: 9 (tier +4, controversy words +1, few outlets +2, fresh +1, photo +1)
+### 8. Activists protest at US embassy on New Year’s Eve, decry strike vs Cuba
+- key: `c0e727c17ec4cc52`
+- source: Rappler (ground), beat World & Underreported, published 2026-12-31T06:30:02Z
+- carried by: Rappler
+- link: https://www.rappler.com/philippines/activists-protest-us-embassy-new-year-eve-decry-strike-cuba/
+- photo: https://www.rappler.com/tachyon/2026/12/protest-us-attack-cuba-manila-december-31-2026-003-scaled.jpg
+- rule score: 9 (tier +4, controversy words +2, few outlets +2, photo +1)
 - status: Unconfirmed until checked
-- text: UPDATED 4.37PM | Kamil says deadline was a courtesy, administration must proceed.
+- text: Protesters urge the Philippine government to join those seeking to impose sanctions on the US over what they call an illegal airstrike and imperialist aggression
 
-### 10. Rafizi returns to Bukit Aman over Ramanan 'corporate mafia' claims
-- key: `884b904e6ae1007b`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-31T07:16:53Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/917517-rafizi-returns-to-bukit-aman-over-ramanan-corporate-mafia-claims
-- photo: https://s.malaysiakini.com/i/J9K3opuyly7PMDwParMTQHA3kGE=/900x0/filters:strip_exif()/file/attachments/orphans/RakyatBijak1_460909.jpg
-- rule score: 9 (tier +4, controversy words +1, few outlets +2, fresh +1, photo +1)
+### 9. Ogun 2027: Adebutu vows to challenge appeal court judgement on PDP ticket
+- key: `353fc046d766b247`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-30T20:35:42Z
+- carried by: Premium Times
+- link: https://www.premiumtimesng.com/news/top-news/935890-ogun-2027-adebutu-vows-to-challenge-appeal-court-judgement-on-pdp-ticket.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2023/05/ElfMa7XXIAAwpvp-e1791691590420.jpeg
+- rule score: 9 (tier +4, controversy words +2, few outlets +2, photo +1)
 - status: Unconfirmed until checked
-- text: Bersama co-leader says his phone has been seized as part of the probe.
+- text: Mr Adebutu said the legal battle would proceed to the Supreme Court. The post Ogun 2027: Adebutu vows to challenge appeal court judgement on PDP ticket appeared first on Premium Times Nigeria .
 
-### 11. Air force lt-colonel remanded for 6 days over alleged drug syndicate bribes
-- key: `3697d3ad20d669eb`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-31T06:54:27Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/917512-air-force-lt-colonel-remanded-for-6-days-over-alleged-drug-syndicate-bribes
-- photo: https://s.malaysiakini.com/i/UUZgxkaZTpv3kjwnGsay_xWpvQw=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2022/01/9c33e792c1e96d0f70a1b45cb575dd90.jpg
-- rule score: 9 (tier +4, controversy words +1, few outlets +2, fresh +1, photo +1)
+### 10. Appeal court reserves judgement in SDP appeals over 2027 presidential ticket
+- key: `67c1cea2a5ccb64f`
+- source: Premium Times (ground), beat World & Underreported, published 2026-12-30T15:22:15Z
+- carried by: Premium Times
+- link: https://www.premiumtimesng.com/news/top-news/935829-appeal-court-reserves-judgement-in-sdp-appeals-over-2027-presidential-ticket.html
+- photo: https://media.premiumtimesng.com/wp-content/files/2026/12/Untitled-Design-81.png
+- rule score: 9 (tier +4, controversy words +2, few outlets +2, photo +1)
 - status: Unconfirmed until checked
-- text: Syndicate suspected of using military assets to move narcotics to Sabah and beyond.
+- text: The Court of Appeal reserved judgement on Wednesday, after lawyers to the parties to the SDP presidential ticket dispute adopted their briefs of argument. The post Appeal court reserves judgement in SDP appeals over 2027 presidential ticket appeared first on Premium Times Nigeria .
 
-### 12. As politicians bicker, royal influence grows
-- key: `49b9f19450ec5395`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-31T05:42:56Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/917506-as-politicians-bicker-royal-influence-grows
-- photo: https://s.malaysiakini.com/i/EfPFp4PgccJaAParrLDVzQ1Bqg4=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2021/06/09c5cf3d61e1313aca00d74fa7f38e3e.jpg
-- rule score: 9 (tier +4, controversy words +1, few outlets +2, fresh +1, photo +1)
+### 11. Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show
+- key: `2e804bc60da30a38`
+- source: Rappler (ground), beat World & Underreported, published 2026-12-30T08:08:27Z
+- carried by: Rappler
+- link: https://www.rappler.com/technology/features/former-openai-anthropic-researchers-detail-effort-lower-safety-standards/
+- photo: https://www.rappler.com/tachyon/2026/10/anthropic-scaled.jpg
+- rule score: 9 (tier +4, hidden words +1, controversy words +1, few outlets +2, photo +1)
 - status: Unconfirmed until checked
-- text: The year 2026 sees monarchs flexing royal muscle on various issues, raising constitutional arguments.
+- text: AI companies face serious safety allegations as state attorneys general file declarations revealing reckless practices and inadequate safeguards in the development of advanced models, prompting calls for independent oversight
 
-### 13. Earth’s Rotation is Becoming More Unstable, Scientists Discover
+### 12. Earth’s Rotation is Becoming More Unstable, Scientists Discover
 - key: `5c56514eeb46221a`
 - source: 404 Media (investigative), beat Science & Tech, published 2026-12-31T12:00:00Z
 - carried by: 404 Media
@@ -185,7 +175,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Scientists used tree rings to reconstruct a proxy of Earth’s rotation rate over the past 500 years, which revealed “an unprecedented intensification” of variation in Earth’s spin.
 
-### 14. Appellate Court Upholds Federal Management Rule for Mexican Gray Wolves
+### 13. Appellate Court Upholds Federal Management Rule for Mexican Gray Wolves
 - key: `6784e15ab9dda1aa`
 - source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-31T12:00:00Z
 - carried by: U.S. Department of Justice
@@ -195,7 +185,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The U.S. Court of Appeals for the Ninth Circuit today upheld the U.S. Fish and Wildlife Service’s (USFWS) designation of wild Mexican gray wolves in the United States as a “nonessential” population under the Endangered Species Act (ESA). That designation provides USFWS with additional management flexibility that is critical to balancing Mexican wolf recovery with the needs of communities in Arizona and New Mexico, including landowners and livestock producers.
 
-### 15. Justice Department Challenges California Laws Restricting Federal Law Enforcement Operations
+### 14. Justice Department Challenges California Laws Restricting Federal Law Enforcement Operations
 - key: `69042f7314e499c1`
 - source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-30T12:00:00Z
 - carried by: U.S. Department of Justice
@@ -204,6 +194,16 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - rule score: 8 (tier +3, controversy words +2, few outlets +2, photo +1)
 - status: Unconfirmed until checked
 - text: Today, the Department of Justice filed a lawsuit against the State of California, Governor Gavin Newsom, and Attorney General Rob Bonta to challenge six recently enacted laws that restrict federal law enforcement in the state: AB 1650, AB 2760, SB 747, SB 873, SB 937, and AB 1807. The filing follows the Department’s successful challenge to SB 627 (the federal law enforcement mask ban) and SB 805 (the federal law enforcement identification requirement). On November 17, 2026, a federal court permanently enjoined California from enforcing provisions of both laws against federal officers.
+
+### 15. A Cop Killed an Unarmed Woman in a Parking Lot. Police Still Won’t Say Why
+- key: `9a3f993e10ca84fe`
+- source: The Intercept (investigative), beat Money & Power, published 2026-12-31T17:02:08Z
+- carried by: The Intercept
+- link: https://theintercept.com/2026/12/31/katie-timmerman-shooting-burns-oregon-police/
+- photo: https://theintercept.com/wp-content/uploads/2026/12/timmerman-e1798670347411.jpg?fit=1510%2C755
+- rule score: 8 (tier +3, controversy words +1, few outlets +2, fresh +1, photo +1)
+- status: Unconfirmed until checked
+- text: Authorities say a “confrontation” led an officer to shoot and kill 26-year-old Katie Timmerman. But their story doesn't add up. The post A Cop Killed an Unarmed Woman in a Parking Lot. Police Still Won’t Say Why appeared first on The Intercept .
 
 ### 16. Department of Justice Secures Denaturalization of Kenya-Born Former Marine Discharged for Possessing Indecent Images of Minors
 - key: `8b4999b62acc048a`
@@ -215,17 +215,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The U.S. District Court for the Western District of Kentucky has entered an order revoking the U.S. citizenship of Abdallah Osman Sheikh, who naturalized based on his service in the U.S. Marine Corps, but who was discharged under other than honorable conditions after possessing nude images of minors.
 
-### 17. Trump Lost in Iran. He’s Trying to Hide It by Starting a New War in Cuba.
-- key: `751c6cc99b6c792c`
-- source: The Intercept (investigative), beat Money & Power, published 2026-12-31T16:53:55Z
-- carried by: The Intercept
-- link: https://theintercept.com/2026/12/31/trump-cuba-attack-popularity-lame-duck/
-- photo: https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2312012647_e6e8e8-e1798472642492.jpg?fit=5075%2C2538
-- rule score: 8 (tier +3, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: America’s strikes on Cuba show this administration’s desperation to score a win for empire. The post Trump Lost in Iran. He’s Trying to Hide It by Starting a New War in Cuba. appeared first on The Intercept .
-
-### 18. Illegal Alien from Belize Charged With Illegally Possessing Firearm After Shooting a Woman Multiple Times in Southern Nevada
+### 17. Illegal Alien from Belize Charged With Illegally Possessing Firearm After Shooting a Woman Multiple Times in Southern Nevada
 - key: `b0a111c53c30dedb`
 - source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-30T12:00:00Z
 - carried by: U.S. Department of Justice
@@ -235,17 +225,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: An illegal alien from Belize was charged today with illegally possessing a firearm after shooting a woman three times at close range in the back as she fled from him in fear.
 
-### 19. Head of Lithuania's Public Broadcaster Ousted in Questionable Vote
-- key: `78ec82d108b5354e`
-- source: OCCRP (investigative), beat Money & Power, published 2026-12-31T16:15:00Z
-- carried by: OCCRP
-- link: https://www.occrp.org/en/news/head-of-lithuanias-public-broadcaster-ousted-in-questionable-vote
-- photo: https://www.occrp.org/processed/containers/assets/monika-garbaciauskaite.jpg/ccd8e1ca575c775e4dfdb0ab10d3d0d1/monika-garbaciauskaite.jpg
-- rule score: 8 (tier +3, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: The director general of LRT, Lithuania's public broadcaster, has been fired in a move that critics say risks its independence.
-
-### 20. An Einstein Award, a hidden death revealed, 70,000: A look back at 2026
+### 18. An Einstein Award, a hidden death revealed, 70,000: A look back at 2026
 - key: `1f1ae6acc543b06e`
 - source: Retraction Watch (independent), beat Science & Tech, published 2026-12-30T21:49:29Z
 - carried by: Retraction Watch
@@ -254,6 +234,26 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - rule score: 7 (tier +2, hidden words +1, controversy words +1, few outlets +2, photo +1)
 - status: Unconfirmed until checked
 - text: In years past, our annual roundup has focused on the biggest Retraction Watch stories of the year. We’ve had some great ones, and we’ll get to them shortly. But our proudest moments this year span the projects of The Center for Scientific Integrity — including a big award recognizing the past and ongoing work of … Continue reading An Einstein Award, a hidden death revealed, 70,000: A look back at 2026
+
+### 19. Trump Lost in Iran. He’s Trying to Hide It by Starting a New War in Cuba.
+- key: `751c6cc99b6c792c`
+- source: The Intercept (investigative), beat Money & Power, published 2026-12-31T16:53:55Z
+- carried by: The Intercept
+- link: https://theintercept.com/2026/12/31/trump-cuba-attack-popularity-lame-duck/
+- photo: https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2312012647_e6e8e8-e1798472642492.jpg?fit=5075%2C2538
+- rule score: 7 (tier +3, few outlets +2, fresh +1, photo +1)
+- status: Unconfirmed until checked
+- text: America’s strikes on Cuba show this administration’s desperation to score a win for empire. The post Trump Lost in Iran. He’s Trying to Hide It by Starting a New War in Cuba. appeared first on The Intercept .
+
+### 20. Head of Lithuania's Public Broadcaster Ousted in Questionable Vote
+- key: `78ec82d108b5354e`
+- source: OCCRP (investigative), beat Money & Power, published 2026-12-31T16:15:00Z
+- carried by: OCCRP
+- link: https://www.occrp.org/en/news/head-of-lithuanias-public-broadcaster-ousted-in-questionable-vote
+- photo: https://www.occrp.org/processed/containers/assets/monika-garbaciauskaite.jpg/ccd8e1ca575c775e4dfdb0ab10d3d0d1/monika-garbaciauskaite.jpg
+- rule score: 7 (tier +3, few outlets +2, fresh +1, photo +1)
+- status: Unconfirmed until checked
+- text: The director general of LRT, Lithuania's public broadcaster, has been fired in a move that critics say risks its independence.
 
 ### 21. Hundreds of Dogs to be Treated After Court Orders Iowa Dog Breeder to Obtain Attending Veterinarian
 - key: `fff81c65e986ee8e`

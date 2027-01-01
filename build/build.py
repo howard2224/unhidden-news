@@ -512,6 +512,63 @@ def apply_fence(articles):
     return struck
 
 
+# ------------------------------------------- ledger standing dataset
+# THE LEDGER GOVERNS STANDING (2027-01-01, the 07:12 SEO
+# check cure): articles 1110 and 1111 stood ledger-published
+# by the fast road on 2026-12-31, pages live and in the main
+# sitemap on the registry road, yet stood missing from the
+# news sitemap. The root: later pull slices flipped both
+# records to site_pick false with picked_date null, and the
+# builder applied picked_only() before the ledger standing
+# computation, so a published record whose pick mark
+# regressed never entered the standing set and no surface
+# drawn from that set could carry it. Pick marks regress in
+# later pulls; the ledger does not. The ledger is the
+# publication record of truth and a pick mark is
+# pre-publication state: once the ledger records a story or
+# an article published, no later pick-mark regression
+# removes it from standing. picked_only() keeps governing
+# unadmitted candidates exactly as before; it stops
+# governing published records. The fence, the retired
+# duplicates, and the settings exclusions still exclude
+# whole, whatever the ledger says: a fenced id's ledger
+# standing is a defect artifact, a retired duplicate stands
+# as its forwarding stub alone, and an excluded id is
+# deleted everywhere.
+
+
+def ledger_published(entry, today):
+    """True where the ledger records the story or the article
+    published on or before today: publication standing on the
+    ledger's word alone, either form's date standing."""
+    entry = entry or {}
+    return bool(
+        (entry.get("story_published")
+         and entry["story_published"] <= today)
+        or (entry.get("article_published")
+            and entry["article_published"] <= today))
+
+
+def standing_dataset(articles, ledger, today, excluded_ids=()):
+    """The dataset every admission road and render works on:
+    the desk's picks, plus every record the ledger holds
+    published whether or not its current pick mark stands,
+    in dataset order. Fenced ids, retired duplicates, and
+    settings-excluded ids stand outside it whole. An
+    unadmitted record still enters only on its pick mark,
+    exactly as picked_only() governed it before."""
+    entries = ledger.get("stories", {}) or {}
+    excluded = set(excluded_ids or ())
+    return [
+        a for a in articles
+        if a["id"] not in FENCED_IDS
+        and a["id"] not in RETIRED_DUPLICATES
+        and a["id"] not in excluded
+        and (is_picked(a)
+             or ledger_published(entries.get(str(a["id"])), today))
+    ]
+
+
 # ------------------------------------------------------- publish ledger
 
 def load_ledger():
@@ -771,12 +828,25 @@ def bench_state(all_articles, picked, ledger, today):
     as an empty bench on the face of the report, never as a
     clean day, and a finished day reads as finished."""
     entries = ledger.get("stories", {}) or {}
+    # The bench is the unpublished set on the ledger's word
+    # (2027-01-01): a record the ledger holds published in
+    # either form is no bench candidate whatever its pick
+    # mark now says, and the unpicked pool likewise counts
+    # only records still waiting on a pick, never a published
+    # record whose mark regressed, a fenced id, or a retired
+    # duplicate.
     bench = [
         a for a in picked
         if a["id"] not in RETIRED_DUPLICATES
-        and not (entries.get(str(a["id"])) or {}).get("story_published")
+        and not ledger_published(entries.get(str(a["id"])), today)
     ]
-    unpicked = [a for a in all_articles if not is_picked(a)]
+    unpicked = [
+        a for a in all_articles
+        if not is_picked(a)
+        and a["id"] not in FENCED_IDS
+        and a["id"] not in RETIRED_DUPLICATES
+        and not ledger_published(entries.get(str(a["id"])), today)
+    ]
     pictured = [
         a for a in unpicked if image_kind(a) in ("record", "overlay")
     ]
@@ -860,7 +930,9 @@ def run_admissions(picked, ledger, build_now, bench=None):
     candidates = admission_order([
         a for a in picked
         if a["id"] not in RETIRED_DUPLICATES
+        and not ledger_published(entries[str(a["id"])], today)
         and entries[str(a["id"])].get("story_published") is None
+        and entries[str(a["id"])].get("article_published") is None
     ])
     admitted_ids = []
     for art in candidates[:share]:
@@ -911,8 +983,7 @@ def run_admissions(picked, ledger, build_now, bench=None):
 
     standing = [
         a for a in picked
-        if entries[str(a["id"])].get("story_published")
-        and entries[str(a["id"])]["story_published"] <= today
+        if ledger_published(entries[str(a["id"])], today)
     ]
     article_ids = {
         a["id"] for a in picked
@@ -982,7 +1053,9 @@ def run_catch_up(picked, ledger, build_now, named_ids, all_ids=None,
         picked_by_id[i] for i in named
         if i in picked_by_id
         and i not in RETIRED_DUPLICATES
+        and not ledger_published(entries[str(i)], today)
         and entries[str(i)].get("story_published") is None
+        and entries[str(i)].get("article_published") is None
     ])
     admitted_ids = []
     for art in candidates:
@@ -1027,7 +1100,7 @@ def run_catch_up(picked, ledger, build_now, named_ids, all_ids=None,
     already_standing = [
         i for i in named
         if i in picked_by_id
-        and entries[str(i)].get("story_published") is not None
+        and ledger_published(entries[str(i)], today)
         and i not in admitted_ids
     ]
     not_admissible = []
@@ -1049,8 +1122,7 @@ def run_catch_up(picked, ledger, build_now, named_ids, all_ids=None,
 
     standing = [
         a for a in picked
-        if entries[str(a["id"])].get("story_published")
-        and entries[str(a["id"])]["story_published"] <= today
+        if ledger_published(entries[str(a["id"])], today)
     ]
     article_ids = {
         a["id"] for a in picked
@@ -1191,24 +1263,24 @@ def run_fast(picked, ledger, build_now, named_id, all_ids=None,
     articles_landed = []
     refused = None
     already_standing = False
-    if art is None:
-        refused = {
-            "id": named_id,
-            "reason": ("not picked" if named_id in all_ids
-                       else "not in the pull"),
-            "missing": [],
-        }
-    elif named_id in RETIRED_DUPLICATES:
+    if named_id in RETIRED_DUPLICATES:
         refused = {
             "id": named_id,
             "reason": "retired duplicate; forwards to "
                       f"{RETIRED_DUPLICATES[named_id]}",
             "missing": [],
         }
+    elif art is None:
+        refused = {
+            "id": named_id,
+            "reason": ("not picked" if named_id in all_ids
+                       else "not in the pull"),
+            "missing": [],
+        }
     else:
         entry = entries[str(named_id)]
         missing = publish_gate_missing(art)
-        if entry.get("story_published") is not None:
+        if ledger_published(entry, today):
             already_standing = True
             if entry.get("article_published") is None:
                 if not missing:
@@ -1251,8 +1323,7 @@ def run_fast(picked, ledger, build_now, named_id, all_ids=None,
 
     standing = [
         a for a in picked
-        if entries[str(a["id"])].get("story_published")
-        and entries[str(a["id"])]["story_published"] <= today
+        if ledger_published(entries[str(a["id"])], today)
     ]
     article_ids = {
         a["id"] for a in picked
@@ -1318,8 +1389,7 @@ def standing_from_ledger(picked, ledger, build_now, bench=None):
     entries = ledger.get("stories", {})
     standing = [
         a for a in picked
-        if (entries.get(str(a["id"])) or {}).get("story_published")
-        and entries[str(a["id"])]["story_published"] <= today
+        if ledger_published(entries.get(str(a["id"])), today)
     ]
     article_ids = {
         a["id"] for a in picked
@@ -4886,6 +4956,47 @@ def ledger_published_form(entry, today):
     return None
 
 
+def expected_published_pages(ledger, registry, today,
+                             excluded_ids):
+    """The census's independent expectation of the published
+    set (2027-01-01, the 07:12 SEO check cure): every story
+    the ledger records published on or before today, at its
+    canonical form and registered slug, drawn from the
+    ledger and the registry alone. The census checks below
+    read the rendered sitemap, archive, feed, and news
+    sitemap back against this set, never against the
+    standing set the writers consumed, so a selection defect
+    that drops a published record from standing fails the
+    census by name instead of passing against itself (the
+    1110 and 1111 omission: the old news census derived its
+    expected set from the same standing set the writer
+    read, and passed clean over two missing articles).
+    Fenced ids, retired duplicates, and settings-excluded
+    ids stand outside the expectation whole, by their own
+    rules. Returns id -> (form, slug, loc, href)."""
+    pages = {}
+    excluded = set(excluded_ids or ())
+    for sid, entry in (ledger.get("stories") or {}).items():
+        try:
+            iid = int(sid)
+        except (TypeError, ValueError):
+            continue
+        if iid in FENCED_IDS or iid in RETIRED_DUPLICATES \
+                or iid in excluded:
+            continue
+        form = ledger_published_form(entry, today)
+        if form is None:
+            continue
+        slug = registry.get(str(iid))
+        if not slug:
+            continue
+        pages[iid] = (
+            form, slug,
+            f"{BASE_URL}/{form}/{slug}/",
+            f"/{form}/{slug}/")
+    return pages
+
+
 def ledger_sitemap_entries(ledger, registry, today, standing_ids,
                            excluded_ids, standing_pages=None):
     """The systemic sitemap cure (Bolt's desk decision,
@@ -5155,17 +5266,38 @@ def main():
     build_now = datetime.now(timezone.utc)
     # The ledger governs standing: this cycle's admissions run
     # against it, and the render below works on the standing set,
-    # the picked stories the ledger records as published on or
-    # before today plus the ones this cycle admits. The ledger is
+    # the stories the ledger records as published on or before
+    # today plus the ones this cycle admits. The ledger is
     # written back only after the census passes, so a failed cycle
     # records nothing it did not land.
     ledger = load_ledger()
+    # The standing dataset (2027-01-01, the 07:12 SEO check
+    # cure): the picks plus every record the ledger holds
+    # published, so a published record whose pick mark
+    # regressed in a later pull still stands on every surface
+    # the standing set feeds. The regressed ids are named on
+    # the run's face and in its report, so the mark's
+    # regression stays visible instead of passing in silence.
+    # picked_all keeps its own meaning for the report's pick
+    # counts; the roads below work on the dataset.
+    dataset_all = standing_dataset(
+        articles_all, ledger,
+        build_now.astimezone(CT).strftime("%Y-%m-%d"),
+        settings["EXCLUDED_IDS"])
+    regressed_published_ids = sorted(
+        a["id"] for a in dataset_all if not is_picked(a))
+    if regressed_published_ids:
+        print(
+            "LEDGER STANDING: published records whose pick mark "
+            "does not stand in this pull, carried in the standing "
+            "set on the ledger's word, by id: "
+            + ", ".join(str(i) for i in regressed_published_ids))
     # The bench (rule, 2026-12-04): counted once, at the start
     # of the run, against the ledger as it stands before any
     # road admits, and carried on every road's report alike,
     # so the bench's standing reads the same on a cycle, a
     # catch-up, and a render-only pass.
-    bench = bench_state(articles_all, picked_all, ledger,
+    bench = bench_state(articles_all, dataset_all, ledger,
                         build_now.astimezone(CT).strftime("%Y-%m-%d"))
     # The missing-record naming (the website fix, 2026-12-25):
     # the Space's pull carries only its newest records, so a
@@ -5182,10 +5314,10 @@ def main():
     _dataset_ids = {a["id"] for a in articles_all}
     missing_records = sorted(
         int(sid) for sid, entry in ledger.get("stories", {}).items()
-        if entry.get("story_published")
-        and entry["story_published"] <= _today
+        if ledger_published(entry, _today)
         and int(sid) not in _dataset_ids
-        and int(sid) not in FENCED_IDS)
+        and int(sid) not in FENCED_IDS
+        and int(sid) not in RETIRED_DUPLICATES)
     if missing_records:
         print(
             "MISSING RECORDS: ledger-standing stories whose "
@@ -5197,18 +5329,18 @@ def main():
             "2026-12-31)")
     if render_only:
         articles, article_ids, cycle = standing_from_ledger(
-            picked_all, ledger, build_now, bench=bench)
+            dataset_all, ledger, build_now, bench=bench)
     elif catch_up_ids is not None:
         articles, article_ids, cycle = run_catch_up(
-            picked_all, ledger, build_now, catch_up_ids,
+            dataset_all, ledger, build_now, catch_up_ids,
             all_ids={a["id"] for a in articles_all}, bench=bench)
     elif fast_id is not None:
         articles, article_ids, cycle = run_fast(
-            picked_all, ledger, build_now, fast_id,
+            dataset_all, ledger, build_now, fast_id,
             all_ids={a["id"] for a in articles_all}, bench=bench)
     else:
         articles, article_ids, cycle = run_admissions(
-            picked_all, ledger, build_now, bench=bench)
+            dataset_all, ledger, build_now, bench=bench)
     # Retired duplicates struck from the standing set (Bolt's
     # desk ruling, 2026-12-31): a retired duplicate renders no
     # page of its own whatever its record's standing in the
@@ -6058,6 +6190,31 @@ def main():
             if "application/ld+json" in _stext \
                     or 'name="description"' in _stext:
                 failures.append(f"{_rid}:retired-stub-indexable")
+    # The published-set completeness census (2027-01-01, the
+    # 07:12 SEO check cure): the expectation derives from the
+    # ledger and the registry alone (expected_published_pages),
+    # never from the standing set the writers consumed, so a
+    # selection defect cannot pass against itself. Every
+    # ledger-published page that stands in the tree at its
+    # canonical address stands in sitemap.xml and linked from
+    # the Archive, each failure naming the address. A
+    # ledger-standing page whose file does not stand (story
+    # 247) is passed over on the standing ground the sitemap
+    # union already keeps: the sitemap never points at a page
+    # that does not stand, and the archive lists pages that
+    # stand.
+    _expected_pages = expected_published_pages(
+        ledger, registry, today_ct, settings["EXCLUDED_IDS"])
+    _sitemap_loc_set = set(_sitemap_locs)
+    for _iid in sorted(_expected_pages):
+        _form, _slug, _loc, _href = _expected_pages[_iid]
+        if not (SITE_DIR / _form / _slug / "index.html").exists():
+            continue
+        if _loc not in _sitemap_loc_set:
+            failures.append(f"sitemap-entry-missing:{_loc}")
+        if f'href="{_href}"' not in _archive_text:
+            failures.append(f"archive-entry-missing:{_href}")
+
     # The page-cure table census (2026-12-31, the 19:12 SEO
     # check cure, Addition A): every table entry names a page
     # that stands, and that page carries the table wording in
@@ -6246,7 +6403,8 @@ def main():
     # the duplicate was never admitted (1054, 2027-01-01), so the
     # page-present check passes over retired ids; the index, hub,
     # feed, and sitemap checks below still bind them whole.
-    for art in picked_all:
+    for art in {a["id"]: a
+                for a in picked_all + dataset_all}.values():
         if art["id"] in FENCED_IDS:
             continue
         if art["id"] in standing_ids:
@@ -6528,13 +6686,21 @@ def main():
             if (f'href="{rel_link}"' in text
                     or f'href="{story_url(art)}"' in text):
                 failures.append(f'{art["id"]}:stub-address-linked:{rel}')
+    # The feed expectation derives from the ledger and the
+    # full record set (2027-01-01), not from the standing set
+    # the feed writer consumed: the thirty newest
+    # ledger-published records in the pull, canonical form
+    # from the ledger, so a selection defect that drops a
+    # published record from standing fails here by name.
+    _records_by_id = {a["id"]: a for a in articles_all}
     feed_set = sorted(
-        articles,
+        (_records_by_id[i] for i in _expected_pages
+         if i in _records_by_id),
         key=lambda a: (a.get("created_at") or "", a["id"]),
         reverse=True,
     )[:30]
     for art in feed_set:
-        canon = canonical_url_for(art, article_ids)
+        canon = _expected_pages[art["id"]][2]
         if f"<link>{canon}</link>" not in feed_text:
             failures.append(f'{art["id"]}:feed-link-not-canonical')
         if f'<guid isPermaLink="true">{canon}</guid>' not in feed_text:
@@ -6549,29 +6715,47 @@ def main():
         if gm:
             feed_items_by_guid[gm.group(1)] = item_text
     for art in feed_set:
-        canon = canonical_url_for(art, article_ids)
+        canon = _expected_pages[art["id"]][2]
         item_text = feed_items_by_guid.get(canon)
         if item_text is None or "<pubDate>" not in item_text:
             failures.append(f'{art["id"]}:feed-pubdate-missing')
     # The 48-hour roll-out census (2026-12-31, SEO check
-    # cure): the expected set is the writer's own selection
-    # under the one window rule, and the checks below read
-    # the rendered file back against it -- every entry's
-    # own publication date inside the window at build
-    # time, and the entry addresses exactly the expected
-    # set, so no aged entry can stand and no in-window
-    # story can stand missing. No fixed count is asserted:
-    # zero in-window stories is a valid empty news sitemap.
-    news_window = []
-    for a in articles:
-        _dt = news_pub_dt(a, ledger_dates)
+    # cure; expectation made independent 2027-01-01): the
+    # expected set derives from the ledger and the window
+    # directly, over the full record set, never from the
+    # standing set the writer consumed. The old form derived
+    # expectation from the writer's own selection and passed
+    # clean over articles 1110 and 1111 standing missing
+    # after their pick marks regressed; the ledger-derived
+    # form fails such an omission by name. A ledger-published
+    # story whose record stands outside the pull carries no
+    # record to compute its news moment or title from and
+    # stands outside the expectation on the same ground the
+    # writer keeps (the news sitemap is a window over loaded
+    # records); the MISSING RECORDS naming keeps that set
+    # visible on the run's face. The checks below read the
+    # rendered file back against the expectation: shape
+    # counts by canonical form, every entry's own
+    # publication date inside the window and equal to its
+    # expected moment, and the entry addresses exactly the
+    # expected set. No fixed count is asserted: zero
+    # in-window stories is a valid empty news sitemap.
+    _expected_news = {}
+    for _iid, (_form, _slug, _loc, _href) in \
+            _expected_pages.items():
+        _art = _records_by_id.get(_iid)
+        if _art is None:
+            continue
+        _dt = news_pub_dt(_art, ledger_dates)
         if news_sitemap_in_window(_dt, build_now):
-            news_window.append(a)
+            _expected_news[_loc] = (_iid, _form, _dt)
     if news_sitemap.count("/stories/") != sum(
-            1 for a in news_window if a["id"] not in article_ids):
+            1 for _iid, _form, _dt in _expected_news.values()
+            if _form == "stories"):
         failures.append("news-sitemap-story-shape")
     if news_sitemap.count("/articles/") != sum(
-            1 for a in news_window if a["id"] in article_ids):
+            1 for _iid, _form, _dt in _expected_news.values()
+            if _form == "articles"):
         failures.append("news-sitemap-article-shape")
     # MOVE 4 (2026-12-03): each story stands in the news sitemap
     # once. The shape counts above fix the totals by kind; this
@@ -6594,8 +6778,11 @@ def main():
                 parse_dt(_date_m.group(1)), build_now):
             failures.append(
                 f"news-sitemap-entry-outside-window:{_loc_m.group(1)}")
-    _expected_news_locs = {
-        canonical_url_for(a, article_ids) for a in news_window}
+        _exp = _expected_news.get(_loc_m.group(1))
+        if _exp is not None and parse_dt(_date_m.group(1)) != _exp[2]:
+            failures.append(
+                f"news-sitemap-entry-date:{_loc_m.group(1)}")
+    _expected_news_locs = set(_expected_news)
     for _loc in sorted(_expected_news_locs - set(news_locs)):
         failures.append(f"news-sitemap-entry-missing:{_loc}")
     for _loc in sorted(set(news_locs) - _expected_news_locs):
@@ -7023,6 +7210,9 @@ def main():
         "record_total": len(articles_all),
         "picked": len(articles),
         "picked_in_pull": len(picked_all),
+        "standing_dataset": len(dataset_all),
+        "ledger_published_without_pick_mark":
+            regressed_published_ids,
         "articles": len(article_ids),
         "bench": bench,
         "cycle": cycle,

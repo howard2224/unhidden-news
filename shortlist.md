@@ -1,6 +1,6 @@
-# Unhidden News shortlist 2026-12-31T20:33Z
+# Unhidden News shortlist 2027-01-01T00:20Z
 
-Made 2026-12-31T20:33:51Z by the rules in `pipeline/rules.json` (no AI). 30 of 200 new finds. Full instructions: `PICKS.md` on the `main` branch.
+Made 2027-01-01T00:20:25Z by the rules in `pipeline/rules.json` (no AI). 30 of 189 new finds. Full instructions: `PICKS.md` on the `main` branch.
 
 ## Your job: pick up to 12 stories, best first
 
@@ -55,17 +55,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 
 ## Candidates (rule rank order, most hidden first)
 
-### 1. Top Atlanta Police Official Resigns Under Cloud of Corruption Probe
-- key: `7adb5d2782cd3be4`
-- source: The Intercept (investigative), beat Money & Power, published 2026-12-31T10:00:00Z
-- carried by: The Intercept
-- link: https://theintercept.com/2026/12/31/top-atlanta-police-official-resigns-under-cloud-of-corruption-probe/
-- photo: https://theintercept.com/wp-content/uploads/2026/12/Blackett.jpg-e1798646660378.jpeg?fit=6867%2C3433
-- rule score: 12 (tier +3, hidden words +1, controversy words +3, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: Marshall Freeman, who didn’t disclose his interest in a surveillance tech firm, quietly left his job as Atlanta’s top civilian police official. The post Top Atlanta Police Official Resigns Under Cloud of Corruption Probe appeared first on The Intercept .
-
-### 2. Arrests Warrants for Iraq Oil Execs After Audit Reveals $771M Allegedly Lost to Waste and Corruption
+### 1. Arrests Warrants for Iraq Oil Execs After Audit Reveals $771M Allegedly Lost to Waste and Corruption
 - key: `4fa1b19b10986b36`
 - source: OCCRP (investigative), beat Money & Power, published 2026-12-31T16:51:00Z
 - carried by: OCCRP
@@ -74,6 +64,16 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - rule score: 11 (tier +3, controversy words +3, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
 - text: Iraqi authorities issued arrest warrants for executives at a state company and a foreign firm, alleging that the companies failed to rehabilitate an oil field. An audit discovered $771 million slated for the project was allegedly lost to corruption and waste.
+
+### 2. Top Atlanta Police Official Resigns Under Cloud of Corruption Probe
+- key: `7adb5d2782cd3be4`
+- source: The Intercept (investigative), beat Money & Power, published 2026-12-31T10:00:00Z
+- carried by: The Intercept
+- link: https://theintercept.com/2026/12/31/top-atlanta-police-official-resigns-under-cloud-of-corruption-probe/
+- photo: https://theintercept.com/wp-content/uploads/2026/12/Blackett.jpg-e1798646660378.jpeg?fit=6867%2C3433
+- rule score: 11 (tier +3, hidden words +1, controversy words +3, few outlets +2, fresh +1, photo +1)
+- status: Unconfirmed until checked
+- text: Marshall Freeman, who didn’t disclose his interest in a surveillance tech firm, quietly left his job as Atlanta’s top civilian police official. The post Top Atlanta Police Official Resigns Under Cloud of Corruption Probe appeared first on The Intercept .
 
 ### 3. Activists protest at US embassy on New Year’s Eve, decry strike vs Cuba
 - key: `c0e727c17ec4cc52`
@@ -85,37 +85,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Protesters urge the Philippine government to join those seeking to impose sanctions on the US over what they call an illegal airstrike and imperialist aggression
 
-### 4. Ogun 2027: Adebutu vows to challenge appeal court judgement on PDP ticket
-- key: `353fc046d766b247`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-30T20:35:42Z
-- carried by: Premium Times
-- link: https://www.premiumtimesng.com/news/top-news/935890-ogun-2027-adebutu-vows-to-challenge-appeal-court-judgement-on-pdp-ticket.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2023/05/ElfMa7XXIAAwpvp-e1791691590420.jpeg
-- rule score: 10 (tier +4, controversy words +2, few outlets +2, fresh +1, photo +1)
-- status: Unconfirmed until checked
-- text: Mr Adebutu said the legal battle would proceed to the Supreme Court. The post Ogun 2027: Adebutu vows to challenge appeal court judgement on PDP ticket appeared first on Premium Times Nigeria .
-
-### 5. Earth’s Rotation is Becoming More Unstable, Scientists Discover
-- key: `5c56514eeb46221a`
-- source: 404 Media (investigative), beat Science & Tech, published 2026-12-31T12:00:00Z
-- carried by: 404 Media
-- link: https://www.404media.co/earths-rotation-is-becoming-more-unstable-scientists-discover/
-- photo: https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/data-src-image-d4125d1e-f4c9-473e-8598-5b247551dac2-1.jpeg
-- rule score: 9 (tier +3, hidden words +1, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: Scientists used tree rings to reconstruct a proxy of Earth’s rotation rate over the past 500 years, which revealed “an unprecedented intensification” of variation in Earth’s spin.
-
-### 6. A Cop Killed an Unarmed Woman in a Parking Lot. Police Still Won’t Say Why
-- key: `9a3f993e10ca84fe`
-- source: The Intercept (investigative), beat Money & Power, published 2026-12-31T17:02:08Z
-- carried by: The Intercept
-- link: https://theintercept.com/2026/12/31/katie-timmerman-shooting-burns-oregon-police/
-- photo: https://theintercept.com/wp-content/uploads/2026/12/timmerman-e1798670347411.jpg?fit=1510%2C755
-- rule score: 9 (tier +3, controversy words +1, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: Authorities say a “confrontation” led an officer to shoot and kill 26-year-old Katie Timmerman. But their story doesn't add up. The post A Cop Killed an Unarmed Woman in a Parking Lot. Police Still Won’t Say Why appeared first on The Intercept .
-
-### 7. Happy New Year from Malaysiakini
+### 4. Happy New Year from Malaysiakini
 - key: `c7de9eed2979979c`
 - source: Malaysiakini (ground), beat World & Underreported, published 2026-12-31T16:00:00Z
 - carried by: Malaysiakini
@@ -125,7 +95,17 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: To a year of curiosity, courage, meaningful conversations, and positive change.
 
-### 8. U.S. weighs new attacks on Iran; Israel to join UN Children’s Fund after killing 21,000+ Palestinian children; Al Jazeera journalist killed in Sudan
+### 5. A Cop Killed an Unarmed Woman in a Parking Lot. Police Still Won’t Say Why
+- key: `9a3f993e10ca84fe`
+- source: The Intercept (investigative), beat Money & Power, published 2026-12-31T17:02:08Z
+- carried by: The Intercept
+- link: https://theintercept.com/2026/12/31/katie-timmerman-shooting-burns-oregon-police/
+- photo: https://theintercept.com/wp-content/uploads/2026/12/timmerman-e1798670347411.jpg?fit=1510%2C755
+- rule score: 9 (tier +3, controversy words +1, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Authorities say a “confrontation” led an officer to shoot and kill 26-year-old Katie Timmerman. But their story doesn't add up. The post A Cop Killed an Unarmed Woman in a Parking Lot. Police Still Won’t Say Why appeared first on The Intercept .
+
+### 6. U.S. weighs new attacks on Iran; Israel to join UN Children’s Fund after killing 21,000+ Palestinian children; Al Jazeera journalist killed in Sudan
 - key: `ff013bd577f00f61`
 - source: Drop Site News (investigative), beat World & Underreported, published 2026-12-31T15:30:43Z
 - carried by: Drop Site News
@@ -135,7 +115,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Drop Site Daily: December 31, 2026
 
-### 9. PM relays Agong's call for greater accountability, warning against vested interests
+### 7. PM relays Agong's call for greater accountability, warning against vested interests
 - key: `726ff95f2b07a949`
 - source: Malaysiakini (ground), beat World & Underreported, published 2026-12-31T14:08:21Z
 - carried by: Malaysiakini
@@ -145,45 +125,65 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: UPDATED 10.16PM | Anwar says neglecting principles risks divisions, loss of national wealth.
 
-### 10. Anwar: All Umno ministers to resume duties, except Zahid
-- key: `63a4f0d4eee0775f`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-31T11:50:53Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/917551-four-umno-ministers-to-attend-cabinet-meeting-days-before-partys-jan-9-decision
-- photo: https://s.malaysiakini.com/i/uyK3E6lKv-h1yzLf9MNLf5uXvfo=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2020/11/d34c777d814e210aa29aa0f7a4de3923.jpg
-- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: UPDATED 10.32PM | This comes as deadline set by PM nears.
-
-### 11. Akmal says upside-down flag offence worse than depiction error
-- key: `97527bc570b2ce75`
-- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-31T10:27:02Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/917538-akmal-says-upside-down-flag-offence-worse-than-depiction-error
-- photo: https://s.malaysiakini.com/i/6LjsoN3wy9ZZNouNBVA5jPVIk2k=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2024/10/18217335f1ae30ca40781701ab339f27.jpg
-- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: Umno leader accepts blame but questions lack of prosecution in earlier incident.
-
-### 12. UNHCR Ukraine Operational Update - 11 December 2026
+### 8. UNHCR Ukraine Operational Update - 11 December 2026
 - key: `71028cb694ae261d`
 - source: ReliefWeb (primary), beat World & Underreported, published 2026-12-31T10:03:31Z
 - carried by: ReliefWeb
 - link: https://reliefweb.int/report/ukraine/unhcr-ukraine-operational-update-11-december-2026
 - photo: https://reliefweb.int/sites/default/files/styles/large/public/previews/24/dd/24ddf9a5-fe17-5bfb-aa67-3d03121f6231.png
-- rule score: 10 (tier +3, controversy words +2, few outlets +2, fresh +2, photo +1)
+- rule score: 9 (tier +3, controversy words +2, few outlets +2, fresh +1, photo +1)
 - status: Unconfirmed until checked
 - text: Country: Ukraine Source: UN High Commissioner for Refugees Please refer to the attached file. OPERATIONAL CONTEXT & HIGHLIGHTS: • Throughout November, the Russian Federation (RF) continued large-scale missile and drone attacks across Ukraine, repeatedly targeting energy, transport and other critical infrastructure and causing significant casualties. According to the UN HRMMU, at least 337 civilians were killed and 1,372 injured in November 2026. Intense attacks damaged power generation and transmission facilities, disrupted electricity, heating and water supplies, and affected transport links, including major bridges in Kyiv. As temperatures dropped, repeated power outages and heating disruptions made it increasingly difficult for people to keep their homes warm and meet basic daily needs. • UNHCR and NGO partners are assisting the most vulnerable during the cold winter season as part...
 
-### 13. After weeks of speculation, NSA identifies vulnerable cryptographic algorithms
-- key: `93d3104266edf45a`
-- source: Rappler (ground), beat World & Underreported, published 2026-12-31T09:09:54Z
-- carried by: Rappler
-- link: https://www.rappler.com/technology/nsa-identifies-vulnerable-cryptographic-algorithms/
-- photo: https://www.rappler.com/tachyon/2026/12/google-encryption-reuters-dec-8-scaled.jpg
-- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+### 9. Anwar need not wait for Umno assembly to appoint ministers, says aide
+- key: `90e96968ee051f93`
+- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-31T08:01:20Z
+- carried by: Malaysiakini
+- link: https://www.malaysiakini.com/news/917520-anwar-need-not-wait-for-umno-assembly-to-appoint-ministers-says-aide
+- photo: https://s.malaysiakini.com/i/wd2_3AjQNZ9hjZVq5xku2sa24JY=/900x0/filters:strip_exif()/file/attachments/917/image1_986635.jpeg
+- rule score: 9 (tier +4, controversy words +1, few outlets +2, fresh +1, photo +1)
 - status: Unconfirmed until checked
-- text: NSA warns of vulnerable cryptographic algorithms amid AI advancements, urging organizations to upgrade to stronger encryption methods to safeguard digital data
+- text: UPDATED 4.37PM | Kamil says deadline was a courtesy, administration must proceed.
+
+### 10. Rafizi returns to Bukit Aman over Ramanan 'corporate mafia' claims
+- key: `884b904e6ae1007b`
+- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-31T07:16:53Z
+- carried by: Malaysiakini
+- link: https://www.malaysiakini.com/news/917517-rafizi-returns-to-bukit-aman-over-ramanan-corporate-mafia-claims
+- photo: https://s.malaysiakini.com/i/J9K3opuyly7PMDwParMTQHA3kGE=/900x0/filters:strip_exif()/file/attachments/orphans/RakyatBijak1_460909.jpg
+- rule score: 9 (tier +4, controversy words +1, few outlets +2, fresh +1, photo +1)
+- status: Unconfirmed until checked
+- text: Bersama co-leader says his phone has been seized as part of the probe.
+
+### 11. Air force lt-colonel remanded for 6 days over alleged drug syndicate bribes
+- key: `3697d3ad20d669eb`
+- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-31T06:54:27Z
+- carried by: Malaysiakini
+- link: https://www.malaysiakini.com/news/917512-air-force-lt-colonel-remanded-for-6-days-over-alleged-drug-syndicate-bribes
+- photo: https://s.malaysiakini.com/i/UUZgxkaZTpv3kjwnGsay_xWpvQw=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2022/01/9c33e792c1e96d0f70a1b45cb575dd90.jpg
+- rule score: 9 (tier +4, controversy words +1, few outlets +2, fresh +1, photo +1)
+- status: Unconfirmed until checked
+- text: Syndicate suspected of using military assets to move narcotics to Sabah and beyond.
+
+### 12. As politicians bicker, royal influence grows
+- key: `49b9f19450ec5395`
+- source: Malaysiakini (ground), beat World & Underreported, published 2026-12-31T05:42:56Z
+- carried by: Malaysiakini
+- link: https://www.malaysiakini.com/news/917506-as-politicians-bicker-royal-influence-grows
+- photo: https://s.malaysiakini.com/i/EfPFp4PgccJaAParrLDVzQ1Bqg4=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2021/06/09c5cf3d61e1313aca00d74fa7f38e3e.jpg
+- rule score: 9 (tier +4, controversy words +1, few outlets +2, fresh +1, photo +1)
+- status: Unconfirmed until checked
+- text: The year 2026 sees monarchs flexing royal muscle on various issues, raising constitutional arguments.
+
+### 13. Earth’s Rotation is Becoming More Unstable, Scientists Discover
+- key: `5c56514eeb46221a`
+- source: 404 Media (investigative), beat Science & Tech, published 2026-12-31T12:00:00Z
+- carried by: 404 Media
+- link: https://www.404media.co/earths-rotation-is-becoming-more-unstable-scientists-discover/
+- photo: https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/data-src-image-d4125d1e-f4c9-473e-8598-5b247551dac2-1.jpeg
+- rule score: 8 (tier +3, hidden words +1, few outlets +2, fresh +1, photo +1)
+- status: Unconfirmed until checked
+- text: Scientists used tree rings to reconstruct a proxy of Earth’s rotation rate over the past 500 years, which revealed “an unprecedented intensification” of variation in Earth’s spin.
 
 ### 14. Appellate Court Upholds Federal Management Rule for Mexican Gray Wolves
 - key: `6784e15ab9dda1aa`
@@ -191,21 +191,11 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - carried by: U.S. Department of Justice
 - link: https://www.justice.gov/opa/pr/appellate-court-upholds-federal-management-rule-mexican-gray-wolves
 - photo: https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png
-- rule score: 9 (tier +3, controversy words +1, few outlets +2, fresh +2, photo +1)
+- rule score: 8 (tier +3, controversy words +1, few outlets +2, fresh +1, photo +1)
 - status: Unconfirmed until checked
 - text: The U.S. Court of Appeals for the Ninth Circuit today upheld the U.S. Fish and Wildlife Service’s (USFWS) designation of wild Mexican gray wolves in the United States as a “nonessential” population under the Endangered Species Act (ESA). That designation provides USFWS with additional management flexibility that is critical to balancing Mexican wolf recovery with the needs of communities in Arizona and New Mexico, including landowners and livestock producers.
 
-### 15. An Einstein Award, a hidden death revealed, 70,000: A look back at 2026
-- key: `1f1ae6acc543b06e`
-- source: Retraction Watch (independent), beat Science & Tech, published 2026-12-30T21:49:29Z
-- carried by: Retraction Watch
-- link: https://retractionwatch.com/2026/12/30/einstein-award-hidden-death-revealed-70000-retractions-look-back-at-2026/
-- photo: https://retractionwatch.com/wp-content/uploads/2026/12/rw-2026-year-in-review.jpg
-- rule score: 8 (tier +2, hidden words +1, controversy words +1, few outlets +2, fresh +1, photo +1)
-- status: Unconfirmed until checked
-- text: In years past, our annual roundup has focused on the biggest Retraction Watch stories of the year. We’ve had some great ones, and we’ll get to them shortly. But our proudest moments this year span the projects of The Center for Scientific Integrity — including a big award recognizing the past and ongoing work of … Continue reading An Einstein Award, a hidden death revealed, 70,000: A look back at 2026
-
-### 16. Justice Department Challenges California Laws Restricting Federal Law Enforcement Operations
+### 15. Justice Department Challenges California Laws Restricting Federal Law Enforcement Operations
 - key: `69042f7314e499c1`
 - source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-30T12:00:00Z
 - carried by: U.S. Department of Justice
@@ -215,7 +205,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Today, the Department of Justice filed a lawsuit against the State of California, Governor Gavin Newsom, and Attorney General Rob Bonta to challenge six recently enacted laws that restrict federal law enforcement in the state: AB 1650, AB 2760, SB 747, SB 873, SB 937, and AB 1807. The filing follows the Department’s successful challenge to SB 627 (the federal law enforcement mask ban) and SB 805 (the federal law enforcement identification requirement). On November 17, 2026, a federal court permanently enjoined California from enforcing provisions of both laws against federal officers.
 
-### 17. Department of Justice Secures Denaturalization of Kenya-Born Former Marine Discharged for Possessing Indecent Images of Minors
+### 16. Department of Justice Secures Denaturalization of Kenya-Born Former Marine Discharged for Possessing Indecent Images of Minors
 - key: `8b4999b62acc048a`
 - source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-30T12:00:00Z
 - carried by: U.S. Department of Justice
@@ -225,7 +215,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The U.S. District Court for the Western District of Kentucky has entered an order revoking the U.S. citizenship of Abdallah Osman Sheikh, who naturalized based on his service in the U.S. Marine Corps, but who was discharged under other than honorable conditions after possessing nude images of minors.
 
-### 18. Trump Lost in Iran. He’s Trying to Hide It by Starting a New War in Cuba.
+### 17. Trump Lost in Iran. He’s Trying to Hide It by Starting a New War in Cuba.
 - key: `751c6cc99b6c792c`
 - source: The Intercept (investigative), beat Money & Power, published 2026-12-31T16:53:55Z
 - carried by: The Intercept
@@ -235,7 +225,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: America’s strikes on Cuba show this administration’s desperation to score a win for empire. The post Trump Lost in Iran. He’s Trying to Hide It by Starting a New War in Cuba. appeared first on The Intercept .
 
-### 19. Illegal Alien from Belize Charged With Illegally Possessing Firearm After Shooting a Woman Multiple Times in Southern Nevada
+### 18. Illegal Alien from Belize Charged With Illegally Possessing Firearm After Shooting a Woman Multiple Times in Southern Nevada
 - key: `b0a111c53c30dedb`
 - source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-30T12:00:00Z
 - carried by: U.S. Department of Justice
@@ -245,7 +235,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: An illegal alien from Belize was charged today with illegally possessing a firearm after shooting a woman three times at close range in the back as she fled from him in fear.
 
-### 20. Head of Lithuania's Public Broadcaster Ousted in Questionable Vote
+### 19. Head of Lithuania's Public Broadcaster Ousted in Questionable Vote
 - key: `78ec82d108b5354e`
 - source: OCCRP (investigative), beat Money & Power, published 2026-12-31T16:15:00Z
 - carried by: OCCRP
@@ -255,37 +245,17 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The director general of LRT, Lithuania's public broadcaster, has been fired in a move that critics say risks its independence.
 
-### 21. How a Journalist Covering the Black Panthers Fought for Press Freedom
-- key: `d40c12b1f75bbb3b`
-- source: The Intercept (investigative), beat Money & Power, published 2026-12-31T11:00:00Z
-- carried by: The Intercept
-- link: https://theintercept.com/2026/12/31/earl-caldwell-press-freedom/
-- photo: https://theintercept.com/wp-content/uploads/2026/12/Earl-Caldwell-Web-art.jpg?fit=2000%2C1000
-- rule score: 8 (tier +3, few outlets +2, fresh +2, photo +1)
+### 20. An Einstein Award, a hidden death revealed, 70,000: A look back at 2026
+- key: `1f1ae6acc543b06e`
+- source: Retraction Watch (independent), beat Science & Tech, published 2026-12-30T21:49:29Z
+- carried by: Retraction Watch
+- link: https://retractionwatch.com/2026/12/30/einstein-award-hidden-death-revealed-70000-retractions-look-back-at-2026/
+- photo: https://retractionwatch.com/wp-content/uploads/2026/12/rw-2026-year-in-review.jpg
+- rule score: 7 (tier +2, hidden words +1, controversy words +1, few outlets +2, photo +1)
 - status: Unconfirmed until checked
-- text: The story of Earl Caldwell taking on the Nixon DOJ and FBI to protect the identity of his sources and his journalistic integrity. The post How a Journalist Covering the Black Panthers Fought for Press Freedom appeared first on The Intercept .
+- text: In years past, our annual roundup has focused on the biggest Retraction Watch stories of the year. We’ve had some great ones, and we’ll get to them shortly. But our proudest moments this year span the projects of The Center for Scientific Integrity — including a big award recognizing the past and ongoing work of … Continue reading An Einstein Award, a hidden death revealed, 70,000: A look back at 2026
 
-### 22. I Investigated Child Deaths in a Faith-Healing Sect. Oregon Offers One Way to Prevent Them.
-- key: `b415d04c2b319b26`
-- source: ProPublica (investigative), beat Money & Power, published 2026-12-31T10:00:00Z
-- carried by: ProPublica
-- link: https://www.propublica.org/article/faith-healing-child-deaths-oregon-idaho
-- photo: https://www.propublica.org/wp-content/uploads/2026/09/20260917-Gordon-faith-healing-OR-solutions-featured_maxHeight_3000_maxWidth_3000.jpg?resize=2000,1333
-- rule score: 8 (tier +3, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: The post I Investigated Child Deaths in a Faith-Healing Sect. Oregon Offers One Way to Prevent Them. appeared first on ProPublica .
-
-### 23. Trump’s Red Scare Suffers Another Defeat. Let’s Make 2027 the Year of Many More.
-- key: `76f0ffc73ae44f78`
-- source: The Intercept (investigative), beat Money & Power, published 2026-12-31T10:00:00Z
-- carried by: The Intercept
-- link: https://theintercept.com/2026/12/31/spokane-prairieland-trump-antifa-ice-protest/
-- photo: https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2212361476-e1798394073595.jpg?fit=3600%2C1800
-- rule score: 8 (tier +3, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: The overturned Spokane 3 convictions are a glimmer of hope. We must free all Trump-era political prisoners, including the Prairieland defendants. The post Trump’s Red Scare Suffers Another Defeat. Let’s Make 2027 the Year of Many More. appeared first on The Intercept .
-
-### 24. Hundreds of Dogs to be Treated After Court Orders Iowa Dog Breeder to Obtain Attending Veterinarian
+### 21. Hundreds of Dogs to be Treated After Court Orders Iowa Dog Breeder to Obtain Attending Veterinarian
 - key: `fff81c65e986ee8e`
 - source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-30T12:00:00Z
 - carried by: U.S. Department of Justice
@@ -295,7 +265,17 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: 
 
-### 25. National Fraud Enforcement Division Delivers Landmark First-Year Results
+### 22. How a Journalist Covering the Black Panthers Fought for Press Freedom
+- key: `d40c12b1f75bbb3b`
+- source: The Intercept (investigative), beat Money & Power, published 2026-12-31T11:00:00Z
+- carried by: The Intercept
+- link: https://theintercept.com/2026/12/31/earl-caldwell-press-freedom/
+- photo: https://theintercept.com/wp-content/uploads/2026/12/Earl-Caldwell-Web-art.jpg?fit=2000%2C1000
+- rule score: 7 (tier +3, few outlets +2, fresh +1, photo +1)
+- status: Unconfirmed until checked
+- text: The story of Earl Caldwell taking on the Nixon DOJ and FBI to protect the identity of his sources and his journalistic integrity. The post How a Journalist Covering the Black Panthers Fought for Press Freedom appeared first on The Intercept .
+
+### 23. National Fraud Enforcement Division Delivers Landmark First-Year Results
 - key: `f1f4b1698d28bf7f`
 - source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-30T12:00:00Z
 - carried by: U.S. Department of Justice
@@ -305,17 +285,27 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The Justice Department today announced the National Fraud Enforcement Division’s 2026 enforcement results.
 
-### 26. “Are You Kidding Me?”: Fetterman, Only Dem Who Supports Iran War, Gets Boost From Schumer
-- key: `3bbbb6942c6ecc83`
-- source: The Intercept (investigative), beat Money & Power, published 2026-12-30T22:10:27Z
-- carried by: The Intercept
-- link: https://theintercept.com/2026/12/30/fetterman-schumer-senate-foreign-relations-israel-iran-war/
-- photo: https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2308585822-e1798657454581.jpg?fit=5342%2C2670
+### 24. I Investigated Child Deaths in a Faith-Healing Sect. Oregon Offers One Way to Prevent Them.
+- key: `b415d04c2b319b26`
+- source: ProPublica (investigative), beat Money & Power, published 2026-12-31T10:00:00Z
+- carried by: ProPublica
+- link: https://www.propublica.org/article/faith-healing-child-deaths-oregon-idaho
+- photo: https://www.propublica.org/wp-content/uploads/2026/09/20260917-Gordon-faith-healing-OR-solutions-featured_maxHeight_3000_maxWidth_3000.jpg?resize=2000,1333
 - rule score: 7 (tier +3, few outlets +2, fresh +1, photo +1)
 - status: Unconfirmed until checked
-- text: The Blue Tsunami rode Democrats’ anti-war sentiment — but Chuck Schumer is making committee appointments like it didn’t happen. The post “Are You Kidding Me?”: Fetterman, Only Dem Who Supports Iran War, Gets Boost From Schumer appeared first on The Intercept .
+- text: The post I Investigated Child Deaths in a Faith-Healing Sect. Oregon Offers One Way to Prevent Them. appeared first on ProPublica .
 
-### 27. Relatable ‘Immortal’ Jellyfish Reverts to Younger Self When Stressed
+### 25. Trump’s Red Scare Suffers Another Defeat. Let’s Make 2027 the Year of Many More.
+- key: `76f0ffc73ae44f78`
+- source: The Intercept (investigative), beat Money & Power, published 2026-12-31T10:00:00Z
+- carried by: The Intercept
+- link: https://theintercept.com/2026/12/31/spokane-prairieland-trump-antifa-ice-protest/
+- photo: https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2212361476-e1798394073595.jpg?fit=3600%2C1800
+- rule score: 7 (tier +3, few outlets +2, fresh +1, photo +1)
+- status: Unconfirmed until checked
+- text: The overturned Spokane 3 convictions are a glimmer of hope. We must free all Trump-era political prisoners, including the Prairieland defendants. The post Trump’s Red Scare Suffers Another Defeat. Let’s Make 2027 the Year of Many More. appeared first on The Intercept .
+
+### 26. Relatable ‘Immortal’ Jellyfish Reverts to Younger Self When Stressed
 - key: `73aa1a3482ee0431`
 - source: 404 Media (investigative), beat Science & Tech, published 2026-12-30T14:00:00Z
 - carried by: 404 Media
@@ -325,7 +315,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The immortal jellyfish is able to transform from an adult “medusa” back to juvenile “polyps” through a unique mechanism called reverse organismal transmorphosis, according to a new study.
 
-### 28. Study on lifeguard attention retracted, as publishers investigate author’s other work
+### 27. Study on lifeguard attention retracted, as publishers investigate author’s other work
 - key: `46ca5e10e48ba373`
 - source: Retraction Watch (independent), beat Science & Tech, published 2026-12-30T10:00:00Z
 - carried by: Retraction Watch
@@ -335,7 +325,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: In August of this year, an attentive reader noticed some numbers in a 2024 paper on lifeguarding didn’t match up with the written conclusions. The study, published in Europe’s Journal of Psychology by cognitive scientist Benjamin Sharpe and other researchers at the University of Chichester in England, found experienced lifeguards keep their gazes fixed longer … Continue reading Study on lifeguard attention retracted, as publishers investigate author’s other work
 
-### 29. Florida Man Pleads Guilty to Sexually Exploiting a Child Online While Working in Antarctica
+### 28. Florida Man Pleads Guilty to Sexually Exploiting a Child Online While Working in Antarctica
 - key: `7c15d247b4724cdb`
 - source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-30T12:00:00Z
 - carried by: U.S. Department of Justice
@@ -344,6 +334,16 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - rule score: 6 (tier +3, few outlets +2, photo +1)
 - status: Unconfirmed until checked
 - text: Justin Vancott-Harnish, 30, of St. Cloud, Florida, pleaded guilty today to sexually exploiting a child over the internet while he was working as a U.S. Antarctic Program subcontract employee.
+
+### 29. “Are You Kidding Me?”: Fetterman, Only Dem Who Supports Iran War, Gets Boost From Schumer
+- key: `3bbbb6942c6ecc83`
+- source: The Intercept (investigative), beat Money & Power, published 2026-12-30T22:10:27Z
+- carried by: The Intercept
+- link: https://theintercept.com/2026/12/30/fetterman-schumer-senate-foreign-relations-israel-iran-war/
+- photo: https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2308585822-e1798657454581.jpg?fit=5342%2C2670
+- rule score: 6 (tier +3, few outlets +2, photo +1)
+- status: Unconfirmed until checked
+- text: The Blue Tsunami rode Democrats’ anti-war sentiment — but Chuck Schumer is making committee appointments like it didn’t happen. The post “Are You Kidding Me?”: Fetterman, Only Dem Who Supports Iran War, Gets Boost From Schumer appeared first on The Intercept .
 
 ### 30. Adeniyi Mayowa Ajoloko
 - key: `1e0e1e6da5c851b0`

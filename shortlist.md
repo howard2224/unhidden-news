@@ -1,6 +1,6 @@
-# Unhidden News shortlist 2027-01-01T08:06Z
+# Unhidden News shortlist 2027-01-01T08:25Z
 
-Made 2027-01-01T08:06:20Z by the rules in `pipeline/rules.json` (no AI). 30 of 154 new finds. Full instructions: `PICKS.md` on the `main` branch.
+Made 2027-01-01T08:25:53Z by the rules in `pipeline/rules.json` (no AI). 30 of 160 new finds. Full instructions: `PICKS.md` on the `main` branch.
 
 ## Your job: pick up to 12 stories, best first
 
@@ -85,7 +85,27 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Iraqi authorities issued arrest warrants for executives at a state company and a foreign firm, alleging that the companies failed to rehabilitate an oil field. An audit discovered $771 million slated for the project was allegedly lost to corruption and waste.
 
-### 4. 'Step down if unable to handle problems' - PAS mulls no-confidence motion
+### 4. Trump urges federal probes using Cold War-era law that outlawed Communist Party
+- key: `b20293278937b28b`
+- source: Rappler (ground), beat World & Underreported, published 2027-01-01T03:05:45Z
+- carried by: Rappler
+- link: https://www.rappler.com/world/us-canada/trump-federal-probes-cold-war-era-law-outlawed-communist-party/
+- photo: https://www.rappler.com/tachyon/2026/12/cuba-solidarity-protest-us-attacks-december-29-2026-003-scaled.jpg
+- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: A free speech group says it will fight the Trump administration 'every step of the way' if the government 'tries dusting off this McCarthy-era restriction on any political movement'
+
+### 5. Rizal Memorial Football Stadium eyes rebirth without erasing history
+- key: `0f09e5d0eab89a6b`
+- source: Rappler (ground), beat World & Underreported, published 2027-01-01T08:10:11Z
+- carried by: Rappler
+- link: https://www.rappler.com/people/human-interest/rizal-memorial-football-stadium-renovation-history/
+- photo: https://www.rappler.com/tachyon/2026/11/Rizal-Memorial-Stadium-footnall-track-oval.jpeg
+- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Stadium modernization doesn’t have to erase history — many projects preserve architectural details, historic sites, and cultural ties so landmarks can evolve while still representing their communities
+
+### 6. 'Step down if unable to handle problems' - PAS mulls no-confidence motion
 - key: `db46850a10b1606d`
 - source: Malaysiakini (ground), beat World & Underreported, published 2027-01-01T06:30:00Z
 - carried by: Malaysiakini
@@ -95,7 +115,17 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Hadi says party to hold discussions before making a decision.
 
-### 5. S'gor MB race: Anwar has sent candidate's name to palace, says Amirudin
+### 7. 2026: The year the Lopez empire was redrawn
+- key: `cab70914e147f81b`
+- source: Rappler (ground), beat World & Underreported, published 2027-01-01T06:26:44Z
+- carried by: Rappler
+- link: https://www.rappler.com/business/year-lopez-family-empire-redrawn-2026/
+- photo: https://www.rappler.com/tachyon/2026/08/ABS-CBN-IC-Holdings-August-17-2026.jpg
+- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: The most consequential outcome of the Lopez war is that the cousins no longer have to agree on everything for the businesses their fathers built together to move forward
+
+### 8. S'gor MB race: Anwar has sent candidate's name to palace, says Amirudin
 - key: `8d58313a18f908fe`
 - source: Malaysiakini (ground), beat World & Underreported, published 2027-01-01T06:02:45Z
 - carried by: Malaysiakini
@@ -105,7 +135,27 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: He hopes successor would sustain state's development momentum.
 
-### 6. Utem raid: Deputy minister decries intimidation, varsity cites drug report
+### 9. Hello, 2027! New Year celebrations around the world, in photos
+- key: `858df8dbd8742571`
+- source: Rappler (ground), beat World & Underreported, published 2027-01-01T05:13:37Z
+- carried by: Rappler
+- link: https://www.rappler.com/world/global-affairs/2027-new-year-celebrations-world-photos/
+- photo: https://www.rappler.com/tachyon/2027/01/sydney-australia-new-year-january-1-2027-001-scaled.jpg
+- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: The night skies illuminate as millions worldwide gather to welcome 2027
+
+### 10. It’s time to act. While we still can.
+- key: `897df690de3b3176`
+- source: Rappler (ground), beat World & Underreported, published 2027-01-01T05:00:00Z
+- carried by: Rappler
+- link: https://www.rappler.com/voices/thought-leaders/maria-ressa-response-pope-leo-message-world-day-peace-2026/
+- photo: https://www.youtube.com/embed/fbCN1bri1BA
+- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: 'The machines that decide what we see are learning to decide who lives or dies,' Nobel laureate Maria Ressa says in her response to Pope Leo XIV’s message for the 60th World Day of Peace
+
+### 11. Utem raid: Deputy minister decries intimidation, varsity cites drug report
 - key: `308bae0859ec0236`
 - source: Malaysiakini (ground), beat World & Underreported, published 2027-01-01T03:33:50Z
 - carried by: Malaysiakini
@@ -114,56 +164,6 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
 - text: Striking fear into students an 'outdated approach', Adam says.
-
-### 7. UNHCR Ukraine Operational Update - 11 December 2026
-- key: `71028cb694ae261d`
-- source: ReliefWeb (primary), beat World & Underreported, published 2026-12-31T10:03:31Z
-- carried by: ReliefWeb
-- link: https://reliefweb.int/report/ukraine/unhcr-ukraine-operational-update-11-december-2026
-- photo: https://reliefweb.int/sites/default/files/styles/large/public/previews/24/dd/24ddf9a5-fe17-5bfb-aa67-3d03121f6231.png
-- rule score: 9 (tier +3, controversy words +2, few outlets +2, fresh +1, photo +1)
-- status: Unconfirmed until checked
-- text: Country: Ukraine Source: UN High Commissioner for Refugees Please refer to the attached file. OPERATIONAL CONTEXT & HIGHLIGHTS: • Throughout November, the Russian Federation (RF) continued large-scale missile and drone attacks across Ukraine, repeatedly targeting energy, transport and other critical infrastructure and causing significant casualties. According to the UN HRMMU, at least 337 civilians were killed and 1,372 injured in November 2026. Intense attacks damaged power generation and transmission facilities, disrupted electricity, heating and water supplies, and affected transport links, including major bridges in Kyiv. As temperatures dropped, repeated power outages and heating disruptions made it increasingly difficult for people to keep their homes warm and meet basic daily needs. • UNHCR and NGO partners are assisting the most vulnerable during the cold winter season as part...
-
-### 8. Activists protest at US embassy on New Year’s Eve, decry strike vs Cuba
-- key: `c0e727c17ec4cc52`
-- source: Rappler (ground), beat World & Underreported, published 2026-12-31T06:30:02Z
-- carried by: Rappler
-- link: https://www.rappler.com/philippines/activists-protest-us-embassy-new-year-eve-decry-strike-cuba/
-- photo: https://www.rappler.com/tachyon/2026/12/protest-us-attack-cuba-manila-december-31-2026-003-scaled.jpg
-- rule score: 9 (tier +4, controversy words +2, few outlets +2, photo +1)
-- status: Unconfirmed until checked
-- text: Protesters urge the Philippine government to join those seeking to impose sanctions on the US over what they call an illegal airstrike and imperialist aggression
-
-### 9. Ogun 2027: Adebutu vows to challenge appeal court judgement on PDP ticket
-- key: `353fc046d766b247`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-30T20:35:42Z
-- carried by: Premium Times
-- link: https://www.premiumtimesng.com/news/top-news/935890-ogun-2027-adebutu-vows-to-challenge-appeal-court-judgement-on-pdp-ticket.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2023/05/ElfMa7XXIAAwpvp-e1791691590420.jpeg
-- rule score: 9 (tier +4, controversy words +2, few outlets +2, photo +1)
-- status: Unconfirmed until checked
-- text: Mr Adebutu said the legal battle would proceed to the Supreme Court. The post Ogun 2027: Adebutu vows to challenge appeal court judgement on PDP ticket appeared first on Premium Times Nigeria .
-
-### 10. Appeal court reserves judgement in SDP appeals over 2027 presidential ticket
-- key: `67c1cea2a5ccb64f`
-- source: Premium Times (ground), beat World & Underreported, published 2026-12-30T15:22:15Z
-- carried by: Premium Times
-- link: https://www.premiumtimesng.com/news/top-news/935829-appeal-court-reserves-judgement-in-sdp-appeals-over-2027-presidential-ticket.html
-- photo: https://media.premiumtimesng.com/wp-content/files/2026/12/Untitled-Design-81.png
-- rule score: 9 (tier +4, controversy words +2, few outlets +2, photo +1)
-- status: Unconfirmed until checked
-- text: The Court of Appeal reserved judgement on Wednesday, after lawyers to the parties to the SDP presidential ticket dispute adopted their briefs of argument. The post Appeal court reserves judgement in SDP appeals over 2027 presidential ticket appeared first on Premium Times Nigeria .
-
-### 11. Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show
-- key: `2e804bc60da30a38`
-- source: Rappler (ground), beat World & Underreported, published 2026-12-30T08:08:27Z
-- carried by: Rappler
-- link: https://www.rappler.com/technology/features/former-openai-anthropic-researchers-detail-effort-lower-safety-standards/
-- photo: https://www.rappler.com/tachyon/2026/10/anthropic-scaled.jpg
-- rule score: 9 (tier +4, hidden words +1, controversy words +1, few outlets +2, photo +1)
-- status: Unconfirmed until checked
-- text: AI companies face serious safety allegations as state attorneys general file declarations revealing reckless practices and inadequate safeguards in the development of advanced models, prompting calls for independent oversight
 
 ### 12. Earth’s Rotation is Becoming More Unstable, Scientists Discover
 - key: `5c56514eeb46221a`

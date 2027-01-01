@@ -1,9 +1,9 @@
 {
-  "shortlist_id": "2027-01-01T08:06Z",
-  "made_at": "2027-01-01T08:06:20Z",
+  "shortlist_id": "2027-01-01T08:25Z",
+  "made_at": "2027-01-01T08:25:53Z",
   "pick_count": 12,
   "how_to_pick": "Read PICKS.md on the main branch. Pick up to pick_count stories, best first, write picks.json on the news-picks branch, add a line to PICKS-LOG.md there, push.",
-  "candidate_count": 154,
+  "candidate_count": 160,
   "candidates": [
     {
       "key": "7adb5d2782cd3be4",
@@ -91,6 +91,61 @@
       "confirmation": "Unconfirmed"
     },
     {
+      "key": "b20293278937b28b",
+      "title": "Trump urges federal probes using Cold War-era law that outlawed Communist Party",
+      "text": "A free speech group says it will fight the Trump administration 'every step of the way' if the government 'tries dusting off this McCarthy-era restriction on any political movement'",
+      "source": "Rappler",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2027-01-01T03:05:45Z",
+      "url": "https://www.rappler.com/world/us-canada/trump-federal-probes-cold-war-era-law-outlawed-communist-party/",
+      "image_url": "https://www.rappler.com/tachyon/2026/12/cuba-solidarity-protest-us-attacks-december-29-2026-003-scaled.jpg",
+      "carried_by": [
+        "Rappler"
+      ],
+      "rule_score": 10,
+      "why_ranked": {
+        "tier": 4,
+        "controversy words": 1,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "0f09e5d0eab89a6b",
+      "title": "Rizal Memorial Football Stadium eyes rebirth without erasing history",
+      "text": "Stadium modernization doesn’t have to erase history — many projects preserve architectural details, historic sites, and cultural ties so landmarks can evolve while still representing their communities",
+      "source": "Rappler",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2027-01-01T08:10:11Z",
+      "url": "https://www.rappler.com/people/human-interest/rizal-memorial-football-stadium-renovation-history/",
+      "image_url": "https://www.rappler.com/tachyon/2026/11/Rizal-Memorial-Stadium-footnall-track-oval.jpeg",
+      "carried_by": [
+        "Rappler"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 4,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
       "key": "db46850a10b1606d",
       "title": "'Step down if unable to handle problems' - PAS mulls no-confidence motion",
       "text": "Hadi says party to hold discussions before making a decision.",
@@ -102,6 +157,33 @@
       "image_url": "https://s.malaysiakini.com/i/6j7Ql5am4AByL6rGO4GW1EHaCxc=/900x0/filters:strip_exif()/file/attachments/orphans/4353454343_893297.jpg",
       "carried_by": [
         "Malaysiakini"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 4,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "cab70914e147f81b",
+      "title": "2026: The year the Lopez empire was redrawn",
+      "text": "The most consequential outcome of the Lopez war is that the cousins no longer have to agree on everything for the businesses their fathers built together to move forward",
+      "source": "Rappler",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2027-01-01T06:26:44Z",
+      "url": "https://www.rappler.com/business/year-lopez-family-empire-redrawn-2026/",
+      "image_url": "https://www.rappler.com/tachyon/2026/08/ABS-CBN-IC-Holdings-August-17-2026.jpg",
+      "carried_by": [
+        "Rappler"
       ],
       "rule_score": 9,
       "why_ranked": {
@@ -145,6 +227,60 @@
       "confirmation": "Unconfirmed"
     },
     {
+      "key": "858df8dbd8742571",
+      "title": "Hello, 2027! New Year celebrations around the world, in photos",
+      "text": "The night skies illuminate as millions worldwide gather to welcome 2027",
+      "source": "Rappler",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2027-01-01T05:13:37Z",
+      "url": "https://www.rappler.com/world/global-affairs/2027-new-year-celebrations-world-photos/",
+      "image_url": "https://www.rappler.com/tachyon/2027/01/sydney-australia-new-year-january-1-2027-001-scaled.jpg",
+      "carried_by": [
+        "Rappler"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 4,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "897df690de3b3176",
+      "title": "It’s time to act. While we still can.",
+      "text": "'The machines that decide what we see are learning to decide who lives or dies,' Nobel laureate Maria Ressa says in her response to Pope Leo XIV’s message for the 60th World Day of Peace",
+      "source": "Rappler",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2027-01-01T05:00:00Z",
+      "url": "https://www.rappler.com/voices/thought-leaders/maria-ressa-response-pope-leo-message-world-day-peace-2026/",
+      "image_url": "https://www.youtube.com/embed/fbCN1bri1BA",
+      "carried_by": [
+        "Rappler"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 4,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
       "key": "308bae0859ec0236",
       "title": "Utem raid: Deputy minister decries intimidation, varsity cites drug report",
       "text": "Striking fear into students an 'outdated approach', Adam says.",
@@ -162,143 +298,6 @@
         "tier": 4,
         "few outlets": 2,
         "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "71028cb694ae261d",
-      "title": "UNHCR Ukraine Operational Update - 11 December 2026",
-      "text": "Country: Ukraine Source: UN High Commissioner for Refugees Please refer to the attached file. OPERATIONAL CONTEXT & HIGHLIGHTS: • Throughout November, the Russian Federation (RF) continued large-scale missile and drone attacks across Ukraine, repeatedly targeting energy, transport and other critical infrastructure and causing significant casualties. According to the UN HRMMU, at least 337 civilians were killed and 1,372 injured in November 2026. Intense attacks damaged power generation and transmission facilities, disrupted electricity, heating and water supplies, and affected transport links, including major bridges in Kyiv. As temperatures dropped, repeated power outages and heating disruptions made it increasingly difficult for people to keep their homes warm and meet basic daily needs. • UNHCR and NGO partners are assisting the most vulnerable during the cold winter season as part...",
-      "source": "ReliefWeb",
-      "source_kind": "primary",
-      "beat": "World & Underreported",
-      "published": "2026-12-31T10:03:31Z",
-      "url": "https://reliefweb.int/report/ukraine/unhcr-ukraine-operational-update-11-december-2026",
-      "image_url": "https://reliefweb.int/sites/default/files/styles/large/public/previews/24/dd/24ddf9a5-fe17-5bfb-aa67-3d03121f6231.png",
-      "carried_by": [
-        "ReliefWeb"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 2,
-        "few outlets": 2,
-        "fresh": 1,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "c0e727c17ec4cc52",
-      "title": "Activists protest at US embassy on New Year’s Eve, decry strike vs Cuba",
-      "text": "Protesters urge the Philippine government to join those seeking to impose sanctions on the US over what they call an illegal airstrike and imperialist aggression",
-      "source": "Rappler",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-31T06:30:02Z",
-      "url": "https://www.rappler.com/philippines/activists-protest-us-embassy-new-year-eve-decry-strike-cuba/",
-      "image_url": "https://www.rappler.com/tachyon/2026/12/protest-us-attack-cuba-manila-december-31-2026-003-scaled.jpg",
-      "carried_by": [
-        "Rappler"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 4,
-        "controversy words": 2,
-        "few outlets": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "353fc046d766b247",
-      "title": "Ogun 2027: Adebutu vows to challenge appeal court judgement on PDP ticket",
-      "text": "Mr Adebutu said the legal battle would proceed to the Supreme Court. The post Ogun 2027: Adebutu vows to challenge appeal court judgement on PDP ticket appeared first on Premium Times Nigeria .",
-      "source": "Premium Times",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-30T20:35:42Z",
-      "url": "https://www.premiumtimesng.com/news/top-news/935890-ogun-2027-adebutu-vows-to-challenge-appeal-court-judgement-on-pdp-ticket.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2023/05/ElfMa7XXIAAwpvp-e1791691590420.jpeg",
-      "carried_by": [
-        "Premium Times"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 4,
-        "controversy words": 2,
-        "few outlets": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "67c1cea2a5ccb64f",
-      "title": "Appeal court reserves judgement in SDP appeals over 2027 presidential ticket",
-      "text": "The Court of Appeal reserved judgement on Wednesday, after lawyers to the parties to the SDP presidential ticket dispute adopted their briefs of argument. The post Appeal court reserves judgement in SDP appeals over 2027 presidential ticket appeared first on Premium Times Nigeria .",
-      "source": "Premium Times",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-30T15:22:15Z",
-      "url": "https://www.premiumtimesng.com/news/top-news/935829-appeal-court-reserves-judgement-in-sdp-appeals-over-2027-presidential-ticket.html",
-      "image_url": "https://media.premiumtimesng.com/wp-content/files/2026/12/Untitled-Design-81.png",
-      "carried_by": [
-        "Premium Times"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 4,
-        "controversy words": 2,
-        "few outlets": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "2e804bc60da30a38",
-      "title": "Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show",
-      "text": "AI companies face serious safety allegations as state attorneys general file declarations revealing reckless practices and inadequate safeguards in the development of advanced models, prompting calls for independent oversight",
-      "source": "Rappler",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-30T08:08:27Z",
-      "url": "https://www.rappler.com/technology/features/former-openai-anthropic-researchers-detail-effort-lower-safety-standards/",
-      "image_url": "https://www.rappler.com/tachyon/2026/10/anthropic-scaled.jpg",
-      "carried_by": [
-        "Rappler"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 4,
-        "hidden words": 1,
-        "controversy words": 1,
-        "few outlets": 2,
         "photo": 1
       },
       "found_by": "feed",

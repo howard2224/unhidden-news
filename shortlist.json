@@ -1,20 +1,48 @@
 {
-  "shortlist_id": "2027-01-02T07:46Z",
-  "made_at": "2027-01-02T07:46:27Z",
+  "shortlist_id": "2027-01-02T13:30Z",
+  "made_at": "2027-01-02T13:30:03Z",
   "pick_count": 12,
   "how_to_pick": "Read PICKS.md on the main branch. Pick up to pick_count stories, best first, write picks.json on the news-picks branch, add a line to PICKS-LOG.md there, push.",
-  "candidate_count": 77,
+  "candidate_count": 64,
   "candidates": [
     {
-      "key": "7e2bf199f848e1d0",
-      "title": "Anwar condemns renewed US-Israeli strikes on Iran; Foreign Ministry issues safety advisory",
-      "text": "PM again calls the attacks violations of international law, urges return to negotiations.",
+      "key": "f003beb935920f63",
+      "title": "US-Israel strikes on Iran: MAHB issues travel advisory as flights disrupted",
+      "text": "Iran vows retaliation as airspace closures across Middle East trigger flight cancellations, diversions.",
       "source": "Malaysiakini",
       "source_kind": "ground",
       "beat": "World & Underreported",
-      "published": "2027-01-02T05:56:44Z",
-      "url": "https://www.malaysiakini.com/news/917597-anwar-condemns-renewed-us-israeli-strikes-on-iran-foreign-ministry-issues-safety-advisory",
-      "image_url": "https://s.malaysiakini.com/i/-QE_cCpOJciavUvcCECyk6sLayc=/900x0/filters:strip_exif()/file/attachments/918/image3_257480.jpeg",
+      "published": "2027-01-02T10:12:56Z",
+      "url": "https://www.malaysiakini.com/news/917615-us-israel-strikes-on-iran-mahb-issues-travel-advisory-as-flights-disrupted",
+      "image_url": "https://s.malaysiakini.com/i/z6yac8uYGDgJ_SUnWhBhLrLoDWA=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2024/07/480f0e7c2fa2d5e83d0b6c65ccf0440a.jpg",
+      "carried_by": [
+        "Malaysiakini"
+      ],
+      "rule_score": 11,
+      "why_ranked": {
+        "tier": 4,
+        "controversy words": 2,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "a5231a9defc7c77b",
+      "title": "Port Klang annual container throughput breaches 16m mark, first time in history",
+      "text": "This comes despite geopolitical uncertainties, changing global trade patterns - Loke.",
+      "source": "Malaysiakini",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2027-01-02T07:42:57Z",
+      "url": "https://www.malaysiakini.com/news/917603-port-klang-annual-container-throughput-breaches-16m-mark-first-time-in-history",
+      "image_url": "https://s.malaysiakini.com/i/gHwbT5v_jbvPE252eAuvJYdgJ7g=/900x0/filters:strip_exif()/file/attachments/orphans/loke1sdfsdfd_350728.jpg",
       "carried_by": [
         "Malaysiakini"
       ],
@@ -34,24 +62,52 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "7adb5d2782cd3be4",
-      "title": "Top Atlanta Police Official Resigns Under Cloud of Corruption Probe",
-      "text": "Marshall Freeman, who didn’t disclose his interest in a surveillance tech firm, quietly left his job as Atlanta’s top civilian police official. The post Top Atlanta Police Official Resigns Under Cloud of Corruption Probe appeared first on The Intercept .",
-      "source": "The Intercept",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-31T10:00:00Z",
-      "url": "https://theintercept.com/2026/12/31/top-atlanta-police-official-resigns-under-cloud-of-corruption-probe/",
-      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/Blackett.jpg-e1798646660378.jpeg?fit=6867%2C3433",
+      "key": "fe6be80aa820d124",
+      "title": "US restricts China’s access to AI chips following Nvidia scandal",
+      "text": "Trump allows legislation tightening Chinese access to US chip technology to become law, risking renewed trade tensions and potential retaliation from Beijing",
+      "source": "Rappler",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2027-01-02T07:19:49Z",
+      "url": "https://www.rappler.com/technology/us-restrict-china-access-ai-chips-nvidia-scandal/",
+      "image_url": "https://www.rappler.com/tachyon/2026/01/nvidia-logo-china-flag-august-27-2025-reuters.jpg",
       "carried_by": [
-        "The Intercept"
+        "Rappler"
       ],
       "rule_score": 10,
       "why_ranked": {
-        "tier": 3,
-        "hidden words": 1,
-        "controversy words": 3,
+        "tier": 4,
+        "controversy words": 1,
         "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "7e2bf199f848e1d0",
+      "title": "Anwar condemns renewed US-Israeli strikes on Iran; Foreign Ministry issues safety advisory",
+      "text": "PM again calls the attacks violations of international law, urges return to negotiations.",
+      "source": "Malaysiakini",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2027-01-02T05:56:44Z",
+      "url": "https://www.malaysiakini.com/news/917597-anwar-condemns-renewed-us-israeli-strikes-on-iran-foreign-ministry-issues-safety-advisory",
+      "image_url": "https://s.malaysiakini.com/i/-QE_cCpOJciavUvcCECyk6sLayc=/900x0/filters:strip_exif()/file/attachments/918/image3_257480.jpeg",
+      "carried_by": [
+        "Malaysiakini"
+      ],
+      "rule_score": 10,
+      "why_ranked": {
+        "tier": 4,
+        "controversy words": 1,
+        "few outlets": 2,
+        "fresh": 2,
         "photo": 1
       },
       "found_by": "feed",
@@ -173,22 +229,129 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "fe6be80aa820d124",
-      "title": "US restricts China’s access to AI chips following Nvidia scandal",
-      "text": "Trump allows legislation tightening Chinese access to US chip technology to become law, risking renewed trade tensions and potential retaliation from Beijing",
+      "key": "1e2665084c75aa22",
+      "title": "Ex-MP urges PM to establish Teoh Beng Hock Law Reform Commission",
+      "text": "'Resolving case will be litmus test of PM's reform commitments as home minister.'",
+      "source": "Malaysiakini",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2027-01-02T12:00:00Z",
+      "url": "https://www.malaysiakini.com/news/917611-ex-mp-urges-pm-to-establish-teoh-beng-hock-law-reform-commission",
+      "image_url": "https://s.malaysiakini.com/i/O-4yjci3jBw39UvDk6dWhRl0oQ0=/900x0/filters:strip_exif()/file/attachments/orphans/yw1ase2asd_422575.png",
+      "carried_by": [
+        "Malaysiakini"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 4,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "f852d06acd36c595",
+      "title": "Akmal takes on 3 Harapan lawmakers, claims they also posted botched Jalur Gemilang graphics",
+      "text": "Let's see how you 'spin' this, Umno Youth chief says.",
+      "source": "Malaysiakini",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2027-01-02T11:36:21Z",
+      "url": "https://www.malaysiakini.com/news/917619-akmal-takes-on-3-harapan-lawmakers-claims-they-also-posted-botched-jalur-gemilang-graphics",
+      "image_url": "https://s.malaysiakini.com/i/U1vRu0o1RzodWfqxLheQX49-9ZI=/900x0/filters:strip_exif()/file/attachments/orphans/AkmalSalehFacebook1_520878.png",
+      "carried_by": [
+        "Malaysiakini"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 4,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "fe12dbfa5512d91a",
+      "title": "Marcos urged to veto P500 billion in questionable funding in 2027 budget",
+      "text": "Social Watch Philippines says the questioned items include P101.3 billion in funds under the control and discretion of the Office of the President",
       "source": "Rappler",
       "source_kind": "ground",
       "beat": "World & Underreported",
-      "published": "2027-01-02T07:19:49Z",
-      "url": "https://www.rappler.com/technology/us-restrict-china-access-ai-chips-nvidia-scandal/",
-      "image_url": "https://www.rappler.com/tachyon/2026/01/nvidia-logo-china-flag-august-27-2025-reuters.jpg",
+      "published": "2027-01-02T09:15:34Z",
+      "url": "https://www.rappler.com/philippines/marcos-urged-veto-items-proposed-budget-2027/",
+      "image_url": "https://www.rappler.com/tachyon/2026/10/duterte-good-for-business-October-14-2026.jpg",
       "carried_by": [
         "Rappler"
       ],
-      "rule_score": 10,
+      "rule_score": 9,
       "why_ranked": {
         "tier": 4,
-        "controversy words": 1,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "89fd088bc425239b",
+      "title": "Malacca govt keeping close eye on Utem crisis, but giving federal authorities space to act",
+      "text": "State exco in charge says Higher Education Ministry's top leadership are well-informed of the matter.",
+      "source": "Malaysiakini",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2027-01-02T08:47:22Z",
+      "url": "https://www.malaysiakini.com/news/917609-malacca-govt-keeping-close-eye-on-utem-crisis-but-giving-federal-authorities-space-to-act",
+      "image_url": "https://s.malaysiakini.com/i/jyn21ZbiO54VIwmlIR7jMQ8iRoA=/900x0/filters:strip_exif()/file/attachments/orphans/m15_712267.jpg",
+      "carried_by": [
+        "Malaysiakini"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 4,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "9421845eb687c4ba",
+      "title": "Jalur Gemilang gaffe: Cops to summon Akmal soon",
+      "text": "This comes after police reports were lodged over Akmal's social media post.",
+      "source": "Malaysiakini",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2027-01-02T08:29:34Z",
+      "url": "https://www.malaysiakini.com/news/917606-jalur-gemilang-gaffe-cops-to-summon-akmal-soon",
+      "image_url": "https://s.malaysiakini.com/i/SGLbtzasuY3dWnhtTnORv6ZCVZc=/900x0/filters:strip_exif()/file/attachments/orphans/AkmalSaleh1_239592.jpg",
+      "carried_by": [
+        "Malaysiakini"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 4,
         "few outlets": 2,
         "fresh": 2,
         "photo": 1
@@ -363,21 +526,21 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "8db4635862d22a7a",
-      "title": "US, Israel launch new airstrikes against Iran after months-long lull in fighting",
-      "text": "Israeli military says early on Saturday, January 2, it had identified missiles launched from Iran towards Israel",
-      "source": "Rappler",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2027-01-02T01:22:14Z",
-      "url": "https://www.rappler.com/world/middle-east/us-israel-new-airstikes-iran-january-1-2027/",
-      "image_url": "https://www.rappler.com/tachyon/2027/01/tehran-iran-israel-us-strikes-january-2-2027-scaled.jpeg",
+      "key": "60dd9fb24e56bd1b",
+      "title": "Here’s All the Best Undersung Science from 2026",
+      "text": "Happy New Year! Enjoy some stories we missed from 2026, including ancient potlucks, the origins of distant moons, and pets that have pets.",
+      "source": "404 Media",
+      "source_kind": "investigative",
+      "beat": "Science & Tech",
+      "published": "2027-01-02T12:00:00Z",
+      "url": "https://www.404media.co/heres-all-the-best-undersung-science-from-2026/",
+      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/data-src-image-ef35cbe8-f662-4d77-9abb-96776664dc1d-1.jpeg",
       "carried_by": [
-        "Rappler"
+        "404 Media"
       ],
-      "rule_score": 9,
+      "rule_score": 8,
       "why_ranked": {
-        "tier": 4,
+        "tier": 3,
         "few outlets": 2,
         "fresh": 2,
         "photo": 1
@@ -390,44 +553,17 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "d6722fc912d20bf5",
-      "title": "[Vantage Point] Nuvali’s malls: Who pays for progress?",
-      "text": "Bumper-to-bumper crawl along Santa Rosa–Tagaytay Road raises an uncomfortable question: how much of this prosperity is consumed by congestion?",
+      "key": "5bb3c3e3320a713d",
+      "title": "Air travel chaos spreads in Middle East after renewed US-Iran hostilities",
+      "text": "Skies over Iran, Iraq, Israel, Jordan, Lebanon, and Syria were empty, maps by flight-tracking service Flightradar24 shows",
       "source": "Rappler",
       "source_kind": "ground",
       "beat": "World & Underreported",
-      "published": "2027-01-02T01:02:00Z",
-      "url": "https://www.rappler.com/voices/thought-leaders/nuvali-sm-ayala-malls-who-pays-for-traffic-progress/",
-      "image_url": "https://www.rappler.com/tachyon/2026/10/4-SANTA-ROSA-TITANS-3-OCT-2-2026.jpg",
+      "published": "2027-01-02T13:02:13Z",
+      "url": "https://www.rappler.com/world/middle-east/air-travel-chaos-spreads-renewed-united-states-iran-hostilities/",
+      "image_url": "https://www.rappler.com/tachyon/2027/01/photo_2027-01-02-20.44.26.jpeg",
       "carried_by": [
         "Rappler"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 4,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "6eb52a45316c0c7b",
-      "title": "YOURSAY | Too many people want to be in charge",
-      "text": "‘Malaysia needs to move to a society where the rakyat is at the centre of everything.’",
-      "source": "Malaysiakini",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2027-01-02T00:50:46Z",
-      "url": "https://www.malaysiakini.com/news/917584-yoursay-too-many-people-want-to-be-in-charge",
-      "image_url": "https://s.malaysiakini.com/i/zC4f2QxfIP_qeebu2KbuusZM9OM=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2021/08/7c985bf627606be1cd2920a9b62da61d.jpg",
-      "carried_by": [
-        "Malaysiakini"
       ],
       "rule_score": 9,
       "why_ranked": {
@@ -456,92 +592,11 @@
       "carried_by": [
         "The Intercept"
       ],
-      "rule_score": 8,
-      "why_ranked": {
-        "tier": 3,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "9826a6322ea39079",
-      "title": "Our favorite moments of 2026",
-      "text": "You showed up for your communities, for independent journalism, and for a good time.",
-      "source": "404 Media",
-      "source_kind": "investigative",
-      "beat": "Science & Tech",
-      "published": "2027-01-01T13:00:00Z",
-      "url": "https://www.404media.co/our-favorite-moments-of-2026/",
-      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/_MG_6572-1-1.JPG",
-      "carried_by": [
-        "404 Media"
-      ],
       "rule_score": 7,
       "why_ranked": {
         "tier": 3,
         "few outlets": 2,
         "fresh": 1,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "6784e15ab9dda1aa",
-      "title": "Appellate Court Upholds Federal Management Rule for Mexican Gray Wolves",
-      "text": "The U.S. Court of Appeals for the Ninth Circuit today upheld the U.S. Fish and Wildlife Service’s (USFWS) designation of wild Mexican gray wolves in the United States as a “nonessential” population under the Endangered Species Act (ESA). That designation provides USFWS with additional management flexibility that is critical to balancing Mexican wolf recovery with the needs of communities in Arizona and New Mexico, including landowners and livestock producers.",
-      "source": "U.S. Department of Justice",
-      "source_kind": "primary",
-      "beat": "Courts & Filings",
-      "published": "2026-12-31T12:00:00Z",
-      "url": "https://www.justice.gov/opa/pr/appellate-court-upholds-federal-management-rule-mexican-gray-wolves",
-      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
-      "carried_by": [
-        "U.S. Department of Justice"
-      ],
-      "rule_score": 7,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 1,
-        "few outlets": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "5c56514eeb46221a",
-      "title": "Earth’s Rotation is Becoming More Unstable, Scientists Discover",
-      "text": "Scientists used tree rings to reconstruct a proxy of Earth’s rotation rate over the past 500 years, which revealed “an unprecedented intensification” of variation in Earth’s spin.",
-      "source": "404 Media",
-      "source_kind": "investigative",
-      "beat": "Science & Tech",
-      "published": "2026-12-31T12:00:00Z",
-      "url": "https://www.404media.co/earths-rotation-is-becoming-more-unstable-scientists-discover/",
-      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/data-src-image-d4125d1e-f4c9-473e-8598-5b247551dac2-1.jpeg",
-      "carried_by": [
-        "404 Media"
-      ],
-      "rule_score": 7,
-      "why_ranked": {
-        "tier": 3,
-        "hidden words": 1,
-        "few outlets": 2,
         "photo": 1
       },
       "found_by": "feed",
@@ -579,6 +634,59 @@
       "confirmation": "Unconfirmed"
     },
     {
+      "key": "9a3f993e10ca84fe",
+      "title": "A Cop Killed an Unarmed Woman in a Parking Lot. Police Still Won’t Say Why",
+      "text": "Authorities say a “confrontation” led an officer to shoot and kill 26-year-old Katie Timmerman. But their story doesn't add up. The post A Cop Killed an Unarmed Woman in a Parking Lot. Police Still Won’t Say Why appeared first on The Intercept .",
+      "source": "The Intercept",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2026-12-31T17:02:08Z",
+      "url": "https://theintercept.com/2026/12/31/katie-timmerman-shooting-burns-oregon-police/",
+      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/timmerman-e1798670347411.jpg?fit=1510%2C755",
+      "carried_by": [
+        "The Intercept"
+      ],
+      "rule_score": 7,
+      "why_ranked": {
+        "tier": 3,
+        "controversy words": 1,
+        "few outlets": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "9826a6322ea39079",
+      "title": "Our favorite moments of 2026",
+      "text": "You showed up for your communities, for independent journalism, and for a good time.",
+      "source": "404 Media",
+      "source_kind": "investigative",
+      "beat": "Science & Tech",
+      "published": "2027-01-01T13:00:00Z",
+      "url": "https://www.404media.co/our-favorite-moments-of-2026/",
+      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/_MG_6572-1-1.JPG",
+      "carried_by": [
+        "404 Media"
+      ],
+      "rule_score": 6,
+      "why_ranked": {
+        "tier": 3,
+        "few outlets": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
       "key": "f393ea0e38a6b276",
       "title": "Ranking All the Democrats Definitely, Probably, Maybe Not Running for President",
       "text": "No one wants to admit their 2028 presidential aspirations too early. But they’re running. The post Ranking All the Democrats Definitely, Probably, Maybe Not Running for President appeared first on The Intercept .",
@@ -591,11 +699,10 @@
       "carried_by": [
         "The Intercept"
       ],
-      "rule_score": 7,
+      "rule_score": 6,
       "why_ranked": {
         "tier": 3,
         "few outlets": 2,
-        "fresh": 1,
         "photo": 1
       },
       "found_by": "feed",
@@ -618,11 +725,10 @@
       "carried_by": [
         "ProPublica"
       ],
-      "rule_score": 7,
+      "rule_score": 6,
       "why_ranked": {
         "tier": 3,
         "few outlets": 2,
-        "fresh": 1,
         "photo": 1
       },
       "found_by": "feed",
@@ -645,37 +751,9 @@
       "carried_by": [
         "The Intercept"
       ],
-      "rule_score": 7,
+      "rule_score": 6,
       "why_ranked": {
         "tier": 3,
-        "few outlets": 2,
-        "fresh": 1,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "9a3f993e10ca84fe",
-      "title": "A Cop Killed an Unarmed Woman in a Parking Lot. Police Still Won’t Say Why",
-      "text": "Authorities say a “confrontation” led an officer to shoot and kill 26-year-old Katie Timmerman. But their story doesn't add up. The post A Cop Killed an Unarmed Woman in a Parking Lot. Police Still Won’t Say Why appeared first on The Intercept .",
-      "source": "The Intercept",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-31T17:02:08Z",
-      "url": "https://theintercept.com/2026/12/31/katie-timmerman-shooting-burns-oregon-police/",
-      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/timmerman-e1798670347411.jpg?fit=1510%2C755",
-      "carried_by": [
-        "The Intercept"
-      ],
-      "rule_score": 7,
-      "why_ranked": {
-        "tier": 3,
-        "controversy words": 1,
         "few outlets": 2,
         "photo": 1
       },
@@ -724,84 +802,6 @@
       "image_url": "https://www.occrp.org/processed/containers/assets/monika-garbaciauskaite.jpg/ccd8e1ca575c775e4dfdb0ab10d3d0d1/monika-garbaciauskaite.jpg",
       "carried_by": [
         "OCCRP"
-      ],
-      "rule_score": 6,
-      "why_ranked": {
-        "tier": 3,
-        "few outlets": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "d40c12b1f75bbb3b",
-      "title": "How a Journalist Covering the Black Panthers Fought for Press Freedom",
-      "text": "The story of Earl Caldwell taking on the Nixon DOJ and FBI to protect the identity of his sources and his journalistic integrity. The post How a Journalist Covering the Black Panthers Fought for Press Freedom appeared first on The Intercept .",
-      "source": "The Intercept",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-31T11:00:00Z",
-      "url": "https://theintercept.com/2026/12/31/earl-caldwell-press-freedom/",
-      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/Earl-Caldwell-Web-art.jpg?fit=2000%2C1000",
-      "carried_by": [
-        "The Intercept"
-      ],
-      "rule_score": 6,
-      "why_ranked": {
-        "tier": 3,
-        "few outlets": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "b415d04c2b319b26",
-      "title": "I Investigated Child Deaths in a Faith-Healing Sect. Oregon Offers One Way to Prevent Them.",
-      "text": "The post I Investigated Child Deaths in a Faith-Healing Sect. Oregon Offers One Way to Prevent Them. appeared first on ProPublica .",
-      "source": "ProPublica",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-31T10:00:00Z",
-      "url": "https://www.propublica.org/article/faith-healing-child-deaths-oregon-idaho",
-      "image_url": "https://www.propublica.org/wp-content/uploads/2026/09/20260917-Gordon-faith-healing-OR-solutions-featured_maxHeight_3000_maxWidth_3000.jpg?resize=2000,1333",
-      "carried_by": [
-        "ProPublica"
-      ],
-      "rule_score": 6,
-      "why_ranked": {
-        "tier": 3,
-        "few outlets": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "76f0ffc73ae44f78",
-      "title": "Trump’s Red Scare Suffers Another Defeat. Let’s Make 2027 the Year of Many More.",
-      "text": "The overturned Spokane 3 convictions are a glimmer of hope. We must free all Trump-era political prisoners, including the Prairieland defendants. The post Trump’s Red Scare Suffers Another Defeat. Let’s Make 2027 the Year of Many More. appeared first on The Intercept .",
-      "source": "The Intercept",
-      "source_kind": "investigative",
-      "beat": "Money & Power",
-      "published": "2026-12-31T10:00:00Z",
-      "url": "https://theintercept.com/2026/12/31/spokane-prairieland-trump-antifa-ice-protest/",
-      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2212361476-e1798394073595.jpg?fit=3600%2C1800",
-      "carried_by": [
-        "The Intercept"
       ],
       "rule_score": 6,
       "why_ranked": {

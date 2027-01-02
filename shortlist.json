@@ -1,22 +1,22 @@
 {
-  "shortlist_id": "2027-01-02T05:55Z",
-  "made_at": "2027-01-02T05:55:34Z",
+  "shortlist_id": "2027-01-02T07:46Z",
+  "made_at": "2027-01-02T07:46:27Z",
   "pick_count": 12,
   "how_to_pick": "Read PICKS.md on the main branch. Pick up to pick_count stories, best first, write picks.json on the news-picks branch, add a line to PICKS-LOG.md there, push.",
-  "candidate_count": 82,
+  "candidate_count": 77,
   "candidates": [
     {
-      "key": "3b4528f5ab2e7a27",
-      "title": "Are the Villars saying goodbye to Starmall EDSA Shaw?",
-      "text": "Tarpaulins teasing a 'brighter star' and a Facebook rebrand are the latest hints that Starmall EDSA-Shaw could be changing hands as the Villars scramble to settle mounting debts",
-      "source": "Rappler",
+      "key": "7e2bf199f848e1d0",
+      "title": "Anwar condemns renewed US-Israeli strikes on Iran; Foreign Ministry issues safety advisory",
+      "text": "PM again calls the attacks violations of international law, urges return to negotiations.",
+      "source": "Malaysiakini",
       "source_kind": "ground",
       "beat": "World & Underreported",
-      "published": "2027-01-02T05:05:25Z",
-      "url": "https://www.rappler.com/newsbreak/inside-track/villar-starmall-edsa-shaw-sale/",
-      "image_url": "https://www.rappler.com/tachyon/2025/05/newsbreak-inside-track.jpeg",
+      "published": "2027-01-02T05:56:44Z",
+      "url": "https://www.malaysiakini.com/news/917597-anwar-condemns-renewed-us-israeli-strikes-on-iran-foreign-ministry-issues-safety-advisory",
+      "image_url": "https://s.malaysiakini.com/i/-QE_cCpOJciavUvcCECyk6sLayc=/900x0/filters:strip_exif()/file/attachments/918/image3_257480.jpeg",
       "carried_by": [
-        "Rappler"
+        "Malaysiakini"
       ],
       "rule_score": 10,
       "why_ranked": {
@@ -52,6 +52,34 @@
         "hidden words": 1,
         "controversy words": 3,
         "few outlets": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "3b4528f5ab2e7a27",
+      "title": "Are the Villars saying goodbye to Starmall EDSA Shaw?",
+      "text": "Tarpaulins teasing a 'brighter star' and a Facebook rebrand are the latest hints that Starmall EDSA-Shaw could be changing hands as the Villars scramble to settle mounting debts",
+      "source": "Rappler",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2027-01-02T05:05:25Z",
+      "url": "https://www.rappler.com/newsbreak/inside-track/villar-starmall-edsa-shaw-sale/",
+      "image_url": "https://www.rappler.com/tachyon/2025/05/newsbreak-inside-track.jpeg",
+      "carried_by": [
+        "Rappler"
+      ],
+      "rule_score": 10,
+      "why_ranked": {
+        "tier": 4,
+        "controversy words": 1,
+        "few outlets": 2,
+        "fresh": 2,
         "photo": 1
       },
       "found_by": "feed",
@@ -145,6 +173,34 @@
       "confirmation": "Unconfirmed"
     },
     {
+      "key": "fe6be80aa820d124",
+      "title": "US restricts China’s access to AI chips following Nvidia scandal",
+      "text": "Trump allows legislation tightening Chinese access to US chip technology to become law, risking renewed trade tensions and potential retaliation from Beijing",
+      "source": "Rappler",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2027-01-02T07:19:49Z",
+      "url": "https://www.rappler.com/technology/us-restrict-china-access-ai-chips-nvidia-scandal/",
+      "image_url": "https://www.rappler.com/tachyon/2026/01/nvidia-logo-china-flag-august-27-2025-reuters.jpg",
+      "carried_by": [
+        "Rappler"
+      ],
+      "rule_score": 10,
+      "why_ranked": {
+        "tier": 4,
+        "controversy words": 1,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
       "key": "0e0f3df97c37ea5f",
       "title": "Trump cites alleged Iranian fentanyl threat to justify new airstrikes",
       "text": "Trump claims Tehran was planning to 'disperse aerosolized fentanyl over large population centers.' He provides no evidence to support the assertion.",
@@ -183,6 +239,60 @@
       "image_url": "https://s.malaysiakini.com/i/_Q-09AsDmKkUTAZRqWVehMSmciI=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/09/5e1fbaf3a2fbae7000fb61f77d74c699.jpg",
       "carried_by": [
         "Malaysiakini"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 4,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "da5b6732dc03508d",
+      "title": "California storm disrupts New Year’s Day celebrations, triggers floods and mudslides",
+      "text": "The storm closes major roads, submerges some neighborhoods in hip-deep water and leaves at least one person missing, with some flooding and mudslides affecting areas already scarred by recent wildfires",
+      "source": "Rappler",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2027-01-02T04:21:37Z",
+      "url": "https://www.rappler.com/world/us-canada/california-storm-disrupts-new-year-day-celebrations-triggers-floods-mudslides-2027/",
+      "image_url": "https://www.rappler.com/tachyon/2027/01/USA-WEATHER-CALIFORNIA-2026-12-31-1.jpg",
+      "carried_by": [
+        "Rappler"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 4,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "8db7ba5217be9e61",
+      "title": "LIST: January 2027 special non-working days in PH provinces, cities, towns",
+      "text": "Here are the January 2027 special non-working days in various localities, as proclaimed by the President",
+      "source": "Rappler",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2027-01-02T03:19:10Z",
+      "url": "https://www.rappler.com/philippines/special-non-working-days-proclamations-provinces-cities-towns-january-2027/",
+      "image_url": "https://www.rappler.com/tachyon/2027/01/JANUARY_2027_NON_WORKING_DAYS_1000.jpg",
+      "carried_by": [
+        "Rappler"
       ],
       "rule_score": 9,
       "why_ranked": {
@@ -253,6 +363,33 @@
       "confirmation": "Unconfirmed"
     },
     {
+      "key": "8db4635862d22a7a",
+      "title": "US, Israel launch new airstrikes against Iran after months-long lull in fighting",
+      "text": "Israeli military says early on Saturday, January 2, it had identified missiles launched from Iran towards Israel",
+      "source": "Rappler",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2027-01-02T01:22:14Z",
+      "url": "https://www.rappler.com/world/middle-east/us-israel-new-airstikes-iran-january-1-2027/",
+      "image_url": "https://www.rappler.com/tachyon/2027/01/tehran-iran-israel-us-strikes-january-2-2027-scaled.jpeg",
+      "carried_by": [
+        "Rappler"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 4,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
       "key": "d6722fc912d20bf5",
       "title": "[Vantage Point] Nuvali’s malls: Who pays for progress?",
       "text": "Bumper-to-bumper crawl along Santa Rosa–Tagaytay Road raises an uncomfortable question: how much of this prosperity is consumed by congestion?",
@@ -307,33 +444,6 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "c0e727c17ec4cc52",
-      "title": "Activists protest at US embassy on New Year’s Eve, decry strike vs Cuba",
-      "text": "Protesters urge the Philippine government to join those seeking to impose sanctions on the US over what they call an illegal airstrike and imperialist aggression",
-      "source": "Rappler",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2026-12-31T06:30:02Z",
-      "url": "https://www.rappler.com/philippines/activists-protest-us-embassy-new-year-eve-decry-strike-cuba/",
-      "image_url": "https://www.rappler.com/tachyon/2026/12/protest-us-attack-cuba-manila-december-31-2026-003-scaled.jpg",
-      "carried_by": [
-        "Rappler"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 4,
-        "controversy words": 2,
-        "few outlets": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
       "key": "bd33c49d309d707f",
       "title": "U.S. and Israel Reignite Iran War With Air Attacks and “Decapitation Strikes”",
       "text": "One official told The Intercept the Trump administration targeted Iran’s supreme leader, Mojtaba Khamenei, as it did his father. The post U.S. and Israel Reignite Iran War With Air Attacks and “Decapitation Strikes” appeared first on The Intercept .",
@@ -351,114 +461,6 @@
         "tier": 3,
         "few outlets": 2,
         "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "da5b6732dc03508d",
-      "title": "California storm disrupts New Year’s Day celebrations, triggers floods and mudslides",
-      "text": "The storm closes major roads, submerges some neighborhoods in hip-deep water and leaves at least one person missing, with some flooding and mudslides affecting areas already scarred by recent wildfires",
-      "source": "Rappler",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2027-01-02T04:21:37Z",
-      "url": "https://www.rappler.com/world/us-canada/california-storm-disrupts-new-year-day-celebrations-triggers-floods-mudslides-2027/",
-      "image_url": "https://www.rappler.com/tachyon/2027/01/USA-WEATHER-CALIFORNIA-2026-12-31-1.jpg",
-      "carried_by": [
-        "Rappler"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 4,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "8db7ba5217be9e61",
-      "title": "LIST: January 2027 special non-working days in PH provinces, cities, towns",
-      "text": "Here are the January 2027 special non-working days in various localities, as proclaimed by the President",
-      "source": "Rappler",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2027-01-02T03:19:10Z",
-      "url": "https://www.rappler.com/philippines/special-non-working-days-proclamations-provinces-cities-towns-january-2027/",
-      "image_url": "https://www.rappler.com/tachyon/2027/01/JANUARY_2027_NON_WORKING_DAYS_1000.jpg",
-      "carried_by": [
-        "Rappler"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 4,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "8db4635862d22a7a",
-      "title": "US, Israel launch new airstrikes against Iran after months-long lull in fighting",
-      "text": "Israeli military says early on Saturday, January 2, it had identified missiles launched from Iran towards Israel",
-      "source": "Rappler",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2027-01-02T01:22:14Z",
-      "url": "https://www.rappler.com/world/middle-east/us-israel-new-airstikes-iran-january-1-2027/",
-      "image_url": "https://www.rappler.com/tachyon/2027/01/tehran-iran-israel-us-strikes-january-2-2027-scaled.jpeg",
-      "carried_by": [
-        "Rappler"
-      ],
-      "rule_score": 9,
-      "why_ranked": {
-        "tier": 4,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "2f72236c38e3266e",
-      "title": "Britain becomes first in Europe to enforce generational tobacco sales ban",
-      "text": "The Tobacco and Vapes Act effectively raises the legal age for buying tobacco by one year every year from those turning 18 on this New Year's Day",
-      "source": "Rappler",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2027-01-01T12:00:00Z",
-      "url": "https://www.rappler.com/world/europe/britain-first-country-enforce-generational-tobacco-sales-ban/",
-      "image_url": "http://www.rappler.com/tachyon/2027/01/tobacco-file-photo.jpeg",
-      "carried_by": [
-        "Rappler"
-      ],
-      "rule_score": 8,
-      "why_ranked": {
-        "tier": 4,
-        "few outlets": 2,
-        "fresh": 1,
         "photo": 1
       },
       "found_by": "feed",

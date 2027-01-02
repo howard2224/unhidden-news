@@ -1,10 +1,38 @@
 {
-  "shortlist_id": "2027-01-01T23:30Z",
-  "made_at": "2027-01-01T23:30:20Z",
+  "shortlist_id": "2027-01-02T05:55Z",
+  "made_at": "2027-01-02T05:55:34Z",
   "pick_count": 12,
   "how_to_pick": "Read PICKS.md on the main branch. Pick up to pick_count stories, best first, write picks.json on the news-picks branch, add a line to PICKS-LOG.md there, push.",
-  "candidate_count": 97,
+  "candidate_count": 82,
   "candidates": [
+    {
+      "key": "3b4528f5ab2e7a27",
+      "title": "Are the Villars saying goodbye to Starmall EDSA Shaw?",
+      "text": "Tarpaulins teasing a 'brighter star' and a Facebook rebrand are the latest hints that Starmall EDSA-Shaw could be changing hands as the Villars scramble to settle mounting debts",
+      "source": "Rappler",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2027-01-02T05:05:25Z",
+      "url": "https://www.rappler.com/newsbreak/inside-track/villar-starmall-edsa-shaw-sale/",
+      "image_url": "https://www.rappler.com/tachyon/2025/05/newsbreak-inside-track.jpeg",
+      "carried_by": [
+        "Rappler"
+      ],
+      "rule_score": 10,
+      "why_ranked": {
+        "tier": 4,
+        "controversy words": 1,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
     {
       "key": "7adb5d2782cd3be4",
       "title": "Top Atlanta Police Official Resigns Under Cloud of Corruption Probe",
@@ -34,21 +62,50 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "2f72236c38e3266e",
-      "title": "Britain becomes first in Europe to enforce generational tobacco sales ban",
-      "text": "The Tobacco and Vapes Act effectively raises the legal age for buying tobacco by one year every year from those turning 18 on this New Year's Day",
+      "key": "e508212891759ced",
+      "title": "US-Israel attacks raise question over fate of Iran’s new supreme leader",
+      "text": "Appointed 10 months ago when his father and predecessor Ali Khamenei was killed by a missile on the first day of the war, Mojtaba Khamenei has not appeared in public since, even in a photograph or audio recording",
       "source": "Rappler",
       "source_kind": "ground",
       "beat": "World & Underreported",
-      "published": "2027-01-01T12:00:00Z",
-      "url": "https://www.rappler.com/world/europe/britain-first-country-enforce-generational-tobacco-sales-ban/",
-      "image_url": "http://www.rappler.com/tachyon/2027/01/tobacco-file-photo.jpeg",
+      "published": "2027-01-02T03:28:28Z",
+      "url": "https://www.rappler.com/world/middle-east/us-israel-attacks-question-fate-iran-supreme-leader-mojtaba-khamenei-january-2-2027/",
+      "image_url": "https://www.rappler.com/tachyon/2026/03/2026-03-08T233924Z_612463084_RC2N0KAV6O4X_RTRMADP_3_IRAN-CRISIS-LEADER-scaled.jpg",
       "carried_by": [
         "Rappler"
       ],
-      "rule_score": 9,
+      "rule_score": 10,
       "why_ranked": {
         "tier": 4,
+        "controversy words": 1,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "07ba08d0d7f25b11",
+      "title": "Cops probe alleged political funding angle in Devid case, nine more nabbed",
+      "text": "Police want to establish the full extent of the suspect's financial networks.",
+      "source": "Malaysiakini",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2027-01-02T02:52:16Z",
+      "url": "https://www.malaysiakini.com/news/917589-cops-probe-alleged-political-funding-angle-in-devid-case-nine-more-nabbed",
+      "image_url": "https://s.malaysiakini.com/i/EDQidr2fQgypxGYI49k0ABW6Jb8=/900x0/filters:strip_exif()/file/attachments/orphans/NCIDdirectorHusseinOmarKhanpressconferenceonDevidUdinatKLIAafterarrivalfromJakartagfdgd_878779.jpg",
+      "carried_by": [
+        "Malaysiakini"
+      ],
+      "rule_score": 10,
+      "why_ranked": {
+        "tier": 4,
+        "controversy words": 1,
         "few outlets": 2,
         "fresh": 2,
         "photo": 1
@@ -88,24 +145,23 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "25033eb89a377065",
-      "title": "Beng Hock: UN experts seek clarity on murder probe, group accuses govt of sidestepping",
-      "text": "It is one of eight questions posed to the govt after family's complaint in March 2026.",
-      "source": "Malaysiakini",
+      "key": "0e0f3df97c37ea5f",
+      "title": "Trump cites alleged Iranian fentanyl threat to justify new airstrikes",
+      "text": "Trump claims Tehran was planning to 'disperse aerosolized fentanyl over large population centers.' He provides no evidence to support the assertion.",
+      "source": "Rappler",
       "source_kind": "ground",
       "beat": "World & Underreported",
-      "published": "2027-01-01T04:44:42Z",
-      "url": "https://www.malaysiakini.com/news/917569-beng-hock-un-experts-seek-clarity-on-murder-probe-group-accuses-govt-of-sidestepping",
-      "image_url": "https://s.malaysiakini.com/i/jr-RmSAMysKal6REPY1i_F43SQQ=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2019/11/a39e1108ebf883e475d01bd0fa5d8882.jpg",
+      "published": "2027-01-02T05:05:29Z",
+      "url": "https://www.rappler.com/world/middle-east/trump-alleged-iranian-fentanyl-threat-justify-new-airstrikes/",
+      "image_url": "https://www.rappler.com/tachyon/2027/01/tehran-iran-israel-us-strikes-january-2-2027-scaled.jpeg",
       "carried_by": [
-        "Malaysiakini"
+        "Rappler"
       ],
       "rule_score": 9,
       "why_ranked": {
         "tier": 4,
-        "controversy words": 1,
         "few outlets": 2,
-        "fresh": 1,
+        "fresh": 2,
         "photo": 1
       },
       "found_by": "feed",
@@ -116,24 +172,131 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "b20293278937b28b",
-      "title": "Trump urges federal probes using Cold War-era law that outlawed Communist Party",
-      "text": "A free speech group says it will fight the Trump administration 'every step of the way' if the government 'tries dusting off this McCarthy-era restriction on any political movement'",
+      "key": "a5f8733027f7644b",
+      "title": "Warisan questions Hajiji as Tuaran Hospital forced to borrow doctors",
+      "text": "Staffing shortage comes 2 months after Parliament was told hospital needed at least 10 additional doctors.",
+      "source": "Malaysiakini",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2027-01-02T04:48:19Z",
+      "url": "https://www.malaysiakini.com/news/917595-warisan-questions-hajiji-as-tuaran-hospital-forced-to-borrow-doctors",
+      "image_url": "https://s.malaysiakini.com/i/_Q-09AsDmKkUTAZRqWVehMSmciI=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/09/5e1fbaf3a2fbae7000fb61f77d74c699.jpg",
+      "carried_by": [
+        "Malaysiakini"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 4,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "de49f14569e1eb33",
+      "title": "Nepal floods: Missing M'sian firefighter confirmed dead after DNA match",
+      "text": "Fakhrul was among 54 Malaysians unaccounted for after the Aug 26 disaster.",
+      "source": "Malaysiakini",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2027-01-02T03:11:30Z",
+      "url": "https://www.malaysiakini.com/news/917590-nepal-floods-missing-msian-firefighter-confirmed-dead-after-dna-match",
+      "image_url": "https://s.malaysiakini.com/i/ctcvxMlLGpxKLSclW1zmCfyktOs=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/a9564cf6ee0909e9775b85ca0d12af96.jpg",
+      "carried_by": [
+        "Malaysiakini"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 4,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "04d76d28aa5edc3c",
+      "title": "Utem students hauled up in police raid negative for drugs, no arrests made",
+      "text": "The raid was dogged by allegations of intimidation against students exercising their freedom of expression.",
+      "source": "Malaysiakini",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2027-01-02T02:25:37Z",
+      "url": "https://www.malaysiakini.com/news/917587-utem-students-hauled-up-in-police-raid-negative-for-drugs-no-arrests-made",
+      "image_url": "https://s.malaysiakini.com/i/AZUtHG25QisgW3FPSpb7JAC7_LQ=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2024/10/ce56ebb8f000715f05ac064350d3d78d.jpg",
+      "carried_by": [
+        "Malaysiakini"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 4,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "d6722fc912d20bf5",
+      "title": "[Vantage Point] Nuvali’s malls: Who pays for progress?",
+      "text": "Bumper-to-bumper crawl along Santa Rosa–Tagaytay Road raises an uncomfortable question: how much of this prosperity is consumed by congestion?",
       "source": "Rappler",
       "source_kind": "ground",
       "beat": "World & Underreported",
-      "published": "2027-01-01T03:05:45Z",
-      "url": "https://www.rappler.com/world/us-canada/trump-federal-probes-cold-war-era-law-outlawed-communist-party/",
-      "image_url": "https://www.rappler.com/tachyon/2026/12/cuba-solidarity-protest-us-attacks-december-29-2026-003-scaled.jpg",
+      "published": "2027-01-02T01:02:00Z",
+      "url": "https://www.rappler.com/voices/thought-leaders/nuvali-sm-ayala-malls-who-pays-for-traffic-progress/",
+      "image_url": "https://www.rappler.com/tachyon/2026/10/4-SANTA-ROSA-TITANS-3-OCT-2-2026.jpg",
       "carried_by": [
         "Rappler"
       ],
       "rule_score": 9,
       "why_ranked": {
         "tier": 4,
-        "controversy words": 1,
         "few outlets": 2,
-        "fresh": 1,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "6eb52a45316c0c7b",
+      "title": "YOURSAY | Too many people want to be in charge",
+      "text": "‘Malaysia needs to move to a society where the rakyat is at the centre of everything.’",
+      "source": "Malaysiakini",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2027-01-02T00:50:46Z",
+      "url": "https://www.malaysiakini.com/news/917584-yoursay-too-many-people-want-to-be-in-charge",
+      "image_url": "https://s.malaysiakini.com/i/zC4f2QxfIP_qeebu2KbuusZM9OM=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2021/08/7c985bf627606be1cd2920a9b62da61d.jpg",
+      "carried_by": [
+        "Malaysiakini"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 4,
+        "few outlets": 2,
+        "fresh": 2,
         "photo": 1
       },
       "found_by": "feed",
@@ -171,42 +334,15 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "9826a6322ea39079",
-      "title": "Our favorite moments of 2026",
-      "text": "You showed up for your communities, for independent journalism, and for a good time.",
-      "source": "404 Media",
-      "source_kind": "investigative",
-      "beat": "Science & Tech",
-      "published": "2027-01-01T13:00:00Z",
-      "url": "https://www.404media.co/our-favorite-moments-of-2026/",
-      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/_MG_6572-1-1.JPG",
-      "carried_by": [
-        "404 Media"
-      ],
-      "rule_score": 8,
-      "why_ranked": {
-        "tier": 3,
-        "few outlets": 2,
-        "fresh": 2,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "5fb0070c5a0095e7",
-      "title": "Trump Aims McCarthy-Era Law at America’s Political Left",
-      "text": "Reviving the Communist Control Act is Trump's latest brazen effort to intimidate his political enemies, including the DSA. The post Trump Aims McCarthy-Era Law at America’s Political Left appeared first on The Intercept .",
+      "key": "bd33c49d309d707f",
+      "title": "U.S. and Israel Reignite Iran War With Air Attacks and “Decapitation Strikes”",
+      "text": "One official told The Intercept the Trump administration targeted Iran’s supreme leader, Mojtaba Khamenei, as it did his father. The post U.S. and Israel Reignite Iran War With Air Attacks and “Decapitation Strikes” appeared first on The Intercept .",
       "source": "The Intercept",
       "source_kind": "investigative",
       "beat": "Money & Power",
-      "published": "2027-01-01T17:18:42Z",
-      "url": "https://theintercept.com/2027/01/01/trump-communist-control-act-left-dsa-nspm7/",
-      "image_url": "https://theintercept.com/wp-content/uploads/2027/01/AP26348621568878-e1798820696572.jpg?fit=7097%2C3548",
+      "published": "2027-01-02T00:43:35Z",
+      "url": "https://theintercept.com/2027/01/01/us-israel-reignite-iran-war/",
+      "image_url": "https://theintercept.com/wp-content/uploads/2027/01/GettyImages-2311921509-e1798850391955.jpg?fit=3500%2C1750",
       "carried_by": [
         "The Intercept"
       ],
@@ -225,15 +361,96 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "dc53f19b87d6e423",
-      "title": "Pope warns against ‘worship of power’ in New Year homily",
-      "text": "'Throughout the world today we feel a profound need for salvation, which neither the worship of power nor the acceleration of technological progress can in any way guarantee,' Pope Leo says",
+      "key": "da5b6732dc03508d",
+      "title": "California storm disrupts New Year’s Day celebrations, triggers floods and mudslides",
+      "text": "The storm closes major roads, submerges some neighborhoods in hip-deep water and leaves at least one person missing, with some flooding and mudslides affecting areas already scarred by recent wildfires",
       "source": "Rappler",
       "source_kind": "ground",
       "beat": "World & Underreported",
-      "published": "2027-01-01T11:00:00Z",
-      "url": "https://www.rappler.com/world/global-affairs/pope-leo-warning-worship-power-new-year-homily/",
-      "image_url": "http://www.rappler.com/tachyon/2027/01/pope-leo.jpeg",
+      "published": "2027-01-02T04:21:37Z",
+      "url": "https://www.rappler.com/world/us-canada/california-storm-disrupts-new-year-day-celebrations-triggers-floods-mudslides-2027/",
+      "image_url": "https://www.rappler.com/tachyon/2027/01/USA-WEATHER-CALIFORNIA-2026-12-31-1.jpg",
+      "carried_by": [
+        "Rappler"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 4,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "8db7ba5217be9e61",
+      "title": "LIST: January 2027 special non-working days in PH provinces, cities, towns",
+      "text": "Here are the January 2027 special non-working days in various localities, as proclaimed by the President",
+      "source": "Rappler",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2027-01-02T03:19:10Z",
+      "url": "https://www.rappler.com/philippines/special-non-working-days-proclamations-provinces-cities-towns-january-2027/",
+      "image_url": "https://www.rappler.com/tachyon/2027/01/JANUARY_2027_NON_WORKING_DAYS_1000.jpg",
+      "carried_by": [
+        "Rappler"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 4,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "8db4635862d22a7a",
+      "title": "US, Israel launch new airstrikes against Iran after months-long lull in fighting",
+      "text": "Israeli military says early on Saturday, January 2, it had identified missiles launched from Iran towards Israel",
+      "source": "Rappler",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2027-01-02T01:22:14Z",
+      "url": "https://www.rappler.com/world/middle-east/us-israel-new-airstikes-iran-january-1-2027/",
+      "image_url": "https://www.rappler.com/tachyon/2027/01/tehran-iran-israel-us-strikes-january-2-2027-scaled.jpeg",
+      "carried_by": [
+        "Rappler"
+      ],
+      "rule_score": 9,
+      "why_ranked": {
+        "tier": 4,
+        "few outlets": 2,
+        "fresh": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "2f72236c38e3266e",
+      "title": "Britain becomes first in Europe to enforce generational tobacco sales ban",
+      "text": "The Tobacco and Vapes Act effectively raises the legal age for buying tobacco by one year every year from those turning 18 on this New Year's Day",
+      "source": "Rappler",
+      "source_kind": "ground",
+      "beat": "World & Underreported",
+      "published": "2027-01-01T12:00:00Z",
+      "url": "https://www.rappler.com/world/europe/britain-first-country-enforce-generational-tobacco-sales-ban/",
+      "image_url": "http://www.rappler.com/tachyon/2027/01/tobacco-file-photo.jpeg",
       "carried_by": [
         "Rappler"
       ],
@@ -252,264 +469,21 @@
       "confirmation": "Unconfirmed"
     },
     {
-      "key": "8c172657330aeb08",
-      "title": "Hackers race to weaponize recently discovered iOS vulnerabilities, researchers say",
-      "text": "The 'd0wnpour' exploit, if successfully developed, may affect iPhones not updated to iOS version 27.3, and could lead to attacks delivered via compromised websites, without the need for downloads or clicks, researchers say",
-      "source": "Rappler",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2027-01-01T09:59:59Z",
-      "url": "https://www.rappler.com/technology/hackers-race-weaponize-downpour-recently-discovered-ios-vulnerabilities/",
-      "image_url": "https://www.rappler.com/tachyon/2026/03/IPHONE-SPYWARE-MARCH-19-2026.jpg",
+      "key": "9826a6322ea39079",
+      "title": "Our favorite moments of 2026",
+      "text": "You showed up for your communities, for independent journalism, and for a good time.",
+      "source": "404 Media",
+      "source_kind": "investigative",
+      "beat": "Science & Tech",
+      "published": "2027-01-01T13:00:00Z",
+      "url": "https://www.404media.co/our-favorite-moments-of-2026/",
+      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/_MG_6572-1-1.JPG",
       "carried_by": [
-        "Rappler"
+        "404 Media"
       ],
-      "rule_score": 8,
+      "rule_score": 7,
       "why_ranked": {
-        "tier": 4,
-        "few outlets": 2,
-        "fresh": 1,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "0dc876e263d081f0",
-      "title": "Canadian PM Mark Carney includes Jollibee visit in 2026 highlights",
-      "text": "‘I am now hooked on Jollibee’s, I have to admit,’ says Prime Minister Mark Carney as Canada becomes the fast-food chain’s second-largest export market for Philippine food products",
-      "source": "Rappler",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2027-01-01T09:50:57Z",
-      "url": "https://www.rappler.com/philippines/canada-prime-minister-mark-carney-jollibee-visit-2026-highlights/",
-      "image_url": "https://www.youtube.com/embed/ZJ8JOxbGXnE",
-      "carried_by": [
-        "Rappler"
-      ],
-      "rule_score": 8,
-      "why_ranked": {
-        "tier": 4,
-        "few outlets": 2,
-        "fresh": 1,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "f4018efd08bdb51a",
-      "title": "In 2027, higher PhilHealth benefit package for HIV takes effect",
-      "text": "The Philippine Health Insurance Corporation increases the annual benefit rate to P58,500, from the previous P30,000",
-      "source": "Rappler",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2027-01-01T09:15:19Z",
-      "url": "https://www.rappler.com/philippines/hiv-higher-philhealth-benefit-package-takes-effect/",
-      "image_url": "https://www.rappler.com/tachyon/2027/01/Ending-AIDS-gallery.jpeg",
-      "carried_by": [
-        "Rappler"
-      ],
-      "rule_score": 8,
-      "why_ranked": {
-        "tier": 4,
-        "few outlets": 2,
-        "fresh": 1,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "0f09e5d0eab89a6b",
-      "title": "Rizal Memorial Football Stadium eyes rebirth without erasing history",
-      "text": "Stadium modernization doesn’t have to erase history — many projects preserve architectural details, historic sites, and cultural ties so landmarks can evolve while still representing their communities",
-      "source": "Rappler",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2027-01-01T08:10:11Z",
-      "url": "https://www.rappler.com/people/human-interest/rizal-memorial-football-stadium-renovation-history/",
-      "image_url": "https://www.rappler.com/tachyon/2026/11/Rizal-Memorial-Stadium-footnall-track-oval.jpeg",
-      "carried_by": [
-        "Rappler"
-      ],
-      "rule_score": 8,
-      "why_ranked": {
-        "tier": 4,
-        "few outlets": 2,
-        "fresh": 1,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "db46850a10b1606d",
-      "title": "'Step down if unable to handle problems' - PAS mulls no-confidence motion",
-      "text": "Hadi says party to hold discussions before making a decision.",
-      "source": "Malaysiakini",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2027-01-01T06:30:00Z",
-      "url": "https://www.malaysiakini.com/news/917573-step-down-if-unable-to-handle-problems-pas-mulls-no-confidence-motion",
-      "image_url": "https://s.malaysiakini.com/i/6j7Ql5am4AByL6rGO4GW1EHaCxc=/900x0/filters:strip_exif()/file/attachments/orphans/4353454343_893297.jpg",
-      "carried_by": [
-        "Malaysiakini"
-      ],
-      "rule_score": 8,
-      "why_ranked": {
-        "tier": 4,
-        "few outlets": 2,
-        "fresh": 1,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "cab70914e147f81b",
-      "title": "2026: The year the Lopez empire was redrawn",
-      "text": "The most consequential outcome of the Lopez war is that the cousins no longer have to agree on everything for the businesses their fathers built together to move forward",
-      "source": "Rappler",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2027-01-01T06:26:44Z",
-      "url": "https://www.rappler.com/business/year-lopez-family-empire-redrawn-2026/",
-      "image_url": "https://www.rappler.com/tachyon/2026/08/ABS-CBN-IC-Holdings-August-17-2026.jpg",
-      "carried_by": [
-        "Rappler"
-      ],
-      "rule_score": 8,
-      "why_ranked": {
-        "tier": 4,
-        "few outlets": 2,
-        "fresh": 1,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "8d58313a18f908fe",
-      "title": "S'gor MB race: Anwar has sent candidate's name to palace, says Amirudin",
-      "text": "He hopes successor would sustain state's development momentum.",
-      "source": "Malaysiakini",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2027-01-01T06:02:45Z",
-      "url": "https://www.malaysiakini.com/news/917571-sgor-mb-race-anwar-has-sent-candidates-name-to-palace-says-amirudin",
-      "image_url": "https://s.malaysiakini.com/i/usn-IhwIAZk9YOFqr9mZwqAUJac=/900x0/filters:strip_exif()/file/attachments/orphans/AmirudinShari22_348088.png",
-      "carried_by": [
-        "Malaysiakini"
-      ],
-      "rule_score": 8,
-      "why_ranked": {
-        "tier": 4,
-        "few outlets": 2,
-        "fresh": 1,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "858df8dbd8742571",
-      "title": "Hello, 2027! New Year celebrations around the world, in photos",
-      "text": "The night skies illuminate as millions worldwide gather to welcome 2027",
-      "source": "Rappler",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2027-01-01T05:13:37Z",
-      "url": "https://www.rappler.com/world/global-affairs/2027-new-year-celebrations-world-photos/",
-      "image_url": "https://www.rappler.com/tachyon/2027/01/sydney-australia-new-year-january-1-2027-001-scaled.jpg",
-      "carried_by": [
-        "Rappler"
-      ],
-      "rule_score": 8,
-      "why_ranked": {
-        "tier": 4,
-        "few outlets": 2,
-        "fresh": 1,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "897df690de3b3176",
-      "title": "It’s time to act. While we still can.",
-      "text": "'The machines that decide what we see are learning to decide who lives or dies,' Nobel laureate Maria Ressa says in her response to Pope Leo XIV’s message for the 60th World Day of Peace",
-      "source": "Rappler",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2027-01-01T05:00:00Z",
-      "url": "https://www.rappler.com/voices/thought-leaders/maria-ressa-response-pope-leo-message-world-day-peace-2026/",
-      "image_url": "https://www.youtube.com/embed/fbCN1bri1BA",
-      "carried_by": [
-        "Rappler"
-      ],
-      "rule_score": 8,
-      "why_ranked": {
-        "tier": 4,
-        "few outlets": 2,
-        "fresh": 1,
-        "photo": 1
-      },
-      "found_by": "feed",
-      "scout": null,
-      "sidelined": null,
-      "fact_label": null,
-      "sources": [],
-      "confirmation": "Unconfirmed"
-    },
-    {
-      "key": "308bae0859ec0236",
-      "title": "Utem raid: Deputy minister decries intimidation, varsity cites drug report",
-      "text": "Striking fear into students an 'outdated approach', Adam says.",
-      "source": "Malaysiakini",
-      "source_kind": "ground",
-      "beat": "World & Underreported",
-      "published": "2027-01-01T03:33:50Z",
-      "url": "https://www.malaysiakini.com/news/917566-utem-raid-deputy-minister-decries-intimidation-varsity-cites-drug-report",
-      "image_url": "https://s.malaysiakini.com/i/H3YDVCfZvcambXQ4A4pTnhxiLYw=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/05/e03a9fa8b96ea62f172914f0a639dab6.jpg",
-      "carried_by": [
-        "Malaysiakini"
-      ],
-      "rule_score": 8,
-      "why_ranked": {
-        "tier": 4,
+        "tier": 3,
         "few outlets": 2,
         "fresh": 1,
         "photo": 1
@@ -566,6 +540,33 @@
         "tier": 3,
         "hidden words": 1,
         "few outlets": 2,
+        "photo": 1
+      },
+      "found_by": "feed",
+      "scout": null,
+      "sidelined": null,
+      "fact_label": null,
+      "sources": [],
+      "confirmation": "Unconfirmed"
+    },
+    {
+      "key": "5fb0070c5a0095e7",
+      "title": "Trump Aims McCarthy-Era Law at America’s Political Left",
+      "text": "Reviving the Communist Control Act is Trump's latest brazen effort to intimidate his political enemies, including the DSA. The post Trump Aims McCarthy-Era Law at America’s Political Left appeared first on The Intercept .",
+      "source": "The Intercept",
+      "source_kind": "investigative",
+      "beat": "Money & Power",
+      "published": "2027-01-01T17:18:42Z",
+      "url": "https://theintercept.com/2027/01/01/trump-communist-control-act-left-dsa-nspm7/",
+      "image_url": "https://theintercept.com/wp-content/uploads/2027/01/AP26348621568878-e1798820696572.jpg?fit=7097%2C3548",
+      "carried_by": [
+        "The Intercept"
+      ],
+      "rule_score": 7,
+      "why_ranked": {
+        "tier": 3,
+        "few outlets": 2,
+        "fresh": 1,
         "photo": 1
       },
       "found_by": "feed",

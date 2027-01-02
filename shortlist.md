@@ -1,6 +1,6 @@
-# Unhidden News shortlist 2027-01-01T23:30Z
+# Unhidden News shortlist 2027-01-02T05:55Z
 
-Made 2027-01-01T23:30:20Z by the rules in `pipeline/rules.json` (no AI). 30 of 97 new finds. Full instructions: `PICKS.md` on the `main` branch.
+Made 2027-01-02T05:55:34Z by the rules in `pipeline/rules.json` (no AI). 30 of 82 new finds. Full instructions: `PICKS.md` on the `main` branch.
 
 ## Your job: pick up to 12 stories, best first
 
@@ -55,7 +55,17 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 
 ## Candidates (rule rank order, most hidden first)
 
-### 1. Top Atlanta Police Official Resigns Under Cloud of Corruption Probe
+### 1. Are the Villars saying goodbye to Starmall EDSA Shaw?
+- key: `3b4528f5ab2e7a27`
+- source: Rappler (ground), beat World & Underreported, published 2027-01-02T05:05:25Z
+- carried by: Rappler
+- link: https://www.rappler.com/newsbreak/inside-track/villar-starmall-edsa-shaw-sale/
+- photo: https://www.rappler.com/tachyon/2025/05/newsbreak-inside-track.jpeg
+- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Tarpaulins teasing a 'brighter star' and a Facebook rebrand are the latest hints that Starmall EDSA-Shaw could be changing hands as the Villars scramble to settle mounting debts
+
+### 2. Top Atlanta Police Official Resigns Under Cloud of Corruption Probe
 - key: `7adb5d2782cd3be4`
 - source: The Intercept (investigative), beat Money & Power, published 2026-12-31T10:00:00Z
 - carried by: The Intercept
@@ -65,17 +75,27 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Marshall Freeman, who didn’t disclose his interest in a surveillance tech firm, quietly left his job as Atlanta’s top civilian police official. The post Top Atlanta Police Official Resigns Under Cloud of Corruption Probe appeared first on The Intercept .
 
-### 2. Britain becomes first in Europe to enforce generational tobacco sales ban
-- key: `2f72236c38e3266e`
-- source: Rappler (ground), beat World & Underreported, published 2027-01-01T12:00:00Z
+### 3. US-Israel attacks raise question over fate of Iran’s new supreme leader
+- key: `e508212891759ced`
+- source: Rappler (ground), beat World & Underreported, published 2027-01-02T03:28:28Z
 - carried by: Rappler
-- link: https://www.rappler.com/world/europe/britain-first-country-enforce-generational-tobacco-sales-ban/
-- photo: http://www.rappler.com/tachyon/2027/01/tobacco-file-photo.jpeg
-- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+- link: https://www.rappler.com/world/middle-east/us-israel-attacks-question-fate-iran-supreme-leader-mojtaba-khamenei-january-2-2027/
+- photo: https://www.rappler.com/tachyon/2026/03/2026-03-08T233924Z_612463084_RC2N0KAV6O4X_RTRMADP_3_IRAN-CRISIS-LEADER-scaled.jpg
+- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
-- text: The Tobacco and Vapes Act effectively raises the legal age for buying tobacco by one year every year from those turning 18 on this New Year's Day
+- text: Appointed 10 months ago when his father and predecessor Ali Khamenei was killed by a missile on the first day of the war, Mojtaba Khamenei has not appeared in public since, even in a photograph or audio recording
 
-### 3. Arrests Warrants for Iraq Oil Execs After Audit Reveals $771M Allegedly Lost to Waste and Corruption
+### 4. Cops probe alleged political funding angle in Devid case, nine more nabbed
+- key: `07ba08d0d7f25b11`
+- source: Malaysiakini (ground), beat World & Underreported, published 2027-01-02T02:52:16Z
+- carried by: Malaysiakini
+- link: https://www.malaysiakini.com/news/917589-cops-probe-alleged-political-funding-angle-in-devid-case-nine-more-nabbed
+- photo: https://s.malaysiakini.com/i/EDQidr2fQgypxGYI49k0ABW6Jb8=/900x0/filters:strip_exif()/file/attachments/orphans/NCIDdirectorHusseinOmarKhanpressconferenceonDevidUdinatKLIAafterarrivalfromJakartagfdgd_878779.jpg
+- rule score: 10 (tier +4, controversy words +1, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Police want to establish the full extent of the suspect's financial networks.
+
+### 5. Arrests Warrants for Iraq Oil Execs After Audit Reveals $771M Allegedly Lost to Waste and Corruption
 - key: `4fa1b19b10986b36`
 - source: OCCRP (investigative), beat Money & Power, published 2026-12-31T16:51:00Z
 - carried by: OCCRP
@@ -85,27 +105,67 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Iraqi authorities issued arrest warrants for executives at a state company and a foreign firm, alleging that the companies failed to rehabilitate an oil field. An audit discovered $771 million slated for the project was allegedly lost to corruption and waste.
 
-### 4. Beng Hock: UN experts seek clarity on murder probe, group accuses govt of sidestepping
-- key: `25033eb89a377065`
-- source: Malaysiakini (ground), beat World & Underreported, published 2027-01-01T04:44:42Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/917569-beng-hock-un-experts-seek-clarity-on-murder-probe-group-accuses-govt-of-sidestepping
-- photo: https://s.malaysiakini.com/i/jr-RmSAMysKal6REPY1i_F43SQQ=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2019/11/a39e1108ebf883e475d01bd0fa5d8882.jpg
-- rule score: 9 (tier +4, controversy words +1, few outlets +2, fresh +1, photo +1)
-- status: Unconfirmed until checked
-- text: It is one of eight questions posed to the govt after family's complaint in March 2026.
-
-### 5. Trump urges federal probes using Cold War-era law that outlawed Communist Party
-- key: `b20293278937b28b`
-- source: Rappler (ground), beat World & Underreported, published 2027-01-01T03:05:45Z
+### 6. Trump cites alleged Iranian fentanyl threat to justify new airstrikes
+- key: `0e0f3df97c37ea5f`
+- source: Rappler (ground), beat World & Underreported, published 2027-01-02T05:05:29Z
 - carried by: Rappler
-- link: https://www.rappler.com/world/us-canada/trump-federal-probes-cold-war-era-law-outlawed-communist-party/
-- photo: https://www.rappler.com/tachyon/2026/12/cuba-solidarity-protest-us-attacks-december-29-2026-003-scaled.jpg
-- rule score: 9 (tier +4, controversy words +1, few outlets +2, fresh +1, photo +1)
+- link: https://www.rappler.com/world/middle-east/trump-alleged-iranian-fentanyl-threat-justify-new-airstrikes/
+- photo: https://www.rappler.com/tachyon/2027/01/tehran-iran-israel-us-strikes-january-2-2027-scaled.jpeg
+- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
 - status: Unconfirmed until checked
-- text: A free speech group says it will fight the Trump administration 'every step of the way' if the government 'tries dusting off this McCarthy-era restriction on any political movement'
+- text: Trump claims Tehran was planning to 'disperse aerosolized fentanyl over large population centers.' He provides no evidence to support the assertion.
 
-### 6. Activists protest at US embassy on New Year’s Eve, decry strike vs Cuba
+### 7. Warisan questions Hajiji as Tuaran Hospital forced to borrow doctors
+- key: `a5f8733027f7644b`
+- source: Malaysiakini (ground), beat World & Underreported, published 2027-01-02T04:48:19Z
+- carried by: Malaysiakini
+- link: https://www.malaysiakini.com/news/917595-warisan-questions-hajiji-as-tuaran-hospital-forced-to-borrow-doctors
+- photo: https://s.malaysiakini.com/i/_Q-09AsDmKkUTAZRqWVehMSmciI=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/09/5e1fbaf3a2fbae7000fb61f77d74c699.jpg
+- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Staffing shortage comes 2 months after Parliament was told hospital needed at least 10 additional doctors.
+
+### 8. Nepal floods: Missing M'sian firefighter confirmed dead after DNA match
+- key: `de49f14569e1eb33`
+- source: Malaysiakini (ground), beat World & Underreported, published 2027-01-02T03:11:30Z
+- carried by: Malaysiakini
+- link: https://www.malaysiakini.com/news/917590-nepal-floods-missing-msian-firefighter-confirmed-dead-after-dna-match
+- photo: https://s.malaysiakini.com/i/ctcvxMlLGpxKLSclW1zmCfyktOs=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/a9564cf6ee0909e9775b85ca0d12af96.jpg
+- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Fakhrul was among 54 Malaysians unaccounted for after the Aug 26 disaster.
+
+### 9. Utem students hauled up in police raid negative for drugs, no arrests made
+- key: `04d76d28aa5edc3c`
+- source: Malaysiakini (ground), beat World & Underreported, published 2027-01-02T02:25:37Z
+- carried by: Malaysiakini
+- link: https://www.malaysiakini.com/news/917587-utem-students-hauled-up-in-police-raid-negative-for-drugs-no-arrests-made
+- photo: https://s.malaysiakini.com/i/AZUtHG25QisgW3FPSpb7JAC7_LQ=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2024/10/ce56ebb8f000715f05ac064350d3d78d.jpg
+- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: The raid was dogged by allegations of intimidation against students exercising their freedom of expression.
+
+### 10. [Vantage Point] Nuvali’s malls: Who pays for progress?
+- key: `d6722fc912d20bf5`
+- source: Rappler (ground), beat World & Underreported, published 2027-01-02T01:02:00Z
+- carried by: Rappler
+- link: https://www.rappler.com/voices/thought-leaders/nuvali-sm-ayala-malls-who-pays-for-traffic-progress/
+- photo: https://www.rappler.com/tachyon/2026/10/4-SANTA-ROSA-TITANS-3-OCT-2-2026.jpg
+- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Bumper-to-bumper crawl along Santa Rosa–Tagaytay Road raises an uncomfortable question: how much of this prosperity is consumed by congestion?
+
+### 11. YOURSAY | Too many people want to be in charge
+- key: `6eb52a45316c0c7b`
+- source: Malaysiakini (ground), beat World & Underreported, published 2027-01-02T00:50:46Z
+- carried by: Malaysiakini
+- link: https://www.malaysiakini.com/news/917584-yoursay-too-many-people-want-to-be-in-charge
+- photo: https://s.malaysiakini.com/i/zC4f2QxfIP_qeebu2KbuusZM9OM=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2021/08/7c985bf627606be1cd2920a9b62da61d.jpg
+- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: ‘Malaysia needs to move to a society where the rakyat is at the centre of everything.’
+
+### 12. Activists protest at US embassy on New Year’s Eve, decry strike vs Cuba
 - key: `c0e727c17ec4cc52`
 - source: Rappler (ground), beat World & Underreported, published 2026-12-31T06:30:02Z
 - carried by: Rappler
@@ -115,137 +175,67 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: Protesters urge the Philippine government to join those seeking to impose sanctions on the US over what they call an illegal airstrike and imperialist aggression
 
-### 7. Our favorite moments of 2026
+### 13. U.S. and Israel Reignite Iran War With Air Attacks and “Decapitation Strikes”
+- key: `bd33c49d309d707f`
+- source: The Intercept (investigative), beat Money & Power, published 2027-01-02T00:43:35Z
+- carried by: The Intercept
+- link: https://theintercept.com/2027/01/01/us-israel-reignite-iran-war/
+- photo: https://theintercept.com/wp-content/uploads/2027/01/GettyImages-2311921509-e1798850391955.jpg?fit=3500%2C1750
+- rule score: 8 (tier +3, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: One official told The Intercept the Trump administration targeted Iran’s supreme leader, Mojtaba Khamenei, as it did his father. The post U.S. and Israel Reignite Iran War With Air Attacks and “Decapitation Strikes” appeared first on The Intercept .
+
+### 14. California storm disrupts New Year’s Day celebrations, triggers floods and mudslides
+- key: `da5b6732dc03508d`
+- source: Rappler (ground), beat World & Underreported, published 2027-01-02T04:21:37Z
+- carried by: Rappler
+- link: https://www.rappler.com/world/us-canada/california-storm-disrupts-new-year-day-celebrations-triggers-floods-mudslides-2027/
+- photo: https://www.rappler.com/tachyon/2027/01/USA-WEATHER-CALIFORNIA-2026-12-31-1.jpg
+- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: The storm closes major roads, submerges some neighborhoods in hip-deep water and leaves at least one person missing, with some flooding and mudslides affecting areas already scarred by recent wildfires
+
+### 15. LIST: January 2027 special non-working days in PH provinces, cities, towns
+- key: `8db7ba5217be9e61`
+- source: Rappler (ground), beat World & Underreported, published 2027-01-02T03:19:10Z
+- carried by: Rappler
+- link: https://www.rappler.com/philippines/special-non-working-days-proclamations-provinces-cities-towns-january-2027/
+- photo: https://www.rappler.com/tachyon/2027/01/JANUARY_2027_NON_WORKING_DAYS_1000.jpg
+- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Here are the January 2027 special non-working days in various localities, as proclaimed by the President
+
+### 16. US, Israel launch new airstrikes against Iran after months-long lull in fighting
+- key: `8db4635862d22a7a`
+- source: Rappler (ground), beat World & Underreported, published 2027-01-02T01:22:14Z
+- carried by: Rappler
+- link: https://www.rappler.com/world/middle-east/us-israel-new-airstikes-iran-january-1-2027/
+- photo: https://www.rappler.com/tachyon/2027/01/tehran-iran-israel-us-strikes-january-2-2027-scaled.jpeg
+- rule score: 9 (tier +4, few outlets +2, fresh +2, photo +1)
+- status: Unconfirmed until checked
+- text: Israeli military says early on Saturday, January 2, it had identified missiles launched from Iran towards Israel
+
+### 17. Britain becomes first in Europe to enforce generational tobacco sales ban
+- key: `2f72236c38e3266e`
+- source: Rappler (ground), beat World & Underreported, published 2027-01-01T12:00:00Z
+- carried by: Rappler
+- link: https://www.rappler.com/world/europe/britain-first-country-enforce-generational-tobacco-sales-ban/
+- photo: http://www.rappler.com/tachyon/2027/01/tobacco-file-photo.jpeg
+- rule score: 8 (tier +4, few outlets +2, fresh +1, photo +1)
+- status: Unconfirmed until checked
+- text: The Tobacco and Vapes Act effectively raises the legal age for buying tobacco by one year every year from those turning 18 on this New Year's Day
+
+### 18. Our favorite moments of 2026
 - key: `9826a6322ea39079`
 - source: 404 Media (investigative), beat Science & Tech, published 2027-01-01T13:00:00Z
 - carried by: 404 Media
 - link: https://www.404media.co/our-favorite-moments-of-2026/
 - photo: https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/_MG_6572-1-1.JPG
-- rule score: 8 (tier +3, few outlets +2, fresh +2, photo +1)
+- rule score: 7 (tier +3, few outlets +2, fresh +1, photo +1)
 - status: Unconfirmed until checked
 - text: You showed up for your communities, for independent journalism, and for a good time.
 
-### 8. Trump Aims McCarthy-Era Law at America’s Political Left
-- key: `5fb0070c5a0095e7`
-- source: The Intercept (investigative), beat Money & Power, published 2027-01-01T17:18:42Z
-- carried by: The Intercept
-- link: https://theintercept.com/2027/01/01/trump-communist-control-act-left-dsa-nspm7/
-- photo: https://theintercept.com/wp-content/uploads/2027/01/AP26348621568878-e1798820696572.jpg?fit=7097%2C3548
-- rule score: 8 (tier +3, few outlets +2, fresh +2, photo +1)
-- status: Unconfirmed until checked
-- text: Reviving the Communist Control Act is Trump's latest brazen effort to intimidate his political enemies, including the DSA. The post Trump Aims McCarthy-Era Law at America’s Political Left appeared first on The Intercept .
-
-### 9. Pope warns against ‘worship of power’ in New Year homily
-- key: `dc53f19b87d6e423`
-- source: Rappler (ground), beat World & Underreported, published 2027-01-01T11:00:00Z
-- carried by: Rappler
-- link: https://www.rappler.com/world/global-affairs/pope-leo-warning-worship-power-new-year-homily/
-- photo: http://www.rappler.com/tachyon/2027/01/pope-leo.jpeg
-- rule score: 8 (tier +4, few outlets +2, fresh +1, photo +1)
-- status: Unconfirmed until checked
-- text: 'Throughout the world today we feel a profound need for salvation, which neither the worship of power nor the acceleration of technological progress can in any way guarantee,' Pope Leo says
-
-### 10. Hackers race to weaponize recently discovered iOS vulnerabilities, researchers say
-- key: `8c172657330aeb08`
-- source: Rappler (ground), beat World & Underreported, published 2027-01-01T09:59:59Z
-- carried by: Rappler
-- link: https://www.rappler.com/technology/hackers-race-weaponize-downpour-recently-discovered-ios-vulnerabilities/
-- photo: https://www.rappler.com/tachyon/2026/03/IPHONE-SPYWARE-MARCH-19-2026.jpg
-- rule score: 8 (tier +4, few outlets +2, fresh +1, photo +1)
-- status: Unconfirmed until checked
-- text: The 'd0wnpour' exploit, if successfully developed, may affect iPhones not updated to iOS version 27.3, and could lead to attacks delivered via compromised websites, without the need for downloads or clicks, researchers say
-
-### 11. Canadian PM Mark Carney includes Jollibee visit in 2026 highlights
-- key: `0dc876e263d081f0`
-- source: Rappler (ground), beat World & Underreported, published 2027-01-01T09:50:57Z
-- carried by: Rappler
-- link: https://www.rappler.com/philippines/canada-prime-minister-mark-carney-jollibee-visit-2026-highlights/
-- photo: https://www.youtube.com/embed/ZJ8JOxbGXnE
-- rule score: 8 (tier +4, few outlets +2, fresh +1, photo +1)
-- status: Unconfirmed until checked
-- text: ‘I am now hooked on Jollibee’s, I have to admit,’ says Prime Minister Mark Carney as Canada becomes the fast-food chain’s second-largest export market for Philippine food products
-
-### 12. In 2027, higher PhilHealth benefit package for HIV takes effect
-- key: `f4018efd08bdb51a`
-- source: Rappler (ground), beat World & Underreported, published 2027-01-01T09:15:19Z
-- carried by: Rappler
-- link: https://www.rappler.com/philippines/hiv-higher-philhealth-benefit-package-takes-effect/
-- photo: https://www.rappler.com/tachyon/2027/01/Ending-AIDS-gallery.jpeg
-- rule score: 8 (tier +4, few outlets +2, fresh +1, photo +1)
-- status: Unconfirmed until checked
-- text: The Philippine Health Insurance Corporation increases the annual benefit rate to P58,500, from the previous P30,000
-
-### 13. Rizal Memorial Football Stadium eyes rebirth without erasing history
-- key: `0f09e5d0eab89a6b`
-- source: Rappler (ground), beat World & Underreported, published 2027-01-01T08:10:11Z
-- carried by: Rappler
-- link: https://www.rappler.com/people/human-interest/rizal-memorial-football-stadium-renovation-history/
-- photo: https://www.rappler.com/tachyon/2026/11/Rizal-Memorial-Stadium-footnall-track-oval.jpeg
-- rule score: 8 (tier +4, few outlets +2, fresh +1, photo +1)
-- status: Unconfirmed until checked
-- text: Stadium modernization doesn’t have to erase history — many projects preserve architectural details, historic sites, and cultural ties so landmarks can evolve while still representing their communities
-
-### 14. 'Step down if unable to handle problems' - PAS mulls no-confidence motion
-- key: `db46850a10b1606d`
-- source: Malaysiakini (ground), beat World & Underreported, published 2027-01-01T06:30:00Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/917573-step-down-if-unable-to-handle-problems-pas-mulls-no-confidence-motion
-- photo: https://s.malaysiakini.com/i/6j7Ql5am4AByL6rGO4GW1EHaCxc=/900x0/filters:strip_exif()/file/attachments/orphans/4353454343_893297.jpg
-- rule score: 8 (tier +4, few outlets +2, fresh +1, photo +1)
-- status: Unconfirmed until checked
-- text: Hadi says party to hold discussions before making a decision.
-
-### 15. 2026: The year the Lopez empire was redrawn
-- key: `cab70914e147f81b`
-- source: Rappler (ground), beat World & Underreported, published 2027-01-01T06:26:44Z
-- carried by: Rappler
-- link: https://www.rappler.com/business/year-lopez-family-empire-redrawn-2026/
-- photo: https://www.rappler.com/tachyon/2026/08/ABS-CBN-IC-Holdings-August-17-2026.jpg
-- rule score: 8 (tier +4, few outlets +2, fresh +1, photo +1)
-- status: Unconfirmed until checked
-- text: The most consequential outcome of the Lopez war is that the cousins no longer have to agree on everything for the businesses their fathers built together to move forward
-
-### 16. S'gor MB race: Anwar has sent candidate's name to palace, says Amirudin
-- key: `8d58313a18f908fe`
-- source: Malaysiakini (ground), beat World & Underreported, published 2027-01-01T06:02:45Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/917571-sgor-mb-race-anwar-has-sent-candidates-name-to-palace-says-amirudin
-- photo: https://s.malaysiakini.com/i/usn-IhwIAZk9YOFqr9mZwqAUJac=/900x0/filters:strip_exif()/file/attachments/orphans/AmirudinShari22_348088.png
-- rule score: 8 (tier +4, few outlets +2, fresh +1, photo +1)
-- status: Unconfirmed until checked
-- text: He hopes successor would sustain state's development momentum.
-
-### 17. Hello, 2027! New Year celebrations around the world, in photos
-- key: `858df8dbd8742571`
-- source: Rappler (ground), beat World & Underreported, published 2027-01-01T05:13:37Z
-- carried by: Rappler
-- link: https://www.rappler.com/world/global-affairs/2027-new-year-celebrations-world-photos/
-- photo: https://www.rappler.com/tachyon/2027/01/sydney-australia-new-year-january-1-2027-001-scaled.jpg
-- rule score: 8 (tier +4, few outlets +2, fresh +1, photo +1)
-- status: Unconfirmed until checked
-- text: The night skies illuminate as millions worldwide gather to welcome 2027
-
-### 18. It’s time to act. While we still can.
-- key: `897df690de3b3176`
-- source: Rappler (ground), beat World & Underreported, published 2027-01-01T05:00:00Z
-- carried by: Rappler
-- link: https://www.rappler.com/voices/thought-leaders/maria-ressa-response-pope-leo-message-world-day-peace-2026/
-- photo: https://www.youtube.com/embed/fbCN1bri1BA
-- rule score: 8 (tier +4, few outlets +2, fresh +1, photo +1)
-- status: Unconfirmed until checked
-- text: 'The machines that decide what we see are learning to decide who lives or dies,' Nobel laureate Maria Ressa says in her response to Pope Leo XIV’s message for the 60th World Day of Peace
-
-### 19. Utem raid: Deputy minister decries intimidation, varsity cites drug report
-- key: `308bae0859ec0236`
-- source: Malaysiakini (ground), beat World & Underreported, published 2027-01-01T03:33:50Z
-- carried by: Malaysiakini
-- link: https://www.malaysiakini.com/news/917566-utem-raid-deputy-minister-decries-intimidation-varsity-cites-drug-report
-- photo: https://s.malaysiakini.com/i/H3YDVCfZvcambXQ4A4pTnhxiLYw=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/05/e03a9fa8b96ea62f172914f0a639dab6.jpg
-- rule score: 8 (tier +4, few outlets +2, fresh +1, photo +1)
-- status: Unconfirmed until checked
-- text: Striking fear into students an 'outdated approach', Adam says.
-
-### 20. Appellate Court Upholds Federal Management Rule for Mexican Gray Wolves
+### 19. Appellate Court Upholds Federal Management Rule for Mexican Gray Wolves
 - key: `6784e15ab9dda1aa`
 - source: U.S. Department of Justice (primary), beat Courts & Filings, published 2026-12-31T12:00:00Z
 - carried by: U.S. Department of Justice
@@ -255,7 +245,7 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - status: Unconfirmed until checked
 - text: The U.S. Court of Appeals for the Ninth Circuit today upheld the U.S. Fish and Wildlife Service’s (USFWS) designation of wild Mexican gray wolves in the United States as a “nonessential” population under the Endangered Species Act (ESA). That designation provides USFWS with additional management flexibility that is critical to balancing Mexican wolf recovery with the needs of communities in Arizona and New Mexico, including landowners and livestock producers.
 
-### 21. Earth’s Rotation is Becoming More Unstable, Scientists Discover
+### 20. Earth’s Rotation is Becoming More Unstable, Scientists Discover
 - key: `5c56514eeb46221a`
 - source: 404 Media (investigative), beat Science & Tech, published 2026-12-31T12:00:00Z
 - carried by: 404 Media
@@ -264,6 +254,16 @@ How the list is ranked: hidden and controversial first. A scout's sidelined proo
 - rule score: 7 (tier +3, hidden words +1, few outlets +2, photo +1)
 - status: Unconfirmed until checked
 - text: Scientists used tree rings to reconstruct a proxy of Earth’s rotation rate over the past 500 years, which revealed “an unprecedented intensification” of variation in Earth’s spin.
+
+### 21. Trump Aims McCarthy-Era Law at America’s Political Left
+- key: `5fb0070c5a0095e7`
+- source: The Intercept (investigative), beat Money & Power, published 2027-01-01T17:18:42Z
+- carried by: The Intercept
+- link: https://theintercept.com/2027/01/01/trump-communist-control-act-left-dsa-nspm7/
+- photo: https://theintercept.com/wp-content/uploads/2027/01/AP26348621568878-e1798820696572.jpg?fit=7097%2C3548
+- rule score: 7 (tier +3, few outlets +2, fresh +1, photo +1)
+- status: Unconfirmed until checked
+- text: Reviving the Communist Control Act is Trump's latest brazen effort to intimidate his political enemies, including the DSA. The post Trump Aims McCarthy-Era Law at America’s Political Left appeared first on The Intercept .
 
 ### 22. Ranking All the Democrats Definitely, Probably, Maybe Not Running for President
 - key: `f393ea0e38a6b276`
